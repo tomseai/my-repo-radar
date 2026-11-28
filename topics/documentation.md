@@ -2,13 +2,14 @@
 
 # Documentation
 
-[Back to the main catalog](../README.md) | **46 repositories**
+[Back to the main catalog](../README.md) | **50 repositories**
 
 ## Primary categories represented
 
 - [AI and Automation](../categories/ai-and-automation.md) (6)
-- [Developer Tools](../categories/developer-tools.md) (4)
-- [Documentation and Learning](../categories/documentation-and-learning.md) (32)
+- [Collaboration and Productivity](../categories/collaboration-and-productivity.md) (1)
+- [Developer Tools](../categories/developer-tools.md) (5)
+- [Documentation and Learning](../categories/documentation-and-learning.md) (34)
 - [Frontend and Design](../categories/frontend-and-design.md) (1)
 - [Security and Privacy](../categories/security-and-privacy.md) (1)
 - [Testing and Quality](../categories/testing-and-quality.md) (2)
@@ -54,6 +55,27 @@ A weekly live-coding and Q&A series with a repository of episode notes and selec
   - Weekly Tuesday Zoom sessions with a linked YouTube playlist for episodes
   - Episode catalog spanning classification, prompting, evaluations, context engineering, agent memory, multimodality, and coding agents
   - Selected episode code linked from the catalog, including Python and TypeScript projects
+
+<a id="repo-andrewharmellaw--wardley-maps-book"></a>
+
+## [Wardley Maps Book](https://github.com/andrewharmellaw/wardley-maps-book)
+
+An AsciiDoc compilation of Simon Wardley's Wardley Maps essays for continuous reading and ebook generation.
+
+- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-andrewharmellaw--wardley-maps-book)
+- **Topics:** [Reference](../topics/reference.md#repo-andrewharmellaw--wardley-maps-book) | [Documentation](../topics/documentation.md#repo-andrewharmellaw--wardley-maps-book)
+- **Kind:** Documentation
+- **Best for:** Readers learning Wardley Mapping from the original essay series; Maintaining portable reading copies of the collected chapters
+- **Languages:** AsciiDoc
+- **License:** CC-BY-SA-4.0
+- **Lifecycle:** Unknown
+- **GitHub stars:** 310
+
+**Key features**
+
+  - Collects the original Medium essays into a single book structure
+  - Editable AsciiDoc chapters with accompanying illustrations
+  - Documents HTML, PDF, and Kindle MOBI generation
 
 <a id="repo-asgeirtj--system_prompts_leaks"></a>
 
@@ -454,6 +476,27 @@ A public principles guide for building production-oriented LLM applications from
   - Guidance for owning prompts and the context window
   - Recommendations for structured tool outputs and human contact through tools
 
+<a id="repo-humanlayer--skills"></a>
+
+## [HumanLayer Skills](https://github.com/humanlayer/skills)
+
+A collection of installable coding-agent skills for research-to-implementation workflows, visual explanations, pull requests, and repository-specific automation.
+
+- **Category:** [Developer Tools](../categories/developer-tools.md#repo-humanlayer--skills)
+- **Topics:** [Agent Skills](../topics/agent-skills.md#repo-humanlayer--skills) | [Coding Agents](../topics/coding-agents.md#repo-humanlayer--skills) | [Task Planning](../topics/task-planning.md#repo-humanlayer--skills) | [Code Review](../topics/code-review.md#repo-humanlayer--skills) | [Documentation](../topics/documentation.md#repo-humanlayer--skills) | [Visualization](../topics/visualization.md#repo-humanlayer--skills) | [Automation](../topics/automation.md#repo-humanlayer--skills)
+- **Kind:** Plugin
+- **Best for:** Developers adding reusable workflows to Claude Code; Using the documented RPI workflow in Claude Code or Codex
+- **Languages:** Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 5,982
+
+**Key features**
+
+  - RPI supports research, design discussion, PRD/TDD, and implementation from local artifacts
+  - Visual explanation and visual pull-request skills
+  - Skills for refining agent instructions and React prop types
+
 <a id="repo-hwayne--learntla-v2"></a>
 
 ## [Learn TLA+](https://github.com/hwayne/learntla-v2)
@@ -664,6 +707,27 @@ Work-in-progress chapter notes and architecture diagrams based on both volumes o
   - Foundational material on load balancing, caching, replication, message queues, consistent hashing, and distributed data
   - Case studies for chat, search autocomplete, video, file sync, maps, email, object storage, payments, wallets, and exchanges
 
+<a id="repo-markmap--markmap"></a>
+
+## [Markmap](https://github.com/markmap/markmap)
+
+A set of tools and libraries that turn Markdown headings and lists into interactive mind maps for the web, applications, and command line.
+
+- **Category:** [Collaboration and Productivity](../categories/collaboration-and-productivity.md#repo-markmap--markmap)
+- **Topics:** [Visualization](../topics/visualization.md#repo-markmap--markmap) | [Documentation](../topics/documentation.md#repo-markmap--markmap) | [Libraries](../topics/libraries.md#repo-markmap--markmap) | [CLI](../topics/cli.md#repo-markmap--markmap) | [Web UI](../topics/web-ui.md#repo-markmap--markmap)
+- **Kind:** Monorepo
+- **Best for:** Visualizing structured Markdown notes and documents; Embedding interactive mind maps into web tools
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 13,309
+
+**Key features**
+
+  - Fold, pan, and zoom branches with notes in popovers
+  - Themes, layouts, rich Markdown content, and document-level options
+  - SVG and canvas renderers with SVG and PNG export
+
 <a id="repo-microsoft--ai-for-beginners"></a>
 
 ## [Artificial Intelligence for Beginners](https://github.com/microsoft/AI-For-Beginners)
@@ -789,6 +853,27 @@ A curated collection of Markdown-based Cursor Project Rules (`.mdc`) that provid
   - Rule catalog organized by frontend, backend, mobile, styling, testing, security, and documentation
   - Modern `.mdc` Project Rules format with description, glob, and always-apply frontmatter
   - Copy-to-project workflow for `.cursor/rules/`
+
+<a id="repo-pberry--rewilding-software-engineering-book"></a>
+
+## [Rewilding Software Engineering Book](https://github.com/pberry/rewilding-software-engineering-book)
+
+An AsciiDoc compilation of Tudor Girba and Simon Wardley's Rewilding Software Engineering essays with editable chapters and book-generation instructions.
+
+- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-pberry--rewilding-software-engineering-book)
+- **Topics:** [Reference](../topics/reference.md#repo-pberry--rewilding-software-engineering-book) | [Documentation](../topics/documentation.md#repo-pberry--rewilding-software-engineering-book) | [Developer Productivity](../topics/developer-productivity.md#repo-pberry--rewilding-software-engineering-book)
+- **Kind:** Documentation
+- **Best for:** Reading the essay series as a collected book; Maintaining or adapting an offline reading edition
+- **Languages:** AsciiDoc
+- **License:** CC-BY-SA-4.0
+- **Lifecycle:** Unknown
+- **GitHub stars:** 3
+
+**Key features**
+
+  - Collects the authors' Medium posts into chapter sources
+  - Retains illustrations alongside editable AsciiDoc content
+  - Documents HTML and PDF generation with Asciidoctor
 
 <a id="repo-piebald-ai--claude-code-system-prompts"></a>
 

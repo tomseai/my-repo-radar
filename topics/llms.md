@@ -2,16 +2,16 @@
 
 # LLMs
 
-[Back to the main catalog](../README.md) | **104 repositories**
+[Back to the main catalog](../README.md) | **106 repositories**
 
 ## Primary categories represented
 
-- [AI and Automation](../categories/ai-and-automation.md) (50)
+- [AI and Automation](../categories/ai-and-automation.md) (51)
 - [Backend and APIs](../categories/backend-and-apis.md) (3)
 - [Data and Databases](../categories/data-and-databases.md) (1)
 - [Developer Tools](../categories/developer-tools.md) (12)
 - [Documentation and Learning](../categories/documentation-and-learning.md) (28)
-- [Frontend and Design](../categories/frontend-and-design.md) (3)
+- [Frontend and Design](../categories/frontend-and-design.md) (4)
 - [Platforms and Applications](../categories/platforms-and-applications.md) (5)
 - [Testing and Quality](../categories/testing-and-quality.md) (2)
 
@@ -917,6 +917,27 @@ A maintained Markdown directory of Claude Code learning resources, extensions, a
   - Curates a start-here section and an official-resource section alongside third-party projects
   - Categorizes resources by workflow, including agent orchestration, testing, development lifecycle, configuration, design, and security
   - Includes dedicated sections for multi-agent orchestration, skills, memory and context persistence, observability, and linting
+
+<a id="repo-hkuds--lightrag"></a>
+
+## [LightRAG](https://github.com/HKUDS/LightRAG)
+
+A retrieval-augmented generation framework combining knowledge graphs and vector search, with document ingestion, a Python SDK, REST API, and web interface.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-hkuds--lightrag)
+- **Topics:** [LLMs](../topics/llms.md#repo-hkuds--lightrag) | [Document Processing](../topics/document-processing.md#repo-hkuds--lightrag) | [Search](../topics/search.md#repo-hkuds--lightrag) | [Multimodal](../topics/multimodal.md#repo-hkuds--lightrag) | [Web UI](../topics/web-ui.md#repo-hkuds--lightrag) | [API Development](../topics/api-development.md#repo-hkuds--lightrag) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--lightrag) | [Data Processing](../topics/data-processing.md#repo-hkuds--lightrag)
+- **Kind:** Framework
+- **Best for:** Developers building document-grounded question-answering systems; Exploring graph-based retrieval with configurable models and storage
+- **Languages:** Python, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 40,923
+
+**Key features**
+
+  - Combines entity relationships and vector embeddings for retrieval
+  - Incremental document ingestion and selective deletion with graph updates
+  - Supports multiple parsers and chunking strategies for text and multimodal documents
 
 <a id="repo-humanlayer--12-factor-agents"></a>
 
@@ -1883,6 +1904,27 @@ A command-line tool that bundles a prompt and selected files for a contextual AI
   - Sends prompts and glob-selected files to one or multiple configured models
   - Supports OpenAI, Azure OpenAI, Anthropic, Gemini, xAI, OpenRouter, and compatible API endpoints
   - Offers Chrome-based ChatGPT and Gemini workflows and a credential-free render mode
+
+<a id="repo-sunkenintime--which-ai"></a>
+
+## [WhichAI.dev](https://github.com/SunkenInTime/which-ai)
+
+A visual gallery for comparing AI-generated landing-page designs across models, repeated runs, and design-skill conditions.
+
+- **Category:** [Frontend and Design](../categories/frontend-and-design.md#repo-sunkenintime--which-ai)
+- **Topics:** [Evaluation](../topics/evaluation.md#repo-sunkenintime--which-ai) | [LLMs](../topics/llms.md#repo-sunkenintime--which-ai) | [Code Generation](../topics/code-generation.md#repo-sunkenintime--which-ai) | [Frontend Development](../topics/frontend-development.md#repo-sunkenintime--which-ai) | [Web UI](../topics/web-ui.md#repo-sunkenintime--which-ai) | [Agent Skills](../topics/agent-skills.md#repo-sunkenintime--which-ai)
+- **Kind:** Application
+- **Best for:** Visually comparing generated frontend designs for a shared brief; Exploring how model and skill choices affect design output
+- **Languages:** TypeScript
+- **License:** No repository-wide license identified
+- **Lifecycle:** Active
+- **GitHub stars:** 152
+
+**Key features**
+
+  - Gallery groups rendered outputs by model-run condition
+  - Side-by-side comparison of two runs with shareable URLs
+  - Subjective rankings include written design observations
 
 <a id="repo-supermemoryai--supermemory"></a>
 

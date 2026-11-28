@@ -2,11 +2,11 @@
 
 # Document Processing
 
-[Back to the main catalog](../README.md) | **19 repositories**
+[Back to the main catalog](../README.md) | **21 repositories**
 
 ## Primary categories represented
 
-- [AI and Automation](../categories/ai-and-automation.md) (9)
+- [AI and Automation](../categories/ai-and-automation.md) (11)
 - [Backend and APIs](../categories/backend-and-apis.md) (1)
 - [Collaboration and Productivity](../categories/collaboration-and-productivity.md) (1)
 - [Data and Databases](../categories/data-and-databases.md) (2)
@@ -181,6 +181,48 @@ A web-content toolkit with a local CLI and MCP server, a hosted API, and a separ
   - Scrape, crawl, map, and batch-scrape websites locally or through hosted APIs
   - Convert pages to Markdown or structured data and handle JavaScript rendering for supported pages
   - Expose the local tools through an MCP server and a localhost API
+
+<a id="repo-hkuds--deeptutor"></a>
+
+## [DeepTutor](https://github.com/HKUDS/DeepTutor)
+
+A self-hosted AI learning workspace combining source-grounded tutoring, reading, practice, research, and personalized agent memory.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-hkuds--deeptutor)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-hkuds--deeptutor) | [Document Processing](../topics/document-processing.md#repo-hkuds--deeptutor) | [Agent Memory](../topics/agent-memory.md#repo-hkuds--deeptutor) | [MCP](../topics/mcp.md#repo-hkuds--deeptutor) | [Agent Skills](../topics/agent-skills.md#repo-hkuds--deeptutor) | [Web UI](../topics/web-ui.md#repo-hkuds--deeptutor) | [Desktop App](../topics/desktop-app.md#repo-hkuds--deeptutor) | [CLI](../topics/cli.md#repo-hkuds--deeptutor) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--deeptutor)
+- **Kind:** Application
+- **Best for:** Learners organizing documents, tutoring, and practice by subject; Building a configurable AI study workspace with external tools and agents
+- **Languages:** Python, TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 63,971
+
+**Key features**
+
+  - Shared workspace for chat, books, reading, practice, notes, and learning paths
+  - Knowledge-base retrieval and source-linked citations for study materials
+  - Inspectable multi-level memory for learner personalization
+
+<a id="repo-hkuds--lightrag"></a>
+
+## [LightRAG](https://github.com/HKUDS/LightRAG)
+
+A retrieval-augmented generation framework combining knowledge graphs and vector search, with document ingestion, a Python SDK, REST API, and web interface.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-hkuds--lightrag)
+- **Topics:** [LLMs](../topics/llms.md#repo-hkuds--lightrag) | [Document Processing](../topics/document-processing.md#repo-hkuds--lightrag) | [Search](../topics/search.md#repo-hkuds--lightrag) | [Multimodal](../topics/multimodal.md#repo-hkuds--lightrag) | [Web UI](../topics/web-ui.md#repo-hkuds--lightrag) | [API Development](../topics/api-development.md#repo-hkuds--lightrag) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--lightrag) | [Data Processing](../topics/data-processing.md#repo-hkuds--lightrag)
+- **Kind:** Framework
+- **Best for:** Developers building document-grounded question-answering systems; Exploring graph-based retrieval with configurable models and storage
+- **Languages:** Python, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 40,923
+
+**Key features**
+
+  - Combines entity relationships and vector embeddings for retrieval
+  - Incremental document ingestion and selective deletion with graph updates
+  - Supports multiple parsers and chunking strategies for text and multimodal documents
 
 <a id="repo-khoj-ai--khoj"></a>
 

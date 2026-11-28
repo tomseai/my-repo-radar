@@ -2,11 +2,11 @@
 
 # Data Processing
 
-[Back to the main catalog](../README.md) | **6 repositories**
+[Back to the main catalog](../README.md) | **7 repositories**
 
 ## Primary categories represented
 
-- [AI and Automation](../categories/ai-and-automation.md) (4)
+- [AI and Automation](../categories/ai-and-automation.md) (5)
 - [Data and Databases](../categories/data-and-databases.md) (1)
 - [Security and Privacy](../categories/security-and-privacy.md) (1)
 
@@ -72,6 +72,27 @@ A deep-learning file-content detector available as a Rust command-line tool and 
   - The development branch targets over 1,000 content types using a model, native format resolvers, and custom YARA rules
   - Scans individual files, standard input, batches, or directories recursively
   - Emits human-readable, MIME-type, label, JSON, JSONL, score, or custom output
+
+<a id="repo-hkuds--lightrag"></a>
+
+## [LightRAG](https://github.com/HKUDS/LightRAG)
+
+A retrieval-augmented generation framework combining knowledge graphs and vector search, with document ingestion, a Python SDK, REST API, and web interface.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-hkuds--lightrag)
+- **Topics:** [LLMs](../topics/llms.md#repo-hkuds--lightrag) | [Document Processing](../topics/document-processing.md#repo-hkuds--lightrag) | [Search](../topics/search.md#repo-hkuds--lightrag) | [Multimodal](../topics/multimodal.md#repo-hkuds--lightrag) | [Web UI](../topics/web-ui.md#repo-hkuds--lightrag) | [API Development](../topics/api-development.md#repo-hkuds--lightrag) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--lightrag) | [Data Processing](../topics/data-processing.md#repo-hkuds--lightrag)
+- **Kind:** Framework
+- **Best for:** Developers building document-grounded question-answering systems; Exploring graph-based retrieval with configurable models and storage
+- **Languages:** Python, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 40,923
+
+**Key features**
+
+  - Combines entity relationships and vector embeddings for retrieval
+  - Incremental document ingestion and selective deletion with graph updates
+  - Supports multiple parsers and chunking strategies for text and multimodal documents
 
 <a id="repo-paddlepaddle--paddleocr"></a>
 

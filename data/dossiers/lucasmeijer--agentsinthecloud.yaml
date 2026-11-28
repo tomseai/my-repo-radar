@@ -1,0 +1,66 @@
+schema_version: 2
+repository_id: github:lucasmeijer/AgentsInTheCloud
+research:
+  state: complete
+  source_commit: 1ae0d29572c3402481fbf92bf407073399179523
+  bundle_collected_at: 2026-11-28T17:10:56.664Z
+  researched_at: 2026-11-28T17:12:05Z
+  confidence: high
+classification:
+  primary_category: ai-and-automation
+  topics:
+    - coding-agents
+    - agent-development-environments
+    - self-hosted
+    - web-ui
+    - multi-provider
+    - code-review
+project:
+  name: AgentsInTheCloud
+  kind: application
+  summary: >-
+    A self-hosted environment for running cloud coding agents and evaluating
+    their work, with a choice of model providers.
+  best_for:
+    - Developers who want coding agents on their own Linux server
+key_features:
+  - Run coding agents on a self-managed server
+  - Choose among model providers and agent implementations
+  - Inspect changes and files while evaluating agent work
+  - View background tasks and subagent activity
+usage:
+  interfaces:
+    - web UI
+  installation:
+    - official server install script
+  setup: high
+technology:
+  languages:
+    - TypeScript
+  notable_components:
+    - Bun
+    - Docker
+license:
+  spdx: MIT
+  name: MIT License
+  notes: Copyright and permission notices must accompany copies or substantial portions.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: stable-2026-10-22-claude-subscription-in-builtin-agent
+  latest_release_at: 2026-10-23
+strengths:
+  - Self-hosting and model-provider choice give users deployment flexibility
+  - Agent work and changes can be inspected in the same environment
+caveats:
+  - Installation expects a dedicated Linux server and server administration
+  - Model providers may require separate credentials or subscriptions
+  - The maintainer states external pull requests will not be merged
+sources:
+  - https://raw.githubusercontent.com/lucasmeijer/AgentsInTheCloud/1ae0d29572c3402481fbf92bf407073399179523/readme.md
+  - https://raw.githubusercontent.com/lucasmeijer/AgentsInTheCloud/1ae0d29572c3402481fbf92bf407073399179523/LICENSE
+  - https://raw.githubusercontent.com/lucasmeijer/AgentsInTheCloud/1ae0d29572c3402481fbf92bf407073399179523/package.json
+  - https://raw.githubusercontent.com/lucasmeijer/AgentsInTheCloud/1ae0d29572c3402481fbf92bf407073399179523/apps/web/package.json
+  - https://github.com/lucasmeijer/AgentsInTheCloud/releases.atom
+  - https://raw.githubusercontent.com/lucasmeijer/AgentsInTheCloud/1ae0d29572c3402481fbf92bf407073399179523/apps/web/Dockerfile
+  - https://github.com/lucasmeijer/AgentsInTheCloud/releases/tag/stable-2026-10-22-claude-subscription-in-builtin-agent

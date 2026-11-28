@@ -1,0 +1,85 @@
+analysis:
+  state: "complete"
+  analyzed_at: "2026-11-28T16:33:54Z"
+  summary:
+    one_line: "A self-hosted AI learning workspace combining source-grounded tutoring, reading, practice, research, and personalized agent memory."
+    why_useful: "Connects study materials and multiple learning workflows in one workspace Offers lighter CLI usage separately from the full web installation"
+  classification:
+    state: "confirmed"
+    primary_category: "ai-and-automation"
+    topics:
+      - "ai-agents"
+      - "document-processing"
+      - "agent-memory"
+      - "mcp"
+      - "agent-skills"
+      - "web-ui"
+      - "desktop-app"
+      - "cli"
+      - "self-hosted"
+    use_cases:
+      - "learn-and-reference"
+      - "run-personal-or-team-tools"
+    technologies:
+      - "python"
+      - "typescript"
+      - "nextjs"
+      - "react"
+      - "fastapi"
+      - "docker"
+  evidence:
+    - {"claim":"A self-hosted AI learning workspace combining source-grounded tutoring, reading, practice, research, and personalized agent memory. Shared workspace for chat, books, reading, practice, notes, and learning paths; Knowledge-base retrieval and source-linked citations for study materials; Inspectable multi-level memory for learner personalization; Extensible skills, MCP services, CLI apps, and subagents; Web application, CLI/SDK, and macOS/Windows desktop previews","source_type":"repository-file","url":"https://raw.githubusercontent.com/HKUDS/DeepTutor/c929888e783bcf55d73444eb838a7e1e032db0b0/README.md","checked_at":"2026-11-28","confidence":"high"}
+    - {"claim":"The web application uses Next.js, React, and TypeScript.","source_type":"repository-file","url":"https://raw.githubusercontent.com/HKUDS/DeepTutor/c929888e783bcf55d73444eb838a7e1e032db0b0/web/package.json","checked_at":"2026-11-28","confidence":"high"}
+    - {"claim":"The README documents the Python CLI, FastAPI backend, and Docker installation.","source_type":"repository-file","url":"https://raw.githubusercontent.com/HKUDS/DeepTutor/c929888e783bcf55d73444eb838a7e1e032db0b0/README.md","checked_at":"2026-11-28","confidence":"high"}
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: "uncurated"
+  strengths: []
+  verdict: null
+id: "github:HKUDS/DeepTutor"
+import:
+  github_snapshot:
+    archived: false
+    created_at: "2025-12-28T15:35:54Z"
+    default_branch: "main"
+    description: "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/."
+    disabled: false
+    fetched_at: "2026-11-28T16:27:57.775Z"
+    fork: false
+    forks: 7717
+    homepage: "http://arxiv.org/abs/2604.26962"
+    latest_release: null
+    license_spdx: "Apache-2.0"
+    open_issues: 522
+    primary_language: "Python"
+    pushed_at: "2026-11-28T16:09:15Z"
+    stars: 63971
+    topics:
+      - "ai-agents"
+      - "ai-tutor"
+      - "clawbot"
+      - "cli-tool"
+      - "deepresearch"
+      - "interactive-learning"
+      - "learning"
+      - "multi-agent-systems"
+      - "rag"
+    updated_at: "2026-11-28T16:20:02Z"
+  sources:
+    - observed_at: "2026-11-26T22:02:09Z"
+      relation: "starred"
+      source_id: "github:user:tomseai:stars"
+      source_url: "https://github.com/tomseai?tab=stars"
+  state: "imported"
+repository:
+  aliases: []
+  github_node_id: "R_kgDOQwI8Aw"
+  host: "github.com"
+  name: "DeepTutor"
+  owner: "HKUDS"
+  url: "https://github.com/HKUDS/DeepTutor"
+version: 1

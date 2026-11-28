@@ -2,15 +2,15 @@
 
 # Code Review
 
-[Back to the main catalog](../README.md) | **22 repositories**
+[Back to the main catalog](../README.md) | **26 repositories**
 
 ## Primary categories represented
 
-- [AI and Automation](../categories/ai-and-automation.md) (12)
-- [Developer Tools](../categories/developer-tools.md) (4)
-- [Documentation and Learning](../categories/documentation-and-learning.md) (2)
+- [AI and Automation](../categories/ai-and-automation.md) (13)
+- [Developer Tools](../categories/developer-tools.md) (5)
+- [Documentation and Learning](../categories/documentation-and-learning.md) (3)
 - [Frontend and Design](../categories/frontend-and-design.md) (1)
-- [Security and Privacy](../categories/security-and-privacy.md) (2)
+- [Security and Privacy](../categories/security-and-privacy.md) (3)
 - [Testing and Quality](../categories/testing-and-quality.md) (1)
 
 <a id="repo-addyosmani--agent-skills"></a>
@@ -96,6 +96,48 @@ A sunsetting Kanban workspace for planning coding-agent work, running agents in 
   - Kanban issues for planning, prioritizing, and assigning work
   - Agent workspaces with a branch, terminal, and development server
   - Diff review with inline feedback sent back to an agent
+
+<a id="repo-charlax--professional-programming"></a>
+
+## [Professional Programming](https://github.com/charlax/professional-programming)
+
+An opinionated collection of books, articles, talks, and practical references for improving software engineering practice.
+
+- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-charlax--professional-programming)
+- **Topics:** [Curated Lists](../topics/curated-lists.md#repo-charlax--professional-programming) | [Reference](../topics/reference.md#repo-charlax--professional-programming) | [Developer Productivity](../topics/developer-productivity.md#repo-charlax--professional-programming) | [Code Review](../topics/code-review.md#repo-charlax--professional-programming) | [Testing](../topics/testing.md#repo-charlax--professional-programming)
+- **Kind:** Curated List
+- **Best for:** Developers building a self-directed professional reading list; Finding references across architecture, delivery, and engineering careers
+- **Languages:** Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 51,707
+
+**Key features**
+
+  - Topic-organized links spanning technical and professional engineering skills
+  - Highlighted books and articles provide starting points
+  - Covers code review, testing, debugging, architecture, and team communication
+
+<a id="repo-cloudflare--security-audit-skill"></a>
+
+## [security-audit](https://github.com/cloudflare/security-audit-skill)
+
+A coding-agent skill for multi-phase security audits, using isolated agents to investigate, verify, and report source-grounded findings.
+
+- **Category:** [Security and Privacy](../categories/security-and-privacy.md#repo-cloudflare--security-audit-skill)
+- **Topics:** [Security](../topics/security.md#repo-cloudflare--security-audit-skill) | [Agent Skills](../topics/agent-skills.md#repo-cloudflare--security-audit-skill) | [Coding Agents](../topics/coding-agents.md#repo-cloudflare--security-audit-skill) | [Multi Agent](../topics/multi-agent.md#repo-cloudflare--security-audit-skill) | [Code Review](../topics/code-review.md#repo-cloudflare--security-audit-skill)
+- **Kind:** Plugin
+- **Best for:** Teams auditing a codebase with a tool-using coding agent
+- **Languages:** JavaScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 79,500
+
+**Key features**
+
+  - Reconnaissance and a coverage ledger guide isolated hunting agents
+  - Fresh verifiers challenge candidates and independently check final records
+  - Structured findings distinguish confirmed, unresolved, and rejected candidates
 
 <a id="repo-coleam00--skills"></a>
 
@@ -202,6 +244,27 @@ A hands-on beginner course for GitHub Copilot CLI that uses a Python book collec
   - Runnable terminal examples and assignments in every chapter
   - A single Python book collection application used throughout the learning path
 
+<a id="repo-humanlayer--skills"></a>
+
+## [HumanLayer Skills](https://github.com/humanlayer/skills)
+
+A collection of installable coding-agent skills for research-to-implementation workflows, visual explanations, pull requests, and repository-specific automation.
+
+- **Category:** [Developer Tools](../categories/developer-tools.md#repo-humanlayer--skills)
+- **Topics:** [Agent Skills](../topics/agent-skills.md#repo-humanlayer--skills) | [Coding Agents](../topics/coding-agents.md#repo-humanlayer--skills) | [Task Planning](../topics/task-planning.md#repo-humanlayer--skills) | [Code Review](../topics/code-review.md#repo-humanlayer--skills) | [Documentation](../topics/documentation.md#repo-humanlayer--skills) | [Visualization](../topics/visualization.md#repo-humanlayer--skills) | [Automation](../topics/automation.md#repo-humanlayer--skills)
+- **Kind:** Plugin
+- **Best for:** Developers adding reusable workflows to Claude Code; Using the documented RPI workflow in Claude Code or Codex
+- **Languages:** Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 5,982
+
+**Key features**
+
+  - RPI supports research, design discussion, PRD/TDD, and implementation from local artifacts
+  - Visual explanation and visual pull-request skills
+  - Skills for refining agent instructions and React prop types
+
 <a id="repo-hyhmrright--brooks-lint"></a>
 
 ## [brooks-lint](https://github.com/hyhmrright/brooks-lint)
@@ -222,6 +285,27 @@ A portable agent-skill and Claude Code plugin for reviewing production code, arc
   - Produces symptom, source, consequence, and remedy chains with book citations and severity
   - Covers production-code decay, test-suite decay, architecture, debt, health, and sweep modes
   - Generates Mermaid dependency graphs, health scores, SARIF output, and CI gates
+
+<a id="repo-lucasmeijer--agentsinthecloud"></a>
+
+## [AgentsInTheCloud](https://github.com/lucasmeijer/AgentsInTheCloud)
+
+A self-hosted environment for running cloud coding agents and evaluating their work, with a choice of model providers.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-lucasmeijer--agentsinthecloud)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-lucasmeijer--agentsinthecloud) | [Agent Development Environments](../topics/agent-development-environments.md#repo-lucasmeijer--agentsinthecloud) | [Self Hosted](../topics/self-hosted.md#repo-lucasmeijer--agentsinthecloud) | [Web UI](../topics/web-ui.md#repo-lucasmeijer--agentsinthecloud) | [Multi Provider](../topics/multi-provider.md#repo-lucasmeijer--agentsinthecloud) | [Code Review](../topics/code-review.md#repo-lucasmeijer--agentsinthecloud)
+- **Kind:** Application
+- **Best for:** Developers who want coding agents on their own Linux server
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 194
+
+**Key features**
+
+  - Run coding agents on a self-managed server
+  - Choose among model providers and agent implementations
+  - Inspect changes and files while evaluating agent work
 
 <a id="repo-mattpocock--skills"></a>
 

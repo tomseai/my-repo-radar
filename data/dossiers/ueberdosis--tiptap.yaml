@@ -1,0 +1,66 @@
+schema_version: 2
+repository_id: "github:ueberdosis/tiptap"
+research:
+  state: "complete"
+  source_commit: "018ab5478ccc7f3120486d0f94f3268732f5311b"
+  bundle_collected_at: "2026-11-28T16:29:32.204Z"
+  researched_at: "2026-11-28T16:33:54Z"
+  confidence: "high"
+classification:
+  primary_category: "frontend-and-design"
+  topics:
+    - "ui-components"
+    - "frontend-development"
+    - "libraries"
+    - "realtime-collaboration"
+project:
+  name: "Tiptap"
+  kind: "library"
+  summary: "A headless rich-text editor framework built on ProseMirror, with extensible document structures and integrations for React, Vue, and plain JavaScript."
+  best_for:
+    - "Building a custom rich-text or block editor inside a web application"
+    - "Adding collaborative document editing with a separately configured backend"
+key_features:
+  - "Headless editor leaves toolbar and visual design to the application"
+  - "Extension-based document nodes and configurable editing behavior"
+  - "React, Vue, and framework-independent integrations"
+  - "Supports collaboration using Yjs and the separate Hocuspocus backend"
+usage:
+  interfaces:
+    - "JavaScript and TypeScript APIs"
+    - "React and Vue integrations"
+  installation:
+    - "Install the required @tiptap packages with a JavaScript package manager"
+    - "Build the repository for contribution"
+  setup: "moderate"
+technology:
+  languages:
+    - "TypeScript"
+  notable_components:
+    - "ProseMirror"
+    - "Yjs"
+    - "React"
+    - "Vue"
+    - "Hocuspocus integration"
+license:
+  spdx: "MIT"
+  name: "MIT License"
+  notes: "Open-source editor code is MIT; separately offered Pro Extensions require a subscription and are not covered by this blanket description."
+status:
+  lifecycle: "active"
+  archived: false
+  latest_release: "v3.35.1"
+  latest_release_at: "2026-11-27"
+strengths:
+  - "Custom editor UX without replacing the underlying editing engine"
+  - "Extension model covers both basic formatting and richer document behavior"
+caveats:
+  - "Headless core requires application-owned UI and integration work"
+  - "Pro Extensions require a subscription; hosted services are separate offerings"
+  - "The pinned core manifest reports 3.30.3 while the latest project release is v3.35.1; distinguish source-branch metadata from published releases"
+sources:
+  - "https://raw.githubusercontent.com/ueberdosis/tiptap/018ab5478ccc7f3120486d0f94f3268732f5311b/README.md"
+  - "https://raw.githubusercontent.com/ueberdosis/tiptap/018ab5478ccc7f3120486d0f94f3268732f5311b/LICENSE.md"
+  - "https://raw.githubusercontent.com/ueberdosis/tiptap/018ab5478ccc7f3120486d0f94f3268732f5311b/packages/core/package.json"
+  - "https://raw.githubusercontent.com/ueberdosis/tiptap/018ab5478ccc7f3120486d0f94f3268732f5311b/packages/extension-collaboration/package.json"
+  - "https://github.com/ueberdosis/tiptap/releases/tag/v3.35.1"

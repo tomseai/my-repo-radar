@@ -2,11 +2,11 @@
 
 # Multi Provider
 
-[Back to the main catalog](../README.md) | **45 repositories**
+[Back to the main catalog](../README.md) | **47 repositories**
 
 ## Primary categories represented
 
-- [AI and Automation](../categories/ai-and-automation.md) (32)
+- [AI and Automation](../categories/ai-and-automation.md) (34)
 - [Backend and APIs](../categories/backend-and-apis.md) (1)
 - [Developer Tools](../categories/developer-tools.md) (5)
 - [Platforms and Applications](../categories/platforms-and-applications.md) (5)
@@ -370,6 +370,27 @@ A self-hosted, cross-device control surface for running, monitoring, and coordin
   - Parallel agent execution with live terminal attachment and follow-up prompts
   - Desktop, mobile, web, and CLI clients connected to a local daemon
 
+<a id="repo-hkuds--nanobot"></a>
+
+## [nanobot](https://github.com/HKUDS/nanobot)
+
+A self-hosted personal AI agent with browser, terminal, and chat-app interfaces, tool access, persistent memory, and scheduled automations.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-hkuds--nanobot)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-hkuds--nanobot) | [Agent Memory](../topics/agent-memory.md#repo-hkuds--nanobot) | [MCP](../topics/mcp.md#repo-hkuds--nanobot) | [Automation](../topics/automation.md#repo-hkuds--nanobot) | [Web UI](../topics/web-ui.md#repo-hkuds--nanobot) | [TUI](../topics/tui.md#repo-hkuds--nanobot) | [CLI](../topics/cli.md#repo-hkuds--nanobot) | [Multi Provider](../topics/multi-provider.md#repo-hkuds--nanobot) | [Local Models](../topics/local-models.md#repo-hkuds--nanobot) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--nanobot)
+- **Kind:** Application
+- **Best for:** Running a configurable personal assistant on a laptop or server; Connecting the same assistant to chat channels and local tools
+- **Languages:** Python, TypeScript
+- **License:** MIT
+- **Lifecycle:** Experimental
+- **GitHub stars:** 50,409
+
+**Key features**
+
+  - Bundled browser workbench and terminal UI
+  - Messaging integrations including Telegram, Discord, Slack, and others
+  - File and document tools, MCP servers, and plugins
+
 <a id="repo-iofficeai--aionui"></a>
 
 ## [AionUi](https://github.com/iOfficeAI/AionUi)
@@ -495,6 +516,27 @@ A TypeScript framework of core, React, Angular, and provider packages for adding
   - Core state primitives with framework bindings for React and Angular
   - Provider packages for OpenAI, Azure OpenAI, Anthropic, Bedrock, Ollama, and Google
   - HTTP streaming between Node backend wrappers and UI hooks or resources
+
+<a id="repo-lucasmeijer--agentsinthecloud"></a>
+
+## [AgentsInTheCloud](https://github.com/lucasmeijer/AgentsInTheCloud)
+
+A self-hosted environment for running cloud coding agents and evaluating their work, with a choice of model providers.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-lucasmeijer--agentsinthecloud)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-lucasmeijer--agentsinthecloud) | [Agent Development Environments](../topics/agent-development-environments.md#repo-lucasmeijer--agentsinthecloud) | [Self Hosted](../topics/self-hosted.md#repo-lucasmeijer--agentsinthecloud) | [Web UI](../topics/web-ui.md#repo-lucasmeijer--agentsinthecloud) | [Multi Provider](../topics/multi-provider.md#repo-lucasmeijer--agentsinthecloud) | [Code Review](../topics/code-review.md#repo-lucasmeijer--agentsinthecloud)
+- **Kind:** Application
+- **Best for:** Developers who want coding agents on their own Linux server
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 194
+
+**Key features**
+
+  - Run coding agents on a self-managed server
+  - Choose among model providers and agent implementations
+  - Inspect changes and files while evaluating agent work
 
 <a id="repo-maximhq--bifrost"></a>
 

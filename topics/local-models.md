@@ -2,11 +2,11 @@
 
 # Local Models
 
-[Back to the main catalog](../README.md) | **11 repositories**
+[Back to the main catalog](../README.md) | **12 repositories**
 
 ## Primary categories represented
 
-- [AI and Automation](../categories/ai-and-automation.md) (8)
+- [AI and Automation](../categories/ai-and-automation.md) (9)
 - [Developer Tools](../categories/developer-tools.md) (1)
 - [Platforms and Applications](../categories/platforms-and-applications.md) (2)
 
@@ -72,6 +72,27 @@ A self-hostable workspace for AI coworkers that connects built-in or external AG
   - Supports one computer per person and optional per-Bot containers, depending on deployment configuration
   - Evaluates policy and records an audit event before the action gateway executes an approved computer action
   - Supports human takeover for login and two-factor authentication
+
+<a id="repo-hkuds--nanobot"></a>
+
+## [nanobot](https://github.com/HKUDS/nanobot)
+
+A self-hosted personal AI agent with browser, terminal, and chat-app interfaces, tool access, persistent memory, and scheduled automations.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-hkuds--nanobot)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-hkuds--nanobot) | [Agent Memory](../topics/agent-memory.md#repo-hkuds--nanobot) | [MCP](../topics/mcp.md#repo-hkuds--nanobot) | [Automation](../topics/automation.md#repo-hkuds--nanobot) | [Web UI](../topics/web-ui.md#repo-hkuds--nanobot) | [TUI](../topics/tui.md#repo-hkuds--nanobot) | [CLI](../topics/cli.md#repo-hkuds--nanobot) | [Multi Provider](../topics/multi-provider.md#repo-hkuds--nanobot) | [Local Models](../topics/local-models.md#repo-hkuds--nanobot) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--nanobot)
+- **Kind:** Application
+- **Best for:** Running a configurable personal assistant on a laptop or server; Connecting the same assistant to chat channels and local tools
+- **Languages:** Python, TypeScript
+- **License:** MIT
+- **Lifecycle:** Experimental
+- **GitHub stars:** 50,409
+
+**Key features**
+
+  - Bundled browser workbench and terminal UI
+  - Messaging integrations including Telegram, Discord, Slack, and others
+  - File and document tools, MCP servers, and plugins
 
 <a id="repo-iofficeai--aionui"></a>
 

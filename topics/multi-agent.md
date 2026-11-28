@@ -2,7 +2,7 @@
 
 # Multi Agent
 
-[Back to the main catalog](../README.md) | **41 repositories**
+[Back to the main catalog](../README.md) | **42 repositories**
 
 ## Primary categories represented
 
@@ -10,6 +10,7 @@
 - [Developer Tools](../categories/developer-tools.md) (1)
 - [Documentation and Learning](../categories/documentation-and-learning.md) (5)
 - [Platforms and Applications](../categories/platforms-and-applications.md) (1)
+- [Security and Privacy](../categories/security-and-privacy.md) (1)
 
 <a id="repo-777genius--agent-teams-ai"></a>
 
@@ -220,6 +221,27 @@ An open-source coding-agent suite offering an IDE extension, terminal CLI, deskt
   - Offers a terminal CLI with interactive, headless, JSON-output, and CI/CD-oriented operation
   - Provides IDE workflows for coordinated code changes, terminal commands, checkpoints, and reviewable diffs
   - Supports plan and act modes, with approvals by default and optional auto-approval
+
+<a id="repo-cloudflare--security-audit-skill"></a>
+
+## [security-audit](https://github.com/cloudflare/security-audit-skill)
+
+A coding-agent skill for multi-phase security audits, using isolated agents to investigate, verify, and report source-grounded findings.
+
+- **Category:** [Security and Privacy](../categories/security-and-privacy.md#repo-cloudflare--security-audit-skill)
+- **Topics:** [Security](../topics/security.md#repo-cloudflare--security-audit-skill) | [Agent Skills](../topics/agent-skills.md#repo-cloudflare--security-audit-skill) | [Coding Agents](../topics/coding-agents.md#repo-cloudflare--security-audit-skill) | [Multi Agent](../topics/multi-agent.md#repo-cloudflare--security-audit-skill) | [Code Review](../topics/code-review.md#repo-cloudflare--security-audit-skill)
+- **Kind:** Plugin
+- **Best for:** Teams auditing a codebase with a tool-using coding agent
+- **Languages:** JavaScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 79,500
+
+**Key features**
+
+  - Reconnaissance and a coverage ledger guide isolated hunting agents
+  - Fresh verifiers challenge candidates and independently check final records
+  - Structured findings distinguish confirmed, unresolved, and rejected candidates
 
 <a id="repo-davis7dotsh--my-pi-setup"></a>
 

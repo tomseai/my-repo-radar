@@ -2,7 +2,7 @@
 
 # Sandboxing
 
-[Back to the main catalog](../README.md) | **21 repositories**
+[Back to the main catalog](../README.md) | **22 repositories**
 
 ## Primary categories represented
 
@@ -11,6 +11,7 @@
 - [Developer Tools](../categories/developer-tools.md) (2)
 - [Platforms and Applications](../categories/platforms-and-applications.md) (1)
 - [Security and Privacy](../categories/security-and-privacy.md) (2)
+- [Testing and Quality](../categories/testing-and-quality.md) (1)
 
 <a id="repo-agentscope-ai--agentscope"></a>
 
@@ -305,6 +306,27 @@ A small Next.js prompt-to-app project that sends a user prompt to the Gemini API
   - Generates small applications from one prompt through the Gemini API
   - Uses Sandpack as the generated-code sandbox
   - Uses the Next.js App Router with Tailwind CSS
+
+<a id="repo-shanselman--sandbox-mcp"></a>
+
+## [sandbox-mcp](https://github.com/shanselman/sandbox-mcp)
+
+A Windows CLI and optional MCP server for deploying, driving, and inspecting applications in disposable Windows Sandbox machines.
+
+- **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-shanselman--sandbox-mcp)
+- **Topics:** [Testing](../topics/testing.md#repo-shanselman--sandbox-mcp) | [Sandboxing](../topics/sandboxing.md#repo-shanselman--sandbox-mcp) | [Computer Use](../topics/computer-use.md#repo-shanselman--sandbox-mcp) | [MCP](../topics/mcp.md#repo-shanselman--sandbox-mcp) | [CLI](../topics/cli.md#repo-shanselman--sandbox-mcp) | [Desktop Development](../topics/desktop-development.md#repo-shanselman--sandbox-mcp) | [Automation](../topics/automation.md#repo-shanselman--sandbox-mcp)
+- **Kind:** CLI
+- **Best for:** Testing Windows applications on a clean machine without development-machine prerequisites; Giving coding agents an isolated Windows desktop for GUI checks
+- **Languages:** JavaScript, PowerShell, C#
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 498
+
+**Key features**
+
+  - Shared engine behind the sbx CLI and MCP tools
+  - Native UI Automation, screenshots, recordings, and retained reports
+  - Dependency diagnosis with explicit runtime provisioning
 
 <a id="repo-siteboon--claudecodeui"></a>
 

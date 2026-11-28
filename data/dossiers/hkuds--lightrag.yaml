@@ -1,0 +1,74 @@
+schema_version: 2
+repository_id: "github:HKUDS/LightRAG"
+research:
+  state: "complete"
+  source_commit: "640b3b045a1411647fea3a951a9c7850d84cdcf5"
+  bundle_collected_at: "2026-11-28T16:29:20.088Z"
+  researched_at: "2026-11-28T16:33:54Z"
+  confidence: "high"
+classification:
+  primary_category: "ai-and-automation"
+  topics:
+    - "llms"
+    - "document-processing"
+    - "search"
+    - "multimodal"
+    - "web-ui"
+    - "api-development"
+    - "self-hosted"
+    - "data-processing"
+project:
+  name: "LightRAG"
+  kind: "framework"
+  summary: "A retrieval-augmented generation framework combining knowledge graphs and vector search, with document ingestion, a Python SDK, REST API, and web interface."
+  best_for:
+    - "Developers building document-grounded question-answering systems"
+    - "Exploring graph-based retrieval with configurable models and storage"
+key_features:
+  - "Combines entity relationships and vector embeddings for retrieval"
+  - "Incremental document ingestion and selective deletion with graph updates"
+  - "Supports multiple parsers and chunking strategies for text and multimodal documents"
+  - "Configurable graph, vector, and key-value storage backends"
+  - "Web UI for ingestion, querying, and knowledge visualization"
+usage:
+  interfaces:
+    - "Python SDK"
+    - "REST API"
+    - "Web UI"
+    - "Server CLI"
+  installation:
+    - "PyPI lightrag-hku[api] via uv or pip"
+    - "Docker"
+    - "Source checkout"
+  setup: "moderate"
+technology:
+  languages:
+    - "Python"
+    - "TypeScript"
+  notable_components:
+    - "Knowledge graphs"
+    - "Vector embeddings"
+    - "React"
+    - "PostgreSQL storage option"
+license:
+  spdx: "MIT"
+  name: "MIT License"
+  notes: null
+status:
+  lifecycle: "active"
+  archived: false
+  latest_release: "v1.5.8"
+  latest_release_at: "2026-11-23"
+strengths:
+  - "One project exposes SDK, API, and interactive retrieval workflows"
+  - "Storage and model choices can be adapted to deployment needs"
+caveats:
+  - "Server defaults bind to all interfaces with authentication off; configure private binding or authentication before exposure"
+  - "Default file-backed in-memory stores are documented for evaluation rather than production"
+  - "Changing the embedding model requires rebuilding vectors; model and parsing services add operational cost"
+sources:
+  - "https://raw.githubusercontent.com/HKUDS/LightRAG/640b3b045a1411647fea3a951a9c7850d84cdcf5/README.md"
+  - "https://raw.githubusercontent.com/HKUDS/LightRAG/640b3b045a1411647fea3a951a9c7850d84cdcf5/LICENSE"
+  - "https://raw.githubusercontent.com/HKUDS/LightRAG/640b3b045a1411647fea3a951a9c7850d84cdcf5/SECURITY.md"
+  - "https://raw.githubusercontent.com/HKUDS/LightRAG/640b3b045a1411647fea3a951a9c7850d84cdcf5/lightrag_webui/package.json"
+  - "https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8"

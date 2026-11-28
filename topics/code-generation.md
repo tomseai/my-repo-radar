@@ -2,14 +2,14 @@
 
 # Code Generation
 
-[Back to the main catalog](../README.md) | **25 repositories**
+[Back to the main catalog](../README.md) | **26 repositories**
 
 ## Primary categories represented
 
 - [AI and Automation](../categories/ai-and-automation.md) (11)
 - [Developer Tools](../categories/developer-tools.md) (5)
 - [Documentation and Learning](../categories/documentation-and-learning.md) (7)
-- [Frontend and Design](../categories/frontend-and-design.md) (2)
+- [Frontend and Design](../categories/frontend-and-design.md) (3)
 
 <a id="repo-ai-collection--ai-collection"></a>
 
@@ -514,6 +514,27 @@ An AI-powered browser development agent that prompts, runs, edits, and deploys f
   - Gives an AI model control of the project filesystem, Node.js server, package manager, terminal, and browser console
   - Uses WebContainers to install npm packages and run Node.js-based development stacks in the browser
   - Supports prompting, editing, running, sharing, and deploying full-stack applications from the web interface
+
+<a id="repo-sunkenintime--which-ai"></a>
+
+## [WhichAI.dev](https://github.com/SunkenInTime/which-ai)
+
+A visual gallery for comparing AI-generated landing-page designs across models, repeated runs, and design-skill conditions.
+
+- **Category:** [Frontend and Design](../categories/frontend-and-design.md#repo-sunkenintime--which-ai)
+- **Topics:** [Evaluation](../topics/evaluation.md#repo-sunkenintime--which-ai) | [LLMs](../topics/llms.md#repo-sunkenintime--which-ai) | [Code Generation](../topics/code-generation.md#repo-sunkenintime--which-ai) | [Frontend Development](../topics/frontend-development.md#repo-sunkenintime--which-ai) | [Web UI](../topics/web-ui.md#repo-sunkenintime--which-ai) | [Agent Skills](../topics/agent-skills.md#repo-sunkenintime--which-ai)
+- **Kind:** Application
+- **Best for:** Visually comparing generated frontend designs for a shared brief; Exploring how model and skill choices affect design output
+- **Languages:** TypeScript
+- **License:** No repository-wide license identified
+- **Lifecycle:** Active
+- **GitHub stars:** 152
+
+**Key features**
+
+  - Gallery groups rendered outputs by model-run condition
+  - Side-by-side comparison of two runs with shareable URLs
+  - Subjective rankings include written design observations
 
 <a id="repo-x1xhlol--system-prompts-and-models-of-ai-tools"></a>
 

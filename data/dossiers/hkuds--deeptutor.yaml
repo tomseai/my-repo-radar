@@ -1,0 +1,77 @@
+schema_version: 2
+repository_id: "github:HKUDS/DeepTutor"
+research:
+  state: "complete"
+  source_commit: "c929888e783bcf55d73444eb838a7e1e032db0b0"
+  bundle_collected_at: "2026-11-28T16:29:15.778Z"
+  researched_at: "2026-11-28T16:33:54Z"
+  confidence: "high"
+classification:
+  primary_category: "ai-and-automation"
+  topics:
+    - "ai-agents"
+    - "document-processing"
+    - "agent-memory"
+    - "mcp"
+    - "agent-skills"
+    - "web-ui"
+    - "desktop-app"
+    - "cli"
+    - "self-hosted"
+project:
+  name: "DeepTutor"
+  kind: "application"
+  summary: "A self-hosted AI learning workspace combining source-grounded tutoring, reading, practice, research, and personalized agent memory."
+  best_for:
+    - "Learners organizing documents, tutoring, and practice by subject"
+    - "Building a configurable AI study workspace with external tools and agents"
+key_features:
+  - "Shared workspace for chat, books, reading, practice, notes, and learning paths"
+  - "Knowledge-base retrieval and source-linked citations for study materials"
+  - "Inspectable multi-level memory for learner personalization"
+  - "Extensible skills, MCP services, CLI apps, and subagents"
+  - "Web application, CLI/SDK, and macOS/Windows desktop previews"
+usage:
+  interfaces:
+    - "Web UI"
+    - "Desktop app preview"
+    - "CLI"
+    - "Python SDK and API"
+  installation:
+    - "Docker image"
+    - "PyPI core or deeptutor[full]"
+    - "Desktop release downloads"
+    - "Source checkout"
+  setup: "moderate"
+technology:
+  languages:
+    - "Python"
+    - "TypeScript"
+  notable_components:
+    - "FastAPI"
+    - "Next.js"
+    - "React"
+    - "Electron"
+    - "LightRAG"
+license:
+  spdx: "Apache-2.0"
+  name: "Apache License 2.0"
+  notes: "Root license covers project code; bundled third-party assets retain their separate notices."
+status:
+  lifecycle: "active"
+  archived: false
+  latest_release: "v1.7.4"
+  latest_release_at: "2026-11-20"
+strengths:
+  - "Connects study materials and multiple learning workflows in one workspace"
+  - "Offers lighter CLI usage separately from the full web installation"
+caveats:
+  - "Requires a configured model provider; retrieval and media features need additional services or models"
+  - "Desktop distribution is described as preview; Windows previews are unsigned"
+  - "Feature modules share a Python environment and must match the core version; generated learning content needs review"
+sources:
+  - "https://raw.githubusercontent.com/HKUDS/DeepTutor/c929888e783bcf55d73444eb838a7e1e032db0b0/README.md"
+  - "https://raw.githubusercontent.com/HKUDS/DeepTutor/c929888e783bcf55d73444eb838a7e1e032db0b0/LICENSE"
+  - "https://raw.githubusercontent.com/HKUDS/DeepTutor/c929888e783bcf55d73444eb838a7e1e032db0b0/web/package.json"
+  - "https://raw.githubusercontent.com/HKUDS/DeepTutor/c929888e783bcf55d73444eb838a7e1e032db0b0/apps/desktop/package.json"
+  - "https://github.com/HKUDS/DeepTutor/releases/tag/v1.7.4"

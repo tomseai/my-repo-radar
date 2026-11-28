@@ -2,11 +2,11 @@
 
 # Agent Development Environments
 
-[Back to the main catalog](../README.md) | **8 repositories**
+[Back to the main catalog](../README.md) | **9 repositories**
 
 ## Primary categories represented
 
-- [AI and Automation](../categories/ai-and-automation.md) (2)
+- [AI and Automation](../categories/ai-and-automation.md) (3)
 - [Developer Tools](../categories/developer-tools.md) (6)
 
 <a id="repo-agegr--pi-web"></a>
@@ -50,6 +50,27 @@ A local-first desktop environment for running AI coding agents in parallel in is
   - Run several coding agents concurrently without manually managing terminals
   - Isolate each task in its own Git worktree and branch
   - Send tickets from issue trackers and project-management tools to an agent
+
+<a id="repo-lucasmeijer--agentsinthecloud"></a>
+
+## [AgentsInTheCloud](https://github.com/lucasmeijer/AgentsInTheCloud)
+
+A self-hosted environment for running cloud coding agents and evaluating their work, with a choice of model providers.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-lucasmeijer--agentsinthecloud)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-lucasmeijer--agentsinthecloud) | [Agent Development Environments](../topics/agent-development-environments.md#repo-lucasmeijer--agentsinthecloud) | [Self Hosted](../topics/self-hosted.md#repo-lucasmeijer--agentsinthecloud) | [Web UI](../topics/web-ui.md#repo-lucasmeijer--agentsinthecloud) | [Multi Provider](../topics/multi-provider.md#repo-lucasmeijer--agentsinthecloud) | [Code Review](../topics/code-review.md#repo-lucasmeijer--agentsinthecloud)
+- **Kind:** Application
+- **Best for:** Developers who want coding agents on their own Linux server
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 194
+
+**Key features**
+
+  - Run coding agents on a self-managed server
+  - Choose among model providers and agent implementations
+  - Inspect changes and files while evaluating agent work
 
 <a id="repo-nimbalyst--nimbalyst"></a>
 

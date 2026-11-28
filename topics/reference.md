@@ -2,11 +2,11 @@
 
 # Reference
 
-[Back to the main catalog](../README.md) | **41 repositories**
+[Back to the main catalog](../README.md) | **44 repositories**
 
 ## Primary categories represented
 
-- [Documentation and Learning](../categories/documentation-and-learning.md) (39)
+- [Documentation and Learning](../categories/documentation-and-learning.md) (42)
 - [Frontend and Design](../categories/frontend-and-design.md) (1)
 - [Testing and Quality](../categories/testing-and-quality.md) (1)
 
@@ -51,6 +51,27 @@ A curated, hands-on knowledge base for learning how to design and build producti
   - Foundation material covering generative AI concepts, LLMs, evaluation, and Python
   - Tutorials and example code for OpenAI, LangGraph, LlamaIndex, LangChain, CrewAI, and Chainlit
   - System-design material on architectures, layers, patterns, diagrams, and RAG variants
+
+<a id="repo-andrewharmellaw--wardley-maps-book"></a>
+
+## [Wardley Maps Book](https://github.com/andrewharmellaw/wardley-maps-book)
+
+An AsciiDoc compilation of Simon Wardley's Wardley Maps essays for continuous reading and ebook generation.
+
+- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-andrewharmellaw--wardley-maps-book)
+- **Topics:** [Reference](../topics/reference.md#repo-andrewharmellaw--wardley-maps-book) | [Documentation](../topics/documentation.md#repo-andrewharmellaw--wardley-maps-book)
+- **Kind:** Documentation
+- **Best for:** Readers learning Wardley Mapping from the original essay series; Maintaining portable reading copies of the collected chapters
+- **Languages:** AsciiDoc
+- **License:** CC-BY-SA-4.0
+- **Lifecycle:** Unknown
+- **GitHub stars:** 310
+
+**Key features**
+
+  - Collects the original Medium essays into a single book structure
+  - Editable AsciiDoc chapters with accompanying illustrations
+  - Documents HTML, PDF, and Kindle MOBI generation
 
 <a id="repo-anthropics--claude-cookbooks"></a>
 
@@ -177,6 +198,27 @@ A community-maintained directory and companion website that organizes AI tools b
   - Generated Markdown indexes in multiple languages, with AI tools grouped by category
   - A leaderboard and category listings that link to individual review pages on the companion website
   - Role-oriented tool collections for professionals such as developers, designers, and marketers
+
+<a id="repo-charlax--professional-programming"></a>
+
+## [Professional Programming](https://github.com/charlax/professional-programming)
+
+An opinionated collection of books, articles, talks, and practical references for improving software engineering practice.
+
+- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-charlax--professional-programming)
+- **Topics:** [Curated Lists](../topics/curated-lists.md#repo-charlax--professional-programming) | [Reference](../topics/reference.md#repo-charlax--professional-programming) | [Developer Productivity](../topics/developer-productivity.md#repo-charlax--professional-programming) | [Code Review](../topics/code-review.md#repo-charlax--professional-programming) | [Testing](../topics/testing.md#repo-charlax--professional-programming)
+- **Kind:** Curated List
+- **Best for:** Developers building a self-directed professional reading list; Finding references across architecture, delivery, and engineering careers
+- **Languages:** Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 51,707
+
+**Key features**
+
+  - Topic-organized links spanning technical and professional engineering skills
+  - Highlighted books and articles provide starting points
+  - Covers code review, testing, debugging, architecture, and team communication
 
 <a id="repo-checkcheckzz--system-design-interview"></a>
 
@@ -702,6 +744,27 @@ An OpenAI-maintained collection of example code and guides for common OpenAI API
   - Example code and guides for common OpenAI API tasks
   - A browsable cookbook.openai.com documentation experience
   - Python-first examples whose concepts are intended to transfer to other languages
+
+<a id="repo-pberry--rewilding-software-engineering-book"></a>
+
+## [Rewilding Software Engineering Book](https://github.com/pberry/rewilding-software-engineering-book)
+
+An AsciiDoc compilation of Tudor Girba and Simon Wardley's Rewilding Software Engineering essays with editable chapters and book-generation instructions.
+
+- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-pberry--rewilding-software-engineering-book)
+- **Topics:** [Reference](../topics/reference.md#repo-pberry--rewilding-software-engineering-book) | [Documentation](../topics/documentation.md#repo-pberry--rewilding-software-engineering-book) | [Developer Productivity](../topics/developer-productivity.md#repo-pberry--rewilding-software-engineering-book)
+- **Kind:** Documentation
+- **Best for:** Reading the essay series as a collected book; Maintaining or adapting an offline reading edition
+- **Languages:** AsciiDoc
+- **License:** CC-BY-SA-4.0
+- **Lifecycle:** Unknown
+- **GitHub stars:** 3
+
+**Key features**
+
+  - Collects the authors' Medium posts into chapter sources
+  - Retains illustrations alongside editable AsciiDoc content
+  - Documents HTML and PDF generation with Asciidoctor
 
 <a id="repo-piebald-ai--claude-code-system-prompts"></a>
 

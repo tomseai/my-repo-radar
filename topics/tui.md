@@ -2,11 +2,11 @@
 
 # TUI
 
-[Back to the main catalog](../README.md) | **13 repositories**
+[Back to the main catalog](../README.md) | **14 repositories**
 
 ## Primary categories represented
 
-- [AI and Automation](../categories/ai-and-automation.md) (5)
+- [AI and Automation](../categories/ai-and-automation.md) (6)
 - [Application Frameworks](../categories/application-frameworks.md) (1)
 - [Developer Tools](../categories/developer-tools.md) (6)
 - [Systems and Infrastructure](../categories/systems-and-infrastructure.md) (1)
@@ -178,6 +178,27 @@ A Rust terminal workspace and runtime for coding agents that preserves real proc
   - Keeps terminals and agents running in a background server across client disconnects
   - Marks recognized agents as working, blocked, or idle
   - Supports workspaces, tabs, splits, keyboard and mouse control, and plugins
+
+<a id="repo-hkuds--nanobot"></a>
+
+## [nanobot](https://github.com/HKUDS/nanobot)
+
+A self-hosted personal AI agent with browser, terminal, and chat-app interfaces, tool access, persistent memory, and scheduled automations.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-hkuds--nanobot)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-hkuds--nanobot) | [Agent Memory](../topics/agent-memory.md#repo-hkuds--nanobot) | [MCP](../topics/mcp.md#repo-hkuds--nanobot) | [Automation](../topics/automation.md#repo-hkuds--nanobot) | [Web UI](../topics/web-ui.md#repo-hkuds--nanobot) | [TUI](../topics/tui.md#repo-hkuds--nanobot) | [CLI](../topics/cli.md#repo-hkuds--nanobot) | [Multi Provider](../topics/multi-provider.md#repo-hkuds--nanobot) | [Local Models](../topics/local-models.md#repo-hkuds--nanobot) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--nanobot)
+- **Kind:** Application
+- **Best for:** Running a configurable personal assistant on a laptop or server; Connecting the same assistant to chat channels and local tools
+- **Languages:** Python, TypeScript
+- **License:** MIT
+- **Lifecycle:** Experimental
+- **GitHub stars:** 50,409
+
+**Key features**
+
+  - Bundled browser workbench and terminal UI
+  - Messaging integrations including Telegram, Discord, Slack, and others
+  - File and document tools, MCP servers, and plugins
 
 <a id="repo-psmux--psmux"></a>
 

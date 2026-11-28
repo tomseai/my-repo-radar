@@ -2,7 +2,7 @@
 
 # Developer Productivity
 
-[Back to the main catalog](../README.md) | **84 repositories**
+[Back to the main catalog](../README.md) | **86 repositories**
 
 ## Primary categories represented
 
@@ -11,7 +11,7 @@
 - [Backend and APIs](../categories/backend-and-apis.md) (2)
 - [Developer Tools](../categories/developer-tools.md) (33)
 - [DevOps and Cloud](../categories/devops-and-cloud.md) (3)
-- [Documentation and Learning](../categories/documentation-and-learning.md) (12)
+- [Documentation and Learning](../categories/documentation-and-learning.md) (14)
 - [Frontend and Design](../categories/frontend-and-design.md) (1)
 - [Testing and Quality](../categories/testing-and-quality.md) (3)
 
@@ -308,6 +308,27 @@ A Claude Code starter-configuration repository that combines CLAUDE.md memory te
   - Three CLAUDE.md templates with dual-memory and progressive-disclosure patterns
   - Migration guidance for existing CLAUDE.md configurations
   - Example hooks, slash commands, specialized subagents, and status-line configuration
+
+<a id="repo-charlax--professional-programming"></a>
+
+## [Professional Programming](https://github.com/charlax/professional-programming)
+
+An opinionated collection of books, articles, talks, and practical references for improving software engineering practice.
+
+- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-charlax--professional-programming)
+- **Topics:** [Curated Lists](../topics/curated-lists.md#repo-charlax--professional-programming) | [Reference](../topics/reference.md#repo-charlax--professional-programming) | [Developer Productivity](../topics/developer-productivity.md#repo-charlax--professional-programming) | [Code Review](../topics/code-review.md#repo-charlax--professional-programming) | [Testing](../topics/testing.md#repo-charlax--professional-programming)
+- **Kind:** Curated List
+- **Best for:** Developers building a self-directed professional reading list; Finding references across architecture, delivery, and engineering careers
+- **Languages:** Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 51,707
+
+**Key features**
+
+  - Topic-organized links spanning technical and professional engineering skills
+  - Highlighted books and articles provide starting points
+  - Covers code review, testing, debugging, architecture, and team communication
 
 <a id="repo-codeboarding--codeboarding"></a>
 
@@ -1274,6 +1295,27 @@ A curated collection of Markdown-based Cursor Project Rules (`.mdc`) that provid
   - Rule catalog organized by frontend, backend, mobile, styling, testing, security, and documentation
   - Modern `.mdc` Project Rules format with description, glob, and always-apply frontmatter
   - Copy-to-project workflow for `.cursor/rules/`
+
+<a id="repo-pberry--rewilding-software-engineering-book"></a>
+
+## [Rewilding Software Engineering Book](https://github.com/pberry/rewilding-software-engineering-book)
+
+An AsciiDoc compilation of Tudor Girba and Simon Wardley's Rewilding Software Engineering essays with editable chapters and book-generation instructions.
+
+- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-pberry--rewilding-software-engineering-book)
+- **Topics:** [Reference](../topics/reference.md#repo-pberry--rewilding-software-engineering-book) | [Documentation](../topics/documentation.md#repo-pberry--rewilding-software-engineering-book) | [Developer Productivity](../topics/developer-productivity.md#repo-pberry--rewilding-software-engineering-book)
+- **Kind:** Documentation
+- **Best for:** Reading the essay series as a collected book; Maintaining or adapting an offline reading edition
+- **Languages:** AsciiDoc
+- **License:** CC-BY-SA-4.0
+- **Lifecycle:** Unknown
+- **GitHub stars:** 3
+
+**Key features**
+
+  - Collects the authors' Medium posts into chapter sources
+  - Retains illustrations alongside editable AsciiDoc content
+  - Documents HTML and PDF generation with Asciidoctor
 
 <a id="repo-pipedreamhq--pipedream"></a>
 

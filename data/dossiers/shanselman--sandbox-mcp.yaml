@@ -1,0 +1,71 @@
+schema_version: 2
+repository_id: "github:shanselman/sandbox-mcp"
+research:
+  state: "complete"
+  source_commit: "57db757610cc9bd937786c8db608868a92d09d68"
+  bundle_collected_at: "2026-11-28T16:29:24.330Z"
+  researched_at: "2026-11-28T16:33:54Z"
+  confidence: "high"
+classification:
+  primary_category: "testing-and-quality"
+  topics:
+    - "testing"
+    - "sandboxing"
+    - "computer-use"
+    - "mcp"
+    - "cli"
+    - "desktop-development"
+    - "automation"
+project:
+  name: "sandbox-mcp"
+  kind: "cli"
+  summary: "A Windows CLI and optional MCP server for deploying, driving, and inspecting applications in disposable Windows Sandbox machines."
+  best_for:
+    - "Testing Windows applications on a clean machine without development-machine prerequisites"
+    - "Giving coding agents an isolated Windows desktop for GUI checks"
+key_features:
+  - "Shared engine behind the sbx CLI and MCP tools"
+  - "Native UI Automation, screenshots, recordings, and retained reports"
+  - "Dependency diagnosis with explicit runtime provisioning"
+  - "Installer/uninstaller snapshots and leftover detection"
+  - "Selectable networking modes and heuristic file-behavior observations"
+usage:
+  interfaces:
+    - "Windows CLI"
+    - "MCP server"
+  installation:
+    - "Portable Windows release ZIP with bundled runtime"
+    - "Source installation with Node.js 20 or newer"
+  setup: "moderate"
+technology:
+  languages:
+    - "JavaScript"
+    - "PowerShell"
+    - "C#"
+  notable_components:
+    - "Windows Sandbox"
+    - "Hyper-V isolation"
+    - "Windows UI Automation"
+    - "Node.js"
+license:
+  spdx: "MIT"
+  name: "MIT License"
+  notes: "Project code is MIT; portable distribution runtimes carry their own notices."
+status:
+  lifecycle: "active"
+  archived: false
+  latest_release: "v1.2.0"
+  latest_release_at: "2026-11-07"
+strengths:
+  - "Fresh-machine testing separates application prerequisites from the developer's installed environment"
+  - "Evidence survives guest teardown and is available through both CLI and MCP"
+caveats:
+  - "Requires Windows 11 24H2 or newer Pro, Enterprise, or Education and a logged-in desktop session"
+  - "Only one Windows Sandbox can run at a time; hardware and Store-app workloads have limits"
+  - "General networking defaults to on; detonation defaults to off, and observed behavior is not a malware-safety verdict"
+sources:
+  - "https://raw.githubusercontent.com/shanselman/sandbox-mcp/57db757610cc9bd937786c8db608868a92d09d68/README.md"
+  - "https://raw.githubusercontent.com/shanselman/sandbox-mcp/57db757610cc9bd937786c8db608868a92d09d68/LICENSE"
+  - "https://raw.githubusercontent.com/shanselman/sandbox-mcp/57db757610cc9bd937786c8db608868a92d09d68/package.json"
+  - "https://raw.githubusercontent.com/shanselman/sandbox-mcp/57db757610cc9bd937786c8db608868a92d09d68/docs/compatibility.md"
+  - "https://github.com/shanselman/sandbox-mcp/releases/tag/v1.2.0"

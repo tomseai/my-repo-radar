@@ -2,7 +2,7 @@
 
 # Evaluation
 
-[Back to the main catalog](../README.md) | **18 repositories**
+[Back to the main catalog](../README.md) | **19 repositories**
 
 ## Primary categories represented
 
@@ -10,6 +10,7 @@
 - [Data and Databases](../categories/data-and-databases.md) (1)
 - [Developer Tools](../categories/developer-tools.md) (1)
 - [Documentation and Learning](../categories/documentation-and-learning.md) (6)
+- [Frontend and Design](../categories/frontend-and-design.md) (1)
 - [Testing and Quality](../categories/testing-and-quality.md) (3)
 
 <a id="repo-addyosmani--agent-engineer"></a>
@@ -326,6 +327,27 @@ A TypeScript framework for representing LLM-agent control flow as XState machine
   - Gives the state machine authority over control flow while models select only allowed events
   - Separates portable machine definitions from model, execution, hosting, and persistence adapters
   - Supports snapshots, verified event logs, human approval, retries, parallel work, and child agents
+
+<a id="repo-sunkenintime--which-ai"></a>
+
+## [WhichAI.dev](https://github.com/SunkenInTime/which-ai)
+
+A visual gallery for comparing AI-generated landing-page designs across models, repeated runs, and design-skill conditions.
+
+- **Category:** [Frontend and Design](../categories/frontend-and-design.md#repo-sunkenintime--which-ai)
+- **Topics:** [Evaluation](../topics/evaluation.md#repo-sunkenintime--which-ai) | [LLMs](../topics/llms.md#repo-sunkenintime--which-ai) | [Code Generation](../topics/code-generation.md#repo-sunkenintime--which-ai) | [Frontend Development](../topics/frontend-development.md#repo-sunkenintime--which-ai) | [Web UI](../topics/web-ui.md#repo-sunkenintime--which-ai) | [Agent Skills](../topics/agent-skills.md#repo-sunkenintime--which-ai)
+- **Kind:** Application
+- **Best for:** Visually comparing generated frontend designs for a shared brief; Exploring how model and skill choices affect design output
+- **Languages:** TypeScript
+- **License:** No repository-wide license identified
+- **Lifecycle:** Active
+- **GitHub stars:** 152
+
+**Key features**
+
+  - Gallery groups rendered outputs by model-run condition
+  - Side-by-side comparison of two runs with shareable URLs
+  - Subjective rankings include written design observations
 
 <a id="repo-ucbepic--docetl"></a>
 

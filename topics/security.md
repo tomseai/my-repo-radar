@@ -2,7 +2,7 @@
 
 # Security
 
-[Back to the main catalog](../README.md) | **24 repositories**
+[Back to the main catalog](../README.md) | **25 repositories**
 
 ## Primary categories represented
 
@@ -10,7 +10,7 @@
 - [Developer Tools](../categories/developer-tools.md) (1)
 - [Documentation and Learning](../categories/documentation-and-learning.md) (6)
 - [Platforms and Applications](../categories/platforms-and-applications.md) (2)
-- [Security and Privacy](../categories/security-and-privacy.md) (7)
+- [Security and Privacy](../categories/security-and-privacy.md) (8)
 - [Systems and Infrastructure](../categories/systems-and-infrastructure.md) (2)
 - [Testing and Quality](../categories/testing-and-quality.md) (1)
 
@@ -55,6 +55,27 @@ A reusable workflow layer of skills, rules, hooks, MCP configuration, and instal
   - Shares portable SKILL.md assets, rules, instructions, and MCP conventions across harness adapters.
   - Provides target-aware installation profiles, previews, durable install state, and doctor, repair, and uninstall commands.
   - Includes hooks, security scanning, research, evaluation, and orchestration workflow assets where the target harness supports them.
+
+<a id="repo-cloudflare--security-audit-skill"></a>
+
+## [security-audit](https://github.com/cloudflare/security-audit-skill)
+
+A coding-agent skill for multi-phase security audits, using isolated agents to investigate, verify, and report source-grounded findings.
+
+- **Category:** [Security and Privacy](../categories/security-and-privacy.md#repo-cloudflare--security-audit-skill)
+- **Topics:** [Security](../topics/security.md#repo-cloudflare--security-audit-skill) | [Agent Skills](../topics/agent-skills.md#repo-cloudflare--security-audit-skill) | [Coding Agents](../topics/coding-agents.md#repo-cloudflare--security-audit-skill) | [Multi Agent](../topics/multi-agent.md#repo-cloudflare--security-audit-skill) | [Code Review](../topics/code-review.md#repo-cloudflare--security-audit-skill)
+- **Kind:** Plugin
+- **Best for:** Teams auditing a codebase with a tool-using coding agent
+- **Languages:** JavaScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 79,500
+
+**Key features**
+
+  - Reconnaissance and a coverage ledger guide isolated hunting agents
+  - Fresh verifiers challenge candidates and independently check final records
+  - Structured findings distinguish confirmed, unresolved, and rejected candidates
 
 <a id="repo-dicklesworthstone--asupersync"></a>
 

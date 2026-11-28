@@ -2,11 +2,11 @@
 
 # Agent Memory
 
-[Back to the main catalog](../README.md) | **32 repositories**
+[Back to the main catalog](../README.md) | **34 repositories**
 
 ## Primary categories represented
 
-- [AI and Automation](../categories/ai-and-automation.md) (26)
+- [AI and Automation](../categories/ai-and-automation.md) (28)
 - [Developer Tools](../categories/developer-tools.md) (2)
 - [Documentation and Learning](../categories/documentation-and-learning.md) (3)
 - [Platforms and Applications](../categories/platforms-and-applications.md) (1)
@@ -199,6 +199,48 @@ A local-first context-compression system for LLM applications and coding agents,
   - Routes JSON, code, prose, images, and other inputs to content-aware compressors
   - Exposes Python and TypeScript library integration paths
   - Runs as a local OpenAI-compatible proxy for no-code client changes
+
+<a id="repo-hkuds--deeptutor"></a>
+
+## [DeepTutor](https://github.com/HKUDS/DeepTutor)
+
+A self-hosted AI learning workspace combining source-grounded tutoring, reading, practice, research, and personalized agent memory.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-hkuds--deeptutor)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-hkuds--deeptutor) | [Document Processing](../topics/document-processing.md#repo-hkuds--deeptutor) | [Agent Memory](../topics/agent-memory.md#repo-hkuds--deeptutor) | [MCP](../topics/mcp.md#repo-hkuds--deeptutor) | [Agent Skills](../topics/agent-skills.md#repo-hkuds--deeptutor) | [Web UI](../topics/web-ui.md#repo-hkuds--deeptutor) | [Desktop App](../topics/desktop-app.md#repo-hkuds--deeptutor) | [CLI](../topics/cli.md#repo-hkuds--deeptutor) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--deeptutor)
+- **Kind:** Application
+- **Best for:** Learners organizing documents, tutoring, and practice by subject; Building a configurable AI study workspace with external tools and agents
+- **Languages:** Python, TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 63,971
+
+**Key features**
+
+  - Shared workspace for chat, books, reading, practice, notes, and learning paths
+  - Knowledge-base retrieval and source-linked citations for study materials
+  - Inspectable multi-level memory for learner personalization
+
+<a id="repo-hkuds--nanobot"></a>
+
+## [nanobot](https://github.com/HKUDS/nanobot)
+
+A self-hosted personal AI agent with browser, terminal, and chat-app interfaces, tool access, persistent memory, and scheduled automations.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-hkuds--nanobot)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-hkuds--nanobot) | [Agent Memory](../topics/agent-memory.md#repo-hkuds--nanobot) | [MCP](../topics/mcp.md#repo-hkuds--nanobot) | [Automation](../topics/automation.md#repo-hkuds--nanobot) | [Web UI](../topics/web-ui.md#repo-hkuds--nanobot) | [TUI](../topics/tui.md#repo-hkuds--nanobot) | [CLI](../topics/cli.md#repo-hkuds--nanobot) | [Multi Provider](../topics/multi-provider.md#repo-hkuds--nanobot) | [Local Models](../topics/local-models.md#repo-hkuds--nanobot) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--nanobot)
+- **Kind:** Application
+- **Best for:** Running a configurable personal assistant on a laptop or server; Connecting the same assistant to chat channels and local tools
+- **Languages:** Python, TypeScript
+- **License:** MIT
+- **Lifecycle:** Experimental
+- **GitHub stars:** 50,409
+
+**Key features**
+
+  - Bundled browser workbench and terminal UI
+  - Messaging integrations including Telegram, Discord, Slack, and others
+  - File and document tools, MCP servers, and plugins
 
 <a id="repo-kitfunso--hippo-memory"></a>
 

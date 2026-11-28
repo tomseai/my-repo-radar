@@ -1,0 +1,74 @@
+schema_version: 2
+repository_id: github:markmap/markmap
+research:
+  state: complete
+  source_commit: 9fc5493cf7939e7f266fd26ef4e5d234c2557a6d
+  bundle_collected_at: 2026-11-28T17:11:06.823Z
+  researched_at: 2026-11-28T17:12:05Z
+  confidence: medium
+classification:
+  primary_category: collaboration-and-productivity
+  topics:
+    - visualization
+    - documentation
+    - libraries
+    - cli
+    - web-ui
+project:
+  name: Markmap
+  kind: monorepo
+  summary: >-
+    A set of tools and libraries that turn Markdown headings and lists
+    into interactive mind maps for the web, applications, and command line.
+  best_for:
+    - Visualizing structured Markdown notes and documents
+    - Embedding interactive mind maps into web tools
+key_features:
+  - Fold, pan, and zoom branches with notes in popovers
+  - Themes, layouts, rich Markdown content, and document-level options
+  - SVG and canvas renderers with SVG and PNG export
+  - CLI produces offline HTML or image output
+  - Web component and modular parsing, rendering, and viewing packages
+usage:
+  interfaces:
+    - browser editor
+    - CLI
+    - JavaScript API and web component
+    - VS Code extension
+  installation:
+    - browser editor
+    - npm packages
+    - VS Code extension
+  setup: low
+technology:
+  languages:
+    - TypeScript
+  notable_components:
+    - Node.js
+    - SVG and Canvas
+license:
+  spdx: MIT
+  name: MIT License
+  notes: Copyright and permission notices must accompany copies or substantial portions.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v1.1.0
+  latest_release_at: 2026-11-10
+strengths:
+  - Markdown remains the source for portable interactive maps
+  - Multiple embedding and export options suit both readers and developers
+caveats:
+  - CLI package requires Node.js 22 or newer
+  - GitHub's latest-release API reports v1.1.0, while the retained Atom feed and pinned package report v1.1.1; the v1.1.1 release API returned 404
+  - The version 1 packages differ from the earlier 0.18 API and have a migration guide
+sources:
+  - https://raw.githubusercontent.com/markmap/markmap/9fc5493cf7939e7f266fd26ef4e5d234c2557a6d/README.md
+  - https://raw.githubusercontent.com/markmap/markmap/9fc5493cf7939e7f266fd26ef4e5d234c2557a6d/LICENSE
+  - https://raw.githubusercontent.com/markmap/markmap/9fc5493cf7939e7f266fd26ef4e5d234c2557a6d/packages/cli/package.json
+  - https://raw.githubusercontent.com/markmap/markmap/9fc5493cf7939e7f266fd26ef4e5d234c2557a6d/ARCHITECTURE.md
+  - https://github.com/markmap/markmap/releases.atom
+  - https://api.github.com/repos/markmap/markmap/releases/latest
+  - https://raw.githubusercontent.com/markmap/markmap/9fc5493cf7939e7f266fd26ef4e5d234c2557a6d/package.json
+  - https://raw.githubusercontent.com/markmap/markmap/9fc5493cf7939e7f266fd26ef4e5d234c2557a6d/docs/migration.md
+  - https://github.com/markmap/markmap/releases/tag/v1.1.0

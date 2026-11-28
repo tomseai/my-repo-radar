@@ -1,0 +1,77 @@
+schema_version: 2
+repository_id: "github:HKUDS/nanobot"
+research:
+  state: "complete"
+  source_commit: "a46217fbacb1e904a126192553a36bebc313cd17"
+  bundle_collected_at: "2026-11-28T16:29:19.562Z"
+  researched_at: "2026-11-28T16:33:54Z"
+  confidence: "high"
+classification:
+  primary_category: "ai-and-automation"
+  topics:
+    - "ai-agents"
+    - "agent-memory"
+    - "mcp"
+    - "automation"
+    - "web-ui"
+    - "tui"
+    - "cli"
+    - "multi-provider"
+    - "local-models"
+    - "self-hosted"
+project:
+  name: "nanobot"
+  kind: "application"
+  summary: "A self-hosted personal AI agent with browser, terminal, and chat-app interfaces, tool access, persistent memory, and scheduled automations."
+  best_for:
+    - "Running a configurable personal assistant on a laptop or server"
+    - "Connecting the same assistant to chat channels and local tools"
+key_features:
+  - "Bundled browser workbench and terminal UI"
+  - "Messaging integrations including Telegram, Discord, Slack, and others"
+  - "File and document tools, MCP servers, and plugins"
+  - "Persistent memory plus scheduled tasks and local triggers"
+  - "Cloud model providers and compatible local model servers"
+usage:
+  interfaces:
+    - "Web UI"
+    - "TUI and CLI"
+    - "Chat-app channels"
+    - "Python SDK"
+  installation:
+    - "PyPI nanobot-ai or uv tool"
+    - "Project installer"
+    - "Docker or source checkout"
+  setup: "moderate"
+technology:
+  languages:
+    - "Python"
+    - "TypeScript"
+  notable_components:
+    - "MCP"
+    - "Provider adapters"
+    - "Messaging gateways"
+    - "Dream memory"
+license:
+  spdx: "MIT"
+  name: "MIT License"
+  notes: "Root project is MIT; packaged runtimes, assets, and third-party components carry additional notices."
+status:
+  lifecycle: "experimental"
+  archived: false
+  latest_release: "v0.4.2"
+  latest_release_at: "2026-11-21"
+strengths:
+  - "Multiple interfaces share a self-hosted personal-agent runtime"
+  - "Provider choice and optional local models avoid a single mandatory model vendor"
+caveats:
+  - "Package metadata labels the project Alpha despite active development"
+  - "README tracks development and may describe features beyond the installed stable release"
+  - "Model credentials or a local model server are required; shell tools need isolation and channel access controls"
+sources:
+  - "https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/README.md"
+  - "https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/LICENSE"
+  - "https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/SECURITY.md"
+  - "https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/pyproject.toml"
+  - "https://github.com/HKUDS/nanobot/releases/tag/v0.4.2"
+  - "https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/tui/package.json"

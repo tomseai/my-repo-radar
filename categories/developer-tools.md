@@ -2,7 +2,7 @@
 
 # Developer Tools
 
-[Back to the main catalog](../README.md) | **59 repositories**
+[Back to the main catalog](../README.md) | **60 repositories**
 
 ## Topics in this category
 
@@ -10,19 +10,19 @@
 - [Agent Memory](../topics/agent-memory.md) (2)
 - [Agent Orchestration](../topics/agent-orchestration.md) (5)
 - [Agent Protocols](../topics/agent-protocols.md) (1)
-- [Agent Skills](../topics/agent-skills.md) (4)
+- [Agent Skills](../topics/agent-skills.md) (5)
 - [AI Agents](../topics/ai-agents.md) (17)
 - [API Development](../topics/api-development.md) (1)
 - [Authentication](../topics/authentication.md) (1)
-- [Automation](../topics/automation.md) (4)
+- [Automation](../topics/automation.md) (5)
 - [Backend Development](../topics/backend-development.md) (1)
 - [Browser Automation](../topics/browser-automation.md) (3)
 - [CLI](../topics/cli.md) (40)
 - [Code Generation](../topics/code-generation.md) (5)
-- [Code Review](../topics/code-review.md) (4)
+- [Code Review](../topics/code-review.md) (5)
 - [Codebase Indexing](../topics/codebase-indexing.md) (3)
 - [Codebase Search](../topics/codebase-search.md) (7)
-- [Coding Agents](../topics/coding-agents.md) (28)
+- [Coding Agents](../topics/coding-agents.md) (29)
 - [Containers](../topics/containers.md) (1)
 - [Context Engineering](../topics/context-engineering.md) (1)
 - [Cost Management](../topics/cost-management.md) (5)
@@ -32,7 +32,7 @@
 - [Desktop App](../topics/desktop-app.md) (13)
 - [Developer Productivity](../topics/developer-productivity.md) (33)
 - [Document Processing](../topics/document-processing.md) (2)
-- [Documentation](../topics/documentation.md) (4)
+- [Documentation](../topics/documentation.md) (5)
 - [Evaluation](../topics/evaluation.md) (1)
 - [Frameworks](../topics/frameworks.md) (2)
 - [Frontend Development](../topics/frontend-development.md) (6)
@@ -58,13 +58,13 @@
 - [Security](../topics/security.md) (1)
 - [Self Hosted](../topics/self-hosted.md) (6)
 - [Starter Templates](../topics/starter-templates.md) (1)
-- [Task Planning](../topics/task-planning.md) (1)
+- [Task Planning](../topics/task-planning.md) (2)
 - [Terminal](../topics/terminal.md) (6)
 - [Testing](../topics/testing.md) (2)
 - [Token Usage](../topics/token-usage.md) (6)
 - [Tracing](../topics/tracing.md) (2)
 - [TUI](../topics/tui.md) (6)
-- [Visualization](../topics/visualization.md) (7)
+- [Visualization](../topics/visualization.md) (8)
 - [Web](../topics/web.md) (5)
 - [Web Scraping](../topics/web-scraping.md) (1)
 - [Web Search](../topics/web-search.md) (1)
@@ -553,6 +553,27 @@ A workspace for teams to run coding agents on their own machines and coordinate 
   - Runs Claude Code, Codex, OpenCode, and Pi sessions through a host daemon
   - Synchronizes tasks, sessions, plans, and reviews across the web and desktop apps
   - Includes plugins to mirror sessions from Claude Code, OpenCode, and Pi
+
+<a id="repo-humanlayer--skills"></a>
+
+## [HumanLayer Skills](https://github.com/humanlayer/skills)
+
+A collection of installable coding-agent skills for research-to-implementation workflows, visual explanations, pull requests, and repository-specific automation.
+
+- **Category:** [Developer Tools](../categories/developer-tools.md#repo-humanlayer--skills)
+- **Topics:** [Agent Skills](../topics/agent-skills.md#repo-humanlayer--skills) | [Coding Agents](../topics/coding-agents.md#repo-humanlayer--skills) | [Task Planning](../topics/task-planning.md#repo-humanlayer--skills) | [Code Review](../topics/code-review.md#repo-humanlayer--skills) | [Documentation](../topics/documentation.md#repo-humanlayer--skills) | [Visualization](../topics/visualization.md#repo-humanlayer--skills) | [Automation](../topics/automation.md#repo-humanlayer--skills)
+- **Kind:** Plugin
+- **Best for:** Developers adding reusable workflows to Claude Code; Using the documented RPI workflow in Claude Code or Codex
+- **Languages:** Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 5,982
+
+**Key features**
+
+  - RPI supports research, design discussion, PRD/TDD, and implementation from local artifacts
+  - Visual explanation and visual pull-request skills
+  - Skills for refining agent instructions and React prop types
 
 <a id="repo-liaohch3--claude-tap"></a>
 

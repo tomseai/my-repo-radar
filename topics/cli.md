@@ -2,13 +2,14 @@
 
 # CLI
 
-[Back to the main catalog](../README.md) | **123 repositories**
+[Back to the main catalog](../README.md) | **127 repositories**
 
 ## Primary categories represented
 
-- [AI and Automation](../categories/ai-and-automation.md) (52)
+- [AI and Automation](../categories/ai-and-automation.md) (54)
 - [Application Frameworks](../categories/application-frameworks.md) (2)
 - [Backend and APIs](../categories/backend-and-apis.md) (2)
+- [Collaboration and Productivity](../categories/collaboration-and-productivity.md) (1)
 - [Data and Databases](../categories/data-and-databases.md) (3)
 - [Developer Tools](../categories/developer-tools.md) (40)
 - [DevOps and Cloud](../categories/devops-and-cloud.md) (3)
@@ -16,7 +17,7 @@
 - [Frontend and Design](../categories/frontend-and-design.md) (3)
 - [Platforms and Applications](../categories/platforms-and-applications.md) (4)
 - [Security and Privacy](../categories/security-and-privacy.md) (5)
-- [Testing and Quality](../categories/testing-and-quality.md) (4)
+- [Testing and Quality](../categories/testing-and-quality.md) (5)
 
 <a id="repo-adonisjs--core"></a>
 
@@ -1131,6 +1132,48 @@ A deterministic HTML and CSS video framework with a local CLI, preview and rende
   - Provides init, preview, and render commands plus SDK and studio workflows
   - Bundles reusable agent skills for common video-production tasks
 
+<a id="repo-hkuds--deeptutor"></a>
+
+## [DeepTutor](https://github.com/HKUDS/DeepTutor)
+
+A self-hosted AI learning workspace combining source-grounded tutoring, reading, practice, research, and personalized agent memory.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-hkuds--deeptutor)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-hkuds--deeptutor) | [Document Processing](../topics/document-processing.md#repo-hkuds--deeptutor) | [Agent Memory](../topics/agent-memory.md#repo-hkuds--deeptutor) | [MCP](../topics/mcp.md#repo-hkuds--deeptutor) | [Agent Skills](../topics/agent-skills.md#repo-hkuds--deeptutor) | [Web UI](../topics/web-ui.md#repo-hkuds--deeptutor) | [Desktop App](../topics/desktop-app.md#repo-hkuds--deeptutor) | [CLI](../topics/cli.md#repo-hkuds--deeptutor) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--deeptutor)
+- **Kind:** Application
+- **Best for:** Learners organizing documents, tutoring, and practice by subject; Building a configurable AI study workspace with external tools and agents
+- **Languages:** Python, TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 63,971
+
+**Key features**
+
+  - Shared workspace for chat, books, reading, practice, notes, and learning paths
+  - Knowledge-base retrieval and source-linked citations for study materials
+  - Inspectable multi-level memory for learner personalization
+
+<a id="repo-hkuds--nanobot"></a>
+
+## [nanobot](https://github.com/HKUDS/nanobot)
+
+A self-hosted personal AI agent with browser, terminal, and chat-app interfaces, tool access, persistent memory, and scheduled automations.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-hkuds--nanobot)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-hkuds--nanobot) | [Agent Memory](../topics/agent-memory.md#repo-hkuds--nanobot) | [MCP](../topics/mcp.md#repo-hkuds--nanobot) | [Automation](../topics/automation.md#repo-hkuds--nanobot) | [Web UI](../topics/web-ui.md#repo-hkuds--nanobot) | [TUI](../topics/tui.md#repo-hkuds--nanobot) | [CLI](../topics/cli.md#repo-hkuds--nanobot) | [Multi Provider](../topics/multi-provider.md#repo-hkuds--nanobot) | [Local Models](../topics/local-models.md#repo-hkuds--nanobot) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--nanobot)
+- **Kind:** Application
+- **Best for:** Running a configurable personal assistant on a laptop or server; Connecting the same assistant to chat channels and local tools
+- **Languages:** Python, TypeScript
+- **License:** MIT
+- **Lifecycle:** Experimental
+- **GitHub stars:** 50,409
+
+**Key features**
+
+  - Bundled browser workbench and terminal UI
+  - Messaging integrations including Telegram, Discord, Slack, and others
+  - File and document tools, MCP servers, and plugins
+
 <a id="repo-humanlayer--humanlayer"></a>
 
 ## [HumanLayer](https://github.com/humanlayer/humanlayer)
@@ -1298,6 +1341,27 @@ A Python automatic speech-recognition tool that adds batched Whisper transcripti
   - Batched faster-whisper inference for accelerated transcription
   - Word-level timestamps through wav2vec2 forced alignment
   - Voice-activity detection before transcription and batching
+
+<a id="repo-markmap--markmap"></a>
+
+## [Markmap](https://github.com/markmap/markmap)
+
+A set of tools and libraries that turn Markdown headings and lists into interactive mind maps for the web, applications, and command line.
+
+- **Category:** [Collaboration and Productivity](../categories/collaboration-and-productivity.md#repo-markmap--markmap)
+- **Topics:** [Visualization](../topics/visualization.md#repo-markmap--markmap) | [Documentation](../topics/documentation.md#repo-markmap--markmap) | [Libraries](../topics/libraries.md#repo-markmap--markmap) | [CLI](../topics/cli.md#repo-markmap--markmap) | [Web UI](../topics/web-ui.md#repo-markmap--markmap)
+- **Kind:** Monorepo
+- **Best for:** Visualizing structured Markdown notes and documents; Embedding interactive mind maps into web tools
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 13,309
+
+**Key features**
+
+  - Fold, pan, and zoom branches with notes in popovers
+  - Themes, layouts, rich Markdown content, and document-level options
+  - SVG and canvas renderers with SVG and PNG export
 
 <a id="repo-mattpocock--sandcastle"></a>
 
@@ -1928,6 +1992,27 @@ A terminal coding-agent harness that assigns planning, delegated coding work, an
   - Configures a required main model, an optional worker model, and a utility model
   - Lets the main model specify and review work delegated to the worker
   - Uses the utility tier for extraction, summarization, and context compression
+
+<a id="repo-shanselman--sandbox-mcp"></a>
+
+## [sandbox-mcp](https://github.com/shanselman/sandbox-mcp)
+
+A Windows CLI and optional MCP server for deploying, driving, and inspecting applications in disposable Windows Sandbox machines.
+
+- **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-shanselman--sandbox-mcp)
+- **Topics:** [Testing](../topics/testing.md#repo-shanselman--sandbox-mcp) | [Sandboxing](../topics/sandboxing.md#repo-shanselman--sandbox-mcp) | [Computer Use](../topics/computer-use.md#repo-shanselman--sandbox-mcp) | [MCP](../topics/mcp.md#repo-shanselman--sandbox-mcp) | [CLI](../topics/cli.md#repo-shanselman--sandbox-mcp) | [Desktop Development](../topics/desktop-development.md#repo-shanselman--sandbox-mcp) | [Automation](../topics/automation.md#repo-shanselman--sandbox-mcp)
+- **Kind:** CLI
+- **Best for:** Testing Windows applications on a clean machine without development-machine prerequisites; Giving coding agents an isolated Windows desktop for GUI checks
+- **Languages:** JavaScript, PowerShell, C#
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 498
+
+**Key features**
+
+  - Shared engine behind the sbx CLI and MCP tools
+  - Native UI Automation, screenshots, recordings, and retained reports
+  - Dependency diagnosis with explicit runtime provisioning
 
 <a id="repo-shep-ai--shep"></a>
 

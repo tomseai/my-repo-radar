@@ -2,7 +2,7 @@
 
 # Documentation and Learning
 
-[Back to the main catalog](../README.md) | **64 repositories**
+[Back to the main catalog](../README.md) | **67 repositories**
 
 ## Topics in this category
 
@@ -17,18 +17,18 @@
 - [Backend Development](../topics/backend-development.md) (2)
 - [CLI](../topics/cli.md) (5)
 - [Code Generation](../topics/code-generation.md) (7)
-- [Code Review](../topics/code-review.md) (2)
+- [Code Review](../topics/code-review.md) (3)
 - [Coding Agents](../topics/coding-agents.md) (13)
 - [Containers](../topics/containers.md) (1)
 - [Context Engineering](../topics/context-engineering.md) (4)
 - [Courses](../topics/courses.md) (8)
-- [Curated Lists](../topics/curated-lists.md) (31)
+- [Curated Lists](../topics/curated-lists.md) (32)
 - [Databases](../topics/databases.md) (2)
 - [Debugging](../topics/debugging.md) (2)
-- [Developer Productivity](../topics/developer-productivity.md) (12)
+- [Developer Productivity](../topics/developer-productivity.md) (14)
 - [DevOps](../topics/devops.md) (1)
 - [Document Processing](../topics/document-processing.md) (1)
-- [Documentation](../topics/documentation.md) (32)
+- [Documentation](../topics/documentation.md) (34)
 - [Evaluation](../topics/evaluation.md) (6)
 - [Frameworks](../topics/frameworks.md) (2)
 - [Frontend Development](../topics/frontend-development.md) (2)
@@ -44,11 +44,11 @@
 - [Open Source](../topics/open-source.md) (6)
 - [Performance](../topics/performance.md) (1)
 - [Prompt Engineering](../topics/prompt-engineering.md) (11)
-- [Reference](../topics/reference.md) (39)
+- [Reference](../topics/reference.md) (42)
 - [Security](../topics/security.md) (6)
 - [Task Planning](../topics/task-planning.md) (3)
 - [Terminal](../topics/terminal.md) (1)
-- [Testing](../topics/testing.md) (4)
+- [Testing](../topics/testing.md) (5)
 - [Tool Use](../topics/tool-use.md) (4)
 - [Tutorials](../topics/tutorials.md) (27)
 - [Web](../topics/web.md) (5)
@@ -137,6 +137,27 @@ A curated, hands-on knowledge base for learning how to design and build producti
   - Foundation material covering generative AI concepts, LLMs, evaluation, and Python
   - Tutorials and example code for OpenAI, LangGraph, LlamaIndex, LangChain, CrewAI, and Chainlit
   - System-design material on architectures, layers, patterns, diagrams, and RAG variants
+
+<a id="repo-andrewharmellaw--wardley-maps-book"></a>
+
+## [Wardley Maps Book](https://github.com/andrewharmellaw/wardley-maps-book)
+
+An AsciiDoc compilation of Simon Wardley's Wardley Maps essays for continuous reading and ebook generation.
+
+- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-andrewharmellaw--wardley-maps-book)
+- **Topics:** [Reference](../topics/reference.md#repo-andrewharmellaw--wardley-maps-book) | [Documentation](../topics/documentation.md#repo-andrewharmellaw--wardley-maps-book)
+- **Kind:** Documentation
+- **Best for:** Readers learning Wardley Mapping from the original essay series; Maintaining portable reading copies of the collected chapters
+- **Languages:** AsciiDoc
+- **License:** CC-BY-SA-4.0
+- **Lifecycle:** Unknown
+- **GitHub stars:** 310
+
+**Key features**
+
+  - Collects the original Medium essays into a single book structure
+  - Editable AsciiDoc chapters with accompanying illustrations
+  - Documents HTML, PDF, and Kindle MOBI generation
 
 <a id="repo-anthropics--claude-cookbooks"></a>
 
@@ -326,6 +347,27 @@ A Claude Code starter-configuration repository that combines CLAUDE.md memory te
   - Three CLAUDE.md templates with dual-memory and progressive-disclosure patterns
   - Migration guidance for existing CLAUDE.md configurations
   - Example hooks, slash commands, specialized subagents, and status-line configuration
+
+<a id="repo-charlax--professional-programming"></a>
+
+## [Professional Programming](https://github.com/charlax/professional-programming)
+
+An opinionated collection of books, articles, talks, and practical references for improving software engineering practice.
+
+- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-charlax--professional-programming)
+- **Topics:** [Curated Lists](../topics/curated-lists.md#repo-charlax--professional-programming) | [Reference](../topics/reference.md#repo-charlax--professional-programming) | [Developer Productivity](../topics/developer-productivity.md#repo-charlax--professional-programming) | [Code Review](../topics/code-review.md#repo-charlax--professional-programming) | [Testing](../topics/testing.md#repo-charlax--professional-programming)
+- **Kind:** Curated List
+- **Best for:** Developers building a self-directed professional reading list; Finding references across architecture, delivery, and engineering careers
+- **Languages:** Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 51,707
+
+**Key features**
+
+  - Topic-organized links spanning technical and professional engineering skills
+  - Highlighted books and articles provide starting points
+  - Covers code review, testing, debugging, architecture, and team communication
 
 <a id="repo-checkcheckzz--system-design-interview"></a>
 
@@ -1166,6 +1208,27 @@ A curated collection of Markdown-based Cursor Project Rules (`.mdc`) that provid
   - Rule catalog organized by frontend, backend, mobile, styling, testing, security, and documentation
   - Modern `.mdc` Project Rules format with description, glob, and always-apply frontmatter
   - Copy-to-project workflow for `.cursor/rules/`
+
+<a id="repo-pberry--rewilding-software-engineering-book"></a>
+
+## [Rewilding Software Engineering Book](https://github.com/pberry/rewilding-software-engineering-book)
+
+An AsciiDoc compilation of Tudor Girba and Simon Wardley's Rewilding Software Engineering essays with editable chapters and book-generation instructions.
+
+- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-pberry--rewilding-software-engineering-book)
+- **Topics:** [Reference](../topics/reference.md#repo-pberry--rewilding-software-engineering-book) | [Documentation](../topics/documentation.md#repo-pberry--rewilding-software-engineering-book) | [Developer Productivity](../topics/developer-productivity.md#repo-pberry--rewilding-software-engineering-book)
+- **Kind:** Documentation
+- **Best for:** Reading the essay series as a collected book; Maintaining or adapting an offline reading edition
+- **Languages:** AsciiDoc
+- **License:** CC-BY-SA-4.0
+- **Lifecycle:** Unknown
+- **GitHub stars:** 3
+
+**Key features**
+
+  - Collects the authors' Medium posts into chapter sources
+  - Retains illustrations alongside editable AsciiDoc content
+  - Documents HTML and PDF generation with Asciidoctor
 
 <a id="repo-piebald-ai--claude-code-system-prompts"></a>
 

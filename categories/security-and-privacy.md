@@ -2,20 +2,20 @@
 
 # Security and Privacy
 
-[Back to the main catalog](../README.md) | **8 repositories**
+[Back to the main catalog](../README.md) | **9 repositories**
 
 ## Topics in this category
 
 - [Agent Harnesses](../topics/agent-harnesses.md) (2)
-- [Agent Skills](../topics/agent-skills.md) (1)
+- [Agent Skills](../topics/agent-skills.md) (2)
 - [AI Agents](../topics/ai-agents.md) (4)
 - [API Development](../topics/api-development.md) (1)
 - [Authentication](../topics/authentication.md) (2)
 - [Automation](../topics/automation.md) (1)
 - [CLI](../topics/cli.md) (5)
-- [Code Review](../topics/code-review.md) (2)
+- [Code Review](../topics/code-review.md) (3)
 - [Codebase Search](../topics/codebase-search.md) (1)
-- [Coding Agents](../topics/coding-agents.md) (2)
+- [Coding Agents](../topics/coding-agents.md) (3)
 - [Containers](../topics/containers.md) (2)
 - [Data Processing](../topics/data-processing.md) (1)
 - [Documentation](../topics/documentation.md) (1)
@@ -23,6 +23,7 @@
 - [GitHub](../topics/github.md) (1)
 - [Libraries](../topics/libraries.md) (1)
 - [Machine Learning](../topics/machine-learning.md) (1)
+- [Multi Agent](../topics/multi-agent.md) (1)
 - [Multi Provider](../topics/multi-provider.md) (1)
 - [Observability](../topics/observability.md) (1)
 - [Open Source](../topics/open-source.md) (1)
@@ -30,7 +31,7 @@
 - [Policy Enforcement](../topics/policy-enforcement.md) (3)
 - [Sandboxing](../topics/sandboxing.md) (2)
 - [Secrets Management](../topics/secrets-management.md) (1)
-- [Security](../topics/security.md) (7)
+- [Security](../topics/security.md) (8)
 - [Self Hosted](../topics/self-hosted.md) (3)
 - [Tool Use](../topics/tool-use.md) (1)
 - [Web](../topics/web.md) (1)
@@ -55,6 +56,27 @@ A TypeScript library for deploying or embedding a self-hosted, OAuth 2.0 authori
   - Creates an OAuth 2.0 issuer that can be embedded in a Hono application
   - Supports third-party and built-in identity-provider flows, including password UI
   - Supplies client helpers for authorization, token exchange, verification, and refresh
+
+<a id="repo-cloudflare--security-audit-skill"></a>
+
+## [security-audit](https://github.com/cloudflare/security-audit-skill)
+
+A coding-agent skill for multi-phase security audits, using isolated agents to investigate, verify, and report source-grounded findings.
+
+- **Category:** [Security and Privacy](../categories/security-and-privacy.md#repo-cloudflare--security-audit-skill)
+- **Topics:** [Security](../topics/security.md#repo-cloudflare--security-audit-skill) | [Agent Skills](../topics/agent-skills.md#repo-cloudflare--security-audit-skill) | [Coding Agents](../topics/coding-agents.md#repo-cloudflare--security-audit-skill) | [Multi Agent](../topics/multi-agent.md#repo-cloudflare--security-audit-skill) | [Code Review](../topics/code-review.md#repo-cloudflare--security-audit-skill)
+- **Kind:** Plugin
+- **Best for:** Teams auditing a codebase with a tool-using coding agent
+- **Languages:** JavaScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 79,500
+
+**Key features**
+
+  - Reconnaissance and a coverage ledger guide isolated hunting agents
+  - Fresh verifiers challenge candidates and independently check final records
+  - Structured findings distinguish confirmed, unresolved, and rejected candidates
 
 <a id="repo-dicklesworthstone--destructive_command_guard"></a>
 

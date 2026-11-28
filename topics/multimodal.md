@@ -2,11 +2,11 @@
 
 # Multimodal
 
-[Back to the main catalog](../README.md) | **10 repositories**
+[Back to the main catalog](../README.md) | **11 repositories**
 
 ## Primary categories represented
 
-- [AI and Automation](../categories/ai-and-automation.md) (7)
+- [AI and Automation](../categories/ai-and-automation.md) (8)
 - [Documentation and Learning](../categories/documentation-and-learning.md) (2)
 - [Frontend and Design](../categories/frontend-and-design.md) (1)
 
@@ -114,6 +114,27 @@ A deterministic HTML and CSS video framework with a local CLI, preview and rende
   - Renders HTML, CSS, media, and seekable animations to MP4 deterministically
   - Provides init, preview, and render commands plus SDK and studio workflows
   - Bundles reusable agent skills for common video-production tasks
+
+<a id="repo-hkuds--lightrag"></a>
+
+## [LightRAG](https://github.com/HKUDS/LightRAG)
+
+A retrieval-augmented generation framework combining knowledge graphs and vector search, with document ingestion, a Python SDK, REST API, and web interface.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-hkuds--lightrag)
+- **Topics:** [LLMs](../topics/llms.md#repo-hkuds--lightrag) | [Document Processing](../topics/document-processing.md#repo-hkuds--lightrag) | [Search](../topics/search.md#repo-hkuds--lightrag) | [Multimodal](../topics/multimodal.md#repo-hkuds--lightrag) | [Web UI](../topics/web-ui.md#repo-hkuds--lightrag) | [API Development](../topics/api-development.md#repo-hkuds--lightrag) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--lightrag) | [Data Processing](../topics/data-processing.md#repo-hkuds--lightrag)
+- **Kind:** Framework
+- **Best for:** Developers building document-grounded question-answering systems; Exploring graph-based retrieval with configurable models and storage
+- **Languages:** Python, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 40,923
+
+**Key features**
+
+  - Combines entity relationships and vector embeddings for retrieval
+  - Incremental document ingestion and selective deletion with graph updates
+  - Supports multiple parsers and chunking strategies for text and multimodal documents
 
 <a id="repo-microsoft--omniparser"></a>
 

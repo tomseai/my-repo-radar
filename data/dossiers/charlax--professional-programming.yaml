@@ -1,0 +1,58 @@
+schema_version: 2
+repository_id: "github:charlax/professional-programming"
+research:
+  state: "complete"
+  source_commit: "b1813b88f595f9a29031f46b3ddd31e3f0c34e1f"
+  bundle_collected_at: "2026-11-28T16:29:11.059Z"
+  researched_at: "2026-11-28T16:33:54Z"
+  confidence: "high"
+classification:
+  primary_category: "documentation-and-learning"
+  topics:
+    - "curated-lists"
+    - "reference"
+    - "developer-productivity"
+    - "code-review"
+    - "testing"
+project:
+  name: "Professional Programming"
+  kind: "curated-list"
+  summary: "An opinionated collection of books, articles, talks, and practical references for improving software engineering practice."
+  best_for:
+    - "Developers building a self-directed professional reading list"
+    - "Finding references across architecture, delivery, and engineering careers"
+key_features:
+  - "Topic-organized links spanning technical and professional engineering skills"
+  - "Highlighted books and articles provide starting points"
+  - "Covers code review, testing, debugging, architecture, and team communication"
+  - "Contribution guidelines explain the selective curation approach"
+usage:
+  interfaces:
+    - "GitHub Markdown documentation"
+  installation:
+    - "Read the repository online or clone the Markdown files"
+  setup: "low"
+technology:
+  languages:
+    - "Markdown"
+  notable_components: []
+license:
+  spdx: "MIT"
+  name: "MIT License"
+  notes: "Applies to repository material; linked books, articles, and other external works retain their own terms."
+status:
+  lifecycle: "active"
+  archived: false
+  latest_release: null
+  latest_release_at: null
+strengths:
+  - "Broad engineering coverage in one browsable index"
+  - "Explicitly opinionated selection instead of an exhaustive link dump"
+caveats:
+  - "Not a sequenced course or runnable engineering tool"
+  - "External resources may change, require payment, or become unavailable"
+  - "The retained release feed has no entries; the list is consumed from source"
+sources:
+  - "https://raw.githubusercontent.com/charlax/professional-programming/b1813b88f595f9a29031f46b3ddd31e3f0c34e1f/README.md"
+  - "https://raw.githubusercontent.com/charlax/professional-programming/b1813b88f595f9a29031f46b3ddd31e3f0c34e1f/LICENSE"
+  - "https://raw.githubusercontent.com/charlax/professional-programming/b1813b88f595f9a29031f46b3ddd31e3f0c34e1f/CONTRIBUTING.md"

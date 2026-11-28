@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalog_schema_version": 1,
-  "count": 367,
+  "count": 380,
   "entries": [
     {
       "id": "github:0xtbug/zero-limit",
@@ -668,6 +668,30 @@
       "confidence": "high",
       "stars": 507,
       "text": "alirezadir agentic-ai-systems agentic ai systems documentation a curated, hands-on knowledge base for learning how to design and build production-oriented ai agents and multi-agent systems, with foundations, framework tutorials, system-design material, examples, and reference links. learners mapping the concepts and design choices behind agentic systems developers comparing example workflows across several agent frameworks documentation-and-learning ai-agents multi-agent llms agent-frameworks tutorials reference build-ai-products learn-and-reference python foundation material covering generative ai concepts, llms, evaluation, and python tutorials and example code for openai, langgraph, llamaindex, langchain, crewai, and chainlit system-design material on architectures, layers, patterns, diagrams, and rag variants example use cases including customer support, document processing, research, and weather agents curated resources plus interview-design frameworks, prompts, and practice templates markdown documentation python example projects browse the repository clone the repository for individual examples python openai agents sdk langgraph langchain llamaindex crewai mit mit license connects introductory concepts, architecture guidance, and runnable framework examples in one reference covers both single-agent and multi-agent design without centering a single vendor or framework includes concrete use-case directories alongside broader patterns and curated resources this is a learning and reference collection, not a unified agent framework or application individual examples have separate dependencies, supported python versions, and possible api-key requirements the retained release feed contains no published project release, so no latest release can be established practical system design, tools, and hands-on resources for building gen-ai agents & agentic ai systems. agentic-ai agentic-framework agentic-workflow agents ai-agents ai-systems chatbots genai generative-ai langgraph llama-index llms openai openai-agents rag"
+    },
+    {
+      "id": "github:andrewharmellaw/wardley-maps-book",
+      "name": "Wardley Maps Book",
+      "owner": "andrewharmellaw",
+      "url": "https://github.com/andrewharmellaw/wardley-maps-book",
+      "category": "documentation-and-learning",
+      "topics": [
+        "reference",
+        "documentation"
+      ],
+      "kind": "documentation",
+      "languages": [
+        "AsciiDoc"
+      ],
+      "technologies": [
+        "ruby"
+      ],
+      "license": "CC-BY-SA-4.0",
+      "lifecycle": "unknown",
+      "archived": false,
+      "confidence": "high",
+      "stars": 310,
+      "text": "andrewharmellaw wardley-maps-book wardley maps book documentation an asciidoc compilation of simon wardley's wardley maps essays for continuous reading and ebook generation. readers learning wardley mapping from the original essay series maintaining portable reading copies of the collected chapters documentation-and-learning reference documentation learn-and-reference ruby collects the original medium essays into a single book structure editable asciidoc chapters with accompanying illustrations documents html, pdf, and kindle mobi generation provides downloadable book builds through github releases book sources html, pdf, and mobi reading copies read or download a book release build sources with asciidoctor and format-specific ruby tools asciidoc asciidoctor asciidoctor-pdf asciidoctor epub3 cc-by-sa-4.0 creative commons attribution sharealike 4.0 international collects a long essay series into a portable reading format editable sources support alternative output formats this is a reading compilation, not an interactive mapping tool readme lists broken mobi cross-references and other formatting work newest observed book release 0.19.2 is marked prerelease; no stable release is established last imported push was in november 2025; ongoing maintenance is not established you know simon wardley's medium posts on his wardley mapping technique? this is an asciidoc of them."
     },
     {
       "id": "github:AndyMik90/Aperant",
@@ -1768,6 +1792,31 @@
       "text": "centminmod my-claude-code-setup my claude code project's starter settings starter-template a claude code starter-configuration repository that combines claude.md memory templates, hooks, subagents, slash commands, mcp guidance, and git-worktree recipes for customizable ai-assisted project workflows. adapting a documented claude code configuration instead of starting from an empty project setup running isolated parallel claude code or codex sessions with git worktrees documentation-and-learning coding-agents agent-skills mcp git worktrees developer-productivity improve-developer-workflow learn-and-reference three claude.md templates with dual-memory and progressive-disclosure patterns migration guidance for existing claude.md configurations example hooks, slash commands, specialized subagents, and status-line configuration mcp server and plugin-marketplace installation guidance bash, powershell, and batch git-worktree launchers and setup notes claude code configuration files slash commands shell launchers copy the repository's template files into the target project directory customize claude.md and the selected settings before running claude code run claude code's /init command to populate the documented memory-bank files python shell powershell claude code model context protocol git worktrees mit mit license covers configuration, memory, extension, and parallel-workflow concerns in one starter reference provides platform-specific worktree examples rather than only a conceptual workflow documents how to adapt templates rather than presenting them as fixed project policy it is an opinionated personal setup, so copied rules, hooks, agents, and commands need project-specific review claude code itself, a paid claude account, and some optional plugins or mcp services have separate requirements macos notification settings depend on terminal notifier and should be removed or changed on other platforms the repository publishes no github release entries in the retained release feed shared starter template configuration and claude.md memory bank system for claude code claude claude-ai claude-code claudecode-config claudecode-hooks claudecode-subagents subagents"
     },
     {
+      "id": "github:charlax/professional-programming",
+      "name": "Professional Programming",
+      "owner": "charlax",
+      "url": "https://github.com/charlax/professional-programming",
+      "category": "documentation-and-learning",
+      "topics": [
+        "curated-lists",
+        "reference",
+        "developer-productivity",
+        "code-review",
+        "testing"
+      ],
+      "kind": "curated-list",
+      "languages": [
+        "Markdown"
+      ],
+      "technologies": [],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 51707,
+      "text": "charlax professional-programming professional programming curated-list an opinionated collection of books, articles, talks, and practical references for improving software engineering practice. developers building a self-directed professional reading list finding references across architecture, delivery, and engineering careers documentation-and-learning curated-lists reference developer-productivity code-review testing learn-and-reference improve-developer-workflow topic-organized links spanning technical and professional engineering skills highlighted books and articles provide starting points covers code review, testing, debugging, architecture, and team communication contribution guidelines explain the selective curation approach github markdown documentation read the repository online or clone the markdown files markdown mit mit license broad engineering coverage in one browsable index explicitly opinionated selection instead of an exhaustive link dump not a sequenced course or runnable engineering tool external resources may change, require payment, or become unavailable the retained release feed has no entries; the list is consumed from source a collection of learning resources for curious software engineers architecture computer-science concepts documentation engineer learning lessons-learned professional programmer programming-language read-articles scalability software-engineering"
+    },
+    {
       "id": "github:chatboxai/chatbox",
       "name": "Chatbox Community Edition",
       "owner": "chatboxai",
@@ -2031,6 +2080,33 @@
       "confidence": "medium",
       "stars": 33017,
       "text": "cloakhq cloakbrowser cloakbrowser library python and javascript wrappers that launch a custom chromium binary through playwright or puppeteer-compatible apis, with fingerprint-oriented browser modifications and optional humanized input behavior. developers adapting existing playwright or puppeteer automation browser-automation workflows that need custom chromium builds and proxy-aware settings developer-tools browser-automation web-scraping cli testing containers test-software improve-developer-workflow python javascript docker csharp provides python and javascript launch apis compatible with playwright, plus a puppeteer entry point downloads and caches a platform-specific custom chromium binary on first launch supports proxy, timezone, locale, persistent-profile, and extension-path options includes humanized mouse, keyboard, and scroll interaction wrappers supplies a cli for binary installation, diagnostics, updates, and cache management python library and cli javascript or node.js library and cli docker image community-maintained .net client pip install cloakbrowser npm install cloakbrowser with playwright-core or puppeteer-core official docker image python typescript c++ chromium playwright puppeteer docker mit mit license for repository wrappers keeps familiar playwright and puppeteer-style interfaces while selecting its custom binary supports local, docker, and linux, windows, and macos binary workflows verifies official binary downloads against signed published checksums according to the readme the current chromium builds and fingerprint claims are vendor assertions; their effectiveness varies by target and can change every launch requires a license key; the free key requires an email address and allows one concurrent session, while pro offers higher concurrency the readme identifies wrapper version v0.7.3, but a published primary wrapper release and its publication date could not be verified the source bundle does not retain the separate binary-license text, so its detailed redistribution terms remain unverified here proxy and geoip features can make external requests and require users to supply suitable proxy infrastructure stealth chromium that passes every bot detection test. drop-in playwright replacement with source-level fingerprint patches. 50+ tests passed. ai-agents anti-detect antidetect-browser bot-detection browser-automation captcha-bypass chromium cloudflare cloudflare-bypass fingerprint headless-browser playwright puppeteer python recaptcha selenium stealth-browser undetected web-scraping webscraping"
+    },
+    {
+      "id": "github:cloudflare/security-audit-skill",
+      "name": "security-audit",
+      "owner": "cloudflare",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "category": "security-and-privacy",
+      "topics": [
+        "security",
+        "agent-skills",
+        "coding-agents",
+        "multi-agent",
+        "code-review"
+      ],
+      "kind": "plugin",
+      "languages": [
+        "JavaScript"
+      ],
+      "technologies": [
+        "nodejs"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 79500,
+      "text": "cloudflare security-audit-skill security-audit plugin a coding-agent skill for multi-phase security audits, using isolated agents to investigate, verify, and report source-grounded findings. teams auditing a codebase with a tool-using coding agent security-and-privacy security agent-skills coding-agents multi-agent code-review secure-software nodejs reconnaissance and a coverage ledger guide isolated hunting agents fresh verifiers challenge candidates and independently check final records structured findings distinguish confirmed, unresolved, and rejected candidates validators check findings and coverage ledgers later runs reuse and revalidate prior evidence to target gaps coding-agent skill skills cli javascript node.js validators mit mit license explicit independent verification and machine-readable verdicts coverage tracking supports additive audits over repeated runs requires a tool-using coding agent with parallel sub-agents and node.js executing target-controlled code requires the documented os-enforced sandbox controls automated findings require human judgment and unresolved leads remain unconfirmed no github releases were present in the retained feed a coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
     },
     {
       "id": "github:code-hike/codehike",
@@ -4691,6 +4767,113 @@
       "text": "heygen-com hyperframes hyperframes framework a deterministic html and css video framework with a local cli, preview and rendering workflow, sdk, hosted execution options, and reusable skills for ai agents. developers generating videos from familiar web technologies agents automating repeatable product, explainer, caption, and motion-graphics videos frontend-and-design multimodal agent-skills cli web automation generative-ui design-interfaces build-ai-products typescript nodejs renders html, css, media, and seekable animations to mp4 deterministically provides init, preview, and render commands plus sdk and studio workflows bundles reusable agent skills for common video-production tasks supports local rendering and optional cloud or lambda execution command-line interface javascript sdk web studio agent skills npx hyperframes init npm package typescript html and css renderer ffmpeg agent skill registry apache-2.0 apache license 2.0 uses standard web primitives while keeping frame output deterministic gives both humans and agents reusable local and hosted rendering paths local workflows require node.js 22 or newer and ffmpeg cloud rendering and some hosted workflows introduce separate service dependencies and costs ai video you can actually edit. hyperframes is a free, open-source ai video editor. describe any video and get a real project you can change down to the frame. ai ai-agents animation claude-code ffmpeg framework gsap html html-to-video mcp motion-graphics puppeteer rendering typescript video-editor"
     },
     {
+      "id": "github:HKUDS/DeepTutor",
+      "name": "DeepTutor",
+      "owner": "HKUDS",
+      "url": "https://github.com/HKUDS/DeepTutor",
+      "category": "ai-and-automation",
+      "topics": [
+        "ai-agents",
+        "document-processing",
+        "agent-memory",
+        "mcp",
+        "agent-skills",
+        "web-ui",
+        "desktop-app",
+        "cli",
+        "self-hosted"
+      ],
+      "kind": "application",
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "technologies": [
+        "python",
+        "typescript",
+        "nextjs",
+        "react",
+        "fastapi",
+        "docker"
+      ],
+      "license": "Apache-2.0",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 63971,
+      "text": "hkuds deeptutor deeptutor application a self-hosted ai learning workspace combining source-grounded tutoring, reading, practice, research, and personalized agent memory. learners organizing documents, tutoring, and practice by subject building a configurable ai study workspace with external tools and agents ai-and-automation ai-agents document-processing agent-memory mcp agent-skills web-ui desktop-app cli self-hosted learn-and-reference run-personal-or-team-tools python typescript nextjs react fastapi docker shared workspace for chat, books, reading, practice, notes, and learning paths knowledge-base retrieval and source-linked citations for study materials inspectable multi-level memory for learner personalization extensible skills, mcp services, cli apps, and subagents web application, cli/sdk, and macos/windows desktop previews web ui desktop app preview cli python sdk and api docker image pypi core or deeptutor[full] desktop release downloads source checkout python typescript fastapi next.js react electron lightrag apache-2.0 apache license 2.0 connects study materials and multiple learning workflows in one workspace offers lighter cli usage separately from the full web installation requires a configured model provider; retrieval and media features need additional services or models desktop distribution is described as preview; windows previews are unsigned feature modules share a python environment and must match the core version; generated learning content needs review deeptutor: lifelong personalized tutoring. https://deeptutor.info/. ai-agents ai-tutor clawbot cli-tool deepresearch interactive-learning learning multi-agent-systems rag"
+    },
+    {
+      "id": "github:HKUDS/LightRAG",
+      "name": "LightRAG",
+      "owner": "HKUDS",
+      "url": "https://github.com/HKUDS/LightRAG",
+      "category": "ai-and-automation",
+      "topics": [
+        "llms",
+        "document-processing",
+        "search",
+        "multimodal",
+        "web-ui",
+        "api-development",
+        "self-hosted",
+        "data-processing"
+      ],
+      "kind": "framework",
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "technologies": [
+        "python",
+        "typescript",
+        "react",
+        "postgres",
+        "docker"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 40923,
+      "text": "hkuds lightrag lightrag framework a retrieval-augmented generation framework combining knowledge graphs and vector search, with document ingestion, a python sdk, rest api, and web interface. developers building document-grounded question-answering systems exploring graph-based retrieval with configurable models and storage ai-and-automation llms document-processing search multimodal web-ui api-development self-hosted data-processing build-ai-products manage-data python typescript react postgres docker combines entity relationships and vector embeddings for retrieval incremental document ingestion and selective deletion with graph updates supports multiple parsers and chunking strategies for text and multimodal documents configurable graph, vector, and key-value storage backends web ui for ingestion, querying, and knowledge visualization python sdk rest api web ui server cli pypi lightrag-hku[api] via uv or pip docker source checkout python typescript knowledge graphs vector embeddings react postgresql storage option mit mit license one project exposes sdk, api, and interactive retrieval workflows storage and model choices can be adapted to deployment needs server defaults bind to all interfaces with authentication off; configure private binding or authentication before exposure default file-backed in-memory stores are documented for evaluation rather than production changing the embedding model requires rebuilding vectors; model and parsing services add operational cost [emnlp2025] lightrag: simple and fast retrieval-augmented generation docling genai gpt graphrag knowledge-graph large-language-models llm mineru rag ragas retrieval-augmented-generation"
+    },
+    {
+      "id": "github:HKUDS/nanobot",
+      "name": "nanobot",
+      "owner": "HKUDS",
+      "url": "https://github.com/HKUDS/nanobot",
+      "category": "ai-and-automation",
+      "topics": [
+        "ai-agents",
+        "agent-memory",
+        "mcp",
+        "automation",
+        "web-ui",
+        "tui",
+        "cli",
+        "multi-provider",
+        "local-models",
+        "self-hosted"
+      ],
+      "kind": "application",
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "technologies": [
+        "python",
+        "typescript",
+        "docker"
+      ],
+      "license": "MIT",
+      "lifecycle": "experimental",
+      "archived": false,
+      "confidence": "high",
+      "stars": 50409,
+      "text": "hkuds nanobot nanobot application a self-hosted personal ai agent with browser, terminal, and chat-app interfaces, tool access, persistent memory, and scheduled automations. running a configurable personal assistant on a laptop or server connecting the same assistant to chat channels and local tools ai-and-automation ai-agents agent-memory mcp automation web-ui tui cli multi-provider local-models self-hosted run-personal-or-team-tools build-ai-products python typescript docker bundled browser workbench and terminal ui messaging integrations including telegram, discord, slack, and others file and document tools, mcp servers, and plugins persistent memory plus scheduled tasks and local triggers cloud model providers and compatible local model servers web ui tui and cli chat-app channels python sdk pypi nanobot-ai or uv tool project installer docker or source checkout python typescript mcp provider adapters messaging gateways dream memory mit mit license multiple interfaces share a self-hosted personal-agent runtime provider choice and optional local models avoid a single mandatory model vendor package metadata labels the project alpha despite active development readme tracks development and may describe features beyond the installed stable release model credentials or a local model server are required; shell tools need isolation and channel access controls your lightweight open-source personal agent. agent-framework ai-agent ai-agents chatbot chatops discord-bot llm-agents llms local-llm mcp model-context-protocol multi-agent openai-compatible openclaw personal-ai-assistant python self-hosted telegram-bot-ai-assistant webui workflow-automation"
+    },
+    {
       "id": "github:honojs/hono",
       "name": "Hono",
       "owner": "honojs",
@@ -4775,6 +4958,33 @@
       "confidence": "medium",
       "stars": 12928,
       "text": "humanlayer humanlayer humanlayer monorepo a workspace for teams to run coding agents on their own machines and coordinate tasks, sessions, plans, and reviews across a web app, desktop app, and host daemon. teams coordinating local coding agents across machines developers who want to inspect or adapt a full agent coordination stack developer-tools ai-agents coding-agents cli desktop-app developer-productivity open-source runs claude code, codex, opencode, and pi sessions through a host daemon synchronizes tasks, sessions, plans, and reviews across the web and desktop apps includes plugins to mirror sessions from claude code, opencode, and pi provides a local per-worktree development stack and a cloud administration interface web app macos desktop app host daemon cli coding-agent plugins source checkout using bun and docker pulumi self-hosting reference typescript rust bun turborepo electron tauri orpc hono electric postgresql apache-2.0 apache license 2.0 keeps agent sessions on team-controlled hosts while syncing supervision across clients includes a complete local development stack and documents the hosted architecture the self-hosting infrastructure is a reference deployment that requires adaptation the docker compose starter uses simple default passwords that must be changed for deployment the retained feed lists legacy codelayer releases, headed by legacy-final, without an authoritative stable release for the current product the best way to get ai coding agents to solve hard problems in complex codebases. agents ai amp claude-code codex human-in-the-loop humanlayer llm llms opencode"
+    },
+    {
+      "id": "github:humanlayer/skills",
+      "name": "HumanLayer Skills",
+      "owner": "humanlayer",
+      "url": "https://github.com/humanlayer/skills",
+      "category": "developer-tools",
+      "topics": [
+        "agent-skills",
+        "coding-agents",
+        "task-planning",
+        "code-review",
+        "documentation",
+        "visualization",
+        "automation"
+      ],
+      "kind": "plugin",
+      "languages": [
+        "Markdown"
+      ],
+      "technologies": [],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 5982,
+      "text": "humanlayer skills humanlayer skills plugin a collection of installable coding-agent skills for research-to-implementation workflows, visual explanations, pull requests, and repository-specific automation. developers adding reusable workflows to claude code using the documented rpi workflow in claude code or codex developer-tools agent-skills coding-agents task-planning code-review documentation visualization automation improve-developer-workflow rpi supports research, design discussion, prd/tdd, and implementation from local artifacts visual explanation and visual pull-request skills skills for refining agent instructions and react prop types helpers for designing local agent loops and scheduled coding-agent workflows coding-agent skill commands markdown workflow instructions install individual skills with npx skills add humanlayer/skills markdown claude code skills codex rpi invocation github actions workflow templates mit mit license individual skills can be installed without adopting an entire agent framework separates research and implementation through local task artifacts requires a compatible coding-agent host and its model access codex support is explicitly documented for rpi; do not assume every skill supports every host artifact-directory permissions can require configuration; the retained release feed has no entries"
     },
     {
       "id": "github:hwayne/learntla-v2",
@@ -5970,6 +6180,35 @@
       "text": "lobehub lobehub lobehub application a workspace for building, scheduling, and collaborating with ai agent teams, with shared projects, skills, editable memory, and self-hosting options. people coordinating recurring work across several ai agents teams that want a shared workspace for agent-assisted projects platforms-and-applications ai-agents agent-orchestration multi-agent agent-memory agent-skills llms mcp automation self-hosted web-ui desktop-app cli run-personal-or-team-tools collaborate-on-work build-ai-products typescript nextjs docker agent builder for creating and configuring agent teammates agent groups for parallel, task-oriented collaboration shared pages, projects, workspaces, and scheduled runs mcp-compatible plugins and a skills library structured, editable personal memory web, desktop, and command-line components web ui desktop app cli self-host with docker deploy with supported cloud platforms build from source typescript electron model context protocol pnpm workspace lobehub community license combines agent creation, scheduling, collaboration, and memory in one workspace supports shared team-oriented work as well as personal agent use offers self-hosting alongside web and desktop delivery the license is not a standard permissive open-source license for commercial derivatives model access, skills, and plugin choices can require separate providers or configuration 🤯 lobehub - super-agents on your team. add super-agents to the chats your team already uses.they take on work by themselves and get better every week. agent agent-collaboration agent-harness loop-engineering mcp personal-assistant proactive-agent skills super-agent task-management"
     },
     {
+      "id": "github:lucasmeijer/AgentsInTheCloud",
+      "name": "AgentsInTheCloud",
+      "owner": "lucasmeijer",
+      "url": "https://github.com/lucasmeijer/AgentsInTheCloud",
+      "category": "ai-and-automation",
+      "topics": [
+        "coding-agents",
+        "agent-development-environments",
+        "self-hosted",
+        "web-ui",
+        "multi-provider",
+        "code-review"
+      ],
+      "kind": "application",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "docker"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 194,
+      "text": "lucasmeijer agentsinthecloud agentsinthecloud application a self-hosted environment for running cloud coding agents and evaluating their work, with a choice of model providers. developers who want coding agents on their own linux server ai-and-automation coding-agents agent-development-environments self-hosted web-ui multi-provider code-review improve-developer-workflow typescript docker run coding agents on a self-managed server choose among model providers and agent implementations inspect changes and files while evaluating agent work view background tasks and subagent activity web ui official server install script typescript bun docker mit mit license self-hosting and model-provider choice give users deployment flexibility agent work and changes can be inspected in the same environment installation expects a dedicated linux server and server administration model providers may require separate credentials or subscriptions the maintainer states external pull requests will not be merged"
+    },
+    {
       "id": "github:lynx-family/lynx",
       "name": "Lynx",
       "owner": "lynx-family",
@@ -6077,6 +6316,34 @@
       "confidence": "high",
       "stars": 741,
       "text": "mapletechlabs hazel github:hazelchat/hazel hazel chat application a team chat application with channels and direct messages, a foldkit web interface, and real-time synchronization from cloudflare durable objects into tanstack db. teams looking for an inspectable, real-time team chat application developers studying an effect and cloudflare durable objects application collaboration-and-productivity chat-ui realtime-collaboration local-first realtime web-ui desktop-app build-web-applications collaborate-on-work run-personal-or-team-tools typescript sqlite docker real-time channels and direct messages with presence and typing indicators emoji reactions, pinned messages, file attachments, and notifications type-safe effect rpc for client-server communication websocket synchronization from an organization, channel, or user durable object into tanstack db bot gateway and background work for notifications, rss, webhooks, and thread naming web application bot gateway interactive setup cli source checkout with bun and docker interactive setup and local alchemy development stack typescript foldkit effect cloudflare workers and durable objects tanstack db sqlite and d1 bun alchemy minio fsl-1.1-alv2 functional source license 1.1, alv2 future license uses a typed effect rpc boundary between the app and backend groups message, channel, and organization state into separate durable objects documents local development and an interactive setup workflow local development uses bun, docker, minio, and the alchemy runtime. sign-in and integrations require the corresponding provider credentials when enabled. the functional source license restricts competing use for its initial period before conversion to apache-2.0."
+    },
+    {
+      "id": "github:markmap/markmap",
+      "name": "Markmap",
+      "owner": "markmap",
+      "url": "https://github.com/markmap/markmap",
+      "category": "collaboration-and-productivity",
+      "topics": [
+        "visualization",
+        "documentation",
+        "libraries",
+        "cli",
+        "web-ui"
+      ],
+      "kind": "monorepo",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "nodejs"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "medium",
+      "stars": 13309,
+      "text": "markmap markmap markmap monorepo a set of tools and libraries that turn markdown headings and lists into interactive mind maps for the web, applications, and command line. visualizing structured markdown notes and documents embedding interactive mind maps into web tools collaboration-and-productivity visualization documentation libraries cli web-ui improve-developer-workflow design-interfaces typescript nodejs fold, pan, and zoom branches with notes in popovers themes, layouts, rich markdown content, and document-level options svg and canvas renderers with svg and png export cli produces offline html or image output web component and modular parsing, rendering, and viewing packages browser editor cli javascript api and web component vs code extension browser editor npm packages vs code extension typescript node.js svg and canvas mit mit license markdown remains the source for portable interactive maps multiple embedding and export options suit both readers and developers cli package requires node.js 22 or newer github's latest-release api reports v1.1.0, while the retained atom feed and pinned package report v1.1.1; the v1.1.1 release api returned 404 the version 1 packages differ from the earlier 0.18 api and have a migration guide build mindmaps with plain text markmap mindmap"
     },
     {
       "id": "github:mastra-ai/mastra",
@@ -7986,6 +8253,31 @@
       "text": "pbakaus impeccable impeccable plugin a design skill and command suite for ai coding tools, paired with browser iteration and a standalone cli that detects deterministic frontend anti-patterns in source files, directories, and urls. teams guiding ai coding agents toward an established frontend design language reviewing generated interface code for repeatable design and accessibility issues frontend-and-design coding-agents agent-skills frontend-development design-systems accessibility cli design-interfaces one skill with 24 design commands, including setup, critique, audit, and live iteration project design context through product.md and optional design.md standalone cli detector for directories, html files, urls, and json output 62 deterministic rules for ai-design tells and general frontend-quality issues provider-native hooks that return detector findings to agent workflows ai coding-tool skill cli browser iteration npx impeccable install git submodule and link command provider plugin or manual skill copy javascript node.js puppeteer astro provider-native hooks apache-2.0 apache license 2.0 combines design guidance, automated checks, and agent-feedback hooks in one workflow runs deterministic detector checks without an llm or api key supports multiple coding-agent harnesses and standalone cli use live copy apply can launch a local coding agent with approvals and sandboxing disabled unless configured otherwise the npm installer requires node.js 18.19 or later according to the package manifest codex users must approve the project hook after install or update the retained release feed contains independent skill and cli versions, not a single repository-wide release the design vocabulary for your coding agent. steer with polish and bolder, review with critique and audit, catch ai slop before it ships. agent-skills ai anti-slop design slop"
     },
     {
+      "id": "github:pberry/rewilding-software-engineering-book",
+      "name": "Rewilding Software Engineering Book",
+      "owner": "pberry",
+      "url": "https://github.com/pberry/rewilding-software-engineering-book",
+      "category": "documentation-and-learning",
+      "topics": [
+        "reference",
+        "documentation",
+        "developer-productivity"
+      ],
+      "kind": "documentation",
+      "languages": [
+        "AsciiDoc"
+      ],
+      "technologies": [
+        "ruby"
+      ],
+      "license": "CC-BY-SA-4.0",
+      "lifecycle": "unknown",
+      "archived": false,
+      "confidence": "medium",
+      "stars": 3,
+      "text": "pberry rewilding-software-engineering-book rewilding software engineering book documentation an asciidoc compilation of tudor girba and simon wardley's rewilding software engineering essays with editable chapters and book-generation instructions. reading the essay series as a collected book maintaining or adapting an offline reading edition documentation-and-learning reference documentation developer-productivity learn-and-reference ruby collects the authors' medium posts into chapter sources retains illustrations alongside editable asciidoc content documents html and pdf generation with asciidoctor release 1.1.0 and the retained tree include chapter six book sources html and pdf output download a release or read the source chapters build with asciidoctor and asciidoctor-pdf asciidoc asciidoctor asciidoctor-pdf cc-by-sa-4.0 creative commons attribution sharealike 4.0 international makes a dispersed essay series available as editable book sources supports portable reading output without a hosted service readme build examples still name wardley-maps-book.adoc rather than this book's spine; check the source tree before building this is a compilation, not an interactive tool or a complete software engineering course last imported push was in january 2026; ongoing maintenance is not established converting medium posts into asciidoc."
+    },
+    {
       "id": "github:Piebald-AI/claude-code-system-prompts",
       "name": "claude-code-system-prompts",
       "owner": "Piebald-AI",
@@ -8696,6 +8988,39 @@
       "text": "samuelfaj distill distill cli a terminal coding-agent harness that assigns planning, delegated coding work, and context compression to separately configurable language-model tiers. developers who want a terminal agent with separate models for planning and delegated work teams evaluating different coding-agent execution modes with their own provider accounts developer-tools ai-agents coding-agents cli llms developer-productivity improve-developer-workflow rust configures a required main model, an optional worker model, and a utility model lets the main model specify and review work delegated to the worker uses the utility tier for extraction, summarization, and context compression offers five execution modes and documents grok, claude, codex, and openai-compatible model paths terminal user interface cli macos and linux release installer windows powershell release installer rust cargo workspace openai-compatible model protocol apache-2.0 apache license 2.0 lets users choose different models for planning, implementation, and context handling publishes installers for macos, linux, and windows documents execution modes with example output, runtime, and cost setup depends on credentials and model availability for the selected providers concise output and the built-in ponytail coding rules apply across sessions; the readme says both are always enabled the maintainer's benchmark results depend on its chosen tasks, models, and pricing assumptions get far more done with far fewer tokens 🔥 claude-code codex grok jev llm tokens"
     },
     {
+      "id": "github:shanselman/sandbox-mcp",
+      "name": "sandbox-mcp",
+      "owner": "shanselman",
+      "url": "https://github.com/shanselman/sandbox-mcp",
+      "category": "testing-and-quality",
+      "topics": [
+        "testing",
+        "sandboxing",
+        "computer-use",
+        "mcp",
+        "cli",
+        "desktop-development",
+        "automation"
+      ],
+      "kind": "cli",
+      "languages": [
+        "JavaScript",
+        "PowerShell",
+        "C#"
+      ],
+      "technologies": [
+        "javascript",
+        "nodejs",
+        "csharp"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 498,
+      "text": "shanselman sandbox-mcp sandbox-mcp cli a windows cli and optional mcp server for deploying, driving, and inspecting applications in disposable windows sandbox machines. testing windows applications on a clean machine without development-machine prerequisites giving coding agents an isolated windows desktop for gui checks testing-and-quality testing sandboxing computer-use mcp cli desktop-development automation test-software improve-developer-workflow javascript nodejs csharp shared engine behind the sbx cli and mcp tools native ui automation, screenshots, recordings, and retained reports dependency diagnosis with explicit runtime provisioning installer/uninstaller snapshots and leftover detection selectable networking modes and heuristic file-behavior observations windows cli mcp server portable windows release zip with bundled runtime source installation with node.js 20 or newer javascript powershell c# windows sandbox hyper-v isolation windows ui automation node.js mit mit license fresh-machine testing separates application prerequisites from the developer's installed environment evidence survives guest teardown and is available through both cli and mcp requires windows 11 24h2 or newer pro, enterprise, or education and a logged-in desktop session only one windows sandbox can run at a time; hardware and store-app workloads have limits general networking defaults to on; detonation defaults to off, and observed behavior is not a malware-safety verdict fresh, throwaway windows machines for testing your apps: an mcp server and cli that automate windows sandbox ai-agents mcp mcp-server testing ui-automation windows windows-sandbox"
+    },
+    {
       "id": "github:shep-ai/shep",
       "name": "Shep",
       "owner": "shep-ai",
@@ -9393,6 +9718,36 @@
       "text": "strapi strapi strapi application a self-hosted, javascript and typescript headless cms for visually modeling content and supplying it to web, mobile, and iot clients through generated rest or graphql apis and a customizable administration interface. teams that need a customizable content api and editor workflow applications that want self-hosted content management with multiple database choices platforms-and-applications cms api-development authentication self-hosted web build-backend-services build-web-applications javascript nodejs postgres sqlite typescript visual content-type builder for defining content structures without hand-writing the model ui generated rest and graphql apis for each content type built-in roles and permissions, media library, internationalization, and draft-and-publish workflows extensible plugins and a customizable administration dashboard typescript support with sqlite, postgresql, mysql, and mariadb options web administration dashboard rest api graphql api command-line project generator create a project with npx create-strapi@latest my-project deploy a self-managed project using the documented database and hosting requirements use strapi cloud for the managed-hosting option javascript typescript node.js react administration interface rest and graphql apis yarn workspaces noassertion mit expat license for community edition; enterprise edition separately licensed couples a content-editor workflow with generated apis rather than requiring separate cms and backend services covers common content operations, localization, media, publishing, and authorization in the core product supports self-managed deployments while also offering an official hosted option production setup still requires selecting, operating, and securing a supported database and deployment environment the license is not uniformly mit across the repository: ee/ code and cloud-related use have separate terms api, plugin, and database configuration require project-specific design and maintenance 🚀 strapi is the leading open-source headless cms. it’s 100% javascript/typescript, fully customizable, and developer-first. api cms cms-framework content-management content-management-system customizable dashboard graphql hacktoberfest headless-cms jamstack javascript mysql no-code nodejs posgresql rest strapi typescript"
     },
     {
+      "id": "github:SunkenInTime/which-ai",
+      "name": "WhichAI.dev",
+      "owner": "SunkenInTime",
+      "url": "https://github.com/SunkenInTime/which-ai",
+      "category": "frontend-and-design",
+      "topics": [
+        "evaluation",
+        "llms",
+        "code-generation",
+        "frontend-development",
+        "web-ui",
+        "agent-skills"
+      ],
+      "kind": "application",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "nextjs",
+        "react"
+      ],
+      "license": "No repository-wide license identified",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "medium",
+      "stars": 152,
+      "text": "sunkenintime which-ai whichai.dev application a visual gallery for comparing ai-generated landing-page designs across models, repeated runs, and design-skill conditions. visually comparing generated frontend designs for a shared brief exploring how model and skill choices affect design output frontend-and-design evaluation llms code-generation frontend-development web-ui agent-skills design-interfaces learn-and-reference typescript nextjs react gallery groups rendered outputs by model-run condition side-by-side comparison of two runs with shareable urls subjective rankings include written design observations lab guess asks readers to identify the model from its output hosted web gallery self-hosted next.js application browse whichai.dev install source dependencies and use the package's next.js development or build scripts typescript next.js react tailwind css playwright preview and route tooling no repository-wide license identified exposes actual rendered designs rather than only aggregate scores retains conditions and multiple attempts for direct visual comparison rankings are subjective and the shared brief is narrow; this is not a general model-quality benchmark repository-wide reuse rights are unclear despite publicly visible source source scripts include preview tooling; the retained release feed has no entries benchmark design ui"
+    },
+    {
       "id": "github:superbasedapp/observer",
       "name": "SuperBased Observer",
       "owner": "superbasedapp",
@@ -10058,6 +10413,34 @@
       "confidence": "high",
       "stars": 4266,
       "text": "ucbepic docetl docetl framework a python framework for declarative llm-powered processing of structured and unstructured datasets, offering map-reduce-style operators, python and yaml pipelines, automatic cost-quality optimization, parsing extras, and a visual playground. data teams extracting, classifying, resolving, or summarizing large document collections developers who need repeatable llm pipelines with explicit cost and quality optimization data-and-databases document-processing data-processing llms automation evaluation cost-management cli web-ui manage-data build-ai-products python typescript provides map, reduce, filter, resolve, split, gather, cluster, and other data operators defines pipelines through a python api or low-code yaml configuration parallelizes work and reports model-call costs while producing tabular results moar searches pipeline rewrites and models for an accuracy-cost frontier includes model cascades, plan rewrites, document parsers, a tui, and docwrangler ui python library cli tui web ui python package via pip source checkout via uv docker compose for the ui stack python typescript litellm pandas fastapi textual docwrangler mit mit license treats llm document work as inspectable data pipelines rather than ad hoc calls offers both developer-oriented and visual workflows over the same operator model makes accuracy, cost, sampling, and optimization explicit operational concerns most useful pipelines require provider credentials and incur model api costs moar searches run pipelines repeatedly on samples and can take tens of minutes parsing, retrieval, server, and ui capabilities add substantial optional dependencies and deployment choices a system for agentic llm-powered data processing and etl agents data data-pipelines document-analysis document-processing elt etl llm python semantic-data unstructured-data unstructured-data-analysis workflow"
+    },
+    {
+      "id": "github:ueberdosis/tiptap",
+      "name": "Tiptap",
+      "owner": "ueberdosis",
+      "url": "https://github.com/ueberdosis/tiptap",
+      "category": "frontend-and-design",
+      "topics": [
+        "ui-components",
+        "frontend-development",
+        "libraries",
+        "realtime-collaboration"
+      ],
+      "kind": "library",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "react",
+        "vue"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 39157,
+      "text": "ueberdosis tiptap tiptap library a headless rich-text editor framework built on prosemirror, with extensible document structures and integrations for react, vue, and plain javascript. building a custom rich-text or block editor inside a web application adding collaborative document editing with a separately configured backend frontend-and-design ui-components frontend-development libraries realtime-collaboration build-web-applications design-interfaces collaborate-on-work typescript react vue headless editor leaves toolbar and visual design to the application extension-based document nodes and configurable editing behavior react, vue, and framework-independent integrations supports collaboration using yjs and the separate hocuspocus backend javascript and typescript apis react and vue integrations install the required @tiptap packages with a javascript package manager build the repository for contribution typescript prosemirror yjs react vue hocuspocus integration mit mit license custom editor ux without replacing the underlying editing engine extension model covers both basic formatting and richer document behavior headless core requires application-owned ui and integration work pro extensions require a subscription; hosted services are separate offerings the pinned core manifest reports 3.30.3 while the latest project release is v3.35.1; distinguish source-branch metadata from published releases the headless rich text editor framework for web artisans. editor javascript js prosemirror react renderless-components rich-text tiptap vue wysiwyg wysiwyg-editor"
     },
     {
       "id": "github:ultraworkers/claw-code",

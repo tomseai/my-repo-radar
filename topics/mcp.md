@@ -2,18 +2,18 @@
 
 # MCP
 
-[Back to the main catalog](../README.md) | **100 repositories**
+[Back to the main catalog](../README.md) | **103 repositories**
 
 ## Primary categories represented
 
-- [AI and Automation](../categories/ai-and-automation.md) (59)
+- [AI and Automation](../categories/ai-and-automation.md) (61)
 - [Application Frameworks](../categories/application-frameworks.md) (1)
 - [Developer Tools](../categories/developer-tools.md) (15)
 - [DevOps and Cloud](../categories/devops-and-cloud.md) (2)
 - [Documentation and Learning](../categories/documentation-and-learning.md) (12)
 - [Frontend and Design](../categories/frontend-and-design.md) (4)
 - [Platforms and Applications](../categories/platforms-and-applications.md) (4)
-- [Testing and Quality](../categories/testing-and-quality.md) (3)
+- [Testing and Quality](../categories/testing-and-quality.md) (4)
 
 <a id="repo-777genius--agent-teams-ai"></a>
 
@@ -855,6 +855,48 @@ A local-first context-compression system for LLM applications and coding agents,
   - Exposes Python and TypeScript library integration paths
   - Runs as a local OpenAI-compatible proxy for no-code client changes
 
+<a id="repo-hkuds--deeptutor"></a>
+
+## [DeepTutor](https://github.com/HKUDS/DeepTutor)
+
+A self-hosted AI learning workspace combining source-grounded tutoring, reading, practice, research, and personalized agent memory.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-hkuds--deeptutor)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-hkuds--deeptutor) | [Document Processing](../topics/document-processing.md#repo-hkuds--deeptutor) | [Agent Memory](../topics/agent-memory.md#repo-hkuds--deeptutor) | [MCP](../topics/mcp.md#repo-hkuds--deeptutor) | [Agent Skills](../topics/agent-skills.md#repo-hkuds--deeptutor) | [Web UI](../topics/web-ui.md#repo-hkuds--deeptutor) | [Desktop App](../topics/desktop-app.md#repo-hkuds--deeptutor) | [CLI](../topics/cli.md#repo-hkuds--deeptutor) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--deeptutor)
+- **Kind:** Application
+- **Best for:** Learners organizing documents, tutoring, and practice by subject; Building a configurable AI study workspace with external tools and agents
+- **Languages:** Python, TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 63,971
+
+**Key features**
+
+  - Shared workspace for chat, books, reading, practice, notes, and learning paths
+  - Knowledge-base retrieval and source-linked citations for study materials
+  - Inspectable multi-level memory for learner personalization
+
+<a id="repo-hkuds--nanobot"></a>
+
+## [nanobot](https://github.com/HKUDS/nanobot)
+
+A self-hosted personal AI agent with browser, terminal, and chat-app interfaces, tool access, persistent memory, and scheduled automations.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-hkuds--nanobot)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-hkuds--nanobot) | [Agent Memory](../topics/agent-memory.md#repo-hkuds--nanobot) | [MCP](../topics/mcp.md#repo-hkuds--nanobot) | [Automation](../topics/automation.md#repo-hkuds--nanobot) | [Web UI](../topics/web-ui.md#repo-hkuds--nanobot) | [TUI](../topics/tui.md#repo-hkuds--nanobot) | [CLI](../topics/cli.md#repo-hkuds--nanobot) | [Multi Provider](../topics/multi-provider.md#repo-hkuds--nanobot) | [Local Models](../topics/local-models.md#repo-hkuds--nanobot) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--nanobot)
+- **Kind:** Application
+- **Best for:** Running a configurable personal assistant on a laptop or server; Connecting the same assistant to chat channels and local tools
+- **Languages:** Python, TypeScript
+- **License:** MIT
+- **Lifecycle:** Experimental
+- **GitHub stars:** 50,409
+
+**Key features**
+
+  - Bundled browser workbench and terminal UI
+  - Messaging integrations including Telegram, Discord, Slack, and others
+  - File and document tools, MCP servers, and plugins
+
 <a id="repo-intent-hq--intent"></a>
 
 ## [Intent](https://github.com/intent-hq/intent)
@@ -1589,6 +1631,27 @@ An agent meta-harness for Claude Code and Codex that layers specialized agents, 
   - Specialized agents for coding, testing, security, and documentation
   - Swarm coordination with hierarchical, mesh, and adaptive topologies
   - Persistent HNSW-indexed AgentDB vector memory and self-learning components
+
+<a id="repo-shanselman--sandbox-mcp"></a>
+
+## [sandbox-mcp](https://github.com/shanselman/sandbox-mcp)
+
+A Windows CLI and optional MCP server for deploying, driving, and inspecting applications in disposable Windows Sandbox machines.
+
+- **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-shanselman--sandbox-mcp)
+- **Topics:** [Testing](../topics/testing.md#repo-shanselman--sandbox-mcp) | [Sandboxing](../topics/sandboxing.md#repo-shanselman--sandbox-mcp) | [Computer Use](../topics/computer-use.md#repo-shanselman--sandbox-mcp) | [MCP](../topics/mcp.md#repo-shanselman--sandbox-mcp) | [CLI](../topics/cli.md#repo-shanselman--sandbox-mcp) | [Desktop Development](../topics/desktop-development.md#repo-shanselman--sandbox-mcp) | [Automation](../topics/automation.md#repo-shanselman--sandbox-mcp)
+- **Kind:** CLI
+- **Best for:** Testing Windows applications on a clean machine without development-machine prerequisites; Giving coding agents an isolated Windows desktop for GUI checks
+- **Languages:** JavaScript, PowerShell, C#
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 498
+
+**Key features**
+
+  - Shared engine behind the sbx CLI and MCP tools
+  - Native UI Automation, screenshots, recordings, and retained reports
+  - Dependency diagnosis with explicit runtime provisioning
 
 <a id="repo-shubhamsaboo--awesome-llm-apps"></a>
 

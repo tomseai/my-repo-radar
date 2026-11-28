@@ -1,0 +1,62 @@
+schema_version: 2
+repository_id: github:cloudflare/security-audit-skill
+research:
+  state: complete
+  source_commit: c1c8a8c1471069fb0e188eeaff69b8e8db6564a8
+  bundle_collected_at: 2026-11-28T17:10:46.166Z
+  researched_at: 2026-11-28T17:12:05Z
+  confidence: high
+classification:
+  primary_category: security-and-privacy
+  topics:
+    - security
+    - agent-skills
+    - coding-agents
+    - multi-agent
+    - code-review
+project:
+  name: security-audit
+  kind: plugin
+  summary: >-
+    A coding-agent skill for multi-phase security audits, using isolated
+    agents to investigate, verify, and report source-grounded findings.
+  best_for:
+    - Teams auditing a codebase with a tool-using coding agent
+key_features:
+  - Reconnaissance and a coverage ledger guide isolated hunting agents
+  - Fresh verifiers challenge candidates and independently check final records
+  - Structured findings distinguish confirmed, unresolved, and rejected candidates
+  - Validators check findings and coverage ledgers
+  - Later runs reuse and revalidate prior evidence to target gaps
+usage:
+  interfaces:
+    - coding-agent skill
+  installation:
+    - Skills CLI
+  setup: moderate
+technology:
+  languages:
+    - JavaScript
+  notable_components:
+    - Node.js validators
+license:
+  spdx: MIT
+  name: MIT License
+  notes: Copyright and permission notices must accompany copies or substantial portions.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: null
+  latest_release_at: null
+strengths:
+  - Explicit independent verification and machine-readable verdicts
+  - Coverage tracking supports additive audits over repeated runs
+caveats:
+  - Requires a tool-using coding agent with parallel sub-agents and Node.js
+  - Executing target-controlled code requires the documented OS-enforced sandbox controls
+  - Automated findings require human judgment and unresolved leads remain unconfirmed
+  - No GitHub releases were present in the retained feed
+sources:
+  - https://raw.githubusercontent.com/cloudflare/security-audit-skill/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/README.md
+  - https://raw.githubusercontent.com/cloudflare/security-audit-skill/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/LICENSE
+  - https://github.com/cloudflare/security-audit-skill/releases.atom

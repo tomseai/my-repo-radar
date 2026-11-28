@@ -2,21 +2,21 @@
 
 # Automation
 
-[Back to the main catalog](../README.md) | **60 repositories**
+[Back to the main catalog](../README.md) | **63 repositories**
 
 ## Primary categories represented
 
-- [AI and Automation](../categories/ai-and-automation.md) (33)
+- [AI and Automation](../categories/ai-and-automation.md) (34)
 - [Application Frameworks](../categories/application-frameworks.md) (1)
 - [Backend and APIs](../categories/backend-and-apis.md) (1)
 - [Data and Databases](../categories/data-and-databases.md) (1)
-- [Developer Tools](../categories/developer-tools.md) (4)
+- [Developer Tools](../categories/developer-tools.md) (5)
 - [DevOps and Cloud](../categories/devops-and-cloud.md) (3)
 - [Documentation and Learning](../categories/documentation-and-learning.md) (5)
 - [Frontend and Design](../categories/frontend-and-design.md) (1)
 - [Platforms and Applications](../categories/platforms-and-applications.md) (4)
 - [Security and Privacy](../categories/security-and-privacy.md) (1)
-- [Testing and Quality](../categories/testing-and-quality.md) (6)
+- [Testing and Quality](../categories/testing-and-quality.md) (7)
 
 <a id="repo-addyosmani--factory"></a>
 
@@ -479,6 +479,48 @@ A deterministic HTML and CSS video framework with a local CLI, preview and rende
   - Renders HTML, CSS, media, and seekable animations to MP4 deterministically
   - Provides init, preview, and render commands plus SDK and studio workflows
   - Bundles reusable agent skills for common video-production tasks
+
+<a id="repo-hkuds--nanobot"></a>
+
+## [nanobot](https://github.com/HKUDS/nanobot)
+
+A self-hosted personal AI agent with browser, terminal, and chat-app interfaces, tool access, persistent memory, and scheduled automations.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-hkuds--nanobot)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-hkuds--nanobot) | [Agent Memory](../topics/agent-memory.md#repo-hkuds--nanobot) | [MCP](../topics/mcp.md#repo-hkuds--nanobot) | [Automation](../topics/automation.md#repo-hkuds--nanobot) | [Web UI](../topics/web-ui.md#repo-hkuds--nanobot) | [TUI](../topics/tui.md#repo-hkuds--nanobot) | [CLI](../topics/cli.md#repo-hkuds--nanobot) | [Multi Provider](../topics/multi-provider.md#repo-hkuds--nanobot) | [Local Models](../topics/local-models.md#repo-hkuds--nanobot) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--nanobot)
+- **Kind:** Application
+- **Best for:** Running a configurable personal assistant on a laptop or server; Connecting the same assistant to chat channels and local tools
+- **Languages:** Python, TypeScript
+- **License:** MIT
+- **Lifecycle:** Experimental
+- **GitHub stars:** 50,409
+
+**Key features**
+
+  - Bundled browser workbench and terminal UI
+  - Messaging integrations including Telegram, Discord, Slack, and others
+  - File and document tools, MCP servers, and plugins
+
+<a id="repo-humanlayer--skills"></a>
+
+## [HumanLayer Skills](https://github.com/humanlayer/skills)
+
+A collection of installable coding-agent skills for research-to-implementation workflows, visual explanations, pull requests, and repository-specific automation.
+
+- **Category:** [Developer Tools](../categories/developer-tools.md#repo-humanlayer--skills)
+- **Topics:** [Agent Skills](../topics/agent-skills.md#repo-humanlayer--skills) | [Coding Agents](../topics/coding-agents.md#repo-humanlayer--skills) | [Task Planning](../topics/task-planning.md#repo-humanlayer--skills) | [Code Review](../topics/code-review.md#repo-humanlayer--skills) | [Documentation](../topics/documentation.md#repo-humanlayer--skills) | [Visualization](../topics/visualization.md#repo-humanlayer--skills) | [Automation](../topics/automation.md#repo-humanlayer--skills)
+- **Kind:** Plugin
+- **Best for:** Developers adding reusable workflows to Claude Code; Using the documented RPI workflow in Claude Code or Codex
+- **Languages:** Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 5,982
+
+**Key features**
+
+  - RPI supports research, design discussion, PRD/TDD, and implementation from local artifacts
+  - Visual explanation and visual pull-request skills
+  - Skills for refining agent instructions and React prop types
 
 <a id="repo-hyhmrright--brooks-lint"></a>
 
@@ -962,6 +1004,27 @@ A native Rust terminal multiplexer for Windows that uses ConPTY directly, implem
   - Native Windows ConPTY implementation with psmux, pmux, and tmux command aliases
   - Reads tmux configuration and supports themes, mouse input, layouts, and copy mode
   - Persists sessions across terminal crashes and SSH disconnects
+
+<a id="repo-shanselman--sandbox-mcp"></a>
+
+## [sandbox-mcp](https://github.com/shanselman/sandbox-mcp)
+
+A Windows CLI and optional MCP server for deploying, driving, and inspecting applications in disposable Windows Sandbox machines.
+
+- **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-shanselman--sandbox-mcp)
+- **Topics:** [Testing](../topics/testing.md#repo-shanselman--sandbox-mcp) | [Sandboxing](../topics/sandboxing.md#repo-shanselman--sandbox-mcp) | [Computer Use](../topics/computer-use.md#repo-shanselman--sandbox-mcp) | [MCP](../topics/mcp.md#repo-shanselman--sandbox-mcp) | [CLI](../topics/cli.md#repo-shanselman--sandbox-mcp) | [Desktop Development](../topics/desktop-development.md#repo-shanselman--sandbox-mcp) | [Automation](../topics/automation.md#repo-shanselman--sandbox-mcp)
+- **Kind:** CLI
+- **Best for:** Testing Windows applications on a clean machine without development-machine prerequisites; Giving coding agents an isolated Windows desktop for GUI checks
+- **Languages:** JavaScript, PowerShell, C#
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 498
+
+**Key features**
+
+  - Shared engine behind the sbx CLI and MCP tools
+  - Native UI Automation, screenshots, recordings, and retained reports
+  - Dependency diagnosis with explicit runtime provisioning
 
 <a id="repo-shopify--roast"></a>
 

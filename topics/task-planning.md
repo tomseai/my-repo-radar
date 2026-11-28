@@ -2,12 +2,12 @@
 
 # Task Planning
 
-[Back to the main catalog](../README.md) | **23 repositories**
+[Back to the main catalog](../README.md) | **24 repositories**
 
 ## Primary categories represented
 
 - [AI and Automation](../categories/ai-and-automation.md) (19)
-- [Developer Tools](../categories/developer-tools.md) (1)
+- [Developer Tools](../categories/developer-tools.md) (2)
 - [Documentation and Learning](../categories/documentation-and-learning.md) (3)
 
 <a id="repo-addyosmani--agent-engineer"></a>
@@ -324,6 +324,27 @@ A Python CLI and template toolkit that initializes a repeatable spec-driven-deve
   - Specify CLI initializes project-local templates, workflows, and coding-agent integrations
   - Core agent commands cover constitution, specification, clarification, planning, tasks, analysis, implementation, and convergence
   - Integration management can list, install, switch, upgrade, and report managed integration state
+
+<a id="repo-humanlayer--skills"></a>
+
+## [HumanLayer Skills](https://github.com/humanlayer/skills)
+
+A collection of installable coding-agent skills for research-to-implementation workflows, visual explanations, pull requests, and repository-specific automation.
+
+- **Category:** [Developer Tools](../categories/developer-tools.md#repo-humanlayer--skills)
+- **Topics:** [Agent Skills](../topics/agent-skills.md#repo-humanlayer--skills) | [Coding Agents](../topics/coding-agents.md#repo-humanlayer--skills) | [Task Planning](../topics/task-planning.md#repo-humanlayer--skills) | [Code Review](../topics/code-review.md#repo-humanlayer--skills) | [Documentation](../topics/documentation.md#repo-humanlayer--skills) | [Visualization](../topics/visualization.md#repo-humanlayer--skills) | [Automation](../topics/automation.md#repo-humanlayer--skills)
+- **Kind:** Plugin
+- **Best for:** Developers adding reusable workflows to Claude Code; Using the documented RPI workflow in Claude Code or Codex
+- **Languages:** Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 5,982
+
+**Key features**
+
+  - RPI supports research, design discussion, PRD/TDD, and implementation from local artifacts
+  - Visual explanation and visual pull-request skills
+  - Skills for refining agent instructions and React prop types
 
 <a id="repo-levi-qiao--longgraph-skill"></a>
 

@@ -2,17 +2,17 @@
 
 # Testing
 
-[Back to the main catalog](../README.md) | **35 repositories**
+[Back to the main catalog](../README.md) | **37 repositories**
 
 ## Primary categories represented
 
 - [AI and Automation](../categories/ai-and-automation.md) (16)
 - [Application Frameworks](../categories/application-frameworks.md) (3)
 - [Developer Tools](../categories/developer-tools.md) (2)
-- [Documentation and Learning](../categories/documentation-and-learning.md) (4)
+- [Documentation and Learning](../categories/documentation-and-learning.md) (5)
 - [Frontend and Design](../categories/frontend-and-design.md) (1)
 - [Systems and Infrastructure](../categories/systems-and-infrastructure.md) (1)
-- [Testing and Quality](../categories/testing-and-quality.md) (8)
+- [Testing and Quality](../categories/testing-and-quality.md) (9)
 
 <a id="repo-addyosmani--agent-skills"></a>
 
@@ -160,6 +160,27 @@ Property-based testing tool that autonomously explores web and terminal interfac
   - Automated exploration of web interfaces
   - Property-based testing of terminal interfaces
   - Runs locally, in CI, and inside Antithesis
+
+<a id="repo-charlax--professional-programming"></a>
+
+## [Professional Programming](https://github.com/charlax/professional-programming)
+
+An opinionated collection of books, articles, talks, and practical references for improving software engineering practice.
+
+- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-charlax--professional-programming)
+- **Topics:** [Curated Lists](../topics/curated-lists.md#repo-charlax--professional-programming) | [Reference](../topics/reference.md#repo-charlax--professional-programming) | [Developer Productivity](../topics/developer-productivity.md#repo-charlax--professional-programming) | [Code Review](../topics/code-review.md#repo-charlax--professional-programming) | [Testing](../topics/testing.md#repo-charlax--professional-programming)
+- **Kind:** Curated List
+- **Best for:** Developers building a self-directed professional reading list; Finding references across architecture, delivery, and engineering careers
+- **Languages:** Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 51,707
+
+**Key features**
+
+  - Topic-organized links spanning technical and professional engineering skills
+  - Highlighted books and articles provide starting points
+  - Covers code review, testing, debugging, architecture, and team communication
 
 <a id="repo-cloakhq--cloakbrowser"></a>
 
@@ -643,6 +664,27 @@ A Rust command-line tool that compresses coding-agent command output and tracks 
   - Filters, groups, truncates, and deduplicates output from more than 100 supported developer commands
   - Provides compact wrappers for files, Git and GitHub CLI, tests, builds, linters, containers, cloud, and data commands
   - Installs hooks, plugins, or rules for supported coding assistants to rewrite eligible shell commands automatically
+
+<a id="repo-shanselman--sandbox-mcp"></a>
+
+## [sandbox-mcp](https://github.com/shanselman/sandbox-mcp)
+
+A Windows CLI and optional MCP server for deploying, driving, and inspecting applications in disposable Windows Sandbox machines.
+
+- **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-shanselman--sandbox-mcp)
+- **Topics:** [Testing](../topics/testing.md#repo-shanselman--sandbox-mcp) | [Sandboxing](../topics/sandboxing.md#repo-shanselman--sandbox-mcp) | [Computer Use](../topics/computer-use.md#repo-shanselman--sandbox-mcp) | [MCP](../topics/mcp.md#repo-shanselman--sandbox-mcp) | [CLI](../topics/cli.md#repo-shanselman--sandbox-mcp) | [Desktop Development](../topics/desktop-development.md#repo-shanselman--sandbox-mcp) | [Automation](../topics/automation.md#repo-shanselman--sandbox-mcp)
+- **Kind:** CLI
+- **Best for:** Testing Windows applications on a clean machine without development-machine prerequisites; Giving coding agents an isolated Windows desktop for GUI checks
+- **Languages:** JavaScript, PowerShell, C#
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 498
+
+**Key features**
+
+  - Shared engine behind the sbx CLI and MCP tools
+  - Native UI Automation, screenshots, recordings, and retained reports
+  - Dependency diagnosis with explicit runtime provisioning
 
 <a id="repo-statelyai--agent"></a>
 

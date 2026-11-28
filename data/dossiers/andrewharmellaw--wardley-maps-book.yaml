@@ -1,0 +1,62 @@
+schema_version: 2
+repository_id: "github:andrewharmellaw/wardley-maps-book"
+research:
+  state: "complete"
+  source_commit: "5d216e75776840a7b34f57f953ec4a0e4164d396"
+  bundle_collected_at: "2026-11-28T16:29:10.975Z"
+  researched_at: "2026-11-28T16:33:54Z"
+  confidence: "high"
+classification:
+  primary_category: "documentation-and-learning"
+  topics:
+    - "reference"
+    - "documentation"
+project:
+  name: "Wardley Maps Book"
+  kind: "documentation"
+  summary: "An AsciiDoc compilation of Simon Wardley's Wardley Maps essays for continuous reading and ebook generation."
+  best_for:
+    - "Readers learning Wardley Mapping from the original essay series"
+    - "Maintaining portable reading copies of the collected chapters"
+key_features:
+  - "Collects the original Medium essays into a single book structure"
+  - "Editable AsciiDoc chapters with accompanying illustrations"
+  - "Documents HTML, PDF, and Kindle MOBI generation"
+  - "Provides downloadable book builds through GitHub releases"
+usage:
+  interfaces:
+    - "Book sources"
+    - "HTML, PDF, and MOBI reading copies"
+  installation:
+    - "Read or download a book release"
+    - "Build sources with Asciidoctor and format-specific Ruby tools"
+  setup: "low"
+technology:
+  languages:
+    - "AsciiDoc"
+  notable_components:
+    - "Asciidoctor"
+    - "asciidoctor-pdf"
+    - "Asciidoctor EPUB3"
+license:
+  spdx: "CC-BY-SA-4.0"
+  name: "Creative Commons Attribution ShareAlike 4.0 International"
+  notes: "README and LICENCE.md identify the book's content license; preserve attribution and applicable share-alike terms."
+status:
+  lifecycle: "unknown"
+  archived: false
+  latest_release: null
+  latest_release_at: null
+strengths:
+  - "Collects a long essay series into a portable reading format"
+  - "Editable sources support alternative output formats"
+caveats:
+  - "This is a reading compilation, not an interactive mapping tool"
+  - "README lists broken MOBI cross-references and other formatting work"
+  - "Newest observed book release 0.19.2 is marked prerelease; no stable release is established"
+  - "Last imported push was in November 2025; ongoing maintenance is not established"
+sources:
+  - "https://raw.githubusercontent.com/andrewharmellaw/wardley-maps-book/5d216e75776840a7b34f57f953ec4a0e4164d396/README.md"
+  - "https://raw.githubusercontent.com/andrewharmellaw/wardley-maps-book/5d216e75776840a7b34f57f953ec4a0e4164d396/LICENCE.md"
+  - "https://raw.githubusercontent.com/andrewharmellaw/wardley-maps-book/5d216e75776840a7b34f57f953ec4a0e4164d396/CONTRIBUTING.md"
+  - "https://github.com/andrewharmellaw/wardley-maps-book/releases/tag/0.19.2"

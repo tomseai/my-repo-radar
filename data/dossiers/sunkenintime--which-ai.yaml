@@ -1,0 +1,64 @@
+schema_version: 2
+repository_id: "github:SunkenInTime/which-ai"
+research:
+  state: "complete"
+  source_commit: "7e6233a0b0849365cdee4d71e287731904132e71"
+  bundle_collected_at: "2026-11-28T16:29:27.525Z"
+  researched_at: "2026-11-28T16:33:54Z"
+  confidence: "medium"
+classification:
+  primary_category: "frontend-and-design"
+  topics:
+    - "evaluation"
+    - "llms"
+    - "code-generation"
+    - "frontend-development"
+    - "web-ui"
+    - "agent-skills"
+project:
+  name: "WhichAI.dev"
+  kind: "application"
+  summary: "A visual gallery for comparing AI-generated landing-page designs across models, repeated runs, and design-skill conditions."
+  best_for:
+    - "Visually comparing generated frontend designs for a shared brief"
+    - "Exploring how model and skill choices affect design output"
+key_features:
+  - "Gallery groups rendered outputs by model-run condition"
+  - "Side-by-side comparison of two runs with shareable URLs"
+  - "Subjective rankings include written design observations"
+  - "Lab Guess asks readers to identify the model from its output"
+usage:
+  interfaces:
+    - "Hosted web gallery"
+    - "Self-hosted Next.js application"
+  installation:
+    - "Browse whichai.dev"
+    - "Install source dependencies and use the package's Next.js development or build scripts"
+  setup: "low"
+technology:
+  languages:
+    - "TypeScript"
+  notable_components:
+    - "Next.js"
+    - "React"
+    - "Tailwind CSS"
+    - "Playwright preview and route tooling"
+license:
+  spdx: null
+  name: "No repository-wide license identified"
+  notes: "No repository-wide license was found in the retained tree or root package; bundled font notices do not establish reuse rights for the whole project."
+status:
+  lifecycle: "active"
+  archived: false
+  latest_release: null
+  latest_release_at: null
+strengths:
+  - "Exposes actual rendered designs rather than only aggregate scores"
+  - "Retains conditions and multiple attempts for direct visual comparison"
+caveats:
+  - "Rankings are subjective and the shared brief is narrow; this is not a general model-quality benchmark"
+  - "Repository-wide reuse rights are unclear despite publicly visible source"
+  - "Source scripts include preview tooling; the retained release feed has no entries"
+sources:
+  - "https://raw.githubusercontent.com/SunkenInTime/which-ai/7e6233a0b0849365cdee4d71e287731904132e71/README.md"
+  - "https://raw.githubusercontent.com/SunkenInTime/which-ai/7e6233a0b0849365cdee4d71e287731904132e71/package.json"

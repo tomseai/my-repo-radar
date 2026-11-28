@@ -2,44 +2,44 @@
 
 # AI and Automation
 
-[Back to the main catalog](../README.md) | **146 repositories**
+[Back to the main catalog](../README.md) | **150 repositories**
 
 ## Topics in this category
 
 - [Accessibility](../topics/accessibility.md) (1)
-- [Agent Development Environments](../topics/agent-development-environments.md) (2)
+- [Agent Development Environments](../topics/agent-development-environments.md) (3)
 - [Agent Frameworks](../topics/agent-frameworks.md) (19)
 - [Agent Governance](../topics/agent-governance.md) (9)
 - [Agent Harnesses](../topics/agent-harnesses.md) (16)
-- [Agent Memory](../topics/agent-memory.md) (26)
+- [Agent Memory](../topics/agent-memory.md) (28)
 - [Agent Orchestration](../topics/agent-orchestration.md) (37)
 - [Agent Protocols](../topics/agent-protocols.md) (6)
-- [Agent Skills](../topics/agent-skills.md) (46)
-- [AI Agents](../topics/ai-agents.md) (89)
-- [API Development](../topics/api-development.md) (3)
+- [Agent Skills](../topics/agent-skills.md) (47)
+- [AI Agents](../topics/ai-agents.md) (91)
+- [API Development](../topics/api-development.md) (4)
 - [Authentication](../topics/authentication.md) (5)
-- [Automation](../topics/automation.md) (33)
+- [Automation](../topics/automation.md) (34)
 - [Browser Automation](../topics/browser-automation.md) (10)
 - [Chat UI](../topics/chat-ui.md) (8)
-- [CLI](../topics/cli.md) (52)
+- [CLI](../topics/cli.md) (54)
 - [Code Generation](../topics/code-generation.md) (11)
-- [Code Review](../topics/code-review.md) (12)
+- [Code Review](../topics/code-review.md) (13)
 - [Codebase Indexing](../topics/codebase-indexing.md) (2)
 - [Codebase Search](../topics/codebase-search.md) (5)
-- [Coding Agents](../topics/coding-agents.md) (60)
+- [Coding Agents](../topics/coding-agents.md) (61)
 - [Computer Use](../topics/computer-use.md) (8)
 - [Containers](../topics/containers.md) (7)
 - [Context Engineering](../topics/context-engineering.md) (12)
 - [Cost Management](../topics/cost-management.md) (2)
 - [Cross Device](../topics/cross-device.md) (1)
-- [Data Processing](../topics/data-processing.md) (4)
+- [Data Processing](../topics/data-processing.md) (5)
 - [Databases](../topics/databases.md) (2)
 - [Debugging](../topics/debugging.md) (1)
 - [Deployment](../topics/deployment.md) (2)
 - [Design Systems](../topics/design-systems.md) (1)
-- [Desktop App](../topics/desktop-app.md) (15)
+- [Desktop App](../topics/desktop-app.md) (16)
 - [Developer Productivity](../topics/developer-productivity.md) (29)
-- [Document Processing](../topics/document-processing.md) (9)
+- [Document Processing](../topics/document-processing.md) (11)
 - [Documentation](../topics/documentation.md) (6)
 - [Evaluation](../topics/evaluation.md) (7)
 - [Frameworks](../topics/frameworks.md) (3)
@@ -49,17 +49,17 @@
 - [GitHub](../topics/github.md) (6)
 - [Libraries](../topics/libraries.md) (8)
 - [LLM Gateways](../topics/llm-gateways.md) (5)
-- [LLMs](../topics/llms.md) (50)
+- [LLMs](../topics/llms.md) (51)
 - [Local First](../topics/local-first.md) (13)
-- [Local Models](../topics/local-models.md) (8)
+- [Local Models](../topics/local-models.md) (9)
 - [Machine Learning](../topics/machine-learning.md) (6)
-- [MCP](../topics/mcp.md) (59)
+- [MCP](../topics/mcp.md) (61)
 - [Mobile App](../topics/mobile-app.md) (3)
 - [Mobile Development](../topics/mobile-development.md) (1)
 - [Model Routing](../topics/model-routing.md) (7)
 - [Multi Agent](../topics/multi-agent.md) (34)
-- [Multi Provider](../topics/multi-provider.md) (32)
-- [Multimodal](../topics/multimodal.md) (7)
+- [Multi Provider](../topics/multi-provider.md) (34)
+- [Multimodal](../topics/multimodal.md) (8)
 - [Observability](../topics/observability.md) (18)
 - [Open Source](../topics/open-source.md) (19)
 - [Parallel Agents](../topics/parallel-agents.md) (10)
@@ -70,9 +70,9 @@
 - [Realtime](../topics/realtime.md) (3)
 - [Remote Control](../topics/remote-control.md) (3)
 - [Sandboxing](../topics/sandboxing.md) (15)
-- [Search](../topics/search.md) (8)
+- [Search](../topics/search.md) (9)
 - [Security](../topics/security.md) (5)
-- [Self Hosted](../topics/self-hosted.md) (39)
+- [Self Hosted](../topics/self-hosted.md) (43)
 - [Spec Driven Development](../topics/spec-driven-development.md) (12)
 - [Speech to Text](../topics/speech-to-text.md) (4)
 - [Starter Templates](../topics/starter-templates.md) (2)
@@ -82,14 +82,14 @@
 - [Token Usage](../topics/token-usage.md) (5)
 - [Tool Use](../topics/tool-use.md) (22)
 - [Tracing](../topics/tracing.md) (2)
-- [TUI](../topics/tui.md) (5)
+- [TUI](../topics/tui.md) (6)
 - [UI Components](../topics/ui-components.md) (1)
 - [Visualization](../topics/visualization.md) (1)
 - [Voice Control](../topics/voice-control.md) (1)
 - [Web](../topics/web.md) (5)
 - [Web Scraping](../topics/web-scraping.md) (5)
 - [Web Search](../topics/web-search.md) (6)
-- [Web UI](../topics/web-ui.md) (31)
+- [Web UI](../topics/web-ui.md) (35)
 - [Worktrees](../topics/worktrees.md) (17)
 
 <a id="repo-777genius--agent-teams-ai"></a>
@@ -1436,6 +1436,69 @@ A local-first context-compression system for LLM applications and coding agents,
   - Exposes Python and TypeScript library integration paths
   - Runs as a local OpenAI-compatible proxy for no-code client changes
 
+<a id="repo-hkuds--deeptutor"></a>
+
+## [DeepTutor](https://github.com/HKUDS/DeepTutor)
+
+A self-hosted AI learning workspace combining source-grounded tutoring, reading, practice, research, and personalized agent memory.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-hkuds--deeptutor)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-hkuds--deeptutor) | [Document Processing](../topics/document-processing.md#repo-hkuds--deeptutor) | [Agent Memory](../topics/agent-memory.md#repo-hkuds--deeptutor) | [MCP](../topics/mcp.md#repo-hkuds--deeptutor) | [Agent Skills](../topics/agent-skills.md#repo-hkuds--deeptutor) | [Web UI](../topics/web-ui.md#repo-hkuds--deeptutor) | [Desktop App](../topics/desktop-app.md#repo-hkuds--deeptutor) | [CLI](../topics/cli.md#repo-hkuds--deeptutor) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--deeptutor)
+- **Kind:** Application
+- **Best for:** Learners organizing documents, tutoring, and practice by subject; Building a configurable AI study workspace with external tools and agents
+- **Languages:** Python, TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 63,971
+
+**Key features**
+
+  - Shared workspace for chat, books, reading, practice, notes, and learning paths
+  - Knowledge-base retrieval and source-linked citations for study materials
+  - Inspectable multi-level memory for learner personalization
+
+<a id="repo-hkuds--lightrag"></a>
+
+## [LightRAG](https://github.com/HKUDS/LightRAG)
+
+A retrieval-augmented generation framework combining knowledge graphs and vector search, with document ingestion, a Python SDK, REST API, and web interface.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-hkuds--lightrag)
+- **Topics:** [LLMs](../topics/llms.md#repo-hkuds--lightrag) | [Document Processing](../topics/document-processing.md#repo-hkuds--lightrag) | [Search](../topics/search.md#repo-hkuds--lightrag) | [Multimodal](../topics/multimodal.md#repo-hkuds--lightrag) | [Web UI](../topics/web-ui.md#repo-hkuds--lightrag) | [API Development](../topics/api-development.md#repo-hkuds--lightrag) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--lightrag) | [Data Processing](../topics/data-processing.md#repo-hkuds--lightrag)
+- **Kind:** Framework
+- **Best for:** Developers building document-grounded question-answering systems; Exploring graph-based retrieval with configurable models and storage
+- **Languages:** Python, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 40,923
+
+**Key features**
+
+  - Combines entity relationships and vector embeddings for retrieval
+  - Incremental document ingestion and selective deletion with graph updates
+  - Supports multiple parsers and chunking strategies for text and multimodal documents
+
+<a id="repo-hkuds--nanobot"></a>
+
+## [nanobot](https://github.com/HKUDS/nanobot)
+
+A self-hosted personal AI agent with browser, terminal, and chat-app interfaces, tool access, persistent memory, and scheduled automations.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-hkuds--nanobot)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-hkuds--nanobot) | [Agent Memory](../topics/agent-memory.md#repo-hkuds--nanobot) | [MCP](../topics/mcp.md#repo-hkuds--nanobot) | [Automation](../topics/automation.md#repo-hkuds--nanobot) | [Web UI](../topics/web-ui.md#repo-hkuds--nanobot) | [TUI](../topics/tui.md#repo-hkuds--nanobot) | [CLI](../topics/cli.md#repo-hkuds--nanobot) | [Multi Provider](../topics/multi-provider.md#repo-hkuds--nanobot) | [Local Models](../topics/local-models.md#repo-hkuds--nanobot) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--nanobot)
+- **Kind:** Application
+- **Best for:** Running a configurable personal assistant on a laptop or server; Connecting the same assistant to chat channels and local tools
+- **Languages:** Python, TypeScript
+- **License:** MIT
+- **Lifecycle:** Experimental
+- **GitHub stars:** 50,409
+
+**Key features**
+
+  - Bundled browser workbench and terminal UI
+  - Messaging integrations including Telegram, Discord, Slack, and others
+  - File and document tools, MCP servers, and plugins
+
 <a id="repo-intent-hq--intent"></a>
 
 ## [Intent](https://github.com/intent-hq/intent)
@@ -1792,6 +1855,27 @@ An open-source observability platform for AI agents that combines OpenTelemetry-
   - Auto-instruments supported AI SDKs and frameworks through OpenTelemetry-native tracing
   - Defines plain-language signals to detect agent behavior and notify Slack
   - Runs extensible evaluations locally or in CI/CD and compares results in the UI
+
+<a id="repo-lucasmeijer--agentsinthecloud"></a>
+
+## [AgentsInTheCloud](https://github.com/lucasmeijer/AgentsInTheCloud)
+
+A self-hosted environment for running cloud coding agents and evaluating their work, with a choice of model providers.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-lucasmeijer--agentsinthecloud)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-lucasmeijer--agentsinthecloud) | [Agent Development Environments](../topics/agent-development-environments.md#repo-lucasmeijer--agentsinthecloud) | [Self Hosted](../topics/self-hosted.md#repo-lucasmeijer--agentsinthecloud) | [Web UI](../topics/web-ui.md#repo-lucasmeijer--agentsinthecloud) | [Multi Provider](../topics/multi-provider.md#repo-lucasmeijer--agentsinthecloud) | [Code Review](../topics/code-review.md#repo-lucasmeijer--agentsinthecloud)
+- **Kind:** Application
+- **Best for:** Developers who want coding agents on their own Linux server
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 194
+
+**Key features**
+
+  - Run coding agents on a self-managed server
+  - Choose among model providers and agent implementations
+  - Inspect changes and files while evaluating agent work
 
 <a id="repo-m-bain--whisperx"></a>
 

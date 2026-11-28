@@ -1,0 +1,76 @@
+analysis:
+  state: "complete"
+  analyzed_at: "2026-11-28T16:33:54Z"
+  summary:
+    one_line: "A Windows CLI and optional MCP server for deploying, driving, and inspecting applications in disposable Windows Sandbox machines."
+    why_useful: "Fresh-machine testing separates application prerequisites from the developer's installed environment Evidence survives guest teardown and is available through both CLI and MCP"
+  classification:
+    state: "confirmed"
+    primary_category: "testing-and-quality"
+    topics:
+      - "testing"
+      - "sandboxing"
+      - "computer-use"
+      - "mcp"
+      - "cli"
+      - "desktop-development"
+      - "automation"
+    use_cases:
+      - "test-software"
+      - "improve-developer-workflow"
+    technologies:
+      - "javascript"
+      - "nodejs"
+      - "csharp"
+  evidence:
+    - {"claim":"A Windows CLI and optional MCP server for deploying, driving, and inspecting applications in disposable Windows Sandbox machines. Shared engine behind the sbx CLI and MCP tools; Native UI Automation, screenshots, recordings, and retained reports; Dependency diagnosis with explicit runtime provisioning; Installer/uninstaller snapshots and leftover detection; Selectable networking modes and heuristic file-behavior observations","source_type":"repository-file","url":"https://raw.githubusercontent.com/shanselman/sandbox-mcp/57db757610cc9bd937786c8db608868a92d09d68/README.md","checked_at":"2026-11-28","confidence":"high"}
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: "uncurated"
+  strengths: []
+  verdict: null
+id: "github:shanselman/sandbox-mcp"
+import:
+  github_snapshot:
+    archived: false
+    created_at: "2026-11-06T19:02:14Z"
+    default_branch: "main"
+    description: "Fresh, throwaway Windows machines for testing your apps: an MCP server and CLI that automate Windows Sandbox"
+    disabled: false
+    fetched_at: "2026-11-28T16:27:57.775Z"
+    fork: false
+    forks: 27
+    homepage: "https://shanselman.github.io/sandbox-mcp/"
+    latest_release: null
+    license_spdx: "MIT"
+    open_issues: 0
+    primary_language: "JavaScript"
+    pushed_at: "2026-11-15T22:34:43Z"
+    stars: 498
+    topics:
+      - "ai-agents"
+      - "mcp"
+      - "mcp-server"
+      - "testing"
+      - "ui-automation"
+      - "windows"
+      - "windows-sandbox"
+    updated_at: "2026-11-28T03:58:38Z"
+  sources:
+    - observed_at: "2026-11-22T18:12:28Z"
+      relation: "starred"
+      source_id: "github:user:tomseai:stars"
+      source_url: "https://github.com/tomseai?tab=stars"
+  state: "imported"
+repository:
+  aliases: []
+  github_node_id: "R_kgDOVliBlg"
+  host: "github.com"
+  name: "sandbox-mcp"
+  owner: "shanselman"
+  url: "https://github.com/shanselman/sandbox-mcp"
+version: 1

@@ -2,17 +2,17 @@
 
 # Web UI
 
-[Back to the main catalog](../README.md) | **63 repositories**
+[Back to the main catalog](../README.md) | **69 repositories**
 
 ## Primary categories represented
 
-- [AI and Automation](../categories/ai-and-automation.md) (31)
+- [AI and Automation](../categories/ai-and-automation.md) (35)
 - [Application Frameworks](../categories/application-frameworks.md) (1)
-- [Collaboration and Productivity](../categories/collaboration-and-productivity.md) (2)
+- [Collaboration and Productivity](../categories/collaboration-and-productivity.md) (3)
 - [Data and Databases](../categories/data-and-databases.md) (1)
 - [Developer Tools](../categories/developer-tools.md) (15)
 - [DevOps and Cloud](../categories/devops-and-cloud.md) (1)
-- [Frontend and Design](../categories/frontend-and-design.md) (4)
+- [Frontend and Design](../categories/frontend-and-design.md) (5)
 - [Platforms and Applications](../categories/platforms-and-applications.md) (7)
 - [Testing and Quality](../categories/testing-and-quality.md) (1)
 
@@ -604,6 +604,69 @@ A local-first CLI and set of dashboards that reads AI coding-tool session data f
   - Provides an interactive terminal dashboard, reports, JSON output, and a localhost web dashboard
   - Breaks down usage by task, model, tool, project, date range, and token category
 
+<a id="repo-hkuds--deeptutor"></a>
+
+## [DeepTutor](https://github.com/HKUDS/DeepTutor)
+
+A self-hosted AI learning workspace combining source-grounded tutoring, reading, practice, research, and personalized agent memory.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-hkuds--deeptutor)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-hkuds--deeptutor) | [Document Processing](../topics/document-processing.md#repo-hkuds--deeptutor) | [Agent Memory](../topics/agent-memory.md#repo-hkuds--deeptutor) | [MCP](../topics/mcp.md#repo-hkuds--deeptutor) | [Agent Skills](../topics/agent-skills.md#repo-hkuds--deeptutor) | [Web UI](../topics/web-ui.md#repo-hkuds--deeptutor) | [Desktop App](../topics/desktop-app.md#repo-hkuds--deeptutor) | [CLI](../topics/cli.md#repo-hkuds--deeptutor) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--deeptutor)
+- **Kind:** Application
+- **Best for:** Learners organizing documents, tutoring, and practice by subject; Building a configurable AI study workspace with external tools and agents
+- **Languages:** Python, TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 63,971
+
+**Key features**
+
+  - Shared workspace for chat, books, reading, practice, notes, and learning paths
+  - Knowledge-base retrieval and source-linked citations for study materials
+  - Inspectable multi-level memory for learner personalization
+
+<a id="repo-hkuds--lightrag"></a>
+
+## [LightRAG](https://github.com/HKUDS/LightRAG)
+
+A retrieval-augmented generation framework combining knowledge graphs and vector search, with document ingestion, a Python SDK, REST API, and web interface.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-hkuds--lightrag)
+- **Topics:** [LLMs](../topics/llms.md#repo-hkuds--lightrag) | [Document Processing](../topics/document-processing.md#repo-hkuds--lightrag) | [Search](../topics/search.md#repo-hkuds--lightrag) | [Multimodal](../topics/multimodal.md#repo-hkuds--lightrag) | [Web UI](../topics/web-ui.md#repo-hkuds--lightrag) | [API Development](../topics/api-development.md#repo-hkuds--lightrag) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--lightrag) | [Data Processing](../topics/data-processing.md#repo-hkuds--lightrag)
+- **Kind:** Framework
+- **Best for:** Developers building document-grounded question-answering systems; Exploring graph-based retrieval with configurable models and storage
+- **Languages:** Python, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 40,923
+
+**Key features**
+
+  - Combines entity relationships and vector embeddings for retrieval
+  - Incremental document ingestion and selective deletion with graph updates
+  - Supports multiple parsers and chunking strategies for text and multimodal documents
+
+<a id="repo-hkuds--nanobot"></a>
+
+## [nanobot](https://github.com/HKUDS/nanobot)
+
+A self-hosted personal AI agent with browser, terminal, and chat-app interfaces, tool access, persistent memory, and scheduled automations.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-hkuds--nanobot)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-hkuds--nanobot) | [Agent Memory](../topics/agent-memory.md#repo-hkuds--nanobot) | [MCP](../topics/mcp.md#repo-hkuds--nanobot) | [Automation](../topics/automation.md#repo-hkuds--nanobot) | [Web UI](../topics/web-ui.md#repo-hkuds--nanobot) | [TUI](../topics/tui.md#repo-hkuds--nanobot) | [CLI](../topics/cli.md#repo-hkuds--nanobot) | [Multi Provider](../topics/multi-provider.md#repo-hkuds--nanobot) | [Local Models](../topics/local-models.md#repo-hkuds--nanobot) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--nanobot)
+- **Kind:** Application
+- **Best for:** Running a configurable personal assistant on a laptop or server; Connecting the same assistant to chat channels and local tools
+- **Languages:** Python, TypeScript
+- **License:** MIT
+- **Lifecycle:** Experimental
+- **GitHub stars:** 50,409
+
+**Key features**
+
+  - Bundled browser workbench and terminal UI
+  - Messaging integrations including Telegram, Discord, Slack, and others
+  - File and document tools, MCP servers, and plugins
+
 <a id="repo-intent-hq--intent"></a>
 
 ## [Intent](https://github.com/intent-hq/intent)
@@ -709,6 +772,27 @@ A workspace for building, scheduling, and collaborating with AI agent teams, wit
   - Agent Groups for parallel, task-oriented collaboration
   - Shared pages, projects, workspaces, and scheduled runs
 
+<a id="repo-lucasmeijer--agentsinthecloud"></a>
+
+## [AgentsInTheCloud](https://github.com/lucasmeijer/AgentsInTheCloud)
+
+A self-hosted environment for running cloud coding agents and evaluating their work, with a choice of model providers.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-lucasmeijer--agentsinthecloud)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-lucasmeijer--agentsinthecloud) | [Agent Development Environments](../topics/agent-development-environments.md#repo-lucasmeijer--agentsinthecloud) | [Self Hosted](../topics/self-hosted.md#repo-lucasmeijer--agentsinthecloud) | [Web UI](../topics/web-ui.md#repo-lucasmeijer--agentsinthecloud) | [Multi Provider](../topics/multi-provider.md#repo-lucasmeijer--agentsinthecloud) | [Code Review](../topics/code-review.md#repo-lucasmeijer--agentsinthecloud)
+- **Kind:** Application
+- **Best for:** Developers who want coding agents on their own Linux server
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 194
+
+**Key features**
+
+  - Run coding agents on a self-managed server
+  - Choose among model providers and agent implementations
+  - Inspect changes and files while evaluating agent work
+
 <a id="repo-mapletechlabs--hazel"></a>
 
 ## [Hazel Chat](https://github.com/MapleTechLabs/hazel)
@@ -729,6 +813,27 @@ A team chat application with channels and direct messages, a Foldkit web interfa
   - Real-time channels and direct messages with presence and typing indicators
   - Emoji reactions, pinned messages, file attachments, and notifications
   - Type-safe Effect RPC for client-server communication
+
+<a id="repo-markmap--markmap"></a>
+
+## [Markmap](https://github.com/markmap/markmap)
+
+A set of tools and libraries that turn Markdown headings and lists into interactive mind maps for the web, applications, and command line.
+
+- **Category:** [Collaboration and Productivity](../categories/collaboration-and-productivity.md#repo-markmap--markmap)
+- **Topics:** [Visualization](../topics/visualization.md#repo-markmap--markmap) | [Documentation](../topics/documentation.md#repo-markmap--markmap) | [Libraries](../topics/libraries.md#repo-markmap--markmap) | [CLI](../topics/cli.md#repo-markmap--markmap) | [Web UI](../topics/web-ui.md#repo-markmap--markmap)
+- **Kind:** Monorepo
+- **Best for:** Visualizing structured Markdown notes and documents; Embedding interactive mind maps into web tools
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 13,309
+
+**Key features**
+
+  - Fold, pan, and zoom branches with notes in popovers
+  - Themes, layouts, rich Markdown content, and document-level options
+  - SVG and canvas renderers with SVG and PNG export
 
 <a id="repo-mgechev--skillgrade"></a>
 
@@ -1128,6 +1233,27 @@ An AI-powered browser development agent that prompts, runs, edits, and deploys f
   - Gives an AI model control of the project filesystem, Node.js server, package manager, terminal, and browser console
   - Uses WebContainers to install npm packages and run Node.js-based development stacks in the browser
   - Supports prompting, editing, running, sharing, and deploying full-stack applications from the web interface
+
+<a id="repo-sunkenintime--which-ai"></a>
+
+## [WhichAI.dev](https://github.com/SunkenInTime/which-ai)
+
+A visual gallery for comparing AI-generated landing-page designs across models, repeated runs, and design-skill conditions.
+
+- **Category:** [Frontend and Design](../categories/frontend-and-design.md#repo-sunkenintime--which-ai)
+- **Topics:** [Evaluation](../topics/evaluation.md#repo-sunkenintime--which-ai) | [LLMs](../topics/llms.md#repo-sunkenintime--which-ai) | [Code Generation](../topics/code-generation.md#repo-sunkenintime--which-ai) | [Frontend Development](../topics/frontend-development.md#repo-sunkenintime--which-ai) | [Web UI](../topics/web-ui.md#repo-sunkenintime--which-ai) | [Agent Skills](../topics/agent-skills.md#repo-sunkenintime--which-ai)
+- **Kind:** Application
+- **Best for:** Visually comparing generated frontend designs for a shared brief; Exploring how model and skill choices affect design output
+- **Languages:** TypeScript
+- **License:** No repository-wide license identified
+- **Lifecycle:** Active
+- **GitHub stars:** 152
+
+**Key features**
+
+  - Gallery groups rendered outputs by model-run condition
+  - Side-by-side comparison of two runs with shareable URLs
+  - Subjective rankings include written design observations
 
 <a id="repo-superbasedapp--observer"></a>
 

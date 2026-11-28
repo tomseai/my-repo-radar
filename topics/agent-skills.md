@@ -2,17 +2,17 @@
 
 # Agent Skills
 
-[Back to the main catalog](../README.md) | **77 repositories**
+[Back to the main catalog](../README.md) | **81 repositories**
 
 ## Primary categories represented
 
-- [AI and Automation](../categories/ai-and-automation.md) (46)
+- [AI and Automation](../categories/ai-and-automation.md) (47)
 - [Application Frameworks](../categories/application-frameworks.md) (2)
-- [Developer Tools](../categories/developer-tools.md) (4)
+- [Developer Tools](../categories/developer-tools.md) (5)
 - [Documentation and Learning](../categories/documentation-and-learning.md) (14)
-- [Frontend and Design](../categories/frontend-and-design.md) (3)
+- [Frontend and Design](../categories/frontend-and-design.md) (4)
 - [Platforms and Applications](../categories/platforms-and-applications.md) (3)
-- [Security and Privacy](../categories/security-and-privacy.md) (1)
+- [Security and Privacy](../categories/security-and-privacy.md) (2)
 - [Testing and Quality](../categories/testing-and-quality.md) (4)
 
 <a id="repo-addyosmani--agent-engineer"></a>
@@ -287,6 +287,27 @@ An open-source coding-agent suite offering an IDE extension, terminal CLI, deskt
   - Offers a terminal CLI with interactive, headless, JSON-output, and CI/CD-oriented operation
   - Provides IDE workflows for coordinated code changes, terminal commands, checkpoints, and reviewable diffs
   - Supports plan and act modes, with approvals by default and optional auto-approval
+
+<a id="repo-cloudflare--security-audit-skill"></a>
+
+## [security-audit](https://github.com/cloudflare/security-audit-skill)
+
+A coding-agent skill for multi-phase security audits, using isolated agents to investigate, verify, and report source-grounded findings.
+
+- **Category:** [Security and Privacy](../categories/security-and-privacy.md#repo-cloudflare--security-audit-skill)
+- **Topics:** [Security](../topics/security.md#repo-cloudflare--security-audit-skill) | [Agent Skills](../topics/agent-skills.md#repo-cloudflare--security-audit-skill) | [Coding Agents](../topics/coding-agents.md#repo-cloudflare--security-audit-skill) | [Multi Agent](../topics/multi-agent.md#repo-cloudflare--security-audit-skill) | [Code Review](../topics/code-review.md#repo-cloudflare--security-audit-skill)
+- **Kind:** Plugin
+- **Best for:** Teams auditing a codebase with a tool-using coding agent
+- **Languages:** JavaScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 79,500
+
+**Key features**
+
+  - Reconnaissance and a coverage ledger guide isolated hunting agents
+  - Fresh verifiers challenge candidates and independently check final records
+  - Structured findings distinguish confirmed, unresolved, and rejected candidates
 
 <a id="repo-code-yeongyu--oh-my-openagent"></a>
 
@@ -749,6 +770,48 @@ A deterministic HTML and CSS video framework with a local CLI, preview and rende
   - Renders HTML, CSS, media, and seekable animations to MP4 deterministically
   - Provides init, preview, and render commands plus SDK and studio workflows
   - Bundles reusable agent skills for common video-production tasks
+
+<a id="repo-hkuds--deeptutor"></a>
+
+## [DeepTutor](https://github.com/HKUDS/DeepTutor)
+
+A self-hosted AI learning workspace combining source-grounded tutoring, reading, practice, research, and personalized agent memory.
+
+- **Category:** [AI and Automation](../categories/ai-and-automation.md#repo-hkuds--deeptutor)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-hkuds--deeptutor) | [Document Processing](../topics/document-processing.md#repo-hkuds--deeptutor) | [Agent Memory](../topics/agent-memory.md#repo-hkuds--deeptutor) | [MCP](../topics/mcp.md#repo-hkuds--deeptutor) | [Agent Skills](../topics/agent-skills.md#repo-hkuds--deeptutor) | [Web UI](../topics/web-ui.md#repo-hkuds--deeptutor) | [Desktop App](../topics/desktop-app.md#repo-hkuds--deeptutor) | [CLI](../topics/cli.md#repo-hkuds--deeptutor) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--deeptutor)
+- **Kind:** Application
+- **Best for:** Learners organizing documents, tutoring, and practice by subject; Building a configurable AI study workspace with external tools and agents
+- **Languages:** Python, TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 63,971
+
+**Key features**
+
+  - Shared workspace for chat, books, reading, practice, notes, and learning paths
+  - Knowledge-base retrieval and source-linked citations for study materials
+  - Inspectable multi-level memory for learner personalization
+
+<a id="repo-humanlayer--skills"></a>
+
+## [HumanLayer Skills](https://github.com/humanlayer/skills)
+
+A collection of installable coding-agent skills for research-to-implementation workflows, visual explanations, pull requests, and repository-specific automation.
+
+- **Category:** [Developer Tools](../categories/developer-tools.md#repo-humanlayer--skills)
+- **Topics:** [Agent Skills](../topics/agent-skills.md#repo-humanlayer--skills) | [Coding Agents](../topics/coding-agents.md#repo-humanlayer--skills) | [Task Planning](../topics/task-planning.md#repo-humanlayer--skills) | [Code Review](../topics/code-review.md#repo-humanlayer--skills) | [Documentation](../topics/documentation.md#repo-humanlayer--skills) | [Visualization](../topics/visualization.md#repo-humanlayer--skills) | [Automation](../topics/automation.md#repo-humanlayer--skills)
+- **Kind:** Plugin
+- **Best for:** Developers adding reusable workflows to Claude Code; Using the documented RPI workflow in Claude Code or Codex
+- **Languages:** Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 5,982
+
+**Key features**
+
+  - RPI supports research, design discussion, PRD/TDD, and implementation from local artifacts
+  - Visual explanation and visual pull-request skills
+  - Skills for refining agent instructions and React prop types
 
 <a id="repo-hyhmrright--brooks-lint"></a>
 
@@ -1421,6 +1484,27 @@ A TypeScript reactive UI framework centered on JavaScript modules, tagged templa
   - Core package for reactive state, tagged-template rendering, and components
   - Separate framework package for asynchronous components and rendering boundaries
   - SSR package for rendering HTML and serializing asynchronous payloads
+
+<a id="repo-sunkenintime--which-ai"></a>
+
+## [WhichAI.dev](https://github.com/SunkenInTime/which-ai)
+
+A visual gallery for comparing AI-generated landing-page designs across models, repeated runs, and design-skill conditions.
+
+- **Category:** [Frontend and Design](../categories/frontend-and-design.md#repo-sunkenintime--which-ai)
+- **Topics:** [Evaluation](../topics/evaluation.md#repo-sunkenintime--which-ai) | [LLMs](../topics/llms.md#repo-sunkenintime--which-ai) | [Code Generation](../topics/code-generation.md#repo-sunkenintime--which-ai) | [Frontend Development](../topics/frontend-development.md#repo-sunkenintime--which-ai) | [Web UI](../topics/web-ui.md#repo-sunkenintime--which-ai) | [Agent Skills](../topics/agent-skills.md#repo-sunkenintime--which-ai)
+- **Kind:** Application
+- **Best for:** Visually comparing generated frontend designs for a shared brief; Exploring how model and skill choices affect design output
+- **Languages:** TypeScript
+- **License:** No repository-wide license identified
+- **Lifecycle:** Active
+- **GitHub stars:** 152
+
+**Key features**
+
+  - Gallery groups rendered outputs by model-run condition
+  - Side-by-side comparison of two runs with shareable URLs
+  - Subjective rankings include written design observations
 
 <a id="repo-t3dotgg--tstack"></a>
 

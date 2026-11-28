@@ -2,17 +2,17 @@
 
 # Frontend and Design
 
-[Back to the main catalog](../README.md) | **23 repositories**
+[Back to the main catalog](../README.md) | **25 repositories**
 
 ## Topics in this category
 
 - [Accessibility](../topics/accessibility.md) (4)
-- [Agent Skills](../topics/agent-skills.md) (3)
+- [Agent Skills](../topics/agent-skills.md) (4)
 - [AI Agents](../topics/ai-agents.md) (3)
 - [Automation](../topics/automation.md) (1)
 - [Chat UI](../topics/chat-ui.md) (2)
 - [CLI](../topics/cli.md) (3)
-- [Code Generation](../topics/code-generation.md) (2)
+- [Code Generation](../topics/code-generation.md) (3)
 - [Code Review](../topics/code-review.md) (1)
 - [Coding Agents](../topics/coding-agents.md) (2)
 - [Curated Lists](../topics/curated-lists.md) (1)
@@ -20,27 +20,28 @@
 - [Desktop App](../topics/desktop-app.md) (2)
 - [Developer Productivity](../topics/developer-productivity.md) (1)
 - [Documentation](../topics/documentation.md) (1)
+- [Evaluation](../topics/evaluation.md) (1)
 - [Forms](../topics/forms.md) (1)
 - [Frameworks](../topics/frameworks.md) (2)
-- [Frontend Development](../topics/frontend-development.md) (16)
+- [Frontend Development](../topics/frontend-development.md) (18)
 - [Generative UI](../topics/generative-ui.md) (3)
 - [Git](../topics/git.md) (1)
-- [Libraries](../topics/libraries.md) (11)
-- [LLMs](../topics/llms.md) (3)
+- [Libraries](../topics/libraries.md) (12)
+- [LLMs](../topics/llms.md) (4)
 - [Local First](../topics/local-first.md) (2)
 - [MCP](../topics/mcp.md) (4)
 - [Multimodal](../topics/multimodal.md) (1)
 - [Observability](../topics/observability.md) (1)
 - [Open Source](../topics/open-source.md) (3)
 - [Performance](../topics/performance.md) (1)
-- [Realtime Collaboration](../topics/realtime-collaboration.md) (1)
+- [Realtime Collaboration](../topics/realtime-collaboration.md) (2)
 - [Reference](../topics/reference.md) (1)
 - [Testing](../topics/testing.md) (1)
 - [Tool Use](../topics/tool-use.md) (2)
-- [UI Components](../topics/ui-components.md) (10)
+- [UI Components](../topics/ui-components.md) (11)
 - [Visualization](../topics/visualization.md) (5)
 - [Web](../topics/web.md) (10)
-- [Web UI](../topics/web-ui.md) (4)
+- [Web UI](../topics/web-ui.md) (5)
 
 <a id="repo-addyosmani--tunnel-bear-login"></a>
 
@@ -483,6 +484,27 @@ An Angular monorepo for accessible headless UI primitives, copy-paste shadcn-sty
   - Headless, accessible behavior primitives in @spartan-ng/brain
   - Copy-paste helm styles that remain owned by the application
 
+<a id="repo-sunkenintime--which-ai"></a>
+
+## [WhichAI.dev](https://github.com/SunkenInTime/which-ai)
+
+A visual gallery for comparing AI-generated landing-page designs across models, repeated runs, and design-skill conditions.
+
+- **Category:** [Frontend and Design](../categories/frontend-and-design.md#repo-sunkenintime--which-ai)
+- **Topics:** [Evaluation](../topics/evaluation.md#repo-sunkenintime--which-ai) | [LLMs](../topics/llms.md#repo-sunkenintime--which-ai) | [Code Generation](../topics/code-generation.md#repo-sunkenintime--which-ai) | [Frontend Development](../topics/frontend-development.md#repo-sunkenintime--which-ai) | [Web UI](../topics/web-ui.md#repo-sunkenintime--which-ai) | [Agent Skills](../topics/agent-skills.md#repo-sunkenintime--which-ai)
+- **Kind:** Application
+- **Best for:** Visually comparing generated frontend designs for a shared brief; Exploring how model and skill choices affect design output
+- **Languages:** TypeScript
+- **License:** No repository-wide license identified
+- **Lifecycle:** Active
+- **GitHub stars:** 152
+
+**Key features**
+
+  - Gallery groups rendered outputs by model-run condition
+  - Side-by-side comparison of two runs with shareable URLs
+  - Subjective rankings include written design observations
+
 <a id="repo-swyxio--spark-joy"></a>
 
 ## [Spark Joy](https://github.com/swyxio/spark-joy)
@@ -503,6 +525,27 @@ A large, hand-curated README index of resources for adding visual flair, usabili
   - Organizes linked resources by CSS frameworks, layout, typography, color, and backgrounds
   - Covers icons, diagrams, illustrations, stock media, and SVG or graphics tools
   - Includes references for form controls, charts, dashboards, and React components
+
+<a id="repo-ueberdosis--tiptap"></a>
+
+## [Tiptap](https://github.com/ueberdosis/tiptap)
+
+A headless rich-text editor framework built on ProseMirror, with extensible document structures and integrations for React, Vue, and plain JavaScript.
+
+- **Category:** [Frontend and Design](../categories/frontend-and-design.md#repo-ueberdosis--tiptap)
+- **Topics:** [UI Components](../topics/ui-components.md#repo-ueberdosis--tiptap) | [Frontend Development](../topics/frontend-development.md#repo-ueberdosis--tiptap) | [Libraries](../topics/libraries.md#repo-ueberdosis--tiptap) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-ueberdosis--tiptap)
+- **Kind:** Library
+- **Best for:** Building a custom rich-text or block editor inside a web application; Adding collaborative document editing with a separately configured backend
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 39,157
+
+**Key features**
+
+  - Headless editor leaves toolbar and visual design to the application
+  - Extension-based document nodes and configurable editing behavior
+  - React, Vue, and framework-independent integrations
 
 <a id="repo-vercel--ai-elements"></a>
 

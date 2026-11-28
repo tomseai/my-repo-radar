@@ -1,0 +1,61 @@
+schema_version: 2
+repository_id: "github:pberry/rewilding-software-engineering-book"
+research:
+  state: "complete"
+  source_commit: "6e8558ed732f1c14cedcb9e0c7b491a29a822116"
+  bundle_collected_at: "2026-11-28T16:29:19.920Z"
+  researched_at: "2026-11-28T16:33:54Z"
+  confidence: "medium"
+classification:
+  primary_category: "documentation-and-learning"
+  topics:
+    - "reference"
+    - "documentation"
+    - "developer-productivity"
+project:
+  name: "Rewilding Software Engineering Book"
+  kind: "documentation"
+  summary: "An AsciiDoc compilation of Tudor Girba and Simon Wardley's Rewilding Software Engineering essays with editable chapters and book-generation instructions."
+  best_for:
+    - "Reading the essay series as a collected book"
+    - "Maintaining or adapting an offline reading edition"
+key_features:
+  - "Collects the authors' Medium posts into chapter sources"
+  - "Retains illustrations alongside editable AsciiDoc content"
+  - "Documents HTML and PDF generation with Asciidoctor"
+  - "Release 1.1.0 and the retained tree include chapter six"
+usage:
+  interfaces:
+    - "Book sources"
+    - "HTML and PDF output"
+  installation:
+    - "Download a release or read the source chapters"
+    - "Build with Asciidoctor and asciidoctor-pdf"
+  setup: "low"
+technology:
+  languages:
+    - "AsciiDoc"
+  notable_components:
+    - "Asciidoctor"
+    - "asciidoctor-pdf"
+license:
+  spdx: "CC-BY-SA-4.0"
+  name: "Creative Commons Attribution ShareAlike 4.0 International"
+  notes: "README and LICENCE.md identify the content license; attribution and applicable share-alike conditions apply."
+status:
+  lifecycle: "unknown"
+  archived: false
+  latest_release: "1.1.0"
+  latest_release_at: "2026-01-18"
+strengths:
+  - "Makes a dispersed essay series available as editable book sources"
+  - "Supports portable reading output without a hosted service"
+caveats:
+  - "README build examples still name wardley-maps-book.adoc rather than this book's spine; check the source tree before building"
+  - "This is a compilation, not an interactive tool or a complete software engineering course"
+  - "Last imported push was in January 2026; ongoing maintenance is not established"
+sources:
+  - "https://raw.githubusercontent.com/pberry/rewilding-software-engineering-book/6e8558ed732f1c14cedcb9e0c7b491a29a822116/README.md"
+  - "https://raw.githubusercontent.com/pberry/rewilding-software-engineering-book/6e8558ed732f1c14cedcb9e0c7b491a29a822116/LICENCE.md"
+  - "https://raw.githubusercontent.com/pberry/rewilding-software-engineering-book/6e8558ed732f1c14cedcb9e0c7b491a29a822116/CONTRIBUTING.md"
+  - "https://github.com/pberry/rewilding-software-engineering-book/releases/tag/1.1.0"

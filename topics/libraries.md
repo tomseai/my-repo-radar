@@ -2,17 +2,17 @@
 
 # Libraries
 
-[Back to the main catalog](../README.md) | **39 repositories**
+[Back to the main catalog](../README.md) | **41 repositories**
 
 ## Primary categories represented
 
 - [AI and Automation](../categories/ai-and-automation.md) (8)
 - [Application Frameworks](../categories/application-frameworks.md) (6)
 - [Backend and APIs](../categories/backend-and-apis.md) (1)
-- [Collaboration and Productivity](../categories/collaboration-and-productivity.md) (2)
+- [Collaboration and Productivity](../categories/collaboration-and-productivity.md) (3)
 - [Developer Tools](../categories/developer-tools.md) (6)
 - [Documentation and Learning](../categories/documentation-and-learning.md) (1)
-- [Frontend and Design](../categories/frontend-and-design.md) (11)
+- [Frontend and Design](../categories/frontend-and-design.md) (12)
 - [Security and Privacy](../categories/security-and-privacy.md) (1)
 - [Systems and Infrastructure](../categories/systems-and-infrastructure.md) (1)
 - [Testing and Quality](../categories/testing-and-quality.md) (2)
@@ -542,6 +542,27 @@ A collaboration SDK and hosted infrastructure for adding realtime synchronizatio
   - Supplies React, JavaScript, Node, REST, Python, and Yjs integrations, plus packages for React Flow, CodeMirror, and ProseMirror
   - Includes collaborative UI components and presence, storage, and room primitives
 
+<a id="repo-markmap--markmap"></a>
+
+## [Markmap](https://github.com/markmap/markmap)
+
+A set of tools and libraries that turn Markdown headings and lists into interactive mind maps for the web, applications, and command line.
+
+- **Category:** [Collaboration and Productivity](../categories/collaboration-and-productivity.md#repo-markmap--markmap)
+- **Topics:** [Visualization](../topics/visualization.md#repo-markmap--markmap) | [Documentation](../topics/documentation.md#repo-markmap--markmap) | [Libraries](../topics/libraries.md#repo-markmap--markmap) | [CLI](../topics/cli.md#repo-markmap--markmap) | [Web UI](../topics/web-ui.md#repo-markmap--markmap)
+- **Kind:** Monorepo
+- **Best for:** Visualizing structured Markdown notes and documents; Embedding interactive mind maps into web tools
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 13,309
+
+**Key features**
+
+  - Fold, pan, and zoom branches with notes in popovers
+  - Themes, layouts, rich Markdown content, and document-level options
+  - SVG and canvas renderers with SVG and PNG export
+
 <a id="repo-microsoft--copilot-sdk"></a>
 
 ## [Microsoft Copilot SDK](https://github.com/microsoft/copilot-sdk)
@@ -793,6 +814,27 @@ An ESM package of essential and utility TypeScript definitions for composing str
   - Provides essential, primitive, and utility type definitions
   - Includes deep object, key-selection, union, and conditional type helpers
   - Exposes the main type collection and a globals entry point
+
+<a id="repo-ueberdosis--tiptap"></a>
+
+## [Tiptap](https://github.com/ueberdosis/tiptap)
+
+A headless rich-text editor framework built on ProseMirror, with extensible document structures and integrations for React, Vue, and plain JavaScript.
+
+- **Category:** [Frontend and Design](../categories/frontend-and-design.md#repo-ueberdosis--tiptap)
+- **Topics:** [UI Components](../topics/ui-components.md#repo-ueberdosis--tiptap) | [Frontend Development](../topics/frontend-development.md#repo-ueberdosis--tiptap) | [Libraries](../topics/libraries.md#repo-ueberdosis--tiptap) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-ueberdosis--tiptap)
+- **Kind:** Library
+- **Best for:** Building a custom rich-text or block editor inside a web application; Adding collaborative document editing with a separately configured backend
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 39,157
+
+**Key features**
+
+  - Headless editor leaves toolbar and visual design to the application
+  - Extension-based document nodes and configurable editing behavior
+  - React, Vue, and framework-independent integrations
 
 <a id="repo-vercel--ai-elements"></a>
 

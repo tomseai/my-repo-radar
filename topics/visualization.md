@@ -2,12 +2,13 @@
 
 # Visualization
 
-[Back to the main catalog](../README.md) | **15 repositories**
+[Back to the main catalog](../README.md) | **17 repositories**
 
 ## Primary categories represented
 
 - [AI and Automation](../categories/ai-and-automation.md) (1)
-- [Developer Tools](../categories/developer-tools.md) (7)
+- [Collaboration and Productivity](../categories/collaboration-and-productivity.md) (1)
+- [Developer Tools](../categories/developer-tools.md) (8)
 - [Frontend and Design](../categories/frontend-and-design.md) (5)
 - [Systems and Infrastructure](../categories/systems-and-infrastructure.md) (1)
 - [Testing and Quality](../categories/testing-and-quality.md) (1)
@@ -201,6 +202,27 @@ A Python CLI and coding-assistant skill that maps code and selected project mate
   - Produces graph.json, GRAPH_REPORT.md, and an interactive graph.html view
   - Queries, explains, and traces shortest paths between graph concepts
 
+<a id="repo-humanlayer--skills"></a>
+
+## [HumanLayer Skills](https://github.com/humanlayer/skills)
+
+A collection of installable coding-agent skills for research-to-implementation workflows, visual explanations, pull requests, and repository-specific automation.
+
+- **Category:** [Developer Tools](../categories/developer-tools.md#repo-humanlayer--skills)
+- **Topics:** [Agent Skills](../topics/agent-skills.md#repo-humanlayer--skills) | [Coding Agents](../topics/coding-agents.md#repo-humanlayer--skills) | [Task Planning](../topics/task-planning.md#repo-humanlayer--skills) | [Code Review](../topics/code-review.md#repo-humanlayer--skills) | [Documentation](../topics/documentation.md#repo-humanlayer--skills) | [Visualization](../topics/visualization.md#repo-humanlayer--skills) | [Automation](../topics/automation.md#repo-humanlayer--skills)
+- **Kind:** Plugin
+- **Best for:** Developers adding reusable workflows to Claude Code; Using the documented RPI workflow in Claude Code or Codex
+- **Languages:** Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 5,982
+
+**Key features**
+
+  - RPI supports research, design discussion, PRD/TDD, and implementation from local artifacts
+  - Visual explanation and visual pull-request skills
+  - Skills for refining agent instructions and React prop types
+
 <a id="repo-hyhmrright--brooks-lint"></a>
 
 ## [brooks-lint](https://github.com/hyhmrright/brooks-lint)
@@ -263,6 +285,27 @@ A modeling language and toolchain for generating software architecture diagrams 
   - Architecture modeling inspired by C4 and Structurizr DSL
   - Custom element types and notation
   - Arbitrary nesting levels in architecture models
+
+<a id="repo-markmap--markmap"></a>
+
+## [Markmap](https://github.com/markmap/markmap)
+
+A set of tools and libraries that turn Markdown headings and lists into interactive mind maps for the web, applications, and command line.
+
+- **Category:** [Collaboration and Productivity](../categories/collaboration-and-productivity.md#repo-markmap--markmap)
+- **Topics:** [Visualization](../topics/visualization.md#repo-markmap--markmap) | [Documentation](../topics/documentation.md#repo-markmap--markmap) | [Libraries](../topics/libraries.md#repo-markmap--markmap) | [CLI](../topics/cli.md#repo-markmap--markmap) | [Web UI](../topics/web-ui.md#repo-markmap--markmap)
+- **Kind:** Monorepo
+- **Best for:** Visualizing structured Markdown notes and documents; Embedding interactive mind maps into web tools
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 13,309
+
+**Key features**
+
+  - Fold, pan, and zoom branches with notes in popovers
+  - Themes, layouts, rich Markdown content, and document-level options
+  - SVG and canvas renderers with SVG and PNG export
 
 <a id="repo-obsidianmd--pele"></a>
 

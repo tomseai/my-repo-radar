@@ -2,11 +2,11 @@
 
 # Curated Lists
 
-[Back to the main catalog](../README.md) | **32 repositories**
+[Back to the main catalog](../README.md) | **33 repositories**
 
 ## Primary categories represented
 
-- [Documentation and Learning](../categories/documentation-and-learning.md) (31)
+- [Documentation and Learning](../categories/documentation-and-learning.md) (32)
 - [Frontend and Design](../categories/frontend-and-design.md) (1)
 
 <a id="repo-ai-collection--ai-collection"></a>
@@ -155,6 +155,27 @@ A community-maintained directory and companion website that organizes AI tools b
   - Generated Markdown indexes in multiple languages, with AI tools grouped by category
   - A leaderboard and category listings that link to individual review pages on the companion website
   - Role-oriented tool collections for professionals such as developers, designers, and marketers
+
+<a id="repo-charlax--professional-programming"></a>
+
+## [Professional Programming](https://github.com/charlax/professional-programming)
+
+An opinionated collection of books, articles, talks, and practical references for improving software engineering practice.
+
+- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-charlax--professional-programming)
+- **Topics:** [Curated Lists](../topics/curated-lists.md#repo-charlax--professional-programming) | [Reference](../topics/reference.md#repo-charlax--professional-programming) | [Developer Productivity](../topics/developer-productivity.md#repo-charlax--professional-programming) | [Code Review](../topics/code-review.md#repo-charlax--professional-programming) | [Testing](../topics/testing.md#repo-charlax--professional-programming)
+- **Kind:** Curated List
+- **Best for:** Developers building a self-directed professional reading list; Finding references across architecture, delivery, and engineering careers
+- **Languages:** Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 51,707
+
+**Key features**
+
+  - Topic-organized links spanning technical and professional engineering skills
+  - Highlighted books and articles provide starting points
+  - Covers code review, testing, debugging, architecture, and team communication
 
 <a id="repo-checkcheckzz--system-design-interview"></a>
 

@@ -6,14 +6,14 @@
     "taxonomy": 1
   },
   "counts": {
-    "repositories": 367,
+    "repositories": 380,
     "research_states": {
-      "complete": 366,
+      "complete": 379,
       "needs-review": 1
     },
     "confidence": {
-      "high": 279,
-      "medium": 88
+      "high": 289,
+      "medium": 91
     }
   },
   "repositories": [
@@ -3066,6 +3066,117 @@
         "https://raw.githubusercontent.com/alirezadir/Agentic-AI-Systems/43e62b508c003982ad7cb7497f06c7613b222cca/LICENSE",
         "https://raw.githubusercontent.com/alirezadir/Agentic-AI-Systems/43e62b508c003982ad7cb7497f06c7613b222cca/02_frameworks/3_langgraph/code/requirements.txt",
         "https://github.com/alirezadir/Agentic-AI-Systems/releases.atom"
+      ]
+    },
+    {
+      "id": "github:andrewharmellaw/wardley-maps-book",
+      "identity": {
+        "aliases": [],
+        "name": "wardley-maps-book",
+        "owner": "andrewharmellaw",
+        "url": "https://github.com/andrewharmellaw/wardley-maps-book"
+      },
+      "project": {
+        "name": "Wardley Maps Book",
+        "kind": "documentation",
+        "summary": "An AsciiDoc compilation of Simon Wardley's Wardley Maps essays for continuous reading and ebook generation.",
+        "best_for": [
+          "Readers learning Wardley Mapping from the original essay series",
+          "Maintaining portable reading copies of the collected chapters"
+        ]
+      },
+      "classification": {
+        "primary_category": "documentation-and-learning",
+        "technologies": [
+          "ruby"
+        ],
+        "topics": [
+          "reference",
+          "documentation"
+        ],
+        "use_cases": [
+          "learn-and-reference"
+        ]
+      },
+      "key_features": [
+        "Collects the original Medium essays into a single book structure",
+        "Editable AsciiDoc chapters with accompanying illustrations",
+        "Documents HTML, PDF, and Kindle MOBI generation",
+        "Provides downloadable book builds through GitHub releases"
+      ],
+      "usage": {
+        "interfaces": [
+          "Book sources",
+          "HTML, PDF, and MOBI reading copies"
+        ],
+        "installation": [
+          "Read or download a book release",
+          "Build sources with Asciidoctor and format-specific Ruby tools"
+        ],
+        "setup": "low"
+      },
+      "technology": {
+        "languages": [
+          "AsciiDoc"
+        ],
+        "notable_components": [
+          "Asciidoctor",
+          "asciidoctor-pdf",
+          "Asciidoctor EPUB3"
+        ]
+      },
+      "license": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "Creative Commons Attribution ShareAlike 4.0 International",
+        "notes": "README and LICENCE.md identify the book's content license; preserve attribution and applicable share-alike terms."
+      },
+      "status": {
+        "lifecycle": "unknown",
+        "archived": false,
+        "latest_release": null,
+        "latest_release_at": null
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2018-03-11T19:50:46Z",
+        "default_branch": "master",
+        "description": "You know Simon Wardley's medium posts on his Wardley Mapping technique? This is an AsciiDoc of them.",
+        "disabled": false,
+        "fetched_at": "2026-11-28T16:27:57.775Z",
+        "fork": false,
+        "forks": 52,
+        "homepage": "",
+        "latest_release": null,
+        "license_spdx": "CC-BY-SA-4.0",
+        "open_issues": 2,
+        "primary_language": null,
+        "pushed_at": "2025-11-15T12:51:14Z",
+        "stars": 310,
+        "topics": [],
+        "updated_at": "2026-11-25T22:50:41Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "5d216e75776840a7b34f57f953ec4a0e4164d396",
+        "bundle_collected_at": "2026-11-28T16:29:10.975Z",
+        "researched_at": "2026-11-28T16:33:54Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Collects a long essay series into a portable reading format",
+        "Editable sources support alternative output formats"
+      ],
+      "caveats": [
+        "This is a reading compilation, not an interactive mapping tool",
+        "README lists broken MOBI cross-references and other formatting work",
+        "Newest observed book release 0.19.2 is marked prerelease; no stable release is established",
+        "Last imported push was in November 2025; ongoing maintenance is not established"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/andrewharmellaw/wardley-maps-book/5d216e75776840a7b34f57f953ec4a0e4164d396/README.md",
+        "https://raw.githubusercontent.com/andrewharmellaw/wardley-maps-book/5d216e75776840a7b34f57f953ec4a0e4164d396/LICENCE.md",
+        "https://raw.githubusercontent.com/andrewharmellaw/wardley-maps-book/5d216e75776840a7b34f57f953ec4a0e4164d396/CONTRIBUTING.md",
+        "https://github.com/andrewharmellaw/wardley-maps-book/releases/tag/0.19.2"
       ]
     },
     {
@@ -8145,6 +8256,125 @@
       ]
     },
     {
+      "id": "github:charlax/professional-programming",
+      "identity": {
+        "aliases": [],
+        "name": "professional-programming",
+        "owner": "charlax",
+        "url": "https://github.com/charlax/professional-programming"
+      },
+      "project": {
+        "name": "Professional Programming",
+        "kind": "curated-list",
+        "summary": "An opinionated collection of books, articles, talks, and practical references for improving software engineering practice.",
+        "best_for": [
+          "Developers building a self-directed professional reading list",
+          "Finding references across architecture, delivery, and engineering careers"
+        ]
+      },
+      "classification": {
+        "primary_category": "documentation-and-learning",
+        "technologies": [],
+        "topics": [
+          "curated-lists",
+          "reference",
+          "developer-productivity",
+          "code-review",
+          "testing"
+        ],
+        "use_cases": [
+          "learn-and-reference",
+          "improve-developer-workflow"
+        ]
+      },
+      "key_features": [
+        "Topic-organized links spanning technical and professional engineering skills",
+        "Highlighted books and articles provide starting points",
+        "Covers code review, testing, debugging, architecture, and team communication",
+        "Contribution guidelines explain the selective curation approach"
+      ],
+      "usage": {
+        "interfaces": [
+          "GitHub Markdown documentation"
+        ],
+        "installation": [
+          "Read the repository online or clone the Markdown files"
+        ],
+        "setup": "low"
+      },
+      "technology": {
+        "languages": [
+          "Markdown"
+        ],
+        "notable_components": []
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": "Applies to repository material; linked books, articles, and other external works retain their own terms."
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": null,
+        "latest_release_at": null
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2015-11-07T05:07:52Z",
+        "default_branch": "master",
+        "description": "A collection of learning resources for curious software engineers",
+        "disabled": false,
+        "fetched_at": "2026-11-28T16:27:57.775Z",
+        "fork": false,
+        "forks": 4034,
+        "homepage": "",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 5,
+        "primary_language": "Python",
+        "pushed_at": "2026-11-25T10:22:23Z",
+        "stars": 51707,
+        "topics": [
+          "architecture",
+          "computer-science",
+          "concepts",
+          "documentation",
+          "engineer",
+          "learning",
+          "lessons-learned",
+          "professional",
+          "programmer",
+          "programming-language",
+          "read-articles",
+          "scalability",
+          "software-engineering"
+        ],
+        "updated_at": "2026-11-28T15:43:01Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "b1813b88f595f9a29031f46b3ddd31e3f0c34e1f",
+        "bundle_collected_at": "2026-11-28T16:29:11.059Z",
+        "researched_at": "2026-11-28T16:33:54Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Broad engineering coverage in one browsable index",
+        "Explicitly opinionated selection instead of an exhaustive link dump"
+      ],
+      "caveats": [
+        "Not a sequenced course or runnable engineering tool",
+        "External resources may change, require payment, or become unavailable",
+        "The retained release feed has no entries; the list is consumed from source"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/charlax/professional-programming/b1813b88f595f9a29031f46b3ddd31e3f0c34e1f/README.md",
+        "https://raw.githubusercontent.com/charlax/professional-programming/b1813b88f595f9a29031f46b3ddd31e3f0c34e1f/LICENSE",
+        "https://raw.githubusercontent.com/charlax/professional-programming/b1813b88f595f9a29031f46b3ddd31e3f0c34e1f/CONTRIBUTING.md"
+      ]
+    },
+    {
       "id": "github:chatboxai/chatbox",
       "identity": {
         "aliases": [],
@@ -9384,6 +9614,115 @@
         "https://raw.githubusercontent.com/CloakHQ/CloakBrowser/3f7504b1fce760575e5bcf155bc73be7e4199edb/pyproject.toml",
         "https://raw.githubusercontent.com/CloakHQ/CloakBrowser/3f7504b1fce760575e5bcf155bc73be7e4199edb/js/package.json",
         "https://github.com/CloakHQ/CloakBrowser/releases.atom"
+      ]
+    },
+    {
+      "id": "github:cloudflare/security-audit-skill",
+      "identity": {
+        "aliases": [],
+        "name": "security-audit-skill",
+        "owner": "cloudflare",
+        "url": "https://github.com/cloudflare/security-audit-skill"
+      },
+      "project": {
+        "name": "security-audit",
+        "kind": "plugin",
+        "summary": "A coding-agent skill for multi-phase security audits, using isolated agents to investigate, verify, and report source-grounded findings.",
+        "best_for": [
+          "Teams auditing a codebase with a tool-using coding agent"
+        ]
+      },
+      "classification": {
+        "primary_category": "security-and-privacy",
+        "technologies": [
+          "nodejs"
+        ],
+        "topics": [
+          "security",
+          "agent-skills",
+          "coding-agents",
+          "multi-agent",
+          "code-review"
+        ],
+        "use_cases": [
+          "secure-software"
+        ]
+      },
+      "key_features": [
+        "Reconnaissance and a coverage ledger guide isolated hunting agents",
+        "Fresh verifiers challenge candidates and independently check final records",
+        "Structured findings distinguish confirmed, unresolved, and rejected candidates",
+        "Validators check findings and coverage ledgers",
+        "Later runs reuse and revalidate prior evidence to target gaps"
+      ],
+      "usage": {
+        "interfaces": [
+          "coding-agent skill"
+        ],
+        "installation": [
+          "Skills CLI"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "JavaScript"
+        ],
+        "notable_components": [
+          "Node.js validators"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": "Copyright and permission notices must accompany copies or substantial portions."
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": null,
+        "latest_release_at": null
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2026-06-18T14:08:44Z",
+        "default_branch": "main",
+        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "disabled": false,
+        "fetched_at": "2026-11-28T17:10:07.012Z",
+        "fork": false,
+        "forks": 5394,
+        "homepage": "",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 145,
+        "primary_language": "JavaScript",
+        "pushed_at": "2026-09-14T19:29:02Z",
+        "stars": 79500,
+        "topics": [],
+        "updated_at": "2026-11-28T17:08:35Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+        "bundle_collected_at": "2026-11-28T17:10:46.166Z",
+        "researched_at": "2026-11-28T17:12:05Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Explicit independent verification and machine-readable verdicts",
+        "Coverage tracking supports additive audits over repeated runs"
+      ],
+      "caveats": [
+        "Requires a tool-using coding agent with parallel sub-agents and Node.js",
+        "Executing target-controlled code requires the documented OS-enforced sandbox controls",
+        "Automated findings require human judgment and unresolved leads remain unconfirmed",
+        "No GitHub releases were present in the retained feed"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/cloudflare/security-audit-skill/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/README.md",
+        "https://raw.githubusercontent.com/cloudflare/security-audit-skill/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/LICENSE",
+        "https://github.com/cloudflare/security-audit-skill/releases.atom"
       ]
     },
     {
@@ -21661,6 +22000,438 @@
       ]
     },
     {
+      "id": "github:HKUDS/DeepTutor",
+      "identity": {
+        "aliases": [],
+        "name": "DeepTutor",
+        "owner": "HKUDS",
+        "url": "https://github.com/HKUDS/DeepTutor"
+      },
+      "project": {
+        "name": "DeepTutor",
+        "kind": "application",
+        "summary": "A self-hosted AI learning workspace combining source-grounded tutoring, reading, practice, research, and personalized agent memory.",
+        "best_for": [
+          "Learners organizing documents, tutoring, and practice by subject",
+          "Building a configurable AI study workspace with external tools and agents"
+        ]
+      },
+      "classification": {
+        "primary_category": "ai-and-automation",
+        "technologies": [
+          "python",
+          "typescript",
+          "nextjs",
+          "react",
+          "fastapi",
+          "docker"
+        ],
+        "topics": [
+          "ai-agents",
+          "document-processing",
+          "agent-memory",
+          "mcp",
+          "agent-skills",
+          "web-ui",
+          "desktop-app",
+          "cli",
+          "self-hosted"
+        ],
+        "use_cases": [
+          "learn-and-reference",
+          "run-personal-or-team-tools"
+        ]
+      },
+      "key_features": [
+        "Shared workspace for chat, books, reading, practice, notes, and learning paths",
+        "Knowledge-base retrieval and source-linked citations for study materials",
+        "Inspectable multi-level memory for learner personalization",
+        "Extensible skills, MCP services, CLI apps, and subagents",
+        "Web application, CLI/SDK, and macOS/Windows desktop previews"
+      ],
+      "usage": {
+        "interfaces": [
+          "Web UI",
+          "Desktop app preview",
+          "CLI",
+          "Python SDK and API"
+        ],
+        "installation": [
+          "Docker image",
+          "PyPI core or deeptutor[full]",
+          "Desktop release downloads",
+          "Source checkout"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "Python",
+          "TypeScript"
+        ],
+        "notable_components": [
+          "FastAPI",
+          "Next.js",
+          "React",
+          "Electron",
+          "LightRAG"
+        ]
+      },
+      "license": {
+        "spdx": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "notes": "Root license covers project code; bundled third-party assets retain their separate notices."
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v1.7.4",
+        "latest_release_at": "2026-11-20"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2025-12-28T15:35:54Z",
+        "default_branch": "main",
+        "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
+        "disabled": false,
+        "fetched_at": "2026-11-28T16:27:57.775Z",
+        "fork": false,
+        "forks": 7717,
+        "homepage": "http://arxiv.org/abs/2604.26962",
+        "latest_release": null,
+        "license_spdx": "Apache-2.0",
+        "open_issues": 522,
+        "primary_language": "Python",
+        "pushed_at": "2026-11-28T16:09:15Z",
+        "stars": 63971,
+        "topics": [
+          "ai-agents",
+          "ai-tutor",
+          "clawbot",
+          "cli-tool",
+          "deepresearch",
+          "interactive-learning",
+          "learning",
+          "multi-agent-systems",
+          "rag"
+        ],
+        "updated_at": "2026-11-28T16:20:02Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "c929888e783bcf55d73444eb838a7e1e032db0b0",
+        "bundle_collected_at": "2026-11-28T16:29:15.778Z",
+        "researched_at": "2026-11-28T16:33:54Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Connects study materials and multiple learning workflows in one workspace",
+        "Offers lighter CLI usage separately from the full web installation"
+      ],
+      "caveats": [
+        "Requires a configured model provider; retrieval and media features need additional services or models",
+        "Desktop distribution is described as preview; Windows previews are unsigned",
+        "Feature modules share a Python environment and must match the core version; generated learning content needs review"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/HKUDS/DeepTutor/c929888e783bcf55d73444eb838a7e1e032db0b0/README.md",
+        "https://raw.githubusercontent.com/HKUDS/DeepTutor/c929888e783bcf55d73444eb838a7e1e032db0b0/LICENSE",
+        "https://raw.githubusercontent.com/HKUDS/DeepTutor/c929888e783bcf55d73444eb838a7e1e032db0b0/web/package.json",
+        "https://raw.githubusercontent.com/HKUDS/DeepTutor/c929888e783bcf55d73444eb838a7e1e032db0b0/apps/desktop/package.json",
+        "https://github.com/HKUDS/DeepTutor/releases/tag/v1.7.4"
+      ]
+    },
+    {
+      "id": "github:HKUDS/LightRAG",
+      "identity": {
+        "aliases": [],
+        "name": "LightRAG",
+        "owner": "HKUDS",
+        "url": "https://github.com/HKUDS/LightRAG"
+      },
+      "project": {
+        "name": "LightRAG",
+        "kind": "framework",
+        "summary": "A retrieval-augmented generation framework combining knowledge graphs and vector search, with document ingestion, a Python SDK, REST API, and web interface.",
+        "best_for": [
+          "Developers building document-grounded question-answering systems",
+          "Exploring graph-based retrieval with configurable models and storage"
+        ]
+      },
+      "classification": {
+        "primary_category": "ai-and-automation",
+        "technologies": [
+          "python",
+          "typescript",
+          "react",
+          "postgres",
+          "docker"
+        ],
+        "topics": [
+          "llms",
+          "document-processing",
+          "search",
+          "multimodal",
+          "web-ui",
+          "api-development",
+          "self-hosted",
+          "data-processing"
+        ],
+        "use_cases": [
+          "build-ai-products",
+          "manage-data"
+        ]
+      },
+      "key_features": [
+        "Combines entity relationships and vector embeddings for retrieval",
+        "Incremental document ingestion and selective deletion with graph updates",
+        "Supports multiple parsers and chunking strategies for text and multimodal documents",
+        "Configurable graph, vector, and key-value storage backends",
+        "Web UI for ingestion, querying, and knowledge visualization"
+      ],
+      "usage": {
+        "interfaces": [
+          "Python SDK",
+          "REST API",
+          "Web UI",
+          "Server CLI"
+        ],
+        "installation": [
+          "PyPI lightrag-hku[api] via uv or pip",
+          "Docker",
+          "Source checkout"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "Python",
+          "TypeScript"
+        ],
+        "notable_components": [
+          "Knowledge graphs",
+          "Vector embeddings",
+          "React",
+          "PostgreSQL storage option"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": null
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v1.5.8",
+        "latest_release_at": "2026-11-23"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2024-10-02T11:57:54Z",
+        "default_branch": "main",
+        "description": "[EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation",
+        "disabled": false,
+        "fetched_at": "2026-11-28T16:27:57.775Z",
+        "fork": false,
+        "forks": 5835,
+        "homepage": "https://arxiv.org/abs/2410.05779",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 273,
+        "primary_language": "Python",
+        "pushed_at": "2026-11-28T13:41:02Z",
+        "stars": 40923,
+        "topics": [
+          "docling",
+          "genai",
+          "gpt",
+          "graphrag",
+          "knowledge-graph",
+          "large-language-models",
+          "llm",
+          "mineru",
+          "rag",
+          "ragas",
+          "retrieval-augmented-generation"
+        ],
+        "updated_at": "2026-11-28T15:24:12Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "640b3b045a1411647fea3a951a9c7850d84cdcf5",
+        "bundle_collected_at": "2026-11-28T16:29:20.088Z",
+        "researched_at": "2026-11-28T16:33:54Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "One project exposes SDK, API, and interactive retrieval workflows",
+        "Storage and model choices can be adapted to deployment needs"
+      ],
+      "caveats": [
+        "Server defaults bind to all interfaces with authentication off; configure private binding or authentication before exposure",
+        "Default file-backed in-memory stores are documented for evaluation rather than production",
+        "Changing the embedding model requires rebuilding vectors; model and parsing services add operational cost"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/HKUDS/LightRAG/640b3b045a1411647fea3a951a9c7850d84cdcf5/README.md",
+        "https://raw.githubusercontent.com/HKUDS/LightRAG/640b3b045a1411647fea3a951a9c7850d84cdcf5/LICENSE",
+        "https://raw.githubusercontent.com/HKUDS/LightRAG/640b3b045a1411647fea3a951a9c7850d84cdcf5/SECURITY.md",
+        "https://raw.githubusercontent.com/HKUDS/LightRAG/640b3b045a1411647fea3a951a9c7850d84cdcf5/lightrag_webui/package.json",
+        "https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8"
+      ]
+    },
+    {
+      "id": "github:HKUDS/nanobot",
+      "identity": {
+        "aliases": [],
+        "name": "nanobot",
+        "owner": "HKUDS",
+        "url": "https://github.com/HKUDS/nanobot"
+      },
+      "project": {
+        "name": "nanobot",
+        "kind": "application",
+        "summary": "A self-hosted personal AI agent with browser, terminal, and chat-app interfaces, tool access, persistent memory, and scheduled automations.",
+        "best_for": [
+          "Running a configurable personal assistant on a laptop or server",
+          "Connecting the same assistant to chat channels and local tools"
+        ]
+      },
+      "classification": {
+        "primary_category": "ai-and-automation",
+        "technologies": [
+          "python",
+          "typescript",
+          "docker"
+        ],
+        "topics": [
+          "ai-agents",
+          "agent-memory",
+          "mcp",
+          "automation",
+          "web-ui",
+          "tui",
+          "cli",
+          "multi-provider",
+          "local-models",
+          "self-hosted"
+        ],
+        "use_cases": [
+          "run-personal-or-team-tools",
+          "build-ai-products"
+        ]
+      },
+      "key_features": [
+        "Bundled browser workbench and terminal UI",
+        "Messaging integrations including Telegram, Discord, Slack, and others",
+        "File and document tools, MCP servers, and plugins",
+        "Persistent memory plus scheduled tasks and local triggers",
+        "Cloud model providers and compatible local model servers"
+      ],
+      "usage": {
+        "interfaces": [
+          "Web UI",
+          "TUI and CLI",
+          "Chat-app channels",
+          "Python SDK"
+        ],
+        "installation": [
+          "PyPI nanobot-ai or uv tool",
+          "Project installer",
+          "Docker or source checkout"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "Python",
+          "TypeScript"
+        ],
+        "notable_components": [
+          "MCP",
+          "Provider adapters",
+          "Messaging gateways",
+          "Dream memory"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": "Root project is MIT; packaged runtimes, assets, and third-party components carry additional notices."
+      },
+      "status": {
+        "lifecycle": "experimental",
+        "archived": false,
+        "latest_release": "v0.4.2",
+        "latest_release_at": "2026-11-21"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2026-02-01T07:16:15Z",
+        "default_branch": "main",
+        "description": "Your lightweight open-source personal agent.",
+        "disabled": false,
+        "fetched_at": "2026-11-28T16:27:57.775Z",
+        "fork": false,
+        "forks": 8781,
+        "homepage": "https://nanobot.wiki",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 863,
+        "primary_language": "Python",
+        "pushed_at": "2026-11-28T13:02:15Z",
+        "stars": 50409,
+        "topics": [
+          "agent-framework",
+          "ai-agent",
+          "ai-agents",
+          "chatbot",
+          "chatops",
+          "discord-bot",
+          "llm-agents",
+          "llms",
+          "local-llm",
+          "mcp",
+          "model-context-protocol",
+          "multi-agent",
+          "openai-compatible",
+          "openclaw",
+          "personal-ai-assistant",
+          "python",
+          "self-hosted",
+          "telegram-bot-ai-assistant",
+          "webui",
+          "workflow-automation"
+        ],
+        "updated_at": "2026-11-28T15:29:18Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "a46217fbacb1e904a126192553a36bebc313cd17",
+        "bundle_collected_at": "2026-11-28T16:29:19.562Z",
+        "researched_at": "2026-11-28T16:33:54Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Multiple interfaces share a self-hosted personal-agent runtime",
+        "Provider choice and optional local models avoid a single mandatory model vendor"
+      ],
+      "caveats": [
+        "Package metadata labels the project Alpha despite active development",
+        "README tracks development and may describe features beyond the installed stable release",
+        "Model credentials or a local model server are required; shell tools need isolation and channel access controls"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/README.md",
+        "https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/LICENSE",
+        "https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/SECURITY.md",
+        "https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/pyproject.toml",
+        "https://github.com/HKUDS/nanobot/releases/tag/v0.4.2",
+        "https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/tui/package.json"
+      ]
+    },
+    {
       "id": "github:honojs/hono",
       "identity": {
         "aliases": [],
@@ -22061,6 +22832,116 @@
         "https://raw.githubusercontent.com/humanlayer/humanlayer/2f5b58d3dfd18b13f4456b67ab0787df44233231/LICENSE",
         "https://github.com/humanlayer/humanlayer/releases.atom",
         "https://raw.githubusercontent.com/humanlayer/humanlayer/2f5b58d3dfd18b13f4456b67ab0787df44233231/CONTRIBUTING.md"
+      ]
+    },
+    {
+      "id": "github:humanlayer/skills",
+      "identity": {
+        "aliases": [],
+        "name": "skills",
+        "owner": "humanlayer",
+        "url": "https://github.com/humanlayer/skills"
+      },
+      "project": {
+        "name": "HumanLayer Skills",
+        "kind": "plugin",
+        "summary": "A collection of installable coding-agent skills for research-to-implementation workflows, visual explanations, pull requests, and repository-specific automation.",
+        "best_for": [
+          "Developers adding reusable workflows to Claude Code",
+          "Using the documented RPI workflow in Claude Code or Codex"
+        ]
+      },
+      "classification": {
+        "primary_category": "developer-tools",
+        "technologies": [],
+        "topics": [
+          "agent-skills",
+          "coding-agents",
+          "task-planning",
+          "code-review",
+          "documentation",
+          "visualization",
+          "automation"
+        ],
+        "use_cases": [
+          "improve-developer-workflow"
+        ]
+      },
+      "key_features": [
+        "RPI supports research, design discussion, PRD/TDD, and implementation from local artifacts",
+        "Visual explanation and visual pull-request skills",
+        "Skills for refining agent instructions and React prop types",
+        "Helpers for designing local agent loops and scheduled coding-agent workflows"
+      ],
+      "usage": {
+        "interfaces": [
+          "Coding-agent skill commands",
+          "Markdown workflow instructions"
+        ],
+        "installation": [
+          "Install individual skills with npx skills add humanlayer/skills"
+        ],
+        "setup": "low"
+      },
+      "technology": {
+        "languages": [
+          "Markdown"
+        ],
+        "notable_components": [
+          "Claude Code skills",
+          "Codex RPI invocation",
+          "GitHub Actions workflow templates"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": null
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": null,
+        "latest_release_at": null
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2026-03-18T03:23:23Z",
+        "default_branch": "main",
+        "description": null,
+        "disabled": false,
+        "fetched_at": "2026-11-28T16:27:57.775Z",
+        "fork": false,
+        "forks": 220,
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 11,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-11-01T21:13:11Z",
+        "stars": 5982,
+        "topics": [],
+        "updated_at": "2026-11-28T15:42:14Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
+        "bundle_collected_at": "2026-11-28T16:29:17.775Z",
+        "researched_at": "2026-11-28T16:33:54Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Individual skills can be installed without adopting an entire agent framework",
+        "Separates research and implementation through local task artifacts"
+      ],
+      "caveats": [
+        "Requires a compatible coding-agent host and its model access",
+        "Codex support is explicitly documented for RPI; do not assume every skill supports every host",
+        "Artifact-directory permissions can require configuration; the retained release feed has no entries"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/humanlayer/skills/4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329/README.md",
+        "https://raw.githubusercontent.com/humanlayer/skills/4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329/LICENSE"
       ]
     },
     {
@@ -27605,6 +28486,120 @@
       ]
     },
     {
+      "id": "github:lucasmeijer/AgentsInTheCloud",
+      "identity": {
+        "aliases": [],
+        "name": "AgentsInTheCloud",
+        "owner": "lucasmeijer",
+        "url": "https://github.com/lucasmeijer/AgentsInTheCloud"
+      },
+      "project": {
+        "name": "AgentsInTheCloud",
+        "kind": "application",
+        "summary": "A self-hosted environment for running cloud coding agents and evaluating their work, with a choice of model providers.",
+        "best_for": [
+          "Developers who want coding agents on their own Linux server"
+        ]
+      },
+      "classification": {
+        "primary_category": "ai-and-automation",
+        "technologies": [
+          "typescript",
+          "docker"
+        ],
+        "topics": [
+          "coding-agents",
+          "agent-development-environments",
+          "self-hosted",
+          "web-ui",
+          "multi-provider",
+          "code-review"
+        ],
+        "use_cases": [
+          "improve-developer-workflow"
+        ]
+      },
+      "key_features": [
+        "Run coding agents on a self-managed server",
+        "Choose among model providers and agent implementations",
+        "Inspect changes and files while evaluating agent work",
+        "View background tasks and subagent activity"
+      ],
+      "usage": {
+        "interfaces": [
+          "web UI"
+        ],
+        "installation": [
+          "official server install script"
+        ],
+        "setup": "high"
+      },
+      "technology": {
+        "languages": [
+          "TypeScript"
+        ],
+        "notable_components": [
+          "Bun",
+          "Docker"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": "Copyright and permission notices must accompany copies or substantial portions."
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "stable-2026-10-22-claude-subscription-in-builtin-agent",
+        "latest_release_at": "2026-10-23"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2026-06-08T17:13:06Z",
+        "default_branch": "main",
+        "description": null,
+        "disabled": false,
+        "fetched_at": "2026-11-28T17:10:07.012Z",
+        "fork": false,
+        "forks": 28,
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 2,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-11-18T15:15:34Z",
+        "stars": 194,
+        "topics": [],
+        "updated_at": "2026-11-28T16:32:05Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "1ae0d29572c3402481fbf92bf407073399179523",
+        "bundle_collected_at": "2026-11-28T17:10:56.664Z",
+        "researched_at": "2026-11-28T17:12:05Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Self-hosting and model-provider choice give users deployment flexibility",
+        "Agent work and changes can be inspected in the same environment"
+      ],
+      "caveats": [
+        "Installation expects a dedicated Linux server and server administration",
+        "Model providers may require separate credentials or subscriptions",
+        "The maintainer states external pull requests will not be merged"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/lucasmeijer/AgentsInTheCloud/1ae0d29572c3402481fbf92bf407073399179523/readme.md",
+        "https://raw.githubusercontent.com/lucasmeijer/AgentsInTheCloud/1ae0d29572c3402481fbf92bf407073399179523/LICENSE",
+        "https://raw.githubusercontent.com/lucasmeijer/AgentsInTheCloud/1ae0d29572c3402481fbf92bf407073399179523/package.json",
+        "https://raw.githubusercontent.com/lucasmeijer/AgentsInTheCloud/1ae0d29572c3402481fbf92bf407073399179523/apps/web/package.json",
+        "https://github.com/lucasmeijer/AgentsInTheCloud/releases.atom",
+        "https://raw.githubusercontent.com/lucasmeijer/AgentsInTheCloud/1ae0d29572c3402481fbf92bf407073399179523/apps/web/Dockerfile",
+        "https://github.com/lucasmeijer/AgentsInTheCloud/releases/tag/stable-2026-10-22-claude-subscription-in-builtin-agent"
+      ]
+    },
+    {
       "id": "github:lynx-family/lynx",
       "identity": {
         "aliases": [],
@@ -28130,6 +29125,132 @@
         "https://raw.githubusercontent.com/MapleTechLabs/hazel/264154a1228cdd1537f7075284a6c0c80177f9bc/docker-compose.yaml",
         "https://github.com/MapleTechLabs/hazel/releases.atom",
         "https://github.com/MapleTechLabs/hazel/releases/tag/v1.3.0"
+      ]
+    },
+    {
+      "id": "github:markmap/markmap",
+      "identity": {
+        "aliases": [],
+        "name": "markmap",
+        "owner": "markmap",
+        "url": "https://github.com/markmap/markmap"
+      },
+      "project": {
+        "name": "Markmap",
+        "kind": "monorepo",
+        "summary": "A set of tools and libraries that turn Markdown headings and lists into interactive mind maps for the web, applications, and command line.",
+        "best_for": [
+          "Visualizing structured Markdown notes and documents",
+          "Embedding interactive mind maps into web tools"
+        ]
+      },
+      "classification": {
+        "primary_category": "collaboration-and-productivity",
+        "technologies": [
+          "typescript",
+          "nodejs"
+        ],
+        "topics": [
+          "visualization",
+          "documentation",
+          "libraries",
+          "cli",
+          "web-ui"
+        ],
+        "use_cases": [
+          "improve-developer-workflow",
+          "design-interfaces"
+        ]
+      },
+      "key_features": [
+        "Fold, pan, and zoom branches with notes in popovers",
+        "Themes, layouts, rich Markdown content, and document-level options",
+        "SVG and canvas renderers with SVG and PNG export",
+        "CLI produces offline HTML or image output",
+        "Web component and modular parsing, rendering, and viewing packages"
+      ],
+      "usage": {
+        "interfaces": [
+          "browser editor",
+          "CLI",
+          "JavaScript API and web component",
+          "VS Code extension"
+        ],
+        "installation": [
+          "browser editor",
+          "npm packages",
+          "VS Code extension"
+        ],
+        "setup": "low"
+      },
+      "technology": {
+        "languages": [
+          "TypeScript"
+        ],
+        "notable_components": [
+          "Node.js",
+          "SVG and Canvas"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": "Copyright and permission notices must accompany copies or substantial portions."
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v1.1.0",
+        "latest_release_at": "2026-11-10"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2020-01-13T10:23:34Z",
+        "default_branch": "master",
+        "description": "Build mindmaps with plain text",
+        "disabled": false,
+        "fetched_at": "2026-11-28T17:10:07.012Z",
+        "fork": false,
+        "forks": 1027,
+        "homepage": "https://markmap.js.org/",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 35,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-11-23T05:29:41Z",
+        "stars": 13309,
+        "topics": [
+          "markmap",
+          "mindmap"
+        ],
+        "updated_at": "2026-11-28T16:31:42Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "9fc5493cf7939e7f266fd26ef4e5d234c2557a6d",
+        "bundle_collected_at": "2026-11-28T17:11:06.823Z",
+        "researched_at": "2026-11-28T17:12:05Z",
+        "confidence": "medium"
+      },
+      "strengths": [
+        "Markdown remains the source for portable interactive maps",
+        "Multiple embedding and export options suit both readers and developers"
+      ],
+      "caveats": [
+        "CLI package requires Node.js 22 or newer",
+        "GitHub's latest-release API reports v1.1.0, while the retained Atom feed and pinned package report v1.1.1; the v1.1.1 release API returned 404",
+        "The version 1 packages differ from the earlier 0.18 API and have a migration guide"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/markmap/markmap/9fc5493cf7939e7f266fd26ef4e5d234c2557a6d/README.md",
+        "https://raw.githubusercontent.com/markmap/markmap/9fc5493cf7939e7f266fd26ef4e5d234c2557a6d/LICENSE",
+        "https://raw.githubusercontent.com/markmap/markmap/9fc5493cf7939e7f266fd26ef4e5d234c2557a6d/packages/cli/package.json",
+        "https://raw.githubusercontent.com/markmap/markmap/9fc5493cf7939e7f266fd26ef4e5d234c2557a6d/ARCHITECTURE.md",
+        "https://github.com/markmap/markmap/releases.atom",
+        "https://api.github.com/repos/markmap/markmap/releases/latest",
+        "https://raw.githubusercontent.com/markmap/markmap/9fc5493cf7939e7f266fd26ef4e5d234c2557a6d/package.json",
+        "https://raw.githubusercontent.com/markmap/markmap/9fc5493cf7939e7f266fd26ef4e5d234c2557a6d/docs/migration.md",
+        "https://github.com/markmap/markmap/releases/tag/v1.1.0"
       ]
     },
     {
@@ -36751,6 +37872,116 @@
       ]
     },
     {
+      "id": "github:pberry/rewilding-software-engineering-book",
+      "identity": {
+        "aliases": [],
+        "name": "rewilding-software-engineering-book",
+        "owner": "pberry",
+        "url": "https://github.com/pberry/rewilding-software-engineering-book"
+      },
+      "project": {
+        "name": "Rewilding Software Engineering Book",
+        "kind": "documentation",
+        "summary": "An AsciiDoc compilation of Tudor Girba and Simon Wardley's Rewilding Software Engineering essays with editable chapters and book-generation instructions.",
+        "best_for": [
+          "Reading the essay series as a collected book",
+          "Maintaining or adapting an offline reading edition"
+        ]
+      },
+      "classification": {
+        "primary_category": "documentation-and-learning",
+        "technologies": [
+          "ruby"
+        ],
+        "topics": [
+          "reference",
+          "documentation",
+          "developer-productivity"
+        ],
+        "use_cases": [
+          "learn-and-reference"
+        ]
+      },
+      "key_features": [
+        "Collects the authors' Medium posts into chapter sources",
+        "Retains illustrations alongside editable AsciiDoc content",
+        "Documents HTML and PDF generation with Asciidoctor",
+        "Release 1.1.0 and the retained tree include chapter six"
+      ],
+      "usage": {
+        "interfaces": [
+          "Book sources",
+          "HTML and PDF output"
+        ],
+        "installation": [
+          "Download a release or read the source chapters",
+          "Build with Asciidoctor and asciidoctor-pdf"
+        ],
+        "setup": "low"
+      },
+      "technology": {
+        "languages": [
+          "AsciiDoc"
+        ],
+        "notable_components": [
+          "Asciidoctor",
+          "asciidoctor-pdf"
+        ]
+      },
+      "license": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "Creative Commons Attribution ShareAlike 4.0 International",
+        "notes": "README and LICENCE.md identify the content license; attribution and applicable share-alike conditions apply."
+      },
+      "status": {
+        "lifecycle": "unknown",
+        "archived": false,
+        "latest_release": "1.1.0",
+        "latest_release_at": "2026-01-18"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2025-11-14T23:00:13Z",
+        "default_branch": "main",
+        "description": "Converting Medium posts into asciidoc.",
+        "disabled": false,
+        "fetched_at": "2026-11-28T16:27:57.775Z",
+        "fork": false,
+        "forks": 1,
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": "CC-BY-SA-4.0",
+        "open_issues": 4,
+        "primary_language": null,
+        "pushed_at": "2026-01-18T00:23:35Z",
+        "stars": 3,
+        "topics": [],
+        "updated_at": "2026-11-22T17:09:26Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "6e8558ed732f1c14cedcb9e0c7b491a29a822116",
+        "bundle_collected_at": "2026-11-28T16:29:19.920Z",
+        "researched_at": "2026-11-28T16:33:54Z",
+        "confidence": "medium"
+      },
+      "strengths": [
+        "Makes a dispersed essay series available as editable book sources",
+        "Supports portable reading output without a hosted service"
+      ],
+      "caveats": [
+        "README build examples still name wardley-maps-book.adoc rather than this book's spine; check the source tree before building",
+        "This is a compilation, not an interactive tool or a complete software engineering course",
+        "Last imported push was in January 2026; ongoing maintenance is not established"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/pberry/rewilding-software-engineering-book/6e8558ed732f1c14cedcb9e0c7b491a29a822116/README.md",
+        "https://raw.githubusercontent.com/pberry/rewilding-software-engineering-book/6e8558ed732f1c14cedcb9e0c7b491a29a822116/LICENCE.md",
+        "https://raw.githubusercontent.com/pberry/rewilding-software-engineering-book/6e8558ed732f1c14cedcb9e0c7b491a29a822116/CONTRIBUTING.md",
+        "https://github.com/pberry/rewilding-software-engineering-book/releases/tag/1.1.0"
+      ]
+    },
+    {
       "id": "github:Piebald-AI/claude-code-system-prompts",
       "identity": {
         "aliases": [],
@@ -40060,6 +41291,137 @@
       ]
     },
     {
+      "id": "github:shanselman/sandbox-mcp",
+      "identity": {
+        "aliases": [],
+        "name": "sandbox-mcp",
+        "owner": "shanselman",
+        "url": "https://github.com/shanselman/sandbox-mcp"
+      },
+      "project": {
+        "name": "sandbox-mcp",
+        "kind": "cli",
+        "summary": "A Windows CLI and optional MCP server for deploying, driving, and inspecting applications in disposable Windows Sandbox machines.",
+        "best_for": [
+          "Testing Windows applications on a clean machine without development-machine prerequisites",
+          "Giving coding agents an isolated Windows desktop for GUI checks"
+        ]
+      },
+      "classification": {
+        "primary_category": "testing-and-quality",
+        "technologies": [
+          "javascript",
+          "nodejs",
+          "csharp"
+        ],
+        "topics": [
+          "testing",
+          "sandboxing",
+          "computer-use",
+          "mcp",
+          "cli",
+          "desktop-development",
+          "automation"
+        ],
+        "use_cases": [
+          "test-software",
+          "improve-developer-workflow"
+        ]
+      },
+      "key_features": [
+        "Shared engine behind the sbx CLI and MCP tools",
+        "Native UI Automation, screenshots, recordings, and retained reports",
+        "Dependency diagnosis with explicit runtime provisioning",
+        "Installer/uninstaller snapshots and leftover detection",
+        "Selectable networking modes and heuristic file-behavior observations"
+      ],
+      "usage": {
+        "interfaces": [
+          "Windows CLI",
+          "MCP server"
+        ],
+        "installation": [
+          "Portable Windows release ZIP with bundled runtime",
+          "Source installation with Node.js 20 or newer"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "JavaScript",
+          "PowerShell",
+          "C#"
+        ],
+        "notable_components": [
+          "Windows Sandbox",
+          "Hyper-V isolation",
+          "Windows UI Automation",
+          "Node.js"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": "Project code is MIT; portable distribution runtimes carry their own notices."
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v1.2.0",
+        "latest_release_at": "2026-11-07"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2026-11-06T19:02:14Z",
+        "default_branch": "main",
+        "description": "Fresh, throwaway Windows machines for testing your apps: an MCP server and CLI that automate Windows Sandbox",
+        "disabled": false,
+        "fetched_at": "2026-11-28T16:27:57.775Z",
+        "fork": false,
+        "forks": 27,
+        "homepage": "https://shanselman.github.io/sandbox-mcp/",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 0,
+        "primary_language": "JavaScript",
+        "pushed_at": "2026-11-15T22:34:43Z",
+        "stars": 498,
+        "topics": [
+          "ai-agents",
+          "mcp",
+          "mcp-server",
+          "testing",
+          "ui-automation",
+          "windows",
+          "windows-sandbox"
+        ],
+        "updated_at": "2026-11-28T03:58:38Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "57db757610cc9bd937786c8db608868a92d09d68",
+        "bundle_collected_at": "2026-11-28T16:29:24.330Z",
+        "researched_at": "2026-11-28T16:33:54Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Fresh-machine testing separates application prerequisites from the developer's installed environment",
+        "Evidence survives guest teardown and is available through both CLI and MCP"
+      ],
+      "caveats": [
+        "Requires Windows 11 24H2 or newer Pro, Enterprise, or Education and a logged-in desktop session",
+        "Only one Windows Sandbox can run at a time; hardware and Store-app workloads have limits",
+        "General networking defaults to on; detonation defaults to off, and observed behavior is not a malware-safety verdict"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/shanselman/sandbox-mcp/57db757610cc9bd937786c8db608868a92d09d68/README.md",
+        "https://raw.githubusercontent.com/shanselman/sandbox-mcp/57db757610cc9bd937786c8db608868a92d09d68/LICENSE",
+        "https://raw.githubusercontent.com/shanselman/sandbox-mcp/57db757610cc9bd937786c8db608868a92d09d68/package.json",
+        "https://raw.githubusercontent.com/shanselman/sandbox-mcp/57db757610cc9bd937786c8db608868a92d09d68/docs/compatibility.md",
+        "https://github.com/shanselman/sandbox-mcp/releases/tag/v1.2.0"
+      ]
+    },
+    {
       "id": "github:shep-ai/shep",
       "identity": {
         "aliases": [],
@@ -43135,6 +44497,126 @@
       ]
     },
     {
+      "id": "github:SunkenInTime/which-ai",
+      "identity": {
+        "aliases": [],
+        "name": "which-ai",
+        "owner": "SunkenInTime",
+        "url": "https://github.com/SunkenInTime/which-ai"
+      },
+      "project": {
+        "name": "WhichAI.dev",
+        "kind": "application",
+        "summary": "A visual gallery for comparing AI-generated landing-page designs across models, repeated runs, and design-skill conditions.",
+        "best_for": [
+          "Visually comparing generated frontend designs for a shared brief",
+          "Exploring how model and skill choices affect design output"
+        ]
+      },
+      "classification": {
+        "primary_category": "frontend-and-design",
+        "technologies": [
+          "typescript",
+          "nextjs",
+          "react"
+        ],
+        "topics": [
+          "evaluation",
+          "llms",
+          "code-generation",
+          "frontend-development",
+          "web-ui",
+          "agent-skills"
+        ],
+        "use_cases": [
+          "design-interfaces",
+          "learn-and-reference"
+        ]
+      },
+      "key_features": [
+        "Gallery groups rendered outputs by model-run condition",
+        "Side-by-side comparison of two runs with shareable URLs",
+        "Subjective rankings include written design observations",
+        "Lab Guess asks readers to identify the model from its output"
+      ],
+      "usage": {
+        "interfaces": [
+          "Hosted web gallery",
+          "Self-hosted Next.js application"
+        ],
+        "installation": [
+          "Browse whichai.dev",
+          "Install source dependencies and use the package's Next.js development or build scripts"
+        ],
+        "setup": "low"
+      },
+      "technology": {
+        "languages": [
+          "TypeScript"
+        ],
+        "notable_components": [
+          "Next.js",
+          "React",
+          "Tailwind CSS",
+          "Playwright preview and route tooling"
+        ]
+      },
+      "license": {
+        "spdx": null,
+        "name": "No repository-wide license identified",
+        "notes": "No repository-wide license was found in the retained tree or root package; bundled font notices do not establish reuse rights for the whole project."
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": null,
+        "latest_release_at": null
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2026-03-21T19:51:17Z",
+        "default_branch": "master",
+        "description": null,
+        "disabled": false,
+        "fetched_at": "2026-11-28T16:27:57.775Z",
+        "fork": false,
+        "forks": 16,
+        "homepage": "https://www.whichai.dev/",
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": 9,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-11-25T19:41:00Z",
+        "stars": 152,
+        "topics": [
+          "benchmark",
+          "design",
+          "ui"
+        ],
+        "updated_at": "2026-11-28T09:13:22Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "7e6233a0b0849365cdee4d71e287731904132e71",
+        "bundle_collected_at": "2026-11-28T16:29:27.525Z",
+        "researched_at": "2026-11-28T16:33:54Z",
+        "confidence": "medium"
+      },
+      "strengths": [
+        "Exposes actual rendered designs rather than only aggregate scores",
+        "Retains conditions and multiple attempts for direct visual comparison"
+      ],
+      "caveats": [
+        "Rankings are subjective and the shared brief is narrow; this is not a general model-quality benchmark",
+        "Repository-wide reuse rights are unclear despite publicly visible source",
+        "Source scripts include preview tooling; the retained release feed has no entries"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/SunkenInTime/which-ai/7e6233a0b0849365cdee4d71e287731904132e71/README.md",
+        "https://raw.githubusercontent.com/SunkenInTime/which-ai/7e6233a0b0849365cdee4d71e287731904132e71/package.json"
+      ]
+    },
+    {
       "id": "github:superbasedapp/observer",
       "identity": {
         "aliases": [
@@ -46157,6 +47639,137 @@
         "https://raw.githubusercontent.com/ucbepic/docetl/63c49b96f22290c4333d54e7caa6a02fb2607e66/pyproject.toml",
         "https://raw.githubusercontent.com/ucbepic/docetl/63c49b96f22290c4333d54e7caa6a02fb2607e66/docs/optimization/overview.md",
         "https://github.com/ucbepic/docetl/releases.atom"
+      ]
+    },
+    {
+      "id": "github:ueberdosis/tiptap",
+      "identity": {
+        "aliases": [],
+        "name": "tiptap",
+        "owner": "ueberdosis",
+        "url": "https://github.com/ueberdosis/tiptap"
+      },
+      "project": {
+        "name": "Tiptap",
+        "kind": "library",
+        "summary": "A headless rich-text editor framework built on ProseMirror, with extensible document structures and integrations for React, Vue, and plain JavaScript.",
+        "best_for": [
+          "Building a custom rich-text or block editor inside a web application",
+          "Adding collaborative document editing with a separately configured backend"
+        ]
+      },
+      "classification": {
+        "primary_category": "frontend-and-design",
+        "technologies": [
+          "typescript",
+          "react",
+          "vue"
+        ],
+        "topics": [
+          "ui-components",
+          "frontend-development",
+          "libraries",
+          "realtime-collaboration"
+        ],
+        "use_cases": [
+          "build-web-applications",
+          "design-interfaces",
+          "collaborate-on-work"
+        ]
+      },
+      "key_features": [
+        "Headless editor leaves toolbar and visual design to the application",
+        "Extension-based document nodes and configurable editing behavior",
+        "React, Vue, and framework-independent integrations",
+        "Supports collaboration using Yjs and the separate Hocuspocus backend"
+      ],
+      "usage": {
+        "interfaces": [
+          "JavaScript and TypeScript APIs",
+          "React and Vue integrations"
+        ],
+        "installation": [
+          "Install the required @tiptap packages with a JavaScript package manager",
+          "Build the repository for contribution"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "TypeScript"
+        ],
+        "notable_components": [
+          "ProseMirror",
+          "Yjs",
+          "React",
+          "Vue",
+          "Hocuspocus integration"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": "Open-source editor code is MIT; separately offered Pro Extensions require a subscription and are not covered by this blanket description."
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v3.35.1",
+        "latest_release_at": "2026-11-27"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2018-08-20T19:58:58Z",
+        "default_branch": "main",
+        "description": "The headless rich text editor framework for web artisans.",
+        "disabled": false,
+        "fetched_at": "2026-11-28T16:27:57.775Z",
+        "fork": false,
+        "forks": 3222,
+        "homepage": "https://tiptap.dev",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 962,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-11-27T14:06:50Z",
+        "stars": 39157,
+        "topics": [
+          "editor",
+          "javascript",
+          "js",
+          "prosemirror",
+          "react",
+          "renderless-components",
+          "rich-text",
+          "tiptap",
+          "vue",
+          "wysiwyg",
+          "wysiwyg-editor"
+        ],
+        "updated_at": "2026-11-28T15:49:07Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "018ab5478ccc7f3120486d0f94f3268732f5311b",
+        "bundle_collected_at": "2026-11-28T16:29:32.204Z",
+        "researched_at": "2026-11-28T16:33:54Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Custom editor UX without replacing the underlying editing engine",
+        "Extension model covers both basic formatting and richer document behavior"
+      ],
+      "caveats": [
+        "Headless core requires application-owned UI and integration work",
+        "Pro Extensions require a subscription; hosted services are separate offerings",
+        "The pinned core manifest reports 3.30.3 while the latest project release is v3.35.1; distinguish source-branch metadata from published releases"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/ueberdosis/tiptap/018ab5478ccc7f3120486d0f94f3268732f5311b/README.md",
+        "https://raw.githubusercontent.com/ueberdosis/tiptap/018ab5478ccc7f3120486d0f94f3268732f5311b/LICENSE.md",
+        "https://raw.githubusercontent.com/ueberdosis/tiptap/018ab5478ccc7f3120486d0f94f3268732f5311b/packages/core/package.json",
+        "https://raw.githubusercontent.com/ueberdosis/tiptap/018ab5478ccc7f3120486d0f94f3268732f5311b/packages/extension-collaboration/package.json",
+        "https://github.com/ueberdosis/tiptap/releases/tag/v3.35.1"
       ]
     },
     {

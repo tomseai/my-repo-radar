@@ -2,7 +2,7 @@
 
 # Testing and Quality
 
-[Back to the main catalog](../README.md) | **11 repositories**
+[Back to the main catalog](../README.md) | **12 repositories**
 
 ## Topics in this category
 
@@ -10,18 +10,20 @@
 - [Agent Protocols](../topics/agent-protocols.md) (1)
 - [Agent Skills](../topics/agent-skills.md) (4)
 - [AI Agents](../topics/ai-agents.md) (5)
-- [Automation](../topics/automation.md) (6)
+- [Automation](../topics/automation.md) (7)
 - [Browser Automation](../topics/browser-automation.md) (1)
-- [CLI](../topics/cli.md) (4)
+- [CLI](../topics/cli.md) (5)
 - [Code Review](../topics/code-review.md) (1)
 - [Coding Agents](../topics/coding-agents.md) (1)
+- [Computer Use](../topics/computer-use.md) (1)
+- [Desktop Development](../topics/desktop-development.md) (1)
 - [Developer Productivity](../topics/developer-productivity.md) (3)
 - [Documentation](../topics/documentation.md) (2)
 - [Evaluation](../topics/evaluation.md) (3)
 - [Frontend Development](../topics/frontend-development.md) (1)
 - [Libraries](../topics/libraries.md) (2)
 - [LLMs](../topics/llms.md) (2)
-- [MCP](../topics/mcp.md) (3)
+- [MCP](../topics/mcp.md) (4)
 - [Mobile Development](../topics/mobile-development.md) (1)
 - [Multi Provider](../topics/multi-provider.md) (1)
 - [Observability](../topics/observability.md) (1)
@@ -29,9 +31,10 @@
 - [Performance](../topics/performance.md) (2)
 - [Policy Enforcement](../topics/policy-enforcement.md) (1)
 - [Reference](../topics/reference.md) (1)
+- [Sandboxing](../topics/sandboxing.md) (1)
 - [Security](../topics/security.md) (1)
 - [Self Hosted](../topics/self-hosted.md) (1)
-- [Testing](../topics/testing.md) (8)
+- [Testing](../topics/testing.md) (9)
 - [Token Usage](../topics/token-usage.md) (1)
 - [Tracing](../topics/tracing.md) (1)
 - [Visualization](../topics/visualization.md) (1)
@@ -247,6 +250,27 @@ A Rust CLI and library for measuring cognitive and cyclomatic complexity across 
   - Calculates cognitive and cyclomatic complexity for many programming languages
   - Routes source files by extension to language-specific parsers
   - Outputs JSON, tables, or simple per-function lines
+
+<a id="repo-shanselman--sandbox-mcp"></a>
+
+## [sandbox-mcp](https://github.com/shanselman/sandbox-mcp)
+
+A Windows CLI and optional MCP server for deploying, driving, and inspecting applications in disposable Windows Sandbox machines.
+
+- **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-shanselman--sandbox-mcp)
+- **Topics:** [Testing](../topics/testing.md#repo-shanselman--sandbox-mcp) | [Sandboxing](../topics/sandboxing.md#repo-shanselman--sandbox-mcp) | [Computer Use](../topics/computer-use.md#repo-shanselman--sandbox-mcp) | [MCP](../topics/mcp.md#repo-shanselman--sandbox-mcp) | [CLI](../topics/cli.md#repo-shanselman--sandbox-mcp) | [Desktop Development](../topics/desktop-development.md#repo-shanselman--sandbox-mcp) | [Automation](../topics/automation.md#repo-shanselman--sandbox-mcp)
+- **Kind:** CLI
+- **Best for:** Testing Windows applications on a clean machine without development-machine prerequisites; Giving coding agents an isolated Windows desktop for GUI checks
+- **Languages:** JavaScript, PowerShell, C#
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 498
+
+**Key features**
+
+  - Shared engine behind the sbx CLI and MCP tools
+  - Native UI Automation, screenshots, recordings, and retained reports
+  - Dependency diagnosis with explicit runtime provisioning
 
 <a id="repo-thedaviddias--front-end-checklist"></a>
 

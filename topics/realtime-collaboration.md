@@ -2,13 +2,13 @@
 
 # Realtime Collaboration
 
-[Back to the main catalog](../README.md) | **7 repositories**
+[Back to the main catalog](../README.md) | **8 repositories**
 
 ## Primary categories represented
 
 - [Collaboration and Productivity](../categories/collaboration-and-productivity.md) (4)
 - [Developer Tools](../categories/developer-tools.md) (2)
-- [Frontend and Design](../categories/frontend-and-design.md) (1)
+- [Frontend and Design](../categories/frontend-and-design.md) (2)
 
 <a id="repo-ether--etherpad"></a>
 
@@ -135,6 +135,27 @@ A native Rust terminal multiplexer for Windows that uses ConPTY directly, implem
   - Native Windows ConPTY implementation with psmux, pmux, and tmux command aliases
   - Reads tmux configuration and supports themes, mouse input, layouts, and copy mode
   - Persists sessions across terminal crashes and SSH disconnects
+
+<a id="repo-ueberdosis--tiptap"></a>
+
+## [Tiptap](https://github.com/ueberdosis/tiptap)
+
+A headless rich-text editor framework built on ProseMirror, with extensible document structures and integrations for React, Vue, and plain JavaScript.
+
+- **Category:** [Frontend and Design](../categories/frontend-and-design.md#repo-ueberdosis--tiptap)
+- **Topics:** [UI Components](../topics/ui-components.md#repo-ueberdosis--tiptap) | [Frontend Development](../topics/frontend-development.md#repo-ueberdosis--tiptap) | [Libraries](../topics/libraries.md#repo-ueberdosis--tiptap) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-ueberdosis--tiptap)
+- **Kind:** Library
+- **Best for:** Building a custom rich-text or block editor inside a web application; Adding collaborative document editing with a separately configured backend
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 39,157
+
+**Key features**
+
+  - Headless editor leaves toolbar and visual design to the application
+  - Extension-based document nodes and configurable editing behavior
+  - React, Vue, and framework-independent integrations
 
 <a id="repo-yjs--yjs"></a>
 

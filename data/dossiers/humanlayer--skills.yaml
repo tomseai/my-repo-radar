@@ -1,0 +1,63 @@
+schema_version: 2
+repository_id: "github:humanlayer/skills"
+research:
+  state: "complete"
+  source_commit: "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329"
+  bundle_collected_at: "2026-11-28T16:29:17.775Z"
+  researched_at: "2026-11-28T16:33:54Z"
+  confidence: "high"
+classification:
+  primary_category: "developer-tools"
+  topics:
+    - "agent-skills"
+    - "coding-agents"
+    - "task-planning"
+    - "code-review"
+    - "documentation"
+    - "visualization"
+    - "automation"
+project:
+  name: "HumanLayer Skills"
+  kind: "plugin"
+  summary: "A collection of installable coding-agent skills for research-to-implementation workflows, visual explanations, pull requests, and repository-specific automation."
+  best_for:
+    - "Developers adding reusable workflows to Claude Code"
+    - "Using the documented RPI workflow in Claude Code or Codex"
+key_features:
+  - "RPI supports research, design discussion, PRD/TDD, and implementation from local artifacts"
+  - "Visual explanation and visual pull-request skills"
+  - "Skills for refining agent instructions and React prop types"
+  - "Helpers for designing local agent loops and scheduled coding-agent workflows"
+usage:
+  interfaces:
+    - "Coding-agent skill commands"
+    - "Markdown workflow instructions"
+  installation:
+    - "Install individual skills with npx skills add humanlayer/skills"
+  setup: "low"
+technology:
+  languages:
+    - "Markdown"
+  notable_components:
+    - "Claude Code skills"
+    - "Codex RPI invocation"
+    - "GitHub Actions workflow templates"
+license:
+  spdx: "MIT"
+  name: "MIT License"
+  notes: null
+status:
+  lifecycle: "active"
+  archived: false
+  latest_release: null
+  latest_release_at: null
+strengths:
+  - "Individual skills can be installed without adopting an entire agent framework"
+  - "Separates research and implementation through local task artifacts"
+caveats:
+  - "Requires a compatible coding-agent host and its model access"
+  - "Codex support is explicitly documented for RPI; do not assume every skill supports every host"
+  - "Artifact-directory permissions can require configuration; the retained release feed has no entries"
+sources:
+  - "https://raw.githubusercontent.com/humanlayer/skills/4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329/README.md"
+  - "https://raw.githubusercontent.com/humanlayer/skills/4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329/LICENSE"

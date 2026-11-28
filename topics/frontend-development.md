@@ -2,7 +2,7 @@
 
 # Frontend Development
 
-[Back to the main catalog](../README.md) | **36 repositories**
+[Back to the main catalog](../README.md) | **38 repositories**
 
 ## Primary categories represented
 
@@ -11,7 +11,7 @@
 - [Collaboration and Productivity](../categories/collaboration-and-productivity.md) (2)
 - [Developer Tools](../categories/developer-tools.md) (6)
 - [Documentation and Learning](../categories/documentation-and-learning.md) (2)
-- [Frontend and Design](../categories/frontend-and-design.md) (16)
+- [Frontend and Design](../categories/frontend-and-design.md) (18)
 - [Testing and Quality](../categories/testing-and-quality.md) (1)
 
 <a id="repo-addyosmani--tunnel-bear-login"></a>
@@ -602,6 +602,27 @@ A TypeScript reactive UI framework centered on JavaScript modules, tagged templa
   - Separate framework package for asynchronous components and rendering boundaries
   - SSR package for rendering HTML and serializing asynchronous payloads
 
+<a id="repo-sunkenintime--which-ai"></a>
+
+## [WhichAI.dev](https://github.com/SunkenInTime/which-ai)
+
+A visual gallery for comparing AI-generated landing-page designs across models, repeated runs, and design-skill conditions.
+
+- **Category:** [Frontend and Design](../categories/frontend-and-design.md#repo-sunkenintime--which-ai)
+- **Topics:** [Evaluation](../topics/evaluation.md#repo-sunkenintime--which-ai) | [LLMs](../topics/llms.md#repo-sunkenintime--which-ai) | [Code Generation](../topics/code-generation.md#repo-sunkenintime--which-ai) | [Frontend Development](../topics/frontend-development.md#repo-sunkenintime--which-ai) | [Web UI](../topics/web-ui.md#repo-sunkenintime--which-ai) | [Agent Skills](../topics/agent-skills.md#repo-sunkenintime--which-ai)
+- **Kind:** Application
+- **Best for:** Visually comparing generated frontend designs for a shared brief; Exploring how model and skill choices affect design output
+- **Languages:** TypeScript
+- **License:** No repository-wide license identified
+- **Lifecycle:** Active
+- **GitHub stars:** 152
+
+**Key features**
+
+  - Gallery groups rendered outputs by model-run condition
+  - Side-by-side comparison of two runs with shareable URLs
+  - Subjective rankings include written design observations
+
 <a id="repo-swyxio--spark-joy"></a>
 
 ## [Spark Joy](https://github.com/swyxio/spark-joy)
@@ -685,6 +706,27 @@ A documentation resource for using React with TypeScript effectively, combining 
   - Covers TypeScript setup, basic type examples, React component patterns, hooks, forms, events, refs, and portals
   - Includes advanced guidance for generic types, reusable utilities, React and TypeScript libraries, and DefinitelyTyped contributions
   - Publishes its content both as the repository README and as a searchable documentation website
+
+<a id="repo-ueberdosis--tiptap"></a>
+
+## [Tiptap](https://github.com/ueberdosis/tiptap)
+
+A headless rich-text editor framework built on ProseMirror, with extensible document structures and integrations for React, Vue, and plain JavaScript.
+
+- **Category:** [Frontend and Design](../categories/frontend-and-design.md#repo-ueberdosis--tiptap)
+- **Topics:** [UI Components](../topics/ui-components.md#repo-ueberdosis--tiptap) | [Frontend Development](../topics/frontend-development.md#repo-ueberdosis--tiptap) | [Libraries](../topics/libraries.md#repo-ueberdosis--tiptap) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-ueberdosis--tiptap)
+- **Kind:** Library
+- **Best for:** Building a custom rich-text or block editor inside a web application; Adding collaborative document editing with a separately configured backend
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 39,157
+
+**Key features**
+
+  - Headless editor leaves toolbar and visual design to the application
+  - Extension-based document nodes and configurable editing behavior
+  - React, Vue, and framework-independent integrations
 
 <a id="repo-upstash--jstack"></a>
 

@@ -2,14 +2,14 @@
 
 # UI Components
 
-[Back to the main catalog](../README.md) | **15 repositories**
+[Back to the main catalog](../README.md) | **16 repositories**
 
 ## Primary categories represented
 
 - [AI and Automation](../categories/ai-and-automation.md) (1)
 - [Application Frameworks](../categories/application-frameworks.md) (3)
 - [Collaboration and Productivity](../categories/collaboration-and-productivity.md) (1)
-- [Frontend and Design](../categories/frontend-and-design.md) (10)
+- [Frontend and Design](../categories/frontend-and-design.md) (11)
 
 <a id="repo-addyosmani--tunnel-bear-login"></a>
 
@@ -283,6 +283,27 @@ A large, hand-curated README index of resources for adding visual flair, usabili
   - Organizes linked resources by CSS frameworks, layout, typography, color, and backgrounds
   - Covers icons, diagrams, illustrations, stock media, and SVG or graphics tools
   - Includes references for form controls, charts, dashboards, and React components
+
+<a id="repo-ueberdosis--tiptap"></a>
+
+## [Tiptap](https://github.com/ueberdosis/tiptap)
+
+A headless rich-text editor framework built on ProseMirror, with extensible document structures and integrations for React, Vue, and plain JavaScript.
+
+- **Category:** [Frontend and Design](../categories/frontend-and-design.md#repo-ueberdosis--tiptap)
+- **Topics:** [UI Components](../topics/ui-components.md#repo-ueberdosis--tiptap) | [Frontend Development](../topics/frontend-development.md#repo-ueberdosis--tiptap) | [Libraries](../topics/libraries.md#repo-ueberdosis--tiptap) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-ueberdosis--tiptap)
+- **Kind:** Library
+- **Best for:** Building a custom rich-text or block editor inside a web application; Adding collaborative document editing with a separately configured backend
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 39,157
+
+**Key features**
+
+  - Headless editor leaves toolbar and visual design to the application
+  - Extension-based document nodes and configurable editing behavior
+  - React, Vue, and framework-independent integrations
 
 <a id="repo-vercel-labs--native"></a>
 

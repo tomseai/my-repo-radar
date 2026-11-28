@@ -2,23 +2,26 @@
 
 # Collaboration and Productivity
 
-[Back to the main catalog](../README.md) | **4 repositories**
+[Back to the main catalog](../README.md) | **5 repositories**
 
 ## Topics in this category
 
 - [AI Agents](../topics/ai-agents.md) (1)
 - [Chat UI](../topics/chat-ui.md) (1)
+- [CLI](../topics/cli.md) (1)
 - [Desktop App](../topics/desktop-app.md) (1)
 - [Document Processing](../topics/document-processing.md) (1)
+- [Documentation](../topics/documentation.md) (1)
 - [Frontend Development](../topics/frontend-development.md) (2)
-- [Libraries](../topics/libraries.md) (2)
+- [Libraries](../topics/libraries.md) (3)
 - [Local First](../topics/local-first.md) (2)
 - [Open Source](../topics/open-source.md) (1)
 - [Realtime](../topics/realtime.md) (4)
 - [Realtime Collaboration](../topics/realtime-collaboration.md) (4)
 - [Self Hosted](../topics/self-hosted.md) (1)
 - [UI Components](../topics/ui-components.md) (1)
-- [Web UI](../topics/web-ui.md) (2)
+- [Visualization](../topics/visualization.md) (1)
+- [Web UI](../topics/web-ui.md) (3)
 
 <a id="repo-ether--etherpad"></a>
 
@@ -82,6 +85,27 @@ A team chat application with channels and direct messages, a Foldkit web interfa
   - Real-time channels and direct messages with presence and typing indicators
   - Emoji reactions, pinned messages, file attachments, and notifications
   - Type-safe Effect RPC for client-server communication
+
+<a id="repo-markmap--markmap"></a>
+
+## [Markmap](https://github.com/markmap/markmap)
+
+A set of tools and libraries that turn Markdown headings and lists into interactive mind maps for the web, applications, and command line.
+
+- **Category:** [Collaboration and Productivity](../categories/collaboration-and-productivity.md#repo-markmap--markmap)
+- **Topics:** [Visualization](../topics/visualization.md#repo-markmap--markmap) | [Documentation](../topics/documentation.md#repo-markmap--markmap) | [Libraries](../topics/libraries.md#repo-markmap--markmap) | [CLI](../topics/cli.md#repo-markmap--markmap) | [Web UI](../topics/web-ui.md#repo-markmap--markmap)
+- **Kind:** Monorepo
+- **Best for:** Visualizing structured Markdown notes and documents; Embedding interactive mind maps into web tools
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 13,309
+
+**Key features**
+
+  - Fold, pan, and zoom branches with notes in popovers
+  - Themes, layouts, rich Markdown content, and document-level options
+  - SVG and canvas renderers with SVG and PNG export
 
 <a id="repo-yjs--yjs"></a>
 
