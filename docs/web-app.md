@@ -78,12 +78,12 @@ hash-based, so deep links need no server fallback. Change `base` if the hosting
 path changes. Only `dist-web/` is deployable website output; never upload the
 workspace or research cache.
 
-The **Deploy React catalog** workflow is manual-only. Adding or pushing the
-workflow does not publish the app. When deployment is authorized:
+The **Deploy React catalog** workflow runs automatically on every push to
+`main`. Manual runs from Actions on `main` remain available.
 
-1. Commit and push the reviewed application and current generated artifacts.
-2. In repository Settings → Pages, choose **GitHub Actions** as the source.
-3. Run **Deploy React catalog** from Actions on `main`.
+1. In repository Settings → Pages, choose **GitHub Actions** as the source.
+2. Commit and push the reviewed application and current generated artifacts to `main`.
+3. Check **Deploy React catalog** in Actions, or run it manually to redeploy.
 4. Verify the deployment's returned URL and a detail/comparison deep link.
 
 The workflow validates and builds before uploading `dist-web/`, then deploys
