@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:Arindam200/awesome-ai-apps
 
 research:
@@ -11,44 +11,33 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - "learning"
+    - learning
     - ai-agents
     - llms
     - mcp
     - agent-memory
     - multimodal
     - tutorials
-    - curated-lists
+  ecosystems: []
 
 project:
   name: Awesome AI Apps
   kind: curated-list
   summary: >-
-    A categorized collection of independently runnable AI application examples
-    and tutorials, spanning starter agents, RAG, voice, MCP, memory, advanced
-    multi-step workflows, and fine-tuning rather than one integrated product.
+    A categorized collection of independently runnable AI application examples and tutorials, spanning starter agents, RAG, voice, MCP, memory, advanced multi-step workflows, and fine-tuning rather than one integrated product.
   best_for:
     - Developers selecting a concrete AI example to inspect, adapt, or learn from
-    - Teams surveying implementation patterns across agent, RAG, voice, and MCP
-      projects
+    - Teams surveying implementation patterns across agent, RAG, voice, and MCP projects
 
 key_features:
-  - Categorizes examples into starter, simple, advanced, RAG, memory, MCP,
-    voice, and fine-tuning groups
-  - Includes agent examples for research, customer support, coding, data, and
-    workflow automation
-  - Provides RAG projects for documents, codebases, PDFs, graphs, and
-    citation-oriented answers
-  - Includes MCP examples for external tools, databases, GitHub, documentation,
-    and sandboxed execution
-  - Documents a per-project workflow for cloning, environment variables,
-    dependencies, and running an entry point
+  - Categorizes examples into starter, simple, advanced, RAG, memory, MCP, voice, and fine-tuning groups
+  - Includes agent examples for research, customer support, coding, data, and workflow automation
+  - Provides RAG projects for documents, codebases, PDFs, graphs, and citation-oriented answers
+  - Includes MCP examples for external tools, databases, GitHub, documentation, and sandboxed execution
+  - Documents a per-project workflow for cloning, environment variables, dependencies, and running an entry point
 
 usage:
-  interfaces:
-    - Repository documentation
-    - Individual example applications and scripts
-    - Web interfaces where an individual example provides one
+  interfaces: []
   installation:
     - Clone the repository
     - Install dependencies in the selected project directory with pip or uv
@@ -68,9 +57,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: The repository states that its examples are MIT-licensed; individual
-    projects can require external APIs, packages, services, and their separate
-    terms.
+  notes: The repository states that its examples are MIT-licensed; individual projects can require external APIs, packages, services, and their separate terms.
 
 status:
   lifecycle: active
@@ -79,20 +66,14 @@ status:
   latest_release_at: null
 
 strengths:
-  - Offers a broad set of source examples organized by practical AI-application
-    pattern
-  - Includes setup guidance and a contribution structure requiring a README for
-    each submitted project
-  - Covers current integration areas including MCP, voice, memory, RAG, and
-    multi-agent workflows
+  - Offers a broad set of source examples organized by practical AI-application pattern
+  - Includes setup guidance and a contribution structure requiring a README for each submitted project
+  - Covers current integration areas including MCP, voice, memory, RAG, and multi-agent workflows
 
 caveats:
-  - It is a collection of separate examples, not a cohesive platform with shared
-    installation or support guarantees
-  - Requirements, runtime interfaces, provider credentials, and production
-    readiness vary substantially by project
-  - The retained release feed contains no published project release, so no
-    latest release can be established
+  - It is a collection of separate examples, not a cohesive platform with shared installation or support guarantees
+  - Requirements, runtime interfaces, provider credentials, and production readiness vary substantially by project
+  - The retained release feed contains no published project release, so no latest release can be established
 
 sources:
   - https://raw.githubusercontent.com/Arindam200/awesome-ai-apps/147939c6022029d2ea3caf425f46539df034e372/README.md

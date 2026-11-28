@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:nibzard/awesome-agentic-patterns
 research:
   state: complete
@@ -9,7 +9,7 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - "learning"
+    - learning
     - ai-agents
     - agent-memory
     - agent-orchestration
@@ -17,33 +17,24 @@ classification:
     - evaluation
     - security
     - tool-use
-    - curated-lists
     - reference
+  ecosystems: []
 project:
   name: Awesome Agentic Patterns
   kind: curated-list
   summary: >-
-    A curated, traceable catalogue of reusable patterns for designing and
-    operating autonomous or semi-autonomous AI agents, paired with a searchable
-    documentation website.
+    A curated, traceable catalogue of reusable patterns for designing and operating autonomous or semi-autonomous AI agents, paired with a searchable documentation website.
   best_for:
     - Developers selecting proven patterns for an agent system or workflow
-    - Teams seeking references before designing agent memory, orchestration,
-      evaluation, or safety controls
+    - Teams seeking references before designing agent memory, orchestration, evaluation, or safety controls
 key_features:
-  - Organizes referenced patterns across context and memory, feedback loops,
-    learning, orchestration, reliability, security, tool use, and collaboration
-  - Requires contributed patterns to be repeatable, agent-centric, and backed by
-    a public reference
-  - Provides website filtering and search by category, status, complexity, and
-    other pattern attributes
-  - Includes side-by-side pattern comparison, a decision explorer, and a graph
-    of pattern relationships
+  - Organizes referenced patterns across context and memory, feedback loops, learning, orchestration, reliability, security, tool use, and collaboration
+  - Requires contributed patterns to be repeatable, agent-centric, and backed by a public reference
+  - Provides website filtering and search by category, status, complexity, and other pattern attributes
+  - Includes side-by-side pattern comparison, a decision explorer, and a graph of pattern relationships
   - Publishes pattern packs and developer guides alongside the catalogue
 usage:
-  interfaces:
-    - hosted documentation website
-    - GitHub Markdown catalogue
+  interfaces: []
   installation:
     - no installation required to browse the hosted catalogue
     - clone the repository and use Bun for local website development or builds
@@ -61,29 +52,21 @@ license:
   spdx: Apache-2.0
   name: Apache License 2.0
   notes: >-
-    Permissive license with notice, license-copy, and modified-file notice
-    obligations for redistributed derivatives; it also includes a patent grant
-    and an express trademark limitation.
+    Permissive license with notice, license-copy, and modified-file notice obligations for redistributed derivatives; it also includes a patent grant and an express trademark limitation.
 status:
   lifecycle: active
   archived: false
   latest_release: null
   latest_release_at: null
 strengths:
-  - Treats patterns as referenced, reusable practices rather than
-    product-specific promotional links
-  - Covers the full agent-development lifecycle, from context management through
-    operations and collaboration
+  - Treats patterns as referenced, reusable practices rather than product-specific promotional links
+  - Covers the full agent-development lifecycle, from context management through operations and collaboration
   - Offers both a readable repository catalogue and discovery-oriented web tools
 caveats:
-  - It is a reference catalogue, not an agent framework or a ready-to-run
-    implementation
-  - Pattern maturity and suitability vary; readers need to inspect the linked
-    public references and stated trade-offs
-  - The retained release feed contains only archive/pre-redesign-2026-03-11, not
-    a conventional project release, so no latest project release is established
-  - Local development uses the repository's Bun-based scripts; the README does
-    not describe a packaged end-user installation
+  - It is a reference catalogue, not an agent framework or a ready-to-run implementation
+  - Pattern maturity and suitability vary; readers need to inspect the linked public references and stated trade-offs
+  - The retained release feed contains only archive/pre-redesign-2026-03-11, not a conventional project release, so no latest project release is established
+  - Local development uses the repository's Bun-based scripts; the README does not describe a packaged end-user installation
 sources:
   - https://raw.githubusercontent.com/nibzard/awesome-agentic-patterns/e3719fba49e8f61dee36e4e1e7e88f50bbf4ac39/README.md
   - https://raw.githubusercontent.com/nibzard/awesome-agentic-patterns/e3719fba49e8f61dee36e4e1e7e88f50bbf4ac39/CONTRIBUTING.md

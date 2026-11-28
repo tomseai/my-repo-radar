@@ -5,7 +5,6 @@ analysis:
     state: confirmed
     technologies: []
     topics:
-      - curated-lists
       - coding-agents
       - code-generation
       - prompt-engineering
@@ -15,17 +14,15 @@ analysis:
       - learn-and-reference
       - improve-developer-workflow
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: A hand-picked directory of tools and references for AI-assisted software development, spanning builders, editors, agents, plugins, CLI tools, and reading.","source_type":"repository-file","url":"https://raw.githubusercontent.com/awesome-vibe-coding/awesome-vibe-coding/46d0f0d655915e1af0a41e51d38f18921379907a/readme.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: A categorized directory of tools and references for AI-assisted software
-        development.
+    - { "claim": "Primary purpose for the learning-and-reference category: A hand-picked directory of tools and references for AI-assisted software development, spanning builders, editors, agents, plugins, CLI tools, and reading.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/awesome-vibe-coding/awesome-vibe-coding/46d0f0d655915e1af0a41e51d38f18921379907a/readme.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: A categorized directory of tools and references for AI-assisted software development.
       source_type: repository-file
       url: https://raw.githubusercontent.com/awesome-vibe-coding/awesome-vibe-coding/46d0f0d655915e1af0a41e51d38f18921379907a/readme.md
       checked_at: 2026-08-15
       confidence: high
   state: complete
   summary:
-    one_line: A categorized directory of tools and references for AI-assisted
-      software development.
+    one_line: A categorized directory of tools and references for AI-assisted software development.
     why_useful: Comparing categories of AI-assisted development tools before choosing one
 curation:
   confidence: null

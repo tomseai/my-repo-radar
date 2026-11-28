@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:VasiHemanth/tokentelemetry
 research:
   state: complete
@@ -15,13 +15,12 @@ classification:
     - cost-management
     - local-first
     - self-hosted
-    - web-ui
-    - cli
+  ecosystems:
+    - hermes-agent
 project:
   name: TokenTelemetry
   kind: application
-  summary: A local dashboard that reads supported AI-agent session logs to show token
-    use, costs, tool calls, reasoning traces, budgets, and project analytics.
+  summary: A local dashboard that reads supported AI-agent session logs to show token use, costs, tool calls, reasoning traces, budgets, and project analytics.
   best_for:
     - Developers comparing token use and costs across local coding-agent sessions
     - Teams needing a local, read-only view of supported AI-agent activity
@@ -34,9 +33,9 @@ key_features:
   - Dedicated Hermes Agent dashboard with source, gateway, and delegation views
 usage:
   interfaces:
-    - local web dashboard
-    - CLI launcher
-    - local REST API
+    - cli
+    - web
+    - api
   installation:
     - one-line shell or PowerShell installer
     - source checkout
@@ -53,8 +52,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive reuse is allowed subject to preserving the copyright and permission
-    notices; the software is provided without warranty.
+  notes: Permissive reuse is allowed subject to preserving the copyright and permission notices; the software is provided without warranty.
 status:
   lifecycle: active
   archived: false
@@ -62,17 +60,14 @@ status:
   latest_release_at: 2026-04-27
 strengths:
   - Gives a unified local view of multiple coding and autonomous-agent runtimes
-  - Reads existing logs rather than requiring application instrumentation or an
-    account
+  - Reads existing logs rather than requiring application instrumentation or an account
   - Combines token and cost metrics with detailed operational traces and budget alerts
 caveats:
   - Data availability and fidelity depend on the supported agents' local log formats
   - It requires Node.js, Python, Git, and at least one supported agent installation
-  - Remote access is opt-in and must be configured with suitable network and token
-    controls
+  - Remote access is opt-in and must be configured with suitable network and token controls
   - Anonymous product-usage telemetry is enabled by default, though it can be disabled
-  - The package manifest and changelog establish version 1.0.0; newer integrations
-    are under Unreleased in the changelog
+  - The package manifest and changelog establish version 1.0.0; newer integrations are under Unreleased in the changelog
 sources:
   - https://raw.githubusercontent.com/VasiHemanth/tokentelemetry/29ede94212765e77127b1b89fcada7e76279d70b/README.md
   - https://raw.githubusercontent.com/VasiHemanth/tokentelemetry/29ede94212765e77127b1b89fcada7e76279d70b/LICENSE

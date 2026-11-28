@@ -14,24 +14,20 @@ analysis:
       - ai-agents
       - frontend-development
       - ui-components
-      - libraries
     use_cases:
       - build-web-applications
       - collaborate-on-work
   evidence:
-    - {"claim":"Primary purpose for the data-and-processing category: A collaboration SDK and hosted infrastructure for adding realtime synchronization, contextual comments, and notifications to web applications.","source_type":"repository-file","url":"https://raw.githubusercontent.com/liveblocks/liveblocks/d91fcd75028788bd3e8b93df174df378a5a4d005/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: SDKs, components, and hosted infrastructure for collaborative apps and AI
-        agents.
+    - { "claim": "Primary purpose for the data-and-processing category: A collaboration SDK and hosted infrastructure for adding realtime synchronization, contextual comments, and notifications to web applications.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/liveblocks/liveblocks/d91fcd75028788bd3e8b93df174df378a5a4d005/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: SDKs, components, and hosted infrastructure for collaborative apps and AI agents.
       source_type: repository-file
       url: https://raw.githubusercontent.com/liveblocks/liveblocks/18325383cff45d1ba5186fd761f8edbab64f7695/README.md
       checked_at: 2026-08-15
       confidence: high
   state: complete
   summary:
-    one_line: SDKs, components, and hosted infrastructure for collaborative apps and
-      AI agents.
-    why_useful: Product teams adding realtime collaboration without building
-      synchronization infrastructure
+    one_line: SDKs, components, and hosted infrastructure for collaborative apps and AI agents.
+    why_useful: Product teams adding realtime collaboration without building synchronization infrastructure
 curation:
   confidence: null
   evidence: []

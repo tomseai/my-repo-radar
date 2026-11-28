@@ -8,20 +8,20 @@ analysis:
     state: "confirmed"
     primary_category: "learning-and-reference"
     topics:
-      - "learning"
-      - "reference"
-      - "documentation"
-      - "developer-productivity"
+      - learning
+      - reference
+      - documentation
+      - developer-productivity
     use_cases:
       - "learn-and-reference"
     technologies:
       - "ruby"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: An AsciiDoc compilation of Tudor Girba and Simon Wardley's Rewilding Software Engineering essays with editable chapters and book-generation instructions. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/pberry/rewilding-software-engineering-book/6e8558ed732f1c14cedcb9e0c7b491a29a822116/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - {"claim":"An AsciiDoc compilation of Tudor Girba and Simon Wardley's Rewilding Software Engineering essays with editable chapters and book-generation instructions. Collects the authors' Medium posts into chapter sources; Documents HTML and PDF generation with Asciidoctor","source_type":"repository-file","url":"https://raw.githubusercontent.com/pberry/rewilding-software-engineering-book/6e8558ed732f1c14cedcb9e0c7b491a29a822116/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - {"claim":"Retains illustrations alongside editable AsciiDoc content.","source_type":"repository-file","url":"https://raw.githubusercontent.com/pberry/rewilding-software-engineering-book/6e8558ed732f1c14cedcb9e0c7b491a29a822116/CONTRIBUTING.md","checked_at":"2026-11-28","confidence":"high"}
-    - {"claim":"Release 1.1.0 adds chapter six.","source_type":"release","url":"https://github.com/pberry/rewilding-software-engineering-book/releases/tag/1.1.0","checked_at":"2026-11-28","confidence":"high"}
-    - {"claim":"The pinned source tree includes chapter-6-myths-we-tell-ourselves.adoc.","source_type":"github-metadata","url":"https://github.com/pberry/rewilding-software-engineering-book/tree/6e8558ed732f1c14cedcb9e0c7b491a29a822116","checked_at":"2026-11-28","confidence":"high"}
+    - { "claim": "Primary purpose for the learning-and-reference category: An AsciiDoc compilation of Tudor Girba and Simon Wardley's Rewilding Software Engineering essays with editable chapters and book-generation instructions. The learning topic identifies its instructional, tutoring, or educational-reference purpose.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/pberry/rewilding-software-engineering-book/6e8558ed732f1c14cedcb9e0c7b491a29a822116/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - { "claim": "An AsciiDoc compilation of Tudor Girba and Simon Wardley's Rewilding Software Engineering essays with editable chapters and book-generation instructions. Collects the authors' Medium posts into chapter sources; Documents HTML and PDF generation with Asciidoctor", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/pberry/rewilding-software-engineering-book/6e8558ed732f1c14cedcb9e0c7b491a29a822116/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - { "claim": "Retains illustrations alongside editable AsciiDoc content.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/pberry/rewilding-software-engineering-book/6e8558ed732f1c14cedcb9e0c7b491a29a822116/CONTRIBUTING.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - { "claim": "Release 1.1.0 adds chapter six.", "source_type": "release", "url": "https://github.com/pberry/rewilding-software-engineering-book/releases/tag/1.1.0", "checked_at": "2026-11-28", "confidence": "high" }
+    - { "claim": "The pinned source tree includes chapter-6-myths-we-tell-ourselves.adoc.", "source_type": "github-metadata", "url": "https://github.com/pberry/rewilding-software-engineering-book/tree/6e8558ed732f1c14cedcb9e0c7b491a29a822116", "checked_at": "2026-11-28", "confidence": "high" }
 curation:
   confidence: null
   evidence: []

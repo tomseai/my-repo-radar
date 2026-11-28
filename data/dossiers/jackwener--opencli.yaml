@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:jackwener/OpenCLI
 research:
   state: complete
@@ -10,7 +10,6 @@ classification:
   primary_category: "automation-and-tools"
   topics:
     - ai-agents
-    - cli
     - browser-automation
     - computer-use
     - tool-use
@@ -18,35 +17,26 @@ classification:
     - automation
     - developer-productivity
     - open-source
+  ecosystems: []
 project:
   name: OpenCLI
-  kind: cli
-  summary: A Node.js CLI that turns supported websites, logged-in Chrome sessions,
-    Electron apps, and registered local binaries into deterministic commands,
-    with browser-control primitives and skills for AI agents.
+  kind: application
+  summary: A Node.js CLI that turns supported websites, logged-in Chrome sessions, Electron apps, and registered local binaries into deterministic commands, with browser-control primitives and skills for AI agents.
   best_for:
-    - Developers and agents automating websites through an existing
-      authenticated Chrome profile
-    - Authors building reusable site adapters or consolidating local tools
-      behind one CLI
+    - Developers and agents automating websites through an existing authenticated Chrome profile
+    - Authors building reusable site adapters or consolidating local tools behind one CLI
 key_features:
-  - Provides built-in site adapters and defaults to structured JSON success and
-    error responses
+  - Provides built-in site adapters and defaults to structured JSON success and error responses
   - Drives logged-in Chrome through a Browser Bridge extension and local daemon
-  - Exposes browser navigation, interaction, extraction, network inspection, and
-    screenshot commands
-  - Supports direct Chrome DevTools Protocol connections and Electron app
-    adapters
-  - Loads built-in, local, plugin, and external-CLI commands into a unified
-    registry
+  - Exposes browser navigation, interaction, extraction, network inspection, and screenshot commands
+  - Supports direct Chrome DevTools Protocol connections and Electron app adapters
+  - Loads built-in, local, plugin, and external-CLI commands into a unified registry
   - Ships agent skills for browser use, usage, and adapter authoring and repair
 usage:
   interfaces:
-    - CLI
-    - Chrome extension
-    - local browser daemon
-    - Chrome DevTools Protocol
-    - AI agent skills
+    - cli
+    - web
+    - agent-integration
   installation:
     - OpenCLIApp for macOS or Windows
     - npm global package
@@ -65,8 +55,7 @@ technology:
 license:
   spdx: Apache-2.0
   name: Apache License 2.0
-  notes: Apache-2.0 requires preservation of applicable notices and includes an
-    express patent grant subject to its termination clause.
+  notes: Apache-2.0 requires preservation of applicable notices and includes an express patent grant subject to its termination clause.
 status:
   lifecycle: active
   archived: false
@@ -74,22 +63,15 @@ status:
   latest_release_at: 2026-11-07
 strengths:
   - Unifies browser, desktop, website-adapter, plugin, and local-CLI workflows
-  - Uses an existing browser login rather than asking agents to handle site
-    credentials directly
-  - Provides structured output and explicit adapter-development tools for
-    repeatable automation
+  - Uses an existing browser login rather than asking agents to handle site credentials directly
+  - Provides structured output and explicit adapter-development tools for repeatable automation
 caveats:
-  - Browser-backed commands require Chrome, the Browser Bridge, and a logged-in
-    target-site session
-  - The README specifies Node.js 20.18.1 or later for npm use. The installation
-    guide specifies Node.js 21 or later or Bun 1 or later.
-  - Browser-backed adapters can break when target websites change their UI,
-    APIs, or authentication behavior
-  - Remote CDP use requires exposing or tunneling a debugging endpoint and
-    should be secured accordingly
+  - Browser-backed commands require Chrome, the Browser Bridge, and a logged-in target-site session
+  - The README specifies Node.js 20.18.1 or later for npm use. The installation guide specifies Node.js 21 or later or Bun 1 or later.
+  - Browser-backed adapters can break when target websites change their UI, APIs, or authentication behavior
+  - Remote CDP use requires exposing or tunneling a debugging endpoint and should be secured accordingly
   - Website actions run with the permissions of the connected browser profile
-  - Version 2 changes command syntax and default output. Existing scripts that
-    parse output may need updates.
+  - Version 2 changes command syntax and default output. Existing scripts that parse output may need updates.
 sources:
   - https://raw.githubusercontent.com/jackwener/OpenCLI/9bc5f5ca132ec4d4e48d7ee517d4303bf159e8e8/README.md
   - https://raw.githubusercontent.com/jackwener/OpenCLI/9bc5f5ca132ec4d4e48d7ee517d4303bf159e8e8/LICENSE

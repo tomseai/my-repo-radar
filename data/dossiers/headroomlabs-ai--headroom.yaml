@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:headroomlabs-ai/headroom
 research:
   state: complete
@@ -16,24 +16,27 @@ classification:
     - token-usage
     - agent-memory
     - mcp
-    - cli
     - local-first
+  ecosystems:
+    - claude-code
+    - codex
+    - opencode
+    - github-copilot
+    - cursor
+    - cline
+    - openclaw
 
 project:
   name: Headroom
   kind: framework
   summary: >-
-    A local-first context-compression system for LLM applications and coding
-    agents, offering Python and TypeScript libraries, a local proxy, agent
-    wrappers, MCP tools, and reversible retrieval of compressed originals.
+    A local-first context-compression system for LLM applications and coding agents, offering Python and TypeScript libraries, a local proxy, agent wrappers, MCP tools, and reversible retrieval of compressed originals.
   best_for:
     - Coding-agent users who need to reduce tool-output and context size
-    - Application teams that want compression without rewriting their LLM
-      integration
+    - Application teams that want compression without rewriting their LLM integration
 
 key_features:
-  - Routes JSON, code, prose, images, and other inputs to content-aware
-    compressors
+  - Routes JSON, code, prose, images, and other inputs to content-aware compressors
   - Exposes Python and TypeScript library integration paths
   - Runs as a local OpenAI-compatible proxy for no-code client changes
   - Wraps several coding-agent CLIs and configures a local MCP server
@@ -42,11 +45,10 @@ key_features:
 
 usage:
   interfaces:
-    - Python library
-    - TypeScript library
-    - CLI
-    - local proxy
-    - MCP server
+    - cli
+    - agent-integration
+    - sdk
+    - api
   installation:
     - uv tool install headroom-ai[all]
     - pip install headroom-ai[all]
@@ -75,20 +77,14 @@ status:
   latest_release_at: 2026-11-22
 
 strengths:
-  - Multiple integration modes let an existing app or coding agent adopt
-    compression incrementally
-  - Local proxy and retrieval design keep compressed originals available on
-    demand
-  - Content-aware routing covers structured data, source code, and prose rather
-    than applying one generic transform
+  - Multiple integration modes let an existing app or coding agent adopt compression incrementally
+  - Local proxy and retrieval design keep compressed originals available on demand
+  - Content-aware routing covers structured data, source code, and prose rather than applying one generic transform
 
 caveats:
-  - Optional features have substantial dependency and platform considerations,
-    including a Rust build fallback and selected native assets
-  - The npm SDK sends messages to a separately installed Python proxy; the
-    headroom CLI is supplied by the Python package, which requires Python 3.11 or later
-  - The status and release are based on the locally cached release feed;
-    archival state is not asserted from commit-pinned source files
+  - Optional features have substantial dependency and platform considerations, including a Rust build fallback and selected native assets
+  - The npm SDK sends messages to a separately installed Python proxy; the headroom CLI is supplied by the Python package, which requires Python 3.11 or later
+  - The status and release are based on the locally cached release feed; archival state is not asserted from commit-pinned source files
 
 sources:
   - https://raw.githubusercontent.com/headroomlabs-ai/headroom/ce0460cfa8598dc939243dbc7aec4b2d35f4e44a/README.md

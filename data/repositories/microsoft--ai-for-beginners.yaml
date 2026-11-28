@@ -5,17 +5,15 @@ analysis:
     state: "provisional"
     technologies: []
     topics:
-      - "learning"
-      - "machine-learning"
-      - "open-source"
+      - learning
+      - machine-learning
+      - open-source
     use_cases:
       - "build-ai-products"
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: A beginner-friendly, 12-week curriculum of AI lessons, executable notebooks, quizzes, and selected practical labs. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/microsoft/AI-For-Beginners/1ff3c870707ec312f4c4a3bba4eaf0d9e06456a3/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Artificial Intelligence for Beginners is a curriculum organized as 12
-        weeks and 24 lessons, with lesson materials, examples, and translations
-        for learning AI concepts."
+    - { "claim": "Primary purpose for the learning-and-reference category: A beginner-friendly, 12-week curriculum of AI lessons, executable notebooks, quizzes, and selected practical labs. The learning topic identifies its instructional, tutoring, or educational-reference purpose.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/microsoft/AI-For-Beginners/1ff3c870707ec312f4c4a3bba4eaf0d9e06456a3/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Artificial Intelligence for Beginners is a curriculum organized as 12 weeks and 24 lessons, with lesson materials, examples, and translations for learning AI concepts."
       source_type: "repository-file"
       url: "https://github.com/microsoft/AI-For-Beginners/blob/main/README.md"
       checked_at: "2026-07-19"

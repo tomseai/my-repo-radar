@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:kyrolabs/awesome-langchain
 research:
   state: complete
@@ -12,20 +12,17 @@ classification:
   topics:
     - ai-agents
     - llms
-    - curated-lists
-    - frameworks
-    - libraries
     - tutorials
     - reference
     - open-source
+  ecosystems:
+    - langchain
 
 project:
   name: Awesome LangChain
   kind: curated-list
   summary: >-
-    A curated reference directory for the LangChain ecosystem, covering the core
-    framework, language ports, tools, agents, templates, platforms, open-source
-    projects, and learning material.
+    A curated reference directory for the LangChain ecosystem, covering the core framework, language ports, tools, agents, templates, platforms, open-source projects, and learning material.
   best_for:
     - Developers looking for LangChain-related projects or integrations
     - Learners seeking examples, notebooks, and videos for the ecosystem
@@ -38,9 +35,7 @@ key_features:
   - Complementary links to other LLM frameworks and adjacent lists
 
 usage:
-  interfaces:
-    - GitHub repository
-    - Markdown reference list
+  interfaces: []
   installation:
     - browse on GitHub
   setup: low
@@ -53,9 +48,7 @@ license:
   spdx: CC0-1.0
   name: Creative Commons CC0 1.0 Universal
   notes: >-
-    The dedication waives copyright and related rights to the greatest extent
-    allowed, including commercial reuse; it does not waive trademark or patent
-    rights.
+    The dedication waives copyright and related rights to the greatest extent allowed, including commercial reuse; it does not waive trademark or patent rights.
 
 status:
   lifecycle: active
@@ -71,8 +64,7 @@ strengths:
 caveats:
   - It is a discovery list rather than a LangChain package or application
   - The curators explicitly do not aim to list every supported platform
-  - Individual linked projects have their own support, security, and license
-    terms; the list includes archived or end-of-life projects
+  - Individual linked projects have their own support, security, and license terms; the list includes archived or end-of-life projects
   - The retained release feed contains no releases
 
 sources:

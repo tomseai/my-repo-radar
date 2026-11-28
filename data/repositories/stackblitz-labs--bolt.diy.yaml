@@ -8,30 +8,25 @@ analysis:
       - "nodejs"
       - "typescript"
     topics:
-      - "ai-agents"
-      - "code-generation"
-      - "desktop-app"
-      - "llms"
-      - "self-hosted"
-      - "web"
+      - ai-agents
+      - code-generation
+      - llms
+      - self-hosted
+      - web
     use_cases:
       - "build-web-applications"
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the coding-agents category: An open-source, self-hostable version of Bolt.new for AI-assisted web development, with selectable cloud and local model providers plus browser, Docker, and Electron desktop deployment paths.","source_type":"repository-file","url":"https://raw.githubusercontent.com/stackblitz-labs/bolt.diy/72db5ce846faee4a8b66e68f471635367602a77d/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "bolt.diy is the open-source Bolt.new implementation for AI-powered
-        full-stack Node.js web development, supporting selectable LLM providers,
-        local deployment, Docker, and an Electron desktop app."
+    - { "claim": "Primary purpose for the coding-agents category: An open-source, self-hostable version of Bolt.new for AI-assisted web development, with selectable cloud and local model providers plus browser, Docker, and Electron desktop deployment paths.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/stackblitz-labs/bolt.diy/72db5ce846faee4a8b66e68f471635367602a77d/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "bolt.diy is the open-source Bolt.new implementation for AI-powered full-stack Node.js web development, supporting selectable LLM providers, local deployment, Docker, and an Electron desktop app."
       source_type: "repository-file"
       url: "https://github.com/stackblitz-labs/bolt.diy/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "complete"
   summary:
-    one_line: "A self-hostable, multi-model AI development environment for
-      full-stack web applications."
-    why_useful: "It lets developers choose LLM providers while running AI-assisted
-      development locally, in Docker, or as a desktop app."
+    one_line: "A self-hostable, multi-model AI development environment for full-stack web applications."
+    why_useful: "It lets developers choose LLM providers while running AI-assisted development locally, in Docker, or as a desktop app."
 curation:
   confidence: null
   evidence: []
@@ -47,8 +42,7 @@ import:
     archived: false
     created_at: 2024-10-13T18:40:54Z
     default_branch: main
-    description: Prompt, run, edit, and deploy full-stack web applications using any
-      LLM you want!
+    description: Prompt, run, edit, and deploy full-stack web applications using any LLM you want!
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: true

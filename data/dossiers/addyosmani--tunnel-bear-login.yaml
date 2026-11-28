@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:addyosmani/tunnel-bear-login
 research:
   state: complete
@@ -13,12 +13,12 @@ classification:
     - frontend-development
     - forms
     - ui-components
+  ecosystems: []
 project:
   name: Tunnel Bear Login Animation
   kind: application
   summary: >-
-    An educational React recreation of a TunnelBear-inspired login form with a
-    bear animation that responds to email and password-field interactions.
+    An educational React recreation of a TunnelBear-inspired login form with a bear animation that responds to email and password-field interactions.
   best_for:
     - Studying a compact, animated React form implementation
     - Prototyping playful input-state feedback in a Vite web application
@@ -29,8 +29,7 @@ key_features:
   - Tailwind CSS provides the login form's modern visual styling
 usage:
   interfaces:
-    - browser-based web application
-    - npm development scripts
+    - web
   installation:
     - npm install
     - run from source

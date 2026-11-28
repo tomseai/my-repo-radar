@@ -7,22 +7,16 @@ analysis:
       - "nodejs"
       - "docker"
     topics:
-      - "ai-agents"
-      - "automation"
-      - "cli"
-      - "desktop-app"
-      - "mobile-app"
-      - "self-hosted"
+      - ai-agents
+      - automation
+      - self-hosted
     use_cases:
       - "improve-developer-workflow"
       - "collaborate-on-work"
       - "run-personal-or-team-tools"
   evidence:
-    - {"claim":"Primary purpose for the agent-workspaces category: A self-hosted, cross-device control surface for running, monitoring, and coordinating coding agents on a machine that you operate.","source_type":"repository-file","url":"https://raw.githubusercontent.com/getpaseo/paseo/f596e3f7aaeec2854527cdc482273ddd03bfa334/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Paseo is a self-hosted, cross-device interface for running coding agents
-        in parallel on users' own machines, with desktop, mobile, web, CLI,
-        voice control, multi-provider support, a local daemon, and Docker
-        deployment."
+    - { "claim": "Primary purpose for the agent-workspaces category: A self-hosted, cross-device control surface for running, monitoring, and coordinating coding agents on a machine that you operate.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/getpaseo/paseo/f596e3f7aaeec2854527cdc482273ddd03bfa334/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Paseo is a self-hosted, cross-device interface for running coding agents in parallel on users' own machines, with desktop, mobile, web, CLI, voice control, multi-provider support, a local daemon, and Docker deployment."
       source_type: "repository-file"
       url: "https://github.com/getpaseo/paseo/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -30,8 +24,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "A self-hosted cross-device interface for orchestrating coding agents."
-    why_useful: "It lets developers run and follow parallel agent work from desktop,
-      mobile, web, or the command line."
+    why_useful: "It lets developers run and follow parallel agent work from desktop, mobile, web, or the command line."
 curation:
   confidence: null
   evidence: []

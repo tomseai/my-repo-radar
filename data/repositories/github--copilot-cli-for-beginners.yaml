@@ -5,28 +5,23 @@ analysis:
     state: "confirmed"
     technologies: []
     topics:
-      - "learning"
-      - "ai-agents"
-      - "cli"
-      - "code-generation"
+      - learning
+      - ai-agents
+      - code-generation
     use_cases:
       - "learn-and-reference"
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: A hands-on beginner course for GitHub Copilot CLI that uses a Python book collection application to teach terminal-based AI assistance, code review, test generation, debugging, custom agents, skills, and MCP servers. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/github/copilot-cli-for-beginners/fe3123f930b6318d1859c9636f94f5929877b076/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "This repository is a hands-on course for learning GitHub Copilot CLI,
-        covering command-line AI assistance, code review, test generation,
-        debugging, specialized assistants, skills, and MCP servers."
+    - { "claim": "Primary purpose for the learning-and-reference category: A hands-on beginner course for GitHub Copilot CLI that uses a Python book collection application to teach terminal-based AI assistance, code review, test generation, debugging, custom agents, skills, and MCP servers. The learning topic identifies its instructional, tutoring, or educational-reference purpose.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/github/copilot-cli-for-beginners/fe3123f930b6318d1859c9636f94f5929877b076/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "This repository is a hands-on course for learning GitHub Copilot CLI, covering command-line AI assistance, code review, test generation, debugging, specialized assistants, skills, and MCP servers."
       source_type: "repository-file"
       url: "https://github.com/github/copilot-cli-for-beginners/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "complete"
   summary:
-    one_line: "A hands-on beginner course for using GitHub Copilot CLI in
-      software-development workflows."
-    why_useful: "It supplies progressive lessons and runnable examples for
-      terminal-based AI assistance, review, testing, debugging, and automation."
+    one_line: "A hands-on beginner course for using GitHub Copilot CLI in software-development workflows."
+    why_useful: "It supplies progressive lessons and runnable examples for terminal-based AI assistance, review, testing, debugging, and automation."
 curation:
   confidence: null
   evidence: []

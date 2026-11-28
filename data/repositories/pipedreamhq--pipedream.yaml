@@ -10,25 +10,21 @@ analysis:
       - "python"
       - "typescript"
     topics:
-      - "automation"
+      - automation
     use_cases:
       - "build-backend-services"
       - "ship-and-operate-software"
   evidence:
-    - {"claim":"Primary purpose for the infrastructure-and-ops category: A hosted developer integration platform for building event-driven workflows with pre-built app components and custom Node.js, Python, Go, or Bash code; this repository contains the components, documentation, roadmap, and related source.","source_type":"repository-file","url":"https://raw.githubusercontent.com/PipedreamHQ/pipedream/1d228b7230b3d3559e19d451d44d318e5725ec63/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "Pipedream is an integration platform for connecting applications and
-        APIs through event-driven workflows, actions, and code in Node.js,
-        Python, Go, or Bash."
+    - { "claim": "Primary purpose for the infrastructure-and-ops category: A hosted developer integration platform for building event-driven workflows with pre-built app components and custom Node.js, Python, Go, or Bash code; this repository contains the components, documentation, roadmap, and related source.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/PipedreamHQ/pipedream/1d228b7230b3d3559e19d451d44d318e5725ec63/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "Pipedream is an integration platform for connecting applications and APIs through event-driven workflows, actions, and code in Node.js, Python, Go, or Bash."
       confidence: "high"
       source_type: "repository-file"
       url: "https://github.com/PipedreamHQ/pipedream/blob/master/README.md"
       checked_at: "2026-07-19"
   state: "complete"
   summary:
-    one_line: "An event-driven integration platform for connecting APIs and
-      automating workflows with code."
-    why_useful: "It combines application connectors with code steps for building
-      API-driven workflows."
+    one_line: "An event-driven integration platform for connecting APIs and automating workflows with code."
+    why_useful: "It combines application connectors with code steps for building API-driven workflows."
 curation:
   confidence: null
   evidence: []

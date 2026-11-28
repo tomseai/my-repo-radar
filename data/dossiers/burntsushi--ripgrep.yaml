@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:BurntSushi/ripgrep
 research:
   state: complete
@@ -9,18 +9,16 @@ research:
 classification:
   primary_category: "developer-tooling"
   topics:
-    - cli
     - git
     - search
     - performance
     - developer-productivity
+  ecosystems: []
 project:
   name: ripgrep
-  kind: cli
+  kind: application
   summary: >-
-    A Rust command-line search tool that recursively searches files with regular
-    expressions, observes ignore rules by default, and ships precompiled
-    binaries for Windows, macOS, and Linux.
+    A Rust command-line search tool that recursively searches files with regular expressions, observes ignore rules by default, and ships precompiled binaries for Windows, macOS, and Linux.
   best_for:
     - Searching source trees from the terminal
     - Code-oriented workflows that need gitignore-aware file filtering
@@ -33,7 +31,7 @@ key_features:
   - Configuration files and shell completions
 usage:
   interfaces:
-    - CLI
+    - cli
   installation:
     - Precompiled release archives
     - System package managers

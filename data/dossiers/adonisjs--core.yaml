@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:adonisjs/core
 research:
   state: complete
@@ -9,18 +9,16 @@ research:
 classification:
   primary_category: "backend-and-services"
   topics:
-    - frameworks
     - web
     - backend-development
     - api-development
-    - cli
     - testing
+  ecosystems: []
 project:
   name: AdonisJS Core
   kind: framework
   summary: >-
-    The TypeScript-first, full-stack MVC framework core for Node.js web
-    applications, API servers, and microservices.
+    The TypeScript-first, full-stack MVC framework core for Node.js web applications, API servers, and microservices.
   best_for:
     - Teams building server-rendered web applications or API backends with AdonisJS
     - Node.js projects that benefit from a cohesive framework and official package ecosystem
@@ -33,8 +31,8 @@ key_features:
   - Automated linting and tests on current LTS and latest Node.js in CI
 usage:
   interfaces:
-    - Node.js library
-    - adonis-kit CLI
+    - cli
+    - sdk
   installation:
     - npm package
     - build from source

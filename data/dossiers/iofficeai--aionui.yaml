@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:iOfficeAI/AionUi
 research:
   state: complete
@@ -12,43 +12,45 @@ classification:
     - ai-agents
     - multi-agent
     - mcp
-    - desktop-app
     - chat-ui
-    - web-ui
     - remote-control
     - multi-provider
     - local-models
     - self-hosted
     - automation
+  ecosystems:
+    - claude-code
+    - codex
+    - opencode
+    - gemini-cli
+    - github-copilot
+    - cursor
+    - pi
+    - openclaw
+    - hermes-agent
+    - ollama
 
 project:
   name: AionUi
   kind: application
   summary: >-
-    An open-source, cross-platform cowork application that supplies a built-in
-    AI agent and a unified interface for compatible CLI agents, with local
-    workspace access, multi-agent teams, model-provider configuration, MCP
-    tools, remote WebUI access, and scheduled automation.
+    An open-source, cross-platform cowork application that supplies a built-in AI agent and a unified interface for compatible CLI agents, with local workspace access, multi-agent teams, model-provider configuration, MCP tools, remote WebUI access, and scheduled automation.
   best_for:
     - Individuals who want a desktop workspace for supervised AI-agent tasks
     - Teams coordinating supported coding agents on a shared local folder
 key_features:
-  - Built-in agent for file operations, web search, image generation, and MCP
-    tools
+  - Built-in agent for file operations, web search, image generation, and MCP tools
   - Auto-detection and unified sessions for supported external CLI agents
-  - Parallel team mode with leader delegation, task board, and asynchronous
-    mailbox
+  - Parallel team mode with leader delegation, task board, and asynchronous mailbox
   - MCP configuration that can be synchronized across configured agents
-  - Cloud-model and local-model provider options, including OpenAI, Anthropic,
-    and Ollama
+  - Cloud-model and local-model provider options, including OpenAI, Anthropic, and Ollama
   - WebUI and messaging-channel options for remote access and monitoring
   - Local SQLite storage for application data
 
 usage:
   interfaces:
-    - desktop GUI
-    - web UI
-    - messaging channels
+    - web
+    - desktop
   installation:
     - platform installer from GitHub Releases
     - Homebrew on macOS
@@ -66,8 +68,7 @@ technology:
 license:
   spdx: Apache-2.0
   name: Apache License 2.0
-  notes: Permissive license with notice requirements and an express patent grant
-    subject to its termination terms.
+  notes: Permissive license with notice requirements and an express patent grant subject to its termination terms.
 
 status:
   lifecycle: active
@@ -76,22 +77,15 @@ status:
   latest_release_at: 2026-09-09
 
 strengths:
-  - A built-in agent provides a usable starting point without first installing a
-    CLI agent
-  - The shared interface can consolidate several supported agent backends and
-    model providers
-  - Team mode exposes delegation, parallel work, shared folders, and per-agent
-    permissions in one workspace
+  - A built-in agent provides a usable starting point without first installing a CLI agent
+  - The shared interface can consolidate several supported agent backends and model providers
+  - Team mode exposes delegation, parallel work, shared folders, and per-agent permissions in one workspace
 
 caveats:
-  - Model-backed workflows require configuring an API key, credentials, or a
-    compatible local provider
-  - External CLI-agent support depends on the required tool being installed and
-    recognized locally
-  - YOLO and full-auto modes bypass action confirmations, which raises the need
-    for careful workspace and permission controls
-  - Local development spans this Electron frontend and a separate AionCore
-    backend repository
+  - Model-backed workflows require configuring an API key, credentials, or a compatible local provider
+  - External CLI-agent support depends on the required tool being installed and recognized locally
+  - YOLO and full-auto modes bypass action confirmations, which raises the need for careful workspace and permission controls
+  - Local development spans this Electron frontend and a separate AionCore backend repository
 
 sources:
   - https://raw.githubusercontent.com/iOfficeAI/AionUi/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md

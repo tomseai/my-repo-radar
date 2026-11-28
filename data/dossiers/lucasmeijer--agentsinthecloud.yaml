@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:lucasmeijer/AgentsInTheCloud
 research:
   state: complete
@@ -12,15 +12,14 @@ classification:
     - coding-agents
     - agent-development-environments
     - self-hosted
-    - web-ui
     - multi-provider
     - code-review
+  ecosystems: []
 project:
   name: AgentsInTheCloud
   kind: application
   summary: >-
-    A self-hosted environment for running cloud coding agents and evaluating
-    their work, with a choice of model providers.
+    A self-hosted environment for running cloud coding agents and evaluating their work, with a choice of model providers.
   best_for:
     - Developers who want coding agents on their own Linux server
 key_features:
@@ -30,7 +29,7 @@ key_features:
   - View background tasks and subagent activity
 usage:
   interfaces:
-    - web UI
+    - web
   installation:
     - official server install script
   setup: high

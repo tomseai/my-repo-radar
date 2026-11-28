@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:humanlayer/humanlayer
 research:
   state: complete
@@ -11,33 +11,31 @@ classification:
   topics:
     - ai-agents
     - coding-agents
-    - cli
-    - desktop-app
     - developer-productivity
     - open-source
+  ecosystems:
+    - claude-code
+    - codex
+    - opencode
+    - pi
 project:
   name: HumanLayer
-  kind: monorepo
-  summary: A workspace for teams to run coding agents on their own machines and
-    coordinate tasks, sessions, plans, and reviews across a web app, desktop
-    app, and host daemon.
+  kind: application
+  summary: A workspace for teams to run coding agents on their own machines and coordinate tasks, sessions, plans, and reviews across a web app, desktop app, and host daemon.
   best_for:
     - Teams coordinating local coding agents across machines
     - Developers who want to inspect or adapt a full agent coordination stack
 key_features:
   - Runs Claude Code, Codex, OpenCode, and Pi sessions through a host daemon
-  - Synchronizes tasks, sessions, plans, and reviews across the web and
-    desktop apps
+  - Synchronizes tasks, sessions, plans, and reviews across the web and desktop apps
   - Includes plugins to mirror sessions from Claude Code, OpenCode, and Pi
-  - Provides a local per-worktree development stack and a cloud administration
-    interface
+  - Provides a local per-worktree development stack and a cloud administration interface
 usage:
   interfaces:
-    - Web app
-    - macOS desktop app
-    - host daemon
-    - CLI
-    - coding-agent plugins
+    - cli
+    - web
+    - desktop
+    - agent-integration
   installation:
     - Source checkout using Bun and Docker
     - Pulumi self-hosting reference
@@ -58,25 +56,19 @@ technology:
 license:
   spdx: Apache-2.0
   name: Apache License 2.0
-  notes: The root license is Apache-2.0. Some vendored folders retain MIT terms
-    as documented in NOTICE.
+  notes: The root license is Apache-2.0. Some vendored folders retain MIT terms as documented in NOTICE.
 status:
   lifecycle: active
   archived: false
   latest_release: null
   latest_release_at: null
 strengths:
-  - Keeps agent sessions on team-controlled hosts while syncing supervision
-    across clients
-  - Includes a complete local development stack and documents the hosted
-    architecture
+  - Keeps agent sessions on team-controlled hosts while syncing supervision across clients
+  - Includes a complete local development stack and documents the hosted architecture
 caveats:
-  - The self-hosting infrastructure is a reference deployment that requires
-    adaptation
-  - The Docker Compose starter uses simple default passwords that must be
-    changed for deployment
-  - The retained feed lists legacy CodeLayer releases, headed by legacy-final,
-    without an authoritative stable release for the current product
+  - The self-hosting infrastructure is a reference deployment that requires adaptation
+  - The Docker Compose starter uses simple default passwords that must be changed for deployment
+  - The retained feed lists legacy CodeLayer releases, headed by legacy-final, without an authoritative stable release for the current product
 sources:
   - https://raw.githubusercontent.com/humanlayer/humanlayer/2f5b58d3dfd18b13f4456b67ab0787df44233231/README.md
   - https://raw.githubusercontent.com/humanlayer/humanlayer/2f5b58d3dfd18b13f4456b67ab0787df44233231/LICENSE

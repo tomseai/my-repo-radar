@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:staltz/microskills
 research:
   state: complete
@@ -13,24 +13,22 @@ classification:
     - coding-agents
     - prompt-engineering
     - developer-productivity
+  ecosystems: []
 project:
   name: microskills
-  kind: curated-list
+  kind: skill-or-plugin
   summary: >-
-    A compact collection of reusable SKILL.md prompts for everyday agent work,
-    including concise prose inspection, session debriefing, and locating code.
+    A compact collection of reusable SKILL.md prompts for everyday agent work, including concise prose inspection, session debriefing, and locating code.
   best_for:
-    - Developers who want small, composable prompts instead of large workflow
-      skills
+    - Developers who want small, composable prompts instead of large workflow skills
     - Agent users who want portable skills compatible with skills.sh conventions
 key_features:
   - Packages each prompt as a focused, independently installable agent skill
-  - Includes skills for prose inspection, session debriefs, code discovery,
-    and turning agent sessions into comics
+  - Includes skills for prose inspection, session debriefs, code discovery, and turning agent sessions into comics
   - Uses the portable SKILL.md format supported by multiple coding agents
 usage:
   interfaces:
-    - agent skill files
+    - agent-integration
   installation:
     - npx skills add staltz/microskills
     - copy individual SKILL.md directories
@@ -43,8 +41,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive license requiring preservation of the copyright and license
-    notice.
+  notes: Permissive license requiring preservation of the copyright and license notice.
 status:
   lifecycle: experimental
   archived: false

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:affaan-m/ECC
 research:
   state: complete
@@ -15,34 +15,31 @@ classification:
     - mcp
     - security
     - developer-productivity
+  ecosystems:
+    - claude-code
+    - codex
+    - opencode
+    - github-copilot
+    - cursor
 project:
   name: ECC
-  kind: framework
-  summary: A reusable workflow layer of skills, rules, hooks, MCP configuration,
-    and installers for AI-agent development harnesses.
+  kind: skill-or-plugin
+  summary: A reusable workflow layer of skills, rules, hooks, MCP configuration, and installers for AI-agent development harnesses.
   best_for:
-    - Teams standardizing agent-assisted software-development workflows across
-      more than one supported harness.
+    - Teams standardizing agent-assisted software-development workflows across more than one supported harness.
 key_features:
-  - Shares portable SKILL.md assets, rules, instructions, and MCP conventions
-    across harness adapters.
-  - Provides target-aware installation profiles, previews, durable install
-    state, and doctor, repair, and uninstall commands.
-  - Includes hooks, security scanning, research, evaluation, and orchestration
-    workflow assets where the target harness supports them.
-  - Provides native plugin paths for Claude Code, Codex, and Qoder, with
-    harness-specific adapters for OpenCode, Cursor, GitHub Copilot, and others.
+  - Shares portable SKILL.md assets, rules, instructions, and MCP conventions across harness adapters.
+  - Provides target-aware installation profiles, previews, durable install state, and doctor, repair, and uninstall commands.
+  - Includes hooks, security scanning, research, evaluation, and orchestration workflow assets where the target harness supports them.
+  - Provides native plugin paths for Claude Code, Codex, and Qoder, with harness-specific adapters for OpenCode, Cursor, GitHub Copilot, and others.
 usage:
   interfaces:
-    - command line
-    - harness plugins and configuration files
-    - GitHub App
+    - cli
+    - agent-integration
   installation:
     - Run install.sh or install.ps1 from a source checkout.
-    - Use ecc-universal with Node.js 18 or newer for guided Claude Code, Codex,
-      and Kimi Code setup.
-    - Select a target and profile or modules through the manifest-driven
-      installer.
+    - Use ecc-universal with Node.js 18 or newer for guided Claude Code, Codex, and Kimi Code setup.
+    - Select a target and profile or modules through the manifest-driven installer.
   setup: moderate
 technology:
   languages:
@@ -58,31 +55,21 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permits use, modification, distribution, sublicensing, and sale with the
-    copyright and permission notice; provided without warranty.
+  notes: Permits use, modification, distribution, sublicensing, and sale with the copyright and permission notice; provided without warranty.
 status:
   lifecycle: active
   archived: false
   latest_release: v2.2.3
   latest_release_at: 2026-10-01
 strengths:
-  - Keeps durable workflow assets in one source while adapting loading and
-    enforcement to each harness.
-  - Selective installation records ECC-managed operations, enabling inspection
-    and safer repair or removal.
-  - Documents official distribution channels and explicit guidance for secrets
-    and MCP configuration.
+  - Keeps durable workflow assets in one source while adapting loading and enforcement to each harness.
+  - Selective installation records ECC-managed operations, enabling inspection and safer repair or removal.
+  - Documents official distribution channels and explicit guidance for secrets and MCP configuration.
 caveats:
-  - Codex native hooks require an explicit trust decision. GitHub Copilot
-    has limited adapter coverage, and several other harnesses remain experimental.
-  - The separately versioned ecc2 control plane remains alpha. Some optional
-    workflows require Bash, Python, or provider-specific tools.
-  - Review generated harness and MCP configuration before use; template secrets
-    must be supplied through environment variables or a secrets manager.
-  - The 2026-07-19 GitHub snapshot reports 231,183 stars and 35,276 forks for a
-    repository created in January 2026; this unusually rapid popularity growth
-    is not explained by the retained sources and should not be treated as
-    quality evidence.
+  - Codex native hooks require an explicit trust decision. GitHub Copilot has limited adapter coverage, and several other harnesses remain experimental.
+  - The separately versioned ecc2 control plane remains alpha. Some optional workflows require Bash, Python, or provider-specific tools.
+  - Review generated harness and MCP configuration before use; template secrets must be supplied through environment variables or a secrets manager.
+  - The 2026-07-19 GitHub snapshot reports 231,183 stars and 35,276 forks for a repository created in January 2026; this unusually rapid popularity growth is not explained by the retained sources and should not be treated as quality evidence.
 sources:
   - https://raw.githubusercontent.com/affaan-m/ECC/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/README.md
   - https://raw.githubusercontent.com/affaan-m/ECC/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/LICENSE

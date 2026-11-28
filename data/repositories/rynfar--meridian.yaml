@@ -7,35 +7,29 @@ analysis:
       - "typescript"
       - "nodejs"
     topics:
-      - "llms"
-      - "authentication"
-      - "observability"
+      - llms
+      - authentication
+      - observability
     use_cases:
       - "build-ai-products"
       - "build-backend-services"
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the model-access category: A local API proxy and dashboard connecting coding clients to Anthropic Claude through the Claude Agent SDK and, in preview, Google Antigravity through the signed-in agy CLI.","source_type":"repository-file","url":"https://raw.githubusercontent.com/rynfar/meridian/2025381a2bc5df9d2bf166d5764de2a475ad30b1/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "Meridian bridges the Claude Agent SDK to standard Anthropic and
-        OpenAI-compatible APIs through a local HTTP proxy, with sessions,
-        streaming, concurrent use, profiles, multimodal input, and optional
-        dashboard telemetry."
+    - { "claim": "Primary purpose for the model-access category: A local API proxy and dashboard connecting coding clients to Anthropic Claude through the Claude Agent SDK and, in preview, Google Antigravity through the signed-in agy CLI.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/rynfar/meridian/2025381a2bc5df9d2bf166d5764de2a475ad30b1/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "Meridian bridges the Claude Agent SDK to standard Anthropic and OpenAI-compatible APIs through a local HTTP proxy, with sessions, streaming, concurrent use, profiles, multimodal input, and optional dashboard telemetry."
       source_type: "repository-file"
       url: "https://github.com/rynfar/meridian/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
-    - claim: "The repository's imported GitHub metadata identifies TypeScript as its
-        primary language."
+    - claim: "The repository's imported GitHub metadata identifies TypeScript as its primary language."
       source_type: "github-metadata"
       url: "https://github.com/rynfar/meridian"
       checked_at: "2026-07-19"
       confidence: "medium"
   state: "researched"
   summary:
-    one_line: "Local compatibility proxy exposing the Claude Agent SDK through
-      standard APIs."
-    why_useful: "It lets third-party tools use Claude Agent SDK capabilities through
-      Anthropic- or OpenAI-style local endpoints."
+    one_line: "Local compatibility proxy exposing the Claude Agent SDK through standard APIs."
+    why_useful: "It lets third-party tools use Claude Agent SDK capabilities through Anthropic- or OpenAI-style local endpoints."
 curation:
   confidence: null
   evidence: []
@@ -51,9 +45,7 @@ import:
     archived: false
     created_at: 2026-01-20T21:39:40Z
     default_branch: main
-    description: Use Claude and Antigravity with Pi, OpenCode and other coding
-      clients. Local API bridge, usage dashboard and Mac app. Antigravity
-      preview available in 1.74.0.
+    description: Use Claude and Antigravity with Pi, OpenCode and other coding clients. Local API bridge, usage dashboard and Mac app. Antigravity preview available in 1.74.0.
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

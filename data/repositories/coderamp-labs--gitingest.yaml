@@ -6,18 +6,15 @@ analysis:
     technologies:
       - "python"
     topics:
-      - "llms"
-      - "cli"
-      - "git"
-      - "self-hosted"
+      - llms
+      - git
+      - self-hosted
     use_cases:
       - "build-ai-products"
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the context-and-memory category: A Python CLI and library that converts local or GitHub-hosted Git repositories into prompt-friendly text digests for LLM workflows.","source_type":"repository-file","url":"https://raw.githubusercontent.com/coderamp-labs/gitingest/4e259a02fe72115bee538271622f1234a81c8e1a/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Gitingest turns Git repositories into prompt-friendly text digests for
-        LLMs and provides a CLI, a Python package, and optional server
-        dependencies for self-hosting."
+    - { "claim": "Primary purpose for the context-and-memory category: A Python CLI and library that converts local or GitHub-hosted Git repositories into prompt-friendly text digests for LLM workflows.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/coderamp-labs/gitingest/4e259a02fe72115bee538271622f1234a81c8e1a/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Gitingest turns Git repositories into prompt-friendly text digests for LLMs and provides a CLI, a Python package, and optional server dependencies for self-hosting."
       source_type: "repository-file"
       url: "https://github.com/coderamp-labs/gitingest/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -25,8 +22,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "A tool that converts Git repositories into prompt-friendly text digests."
-    why_useful: "It prepares codebase context, structure, and token statistics for
-      LLM prompts and workflows."
+    why_useful: "It prepares codebase context, structure, and token statistics for LLM prompts and workflows."
 curation:
   confidence: null
   evidence: []
@@ -42,8 +38,7 @@ import:
     archived: false
     created_at: 2024-11-29T08:27:18Z
     default_branch: main
-    description: "Replace 'hub' with 'ingest' in any GitHub URL to get a
-      prompt-friendly extract of a codebase "
+    description: "Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly extract of a codebase "
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

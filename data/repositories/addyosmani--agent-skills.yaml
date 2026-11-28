@@ -5,16 +5,14 @@ analysis:
     state: "provisional"
     technologies: []
     topics:
-      - "ai-agents"
-      - "automation"
-      - "code-generation"
+      - ai-agents
+      - automation
+      - code-generation
     use_cases:
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the agent-workflows category: An MIT-licensed engineering workflow pack with 26 reusable agent skills, specialist review personas, shared checklists, and host-specific lifecycle commands.","source_type":"repository-file","url":"https://raw.githubusercontent.com/addyosmani/agent-skills/8c99fa36d90068c82d547f7c12a9d67a3e95f4ee/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Agent Skills packages engineering workflows, quality gates, and best
-        practices as skills and lifecycle commands for AI coding agents, with
-        installation guidance for multiple agent tools."
+    - { "claim": "Primary purpose for the agent-workflows category: An MIT-licensed engineering workflow pack with 26 reusable agent skills, specialist review personas, shared checklists, and host-specific lifecycle commands.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/addyosmani/agent-skills/8c99fa36d90068c82d547f7c12a9d67a3e95f4ee/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Agent Skills packages engineering workflows, quality gates, and best practices as skills and lifecycle commands for AI coding agents, with installation guidance for multiple agent tools."
       source_type: "repository-file"
       url: "https://github.com/addyosmani/agent-skills/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -22,8 +20,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "A collection of engineering workflow skills for AI coding agents."
-    why_useful: "It gives compatible agents reusable guidance for specification,
-      implementation, testing, review, web performance, and shipping."
+    why_useful: "It gives compatible agents reusable guidance for specification, implementation, testing, review, web performance, and shipping."
 curation:
   confidence: null
   evidence: []

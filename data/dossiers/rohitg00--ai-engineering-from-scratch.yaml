@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:rohitg00/ai-engineering-from-scratch
 research:
   state: complete
@@ -9,42 +9,31 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - "learning"
-    - courses
+    - learning
     - tutorials
     - machine-learning
     - llms
     - ai-agents
     - mcp
     - multi-agent
+  ecosystems: []
 project:
   name: AI Engineering from Scratch
-  kind: course
+  kind: guide
   summary: >-
-    A self-paced, from-scratch AI-engineering curriculum spanning mathematics,
-    machine learning, LLMs, agents, production systems, safety, and capstones.
+    A self-paced, from-scratch AI-engineering curriculum spanning mathematics, machine learning, LLMs, agents, production systems, safety, and capstones.
   best_for:
-    - Developers seeking a structured, implementation-first route into AI
-      engineering
-    - Engineers who want focused LLM, agent, MCP, or production-system learning
-      tracks
+    - Developers seeking a structured, implementation-first route into AI engineering
+    - Engineers who want focused LLM, agent, MCP, or production-system learning tracks
 key_features:
-  - 542 lessons across 20 phases from tool setup and mathematical foundations to
-    production systems
-  - Goal-oriented learning paths for AI foundations, LLM systems, and
-    agent-assisted engineering
-  - Runnable labs and staged projects with reference solutions and evaluation
-    checks
-  - Coverage of vision, speech, transformers, retrieval, reinforcement learning,
-    agents, and tool protocols
-  - Hosted lesson site, localized lessons, and an optional agent tutor delivered
-    through skills
+  - 542 lessons across 20 phases from tool setup and mathematical foundations to production systems
+  - Goal-oriented learning paths for AI foundations, LLM systems, and agent-assisted engineering
+  - Runnable labs and staged projects with reference solutions and evaluation checks
+  - Coverage of vision, speech, transformers, retrieval, reinforcement learning, agents, and tool protocols
+  - Hosted lesson site, localized lessons, and an optional agent tutor delivered through skills
 usage:
   interfaces:
-    - Markdown lessons
-    - hosted course website
-    - agent skills
-    - local project and lab scripts
+    - agent-integration
   installation:
     - Read the hosted lessons
     - Clone the repository and run individual project or lesson code
@@ -66,28 +55,20 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Permissive license allowing use, copying, modification, distribution,
-    sublicensing, and sale, provided the copyright and license notice remain;
-    the work is supplied without warranty.
+    Permissive license allowing use, copying, modification, distribution, sublicensing, and sale, provided the copyright and license notice remain; the work is supplied without warranty.
 status:
   lifecycle: active
   archived: false
   latest_release: v2026.11.4
   latest_release_at: 2026-11-18
 strengths:
-  - Connects foundational concepts to production-oriented systems rather than
-    treating them as separate curricula
-  - Provides both linear progression and clear entry points for experienced
-    learners
-  - Makes the learning output reusable through prompts, skills, agents, MCP
-    servers, and capstone projects
+  - Connects foundational concepts to production-oriented systems rather than treating them as separate curricula
+  - Provides both linear progression and clear entry points for experienced learners
+  - Makes the learning output reusable through prompts, skills, agents, MCP servers, and capstone projects
 caveats:
-  - The full 20-phase curriculum is substantial, and the README offers narrower
-    goal-based routes
-  - Running lessons can require language runtimes, ML dependencies, data,
-    hardware, or model-provider credentials
-  - The bundled requirements file focuses on Python, and individual projects can
-    have separate dependency manifests
+  - The full 20-phase curriculum is substantial, and the README offers narrower goal-based routes
+  - Running lessons can require language runtimes, ML dependencies, data, hardware, or model-provider credentials
+  - The bundled requirements file focuses on Python, and individual projects can have separate dependency manifests
 sources:
   - https://raw.githubusercontent.com/rohitg00/ai-engineering-from-scratch/9712e323fde8cb2ec933310ac619e920e8e31017/README.md
   - https://raw.githubusercontent.com/rohitg00/ai-engineering-from-scratch/9712e323fde8cb2ec933310ac619e920e8e31017/LICENSE

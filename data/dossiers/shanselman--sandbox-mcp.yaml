@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: "github:shanselman/sandbox-mcp"
 research:
   state: "complete"
@@ -9,16 +9,16 @@ research:
 classification:
   primary_category: "testing-and-quality"
   topics:
-    - "testing"
-    - "sandboxing"
-    - "computer-use"
-    - "mcp"
-    - "cli"
-    - "desktop-development"
-    - "automation"
+    - testing
+    - sandboxing
+    - computer-use
+    - mcp
+    - desktop-development
+    - automation
+  ecosystems: []
 project:
   name: "sandbox-mcp"
-  kind: "cli"
+  kind: "application"
   summary: "A Windows CLI and optional MCP server for deploying, driving, and inspecting applications in disposable Windows Sandbox machines."
   best_for:
     - "Testing Windows applications on a clean machine without development-machine prerequisites"
@@ -31,8 +31,8 @@ key_features:
   - "Selectable networking modes and heuristic file-behavior observations"
 usage:
   interfaces:
-    - "Windows CLI"
-    - "MCP server"
+    - cli
+    - agent-integration
   installation:
     - "Portable Windows release ZIP with bundled runtime"
     - "Source installation with Node.js 20 or newer"

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: "github:HKUDS/LightRAG"
 research:
   state: "complete"
@@ -9,14 +9,14 @@ research:
 classification:
   primary_category: "context-and-memory"
   topics:
-    - "llms"
-    - "document-processing"
-    - "search"
-    - "multimodal"
-    - "web-ui"
-    - "api-development"
-    - "self-hosted"
-    - "data-processing"
+    - llms
+    - document-processing
+    - search
+    - multimodal
+    - api-development
+    - self-hosted
+    - data-processing
+  ecosystems: []
 project:
   name: "LightRAG"
   kind: "framework"
@@ -32,10 +32,10 @@ key_features:
   - "Web UI for ingestion, querying, and knowledge visualization"
 usage:
   interfaces:
-    - "Python SDK"
-    - "REST API"
-    - "Web UI"
-    - "Server CLI"
+    - cli
+    - web
+    - sdk
+    - api
   installation:
     - "PyPI lightrag-hku[api] via uv or pip"
     - "Docker"

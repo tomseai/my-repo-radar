@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:paperclipai/paperclip
 research:
   state: complete
@@ -16,36 +16,31 @@ classification:
     - cost-management
     - observability
     - self-hosted
-    - web-ui
+  ecosystems:
+    - claude-code
+    - codex
+    - opencode
+    - cursor
+    - pi
+    - openclaw
 project:
   name: Paperclip
   kind: application
-  summary: A self-hosted Node.js server and React control plane for coordinating
-    teams of AI agents around company goals, tasks, budgets, governance, and
-    operational visibility.
+  summary: A self-hosted Node.js server and React control plane for coordinating teams of AI agents around company goals, tasks, budgets, governance, and operational visibility.
   best_for:
-    - Teams operating many agent runtimes that need one task and supervision
-      system
-    - Organizations that need cost controls, approvals, auditability, and
-      scheduled agent work
+    - Teams operating many agent runtimes that need one task and supervision system
+    - Organizations that need cost controls, approvals, auditability, and scheduled agent work
 key_features:
-  - Models companies, goals, projects, agents, roles, reporting lines, and
-    task dependencies
-  - Provides ticketed work with atomic checkout, session state, structured
-    logs, activity, and audit trails
-  - Schedules agent heartbeats and routines while enforcing scoped budget
-    warnings and hard stops
-  - Connects local and external agent adapters, including Claude Code, Codex,
-    Cursor, Gemini, OpenCode, Pi, and OpenClaw
-  - Includes approval workflows, execution policies, plugins, secret handling,
-    and optional OpenTelemetry tracing
-  - Provides shared and versioned skills, saved evaluations, and other tooling
-    for assessing agent outputs
+  - Models companies, goals, projects, agents, roles, reporting lines, and task dependencies
+  - Provides ticketed work with atomic checkout, session state, structured logs, activity, and audit trails
+  - Schedules agent heartbeats and routines while enforcing scoped budget warnings and hard stops
+  - Connects local and external agent adapters, including Claude Code, Codex, Cursor, Gemini, OpenCode, Pi, and OpenClaw
+  - Includes approval workflows, execution policies, plugins, secret handling, and optional OpenTelemetry tracing
+  - Provides shared and versioned skills, saved evaluations, and other tooling for assessing agent outputs
 usage:
   interfaces:
-    - React web dashboard
-    - Paperclip CLI
-    - Node.js server
+    - cli
+    - web
   installation:
     - npx paperclipai@latest onboard --yes
     - source checkout with pnpm
@@ -64,30 +59,21 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive license requiring preservation of the copyright and
-    permission notice in copies or substantial portions; the software is
-    provided without warranty.
+  notes: Permissive license requiring preservation of the copyright and permission notice in copies or substantial portions; the software is provided without warranty.
 status:
   lifecycle: active
   archived: false
   latest_release: v2026.1117.0
   latest_release_at: 2026-11-18
 strengths:
-  - Unifies agent organization, work coordination, governance, and
-    budget-aware operations in a single self-hostable control plane
-  - Supports a broad adapter surface while letting operators bring their own
-    agents and runtimes
-  - Provides a low-friction local onboarding path with embedded PostgreSQL,
-    plus an explicit Docker and external-PostgreSQL route
+  - Unifies agent organization, work coordination, governance, and budget-aware operations in a single self-hostable control plane
+  - Supports a broad adapter surface while letting operators bring their own agents and runtimes
+  - Provides a low-friction local onboarding path with embedded PostgreSQL, plus an explicit Docker and external-PostgreSQL route
 caveats:
-  - Experimental agent chat and messaging connectors require instance settings
-    to enable
-  - Operating it still requires configuring projects, agents, goals, and the
-    credentials or costs of the connected runtimes
-  - Docker Compose requires an authenticated deployment configuration and
-    BETTER_AUTH_SECRET, unlike the trusted local quickstart mode
-  - The quickstart requires Node.js 24.11 or newer. Newer Atom entries are
-    nightlies and canaries
+  - Experimental agent chat and messaging connectors require instance settings to enable
+  - Operating it still requires configuring projects, agents, goals, and the credentials or costs of the connected runtimes
+  - Docker Compose requires an authenticated deployment configuration and BETTER_AUTH_SECRET, unlike the trusted local quickstart mode
+  - The quickstart requires Node.js 24.11 or newer. Newer Atom entries are nightlies and canaries
 sources:
   - https://raw.githubusercontent.com/paperclipai/paperclip/7671e0cf0d718351f3b0c4d6a7d33df9867ffb8a/README.md
   - https://raw.githubusercontent.com/paperclipai/paperclip/7671e0cf0d718351f3b0c4d6a7d33df9867ffb8a/package.json

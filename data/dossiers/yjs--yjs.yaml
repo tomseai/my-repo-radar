@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:yjs/yjs
 research:
   state: complete
@@ -12,30 +12,24 @@ classification:
     - realtime-collaboration
     - realtime
     - local-first
-    - libraries
     - frontend-development
+  ecosystems: []
 project:
   name: Yjs
   kind: library
   summary: >-
-    A high-performance CRDT framework with shared data types for building
-    collaborative and local-first applications across arbitrary network
-    providers.
+    A high-performance CRDT framework with shared data types for building collaborative and local-first applications across arbitrary network providers.
   best_for:
     - Developers implementing conflict-free collaborative state and editing
-    - Applications that need offline changes, peer-to-peer sync, and eventual
-      convergence
+    - Applications that need offline changes, peer-to-peer sync, and eventual convergence
 key_features:
-  - Provides shared Map, Array, Text, and XML-like data types with automatic
-    merging
-  - Works independently of the network transport and supports peer-to-peer
-    designs
+  - Provides shared Map, Array, Text, and XML-like data types with automatic merging
+  - Works independently of the network transport and supports peer-to-peer designs
   - Supports offline editing, snapshots, undo and redo, and shared cursors
   - Integrates with rich-text editors and a broad provider ecosystem
 usage:
   interfaces:
-    - JavaScript library
-    - ecosystem bindings and providers
+    - sdk
   installation:
     - npm package
     - source checkout
@@ -49,22 +43,18 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: The LICENSE file grants the standard permissive MIT terms despite absent
-    GitHub SPDX detection.
+  notes: The LICENSE file grants the standard permissive MIT terms despite absent GitHub SPDX detection.
 status:
   lifecycle: active
   archived: false
   latest_release: v13.6.33
   latest_release_at: 2026-09-23
 strengths:
-  - Separates conflict-free data structures from transport and persistence
-    choices
+  - Separates conflict-free data structures from transport and persistence choices
   - Has integrations for many editors, databases, and network providers
 caveats:
-  - Applications must choose and operate a suitable synchronization and
-    persistence provider
-  - Version 14 remains in release-candidate builds; v13.6.33 is the newest
-    retained stable release
+  - Applications must choose and operate a suitable synchronization and persistence provider
+  - Version 14 remains in release-candidate builds; v13.6.33 is the newest retained stable release
 sources:
   - https://raw.githubusercontent.com/yjs/yjs/ee37f0a0e23a7c3e14531bae335d439e54c743e6/README.md
   - https://raw.githubusercontent.com/yjs/yjs/ee37f0a0e23a7c3e14531bae335d439e54c743e6/LICENSE

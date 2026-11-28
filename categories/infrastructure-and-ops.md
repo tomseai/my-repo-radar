@@ -9,14 +9,12 @@
 - [AI Agents](../topics/ai-agents.md) (3)
 - [API Development](../topics/api-development.md) (2)
 - [Automation](../topics/automation.md) (6)
-- [CLI](../topics/cli.md) (2)
 - [Cloud](../topics/cloud.md) (5)
 - [Containers](../topics/containers.md) (5)
 - [Databases](../topics/databases.md) (1)
 - [Deployment](../topics/deployment.md) (4)
 - [Developer Productivity](../topics/developer-productivity.md) (3)
 - [DevOps](../topics/devops.md) (3)
-- [Frameworks](../topics/frameworks.md) (1)
 - [LLMs](../topics/llms.md) (2)
 - [Local First](../topics/local-first.md) (1)
 - [Local Models](../topics/local-models.md) (2)
@@ -26,12 +24,8 @@
 - [Realtime](../topics/realtime.md) (1)
 - [Security](../topics/security.md) (1)
 - [Self Hosted](../topics/self-hosted.md) (6)
-- [Starter Templates](../topics/starter-templates.md) (1)
-- [Terminal](../topics/terminal.md) (1)
 - [Tracing](../topics/tracing.md) (2)
-- [TUI](../topics/tui.md) (1)
 - [Visualization](../topics/visualization.md) (1)
-- [Web UI](../topics/web-ui.md) (1)
 
 <a id="repo-alchemy-run--alchemy"></a>
 
@@ -41,7 +35,9 @@ A TypeScript infrastructure-as-code framework built on Effect that combines clou
 
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-alchemy-run--alchemy)
 - **Topics:** [Cloud](../topics/cloud.md#repo-alchemy-run--alchemy) | [Deployment](../topics/deployment.md#repo-alchemy-run--alchemy) | [DevOps](../topics/devops.md#repo-alchemy-run--alchemy) | [Automation](../topics/automation.md#repo-alchemy-run--alchemy) | [Developer Productivity](../topics/developer-productivity.md#repo-alchemy-run--alchemy)
-- **Kind:** Infrastructure
+- **Kind:** Framework
+- **Interfaces:** CLI, SDK
+- **Ecosystems:** None established
 - **Best for:** TypeScript teams defining application code and cloud infrastructure together; Effect users deploying to AWS or Cloudflare with typed resource bindings
 - **Languages:** TypeScript
 - **License:** Apache-2.0
@@ -61,8 +57,10 @@ A TypeScript infrastructure-as-code framework built on Effect that combines clou
 A self-hosted monitoring application for Valkey and Redis that presents real-time activity, slowlog analysis, audit trails, and database metrics.
 
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-betterdb-inc--monitor)
-- **Topics:** [Observability](../topics/observability.md#repo-betterdb-inc--monitor) | [Databases](../topics/databases.md#repo-betterdb-inc--monitor) | [Web UI](../topics/web-ui.md#repo-betterdb-inc--monitor) | [CLI](../topics/cli.md#repo-betterdb-inc--monitor) | [Self Hosted](../topics/self-hosted.md#repo-betterdb-inc--monitor)
+- **Topics:** [Observability](../topics/observability.md#repo-betterdb-inc--monitor) | [Databases](../topics/databases.md#repo-betterdb-inc--monitor) | [Self Hosted](../topics/self-hosted.md#repo-betterdb-inc--monitor)
 - **Kind:** Application
+- **Interfaces:** CLI, Web, API
+- **Ecosystems:** None established
 - **Best for:** Operators who need a web interface for a Valkey or Redis instance; Teams that want either an interactive CLI setup or a Docker deployment
 - **Languages:** TypeScript, Python
 - **License:** MIT Expat outside separately licensed paths
@@ -83,7 +81,9 @@ A Docker Compose starter template for assembling a self-hosted local-AI and low-
 
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-coleam00--local-ai-packaged)
 - **Topics:** [LLMs](../topics/llms.md#repo-coleam00--local-ai-packaged) | [AI Agents](../topics/ai-agents.md#repo-coleam00--local-ai-packaged) | [Automation](../topics/automation.md#repo-coleam00--local-ai-packaged) | [Self Hosted](../topics/self-hosted.md#repo-coleam00--local-ai-packaged) | [Local Models](../topics/local-models.md#repo-coleam00--local-ai-packaged) | [Containers](../topics/containers.md#repo-coleam00--local-ai-packaged) | [Observability](../topics/observability.md#repo-coleam00--local-ai-packaged)
-- **Kind:** Starter Template
+- **Kind:** Template
+- **Interfaces:** Web
+- **Ecosystems:** Ollama
 - **Best for:** Developers prototyping self-hosted AI workflows with local models; Teams willing to operate a multi-service stack and configure its secrets
 - **Languages:** Python, YAML
 - **License:** Apache-2.0
@@ -104,7 +104,9 @@ A single Docker image that runs an OpenTelemetry backend for local metrics, trac
 
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-grafana--docker-otel-lgtm)
 - **Topics:** [Observability](../topics/observability.md#repo-grafana--docker-otel-lgtm) | [Tracing](../topics/tracing.md#repo-grafana--docker-otel-lgtm) | [Self Hosted](../topics/self-hosted.md#repo-grafana--docker-otel-lgtm) | [Containers](../topics/containers.md#repo-grafana--docker-otel-lgtm) | [DevOps](../topics/devops.md#repo-grafana--docker-otel-lgtm) | [MCP](../topics/mcp.md#repo-grafana--docker-otel-lgtm)
-- **Kind:** Infrastructure
+- **Kind:** Service
+- **Interfaces:** Web, Agent integration, API
+- **Ecosystems:** None established
 - **Best for:** Developers who need a local OpenTelemetry stack for demos, tests, or experimentation; Trying Grafana observability components without configuring each backend separately
 - **Languages:** Shell, Go
 - **License:** Apache-2.0
@@ -126,6 +128,8 @@ An open-source, event-driven orchestration platform for declarative YAML workflo
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-kestra-io--kestra)
 - **Topics:** [Automation](../topics/automation.md#repo-kestra-io--kestra) | [DevOps](../topics/devops.md#repo-kestra-io--kestra) | [Cloud](../topics/cloud.md#repo-kestra-io--kestra) | [Self Hosted](../topics/self-hosted.md#repo-kestra-io--kestra) | [Deployment](../topics/deployment.md#repo-kestra-io--kestra) | [Containers](../topics/containers.md#repo-kestra-io--kestra) | [Observability](../topics/observability.md#repo-kestra-io--kestra)
 - **Kind:** Service
+- **Interfaces:** CLI, Web, API
+- **Ecosystems:** None established
 - **Best for:** Teams operating scheduled or event-driven data, infrastructure, or AI workflows; Developers who want workflows defined as code but editable and observable in a UI
 - **Languages:** Java
 - **License:** Apache-2.0
@@ -145,8 +149,10 @@ An open-source, event-driven orchestration platform for declarative YAML workflo
 A multi-language, code-first toolchain for defining, running, observing, and deploying distributed applications and their connected resources.
 
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-microsoft--aspire)
-- **Topics:** [Frameworks](../topics/frameworks.md#repo-microsoft--aspire) | [CLI](../topics/cli.md#repo-microsoft--aspire) | [Observability](../topics/observability.md#repo-microsoft--aspire) | [Deployment](../topics/deployment.md#repo-microsoft--aspire) | [Cloud](../topics/cloud.md#repo-microsoft--aspire) | [Containers](../topics/containers.md#repo-microsoft--aspire) | [Developer Productivity](../topics/developer-productivity.md#repo-microsoft--aspire)
+- **Topics:** [Observability](../topics/observability.md#repo-microsoft--aspire) | [Deployment](../topics/deployment.md#repo-microsoft--aspire) | [Cloud](../topics/cloud.md#repo-microsoft--aspire) | [Containers](../topics/containers.md#repo-microsoft--aspire) | [Developer Productivity](../topics/developer-productivity.md#repo-microsoft--aspire)
 - **Kind:** Framework
+- **Interfaces:** CLI, Web, IDE
+- **Ecosystems:** None established
 - **Best for:** Teams developing distributed applications with services and dependent resources; Workflows that need local orchestration and OpenTelemetry-based observability
 - **Languages:** C#, TypeScript
 - **License:** MIT
@@ -166,8 +172,10 @@ A multi-language, code-first toolchain for defining, running, observing, and dep
 Docker Compose template for a self-hosted n8n environment with Ollama, Qdrant, and PostgreSQL for AI and low-code workflows.
 
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-n8n-io--self-hosted-ai-starter-kit)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-n8n-io--self-hosted-ai-starter-kit) | [LLMs](../topics/llms.md#repo-n8n-io--self-hosted-ai-starter-kit) | [Self Hosted](../topics/self-hosted.md#repo-n8n-io--self-hosted-ai-starter-kit) | [Local Models](../topics/local-models.md#repo-n8n-io--self-hosted-ai-starter-kit) | [Containers](../topics/containers.md#repo-n8n-io--self-hosted-ai-starter-kit) | [Automation](../topics/automation.md#repo-n8n-io--self-hosted-ai-starter-kit) | [Starter Templates](../topics/starter-templates.md#repo-n8n-io--self-hosted-ai-starter-kit)
-- **Kind:** Starter Template
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-n8n-io--self-hosted-ai-starter-kit) | [LLMs](../topics/llms.md#repo-n8n-io--self-hosted-ai-starter-kit) | [Self Hosted](../topics/self-hosted.md#repo-n8n-io--self-hosted-ai-starter-kit) | [Local Models](../topics/local-models.md#repo-n8n-io--self-hosted-ai-starter-kit) | [Containers](../topics/containers.md#repo-n8n-io--self-hosted-ai-starter-kit) | [Automation](../topics/automation.md#repo-n8n-io--self-hosted-ai-starter-kit)
+- **Kind:** Template
+- **Interfaces:** Web
+- **Ecosystems:** Ollama
 - **Best for:** Developers prototyping self-hosted n8n AI workflows with local models and vector search.; Teams wanting a working Compose baseline rather than a production-ready platform deployment.
 - **Languages:** YAML
 - **License:** Apache-2.0
@@ -189,6 +197,8 @@ A hosted developer integration platform for building event-driven workflows with
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-pipedreamhq--pipedream)
 - **Topics:** [Automation](../topics/automation.md#repo-pipedreamhq--pipedream) | [API Development](../topics/api-development.md#repo-pipedreamhq--pipedream) | [Cloud](../topics/cloud.md#repo-pipedreamhq--pipedream) | [Developer Productivity](../topics/developer-productivity.md#repo-pipedreamhq--pipedream)
 - **Kind:** Service
+- **Interfaces:** Web, SDK, API
+- **Ecosystems:** None established
 - **Best for:** Automating a workflow in response to HTTP, schedule, or connected-application events; Combining reusable API-integration steps with custom code for application-specific logic
 - **Languages:** JavaScript, TypeScript, Python, Go, Bash
 - **License:** Pipedream Source Available License Version 1.0
@@ -208,8 +218,10 @@ A hosted developer integration platform for building event-driven workflows with
 A native Rust TUI network monitor for Windows that combines connection and bandwidth views, listening-port inspection, packet details, GeoIP maps, LAN discovery, topology, alerts, and firewall controls in a standalone binary.
 
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-psmux--psnet)
-- **Topics:** [TUI](../topics/tui.md#repo-psmux--psnet) | [Terminal](../topics/terminal.md#repo-psmux--psnet) | [Observability](../topics/observability.md#repo-psmux--psnet) | [Security](../topics/security.md#repo-psmux--psnet) | [Visualization](../topics/visualization.md#repo-psmux--psnet) | [Local First](../topics/local-first.md#repo-psmux--psnet) | [Performance](../topics/performance.md#repo-psmux--psnet)
+- **Topics:** [Observability](../topics/observability.md#repo-psmux--psnet) | [Security](../topics/security.md#repo-psmux--psnet) | [Visualization](../topics/visualization.md#repo-psmux--psnet) | [Local First](../topics/local-first.md#repo-psmux--psnet) | [Performance](../topics/performance.md#repo-psmux--psnet)
 - **Kind:** Application
+- **Interfaces:** CLI, TUI
+- **Ecosystems:** None established
 - **Best for:** Windows users wanting a terminal-first overview of connections, services, devices, and traffic; Developers diagnosing local ports, adapters, process traffic, or network exposure without a full GUI suite
 - **Languages:** Rust
 - **License:** MIT
@@ -231,6 +243,8 @@ An open-source durable execution platform for TypeScript AI agents and workflows
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-triggerdotdev--trigger.dev)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-triggerdotdev--trigger.dev) | [Automation](../topics/automation.md#repo-triggerdotdev--trigger.dev) | [Deployment](../topics/deployment.md#repo-triggerdotdev--trigger.dev) | [Cloud](../topics/cloud.md#repo-triggerdotdev--trigger.dev) | [Self Hosted](../topics/self-hosted.md#repo-triggerdotdev--trigger.dev) | [Observability](../topics/observability.md#repo-triggerdotdev--trigger.dev) | [Tracing](../topics/tracing.md#repo-triggerdotdev--trigger.dev) | [Realtime](../topics/realtime.md#repo-triggerdotdev--trigger.dev) | [API Development](../topics/api-development.md#repo-triggerdotdev--trigger.dev)
 - **Kind:** Service
+- **Interfaces:** CLI, Web, Agent integration, SDK
+- **Ecosystems:** Vercel AI SDK
 - **Best for:** Teams building long-running TypeScript jobs, agents, and background workflows; Applications that need retries, queues, waits, streaming, schedules, and operational visibility
 - **Languages:** TypeScript
 - **License:** Apache-2.0

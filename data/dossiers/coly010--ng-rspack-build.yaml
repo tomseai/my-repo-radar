@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:Coly010/ng-rspack-build
 research:
   state: complete
@@ -11,19 +11,16 @@ classification:
   primary_category: "developer-tooling"
   topics:
     - frontend-development
-    - frameworks
-    - libraries
     - performance
+  ecosystems: []
 
 project:
   name: ng-rspack-build
-  kind: monorepo
+  kind: library
   summary: >-
-    A moved monorepo of Angular build packages that integrate Rsbuild and
-    Rspack, including an Rsbuild plugin, Rspack builders, and Nx plugins.
+    A moved monorepo of Angular build packages that integrate Rsbuild and Rspack, including an Rsbuild plugin, Rspack builders, and Nx plugins.
   best_for:
-    - Evaluating the historical Angular integration before following its
-      successor repository
+    - Evaluating the historical Angular integration before following its successor repository
     - Angular and Nx projects experimenting with Rsbuild or Rspack build tooling
 
 key_features:
@@ -34,8 +31,7 @@ key_features:
 
 usage:
   interfaces:
-    - npm packages
-    - Nx plugin
+    - sdk
   installation:
     - npm
     - build from source
@@ -67,10 +63,8 @@ strengths:
   - Documents both CSR and SSR Rsbuild setup
 
 caveats:
-  - The README says the repository moved to NRWL/angular-rspack for further
-    updates
-  - Rspack support is described as a proof of concept, while Rsbuild support is
-    more complete
+  - The README says the repository moved to NRWL/angular-rspack for further updates
+  - Rspack support is described as a proof of concept, while Rsbuild support is more complete
 
 sources:
   - https://raw.githubusercontent.com/Coly010/ng-rspack-build/0d68b48d6b8f5b529cc54860145cb140b66f4b20/README.md

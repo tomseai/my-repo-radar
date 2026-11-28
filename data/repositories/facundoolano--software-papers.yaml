@@ -8,10 +8,8 @@ analysis:
     use_cases:
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: A curated, topic-organized reading list of accessible papers for software engineering students and practitioners, spanning programming, design, systems, data, networking, security, operations, and related fields.","source_type":"repository-file","url":"https://raw.githubusercontent.com/facundoolano/software-papers/f20516a495d19f1031941a2fcf0744059d36d72d/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Software Papers is a curated list of papers for software engineering
-        students and professionals, organized by topics including programming,
-        software design, systems, databases, and networking."
+    - { "claim": "Primary purpose for the learning-and-reference category: A curated, topic-organized reading list of accessible papers for software engineering students and practitioners, spanning programming, design, systems, data, networking, security, operations, and related fields.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/facundoolano/software-papers/f20516a495d19f1031941a2fcf0744059d36d72d/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Software Papers is a curated list of papers for software engineering students and professionals, organized by topics including programming, software design, systems, databases, and networking."
       source_type: "repository-file"
       url: "https://github.com/facundoolano/software-papers/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -19,8 +17,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "A curated reference list of papers for software engineers."
-    why_useful: "It organizes foundational and practical research across major
-      software-engineering topics."
+    why_useful: "It organizes foundational and practical research across major software-engineering topics."
 curation:
   confidence: null
   evidence: []

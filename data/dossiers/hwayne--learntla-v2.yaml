@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:hwayne/learntla-v2
 research:
   state: complete
@@ -8,24 +8,30 @@ research:
   confidence: high
 classification:
   primary_category: "learning-and-reference"
-  topics: ["learning","tutorials","documentation","reference","testing"]
+  topics:
+    - learning
+    - tutorials
+    - documentation
+    - reference
+    - testing
+  ecosystems: []
 project:
   name: Learn TLA+
-  kind: documentation
+  kind: guide
   summary: A free online guide that teaches TLA+ specifications and model checking so readers can explore the behavior of a software design before implementation.
-  best_for: [Developers learning to model and check system designs]
+  best_for: [ Developers learning to model and check system designs ]
 key_features:
   - Linear introduction from basic operators to advanced language concepts
   - Independent advanced topics and specification examples
   - Conceptual explanations of concurrency, invariants, and model checking
   - Glossary and standard-library reference
 usage:
-  interfaces: [website, documentation source]
-  installation: [read online, build from source]
+  interfaces: []
+  installation: [ read online, build from source ]
   setup: low
 technology:
-  languages: [TLA+]
-  notable_components: [Sphinx, TLC]
+  languages: [ TLA+ ]
+  notable_components: [ Sphinx, TLC ]
 license:
   spdx: CC-BY-4.0
   name: Creative Commons Attribution 4.0 International

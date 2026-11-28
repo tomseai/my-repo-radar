@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:Arize-ai/phoenix
 research:
   state: complete
@@ -14,36 +14,28 @@ classification:
     - tracing
     - evaluation
     - self-hosted
-    - web-ui
     - mcp
+  ecosystems: []
 project:
   name: Phoenix
   kind: application
-  summary: An AI observability and evaluation platform for tracing LLM
-    applications, testing prompts, managing experiment datasets, and
-    troubleshooting model behavior.
+  summary: An AI observability and evaluation platform for tracing LLM applications, testing prompts, managing experiment datasets, and troubleshooting model behavior.
   best_for:
-    - Teams operating LLM applications that need trace inspection and evaluation
-      workflows
+    - Teams operating LLM applications that need trace inspection and evaluation workflows
     - Developers who want local, containerized, or cloud deployment choices
 key_features:
-  - Captures LLM application runtime traces through OpenTelemetry-based
-    instrumentation
-  - Supports response and retrieval evaluations, versioned datasets, and
-    experiments
-  - Provides a playground and prompt management for comparing models and prompt
-    changes
-  - Includes Python and TypeScript client, evaluation, and OpenTelemetry
-    subpackages
+  - Captures LLM application runtime traces through OpenTelemetry-based instrumentation
+  - Supports response and retrieval evaluations, versioned datasets, and experiments
+  - Provides a playground and prompt management for comparing models and prompt changes
+  - Includes Python and TypeScript client, evaluation, and OpenTelemetry subpackages
   - Exposes a remote MCP endpoint for querying traces, datasets, and experiments
 usage:
   interfaces:
-    - web UI
-    - Python CLI
-    - Python packages
-    - TypeScript packages
-    - REST API
-    - MCP server
+    - cli
+    - web
+    - agent-integration
+    - sdk
+    - api
   installation:
     - pip, conda, or uvx
     - Docker or Docker Compose
@@ -60,29 +52,21 @@ technology:
 license:
   spdx: Elastic-2.0
   name: Elastic License 2.0
-  notes: ELv2 permits use, copying, distribution, and derivative works subject to
-    its terms, but prohibits offering substantial functionality as a hosted or
-    managed service.
+  notes: ELv2 permits use, copying, distribution, and derivative works subject to its terms, but prohibits offering substantial functionality as a hosted or managed service.
 status:
   lifecycle: active
   archived: false
   latest_release: arize-phoenix-v22.0.1
   latest_release_at: 2026-11-21
 strengths:
-  - Brings tracing, evaluation, datasets, experiments, and prompt iteration into
-    one platform
+  - Brings tracing, evaluation, datasets, experiments, and prompt iteration into one platform
   - Documents local, container, Kubernetes, and cloud deployment options
-  - Uses OpenTelemetry-based instrumentation and provides companion client
-    packages
+  - Uses OpenTelemetry-based instrumentation and provides companion client packages
 caveats:
-  - ELv2 is source-available but is not an unrestricted open-source license;
-    hosted-service use is restricted
-  - Application instrumentation and evaluation configuration are required to
-    collect useful project data
-  - The README states that basic web analytics are enabled by default, with an
-    environment-variable opt-out
-  - The monorepo publishes separate client and instrumentation packages. The
-    release listed is for the main arize-phoenix package.
+  - ELv2 is source-available but is not an unrestricted open-source license; hosted-service use is restricted
+  - Application instrumentation and evaluation configuration are required to collect useful project data
+  - The README states that basic web analytics are enabled by default, with an environment-variable opt-out
+  - The monorepo publishes separate client and instrumentation packages. The release listed is for the main arize-phoenix package.
 sources:
   - https://raw.githubusercontent.com/Arize-ai/phoenix/89f1c30117d52b9f572cad6547d5b4bf4a27d71c/README.md
   - https://raw.githubusercontent.com/Arize-ai/phoenix/89f1c30117d52b9f572cad6547d5b4bf4a27d71c/LICENSE

@@ -5,15 +5,12 @@ analysis:
     state: "provisional"
     technologies:
       - "typescript"
-    topics:
-      - "cli"
+    topics: []
     use_cases:
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the frontend-and-ui category: A terminal UI library with a Zig core, C ABI, Rust and TypeScript interfaces, and React and Solid rendering layers.","source_type":"repository-file","url":"https://raw.githubusercontent.com/anomalyco/opentui/c4902076513086f1015533ec27075c63185f1e30/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "OpenTUI is a Zig terminal UI core with TypeScript bindings, a component
-        architecture, and TypeScript, React, and Solid packages for building
-        terminal applications."
+    - { "claim": "Primary purpose for the frontend-and-ui category: A terminal UI library with a Zig core, C ABI, Rust and TypeScript interfaces, and React and Solid rendering layers.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/anomalyco/opentui/c4902076513086f1015533ec27075c63185f1e30/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "OpenTUI is a Zig terminal UI core with TypeScript bindings, a component architecture, and TypeScript, React, and Solid packages for building terminal applications."
       source_type: "repository-file"
       url: "https://github.com/anomalyco/opentui/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -21,8 +18,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "A terminal UI framework with a Zig core and TypeScript bindings."
-    why_useful: "It supplies component, layout, and renderer packages for building
-      terminal applications."
+    why_useful: "It supplies component, layout, and renderer packages for building terminal applications."
 curation:
   confidence: null
   evidence: []

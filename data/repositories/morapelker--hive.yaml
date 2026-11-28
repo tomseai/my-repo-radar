@@ -7,16 +7,13 @@ analysis:
       - "typescript"
       - "nodejs"
     topics:
-      - "ai-agents"
-      - "git"
-      - "desktop-app"
+      - ai-agents
+      - git
     use_cases:
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the agent-workspaces category: Desktop orchestration for parallel Claude Code, OpenCode, and Codex coding sessions in isolated Git worktrees.","source_type":"repository-file","url":"https://raw.githubusercontent.com/morapelker/hive/560c0de715516b46dedc779da4ae558eef632329/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Hive is an open-source desktop orchestrator for running Claude Code,
-        OpenCode, and Codex sessions in parallel across isolated Git worktrees,
-        with integrated file, diff, branch, and worktree management."
+    - { "claim": "Primary purpose for the agent-workspaces category: Desktop orchestration for parallel Claude Code, OpenCode, and Codex coding sessions in isolated Git worktrees.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/morapelker/hive/560c0de715516b46dedc779da4ae558eef632329/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Hive is an open-source desktop orchestrator for running Claude Code, OpenCode, and Codex sessions in parallel across isolated Git worktrees, with integrated file, diff, branch, and worktree management."
       source_type: "repository-file"
       url: "https://github.com/morapelker/hive/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -24,8 +21,7 @@ analysis:
   state: "complete"
   summary:
     one_line: "A desktop orchestrator for parallel AI coding sessions and Git worktrees."
-    why_useful: "It brings agent sessions, worktree isolation, file changes, and Git
-      operations into one workspace for multi-branch development."
+    why_useful: "It brings agent sessions, worktree isolation, file changes, and Git operations into one workspace for multi-branch development."
 curation:
   confidence: null
   evidence: []
@@ -41,8 +37,7 @@ import:
     archived: false
     created_at: 2026-02-04T08:43:35Z
     default_branch: main
-    description: Project/Worktree manager, deeply integrated with AI agents to
-      increase productivity and multitask efficiently
+    description: Project/Worktree manager, deeply integrated with AI agents to increase productivity and multitask efficiently
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

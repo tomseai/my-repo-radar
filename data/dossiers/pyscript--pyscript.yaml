@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:pyscript/pyscript
 research:
   state: complete
@@ -11,13 +11,12 @@ classification:
   topics:
     - web
     - frontend-development
-    - libraries
+  ecosystems: []
 project:
   name: PyScript
   kind: framework
   summary: >-
-    An open-source browser platform for building Python applications with
-    Pyodide or MicroPython, WebAssembly, and modern web technologies.
+    An open-source browser platform for building Python applications with Pyodide or MicroPython, WebAssembly, and modern web technologies.
   best_for:
     - Browser applications that need Python embedded directly in an HTML page
     - Prototypes and web experiences that can use Pyodide or MicroPython runtimes
@@ -25,13 +24,10 @@ key_features:
   - Runs Python in browser pages through Pyodide or MicroPython script types
   - Publishes browser-ready core JavaScript and CSS release assets
   - Uses WebAssembly and standard web technologies for browser execution
-  - Exposes core package entry points for JavaScript, CSS, storage, and service
-    workers
+  - Exposes core package entry points for JavaScript, CSS, storage, and service workers
 usage:
   interfaces:
-    - HTML script tags
-    - Browser JavaScript modules
-    - Python script elements
+    - sdk
   installation:
     - Hosted core.js and core.css assets from a PyScript release
     - "@pyscript/core package entry points"
@@ -55,19 +51,14 @@ status:
   latest_release: 2026.7.3
   latest_release_at: "2026-07-29"
 strengths:
-  - Lets a browser page combine Python with established HTML, CSS, and
-    JavaScript workflows
-  - Supports both Pyodide and MicroPython execution paths in the documented page
-    format
+  - Lets a browser page combine Python with established HTML, CSS, and JavaScript workflows
+  - Supports both Pyodide and MicroPython execution paths in the documented page format
   - Provides hosted release assets and package-level browser entry points
 caveats:
   - The project announced that it is entering maintenance mode.
-  - The platform targets browser execution, so it is not a substitute for a
-    conventional server-side Python runtime
-  - A project must choose and configure the appropriate Pyodide or MicroPython
-    script type for its code
-  - Browser delivery depends on loading PyScript core assets and the selected
-    Python runtime resources
+  - The platform targets browser execution, so it is not a substitute for a conventional server-side Python runtime
+  - A project must choose and configure the appropriate Pyodide or MicroPython script type for its code
+  - Browser delivery depends on loading PyScript core assets and the selected Python runtime resources
 sources:
   - https://raw.githubusercontent.com/pyscript/pyscript/d798c04910b21e5018813b7975ef3e9999e994c5/README.md
   - https://raw.githubusercontent.com/pyscript/pyscript/d798c04910b21e5018813b7975ef3e9999e994c5/LICENSE

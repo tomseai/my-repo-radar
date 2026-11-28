@@ -6,28 +6,21 @@ analysis:
     technologies:
       - "typescript"
     topics:
-      - "ai-agents"
-      - "git"
-      - "desktop-app"
+      - ai-agents
+      - git
     use_cases:
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the agent-workspaces category: An Electron desktop application for planning, executing, and validating parallel AI coding tasks in isolated Git worktrees, with a visual task board, agent terminals, review loops, and project-management integrations.","source_type":"repository-file","url":"https://raw.githubusercontent.com/AndyMik90/Aperant/20250db069a849ab001ac6ab9e3e9779886ab9e2/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Aperant is a TypeScript/Electron autonomous multi-agent coding desktop
-        application with task planning, parallel Git-worktree execution,
-        validation, and integrations; the repository states that its stable 2.x
-        app is in maintenance mode while 3.0 work occurs elsewhere."
+    - { "claim": "Primary purpose for the agent-workspaces category: An Electron desktop application for planning, executing, and validating parallel AI coding tasks in isolated Git worktrees, with a visual task board, agent terminals, review loops, and project-management integrations.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/AndyMik90/Aperant/20250db069a849ab001ac6ab9e3e9779886ab9e2/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Aperant is a TypeScript/Electron autonomous multi-agent coding desktop application with task planning, parallel Git-worktree execution, validation, and integrations; the repository states that its stable 2.x app is in maintenance mode while 3.0 work occurs elsewhere."
       source_type: "repository-file"
       url: "https://github.com/AndyMik90/Aperant/blob/develop/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "A desktop application for planning, running, and validating parallel
-      AI coding tasks in isolated workspaces."
-    why_useful: "It supplies a visual task workflow and Git-worktree isolation for
-      autonomous coding agents, while the current app receives maintenance
-      updates during the documented 3.0 rebuild."
+    one_line: "A desktop application for planning, running, and validating parallel AI coding tasks in isolated workspaces."
+    why_useful: "It supplies a visual task workflow and Git-worktree isolation for autonomous coding agents, while the current app receives maintenance updates during the documented 3.0 rebuild."
 curation:
   confidence: null
   evidence: []

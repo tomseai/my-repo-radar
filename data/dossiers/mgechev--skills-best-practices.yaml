@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:mgechev/skills-best-practices
 research:
   state: complete
@@ -9,38 +9,31 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - "learning"
+    - learning
     - ai-agents
     - agent-skills
     - context-engineering
     - prompt-engineering
     - evaluation
     - reference
+  ecosystems: []
 project:
   name: Best Practices for Creating Agent Skills
-  kind: documentation
+  kind: guide
   summary: >-
-    A concise guide to designing agent skills with discoverable metadata,
-    progressive disclosure, deterministic helpers, and LLM-assisted validation.
+    A concise guide to designing agent skills with discoverable metadata, progressive disclosure, deterministic helpers, and LLM-assisted validation.
   best_for:
     - Authors creating or revising agent skills
-    - Teams that want to reduce skill-context cost and prevent prompt-routing
-      regressions
+    - Teams that want to reduce skill-context cost and prevent prompt-routing regressions
 key_features:
-  - Defines a conventional skill layout around SKILL.md, scripts, references,
-    and assets
-  - Gives frontmatter naming and description guidance for reliable skill
-    discovery
-  - Recommends keeping SKILL.md under 500 lines and loading referenced material
-    just in time
+  - Defines a conventional skill layout around SKILL.md, scripts, references, and assets
+  - Gives frontmatter naming and description guidance for reliable skill discovery
+  - Recommends keeping SKILL.md under 500 lines and loading referenced material just in time
   - Advises deterministic small scripts for fragile or repetitive operations
   - Explains how to compose routing skills and use evaluations to catch regressions
-  - Provides discovery, logic, edge-case, and architecture-refinement LLM
-    validation prompts
+  - Provides discovery, logic, edge-case, and architecture-refinement LLM validation prompts
 usage:
-  interfaces:
-    - Markdown guide
-    - reusable skill template
+  interfaces: []
   installation:
     - read the repository guide
     - adapt the included skill template in an agent-skills project
@@ -56,24 +49,19 @@ license:
   spdx: null
   name: No repository license grant
   notes: >-
-    No license file is present in the reviewed source tree and the guide does
-    not state reuse terms; permission to reuse the guide or template is not
-    established.
+    No license file is present in the reviewed source tree and the guide does not state reuse terms; permission to reuse the guide or template is not established.
 status:
   lifecycle: active
   archived: false
   latest_release: null
   latest_release_at: null
 strengths:
-  - Connects skill discoverability, context discipline, and evaluation in one
-    short guide
+  - Connects skill discoverability, context discipline, and evaluation in one short guide
   - Gives directly reusable validation prompts instead of only abstract advice
   - Separates agent-facing instructions from deterministic implementation details
 caveats:
-  - The retained release feed has no entries, so no authoritative project
-    release is established
-  - The repository is guidance and a template, not a runtime or a complete
-    skill-authoring framework
+  - The retained release feed has no entries, so no authoritative project release is established
+  - The repository is guidance and a template, not a runtime or a complete skill-authoring framework
   - Reuse rights are unclear because the reviewed commit contains no license file
 sources:
   - https://raw.githubusercontent.com/mgechev/skills-best-practices/a0bfa56bbcd676383f6ca57bb7e344d0856bc38e/README.md

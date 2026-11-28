@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:Effect-TS/effect
 research:
   state: complete
@@ -10,39 +10,29 @@ research:
 classification:
   primary_category: "backend-and-services"
   topics:
-    - frameworks
-    - libraries
     - testing
     - observability
+  ecosystems: []
 
 project:
   name: Effect
   kind: library
   summary: >-
-    A TypeScript library and package monorepo for building type-safe,
-    production-grade applications, centered on the Effect package and companion
-    packages for platform, testing, observability, SQL, AI, and UI integrations.
+    A TypeScript library and package monorepo for building type-safe, production-grade applications, centered on the Effect package and companion packages for platform, testing, observability, SQL, AI, and UI integrations.
   best_for:
-    - TypeScript applications that need a shared foundation for typed
-      application concerns
-    - Teams adopting the Effect package ecosystem across Node.js, Bun, or
-      browser targets
+    - TypeScript applications that need a shared foundation for typed application concerns
+    - Teams adopting the Effect package ecosystem across Node.js, Bun, or browser targets
 
 key_features:
-  - The primary effect package is presented as a TypeScript standard-library
-    foundation for production software
+  - The primary effect package is presented as a TypeScript standard-library foundation for production software
   - A dedicated testing module is exported from the primary package
-  - Primary-package exports cover AI, CLI, cluster, HTTP, observability,
-    persistence, RPC, schema, SQL, workflow, and workers
-  - Companion packages target Node.js, Bun, browser, OpenTelemetry, and Vitest
-    integrations
-  - Provider-specific AI packages are included for Anthropic, OpenAI, and
-    OpenRouter
+  - Primary-package exports cover AI, CLI, cluster, HTTP, observability, persistence, RPC, schema, SQL, workflow, and workers
+  - Companion packages target Node.js, Bun, browser, OpenTelemetry, and Vitest integrations
+  - Provider-specific AI packages are included for Anthropic, OpenAI, and OpenRouter
 
 usage:
   interfaces:
-    - TypeScript package imports
-    - npm packages
+    - sdk
   installation:
     - npm install effect for Effect v4
   setup: low
@@ -66,15 +56,12 @@ status:
   latest_release_at: 2026-11-20
 
 strengths:
-  - Provides a core package plus companion integrations from one TypeScript
-    monorepo
-  - Explicit package exports expose focused functionality through separate
-    entry points
+  - Provides a core package plus companion integrations from one TypeScript monorepo
+  - Explicit package exports expose focused functionality through separate entry points
   - Supports multiple JavaScript runtime targets and common tooling integrations
 
 caveats:
-  - Effect v4 is described as a long-term support release; upgrading from v3
-    requires reviewing the migration guide
+  - Effect v4 is described as a long-term support release; upgrading from v3 requires reviewing the migration guide
 
 sources:
   - https://raw.githubusercontent.com/Effect-TS/effect/dd5f2f322fbad042a3a186cef593bf42affe5ce9/README.md

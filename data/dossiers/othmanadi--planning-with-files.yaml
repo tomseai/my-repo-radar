@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:OthmanAdi/planning-with-files
 research:
   state: complete
@@ -15,31 +15,25 @@ classification:
     - task-planning
     - context-engineering
     - multi-agent
+  ecosystems:
+    - claude-code
+    - pi
 project:
   name: Planning with Files
-  kind: plugin
-  summary: A persistent, file-based planning skill for AI coding agents that keeps
-    plans, findings, and progress on disk to survive context loss, compaction, and
-    interrupted sessions.
+  kind: skill-or-plugin
+  summary: A persistent, file-based planning skill for AI coding agents that keeps plans, findings, and progress on disk to survive context loss, compaction, and interrupted sessions.
   best_for:
     - Long-running coding-agent tasks that need a durable, inspectable execution plan
     - Agent teams that need file-based task state and an explicit completion check
 key_features:
-  - Creates task_plan.md, findings.md, and progress.md for phases, research, and
-    session logs
-  - Re-reads plan state through supported lifecycle hooks and provides session
-    recovery after a reset or clear
-  - Supports opt-in autonomous and gated modes with a structured JSONL run ledger and
-    plan attestation
-  - Supplies completion checks and a plan-doctor diagnostic for plan resolution,
-    injection, installation, and latency
-  - Ships Agent Skills layouts and documented integrations for Claude Code and other
-    coding-agent clients
+  - Creates task_plan.md, findings.md, and progress.md for phases, research, and session logs
+  - Re-reads plan state through supported lifecycle hooks and provides session recovery after a reset or clear
+  - Supports opt-in autonomous and gated modes with a structured JSONL run ledger and plan attestation
+  - Supplies completion checks and a plan-doctor diagnostic for plan resolution, injection, installation, and latency
+  - Ships Agent Skills layouts and documented integrations for Claude Code and other coding-agent clients
 usage:
   interfaces:
-    - Agent Skills-compatible coding agents
-    - Claude Code plugin commands and lifecycle hooks
-    - project-local Markdown planning files
+    - agent-integration
   installation:
     - Claude Code plugin marketplace installation
     - npx skills add Agent Skills installation
@@ -59,31 +53,21 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive license requiring preservation of the copyright and permission
-    notice in copies or substantial portions; the software is provided without
-    warranty.
+  notes: Permissive license requiring preservation of the copyright and permission notice in copies or substantial portions; the software is provided without warranty.
 status:
   lifecycle: active
   archived: false
   latest_release: v3.29.0
   latest_release_at: 2026-11-20
 strengths:
-  - Makes the active plan and execution record durable, visible artifacts instead of
-    transcript-only state
-  - Offers a standard skill path plus specific install guidance for richer Claude
-    Code hook behavior
-  - Includes diagnostics and documented recovery paths for context loss and
-    platform-specific hook failures
+  - Makes the active plan and execution record durable, visible artifacts instead of transcript-only state
+  - Offers a standard skill path plus specific install guidance for richer Claude Code hook behavior
+  - Includes diagnostics and documented recovery paths for context loss and platform-specific hook failures
 caveats:
-  - Hook behavior depends on the host agent and install route; the documentation says
-    project trust or skill-frontmatter hook registration can leave some installations
-    hook-less
-  - The plugin route supplies slash commands and reliable hook registration that npx
-    skills and manual skill copies do not necessarily provide
-  - Planning files are gitignored by default; archive and restore for completed named
-    plans are opt-in
-  - Hook and recovery behavior varies across hosts; the included Pi package and the
-    main release both report 3.29.0
+  - Hook behavior depends on the host agent and install route; the documentation says project trust or skill-frontmatter hook registration can leave some installations hook-less
+  - The plugin route supplies slash commands and reliable hook registration that npx skills and manual skill copies do not necessarily provide
+  - Planning files are gitignored by default; archive and restore for completed named plans are opt-in
+  - Hook and recovery behavior varies across hosts; the included Pi package and the main release both report 3.29.0
 sources:
   - https://raw.githubusercontent.com/OthmanAdi/planning-with-files/0d840dc9a48892a72d762a4295f7a59e56a112bd/README.md
   - https://raw.githubusercontent.com/OthmanAdi/planning-with-files/0d840dc9a48892a72d762a4295f7a59e56a112bd/docs/installation.md

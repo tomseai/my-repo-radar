@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:stablyai/orca
 
 research:
@@ -17,16 +17,21 @@ classification:
     - agent-orchestration
     - agent-development-environments
     - worktrees
-    - desktop-app
-    - cli
+  ecosystems:
+    - claude-code
+    - codex
+    - opencode
+    - github-copilot
+    - cursor
+    - cline
+    - pi
+    - hermes-agent
 
 project:
   name: Orca
   kind: application
   summary: >-
-    An Electron-based agent development environment for running terminal coding
-    agents side by side in isolated Git worktrees, with desktop review and
-    editing tools, a scriptable CLI, and a paired mobile companion application.
+    An Electron-based agent development environment for running terminal coding agents side by side in isolated Git worktrees, with desktop review and editing tools, a scriptable CLI, and a paired mobile companion application.
   best_for:
     - Developers coordinating parallel terminal-based coding agents
     - Reviewing agent-produced changes across separate Git worktrees
@@ -41,9 +46,9 @@ key_features:
 
 usage:
   interfaces:
-    - desktop application
-    - CLI
-    - mobile companion application
+    - cli
+    - desktop
+    - mobile
   installation:
     - official desktop download
     - Homebrew or AUR package
@@ -64,8 +69,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive license requiring preservation of the copyright and permission
-    notice in copies or substantial portions.
+  notes: Permissive license requiring preservation of the copyright and permission notice in copies or substantial portions.
 
 status:
   lifecycle: active
@@ -79,13 +83,10 @@ strengths:
   - Offers desktop, command-line, remote-worktree, and mobile workflows
 
 caveats:
-  - It coordinates external terminal agents; subscriptions and authentication
-    remain separate
+  - It coordinates external terminal agents; subscriptions and authentication remain separate
   - The feed lists v1.4.270, but the release API did not establish a published release; v1.4.269 remains the latest verified release
-  - The release feed also includes an issue-assets entry unrelated to product
-    versioning
-  - Building from source requires Node.js 24 and the pnpm toolchain specified by
-    the project
+  - The release feed also includes an issue-assets entry unrelated to product versioning
+  - Building from source requires Node.js 24 and the pnpm toolchain specified by the project
 
 sources:
   - https://raw.githubusercontent.com/stablyai/orca/8408e2dfa0f5a73f708fd01e62ea3ba184f0a548/README.md

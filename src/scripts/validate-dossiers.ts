@@ -11,7 +11,8 @@ const addFormats = require("ajv-formats").default as typeof import("ajv-formats"
 
 interface Dossier {
   caveats: string[];
-  classification: { primary_category: string | null; topics: string[] };
+  classification: { primary_category: string | null; topics: string[]; ecosystems: string[] };
+  usage: { interfaces: string[] };
   key_features: string[];
   license: { name: string | null; spdx: string | null };
   project: { best_for: string[]; kind: string | null; summary: string | null };
@@ -23,6 +24,9 @@ interface Dossier {
 }
 
 interface Taxonomy {
+  ecosystems: string[];
+  interfaces: string[];
+  kinds: string[];
   primary_categories: string[];
   topics: string[];
 }
@@ -88,6 +92,15 @@ async function main(): Promise<void> {
     }
     for (const topic of dossier.classification.topics) {
       if (!taxonomy.topics.includes(topic)) errors.push(`${filename}: unknown topic ${topic}`);
+    }
+    for (const ecosystem of dossier.classification.ecosystems) {
+      if (!taxonomy.ecosystems.includes(ecosystem)) errors.push(`${filename}: unknown ecosystem ${ecosystem}`);
+    }
+    for (const value of dossier.usage.interfaces) {
+      if (!taxonomy.interfaces.includes(value)) errors.push(`${filename}: unknown interface ${value}`);
+    }
+    if (dossier.project.kind !== null && !taxonomy.kinds.includes(dossier.project.kind)) {
+      errors.push(`${filename}: unknown project kind ${dossier.project.kind}`);
     }
 
     if (verifyResearchBundles) {

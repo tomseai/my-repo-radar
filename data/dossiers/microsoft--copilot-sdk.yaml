@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:microsoft/copilot-sdk
 research:
   state: complete
@@ -14,38 +14,30 @@ classification:
     - llms
     - tool-use
     - code-generation
-    - libraries
+  ecosystems:
+    - github-copilot
 
 project:
   name: Microsoft Copilot SDK
   kind: library
   summary: >-
-    Multi-language SDKs for embedding the Microsoft Copilot agent runtime behind
-    Copilot CLI into an application, with programmable sessions, tool
-    invocation, and application-controlled workflows.
+    Multi-language SDKs for embedding the Microsoft Copilot agent runtime behind Copilot CLI into an application, with programmable sessions, tool invocation, and application-controlled workflows.
   best_for:
-    - Applications that need Copilot-powered agent workflows without
-      implementing the runtime
-    - Teams building agent-enabled products in TypeScript, Python, Go, .NET,
-      Java, or Rust
+    - Applications that need Copilot-powered agent workflows without implementing the runtime
+    - Teams building agent-enabled products in TypeScript, Python, Go, .NET, Java, or Rust
 
 key_features:
   - SDKs for TypeScript/Node.js, Python, Go, .NET, Java, and Rust
-  - Programmatic agent sessions for prompts, planning, tool invocation, and file
-    edits
-  - Custom agents, skills, and tools plus application-controlled permission
-    handlers
-  - Session hooks for pre- and post-tool processing and session lifecycle
-    behavior
-  - Native in-process runtime by default, with spawned and standalone server
-    connection modes
+  - Programmatic agent sessions for prompts, planning, tool invocation, and file edits
+  - Custom agents, skills, and tools plus application-controlled permission handlers
+  - Session hooks for pre- and post-tool processing and session lifecycle behavior
+  - Native in-process runtime by default, with spawned and standalone server connection modes
   - Optional OpenTelemetry tracing and external headless CLI connection modes
 
 usage:
   interfaces:
-    - language SDKs
-    - programmatic agent runtime
-    - standalone runtime server
+    - sdk
+    - api
   installation:
     - npm package
     - Python package
@@ -68,9 +60,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    The repository license permits use, modification, distribution,
-    sublicensing, and sale when the copyright and permission notice are
-    retained; it is provided without warranty.
+    The repository license permits use, modification, distribution, sublicensing, and sale when the copyright and permission notice are retained; it is provided without warranty.
 
 status:
   lifecycle: active
@@ -79,20 +69,15 @@ status:
   latest_release_at: 2026-11-18
 
 strengths:
-  - Covers six mainstream application languages with a shared Copilot
-    agent-runtime model
-  - Lets hosts control tool approval and intercept session behavior instead of
-    treating the agent as opaque
+  - Covers six mainstream application languages with a shared Copilot agent-runtime model
+  - Lets hosts control tool approval and intercept session behavior instead of treating the agent as opaque
   - Supports in-process, spawned, and standalone runtime deployment patterns
 
 caveats:
-  - Standard use requires a GitHub Copilot subscription; BYOK instead requires
-    supported provider API keys
-  - Runtime packaging differs by language; Go and Java require additional
-    setup for platform artifacts
+  - Standard use requires a GitHub Copilot subscription; BYOK instead requires supported provider API keys
+  - Runtime packaging differs by language; Go and Java require additional setup for platform artifacts
   - The default in-process runtime provides neither crash isolation nor a sandbox
-  - Some existing packages and documentation retain the GitHub Copilot SDK
-    branding during the transition.
+  - Some existing packages and documentation retain the GitHub Copilot SDK branding during the transition.
 
 sources:
   - https://raw.githubusercontent.com/microsoft/copilot-sdk/5378d2d47d357cf2d88791f283ec2a6b5b330f82/README.md

@@ -5,17 +5,14 @@ analysis:
     state: "confirmed"
     technologies: []
     topics:
-      - "ai-agents"
-      - "cli"
-      - "search"
+      - ai-agents
+      - search
     use_cases:
       - "improve-developer-workflow"
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the agent-workflows category: An opinionated TypeScript configuration and extension collection for the Pi coding agent, adding search and scraping, background terminals, subagents, workflows, interactive questions, file search, and terminal UI customization.","source_type":"repository-file","url":"https://raw.githubusercontent.com/davis7dotsh/my-pi-setup/5a0863f442402aa35cb0830805d67639957c7172/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "my-pi-setup is a personal Pi-agent configuration that adds Firecrawl
-        search and scraping tools, subagents, workflows, a user-question tool, a
-        custom status bar, and theme preferences."
+    - { "claim": "Primary purpose for the agent-workflows category: An opinionated TypeScript configuration and extension collection for the Pi coding agent, adding search and scraping, background terminals, subagents, workflows, interactive questions, file search, and terminal UI customization.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/davis7dotsh/my-pi-setup/5a0863f442402aa35cb0830805d67639957c7172/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "my-pi-setup is a personal Pi-agent configuration that adds Firecrawl search and scraping tools, subagents, workflows, a user-question tool, a custom status bar, and theme preferences."
       source_type: "repository-file"
       url: "https://github.com/davis7dotsh/my-pi-setup/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -23,8 +20,7 @@ analysis:
   state: "complete"
   summary:
     one_line: "A personal configuration example for extending the Pi coding agent."
-    why_useful: "It demonstrates adding search, scraping, subagents, workflows, and
-      interactive questions to a Pi setup."
+    why_useful: "It demonstrates adding search, scraping, subagents, workflows, and interactive questions to a Pi setup."
 curation:
   confidence: null
   evidence: []
@@ -40,8 +36,7 @@ import:
     archived: false
     created_at: 2026-04-30T22:06:02Z
     default_branch: main
-    description: The setup I use for pi. Changes a ton, don't recommend hard copying
-      it, just a taste of what's possible with it
+    description: The setup I use for pi. Changes a ton, don't recommend hard copying it, just a taste of what's possible with it
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

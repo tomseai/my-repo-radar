@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:e2e-inc/e2e
 research:
   state: complete
@@ -8,13 +8,19 @@ research:
   confidence: high
 classification:
   primary_category: testing-and-quality
-  topics: [testing, automation, ai-agents, browser-automation, mcp, mobile-development]
+  topics:
+    - testing
+    - automation
+    - ai-agents
+    - browser-automation
+    - mcp
+    - mobile-development
+  ecosystems: []
 project:
   name: e2e
   kind: framework
   summary: >-
-    An end-to-end testing framework for web and mobile apps combining natural-language
-    agent actions with conventional locators and assertions.
+    An end-to-end testing framework for web and mobile apps combining natural-language agent actions with conventional locators and assertions.
   best_for:
     - Teams automating application journeys across browsers and mobile devices
 key_features:
@@ -24,12 +30,15 @@ key_features:
   - MCP server for coding agents to inspect apps and run suites
   - Optional hosted browser and device integrations and HTML reporting
 usage:
-  interfaces: [TypeScript SDK, CLI, MCP server]
-  installation: [npm package, npx initialization]
+  interfaces:
+    - cli
+    - agent-integration
+    - sdk
+  installation: [ npm package, npx initialization ]
   setup: moderate
 technology:
-  languages: [TypeScript]
-  notable_components: [Playwright, Model Context Protocol]
+  languages: [ TypeScript ]
+  notable_components: [ Playwright, Model Context Protocol ]
 license:
   spdx: Apache-2.0
   name: Apache License 2.0

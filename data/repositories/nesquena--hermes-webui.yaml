@@ -8,28 +8,23 @@ analysis:
       - "javascript"
       - "docker"
     topics:
-      - "ai-agents"
-      - "chat-ui"
-      - "web"
-      - "self-hosted"
+      - ai-agents
+      - chat-ui
+      - web
+      - self-hosted
     use_cases:
       - "run-personal-or-team-tools"
   evidence:
-    - {"claim":"Primary purpose for the agent-workspaces category: A self-hosted browser interface for Hermes Agent that provides chat, session, workspace, profile, task, memory, and settings workflows.","source_type":"repository-file","url":"https://raw.githubusercontent.com/nesquena/hermes-webui/c07f3b0cb4a19d69ffe42c3e1128c17b9bd3f048/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Hermes WebUI is a Python and vanilla JavaScript web interface for Hermes
-        Agent, offering near CLI parity for chat, sessions, files, profiles,
-        tasks, skills, memory, and self-hosted Docker deployment."
+    - { "claim": "Primary purpose for the agent-workspaces category: A self-hosted browser interface for Hermes Agent that provides chat, session, workspace, profile, task, memory, and settings workflows.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/nesquena/hermes-webui/c07f3b0cb4a19d69ffe42c3e1128c17b9bd3f048/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Hermes WebUI is a Python and vanilla JavaScript web interface for Hermes Agent, offering near CLI parity for chat, sessions, files, profiles, tasks, skills, memory, and self-hosted Docker deployment."
       source_type: "repository-file"
       url: "https://github.com/nesquena/hermes-webui/blob/master/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "complete"
   summary:
-    one_line: "A self-hosted browser interface for working with Hermes Agent
-      sessions, files, tasks, memory, and settings."
-    why_useful: "It makes Hermes Agent capabilities available through chat and
-      visual controls while retaining the existing agent configuration and
-      models."
+    one_line: "A self-hosted browser interface for working with Hermes Agent sessions, files, tasks, memory, and settings."
+    why_useful: "It makes Hermes Agent capabilities available through chat and visual controls while retaining the existing agent configuration and models."
 curation:
   confidence: null
   evidence: []
@@ -45,8 +40,7 @@ import:
     archived: false
     created_at: 2026-03-30T21:50:12Z
     default_branch: master
-    description: "Hermes WebUI: The best way to use Hermes Agent from the web or
-      from your phone!"
+    description: "Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!"
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

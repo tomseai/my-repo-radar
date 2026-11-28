@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:openchamber/openchamber
 research:
   state: complete
@@ -11,18 +11,15 @@ classification:
   topics:
     - coding-agents
     - ai-agents
-    - desktop-app
-    - web-ui
-    - cli
     - git
+  ecosystems:
+    - opencode
 
 project:
   name: OpenChamber
   kind: application
   summary: >-
-    A cross-device interface for OpenCode coding-agent sessions, with desktop,
-    mobile-first web/PWA, CLI, and VS Code experiences plus Git-aware and
-    multi-agent workflows.
+    A cross-device interface for OpenCode coding-agent sessions, with desktop, mobile-first web/PWA, CLI, and VS Code experiences plus Git-aware and multi-agent workflows.
   best_for:
     - Developers who want a visual, remote, or cross-device way to use OpenCode
     - Teams comparing parallel coding-agent runs in isolated Git worktrees
@@ -36,10 +33,10 @@ key_features:
 
 usage:
   interfaces:
-    - Desktop application
-    - Web application and PWA
-    - CLI server
-    - VS Code extension
+    - cli
+    - web
+    - desktop
+    - ide
   installation:
     - GitHub desktop release
     - VS Code Marketplace extension
@@ -60,9 +57,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    The root LICENSE and root monorepo manifest declare MIT for this repository;
-    the retained sources do not establish the license for the separate OpenCode
-    prerequisite.
+    The root LICENSE and root monorepo manifest declare MIT for this repository; the retained sources do not establish the license for the separate OpenCode prerequisite.
 
 status:
   lifecycle: active
@@ -76,15 +71,11 @@ strengths:
   - Recent project-level releases document active work across its interfaces
 
 caveats:
-  - CLI, web, and VS Code modes require an installed OpenCode CLI; only desktop
-    bundles one
-  - Remote access can expose sensitive context such as terminal access, Git
-    credentials, SSH keys, and files
+  - CLI, web, and VS Code modes require an installed OpenCode CLI; only desktop bundles one
+  - Remote access can expose sensitive context such as terminal access, Git credentials, SSH keys, and files
   - LAN binding is documented for trusted networks only
-  - A native mobile app is a roadmap item; the documented phone experience is
-    the mobile-first PWA
-  - Security fixes apply only to the latest release; no LTS or backport policy
-    is documented
+  - A native mobile app is a roadmap item; the documented phone experience is the mobile-first PWA
+  - Security fixes apply only to the latest release; no LTS or backport policy is documented
 
 sources:
   - https://raw.githubusercontent.com/openchamber/openchamber/30c70496a5ca0105e04e60a783964576973edc8f/README.md

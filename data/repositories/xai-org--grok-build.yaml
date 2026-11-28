@@ -6,27 +6,22 @@ analysis:
     technologies:
       - "rust"
     topics:
-      - "ai-agents"
-      - "cli"
-      - "code-generation"
-      - "search"
+      - ai-agents
+      - code-generation
+      - search
     use_cases:
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the coding-agents category: A Rust terminal coding agent distributed as the grok CLI and full-screen TUI, with codebase-aware editing, shell execution, web search, long-running task management, and interactive, scripted, or ACP editor-integrated modes.","source_type":"repository-file","url":"https://raw.githubusercontent.com/xai-org/grok-build/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "Grok Build is a terminal-based AI coding agent with a full-screen TUI
-        that understands codebases, edits files, executes shell commands,
-        searches the web, and supports interactive and headless operation."
+    - { "claim": "Primary purpose for the coding-agents category: A Rust terminal coding agent distributed as the grok CLI and full-screen TUI, with codebase-aware editing, shell execution, web search, long-running task management, and interactive, scripted, or ACP editor-integrated modes.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/xai-org/grok-build/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "Grok Build is a terminal-based AI coding agent with a full-screen TUI that understands codebases, edits files, executes shell commands, searches the web, and supports interactive and headless operation."
       source_type: "repository-file"
       url: "https://github.com/xai-org/grok-build/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "complete"
   summary:
-    one_line: "A Rust terminal coding agent with interactive, scripted, and
-      editor-integrated modes."
-    why_useful: "It provides codebase-aware editing, command execution, web search,
-      task management, and agent runtime capabilities."
+    one_line: "A Rust terminal coding agent with interactive, scripted, and editor-integrated modes."
+    why_useful: "It provides codebase-aware editing, command execution, web search, task management, and agent runtime capabilities."
 curation:
   confidence: null
   evidence: []
@@ -42,8 +37,7 @@ import:
     archived: false
     created_at: 2026-07-14T20:04:23Z
     default_branch: main
-    description: SpaceXAI's coding agent harness and TUI. Fullscreen, mouse
-      interactive, extensible.
+    description: SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

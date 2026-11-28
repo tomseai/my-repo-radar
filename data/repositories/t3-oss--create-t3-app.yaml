@@ -7,26 +7,22 @@ analysis:
       - "nextjs"
       - "typescript"
     topics:
-      - "authentication"
-      - "cli"
-      - "web"
+      - authentication
+      - web
     use_cases:
       - "build-web-applications"
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the developer-tooling category: An interactive CLI that scaffolds modular, type-safe full-stack Next.js applications from a selectable T3 Stack configuration.","source_type":"repository-file","url":"https://raw.githubusercontent.com/t3-oss/create-t3-app/4709861f7e67a15564c0460c13e7b4b6cfcae40d/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "create-t3-app is an interactive CLI that scaffolds a modular, type-safe
-        full-stack Next.js application using optional T3 Stack components."
+    - { "claim": "Primary purpose for the developer-tooling category: An interactive CLI that scaffolds modular, type-safe full-stack Next.js applications from a selectable T3 Stack configuration.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/t3-oss/create-t3-app/4709861f7e67a15564c0460c13e7b4b6cfcae40d/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "create-t3-app is an interactive CLI that scaffolds a modular, type-safe full-stack Next.js application using optional T3 Stack components."
       source_type: "repository-file"
       url: "https://github.com/t3-oss/create-t3-app/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "complete"
   summary:
-    one_line: "An interactive CLI for scaffolding modular, type-safe full-stack
-      Next.js applications."
-    why_useful: "It streamlines choosing and configuring the core components of a T3
-      Stack project."
+    one_line: "An interactive CLI for scaffolding modular, type-safe full-stack Next.js applications."
+    why_useful: "It streamlines choosing and configuring the core components of a T3 Stack project."
 curation:
   confidence: null
   evidence: []

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:unclebob/swarm-forge
 research:
   state: complete
@@ -15,16 +15,16 @@ classification:
     - multi-agent
     - parallel-agents
     - worktrees
-    - cli
-    - terminal
     - self-hosted
+  ecosystems:
+    - codex
+    - github-copilot
 
 project:
   name: SwarmForge
   kind: framework
   summary: >-
-    A local, tmux-based multi-agent orchestration framework that gives agents
-    dedicated Git worktrees, role prompts, and file-based handoffs.
+    A local, tmux-based multi-agent orchestration framework that gives agents dedicated Git worktrees, role prompts, and file-based handoffs.
   best_for:
     - Teams applying a defined multi-agent coding workflow to a local Git project
     - Projects that need separate implementation, review, and QA agent roles
@@ -40,10 +40,9 @@ key_features:
 
 usage:
   interfaces:
-    - shell launcher
-    - tmux sessions
-    - terminal windows
-    - local dashboard
+    - cli
+    - tui
+    - web
   installation:
     - install the get-swarm-forge helper and select a pack or forge
   setup: high
@@ -61,8 +60,7 @@ license:
   spdx: null
   name: License not found in retained source
   notes: >-
-    No license file appears in the complete retained tree and the imported
-    repository metadata has no SPDX identifier; reuse terms are not established.
+    No license file appears in the complete retained tree and the imported repository metadata has no SPDX identifier; reuse terms are not established.
 
 status:
   lifecycle: active
@@ -78,8 +76,7 @@ strengths:
 caveats:
   - The main branch is documentary; users must select a runnable workflow branch
   - Requires zsh, Git, tmux, Babashka, and at least one configured agent backend
-  - The release feed includes named milestones; their publication dates and
-    relationship to current packs are unclear, so no primary release is recorded
+  - The release feed includes named milestones; their publication dates and relationship to current packs are unclear, so no primary release is recorded
   - Reuse rights are unknown because the retained repository has no license file
 
 sources:

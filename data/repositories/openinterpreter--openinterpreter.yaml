@@ -6,31 +6,24 @@ analysis:
     technologies:
       - "rust"
     topics:
-      - "ai-agents"
-      - "llms"
-      - "automation"
-      - "cli"
-      - "desktop-app"
-      - "open-source"
+      - ai-agents
+      - llms
+      - automation
+      - open-source
     use_cases:
       - "improve-developer-workflow"
       - "test-software"
   evidence:
-    - {"claim":"Primary purpose for the coding-agents category: A Rust terminal coding agent, forked from OpenAI Codex, that targets lower-cost models through selectable native harnesses, sandboxed command execution, computer-use QA, ACP clients, and the Codex exec protocol.","source_type":"repository-file","url":"https://raw.githubusercontent.com/openinterpreter/openinterpreter/bb3f575d8badc136eb5808bbbb707a04eb5daa3f/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Open Interpreter is a Rust coding agent derived from OpenAI's Codex that
-        can emulate multiple agent harnesses, run commands in native sandboxes,
-        operate and test web or native applications, and work as an Agent Client
-        Protocol agent."
+    - { "claim": "Primary purpose for the coding-agents category: A Rust terminal coding agent, forked from OpenAI Codex, that targets lower-cost models through selectable native harnesses, sandboxed command execution, computer-use QA, ACP clients, and the Codex exec protocol.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/openinterpreter/openinterpreter/bb3f575d8badc136eb5808bbbb707a04eb5daa3f/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Open Interpreter is a Rust coding agent derived from OpenAI's Codex that can emulate multiple agent harnesses, run commands in native sandboxes, operate and test web or native applications, and work as an Agent Client Protocol agent."
       source_type: "repository-file"
       url: "https://github.com/openinterpreter/openinterpreter/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "A Rust coding agent that supports multiple model harnesses and
-      computer-use workflows."
-    why_useful: "It can run sandboxed commands, operate applications for QA, and
-      integrate with ACP-compatible clients."
+    one_line: "A Rust coding agent that supports multiple model harnesses and computer-use workflows."
+    why_useful: "It can run sandboxed commands, operate applications for QA, and integrate with ACP-compatible clients."
 curation:
   confidence: null
   evidence: []

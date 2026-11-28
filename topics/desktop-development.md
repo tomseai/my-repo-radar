@@ -17,8 +17,10 @@
 A Windows CLI and optional MCP server for deploying, driving, and inspecting applications in disposable Windows Sandbox machines.
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-shanselman--sandbox-mcp)
-- **Topics:** [Testing](../topics/testing.md#repo-shanselman--sandbox-mcp) | [Sandboxing](../topics/sandboxing.md#repo-shanselman--sandbox-mcp) | [Computer Use](../topics/computer-use.md#repo-shanselman--sandbox-mcp) | [MCP](../topics/mcp.md#repo-shanselman--sandbox-mcp) | [CLI](../topics/cli.md#repo-shanselman--sandbox-mcp) | [Desktop Development](../topics/desktop-development.md#repo-shanselman--sandbox-mcp) | [Automation](../topics/automation.md#repo-shanselman--sandbox-mcp)
-- **Kind:** CLI
+- **Topics:** [Testing](../topics/testing.md#repo-shanselman--sandbox-mcp) | [Sandboxing](../topics/sandboxing.md#repo-shanselman--sandbox-mcp) | [Computer Use](../topics/computer-use.md#repo-shanselman--sandbox-mcp) | [MCP](../topics/mcp.md#repo-shanselman--sandbox-mcp) | [Desktop Development](../topics/desktop-development.md#repo-shanselman--sandbox-mcp) | [Automation](../topics/automation.md#repo-shanselman--sandbox-mcp)
+- **Kind:** Application
+- **Interfaces:** CLI, Agent integration
+- **Ecosystems:** None established
 - **Best for:** Testing Windows applications on a clean machine without development-machine prerequisites; Giving coding agents an isolated Windows desktop for GUI checks
 - **Languages:** JavaScript, PowerShell, C#
 - **License:** MIT
@@ -38,8 +40,10 @@ A Windows CLI and optional MCP server for deploying, driving, and inspecting app
 A cross-platform graphical application for downloading YouTube videos, playlists, and channels from URLs or search queries, with selectable media formats, languages, subtitles, tags, and account access for private content.
 
 - **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-tyrrrz--youtubedownloader)
-- **Topics:** [Desktop App](../topics/desktop-app.md#repo-tyrrrz--youtubedownloader) | [Desktop Development](../topics/desktop-development.md#repo-tyrrrz--youtubedownloader) | [Open Source](../topics/open-source.md#repo-tyrrrz--youtubedownloader)
+- **Topics:** [Desktop Development](../topics/desktop-development.md#repo-tyrrrz--youtubedownloader) | [Open Source](../topics/open-source.md#repo-tyrrrz--youtubedownloader)
 - **Kind:** Application
+- **Interfaces:** Desktop
+- **Ecosystems:** None established
 - **Best for:** Downloading YouTube media, playlists, or channels through a desktop graphical interface; Selecting video formats and preserving alternate audio, subtitles, and media tags
 - **Languages:** C#
 - **License:** MIT
@@ -61,6 +65,8 @@ A declarative toolkit for compiling TypeScript-authored desktop interfaces to na
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-vercel-labs--native)
 - **Topics:** [Desktop Development](../topics/desktop-development.md#repo-vercel-labs--native) | [UI Components](../topics/ui-components.md#repo-vercel-labs--native) | [Design Systems](../topics/design-systems.md#repo-vercel-labs--native) | [Testing](../topics/testing.md#repo-vercel-labs--native) | [Agent Skills](../topics/agent-skills.md#repo-vercel-labs--native) | [Automation](../topics/automation.md#repo-vercel-labs--native) | [Developer Productivity](../topics/developer-productivity.md#repo-vercel-labs--native)
 - **Kind:** Framework
+- **Interfaces:** CLI, SDK, API
+- **Ecosystems:** None established
 - **Best for:** Developers building lightweight native desktop applications from TypeScript; Agent-driven UI workflows that benefit from deterministic record and replay
 - **Languages:** Zig, TypeScript
 - **License:** Apache-2.0

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:nearai/ironclaw
 research:
   state: complete
@@ -12,16 +12,14 @@ classification:
     - ai-agents
     - agent-memory
     - multi-provider
-    - cli
-    - web-ui
     - mcp
     - security
+  ecosystems: []
 project:
   name: IronClaw
   kind: application
   summary: >-
-    A Rust-based personal AI-assistant runtime that offers command-line,
-    web, and messaging-channel operation with configurable model providers.
+    A Rust-based personal AI-assistant runtime that offers command-line, web, and messaging-channel operation with configurable model providers.
   best_for:
     - Individuals who want to run a configurable, security-focused personal agent
     - Operators who need local or hosted agent services with persistent storage
@@ -33,9 +31,10 @@ key_features:
   - Applies capability permissions, endpoint allowlists, secret injection, and resource limits to untrusted WASM tools
 usage:
   interfaces:
-    - command-line REPL
-    - browser web gateway
-    - HTTP webhooks and messaging channels
+    - cli
+    - tui
+    - web
+    - api
   installation:
     - Windows installer or PowerShell installer
     - release-specific shell installer on macOS, Linux, or Windows with WSL
@@ -53,9 +52,7 @@ license:
   spdx: MIT OR Apache-2.0
   name: Dual MIT or Apache License 2.0
   notes: >-
-    The retained README and Cargo metadata identify this dual license, but the
-    bundle does not retain the LICENSE-MIT or LICENSE-APACHE text; verify the
-    full terms upstream before relying on either option.
+    The retained README and Cargo metadata identify this dual license, but the bundle does not retain the LICENSE-MIT or LICENSE-APACHE text; verify the full terms upstream before relying on either option.
 status:
   lifecycle: active
   archived: false

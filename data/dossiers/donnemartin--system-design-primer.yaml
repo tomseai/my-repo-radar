@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:donnemartin/system-design-primer
 research:
   state: complete
@@ -9,18 +9,16 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - "learning"
+    - learning
     - tutorials
     - documentation
     - reference
-    - courses
+  ecosystems: []
 project:
   name: The System Design Primer
-  kind: documentation
+  kind: reference
   summary: >-
-    An open learning reference for scalable-system design and interview
-    preparation, with a study guide, concept summaries, design exercises,
-    linked solutions, diagrams, Python examples, and Anki decks.
+    An open learning reference for scalable-system design and interview preparation, with a study guide, concept summaries, design exercises, linked solutions, diagrams, Python examples, and Anki decks.
   best_for:
     - Building a system-design interview study plan around a chosen timeline
     - Reviewing scalability concepts and comparing solutions to common design prompts
@@ -32,10 +30,7 @@ key_features:
   - Object-oriented-design exercises with Python and notebook-based solution artifacts
   - Anki decks for system-design concepts, exercises, and object-oriented-design exercises
 usage:
-  interfaces:
-    - GitHub Markdown reference
-    - Python and Jupyter solution artifacts
-    - Anki flashcard decks
+  interfaces: []
   installation:
     - Browse README.md for concepts, study plan, and linked solutions
     - Clone the repository to inspect solution files or import its Anki decks
@@ -52,8 +47,7 @@ license:
   spdx: CC-BY-4.0
   name: Creative Commons Attribution 4.0 International
   notes: >-
-    The bundled LICENSE.txt applies CC BY 4.0 to the repository's code and
-    resources; attribution is required, and externally linked materials can have separate terms.
+    The bundled LICENSE.txt applies CC BY 4.0 to the repository's code and resources; attribution is required, and externally linked materials can have separate terms.
 status:
   lifecycle: active
   archived: false

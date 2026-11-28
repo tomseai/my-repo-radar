@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:getagentseal/codeburn
 research:
   state: complete
@@ -10,43 +10,35 @@ classification:
   primary_category: "llm-observability"
   topics:
     - coding-agents
-    - cli
-    - tui
-    - web-ui
-    - desktop-app
     - local-first
     - observability
     - token-usage
     - cost-management
     - mcp
+  ecosystems:
+    - claude-code
 project:
   name: CodeBurn
-  kind: cli
+  kind: application
   summary: >-
-    A local-first CLI and set of dashboards that reads AI coding-tool session
-    data from disk to report token use and estimated cost by task, model, tool,
-    and project.
+    A local-first CLI and set of dashboards that reads AI coding-tool session data from disk to report token use and estimated cost by task, model, tool, and project.
   best_for:
     - Developers comparing AI coding-agent spend across local tools and models
-    - Teams seeking local reports and budget-analysis tools without a request
-      proxy
+    - Teams seeking local reports and budget-analysis tools without a request proxy
 key_features:
   - Reads local session data for 42 supported AI tools and agents
-  - Provides an interactive terminal dashboard, reports, JSON output, and a
-    localhost web dashboard
-  - Breaks down usage by task, model, tool, project, date range, and token
-    category
-  - Identifies waste patterns and offers reversible Claude Code configuration
-    changes
+  - Provides an interactive terminal dashboard, reports, JSON output, and a localhost web dashboard
+  - Breaks down usage by task, model, tool, project, date range, and token category
+  - Identifies waste patterns and offers reversible Claude Code configuration changes
   - Compares models and matches session spend to pull requests
   - Exposes local usage and savings analysis through a stdio MCP server
 usage:
   interfaces:
-    - CLI
-    - terminal UI
-    - local web dashboard
-    - macOS menu-bar app
-    - MCP server
+    - cli
+    - tui
+    - web
+    - desktop
+    - agent-integration
   installation:
     - npx codeburn
     - npm global package
@@ -65,8 +57,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Permissive license requiring preservation of the copyright and permission
-    notice; the software is provided without warranty.
+    Permissive license requiring preservation of the copyright and permission notice; the software is provided without warranty.
 
 status:
   lifecycle: active
@@ -75,21 +66,15 @@ status:
   latest_release_at: 2026-11-08
 
 strengths:
-  - Keeps session parsing and the web dashboard on the user's machine; the
-    dashboard binds to localhost
-  - Offers several interfaces over the same local data, including MCP for
-    agent-assisted spend analysis
-  - Includes actionable cost controls, model comparison, export, and diagnostic
-    commands
+  - Keeps session parsing and the web dashboard on the user's machine; the dashboard binds to localhost
+  - Offers several interfaces over the same local data, including MCP for agent-assisted spend analysis
+  - Includes actionable cost controls, model comparison, export, and diagnostic commands
 
 caveats:
-  - Requires Node.js 22.15+ and local session data from at least one supported
-    tool
-  - Parsed fields and cost accuracy depend on each upstream tool's changing
-    local data formats; some providers require estimation
+  - Requires Node.js 22.15+ and local session data from at least one supported tool
+  - Parsed fields and cost accuracy depend on each upstream tool's changing local data formats; some providers require estimation
   - Pull-request attribution depends on the session data available to the tool
-  - Desktop and menu-bar releases are versioned separately; v0.9.28 is the
-    latest primary CLI package release in the retained feed
+  - Desktop and menu-bar releases are versioned separately; v0.9.28 is the latest primary CLI package release in the retained feed
 
 sources:
   - https://raw.githubusercontent.com/getagentseal/codeburn/c08d761087afe8aaf132777f58326a6e7fecc7ef/README.md

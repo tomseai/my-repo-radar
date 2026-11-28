@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:honojs/hono
 research:
   state: complete
@@ -10,24 +10,19 @@ classification:
   primary_category: "backend-and-services"
   topics:
     - web
-    - frameworks
     - backend-development
     - api-development
     - performance
-    - libraries
+  ecosystems: []
 project:
   name: Hono
   kind: framework
-  summary: A small TypeScript web framework built on Web Standards for defining
-    HTTP applications and middleware that can run across edge, serverless, and
-    JavaScript server runtimes including Cloudflare Workers, Deno, Bun, AWS
-    Lambda, and Node.js.
+  summary: A small TypeScript web framework built on Web Standards for defining HTTP applications and middleware that can run across edge, serverless, and JavaScript server runtimes including Cloudflare Workers, Deno, Bun, AWS Lambda, and Node.js.
   best_for:
     - TypeScript teams targeting more than one JavaScript or edge runtime
     - Small HTTP APIs, web applications, and middleware-driven services
 key_features:
-  - Route definitions and HTTP response helpers through a compact TypeScript
-    API
+  - Route definitions and HTTP response helpers through a compact TypeScript API
   - Built-in, custom, and third-party middleware support
   - Runtime adapters for edge platforms, serverless functions, and Node.js
   - Web Standards-based design with zero runtime dependencies
@@ -35,8 +30,7 @@ key_features:
   - A small `hono/tiny` preset for size-sensitive deployments
 usage:
   interfaces:
-    - TypeScript library API
-    - HTTP request handler
+    - sdk
   installation:
     - npm package
     - npm create hono@latest project generator
@@ -60,17 +54,12 @@ status:
 strengths:
   - One framework API spans several important edge and JavaScript runtimes
   - Small dependency-free core is suited to constrained deployment targets
-  - TypeScript support, middleware, and routing are available in the core
-    package
+  - TypeScript support, middleware, and routing are available in the core package
 caveats:
-  - Hosting, deployment configuration, and runtime bindings remain the
-    application's responsibility
-  - Runtime-specific platform APIs can reduce portability beyond the shared
-    Web Standards core
-  - The compact README delegates most integration and migration detail to the
-    separate documentation site
-  - The monorepo also publishes independent adapter releases. v4.13.20
-    identifies the core Hono framework
+  - Hosting, deployment configuration, and runtime bindings remain the application's responsibility
+  - Runtime-specific platform APIs can reduce portability beyond the shared Web Standards core
+  - The compact README delegates most integration and migration detail to the separate documentation site
+  - The monorepo also publishes independent adapter releases. v4.13.20 identifies the core Hono framework
 sources:
   - https://raw.githubusercontent.com/honojs/hono/cd50668335738d170ecd03e783f2f2d5317b95d6/README.md
   - https://raw.githubusercontent.com/honojs/hono/cd50668335738d170ecd03e783f2f2d5317b95d6/LICENSE

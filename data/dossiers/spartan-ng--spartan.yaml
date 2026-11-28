@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:spartan-ng/spartan
 research:
   state: complete
@@ -13,14 +13,13 @@ classification:
     - ui-components
     - design-systems
     - accessibility
-    - cli
     - mcp
+  ecosystems: []
 project:
   name: spartan
-  kind: monorepo
+  kind: library
   summary: >-
-    An Angular monorepo for accessible headless UI primitives, copy-paste
-    shadcn-style components, workspace tooling, and an optional full-stack setup.
+    An Angular monorepo for accessible headless UI primitives, copy-paste shadcn-style components, workspace tooling, and an optional full-stack setup.
   best_for:
     - Angular teams building accessible, customizable component interfaces
     - Nx or Angular workspaces that want generated spartan UI integration
@@ -32,9 +31,8 @@ key_features:
   - MCP server that exposes spartan documentation and components to AI assistants
 usage:
   interfaces:
-    - Angular npm packages
-    - Nx plugin and Angular schematics
-    - MCP server
+    - agent-integration
+    - sdk
   installation:
     - "@spartan-ng/brain npm package"
     - "@spartan-ng/cli npm package"

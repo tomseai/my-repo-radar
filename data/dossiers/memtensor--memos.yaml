@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:MemTensor/MemOS
 research:
   state: complete
@@ -16,37 +16,32 @@ classification:
     - self-hosted
     - local-first
     - mcp
+  ecosystems:
+    - openclaw
+    - hermes-agent
 project:
   name: MemOS
   kind: framework
   summary: >-
-    A Python memory framework and service for LLM applications and agents that
-    provides unified memory management, configurable memory containers and
-    backends, REST deployment, and local or cloud agent-plugin entry points.
+    A Python memory framework and service for LLM applications and agents that provides unified memory management, configurable memory containers and backends, REST deployment, and local or cloud agent-plugin entry points.
   best_for:
-    - Building an AI application or agent that needs structured, editable
-      long-term memory
-    - Teams that need a self-hosted REST memory service with graph and vector
-      storage
+    - Building an AI application or agent that needs structured, editable long-term memory
+    - Teams that need a self-hosted REST memory service with graph and vector storage
 
 key_features:
   - Unified API to add, retrieve, edit, delete, transfer, and roll back memories
-  - MemCube containers for isolating and composing user, agent, project, or
-    session memory
-  - Plaintext vector and graph-oriented memory types alongside modular
-    connectors and parsers
+  - MemCube containers for isolating and composing user, agent, project, or session memory
+  - Plaintext vector and graph-oriented memory types alongside modular connectors and parsers
   - Asynchronous memory operations through the MemScheduler component
   - Docker-deployed REST service backed by Neo4j and Qdrant
-  - Cloud and local OpenClaw, Hermes, and DeepSeek Harness plugins, including local SQLite hybrid
-    retrieval and skill evolution
+  - Cloud and local OpenClaw, Hermes, and DeepSeek Harness plugins, including local SQLite hybrid retrieval and skill evolution
 
 usage:
   interfaces:
-    - Python package
-    - CLI
-    - REST API
-    - Docker Compose service
-    - OpenClaw, Hermes, and DeepSeek Harness plugins
+    - cli
+    - agent-integration
+    - sdk
+    - api
   installation:
     - Poetry or Python package installation
     - clone and Docker Compose self-hosting
@@ -67,8 +62,7 @@ technology:
 license:
   spdx: Apache-2.0
   name: Apache License 2.0
-  notes: Permissive license with patent grant and notice requirements; no
-    additional repository-level restriction is stated.
+  notes: Permissive license with patent grant and notice requirements; no additional repository-level restriction is stated.
 
 status:
   lifecycle: active
@@ -77,22 +71,15 @@ status:
   latest_release_at: 2026-11-09
 
 strengths:
-  - Combines a modular memory framework with a deployable API and agent-specific
-    plugin paths
-  - Supports isolation and controlled composition of memory through MemCube
-    containers
-  - Offers both self-hosted graph/vector infrastructure and an on-device plugin
-    option
+  - Combines a modular memory framework with a deployable API and agent-specific plugin paths
+  - Supports isolation and controlled composition of memory through MemCube containers
+  - Offers both self-hosted graph/vector infrastructure and an on-device plugin option
 
 caveats:
-  - The self-hosted service requires Neo4j, Qdrant, Docker Compose, and
-    environment configuration including API keys
-  - The primary package has a broad dependency surface and optional extras for
-    additional memory types and providers
-  - Parametric memory is documented as coming soon, not a currently available
-    capability
-  - Local plugin functionality is specific to supported OpenClaw, Hermes, or DeepSeek Harness
-    runtimes and still requires Node.js
+  - The self-hosted service requires Neo4j, Qdrant, Docker Compose, and environment configuration including API keys
+  - The primary package has a broad dependency surface and optional extras for additional memory types and providers
+  - Parametric memory is documented as coming soon, not a currently available capability
+  - Local plugin functionality is specific to supported OpenClaw, Hermes, or DeepSeek Harness runtimes and still requires Node.js
 
 sources:
   - https://raw.githubusercontent.com/MemTensor/MemOS/3a16e5fe3048a209f722806f4123fa2e533588fd/README.md

@@ -7,14 +7,13 @@ analysis:
       - "typescript"
       - "react"
     topics:
-      - "web"
+      - web
     use_cases:
       - "build-web-applications"
       - "design-interfaces"
   evidence:
-    - {"claim":"Primary purpose for the frontend-and-ui category: A TypeScript library that combines Markdown and React for technical content sites, with published code, MDX, block, and syntax-highlighting utilities.","source_type":"repository-file","url":"https://raw.githubusercontent.com/code-hike/codehike/cd81d8af1c503b699cbf0458d504e4578bcb9c74/readme.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Code Hike describes itself as a project for building rich content
-        websites with Markdown and React."
+    - { "claim": "Primary purpose for the frontend-and-ui category: A TypeScript library that combines Markdown and React for technical content sites, with published code, MDX, block, and syntax-highlighting utilities.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/code-hike/codehike/cd81d8af1c503b699cbf0458d504e4578bcb9c74/readme.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Code Hike describes itself as a project for building rich content websites with Markdown and React."
       source_type: "github-metadata"
       url: "https://github.com/code-hike/codehike"
       checked_at: "2026-07-19"

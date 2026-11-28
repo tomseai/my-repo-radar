@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:oraios/serena
 research:
   state: complete
@@ -18,13 +18,12 @@ classification:
     - agent-memory
     - developer-productivity
     - self-hosted
+  ecosystems: []
 project:
   name: Serena
-  kind: service
+  kind: mcp-server
   summary: >-
-    A local MCP coding toolkit that gives AI clients symbol-aware code search,
-    navigation, editing, refactoring, and reusable project memory through
-    language servers or an optional JetBrains backend.
+    A local MCP coding toolkit that gives AI clients symbol-aware code search, navigation, editing, refactoring, and reusable project memory through language servers or an optional JetBrains backend.
   best_for:
     - Coding agents working in medium or large repositories
     - Reusing semantic code tools across different MCP clients and models
@@ -38,10 +37,10 @@ key_features:
   - Process, HTTP, and Docker deployment modes
 usage:
   interfaces:
-    - MCP server
-    - CLI
-    - local HTTP service
-    - web dashboard
+    - cli
+    - web
+    - agent-integration
+    - api
   installation:
     - uv or uvx
     - Python package
@@ -57,9 +56,7 @@ technology:
 license:
   spdx: GPL-3.0-or-later
   name: GPL-3.0-or-later with an MIT-licensed SolidLSP component
-  notes: The Serena application and combined serena-agent distribution use
-    GPL-3.0-or-later. Standalone SolidLSP files remain available under MIT
-    terms.
+  notes: The Serena application and combined serena-agent distribution use GPL-3.0-or-later. Standalone SolidLSP files remain available under MIT terms.
 status:
   lifecycle: active
   archived: false

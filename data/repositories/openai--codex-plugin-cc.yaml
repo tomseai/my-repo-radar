@@ -7,23 +7,19 @@ analysis:
       - "javascript"
       - "nodejs"
     topics:
-      - "ai-agents"
-      - "code-generation"
-      - "cli"
+      - ai-agents
+      - code-generation
     use_cases:
       - "improve-developer-workflow"
       - "test-software"
   evidence:
-    - {"claim":"Primary purpose for the agent-workspaces category: A Claude Code plugin that runs Codex reviews, delegates implementation or investigation tasks, transfers sessions to Codex, and manages its background jobs from Claude Code slash commands.","source_type":"repository-file","url":"https://raw.githubusercontent.com/openai/codex-plugin-cc/db52e28f4d9ded852ab3942cea316258ae4ef346/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "The Codex plugin for Claude Code lets Claude Code users invoke Codex for
-        read-only and adversarial code reviews, task delegation, session
-        transfer, and background-job management."
+    - { "claim": "Primary purpose for the agent-workspaces category: A Claude Code plugin that runs Codex reviews, delegates implementation or investigation tasks, transfers sessions to Codex, and manages its background jobs from Claude Code slash commands.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/openai/codex-plugin-cc/db52e28f4d9ded852ab3942cea316258ae4ef346/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "The Codex plugin for Claude Code lets Claude Code users invoke Codex for read-only and adversarial code reviews, task delegation, session transfer, and background-job management."
       source_type: "repository-file"
       url: "https://github.com/openai/codex-plugin-cc/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
-    - claim: "The plugin requires Node.js 18.18 or later and is installed through the
-        Claude Code plugin marketplace."
+    - claim: "The plugin requires Node.js 18.18 or later and is installed through the Claude Code plugin marketplace."
       source_type: "repository-file"
       url: "https://github.com/openai/codex-plugin-cc/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -31,8 +27,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "Claude Code plugin for delegating tasks and reviews to Codex."
-    why_useful: "It adds Codex review, background delegation, and session handoff
-      commands to Claude Code workflows."
+    why_useful: "It adds Codex review, background delegation, and session handoff commands to Claude Code workflows."
 curation:
   confidence: null
   evidence: []

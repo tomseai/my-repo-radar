@@ -19,8 +19,10 @@
 A self-hosted realtime collaborative text editor with authorship tracking, revision history, plugins, localization, and optional AI assistance.
 
 - **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-ether--etherpad)
-- **Topics:** [Realtime Collaboration](../topics/realtime-collaboration.md#repo-ether--etherpad) | [Realtime](../topics/realtime.md#repo-ether--etherpad) | [Self Hosted](../topics/self-hosted.md#repo-ether--etherpad) | [Web UI](../topics/web-ui.md#repo-ether--etherpad) | [Document Processing](../topics/document-processing.md#repo-ether--etherpad) | [Open Source](../topics/open-source.md#repo-ether--etherpad)
+- **Topics:** [Realtime Collaboration](../topics/realtime-collaboration.md#repo-ether--etherpad) | [Realtime](../topics/realtime.md#repo-ether--etherpad) | [Self Hosted](../topics/self-hosted.md#repo-ether--etherpad) | [Document Processing](../topics/document-processing.md#repo-ether--etherpad) | [Open Source](../topics/open-source.md#repo-ether--etherpad)
 - **Kind:** Application
+- **Interfaces:** Web, API
+- **Ecosystems:** None established
 - **Best for:** Teams and communities that need a controllable collaborative document editor; Organizations that prefer self-hosting and no mandatory telemetry
 - **Languages:** TypeScript
 - **License:** Apache-2.0
@@ -40,8 +42,10 @@ A self-hosted realtime collaborative text editor with authorship tracking, revis
 An open-source, hand-drawn-style virtual whiteboard for diagrams and wireframes, with a hosted collaborative editor and a React component package for embedding the editor in another application.
 
 - **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-excalidraw--excalidraw)
-- **Topics:** [Web UI](../topics/web-ui.md#repo-excalidraw--excalidraw) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-excalidraw--excalidraw) | [Local First](../topics/local-first.md#repo-excalidraw--excalidraw) | [Visualization](../topics/visualization.md#repo-excalidraw--excalidraw) | [Open Source](../topics/open-source.md#repo-excalidraw--excalidraw)
+- **Topics:** [Realtime Collaboration](../topics/realtime-collaboration.md#repo-excalidraw--excalidraw) | [Local First](../topics/local-first.md#repo-excalidraw--excalidraw) | [Visualization](../topics/visualization.md#repo-excalidraw--excalidraw) | [Open Source](../topics/open-source.md#repo-excalidraw--excalidraw)
 - **Kind:** Application
+- **Interfaces:** Web, SDK
+- **Ecosystems:** None established
 - **Best for:** Visual ideation, diagramming, and wireframing in a browser; React applications that need an embeddable canvas-based whiteboard
 - **Languages:** TypeScript
 - **License:** MIT
@@ -61,8 +65,10 @@ An open-source, hand-drawn-style virtual whiteboard for diagrams and wireframes,
 A collaboration SDK and hosted infrastructure for adding realtime synchronization, contextual comments, and notifications to web applications.
 
 - **Category:** [Data and Processing](../categories/data-and-processing.md#repo-liveblocks--liveblocks)
-- **Topics:** [Realtime Collaboration](../topics/realtime-collaboration.md#repo-liveblocks--liveblocks) | [Realtime](../topics/realtime.md#repo-liveblocks--liveblocks) | [AI Agents](../topics/ai-agents.md#repo-liveblocks--liveblocks) | [Frontend Development](../topics/frontend-development.md#repo-liveblocks--liveblocks) | [UI Components](../topics/ui-components.md#repo-liveblocks--liveblocks) | [Libraries](../topics/libraries.md#repo-liveblocks--liveblocks)
-- **Kind:** Monorepo
+- **Topics:** [Realtime Collaboration](../topics/realtime-collaboration.md#repo-liveblocks--liveblocks) | [Realtime](../topics/realtime.md#repo-liveblocks--liveblocks) | [AI Agents](../topics/ai-agents.md#repo-liveblocks--liveblocks) | [Frontend Development](../topics/frontend-development.md#repo-liveblocks--liveblocks) | [UI Components](../topics/ui-components.md#repo-liveblocks--liveblocks)
+- **Kind:** Library
+- **Interfaces:** Web, SDK, API
+- **Ecosystems:** None established
 - **Best for:** Product teams adding realtime collaboration without building synchronization infrastructure; React and JavaScript teams building collaborative editors and shared workspaces
 - **Languages:** TypeScript, Python
 - **License:** Mixed Apache-2.0 and AGPL-3.0-or-later licensing
@@ -82,8 +88,10 @@ A collaboration SDK and hosted infrastructure for adding realtime synchronizatio
 A team chat application with channels and direct messages, a Foldkit web interface, and real-time synchronization from Cloudflare Durable Objects into TanStack DB.
 
 - **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-mapletechlabs--hazel)
-- **Topics:** [Chat UI](../topics/chat-ui.md#repo-mapletechlabs--hazel) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-mapletechlabs--hazel) | [Local First](../topics/local-first.md#repo-mapletechlabs--hazel) | [Realtime](../topics/realtime.md#repo-mapletechlabs--hazel) | [Web UI](../topics/web-ui.md#repo-mapletechlabs--hazel) | [Desktop App](../topics/desktop-app.md#repo-mapletechlabs--hazel)
+- **Topics:** [Chat UI](../topics/chat-ui.md#repo-mapletechlabs--hazel) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-mapletechlabs--hazel) | [Local First](../topics/local-first.md#repo-mapletechlabs--hazel) | [Realtime](../topics/realtime.md#repo-mapletechlabs--hazel)
 - **Kind:** Application
+- **Interfaces:** CLI, Web
+- **Ecosystems:** None established
 - **Best for:** Teams looking for an inspectable, real-time team chat application; Developers studying an Effect and Cloudflare Durable Objects application
 - **Languages:** TypeScript
 - **License:** FSL-1.1-ALv2
@@ -103,8 +111,10 @@ A team chat application with channels and direct messages, a Foldkit web interfa
 An open-source visual desktop workspace for working with coding agents, files, sessions, tasks, and Git worktrees, with a companion mobile app.
 
 - **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-nimbalyst--nimbalyst)
-- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-nimbalyst--nimbalyst) | [Agent Development Environments](../topics/agent-development-environments.md#repo-nimbalyst--nimbalyst) | [Desktop App](../topics/desktop-app.md#repo-nimbalyst--nimbalyst) | [Mobile App](../topics/mobile-app.md#repo-nimbalyst--nimbalyst) | [Worktrees](../topics/worktrees.md#repo-nimbalyst--nimbalyst) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-nimbalyst--nimbalyst)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-nimbalyst--nimbalyst) | [Agent Development Environments](../topics/agent-development-environments.md#repo-nimbalyst--nimbalyst) | [Worktrees](../topics/worktrees.md#repo-nimbalyst--nimbalyst) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-nimbalyst--nimbalyst)
 - **Kind:** Application
+- **Interfaces:** Desktop, Mobile
+- **Ecosystems:** Claude Code, Codex, OpenCode, GitHub Copilot
 - **Best for:** Developers who want to supervise several coding-agent sessions visually; Teams that need shared task, document, and session context around agent work
 - **Languages:** TypeScript, JavaScript, Swift
 - **License:** MIT
@@ -124,8 +134,10 @@ An open-source visual desktop workspace for working with coding agents, files, s
 A native Rust terminal multiplexer for Windows that uses ConPTY directly, implements the tmux command language and configuration format, persists sessions, and supports panes, themes, mouse control, scripting, plugins, and agent-team panes.
 
 - **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-psmux--psmux)
-- **Topics:** [CLI](../topics/cli.md#repo-psmux--psmux) | [TUI](../topics/tui.md#repo-psmux--psmux) | [Terminal](../topics/terminal.md#repo-psmux--psmux) | [Developer Productivity](../topics/developer-productivity.md#repo-psmux--psmux) | [Automation](../topics/automation.md#repo-psmux--psmux) | [Parallel Agents](../topics/parallel-agents.md#repo-psmux--psmux) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-psmux--psmux)
+- **Topics:** [Developer Productivity](../topics/developer-productivity.md#repo-psmux--psmux) | [Automation](../topics/automation.md#repo-psmux--psmux) | [Parallel Agents](../topics/parallel-agents.md#repo-psmux--psmux) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-psmux--psmux)
 - **Kind:** Application
+- **Interfaces:** CLI, TUI
+- **Ecosystems:** Claude Code
 - **Best for:** Windows developers who want tmux-style persistent sessions without WSL or Cygwin; Claude Code users who want teammate agents displayed in separate terminal panes
 - **Languages:** Rust
 - **License:** MIT
@@ -145,8 +157,10 @@ A native Rust terminal multiplexer for Windows that uses ConPTY directly, implem
 A headless rich-text editor framework built on ProseMirror, with extensible document structures and integrations for React, Vue, and plain JavaScript.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-ueberdosis--tiptap)
-- **Topics:** [UI Components](../topics/ui-components.md#repo-ueberdosis--tiptap) | [Frontend Development](../topics/frontend-development.md#repo-ueberdosis--tiptap) | [Libraries](../topics/libraries.md#repo-ueberdosis--tiptap) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-ueberdosis--tiptap)
+- **Topics:** [UI Components](../topics/ui-components.md#repo-ueberdosis--tiptap) | [Frontend Development](../topics/frontend-development.md#repo-ueberdosis--tiptap) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-ueberdosis--tiptap)
 - **Kind:** Library
+- **Interfaces:** SDK
+- **Ecosystems:** None established
 - **Best for:** Building a custom rich-text or block editor inside a web application; Adding collaborative document editing with a separately configured backend
 - **Languages:** TypeScript
 - **License:** MIT
@@ -166,8 +180,10 @@ A headless rich-text editor framework built on ProseMirror, with extensible docu
 A high-performance CRDT framework with shared data types for building collaborative and local-first applications across arbitrary network providers.
 
 - **Category:** [Data and Processing](../categories/data-and-processing.md#repo-yjs--yjs)
-- **Topics:** [Realtime Collaboration](../topics/realtime-collaboration.md#repo-yjs--yjs) | [Realtime](../topics/realtime.md#repo-yjs--yjs) | [Local First](../topics/local-first.md#repo-yjs--yjs) | [Libraries](../topics/libraries.md#repo-yjs--yjs) | [Frontend Development](../topics/frontend-development.md#repo-yjs--yjs)
+- **Topics:** [Realtime Collaboration](../topics/realtime-collaboration.md#repo-yjs--yjs) | [Realtime](../topics/realtime.md#repo-yjs--yjs) | [Local First](../topics/local-first.md#repo-yjs--yjs) | [Frontend Development](../topics/frontend-development.md#repo-yjs--yjs)
 - **Kind:** Library
+- **Interfaces:** SDK
+- **Ecosystems:** None established
 - **Best for:** Developers implementing conflict-free collaborative state and editing; Applications that need offline changes, peer-to-peer sync, and eventual convergence
 - **Languages:** JavaScript
 - **License:** MIT

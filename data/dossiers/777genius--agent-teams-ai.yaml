@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:777genius/agent-teams-ai
 research:
   state: complete
@@ -14,16 +14,17 @@ classification:
     - agent-orchestration
     - multi-agent
     - multi-provider
-    - desktop-app
     - mcp
     - worktrees
+  ecosystems:
+    - claude-code
+    - codex
+    - opencode
 project:
   name: Agent Teams AI
   kind: application
   summary: >-
-    An Electron desktop application for creating and supervising autonomous
-    multi-agent teams that coordinate coding and broader project tasks across
-    supported local runtimes and provider-backed coding agents.
+    An Electron desktop application for creating and supervising autonomous multi-agent teams that coordinate coding and broader project tasks across supported local runtimes and provider-backed coding agents.
   best_for:
     - Developers who want a visual workspace for parallel coding-agent teams
     - Teams that need task, review, runtime-log, and token-usage visibility
@@ -36,10 +37,10 @@ key_features:
   - Monitor token usage, estimated cost, and configurable budget alerts across teams
 usage:
   interfaces:
-    - desktop GUI
-    - integrated terminal workspace
-    - MCP server
-    - standalone HTTP dashboard
+    - web
+    - desktop
+    - agent-integration
+    - api
   installation:
     - macOS, Windows, or Linux release download
     - source checkout with pnpm
@@ -58,8 +59,7 @@ license:
   spdx: AGPL-3.0
   name: GNU Affero General Public License v3.0
   notes: >-
-    The primary desktop application is AGPL-3.0; modified deployments and
-    network-interactive versions have AGPL source-availability obligations.
+    The primary desktop application is AGPL-3.0; modified deployments and network-interactive versions have AGPL source-availability obligations.
 status:
   lifecycle: active
   archived: false

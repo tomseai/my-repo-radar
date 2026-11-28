@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:hakimel/reveal.js
 research:
   state: complete
@@ -11,33 +11,24 @@ classification:
   topics:
     - web
     - frontend-development
-    - frameworks
-    - libraries
     - accessibility
+  ecosystems: []
 project:
   name: reveal.js
   kind: framework
-  summary: An HTML presentation framework for authoring and presenting
-    browser-based slide decks with a JavaScript API and optional plugins.
+  summary: An HTML presentation framework for authoring and presenting browser-based slide decks with a JavaScript API and optional plugins.
   best_for:
-    - Publishing a customized web presentation from HTML, Markdown, or React
-      components
-    - Developers who need a self-hostable slide-deck framework rather than a
-      hosted editor
+    - Publishing a customized web presentation from HTML, Markdown, or React components
+    - Developers who need a self-hostable slide-deck framework rather than a hosted editor
 key_features:
-  - Horizontal and nested vertical slides with configurable themes and
-    transitions
-  - Plugins for Markdown, syntax highlighting, math, speaker notes, search,
-    and zoom
+  - Horizontal and nested vertical slides with configurable themes and transitions
+  - Plugins for Markdown, syntax highlighting, math, speaker notes, search, and zoom
   - PDF export, speaker view, Auto-Animate, and a documented JavaScript API
-  - Published JavaScript, ES module, CommonJS, CSS, and TypeScript type entry
-    points
+  - Published JavaScript, ES module, CommonJS, CSS, and TypeScript type entry points
   - Official React wrapper introduced with the 6.0 release
 usage:
   interfaces:
-    - HTML presentation markup
-    - Browser JavaScript API
-    - React component wrapper
+    - sdk
   installation:
     - npm package
     - Source checkout for local development
@@ -56,30 +47,21 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive license allowing use, modification, distribution,
-    sublicensing, and sale when the copyright and license notice are retained;
-    provided without warranty.
+  notes: Permissive license allowing use, modification, distribution, sublicensing, and sale when the copyright and license notice are retained; provided without warranty.
 status:
   lifecycle: active
   archived: false
   latest_release: 6.0.2
   latest_release_at: 2026-09-10
 strengths:
-  - Combines authoring features, presenter tools, export, and an extensible
-    API in one framework
-  - Supports standard web delivery and package-based integration with included
-    type declarations
-  - Includes core plugins for common technical-presentation needs such as
-    Markdown, code, and math
+  - Combines authoring features, presenter tools, export, and an extensible API in one framework
+  - Supports standard web delivery and package-based integration with included type declarations
+  - Includes core plugins for common technical-presentation needs such as Markdown, code, and math
 caveats:
-  - "It is a developer-oriented framework: users still author, host, and style
-    the presentation content themselves"
-  - The graphical Slides.com editor mentioned by the project is a separate
-    hosted product
-  - Version 6 changed plugin, module, and CSS package paths; existing
-    integrations need the documented upgrade review
-  - The retained package metadata requires Node.js 22.12 or later for
-    repository development
+  - "It is a developer-oriented framework: users still author, host, and style the presentation content themselves"
+  - The graphical Slides.com editor mentioned by the project is a separate hosted product
+  - Version 6 changed plugin, module, and CSS package paths; existing integrations need the documented upgrade review
+  - The retained package metadata requires Node.js 22.12 or later for repository development
 sources:
   - https://raw.githubusercontent.com/hakimel/reveal.js/e240e175232fa2de660a02bc0d7bf5f655b159bb/README.md
   - https://raw.githubusercontent.com/hakimel/reveal.js/e240e175232fa2de660a02bc0d7bf5f655b159bb/package.json

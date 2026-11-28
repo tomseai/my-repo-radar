@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:OpenHands/OpenHands
 research:
   state: complete
@@ -12,38 +12,32 @@ classification:
     - coding-agents
     - agent-orchestration
     - automation
-    - web-ui
     - self-hosted
     - agent-protocols
     - multi-provider
     - open-source
+  ecosystems:
+    - claude-code
+    - codex
 project:
   name: OpenHands
   kind: application
   summary: >-
-    A self-hosted developer control center for starting coding-agent
-    conversations and automations across local, remote, and cloud agent
-    backends.
+    A self-hosted developer control center for starting coding-agent conversations and automations across local, remote, and cloud agent backends.
   best_for:
-    - Engineering teams coordinating coding agents across local machines,
-      containers, or virtual machines
-    - Developers creating scheduled or event-driven automations that use
-      compatible coding agents
+    - Engineering teams coordinating coding agents across local machines, containers, or virtual machines
+    - Developers creating scheduled or event-driven automations that use compatible coding agents
 key_features:
-  - Runs OpenHands, Claude Code, Codex, Gemini, and other ACP-compatible agents
-    through selectable backends
+  - Runs OpenHands, Claude Code, Codex, Gemini, and other ACP-compatible agents through selectable backends
   - Lets one frontend switch among local, remote, and cloud agent backends
-  - Provides automations that can run on schedules or in response to webhook
-    events
-  - Integrates automation workflows with services including Slack, GitHub,
-    Linear, and Notion
-  - Includes a local web UI and documented direct, Docker-sandboxed, and source
-    installation paths
+  - Provides automations that can run on schedules or in response to webhook events
+  - Integrates automation workflows with services including Slack, GitHub, Linear, and Notion
+  - Includes a local web UI and documented direct, Docker-sandboxed, and source installation paths
 usage:
   interfaces:
-    - Web user interface
-    - Command-line interface
-    - Automation webhooks and schedules
+    - cli
+    - web
+    - api
   installation:
     - Install @openhands/agent-canvas globally with npm
     - Run the documented ghcr.io/openhands/agent-canvas Docker image
@@ -62,26 +56,20 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: The root MIT license requires retaining its copyright and permission
-    notice in copies or substantial portions.
+  notes: The root MIT license requires retaining its copyright and permission notice in copies or substantial portions.
 status:
   lifecycle: experimental
   archived: false
   latest_release: v1.43.0
   latest_release_at: 2026-11-20
 strengths:
-  - Supports switching the same control UI among local, remote, and cloud agent
-    backends
-  - Gives users both an unsandboxed local path and a Docker-sandboxed
-    installation path
-  - Supports scheduled and event-driven engineering automations alongside
-    interactive conversations
+  - Supports switching the same control UI among local, remote, and cloud agent backends
+  - Gives users both an unsandboxed local path and a Docker-sandboxed installation path
+  - Supports scheduled and event-driven engineering automations alongside interactive conversations
 caveats:
-  - The unsandboxed local and source installation paths give the agent server
-    full access to the host filesystem
+  - The unsandboxed local and source installation paths give the agent server full access to the host filesystem
   - Docker use requires a host projects directory that the agent can access
-  - Cloud-prefixed feed entries are component releases; v1.43.0 is selected
-    because it matches the retained root and frontend package versions
+  - Cloud-prefixed feed entries are component releases; v1.43.0 is selected because it matches the retained root and frontend package versions
 sources:
   - https://raw.githubusercontent.com/OpenHands/OpenHands/76e0e3eb6ac62245fa1981364a292ccb085f7f7b/README.md
   - https://raw.githubusercontent.com/OpenHands/OpenHands/76e0e3eb6ac62245fa1981364a292ccb085f7f7b/LICENSE

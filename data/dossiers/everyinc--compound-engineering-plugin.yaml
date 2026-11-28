@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:EveryInc/compound-engineering-plugin
 research:
   state: complete
@@ -18,18 +18,16 @@ classification:
     - pull-requests
     - testing
     - developer-productivity
+  ecosystems: []
 project:
   name: Compound Engineering
-  kind: plugin
-  summary: A cross-harness plugin of coding-agent skills that structures engineering
-    work around requirements, implementation planning, execution, review, and
-    reusable solution notes.
+  kind: skill-or-plugin
+  summary: A cross-harness plugin of coding-agent skills that structures engineering work around requirements, implementation planning, execution, review, and reusable solution notes.
   best_for:
     - Teams that want repeatable, agent-assisted feature and bug-fix workflows
     - Coding-agent users who want repository learnings to inform later work
 key_features:
-  - A workflow that moves from brainstorming and planning through implementation,
-    review, and recording lessons
+  - A workflow that moves from brainstorming and planning through implementation, review, and recording lessons
   - Interactive requirements and implementation-plan skills
   - Worktree-based implementation and task tracking
   - Report-only multi-agent code review with explicit local application
@@ -37,8 +35,7 @@ key_features:
   - Solution-note capture and refresh for reusable engineering knowledge
 usage:
   interfaces:
-    - coding-agent plugin
-    - slash commands
+    - agent-integration
   installation:
     - host plugin marketplace
     - Git repository plugin install
@@ -53,8 +50,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive reuse subject to retaining the copyright and license notice;
-    provided without warranty.
+  notes: Permissive reuse subject to retaining the copyright and license notice; provided without warranty.
 status:
   lifecycle: active
   archived: false

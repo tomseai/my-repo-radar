@@ -7,17 +7,14 @@ analysis:
       - "typescript"
       - "nodejs"
     topics:
-      - "cli"
-      - "web"
-      - "open-source"
+      - web
+      - open-source
     use_cases:
       - "build-web-applications"
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the developer-tooling category: A frontend development server and production build tool that provides fast iteration and optimized static assets for modern web projects.","source_type":"repository-file","url":"https://raw.githubusercontent.com/vitejs/vite/3567471998e3da315675086f44368e266c9c0e33/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Vite provides a development server with fast hot module replacement and
-        a build command that bundles code into optimized static production
-        assets, plus extensible plugin and JavaScript APIs."
+    - { "claim": "Primary purpose for the developer-tooling category: A frontend development server and production build tool that provides fast iteration and optimized static assets for modern web projects.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/vitejs/vite/3567471998e3da315675086f44368e266c9c0e33/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Vite provides a development server with fast hot module replacement and a build command that bundles code into optimized static production assets, plus extensible plugin and JavaScript APIs."
       source_type: "repository-file"
       url: "https://github.com/vitejs/vite/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -25,8 +22,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "A fast frontend development server and production build tool."
-    why_useful: "It combines rapid HMR, optimized production builds, and a typed
-      plugin ecosystem for web development."
+    why_useful: "It combines rapid HMR, optimized production builds, and a typed plugin ecosystem for web development."
 curation:
   confidence: null
   evidence: []

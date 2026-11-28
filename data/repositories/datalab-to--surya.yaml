@@ -5,24 +5,20 @@ analysis:
     state: "provisional"
     technologies: []
     topics:
-      - "machine-learning"
+      - machine-learning
     use_cases:
       - "manage-data"
   evidence:
-    - {"claim":"Primary purpose for the document-and-media category: A Python-distributed multilingual document-understanding model suite for OCR, layout analysis and reading order, table recognition, text-line detection, and OCR-error detection on images and PDFs.","source_type":"repository-file","url":"https://raw.githubusercontent.com/datalab-to/surya/253888005c21865f0ded5d50872727f2a3b307f1/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "Surya is a multilingual OCR model with document layout analysis,
-        reading-order detection, table recognition, text-line detection, and
-        OCR-error detection models."
+    - { "claim": "Primary purpose for the document-and-media category: A Python-distributed multilingual document-understanding model suite for OCR, layout analysis and reading order, table recognition, text-line detection, and OCR-error detection on images and PDFs.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/datalab-to/surya/253888005c21865f0ded5d50872727f2a3b307f1/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "Surya is a multilingual OCR model with document layout analysis, reading-order detection, table recognition, text-line detection, and OCR-error detection models."
       source_type: "repository-file"
       url: "https://github.com/datalab-to/surya/blob/master/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "A multilingual OCR and document-layout model for structured document
-      understanding."
-    why_useful: "It extracts text, reading order, layouts, and table structures from
-      diverse document types."
+    one_line: "A multilingual OCR and document-layout model for structured document understanding."
+    why_useful: "It extracts text, reading order, layouts, and table structures from diverse document types."
 curation:
   confidence: null
   evidence: []

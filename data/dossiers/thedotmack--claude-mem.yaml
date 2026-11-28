@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:thedotmack/claude-mem
 research:
   state: complete
@@ -17,15 +17,15 @@ classification:
     - local-first
     - search
     - developer-productivity
+  ecosystems:
+    - claude-code
+    - openclaw
 project:
   name: Claude-Mem
-  kind: plugin
-  summary: A persistent-memory plugin for coding agents that captures session
-    activity, creates AI summaries, and retrieves relevant project context in
-    later sessions.
+  kind: skill-or-plugin
+  summary: A persistent-memory plugin for coding agents that captures session activity, creates AI summaries, and retrieves relevant project context in later sessions.
   best_for:
-    - Coding-agent users who want searchable continuity across sessions with a
-      supported host
+    - Coding-agent users who want searchable continuity across sessions with a supported host
     - Supported coding-agent users who need local project-memory retrieval
 key_features:
   - Captures lifecycle-hook observations and session summaries
@@ -36,11 +36,10 @@ key_features:
   - Lets users exclude marked sensitive content from storage with private tags
 usage:
   interfaces:
-    - coding-agent plugin hooks
-    - MCP server
-    - CLI
-    - local HTTP service
-    - web viewer
+    - cli
+    - web
+    - agent-integration
+    - api
   installation:
     - npx installer
     - Claude Code plugin marketplace
@@ -58,9 +57,7 @@ technology:
 license:
   spdx: Apache-2.0
   name: Apache License 2.0
-  notes: Permissive license with notice, license-copy, and modification-notice
-    requirements for redistribution; it includes a patent grant and
-    termination on specified patent litigation.
+  notes: Permissive license with notice, license-copy, and modification-notice requirements for redistribution; it includes a patent grant and termination on specified patent litigation.
 status:
   lifecycle: active
   archived: false
@@ -71,15 +68,11 @@ strengths:
   - Supports automatic hook-based capture as well as agent-initiated retrieval
   - Provides local storage, local viewing, and configurable context injection
 caveats:
-  - Full setup requires a supported coding agent plus Node.js 20.19 or later
-    on the 20.x line, or Node.js 22.12 or later, and the installer manages
-    other runtime dependencies
+  - Full setup requires a supported coding agent plus Node.js 20.19 or later on the 20.x line, or Node.js 22.12 or later, and the installer manages other runtime dependencies
   - The npm global package alone does not register hooks or start the worker
   - Optional cloud sync sends memories to cmem.ai when configured
-  - Cloud sign-in can be skipped. Anonymous usage analytics are on by default,
-    with a documented opt-out
-  - Tool screenshots are kept locally by default, with separate controls for
-    storage, cloud sync, and model image inference
+  - Cloud sign-in can be skipped. Anonymous usage analytics are on by default, with a documented opt-out
+  - Tool screenshots are kept locally by default, with separate controls for storage, cloud sync, and model image inference
 sources:
   - https://raw.githubusercontent.com/thedotmack/claude-mem/79d33254e5570b43175c639c2a2ce58bd1e221b9/README.md
   - https://raw.githubusercontent.com/thedotmack/claude-mem/79d33254e5570b43175c639c2a2ce58bd1e221b9/LICENSE

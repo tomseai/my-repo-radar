@@ -9,21 +9,18 @@ analysis:
       - "kotlin"
       - "postgres"
     topics:
-      - "ai-agents"
-      - "authentication"
-      - "payments"
-      - "realtime"
-      - "observability"
+      - ai-agents
+      - authentication
+      - payments
+      - realtime
+      - observability
     use_cases:
       - "build-ai-products"
       - "secure-software"
       - "ship-and-operate-software"
   evidence:
-    - {"claim":"Primary purpose for the agent-frameworks category: A framework and multi-language SDK set for exposing AI agents through A2A messaging with DID identity, mTLS and OAuth2 authorization, x402 payments, deployment, and operational components.","source_type":"repository-file","url":"https://raw.githubusercontent.com/GetBindu/Bindu/d4efe4816cbe48423e7e7fb707824a71344ca234/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Bindu provides identity, A2A communication, payments, and deployment
-        plumbing for AI agents, with Python, TypeScript, and Kotlin SDKs, DID
-        signatures, mTLS, OAuth2 authorization, x402 payments, Postgres storage,
-        scheduling, and observability."
+    - { "claim": "Primary purpose for the agent-frameworks category: A framework and multi-language SDK set for exposing AI agents through A2A messaging with DID identity, mTLS and OAuth2 authorization, x402 payments, deployment, and operational components.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/GetBindu/Bindu/d4efe4816cbe48423e7e7fb707824a71344ca234/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Bindu provides identity, A2A communication, payments, and deployment plumbing for AI agents, with Python, TypeScript, and Kotlin SDKs, DID signatures, mTLS, OAuth2 authorization, x402 payments, Postgres storage, scheduling, and observability."
       source_type: "repository-file"
       url: "https://github.com/GetBindu/Bindu/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -31,8 +28,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "An identity, communication, and payment layer for AI agents."
-    why_useful: "It helps developers expose agents with authenticated A2A messaging,
-      secure transport, payment handling, and multi-language SDKs."
+    why_useful: "It helps developers expose agents with authenticated A2A messaging, secure transport, payment handling, and multi-language SDKs."
 curation:
   confidence: null
   evidence: []

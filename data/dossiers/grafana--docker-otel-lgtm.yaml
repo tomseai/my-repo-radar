@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:grafana/docker-otel-lgtm
 research:
   state: complete
@@ -15,37 +15,27 @@ classification:
     - containers
     - devops
     - mcp
+  ecosystems: []
 project:
   name: docker-otel-lgtm
-  kind: infrastructure
-  summary: A single Docker image that runs an OpenTelemetry backend for local
-    metrics, traces, logs, and profiles by bundling the OpenTelemetry
-    Collector, Prometheus, Tempo, Loki, Pyroscope, and Grafana.
+  kind: service
+  summary: A single Docker image that runs an OpenTelemetry backend for local metrics, traces, logs, and profiles by bundling the OpenTelemetry Collector, Prometheus, Tempo, Loki, Pyroscope, and Grafana.
   best_for:
-    - Developers who need a local OpenTelemetry stack for demos, tests, or
-      experimentation
-    - Trying Grafana observability components without configuring each backend
-      separately
+    - Developers who need a local OpenTelemetry stack for demos, tests, or experimentation
+    - Trying Grafana observability components without configuring each backend separately
 key_features:
-  - Bundles the Collector, Prometheus, Tempo, Loki, Pyroscope, and Grafana in
-    one image
+  - Bundles the Collector, Prometheus, Tempo, Loki, Pyroscope, and Grafana in one image
   - Accepts OpenTelemetry data at the default OTLP HTTP and gRPC endpoints
-  - Offers Grafana dashboards and a web UI for metrics, traces, logs, and
-    profiles
-  - Supports volume-backed data, extra backend arguments, custom
-    configuration, plugins, and dashboards
-  - Includes Kubernetes deployment instructions and examples in five
-    application languages
-  - Can enable OpenTelemetry eBPF Instrumentation for zero-code HTTP and gRPC
-    telemetry on supported Linux hosts
+  - Offers Grafana dashboards and a web UI for metrics, traces, logs, and profiles
+  - Supports volume-backed data, extra backend arguments, custom configuration, plugins, and dashboards
+  - Includes Kubernetes deployment instructions and examples in five application languages
+  - Can enable OpenTelemetry eBPF Instrumentation for zero-code HTTP and gRPC telemetry on supported Linux hosts
   - Supports Podman and Apple Container in addition to Docker
 usage:
   interfaces:
-    - Docker image
-    - Grafana web UI
-    - OTLP HTTP and gRPC endpoints
-    - Kubernetes manifest
-    - Model Context Protocol integration
+    - web
+    - agent-integration
+    - api
   installation:
     - Docker image from Docker Hub
     - local Docker build
@@ -66,27 +56,20 @@ technology:
 license:
   spdx: Apache-2.0
   name: Apache License 2.0
-  notes: Permissive license; redistributions must retain the required copyright,
-    license, and NOTICE information described by Apache-2.0.
+  notes: Permissive license; redistributions must retain the required copyright, license, and NOTICE information described by Apache-2.0.
 status:
   lifecycle: active
   archived: false
   latest_release: v0.41.1
   latest_release_at: 2026-11-20
 strengths:
-  - Starts a useful multi-signal OpenTelemetry backend with a single container
-    image
-  - Makes it easy to inspect telemetry in Grafana while retaining familiar
-    backend components
-  - Supports customization and examples without requiring a separate
-    production stack installation
+  - Starts a useful multi-signal OpenTelemetry backend with a single container image
+  - Makes it easy to inspect telemetry in Grafana while retaining familiar backend components
+  - Supports customization and examples without requiring a separate production stack installation
 caveats:
-  - The project explicitly targets development, demonstrations, and testing
-    rather than production deployment
-  - The default Grafana credentials are admin/admin and must not be left
-    unchanged outside a disposable local environment
-  - Enabling eBPF instrumentation requires Linux kernel 5.8+ with BTF and
-    gives the container host PID access plus privileged Docker permissions
+  - The project explicitly targets development, demonstrations, and testing rather than production deployment
+  - The default Grafana credentials are admin/admin and must not be left unchanged outside a disposable local environment
+  - Enabling eBPF instrumentation requires Linux kernel 5.8+ with BTF and gives the container host PID access plus privileged Docker permissions
   - Apple Container needs more memory than its default allocation
 sources:
   - https://raw.githubusercontent.com/grafana/docker-otel-lgtm/9b30c772d3bc0a2d1d6fcf1892c7eb4f0274a88c/README.md

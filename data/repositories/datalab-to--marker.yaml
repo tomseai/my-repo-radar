@@ -5,25 +5,20 @@ analysis:
     state: "provisional"
     technologies: []
     topics:
-      - "machine-learning"
+      - machine-learning
     use_cases:
       - "manage-data"
   evidence:
-    - {"claim":"Primary purpose for the document-and-media category: A Python document-intelligence library and command-line converter that turns PDFs, images, office documents, HTML, and EPUB files into structured Markdown, JSON, chunks, or HTML while extracting document structure and images.","source_type":"repository-file","url":"https://raw.githubusercontent.com/datalab-to/marker/b578dc88412984b7531bd4a5b4886eb2d2c58da1/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "Marker is a document-intelligence tool that converts PDFs, images,
-        office files, HTML, and EPUB documents to Markdown, JSON, chunks, and
-        HTML while extracting structure and images; it can optionally use an LLM
-        to improve accuracy."
+    - { "claim": "Primary purpose for the document-and-media category: A Python document-intelligence library and command-line converter that turns PDFs, images, office documents, HTML, and EPUB files into structured Markdown, JSON, chunks, or HTML while extracting document structure and images.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/datalab-to/marker/b578dc88412984b7531bd4a5b4886eb2d2c58da1/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "Marker is a document-intelligence tool that converts PDFs, images, office files, HTML, and EPUB documents to Markdown, JSON, chunks, and HTML while extracting structure and images; it can optionally use an LLM to improve accuracy."
       source_type: "repository-file"
       url: "https://github.com/datalab-to/marker/blob/master/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "A document-intelligence converter for turning files into structured
-      Markdown, JSON, chunks, and HTML."
-    why_useful: "It extracts document structure and content from varied file formats
-      for downstream data and AI workflows."
+    one_line: "A document-intelligence converter for turning files into structured Markdown, JSON, chunks, and HTML."
+    why_useful: "It extracts document structure and content from varied file formats for downstream data and AI workflows."
 curation:
   confidence: null
   evidence: []

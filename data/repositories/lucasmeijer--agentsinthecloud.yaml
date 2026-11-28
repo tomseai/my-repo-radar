@@ -8,23 +8,22 @@ analysis:
     state: "confirmed"
     primary_category: "agent-workspaces"
     topics:
-      - "coding-agents"
-      - "agent-development-environments"
-      - "self-hosted"
-      - "web-ui"
-      - "multi-provider"
-      - "code-review"
+      - coding-agents
+      - agent-development-environments
+      - self-hosted
+      - multi-provider
+      - code-review
     use_cases:
       - "improve-developer-workflow"
     technologies:
       - "typescript"
       - "docker"
   evidence:
-    - {"claim":"Primary purpose for the agent-workspaces category: A self-hosted environment for running cloud coding agents and evaluating their work, with a choice of model providers.","source_type":"repository-file","url":"https://raw.githubusercontent.com/lucasmeijer/AgentsInTheCloud/1ae0d29572c3402481fbf92bf407073399179523/readme.md","checked_at":"2026-11-28","confidence":"high"}
-    - {"claim":"A self-hosted environment for running cloud coding agents and evaluating their work, with a choice of model providers. Installation requires a dedicated Linux server.","source_type":"repository-file","url":"https://raw.githubusercontent.com/lucasmeijer/AgentsInTheCloud/1ae0d29572c3402481fbf92bf407073399179523/readme.md","checked_at":"2026-11-28","confidence":"high"}
-    - {"claim":"The web environment exposes multiple agent implementations, file/change inspection, and background/subagent activity.","source_type":"release","url":"https://github.com/lucasmeijer/AgentsInTheCloud/releases/tag/stable-2026-10-22-claude-subscription-in-builtin-agent","checked_at":"2026-11-28","confidence":"high"}
-    - {"claim":"The project uses TypeScript and the Bun runtime.","source_type":"repository-file","url":"https://raw.githubusercontent.com/lucasmeijer/AgentsInTheCloud/1ae0d29572c3402481fbf92bf407073399179523/package.json","checked_at":"2026-11-28","confidence":"high"}
-    - {"claim":"The application is packaged using Docker images.","source_type":"repository-file","url":"https://raw.githubusercontent.com/lucasmeijer/AgentsInTheCloud/1ae0d29572c3402481fbf92bf407073399179523/apps/web/Dockerfile","checked_at":"2026-11-28","confidence":"high"}
+    - { "claim": "Primary purpose for the agent-workspaces category: A self-hosted environment for running cloud coding agents and evaluating their work, with a choice of model providers.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/lucasmeijer/AgentsInTheCloud/1ae0d29572c3402481fbf92bf407073399179523/readme.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - { "claim": "A self-hosted environment for running cloud coding agents and evaluating their work, with a choice of model providers. Installation requires a dedicated Linux server.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/lucasmeijer/AgentsInTheCloud/1ae0d29572c3402481fbf92bf407073399179523/readme.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - { "claim": "The web environment exposes multiple agent implementations, file/change inspection, and background/subagent activity.", "source_type": "release", "url": "https://github.com/lucasmeijer/AgentsInTheCloud/releases/tag/stable-2026-10-22-claude-subscription-in-builtin-agent", "checked_at": "2026-11-28", "confidence": "high" }
+    - { "claim": "The project uses TypeScript and the Bun runtime.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/lucasmeijer/AgentsInTheCloud/1ae0d29572c3402481fbf92bf407073399179523/package.json", "checked_at": "2026-11-28", "confidence": "high" }
+    - { "claim": "The application is packaged using Docker images.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/lucasmeijer/AgentsInTheCloud/1ae0d29572c3402481fbf92bf407073399179523/apps/web/Dockerfile", "checked_at": "2026-11-28", "confidence": "high" }
 curation:
   confidence: null
   evidence: []

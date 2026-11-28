@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:anomalyco/opentui
 research:
   state: complete
@@ -9,16 +9,12 @@ research:
 classification:
   primary_category: "frontend-and-ui"
   topics:
-    - terminal
-    - tui
-    - libraries
     - ui-components
-    - frameworks
+  ecosystems: []
 project:
   name: OpenTUI
   kind: library
-  summary: A terminal UI library with a Zig core, C ABI, Rust and TypeScript
-    interfaces, and React and Solid rendering layers.
+  summary: A terminal UI library with a Zig core, C ABI, Rust and TypeScript interfaces, and React and Solid rendering layers.
   best_for:
     - Developers building terminal applications in TypeScript or Rust
     - Teams wanting a native core with optional React or Solid rendering layers
@@ -30,10 +26,7 @@ key_features:
   - Three.js WebGPU renderer and example applications in the monorepo
 usage:
   interfaces:
-    - TypeScript and JavaScript API
-    - C ABI
-    - terminal UI renderer
-    - Rust API
+    - sdk
   installation:
     - documented package installation for core, React, or Solid
     - Rust crates or a source checkout
@@ -64,8 +57,7 @@ strengths:
 caveats:
   - Development from source requires Bun 1.4.1 or later and Zig 0.17.1
   - The repository is a monorepo with optional packages whose APIs and runtimes differ
-  - The release feed includes snapshot entries; v0.9.7 was selected as the named
-    project release matching core version
+  - The release feed includes snapshot entries; v0.9.7 was selected as the named project release matching core version
   - Package and build requirements vary across the TypeScript and Rust interfaces
 sources:
   - https://raw.githubusercontent.com/anomalyco/opentui/c4902076513086f1015533ec27075c63185f1e30/README.md

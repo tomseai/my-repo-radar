@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:chatboxai/chatbox
 research:
   state: complete
@@ -11,18 +11,15 @@ classification:
   topics:
     - chat-ui
     - llms
-    - desktop-app
-    - mobile-app
-    - web-ui
     - local-first
     - multi-provider
+  ecosystems:
+    - ollama
 project:
   name: Chatbox Community Edition
   kind: application
   summary: >-
-    A GPL-3.0 desktop-first AI chat client for Windows, macOS, and Linux that
-    also provides web and mobile clients for conversations with hosted and
-    locally served language-model providers.
+    A GPL-3.0 desktop-first AI chat client for Windows, macOS, and Linux that also provides web and mobile clients for conversations with hosted and locally served language-model providers.
   best_for:
     - Individuals who want an installable, local-data AI chat client across desktop and mobile devices
     - Users connecting their own accounts or endpoints for several hosted or local model providers
@@ -34,9 +31,9 @@ key_features:
   - Offers an optional team-sharing component for collaboration and shared OpenAI API resources
 usage:
   interfaces:
-    - desktop GUI
-    - web application
-    - native mobile applications
+    - web
+    - desktop
+    - mobile
   installation:
     - download a platform installer from GitHub Releases
     - install the iOS or Android client
@@ -54,8 +51,7 @@ license:
   spdx: GPL-3.0
   name: GNU General Public License v3.0
   notes: >-
-    Strong copyleft license; redistribution of modified covered work requires
-    corresponding source and GPLv3 terms, and the software is provided without warranty.
+    Strong copyleft license; redistribution of modified covered work requires corresponding source and GPLv3 terms, and the software is provided without warranty.
 status:
   lifecycle: active
   archived: false

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:reorx/awesome-chatgpt-api
 research:
   state: complete
@@ -9,15 +9,14 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - curated-lists
     - llms
     - documentation
+  ecosystems: []
 project:
   name: Awesome ChatGPT API
   kind: curated-list
   summary: >-
-    A curated Markdown directory of applications, extensions, command-line
-    tools, chatbots, and development resources built around the ChatGPT API.
+    A curated Markdown directory of applications, extensions, command-line tools, chatbots, and development resources built around the ChatGPT API.
   best_for:
     - Finding self-hosted or client-side ChatGPT API project examples
     - Browsing categorized implementation references and developer tools
@@ -27,9 +26,7 @@ key_features:
   - Chatbot entries plus a development section with projects, tools, and articles
   - Listing criterion emphasizes projects that let users configure their own API keys
 usage:
-  interfaces:
-    - GitHub Markdown directory
-    - Linked project repositories and websites
+  interfaces: []
   installation:
     - No installation; browse the list and follow an individual project's instructions
   setup: low
@@ -43,9 +40,7 @@ license:
   spdx: null
   name: No license declared
   notes: >-
-    The complete retained tree contains no LICENSE or equivalent license file,
-    and the imported GitHub license field is null; reuse rights for this list
-    are therefore not established.
+    The complete retained tree contains no LICENSE or equivalent license file, and the imported GitHub license field is null; reuse rights for this list are therefore not established.
 status:
   lifecycle: unknown
   archived: false

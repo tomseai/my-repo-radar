@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:cloudflare/security-audit-skill
 research:
   state: complete
@@ -14,12 +14,12 @@ classification:
     - coding-agents
     - multi-agent
     - code-review
+  ecosystems: []
 project:
   name: security-audit
-  kind: plugin
+  kind: skill-or-plugin
   summary: >-
-    A coding-agent skill for multi-phase security audits, using isolated
-    agents to investigate, verify, and report source-grounded findings.
+    A coding-agent skill for multi-phase security audits, using isolated agents to investigate, verify, and report source-grounded findings.
   best_for:
     - Teams auditing a codebase with a tool-using coding agent
 key_features:
@@ -30,7 +30,7 @@ key_features:
   - Later runs reuse and revalidate prior evidence to target gaps
 usage:
   interfaces:
-    - coding-agent skill
+    - agent-integration
   installation:
     - Skills CLI
   setup: moderate

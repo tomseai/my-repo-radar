@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:humanlayer/12-factor-agents
 research:
   state: complete
@@ -10,7 +10,7 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - "learning"
+    - learning
     - ai-agents
     - llms
     - prompt-engineering
@@ -19,14 +19,13 @@ classification:
     - agent-orchestration
     - documentation
     - reference
+  ecosystems: []
 
 project:
   name: 12-Factor Agents
-  kind: documentation
+  kind: guide
   summary: >-
-    A public principles guide for building production-oriented LLM applications
-    from modular software and focused agent techniques, with twelve factors
-    covering prompts, context, tools, state, control flow, and deployment.
+    A public principles guide for building production-oriented LLM applications from modular software and focused agent techniques, with twelve factors covering prompts, context, tools, state, control flow, and deployment.
   best_for:
     - Product and engineering teams designing customer-facing LLM features
     - Developers seeking framework-independent guidance before choosing an agent architecture
@@ -40,11 +39,7 @@ key_features:
   - Supporting workshops and a create-12-factor-agent template package
 
 usage:
-  interfaces:
-    - Markdown guide
-    - linked reference material
-    - workshop examples
-    - starter template
+  interfaces: []
   installation:
     - read the repository guide
     - clone source for workshops and template material

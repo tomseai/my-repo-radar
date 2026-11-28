@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:comet-ml/opik
 research:
   state: complete
@@ -17,12 +17,12 @@ classification:
     - token-usage
     - self-hosted
     - open-source
+  ecosystems: []
 project:
   name: opik
-  kind: service
+  kind: application
   summary: >-
-    An open-source platform for tracing, evaluating, testing, monitoring, and
-    optimizing LLM applications and AI agents across development and production.
+    An open-source platform for tracing, evaluating, testing, monitoring, and optimizing LLM applications and AI agents across development and production.
   best_for:
     - ML and engineering teams operating LLM applications or agentic workflows
     - Self-hosted teams that need trace-level observability and evaluation
@@ -30,17 +30,15 @@ key_features:
   - Trace LLM calls, conversations, agent steps, and tool calls in tree form
   - Build datasets and experiments with LLM-as-a-judge metrics
   - Annotate traces and spans with feedback scores through the SDK or web UI
-  - Monitor production traces, feedback scores, token usage, and online
-    evaluations
+  - Monitor production traces, feedback scores, token usage, and online evaluations
   - Optimize prompts and agents with the Agent Optimizer SDK
   - Test LLM pipelines in CI/CD through a PyTest integration
   - Connect coding agents to traces and evaluations through an MCP server
 usage:
   interfaces:
-    - web UI
-    - REST API
-    - Python SDK
-    - TypeScript SDK
+    - web
+    - sdk
+    - api
   installation:
     - Comet-hosted service
     - Docker Compose self-hosting
@@ -59,25 +57,20 @@ technology:
 license:
   spdx: Apache-2.0
   name: Apache License 2.0
-  notes: The repository describes the full platform, including the server and web
-    application, as Apache-2.0 licensed and self-hostable.
+  notes: The repository describes the full platform, including the server and web application, as Apache-2.0 licensed and self-hostable.
 status:
   lifecycle: active
   archived: false
   latest_release: 2.2.152
   latest_release_at: 2026-11-20
 strengths:
-  - Combines tracing, evaluation, testing, and production monitoring in one
-    platform
+  - Combines tracing, evaluation, testing, and production monitoring in one platform
   - Supports self-hosting as well as a hosted service
   - Provides Python and TypeScript SDKs alongside the web interface and REST API
 caveats:
-  - The feed contains many build-suffixed versions; 2.2.152 is a separately
-    verified stable project release
-  - Self-hosted production deployments require Docker or Kubernetes
-    infrastructure
-  - LLM-as-a-judge evaluation and optimization can depend on the model providers
-    selected by the user
+  - The feed contains many build-suffixed versions; 2.2.152 is a separately verified stable project release
+  - Self-hosted production deployments require Docker or Kubernetes infrastructure
+  - LLM-as-a-judge evaluation and optimization can depend on the model providers selected by the user
 sources:
   - https://raw.githubusercontent.com/comet-ml/opik/02a29b86abd630e99edb248a2c2b39659170668e/README.md
   - https://raw.githubusercontent.com/comet-ml/opik/02a29b86abd630e99edb248a2c2b39659170668e/LICENSE

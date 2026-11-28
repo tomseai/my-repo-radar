@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:PrimeIntellect-ai/prime-agent
 research:
   state: complete
@@ -16,29 +16,24 @@ classification:
     - agent-memory
     - agent-skills
     - context-engineering
-    - terminal
     - automation
+  ecosystems: []
 project:
   name: PRIME Agent
   kind: application
   summary: >-
-    A coding and research agent for long-running work that combines recursive
-    subagents, a persistent Python environment, durable memory and skills, and
-    background autonomy.
+    A coding and research agent for long-running work that combines recursive subagents, a persistent Python environment, durable memory and skills, and background autonomy.
   best_for:
     - Developers running long-horizon coding or research tasks from the terminal
-    - Users who want an agent to refine reusable prompts, memories, skills, and
-      subagent specifications
+    - Users who want an agent to refine reusable prompts, memories, skills, and subagent specifications
 key_features:
   - Uses recursive language-model calls and a persistent IPython environment
   - Stores durable prompts, memories, skills, and subagent specifications
-  - Runs through a background daemon with attach, resume, messaging, goals, and
-    schedules
+  - Runs through a background daemon with attach, resume, messaging, goals, and schedules
   - Supports multiple model providers and continual harness refinement
 usage:
   interfaces:
-    - terminal application
-    - background daemon
+    - tui
   installation:
     - shell installer for macOS or Linux, or PowerShell installer for Windows
     - source checkout
@@ -53,8 +48,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: The root MIT license requires retaining its copyright and permission
-    notice in copies or substantial portions.
+  notes: The root MIT license requires retaining its copyright and permission notice in copies or substantial portions.
 status:
   lifecycle: active
   archived: false
@@ -64,8 +58,7 @@ strengths:
   - Combines interactive sessions with durable background execution
   - Treats memory, skills, and harness refinement as first-class long-term state
 caveats:
-  - It is explicitly not a security sandbox and runs generated code with the
-    user's permissions
+  - It is explicitly not a security sandbox and runs generated code with the user's permissions
   - A newer beta build exists, but v0.10.5 is the newest retained stable release
 sources:
   - https://raw.githubusercontent.com/PrimeIntellect-ai/prime-agent/783acb5d72a9b23f97fa4a793a67d421b3ec402d/README.md

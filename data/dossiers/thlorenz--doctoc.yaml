@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:thlorenz/doctoc
 research:
   state: complete
@@ -9,35 +9,28 @@ research:
 classification:
   primary_category: "developer-tooling"
   topics:
-    - cli
     - documentation
     - git
     - automation
     - developer-productivity
+  ecosystems: []
 project:
   name: DocToc
-  kind: cli
-  summary: A Node.js command-line tool that inserts or updates tables of contents in
-    Markdown files, recursively processes directories, and offers configurable
-    anchors, heading ranges, layout, dry-run, and update-only behavior.
+  kind: application
+  summary: A Node.js command-line tool that inserts or updates tables of contents in Markdown files, recursively processes directories, and offers configurable anchors, heading ranges, layout, dry-run, and update-only behavior.
   best_for:
     - Maintaining generated navigation in Markdown documentation repositories
-    - CI, pre-commit, or lint-staged workflows that should detect stale tables of
-      contents
+    - CI, pre-commit, or lint-staged workflows that should detect stale tables of contents
 key_features:
   - Generates and updates marked table-of-contents sections in Markdown files
-  - Recursively processes .md, .markdown, and .mdx files while ignoring .git and
-    node_modules
+  - Recursively processes .md, .markdown, and .mdx files while ignoring .git and node_modules
   - Supports GitHub, GitLab, and Bitbucket-compatible anchor modes
-  - Provides dry-run exit status checks for CI and update-only behavior for existing
-    TOCs
-  - Configures heading depth, minimum document length, list style, titles, placement,
-    and marker-comment style
+  - Provides dry-run exit status checks for CI and update-only behavior for existing TOCs
+  - Configures heading depth, minimum document length, list style, titles, placement, and marker-comment style
   - Supports dedicated comments to skip files or exclude headings
 usage:
   interfaces:
-    - CLI
-    - Git hook
+    - cli
   installation:
     - npm global package
     - npm package in a repository workflow
@@ -59,16 +52,12 @@ status:
   latest_release: v2.5.0
   latest_release_at: 2026-06-12
 strengths:
-  - Covers both one-file updates and repeatable repository-wide documentation
-    maintenance
+  - Covers both one-file updates and repeatable repository-wide documentation maintenance
   - Includes safe dry-run and update-only modes for automation pipelines
 caveats:
-  - It edits Markdown as a text processor, so formatting-sensitive documents may need
-    a dry run and review
-  - Anchor output depends on the selected hosting-site mode and its heading
-    conventions
-  - The cached package version is a development placeholder; the release feed is the
-    release source
+  - It edits Markdown as a text processor, so formatting-sensitive documents may need a dry run and review
+  - Anchor output depends on the selected hosting-site mode and its heading conventions
+  - The cached package version is a development placeholder; the release feed is the release source
 sources:
   - https://raw.githubusercontent.com/thlorenz/doctoc/56ec8e078ddb3de2bf7834e129a2448606c56443/README.md
   - https://raw.githubusercontent.com/thlorenz/doctoc/56ec8e078ddb3de2bf7834e129a2448606c56443/LICENSE

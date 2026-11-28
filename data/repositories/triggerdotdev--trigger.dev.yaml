@@ -22,19 +22,16 @@ analysis:
       - build-ai-products
       - ship-and-operate-software
   evidence:
-    - {"claim":"Primary purpose for the infrastructure-and-ops category: An open-source durable execution platform for TypeScript AI agents and workflows, available as a managed cloud service or a self-hosted deployment.","source_type":"repository-file","url":"https://raw.githubusercontent.com/triggerdotdev/trigger.dev/1483d021ebeb9152ae68f69bf7366290e42e609f/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: A durable TypeScript execution platform for hosted or self-managed agents
-        and workflows.
+    - { "claim": "Primary purpose for the infrastructure-and-ops category: An open-source durable execution platform for TypeScript AI agents and workflows, available as a managed cloud service or a self-hosted deployment.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/triggerdotdev/trigger.dev/1483d021ebeb9152ae68f69bf7366290e42e609f/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: A durable TypeScript execution platform for hosted or self-managed agents and workflows.
       source_type: repository-file
       url: https://raw.githubusercontent.com/triggerdotdev/trigger.dev/b98dd79fe4722003e878249a8ac5fa3b9e57cbdc/README.md
       checked_at: 2026-08-15
       confidence: high
   state: complete
   summary:
-    one_line: A durable TypeScript execution platform for hosted or self-managed
-      agents and workflows.
-    why_useful: Teams building long-running TypeScript jobs, agents, and background
-      workflows
+    one_line: A durable TypeScript execution platform for hosted or self-managed agents and workflows.
+    why_useful: Teams building long-running TypeScript jobs, agents, and background workflows
 curation:
   confidence: null
   evidence: []

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:github/copilot-cli
 research:
   state: complete
@@ -11,21 +11,19 @@ classification:
   topics:
     - ai-agents
     - coding-agents
-    - cli
-    - terminal
     - code-generation
     - debugging
     - automation
     - github
     - mcp
     - developer-productivity
+  ecosystems:
+    - github-copilot
 project:
   name: GitHub Copilot CLI
-  kind: cli
+  kind: application
   summary: >-
-    A terminal-native GitHub Copilot coding agent that uses natural-language
-    conversations to build, edit, debug, refactor, and understand local code
-    with GitHub repository, issue, and pull-request context.
+    A terminal-native GitHub Copilot coding agent that uses natural-language conversations to build, edit, debug, refactor, and understand local code with GitHub repository, issue, and pull-request context.
   best_for:
     - Developers who want a synchronous Copilot agent in the terminal
     - GitHub workflows that benefit from repository, issue, and pull-request context
@@ -38,8 +36,7 @@ key_features:
   - Autopilot mode that encourages continued work until task completion
 usage:
   interfaces:
-    - interactive terminal CLI
-    - command-line installation script
+    - cli
   installation:
     - official install script
     - Homebrew
@@ -57,9 +54,7 @@ license:
   spdx: null
   name: GitHub Copilot CLI License
   notes: >-
-    Permits installation and use, plus redistribution only of unmodified copies
-    as part of an application or service with material functionality beyond the
-    CLI. Redistribution requires an independently licensed application or service and preservation of notices. Modification and standalone redistribution are prohibited.
+    Permits installation and use, plus redistribution only of unmodified copies as part of an application or service with material functionality beyond the CLI. Redistribution requires an independently licensed application or service and preservation of notices. Modification and standalone redistribution are prohibited.
 status:
   lifecycle: active
   archived: false

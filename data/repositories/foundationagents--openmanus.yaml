@@ -6,19 +6,16 @@ analysis:
     technologies:
       - "python"
     topics:
-      - "ai-agents"
-      - "llms"
-      - "automation"
-      - "open-source"
+      - ai-agents
+      - llms
+      - automation
+      - open-source
     use_cases:
       - "build-ai-products"
       - "manage-data"
   evidence:
-    - {"claim":"Primary purpose for the agent-frameworks category: A Python framework and command-line runtime for configuring LLM-backed general agents with browser automation, MCP tools, and multi-agent flows.","source_type":"repository-file","url":"https://raw.githubusercontent.com/FoundationAgents/OpenManus/3309bf4e416fb1c74b008f3e86494439a31bad53/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "OpenManus is an open-source Python framework for building general AI
-        agents, with LLM configuration, a terminal entry point, optional browser
-        automation, MCP tooling, and an optional multi-agent flow that includes
-        data-analysis support."
+    - { "claim": "Primary purpose for the agent-frameworks category: A Python framework and command-line runtime for configuring LLM-backed general agents with browser automation, MCP tools, and multi-agent flows.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/FoundationAgents/OpenManus/3309bf4e416fb1c74b008f3e86494439a31bad53/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "OpenManus is an open-source Python framework for building general AI agents, with LLM configuration, a terminal entry point, optional browser automation, MCP tooling, and an optional multi-agent flow that includes data-analysis support."
       source_type: "repository-file"
       url: "https://github.com/FoundationAgents/OpenManus/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -26,8 +23,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "An open-source Python framework for building general AI agents."
-    why_useful: "It provides a configurable agent runtime with tools for browser
-      work, MCP, multi-agent flows, and data-analysis tasks."
+    why_useful: "It provides a configurable agent runtime with tools for browser work, MCP, multi-agent flows, and data-analysis tasks."
 curation:
   confidence: null
   evidence: []

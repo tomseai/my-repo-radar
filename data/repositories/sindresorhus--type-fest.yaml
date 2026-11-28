@@ -6,23 +6,20 @@ analysis:
     technologies:
       - "typescript"
     topics:
-      - "open-source"
+      - open-source
     use_cases:
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the developer-tooling category: An ESM package of essential and utility TypeScript definitions for composing stricter application types without adding a runtime implementation.","source_type":"repository-file","url":"https://raw.githubusercontent.com/sindresorhus/type-fest/fb6bf5f00ee658e1dacc91cb9cd12d5abbbc499f/readme.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Type-Fest is an installable collection of essential TypeScript types and
-        requires modern TypeScript with strict mode enabled."
+    - { "claim": "Primary purpose for the developer-tooling category: An ESM package of essential and utility TypeScript definitions for composing stricter application types without adding a runtime implementation.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/sindresorhus/type-fest/fb6bf5f00ee658e1dacc91cb9cd12d5abbbc499f/readme.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Type-Fest is an installable collection of essential TypeScript types and requires modern TypeScript with strict mode enabled."
       source_type: "repository-file"
       url: "https://github.com/sindresorhus/type-fest/blob/main/readme.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "A package of reusable utility and essential types for TypeScript
-      projects."
-    why_useful: "It supplies commonly needed type-level utilities that can be
-      imported into strict TypeScript codebases."
+    one_line: "A package of reusable utility and essential types for TypeScript projects."
+    why_useful: "It supplies commonly needed type-level utilities that can be imported into strict TypeScript codebases."
 curation:
   confidence: null
   evidence: []

@@ -7,20 +7,16 @@ analysis:
       - "javascript"
       - "nodejs"
     topics:
-      - "ai-agents"
-      - "automation"
-      - "cli"
-      - "web"
-      - "open-source"
+      - ai-agents
+      - automation
+      - web
+      - open-source
     use_cases:
       - "build-ai-products"
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the automation-and-tools category: A Node.js CLI that turns supported websites, logged-in Chrome sessions, Electron apps, and registered local binaries into deterministic commands, with browser-control primitives and skills for AI agents.","source_type":"repository-file","url":"https://raw.githubusercontent.com/jackwener/OpenCLI/9bc5f5ca132ec4d4e48d7ee517d4303bf159e8e8/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "OpenCLI converts websites, browser sessions, desktop apps, and local
-        tools into deterministic CLI interfaces, and lets AI agents navigate,
-        interact with, and extract data from pages through a logged-in Chrome
-        session."
+    - { "claim": "Primary purpose for the automation-and-tools category: A Node.js CLI that turns supported websites, logged-in Chrome sessions, Electron apps, and registered local binaries into deterministic commands, with browser-control primitives and skills for AI agents.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/jackwener/OpenCLI/9bc5f5ca132ec4d4e48d7ee517d4303bf159e8e8/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "OpenCLI converts websites, browser sessions, desktop apps, and local tools into deterministic CLI interfaces, and lets AI agents navigate, interact with, and extract data from pages through a logged-in Chrome session."
       source_type: "repository-file"
       url: "https://github.com/jackwener/OpenCLI/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -28,8 +24,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "A CLI and browser-automation layer for people and AI agents."
-    why_useful: "It exposes browser and local-tool workflows as reusable commands
-      and agent skills, including authenticated browser interaction."
+    why_useful: "It exposes browser and local-tool workflows as reusable commands and agent skills, including authenticated browser interaction."
 curation:
   confidence: null
   evidence: []

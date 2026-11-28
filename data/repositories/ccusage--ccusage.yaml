@@ -6,25 +6,30 @@ analysis:
     technologies:
       - "rust"
     topics:
-      - "cli"
-      - "llms"
-      - "observability"
+      - llms
+      - observability
     use_cases:
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the llm-observability category: A local CLI that reads supported coding-agent usage logs and reports token counts, estimated costs, models, and sessions across multiple agents.","source_type":"repository-file","url":"https://raw.githubusercontent.com/ccusage/ccusage/896c1f623965fd6efaba9f1226fa0c770e90989d/docs/index.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "ccusage is a Rust CLI that reads local usage data from supported
-        coding-agent CLIs and produces daily, weekly, monthly, and session
-        reports for token usage and costs."
-      source_type: "repository-file"
-      url: "https://github.com/ccusage/ccusage/blob/main/README.md"
-      checked_at: "2026-07-19"
-      confidence: "high"
+    - claim: "Primary purpose for the llm-observability category: A local CLI that reads supported coding-agent usage logs and reports token counts, estimated costs, models, and sessions across multiple agents."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/ccusage/ccusage/896c1f623965fd6efaba9f1226fa0c770e90989d/docs/index.md
+      checked_at: 2026-11-28
+      confidence: medium
+    - claim: ccusage is a Rust CLI that reads local usage data from supported coding-agent CLIs and produces daily, weekly, monthly, and session reports for token usage and costs.
+      source_type: repository-file
+      url: https://github.com/ccusage/ccusage/blob/main/README.md
+      checked_at: 2026-07-19
+      confidence: high
+    - claim: "Ecosystem backfill: claude-code, codex, opencode, cline, hermes-agent, pi, openclaw, github-copilot, gemini-cli. Product-specific support is documented in the pinned primary source."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/ccusage/ccusage/896c1f623965fd6efaba9f1226fa0c770e90989d/docs/index.md
+      checked_at: 2026-11-28
+      confidence: high
   state: "complete"
   summary:
     one_line: "A CLI for reporting local coding-agent token usage and costs."
-    why_useful: "It aggregates supported agent-session data into time-based,
-      per-model, and per-session usage reports."
+    why_useful: "It aggregates supported agent-session data into time-based, per-model, and per-session usage reports."
 curation:
   confidence: null
   evidence: []

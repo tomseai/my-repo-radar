@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:ImagineAILab/ai-by-hand-excel
 research:
   state: complete
@@ -9,17 +9,15 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - "learning"
-    - courses
+    - learning
     - tutorials
     - machine-learning
+  ecosystems: []
 project:
   name: "AI by Hand: Exercises in Excel"
-  kind: course
+  kind: guide
   summary: >-
-    A collection of Excel workbooks for manually working through machine-learning
-    and neural-network concepts, from dot products and softmax to transformers,
-    Mamba, and AlphaFold.
+    A collection of Excel workbooks for manually working through machine-learning and neural-network concepts, from dot products and softmax to transformers, Mamba, and AlphaFold.
   best_for:
     - Learners who want to inspect model mechanics in spreadsheet exercises
     - Teaching or self-study that benefits from small, editable worked examples
@@ -29,9 +27,7 @@ key_features:
   - Supplies a blank DeepSeek lecture workbook for multi-head latent attention and mixture-of-experts material
   - Adds foundational workbook exercises for dot products, matrix multiplication, and linear layers
 usage:
-  interfaces:
-    - Excel workbook files
-    - Repository README
+  interfaces: []
   installation:
     - Download individual .xlsx workbooks
     - Clone or download the repository archive
@@ -45,9 +41,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Permissive license that allows use, modification, distribution, sublicensing,
-    and sale, provided the copyright and permission notice are retained; the
-    materials are provided without warranty.
+    Permissive license that allows use, modification, distribution, sublicensing, and sale, provided the copyright and permission notice are retained; the materials are provided without warranty.
 status:
   lifecycle: unknown
   archived: false

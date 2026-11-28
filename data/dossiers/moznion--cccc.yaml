@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:moznion/cccc
 research:
   state: complete
@@ -8,13 +8,14 @@ research:
   confidence: high
 classification:
   primary_category: testing-and-quality
-  topics: [cli, libraries, developer-productivity]
+  topics:
+    - developer-productivity
+  ecosystems: []
 project:
   name: cccc
-  kind: cli
+  kind: application
   summary: >-
-    A Rust CLI and library for measuring cognitive and cyclomatic complexity
-    across mixed-language source trees.
+    A Rust CLI and library for measuring cognitive and cyclomatic complexity across mixed-language source trees.
   best_for:
     - Developers reviewing complexity hotspots or enforcing thresholds in CI
 key_features:
@@ -24,12 +25,14 @@ key_features:
   - Filters and reports threshold violations
   - Exposes a reusable language-agnostic scoring engine and parser adapters
 usage:
-  interfaces: [CLI, Rust library]
-  installation: [prebuilt binaries, Cargo, build from source]
+  interfaces:
+    - cli
+    - sdk
+  installation: [ prebuilt binaries, Cargo, build from source ]
   setup: low
 technology:
-  languages: [Rust]
-  notable_components: [tree-sitter, oxc, syn]
+  languages: [ Rust ]
+  notable_components: [ tree-sitter, oxc, syn ]
 license:
   spdx: MIT
   name: MIT License

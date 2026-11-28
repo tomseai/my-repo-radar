@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:pierrecomputer/pierre
 research:
   state: complete
@@ -13,13 +13,12 @@ classification:
     - ui-components
     - frontend-development
     - code-review
-    - libraries
+  ecosystems: []
 project:
   name: Pierre
-  kind: monorepo
+  kind: library
   summary: >-
-    A TypeScript monorepo for public packages that render code diffs and file
-    trees, with React, server-rendered, worker, and web-component entry points.
+    A TypeScript monorepo for public packages that render code diffs and file trees, with React, server-rendered, worker, and web-component entry points.
   best_for:
     - Building polished code-review, change-inspection, or repository-navigation interfaces
     - Teams that need reusable diff and tree renderers rather than a complete Git client
@@ -31,10 +30,7 @@ key_features:
   - Demo, documentation, and Diffshub applications exercise the workspace packages
 usage:
   interfaces:
-    - TypeScript package imports
-    - React components
-    - web components
-    - server-side rendering
+    - sdk
   installation:
     - Source checkout with pnpm
     - Public npm packages for the Diffs and Trees components
@@ -51,8 +47,7 @@ license:
   spdx: Apache-2.0
   name: Apache License 2.0
   notes: >-
-    The root LICENSE.md and published Diffs and Trees package manifests
-    identify Apache-2.0.
+    The root LICENSE.md and published Diffs and Trees package manifests identify Apache-2.0.
 status:
   lifecycle: active
   archived: false

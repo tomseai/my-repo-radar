@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:MapleTechLabs/hazel
 research:
   state: complete
@@ -13,15 +13,12 @@ classification:
     - realtime-collaboration
     - local-first
     - realtime
-    - web-ui
-    - desktop-app
+  ecosystems: []
 project:
   name: Hazel Chat
   kind: application
   summary: >-
-    A team chat application with channels and direct messages, a Foldkit web
-    interface, and real-time synchronization from Cloudflare Durable Objects
-    into TanStack DB.
+    A team chat application with channels and direct messages, a Foldkit web interface, and real-time synchronization from Cloudflare Durable Objects into TanStack DB.
   best_for:
     - Teams looking for an inspectable, real-time team chat application
     - Developers studying an Effect and Cloudflare Durable Objects application
@@ -29,15 +26,12 @@ key_features:
   - Real-time channels and direct messages with presence and typing indicators
   - Emoji reactions, pinned messages, file attachments, and notifications
   - Type-safe Effect RPC for client-server communication
-  - WebSocket synchronization from an organization, channel, or user Durable
-    Object into TanStack DB
-  - Bot gateway and background work for notifications, RSS, webhooks, and thread
-    naming
+  - WebSocket synchronization from an organization, channel, or user Durable Object into TanStack DB
+  - Bot gateway and background work for notifications, RSS, webhooks, and thread naming
 usage:
   interfaces:
-    - web application
-    - bot gateway
-    - interactive setup CLI
+    - cli
+    - web
   installation:
     - source checkout with Bun and Docker
     - interactive setup and local Alchemy development stack
@@ -58,9 +52,7 @@ license:
   spdx: FSL-1.1-ALv2
   name: Functional Source License 1.1, ALv2 Future License
   notes: >-
-    Source-available license that permits internal and other non-competing uses
-    but prohibits a competing commercial product or service; each version
-    converts to Apache-2.0 two years after it is made available.
+    Source-available license that permits internal and other non-competing uses but prohibits a competing commercial product or service; each version converts to Apache-2.0 two years after it is made available.
 status:
   lifecycle: active
   archived: false
@@ -72,10 +64,8 @@ strengths:
   - Documents local development and an interactive setup workflow
 caveats:
   - Local development uses Bun, Docker, MinIO, and the Alchemy runtime.
-  - Sign-in and integrations require the corresponding provider credentials when
-    enabled.
-  - The Functional Source License restricts competing use for its initial period
-    before conversion to Apache-2.0.
+  - Sign-in and integrations require the corresponding provider credentials when enabled.
+  - The Functional Source License restricts competing use for its initial period before conversion to Apache-2.0.
 sources:
   - https://raw.githubusercontent.com/MapleTechLabs/hazel/264154a1228cdd1537f7075284a6c0c80177f9bc/README.md
   - https://raw.githubusercontent.com/MapleTechLabs/hazel/264154a1228cdd1537f7075284a6c0c80177f9bc/LICENSE

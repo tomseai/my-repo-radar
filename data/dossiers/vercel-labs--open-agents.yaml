@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:vercel-labs/open-agents
 research:
   state: complete
@@ -13,18 +13,15 @@ classification:
     - agent-harnesses
     - agent-skills
     - sandboxing
-    - web-ui
     - github
     - pull-requests
-    - starter-templates
     - open-source
+  ecosystems: []
 project:
   name: Open Agents
-  kind: starter-template
+  kind: template
   summary: >-
-    A Vercel-deployable reference application for background coding agents,
-    combining a web interface, durable agent workflows, isolated sandbox VMs,
-    and GitHub-based code-change workflows.
+    A Vercel-deployable reference application for background coding agents, combining a web interface, durable agent workflows, isolated sandbox VMs, and GitHub-based code-change workflows.
   best_for:
     - Teams that want to fork and adapt a cloud-hosted coding-agent application
     - Developers needing durable agent runs that can continue independently of a browser session
@@ -36,8 +33,7 @@ key_features:
   - Session sharing and optional ElevenLabs voice transcription
 usage:
   interfaces:
-    - web application
-    - Vercel deployment template
+    - web
   installation:
     - fork and deploy on Vercel
     - local pnpm workspace setup

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:chenglou/pretext
 research:
   state: complete
@@ -13,37 +13,28 @@ classification:
     - frontend-development
     - web
     - performance
-    - libraries
+  ecosystems: []
 
 project:
   name: Pretext
   kind: library
   summary: >-
-    A JavaScript and TypeScript library for calculating multiline text layout
-    without DOM measurement or reflow, using cached canvas-based measurement and
-    Unicode-aware line breaking for height prediction and manual rendering in
-    DOM, Canvas, SVG, or future server-side targets.
+    A JavaScript and TypeScript library for calculating multiline text layout without DOM measurement or reflow, using cached canvas-based measurement and Unicode-aware line breaking for height prediction and manual rendering in DOM, Canvas, SVG, or future server-side targets.
   best_for:
     - Predicting text heights for virtualized or dynamically sized web interfaces
-    - Building custom multiline layouts or renderers that need line-level
-      geometry
+    - Building custom multiline layouts or renderers that need line-level geometry
 
 key_features:
-  - DOM-free paragraph height and line-count calculation through prepare and
-    layout APIs
+  - DOM-free paragraph height and line-count calculation through prepare and layout APIs
   - Line-level ranges, statistics, and materialization for manual text rendering
-  - Support for normal and pre-wrap whitespace, keep-all word breaking, and
-    letter spacing
-  - Rich-inline helper for mentions, chips, code spans, and boundary whitespace
-    handling
+  - Support for normal and pre-wrap whitespace, keep-all word breaking, and letter spacing
+  - Rich-inline helper for mentions, chips, code spans, and boundary whitespace handling
   - Canvas, SVG, WebGL, and prospective server-side rendering use cases
-  - Published ESM package with TypeScript declarations and a separate
-    rich-inline export
+  - Published ESM package with TypeScript declarations and a separate rich-inline export
 
 usage:
   interfaces:
-    - JavaScript or TypeScript package API
-    - browser demo site
+    - sdk
   installation:
     - npm package
     - build from source with Bun
@@ -61,8 +52,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: The root MIT license requires retaining its copyright and permission
-    notice in copies or substantial portions.
+  notes: The root MIT license requires retaining its copyright and permission notice in copies or substantial portions.
 
 status:
   lifecycle: active
@@ -71,18 +61,14 @@ status:
   latest_release_at: 2026-10-14
 
 strengths:
-  - Avoids layout-triggering DOM measurements on its primary height-calculation
-    path
-  - Supports both high-level height prediction and low-level line geometry for
-    custom renderers
-  - Documents limitations and compatibility details for multilingual and
-    rich-inline text
+  - Avoids layout-triggering DOM measurements on its primary height-calculation path
+  - Supports both high-level height prediction and low-level line geometry for custom renderers
+  - Documents limitations and compatibility details for multilingual and rich-inline text
 
 caveats:
   - Runtime support requires Canvas 2D text measurement and Intl.Segmenter
   - It is not a full font-rendering or general CSS inline-formatting engine
-  - The README identifies system-ui as unsafe for layout accuracy on macOS and
-    advises a named font
+  - The README identifies system-ui as unsafe for layout accuracy on macOS and advises a named font
   - Consumers should review changelog entries when upgrading
 
 sources:

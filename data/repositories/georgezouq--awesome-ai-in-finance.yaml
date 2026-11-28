@@ -5,27 +5,22 @@ analysis:
     state: "provisional"
     technologies: []
     topics:
-      - "ai-agents"
-      - "llms"
-      - "machine-learning"
+      - ai-agents
+      - llms
+      - machine-learning
     use_cases:
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: A curated directory of research, code, tools, courses, data sources, and trading-system resources for applying AI and machine learning in finance.","source_type":"repository-file","url":"https://raw.githubusercontent.com/georgezouq/awesome-ai-in-finance/c9b56fb7cebe60d9757470c7fba71376d6b45755/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Awesome AI in Finance is a curated list of research, tools, and code for
-        applying AI to financial markets, organized around agents, LLMs,
-        strategies, data, portfolio management, trading systems, and related
-        resources."
+    - { "claim": "Primary purpose for the learning-and-reference category: A curated directory of research, code, tools, courses, data sources, and trading-system resources for applying AI and machine learning in finance.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/georgezouq/awesome-ai-in-finance/c9b56fb7cebe60d9757470c7fba71376d6b45755/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Awesome AI in Finance is a curated list of research, tools, and code for applying AI to financial markets, organized around agents, LLMs, strategies, data, portfolio management, trading systems, and related resources."
       source_type: "repository-file"
       url: "https://github.com/georgezouq/awesome-ai-in-finance/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "A curated reference list of AI research, tools, and code for
-      financial-market work."
-    why_useful: "It gathers finance-oriented AI resources across agent systems,
-      language models, data, strategies, and trading infrastructure."
+    one_line: "A curated reference list of AI research, tools, and code for financial-market work."
+    why_useful: "It gathers finance-oriented AI resources across agent systems, language models, data, strategies, and trading infrastructure."
 curation:
   confidence: null
   evidence: []
@@ -41,8 +36,7 @@ import:
     archived: false
     created_at: 2018-08-29T02:07:02Z
     default_branch: main
-    description: 🔬 A curated list of awesome LLMs & deep learning strategies &
-      tools in financial market.
+    description: 🔬 A curated list of awesome LLMs & deep learning strategies & tools in financial market.
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

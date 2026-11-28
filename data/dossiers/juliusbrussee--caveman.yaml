@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:JuliusBrussee/caveman
 research:
   state: complete
@@ -15,35 +15,31 @@ classification:
     - prompt-engineering
     - token-usage
     - mcp
-    - cli
     - open-source
+  ecosystems:
+    - claude-code
+    - codex
+    - gemini-cli
 project:
   name: caveman
-  kind: plugin
+  kind: skill-or-plugin
   summary: >-
-    An agent tooling collection combining terse response skills with optional
-    proxy-based tool-output compression, memory-file compression, hooks, and
-    utilities for supported coding agents.
+    An agent tooling collection combining terse response skills with optional proxy-based tool-output compression, memory-file compression, hooks, and utilities for supported coding agents.
   best_for:
     - Users of supported AI coding agents who prefer concise technical replies
     - Output-heavy agent sessions where shorter responses are worth measuring
 key_features:
   - Response-style skills offer several levels of concision
-  - Commands for concise commit messages, code-review comments, and session
-    statistics
-  - Optional compression of named agent-memory files while preserving code,
-    URLs, and paths
-  - Agent-specific installation paths for Claude Code, Codex, Gemini CLI, and
-    other clients
+  - Commands for concise commit messages, code-review comments, and session statistics
+  - Optional compression of named agent-memory files while preserving code, URLs, and paths
+  - Agent-specific installation paths for Claude Code, Codex, Gemini CLI, and other clients
   - Compresses tool output and offers an optional MCP-description proxy
   - Offers automatic model routing, reusable scripts, and compressed browsing
   - Local Claude Code hooks and a token-savings statusline integration
 usage:
   interfaces:
-    - agent skill or plugin
-    - CLI installer
-    - MCP server proxy
-    - Claude Code hooks
+    - cli
+    - agent-integration
   installation:
     - shell or PowerShell installer
     - npm or npx installer
@@ -59,8 +55,7 @@ technology:
 license:
   spdx: Apache-2.0
   name: Apache License 2.0
-  notes: The current repository uses Apache-2.0. See LICENSING.md for older
-    releases and third-party notices.
+  notes: The current repository uses Apache-2.0. See LICENSING.md for older releases and third-party notices.
 status:
   lifecycle: active
   archived: false
@@ -71,16 +66,11 @@ strengths:
   - Clearly distinguishes output-token reduction from broader agent compression
   - Documents a dry-run path and an opt-in MCP proxy
 caveats:
-  - The standalone response-style skill does not compress input or reasoning;
-    input compression requires separate tooling
-  - The response skill adds input tokens; measured savings vary by workload
-    and benchmark, and automatic model routing has unresolved quality tradeoffs
-  - Terse workloads or request-priced providers can be net-negative, so
-    provider-level A/B measurement is advised
-  - The convenience installers download and execute software; the project
-    documents a clone-and-dry-run alternative
-  - Supported-agent behavior and activation differ by the chosen installation
-    path
+  - The standalone response-style skill does not compress input or reasoning; input compression requires separate tooling
+  - The response skill adds input tokens; measured savings vary by workload and benchmark, and automatic model routing has unresolved quality tradeoffs
+  - Terse workloads or request-priced providers can be net-negative, so provider-level A/B measurement is advised
+  - The convenience installers download and execute software; the project documents a clone-and-dry-run alternative
+  - Supported-agent behavior and activation differ by the chosen installation path
 sources:
   - https://raw.githubusercontent.com/JuliusBrussee/caveman/70f4f34e834893ea9af9f4fc6022266bd56d18b1/README.md
   - https://raw.githubusercontent.com/JuliusBrussee/caveman/70f4f34e834893ea9af9f4fc6022266bd56d18b1/INSTALL.md

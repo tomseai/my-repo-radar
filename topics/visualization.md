@@ -22,8 +22,10 @@
 A web application for exploring GitHub repositories through dependency graphs, code navigation, LLM-assisted repository chat, and generated documentation.
 
 - **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-adithya-s-k--gitvizz)
-- **Topics:** [Git](../topics/git.md#repo-adithya-s-k--gitvizz) | [Codebase Indexing](../topics/codebase-indexing.md#repo-adithya-s-k--gitvizz) | [Codebase Search](../topics/codebase-search.md#repo-adithya-s-k--gitvizz) | [Visualization](../topics/visualization.md#repo-adithya-s-k--gitvizz) | [LLMs](../topics/llms.md#repo-adithya-s-k--gitvizz) | [Web UI](../topics/web-ui.md#repo-adithya-s-k--gitvizz) | [Observability](../topics/observability.md#repo-adithya-s-k--gitvizz)
+- **Topics:** [Git](../topics/git.md#repo-adithya-s-k--gitvizz) | [Codebase Indexing](../topics/codebase-indexing.md#repo-adithya-s-k--gitvizz) | [Codebase Search](../topics/codebase-search.md#repo-adithya-s-k--gitvizz) | [Visualization](../topics/visualization.md#repo-adithya-s-k--gitvizz) | [LLMs](../topics/llms.md#repo-adithya-s-k--gitvizz) | [Observability](../topics/observability.md#repo-adithya-s-k--gitvizz)
 - **Kind:** Application
+- **Interfaces:** Web, SDK
+- **Ecosystems:** None established
 - **Best for:** Developers onboarding to, reviewing, or investigating an unfamiliar GitHub codebase; Teams that want visual code relationships and LLM context-building alongside a repository browser
 - **Languages:** TypeScript, Python
 - **License:** Component-specific AGPL-3.0 and Apache-2.0/MIT declarations
@@ -43,8 +45,10 @@ A web application for exploring GitHub repositories through dependency graphs, c
 A web application that turns public or authorized private GitHub repositories into validated, interactive system-level architecture diagrams and Mermaid exports.
 
 - **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-ahmedkhaleel2004--gitdiagram)
-- **Topics:** [GitHub](../topics/github.md#repo-ahmedkhaleel2004--gitdiagram) | [LLMs](../topics/llms.md#repo-ahmedkhaleel2004--gitdiagram) | [Web UI](../topics/web-ui.md#repo-ahmedkhaleel2004--gitdiagram) | [Visualization](../topics/visualization.md#repo-ahmedkhaleel2004--gitdiagram)
+- **Topics:** [GitHub](../topics/github.md#repo-ahmedkhaleel2004--gitdiagram) | [LLMs](../topics/llms.md#repo-ahmedkhaleel2004--gitdiagram) | [Visualization](../topics/visualization.md#repo-ahmedkhaleel2004--gitdiagram)
 - **Kind:** Application
+- **Interfaces:** Web, Agent integration, API
+- **Ecosystems:** None established
 - **Best for:** Exploring an unfamiliar GitHub repository through a linked architecture view; Sharing a generated system diagram before reading a codebase in depth
 - **Languages:** TypeScript
 - **License:** MIT
@@ -64,8 +68,10 @@ A web application that turns public or authorized private GitHub repositories in
 A codebase-analysis tool that combines static analysis and LLM reasoning to produce architecture diagrams, component documentation, and incremental updates in a repository's .codeboarding directory.
 
 - **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-codeboarding--codeboarding)
-- **Topics:** [Developer Productivity](../topics/developer-productivity.md#repo-codeboarding--codeboarding) | [Visualization](../topics/visualization.md#repo-codeboarding--codeboarding) | [Documentation](../topics/documentation.md#repo-codeboarding--codeboarding) | [CLI](../topics/cli.md#repo-codeboarding--codeboarding) | [LLMs](../topics/llms.md#repo-codeboarding--codeboarding) | [Multi Provider](../topics/multi-provider.md#repo-codeboarding--codeboarding)
-- **Kind:** CLI
+- **Topics:** [Developer Productivity](../topics/developer-productivity.md#repo-codeboarding--codeboarding) | [Visualization](../topics/visualization.md#repo-codeboarding--codeboarding) | [Documentation](../topics/documentation.md#repo-codeboarding--codeboarding) | [LLMs](../topics/llms.md#repo-codeboarding--codeboarding) | [Multi Provider](../topics/multi-provider.md#repo-codeboarding--codeboarding)
+- **Kind:** Application
+- **Interfaces:** CLI, Web, IDE
+- **Ecosystems:** None established
 - **Best for:** Developers and coding agents building a shared map of a codebase; Teams that want architecture diagrams and documentation in local, IDE, or CI workflows
 - **Languages:** Python
 - **License:** MIT
@@ -86,7 +92,9 @@ A coding-agent skill for generating editable Excalidraw diagrams from natural-la
 
 - **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-coleam00--excalidraw-diagram-skill)
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-coleam00--excalidraw-diagram-skill) | [Agent Skills](../topics/agent-skills.md#repo-coleam00--excalidraw-diagram-skill) | [Visualization](../topics/visualization.md#repo-coleam00--excalidraw-diagram-skill) | [Developer Productivity](../topics/developer-productivity.md#repo-coleam00--excalidraw-diagram-skill)
-- **Kind:** Plugin
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration
+- **Ecosystems:** None established
 - **Best for:** Coding-agent users creating and visually checking technical diagrams
 - **Languages:** Python
 - **License:** No license declaration found
@@ -106,8 +114,10 @@ A coding-agent skill for generating editable Excalidraw diagrams from natural-la
 An open-source CopilotKit and AG-UI chat application that can answer with text, native components, or generated interactive tools and visualizations for the current conversation.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-copilotkit--openintelligentui)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-copilotkit--openintelligentui) | [Generative UI](../topics/generative-ui.md#repo-copilotkit--openintelligentui) | [Web UI](../topics/web-ui.md#repo-copilotkit--openintelligentui) | [MCP](../topics/mcp.md#repo-copilotkit--openintelligentui) | [Tool Use](../topics/tool-use.md#repo-copilotkit--openintelligentui) | [Visualization](../topics/visualization.md#repo-copilotkit--openintelligentui)
-- **Kind:** Starter Template
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-copilotkit--openintelligentui) | [Generative UI](../topics/generative-ui.md#repo-copilotkit--openintelligentui) | [MCP](../topics/mcp.md#repo-copilotkit--openintelligentui) | [Tool Use](../topics/tool-use.md#repo-copilotkit--openintelligentui) | [Visualization](../topics/visualization.md#repo-copilotkit--openintelligentui)
+- **Kind:** Template
+- **Interfaces:** Web, Agent integration
+- **Ecosystems:** LangGraph
 - **Best for:** Developers exploring agent-generated interactive interfaces in a Next.js application; Teams adapting CopilotKit and LangGraph patterns for stateful generative UI
 - **Languages:** TypeScript, Python
 - **License:** MIT
@@ -128,7 +138,9 @@ A local MCP code-intelligence server and CLI that indexes repositories into pers
 
 - **Category:** [Context and Memory](../categories/context-and-memory.md#repo-deusdata--codebase-memory-mcp)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-deusdata--codebase-memory-mcp) | [Coding Agents](../topics/coding-agents.md#repo-deusdata--codebase-memory-mcp) | [MCP](../topics/mcp.md#repo-deusdata--codebase-memory-mcp) | [Codebase Indexing](../topics/codebase-indexing.md#repo-deusdata--codebase-memory-mcp) | [Codebase Search](../topics/codebase-search.md#repo-deusdata--codebase-memory-mcp) | [Agent Memory](../topics/agent-memory.md#repo-deusdata--codebase-memory-mcp) | [Local First](../topics/local-first.md#repo-deusdata--codebase-memory-mcp) | [Visualization](../topics/visualization.md#repo-deusdata--codebase-memory-mcp)
-- **Kind:** Service
+- **Kind:** MCP Server
+- **Interfaces:** CLI, Web, Agent integration
+- **Ecosystems:** None established
 - **Best for:** Giving MCP-compatible coding agents structural repository context; Exploring architecture, call paths, search results, and change impact
 - **Languages:** C, TypeScript
 - **License:** MIT
@@ -148,8 +160,10 @@ A local MCP code-intelligence server and CLI that indexes repositories into pers
 An open-source, hand-drawn-style virtual whiteboard for diagrams and wireframes, with a hosted collaborative editor and a React component package for embedding the editor in another application.
 
 - **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-excalidraw--excalidraw)
-- **Topics:** [Web UI](../topics/web-ui.md#repo-excalidraw--excalidraw) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-excalidraw--excalidraw) | [Local First](../topics/local-first.md#repo-excalidraw--excalidraw) | [Visualization](../topics/visualization.md#repo-excalidraw--excalidraw) | [Open Source](../topics/open-source.md#repo-excalidraw--excalidraw)
+- **Topics:** [Realtime Collaboration](../topics/realtime-collaboration.md#repo-excalidraw--excalidraw) | [Local First](../topics/local-first.md#repo-excalidraw--excalidraw) | [Visualization](../topics/visualization.md#repo-excalidraw--excalidraw) | [Open Source](../topics/open-source.md#repo-excalidraw--excalidraw)
 - **Kind:** Application
+- **Interfaces:** Web, SDK
+- **Ecosystems:** None established
 - **Best for:** Visual ideation, diagramming, and wireframing in a browser; React applications that need an embeddable canvas-based whiteboard
 - **Languages:** TypeScript
 - **License:** MIT
@@ -169,8 +183,10 @@ An open-source, hand-drawn-style virtual whiteboard for diagrams and wireframes,
 A moldable development environment for understanding systems by creating contextual, interactive tools around a specific problem.
 
 - **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-feenkcom--gtoolkit)
-- **Topics:** [Developer Productivity](../topics/developer-productivity.md#repo-feenkcom--gtoolkit) | [Visualization](../topics/visualization.md#repo-feenkcom--gtoolkit) | [Documentation](../topics/documentation.md#repo-feenkcom--gtoolkit) | [Desktop App](../topics/desktop-app.md#repo-feenkcom--gtoolkit)
+- **Topics:** [Developer Productivity](../topics/developer-productivity.md#repo-feenkcom--gtoolkit) | [Visualization](../topics/visualization.md#repo-feenkcom--gtoolkit) | [Documentation](../topics/documentation.md#repo-feenkcom--gtoolkit)
 - **Kind:** Application
+- **Interfaces:** Desktop
+- **Ecosystems:** None established
 - **Best for:** Developers exploring and explaining unfamiliar systems and artifacts
 - **Languages:** Smalltalk
 - **License:** MIT
@@ -190,8 +206,10 @@ A moldable development environment for understanding systems by creating context
 A Python CLI and coding-assistant skill that maps code and selected project materials into a traversable knowledge graph, then supports focused query, path, explanation, report, and visual-graph workflows over that output.
 
 - **Category:** [Context and Memory](../categories/context-and-memory.md#repo-graphify-labs--graphify)
-- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-graphify-labs--graphify) | [Agent Skills](../topics/agent-skills.md#repo-graphify-labs--graphify) | [CLI](../topics/cli.md#repo-graphify-labs--graphify) | [Codebase Indexing](../topics/codebase-indexing.md#repo-graphify-labs--graphify) | [Codebase Search](../topics/codebase-search.md#repo-graphify-labs--graphify) | [Visualization](../topics/visualization.md#repo-graphify-labs--graphify) | [Local First](../topics/local-first.md#repo-graphify-labs--graphify)
-- **Kind:** CLI
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-graphify-labs--graphify) | [Agent Skills](../topics/agent-skills.md#repo-graphify-labs--graphify) | [Codebase Indexing](../topics/codebase-indexing.md#repo-graphify-labs--graphify) | [Codebase Search](../topics/codebase-search.md#repo-graphify-labs--graphify) | [Visualization](../topics/visualization.md#repo-graphify-labs--graphify) | [Local First](../topics/local-first.md#repo-graphify-labs--graphify)
+- **Kind:** Application
+- **Interfaces:** CLI, Web, Agent integration
+- **Ecosystems:** None established
 - **Best for:** Developers orienting coding agents in a medium or large codebase; Teams that need code, schema, and supporting-document relationships in one graph
 - **Languages:** Python
 - **License:** Apache-2.0
@@ -212,7 +230,9 @@ A collection of installable coding-agent skills for research-to-implementation w
 
 - **Category:** [Agent Workflows](../categories/agent-workflows.md#repo-humanlayer--skills)
 - **Topics:** [Agent Skills](../topics/agent-skills.md#repo-humanlayer--skills) | [Coding Agents](../topics/coding-agents.md#repo-humanlayer--skills) | [Task Planning](../topics/task-planning.md#repo-humanlayer--skills) | [Code Review](../topics/code-review.md#repo-humanlayer--skills) | [Documentation](../topics/documentation.md#repo-humanlayer--skills) | [Visualization](../topics/visualization.md#repo-humanlayer--skills) | [Automation](../topics/automation.md#repo-humanlayer--skills)
-- **Kind:** Plugin
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration
+- **Ecosystems:** Claude Code, Codex
 - **Best for:** Developers adding reusable workflows to Claude Code; Using the documented RPI workflow in Claude Code or Codex
 - **Languages:** Markdown
 - **License:** MIT
@@ -233,7 +253,9 @@ A portable agent-skill and Claude Code plugin for reviewing production code, arc
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-hyhmrright--brooks-lint)
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-hyhmrright--brooks-lint) | [Agent Skills](../topics/agent-skills.md#repo-hyhmrright--brooks-lint) | [Code Review](../topics/code-review.md#repo-hyhmrright--brooks-lint) | [Testing](../topics/testing.md#repo-hyhmrright--brooks-lint) | [Evaluation](../topics/evaluation.md#repo-hyhmrright--brooks-lint) | [Visualization](../topics/visualization.md#repo-hyhmrright--brooks-lint) | [Documentation](../topics/documentation.md#repo-hyhmrright--brooks-lint) | [Automation](../topics/automation.md#repo-hyhmrright--brooks-lint) | [Developer Productivity](../topics/developer-productivity.md#repo-hyhmrright--brooks-lint)
-- **Kind:** Plugin
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration
+- **Ecosystems:** Claude Code, Codex
 - **Best for:** Developers who want structured AI-assisted code and architecture reviews; Teams auditing technical debt and test quality across several agent platforms
 - **Languages:** JavaScript, Markdown
 - **License:** MIT
@@ -253,8 +275,10 @@ A portable agent-skill and Claude Code plugin for reviewing production code, arc
 A JavaScript animation library for animating CSS properties, SVG, DOM attributes, and JavaScript objects through a modular API.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-juliangarnier--anime)
-- **Topics:** [Web](../topics/web.md#repo-juliangarnier--anime) | [Frontend Development](../topics/frontend-development.md#repo-juliangarnier--anime) | [Libraries](../topics/libraries.md#repo-juliangarnier--anime) | [Visualization](../topics/visualization.md#repo-juliangarnier--anime)
+- **Topics:** [Web](../topics/web.md#repo-juliangarnier--anime) | [Frontend Development](../topics/frontend-development.md#repo-juliangarnier--anime) | [Visualization](../topics/visualization.md#repo-juliangarnier--anime)
 - **Kind:** Library
+- **Interfaces:** Web, SDK
+- **Ecosystems:** None established
 - **Best for:** Adding programmatic motion and timelines to a web interface; Projects that need one animation API across DOM, SVG, and object targets
 - **Languages:** JavaScript, TypeScript
 - **License:** MIT
@@ -274,8 +298,10 @@ A JavaScript animation library for animating CSS properties, SVG, DOM attributes
 A modeling language and toolchain for generating software architecture diagrams from a textual model.
 
 - **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-likec4--likec4)
-- **Topics:** [Visualization](../topics/visualization.md#repo-likec4--likec4) | [Documentation](../topics/documentation.md#repo-likec4--likec4) | [CLI](../topics/cli.md#repo-likec4--likec4) | [Developer Productivity](../topics/developer-productivity.md#repo-likec4--likec4)
-- **Kind:** Application
+- **Topics:** [Visualization](../topics/visualization.md#repo-likec4--likec4) | [Documentation](../topics/documentation.md#repo-likec4--likec4) | [Developer Productivity](../topics/developer-productivity.md#repo-likec4--likec4)
+- **Kind:** Language
+- **Interfaces:** CLI, Web, IDE
+- **Ecosystems:** None established
 - **Best for:** Teams documenting and evolving software architecture as code
 - **Languages:** TypeScript
 - **License:** MIT
@@ -295,8 +321,10 @@ A modeling language and toolchain for generating software architecture diagrams 
 A set of tools and libraries that turn Markdown headings and lists into interactive mind maps for the web, applications, and command line.
 
 - **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-markmap--markmap)
-- **Topics:** [Visualization](../topics/visualization.md#repo-markmap--markmap) | [Documentation](../topics/documentation.md#repo-markmap--markmap) | [Libraries](../topics/libraries.md#repo-markmap--markmap) | [CLI](../topics/cli.md#repo-markmap--markmap) | [Web UI](../topics/web-ui.md#repo-markmap--markmap)
-- **Kind:** Monorepo
+- **Topics:** [Visualization](../topics/visualization.md#repo-markmap--markmap) | [Documentation](../topics/documentation.md#repo-markmap--markmap)
+- **Kind:** Library
+- **Interfaces:** CLI, Web, IDE, SDK
+- **Ecosystems:** None established
 - **Best for:** Visualizing structured Markdown notes and documents; Embedding interactive mind maps into web tools
 - **Languages:** TypeScript
 - **License:** MIT
@@ -316,8 +344,10 @@ A set of tools and libraries that turn Markdown headings and lists into interact
 A synchronous renderer that turns supported Mermaid diagrams into SVG and exposes color and font styling through CSS variables.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-obsidianmd--pele)
-- **Topics:** [Visualization](../topics/visualization.md#repo-obsidianmd--pele) | [Libraries](../topics/libraries.md#repo-obsidianmd--pele) | [Frontend Development](../topics/frontend-development.md#repo-obsidianmd--pele)
+- **Topics:** [Visualization](../topics/visualization.md#repo-obsidianmd--pele) | [Frontend Development](../topics/frontend-development.md#repo-obsidianmd--pele)
 - **Kind:** Library
+- **Interfaces:** SDK
+- **Ecosystems:** None established
 - **Best for:** Applications rendering Mermaid diagrams with customizable styling
 - **Languages:** TypeScript
 - **License:** MIT
@@ -337,8 +367,10 @@ A synchronous renderer that turns supported Mermaid diagrams into SVG and expose
 A native Rust TUI network monitor for Windows that combines connection and bandwidth views, listening-port inspection, packet details, GeoIP maps, LAN discovery, topology, alerts, and firewall controls in a standalone binary.
 
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-psmux--psnet)
-- **Topics:** [TUI](../topics/tui.md#repo-psmux--psnet) | [Terminal](../topics/terminal.md#repo-psmux--psnet) | [Observability](../topics/observability.md#repo-psmux--psnet) | [Security](../topics/security.md#repo-psmux--psnet) | [Visualization](../topics/visualization.md#repo-psmux--psnet) | [Local First](../topics/local-first.md#repo-psmux--psnet) | [Performance](../topics/performance.md#repo-psmux--psnet)
+- **Topics:** [Observability](../topics/observability.md#repo-psmux--psnet) | [Security](../topics/security.md#repo-psmux--psnet) | [Visualization](../topics/visualization.md#repo-psmux--psnet) | [Local First](../topics/local-first.md#repo-psmux--psnet) | [Performance](../topics/performance.md#repo-psmux--psnet)
 - **Kind:** Application
+- **Interfaces:** CLI, TUI
+- **Ecosystems:** None established
 - **Best for:** Windows users wanting a terminal-first overview of connections, services, devices, and traffic; Developers diagnosing local ports, adapters, process traffic, or network exposure without a full GUI suite
 - **Languages:** Rust
 - **License:** MIT
@@ -358,8 +390,10 @@ A native Rust TUI network monitor for Windows that combines connection and bandw
 A large, hand-curated README index of resources for adding visual flair, usability, and whimsy to product interfaces, spanning web design, CSS, typography, graphics, interaction, and design inspiration.
 
 - **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-swyxio--spark-joy)
-- **Topics:** [Curated Lists](../topics/curated-lists.md#repo-swyxio--spark-joy) | [Frontend Development](../topics/frontend-development.md#repo-swyxio--spark-joy) | [Web](../topics/web.md#repo-swyxio--spark-joy) | [UI Components](../topics/ui-components.md#repo-swyxio--spark-joy) | [Design Systems](../topics/design-systems.md#repo-swyxio--spark-joy) | [Accessibility](../topics/accessibility.md#repo-swyxio--spark-joy) | [Visualization](../topics/visualization.md#repo-swyxio--spark-joy) | [Reference](../topics/reference.md#repo-swyxio--spark-joy)
+- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-swyxio--spark-joy) | [Web](../topics/web.md#repo-swyxio--spark-joy) | [UI Components](../topics/ui-components.md#repo-swyxio--spark-joy) | [Design Systems](../topics/design-systems.md#repo-swyxio--spark-joy) | [Accessibility](../topics/accessibility.md#repo-swyxio--spark-joy) | [Visualization](../topics/visualization.md#repo-swyxio--spark-joy) | [Reference](../topics/reference.md#repo-swyxio--spark-joy)
 - **Kind:** Curated List
+- **Interfaces:** None established
+- **Ecosystems:** None established
 - **Best for:** Designers and frontend developers collecting interface and visual-design references; Product teams looking for inspiration or a starting point for specific UI details
 - **Languages:** Markdown
 - **License:** MIT

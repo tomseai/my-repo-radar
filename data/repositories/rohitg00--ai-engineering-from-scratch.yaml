@@ -8,30 +8,24 @@ analysis:
       - "typescript"
       - "rust"
     topics:
-      - "learning"
-      - "machine-learning"
-      - "llms"
-      - "ai-agents"
+      - learning
+      - machine-learning
+      - llms
+      - ai-agents
     use_cases:
       - "learn-and-reference"
       - "build-ai-products"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: A self-paced, from-scratch AI-engineering curriculum spanning mathematics, machine learning, LLMs, agents, production systems, safety, and capstones. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/rohitg00/ai-engineering-from-scratch/9712e323fde8cb2ec933310ac619e920e8e31017/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "AI Engineering From Scratch is an open curriculum with 503 lessons
-        across 20 phases, covering mathematics, machine learning, LLMs, agent
-        engineering, and infrastructure through from-scratch implementations and
-        production libraries."
+    - { "claim": "Primary purpose for the learning-and-reference category: A self-paced, from-scratch AI-engineering curriculum spanning mathematics, machine learning, LLMs, agents, production systems, safety, and capstones. The learning topic identifies its instructional, tutoring, or educational-reference purpose.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/rohitg00/ai-engineering-from-scratch/9712e323fde8cb2ec933310ac619e920e8e31017/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "AI Engineering From Scratch is an open curriculum with 503 lessons across 20 phases, covering mathematics, machine learning, LLMs, agent engineering, and infrastructure through from-scratch implementations and production libraries."
       source_type: "repository-file"
-      url: "https://github.com/rohitg00/ai-engineering-from-scratch/blob/main/README.\
-        md"
+      url: "https://github.com/rohitg00/ai-engineering-from-scratch/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "Open curriculum for learning and building AI engineering systems from
-      first principles."
-    why_useful: "It combines staged lessons, raw implementations, and reusable
-      artifacts across machine learning and agent engineering."
+    one_line: "Open curriculum for learning and building AI engineering systems from first principles."
+    why_useful: "It combines staged lessons, raw implementations, and reusable artifacts across machine learning and agent engineering."
 curation:
   confidence: null
   evidence: []

@@ -6,22 +6,20 @@ analysis:
     technologies:
       - "python"
     topics:
-      - "learning"
-      - "llms"
-      - "chat-ui"
+      - learning
+      - llms
+      - chat-ui
     use_cases:
       - "build-ai-products"
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: An OpenAI-maintained collection of example code and guides for common OpenAI API tasks, published as a browsable Cookbook and repository, with most examples written in Python. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/openai/openai-cookbook/dfd760b4de0bd175b51ad05b9b5260c36dfea09c/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "The OpenAI Cookbook provides example code and guides for accomplishing
-        common tasks with the OpenAI API."
+    - { "claim": "Primary purpose for the learning-and-reference category: An OpenAI-maintained collection of example code and guides for common OpenAI API tasks, published as a browsable Cookbook and repository, with most examples written in Python. The learning topic identifies its instructional, tutoring, or educational-reference purpose.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/openai/openai-cookbook/dfd760b4de0bd175b51ad05b9b5260c36dfea09c/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "The OpenAI Cookbook provides example code and guides for accomplishing common tasks with the OpenAI API."
       source_type: "repository-file"
       url: "https://github.com/openai/openai-cookbook/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
-    - claim: "Its README states that most examples are written in Python, while the
-        concepts apply in other languages."
+    - claim: "Its README states that most examples are written in Python, while the concepts apply in other languages."
       source_type: "repository-file"
       url: "https://github.com/openai/openai-cookbook/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -29,8 +27,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "Official collection of examples and guides for the OpenAI API."
-    why_useful: "It provides reference implementations and learning material for
-      common OpenAI API tasks."
+    why_useful: "It provides reference implementations and learning material for common OpenAI API tasks."
 curation:
   confidence: null
   evidence: []

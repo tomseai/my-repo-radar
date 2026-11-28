@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:alexgreensh/token-optimizer
 research:
   state: complete
@@ -13,33 +13,33 @@ classification:
     - context-engineering
     - token-usage
     - developer-productivity
+  ecosystems:
+    - claude-code
+    - codex
+    - opencode
+    - github-copilot
+    - openclaw
+    - hermes-agent
 project:
   name: Token Optimizer
-  kind: plugin
+  kind: skill-or-plugin
   summary: >-
-    A plugin suite for supported AI coding assistants that audits context and
-    token use, installs hooks for compression and continuity, and records
-    session-level token, cost, and context-quality information in a dashboard.
+    A plugin suite for supported AI coding assistants that audits context and token use, installs hooks for compression and continuity, and records session-level token, cost, and context-quality information in a dashboard.
   best_for:
-    - Users of supported coding assistants who want to inspect and reduce
-      context waste
+    - Users of supported coding assistants who want to inspect and reduce context waste
     - Developers who want automatic session checkpoints and token-use diagnostics
 key_features:
-  - Installs hooks that apply output, Bash-output, search-result, and context
-    compression
-  - Creates progressive checkpoints and a context digest to support session
-    continuation after compaction
-  - Provides a dashboard and quality score for session token, cost, and
-    efficiency signals
+  - Installs hooks that apply output, Bash-output, search-result, and context compression
+  - Creates progressive checkpoints and a context digest to support session continuation after compaction
+  - Provides a dashboard and quality score for session token, cost, and efficiency signals
   - Includes audit and coaching workflows based on retained session data
-  - Documents integrations for Claude Code, Codex, OpenCode, OpenClaw, Hermes,
-    and GitHub Copilot beta
+  - Documents integrations for Claude Code, Codex, OpenCode, OpenClaw, Hermes, and GitHub Copilot beta
 usage:
   interfaces:
-    - coding-assistant plugins and hooks
-    - terminal commands
-    - local dashboard
-    - VS Code status-bar extension
+    - cli
+    - web
+    - ide
+    - agent-integration
   installation:
     - Claude Code or Codex plugin marketplace
     - OpenCode or OpenClaw plugin configuration
@@ -58,31 +58,21 @@ license:
   spdx: PolyForm-Noncommercial-1.0.0
   name: PolyForm Noncommercial License 1.0.0
   notes: >-
-    PolyForm Noncommercial is supplemented by an internal business-use grant
-    for organizations with fewer than five people and average monthly gross
-    revenue below USD 20,000. The limits apply across entities under common
-    control.
+    PolyForm Noncommercial is supplemented by an internal business-use grant for organizations with fewer than five people and average monthly gross revenue below USD 20,000. The limits apply across entities under common control.
 status:
   lifecycle: active
   archived: false
   latest_release: v5.13.75
   latest_release_at: 2026-11-19
 strengths:
-  - Combines token diagnostics, automatic interventions, and session-continuity
-    tooling in one supported-assistant integration
-  - Documents several installation paths instead of requiring a single
-    coding-assistant runtime
+  - Combines token diagnostics, automatic interventions, and session-continuity tooling in one supported-assistant integration
+  - Documents several installation paths instead of requiring a single coding-assistant runtime
   - Separates metered actions from estimated savings in its dashboard
 caveats:
-  - The project reports metered session data and modeled savings separately.
-    Upstream describes a small output-token comparison and says it has yet to
-    run a task pass-rate study.
-  - Feature availability and setup differ by coding-assistant integration;
-    GitHub Copilot support is marked beta
-  - The small-business permission covers internal use. External hosting,
-    redistribution, and other commercial uses require separate terms.
-  - The retained source describes Python 3.9+ and platform-specific hook
-    behavior, so installation should be checked for the chosen assistant and OS
+  - The project reports metered session data and modeled savings separately. Upstream describes a small output-token comparison and says it has yet to run a task pass-rate study.
+  - Feature availability and setup differ by coding-assistant integration; GitHub Copilot support is marked beta
+  - The small-business permission covers internal use. External hosting, redistribution, and other commercial uses require separate terms.
+  - The retained source describes Python 3.9+ and platform-specific hook behavior, so installation should be checked for the chosen assistant and OS
 sources:
   - https://raw.githubusercontent.com/alexgreensh/token-optimizer/e3f1a2dcad8d8999096b8a881c4d98cdba4ef1a5/README.md
   - https://raw.githubusercontent.com/alexgreensh/token-optimizer/e3f1a2dcad8d8999096b8a881c4d98cdba4ef1a5/LICENSE

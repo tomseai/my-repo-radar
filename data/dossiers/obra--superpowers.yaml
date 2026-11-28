@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:obra/superpowers
 
 research:
@@ -19,36 +19,34 @@ classification:
     - code-review
     - worktrees
     - developer-productivity
+  ecosystems:
+    - claude-code
+    - codex
+    - opencode
+    - gemini-cli
+    - cursor
+    - pi
+    - hermes-agent
 
 project:
   name: Superpowers
-  kind: plugin
+  kind: skill-or-plugin
   summary: >-
-    A coding-agent plugin and methodology built from composable skills and
-    bootstrap instructions. It guides a workflow from requirements discovery and
-    design through plans, test-driven implementation, review, worktree use, and
-    branch completion.
+    A coding-agent plugin and methodology built from composable skills and bootstrap instructions. It guides a workflow from requirements discovery and design through plans, test-driven implementation, review, worktree use, and branch completion.
   best_for:
-    - Teams adopting a prescriptive, skill-triggered workflow for supported
-      coding agents
-    - Developers who want reusable guidance for planning, testing, debugging,
-      and review
+    - Teams adopting a prescriptive, skill-triggered workflow for supported coding agents
+    - Developers who want reusable guidance for planning, testing, debugging, and review
 
 key_features:
-  - Provides skills for brainstorming, planning, test-driven development,
-    debugging, review, and Git worktrees
-  - Defines a staged workflow from approved design through implementation and
-    branch completion
-  - Documents installation for Claude Code, Codex, Cursor, Devin CLI, Gemini CLI,
-    Grok Build CLI, Hermes Agent, OpenCode, Pi, and other agent harnesses
-  - Documents a subagent-driven development flow with specification and
-    code-quality review stages
+  - Provides skills for brainstorming, planning, test-driven development, debugging, review, and Git worktrees
+  - Defines a staged workflow from approved design through implementation and branch completion
+  - Documents installation for Claude Code, Codex, Cursor, Devin CLI, Gemini CLI, Grok Build CLI, Hermes Agent, OpenCode, Pi, and other agent harnesses
+  - Documents a subagent-driven development flow with specification and code-quality review stages
 
 usage:
   interfaces:
-    - coding-agent plugins
-    - CLI and terminal agent harnesses
-    - agent skill discovery
+    - cli
+    - agent-integration
   installation:
     - official or third-party plugin marketplace
     - harness-specific plugin command
@@ -70,9 +68,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: The cached top-level LICENSE grants the standard MIT permissions and
-    warranty disclaimer; verify any separately distributed marketplace package
-    terms.
+  notes: The cached top-level LICENSE grants the standard MIT permissions and warranty disclaimer; verify any separately distributed marketplace package terms.
 
 status:
   lifecycle: active
@@ -86,12 +82,9 @@ strengths:
   - Pairs workflow guidance with testing and code-review practices
 
 caveats:
-  - Its prescribed workflow can be more process-heavy than a lightweight
-    coding-agent setup
-  - Installation and runtime behavior differ by harness, so each environment
-    needs its own setup path
-  - The bundled evidence covers the repository and its documented integrations,
-    not compatibility with every coding agent
+  - Its prescribed workflow can be more process-heavy than a lightweight coding-agent setup
+  - Installation and runtime behavior differ by harness, so each environment needs its own setup path
+  - The bundled evidence covers the repository and its documented integrations, not compatibility with every coding agent
 
 sources:
   - https://raw.githubusercontent.com/obra/superpowers/22f0b463e7a5e579904dd6211a520321035526f7/README.md

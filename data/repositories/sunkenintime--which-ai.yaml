@@ -8,12 +8,11 @@ analysis:
     state: "confirmed"
     primary_category: "llm-observability"
     topics:
-      - "evaluation"
-      - "llms"
-      - "code-generation"
-      - "frontend-development"
-      - "web-ui"
-      - "agent-skills"
+      - evaluation
+      - llms
+      - code-generation
+      - frontend-development
+      - agent-skills
     use_cases:
       - "design-interfaces"
       - "learn-and-reference"
@@ -22,9 +21,9 @@ analysis:
       - "nextjs"
       - "react"
   evidence:
-    - {"claim":"Primary purpose for the llm-observability category: A visual gallery for comparing AI-generated landing-page designs across models, repeated runs, and design-skill conditions.","source_type":"repository-file","url":"https://raw.githubusercontent.com/SunkenInTime/which-ai/7e6233a0b0849365cdee4d71e287731904132e71/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - {"claim":"A visual gallery for comparing AI-generated landing-page designs across models, repeated runs, and design-skill conditions. Gallery groups rendered outputs by model-run condition; Side-by-side comparison of two runs with shareable URLs; Subjective rankings include written design observations; Lab Guess asks readers to identify the model from its output","source_type":"repository-file","url":"https://raw.githubusercontent.com/SunkenInTime/which-ai/7e6233a0b0849365cdee4d71e287731904132e71/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - {"claim":"The application uses Next.js, React, and TypeScript.","source_type":"repository-file","url":"https://raw.githubusercontent.com/SunkenInTime/which-ai/7e6233a0b0849365cdee4d71e287731904132e71/package.json","checked_at":"2026-11-28","confidence":"high"}
+    - { "claim": "Primary purpose for the llm-observability category: A visual gallery for comparing AI-generated landing-page designs across models, repeated runs, and design-skill conditions.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/SunkenInTime/which-ai/7e6233a0b0849365cdee4d71e287731904132e71/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - { "claim": "A visual gallery for comparing AI-generated landing-page designs across models, repeated runs, and design-skill conditions. Gallery groups rendered outputs by model-run condition; Side-by-side comparison of two runs with shareable URLs; Subjective rankings include written design observations; Lab Guess asks readers to identify the model from its output", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/SunkenInTime/which-ai/7e6233a0b0849365cdee4d71e287731904132e71/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - { "claim": "The application uses Next.js, React, and TypeScript.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/SunkenInTime/which-ai/7e6233a0b0849365cdee4d71e287731904132e71/package.json", "checked_at": "2026-11-28", "confidence": "high" }
 curation:
   confidence: null
   evidence: []

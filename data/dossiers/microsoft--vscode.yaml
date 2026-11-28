@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:microsoft/vscode
 research:
   state: complete
@@ -10,23 +10,19 @@ research:
 classification:
   primary_category: "developer-tooling"
   topics:
-    - desktop-app
     - debugging
     - developer-productivity
     - open-source
+  ecosystems: []
 
 project:
   name: vscode
   kind: application
   summary: >-
-    The MIT-licensed Code - OSS source repository used to develop Visual Studio
-    Code, with code editing, navigation, debugging, extensibility, and tool
-    integration features.
+    The MIT-licensed Code - OSS source repository used to develop Visual Studio Code, with code editing, navigation, debugging, extensibility, and tool integration features.
   best_for:
-    - Developers who want an extensible desktop editor for the edit-build-debug
-      cycle
-    - Contributors and downstream distributors working from the Code - OSS
-      source base
+    - Developers who want an extensible desktop editor for the edit-build-debug cycle
+    - Contributors and downstream distributors working from the Code - OSS source base
 
 key_features:
   - Comprehensive code editing, navigation, and code-understanding support
@@ -37,7 +33,7 @@ key_features:
 
 usage:
   interfaces:
-    - desktop application
+    - desktop
   installation:
     - official Visual Studio Code downloads for Windows, macOS, and Linux
     - build Code - OSS from source
@@ -57,9 +53,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    The Code - OSS source is MIT-licensed; the Microsoft Visual Studio Code
-    distribution includes Microsoft-specific customizations and has a separate
-    product license.
+    The Code - OSS source is MIT-licensed; the Microsoft Visual Studio Code distribution includes Microsoft-specific customizations and has a separate product license.
 
 status:
   lifecycle: active
@@ -73,12 +67,9 @@ strengths:
   - Provides a documented containerized environment for source development
 
 caveats:
-  - This repository is Code - OSS, not the separately licensed Microsoft Visual
-    Studio Code distribution
-  - A full source build in the documented container or Codespaces setup needs at
-    least four CPU cores and 6 GB of RAM, with 8 GB recommended
-  - Rich language support can depend on individual built-in or installed
-    extensions
+  - This repository is Code - OSS, not the separately licensed Microsoft Visual Studio Code distribution
+  - A full source build in the documented container or Codespaces setup needs at least four CPU cores and 6 GB of RAM, with 8 GB recommended
+  - Rich language support can depend on individual built-in or installed extensions
 
 sources:
   - https://raw.githubusercontent.com/microsoft/vscode/aeda48593263735daaaf7b85b5f77c3d7ff4a48a/README.md

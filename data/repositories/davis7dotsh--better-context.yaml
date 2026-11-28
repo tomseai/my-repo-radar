@@ -5,28 +5,22 @@ analysis:
     state: "provisional"
     technologies: []
     topics:
-      - "ai-agents"
-      - "search"
-      - "code-generation"
+      - ai-agents
+      - search
+      - code-generation
     use_cases:
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the context-and-memory category: An evolving coding-agent context tool whose current documented local form is a skill that clones and searches library and framework source code; the repository also contains CLI, server, web, sandbox, and documentation packages.","source_type":"repository-file","url":"https://raw.githubusercontent.com/davis7dotsh/better-context/864e5ba452566c318d60f75229882233b2a5c120/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "Better Context currently distributes a coding-agent skill that searches
-        cloned library and framework source code for up-to-date answers; its
-        README says the project is being rewritten and the new version will
-        replace the current one."
+    - { "claim": "Primary purpose for the context-and-memory category: An evolving coding-agent context tool whose current documented local form is a skill that clones and searches library and framework source code; the repository also contains CLI, server, web, sandbox, and documentation packages.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/davis7dotsh/better-context/864e5ba452566c318d60f75229882233b2a5c120/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "Better Context currently distributes a coding-agent skill that searches cloned library and framework source code for up-to-date answers; its README says the project is being rewritten and the new version will replace the current one."
       source_type: "repository-file"
       url: "https://github.com/davis7dotsh/better-context/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "An evolving coding-agent skill for querying current library and
-      framework source code."
-    why_useful: "It gives coding agents repository-derived context instead of
-      relying only on documentation, using the currently distributed skill while
-      the rewrite proceeds."
+    one_line: "An evolving coding-agent skill for querying current library and framework source code."
+    why_useful: "It gives coding agents repository-derived context instead of relying only on documentation, using the currently distributed skill while the rewrite proceeds."
 curation:
   confidence: null
   evidence: []
@@ -42,8 +36,7 @@ import:
     archived: false
     created_at: 2025-11-29T00:56:58Z
     default_branch: main
-    description: A better way to get up to date context on libraries/technologies in
-      your projects
+    description: A better way to get up to date context on libraries/technologies in your projects
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

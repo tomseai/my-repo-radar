@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: "github:HKUDS/DeepTutor"
 research:
   state: "complete"
@@ -9,16 +9,14 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - "learning"
-    - "ai-agents"
-    - "document-processing"
-    - "agent-memory"
-    - "mcp"
-    - "agent-skills"
-    - "web-ui"
-    - "desktop-app"
-    - "cli"
-    - "self-hosted"
+    - learning
+    - ai-agents
+    - document-processing
+    - agent-memory
+    - mcp
+    - agent-skills
+    - self-hosted
+  ecosystems: []
 project:
   name: "DeepTutor"
   kind: "application"
@@ -34,10 +32,11 @@ key_features:
   - "Web application, CLI/SDK, and macOS/Windows desktop previews"
 usage:
   interfaces:
-    - "Web UI"
-    - "Desktop app preview"
-    - "CLI"
-    - "Python SDK and API"
+    - cli
+    - web
+    - desktop
+    - sdk
+    - api
   installation:
     - "Docker image"
     - "PyPI core or deeptutor[full]"

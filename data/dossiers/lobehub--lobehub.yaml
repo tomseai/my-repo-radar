@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:lobehub/lobehub
 research:
   state: complete
@@ -19,16 +19,13 @@ classification:
     - mcp
     - automation
     - self-hosted
-    - web-ui
-    - desktop-app
-    - cli
+  ecosystems: []
 
 project:
   name: LobeHub
   kind: application
   summary: >-
-    A workspace for building, scheduling, and collaborating with AI agent teams,
-    with shared projects, skills, editable memory, and self-hosting options.
+    A workspace for building, scheduling, and collaborating with AI agent teams, with shared projects, skills, editable memory, and self-hosting options.
   best_for:
     - People coordinating recurring work across several AI agents
     - Teams that want a shared workspace for agent-assisted projects
@@ -43,9 +40,9 @@ key_features:
 
 usage:
   interfaces:
-    - web UI
-    - desktop app
-    - CLI
+    - cli
+    - web
+    - desktop
   installation:
     - self-host with Docker
     - deploy with supported cloud platforms
@@ -64,8 +61,7 @@ license:
   spdx: null
   name: LobeHub Community License
   notes: >-
-    Based on Apache License 2.0, but distributing a derivative work for
-    commercial use requires a commercial license from the producer.
+    Based on Apache License 2.0, but distributing a derivative work for commercial use requires a commercial license from the producer.
 
 status:
   lifecycle: active
@@ -74,16 +70,13 @@ status:
   latest_release_at: 2026-11-22
 
 strengths:
-  - Combines agent creation, scheduling, collaboration, and memory in one
-    workspace
+  - Combines agent creation, scheduling, collaboration, and memory in one workspace
   - Supports shared team-oriented work as well as personal agent use
   - Offers self-hosting alongside web and desktop delivery
 
 caveats:
-  - The license is not a standard permissive open-source license for commercial
-    derivatives
-  - Model access, skills, and plugin choices can require separate providers or
-    configuration
+  - The license is not a standard permissive open-source license for commercial derivatives
+  - Model access, skills, and plugin choices can require separate providers or configuration
 
 sources:
   - https://raw.githubusercontent.com/lobehub/lobehub/ed5f42c00b49ad820ddd863ba595f85a4a30e9d7/README.md

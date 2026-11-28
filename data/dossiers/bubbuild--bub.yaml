@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:bubbuild/bub
 research:
   state: complete
@@ -14,20 +14,18 @@ classification:
     - agent-frameworks
     - agent-skills
     - agent-memory
-    - cli
     - tool-use
     - automation
+  ecosystems: []
 
 project:
   name: Bub
   kind: framework
   summary: >-
-    A Python agent kernel and customizable application with model and tool
-    configuration, conversation storage, plugins, and channel integrations.
+    A Python agent kernel and customizable application with model and tool configuration, conversation storage, plugins, and channel integrations.
   best_for:
     - Developers building extensible agents that share conversations with people
-    - Teams that want explicit, replayable context rather than hidden session
-      state
+    - Teams that want explicit, replayable context rather than hidden session state
 
 key_features:
   - Python agent kernel with configurable model, tools, instructions, and storage
@@ -39,10 +37,8 @@ key_features:
 
 usage:
   interfaces:
-    - Python API
-    - CLI
-    - Telegram channel
-    - Docker container
+    - cli
+    - sdk
   installation:
     - Python package with optional app extra
     - official installation script
@@ -62,8 +58,7 @@ technology:
 license:
   spdx: Apache-2.0
   name: Apache License 2.0
-  notes: Includes the Apache-2.0 patent grant and its standard notice-retention
-    conditions.
+  notes: Includes the Apache-2.0 patent grant and its standard notice-retention conditions.
 
 status:
   lifecycle: active
@@ -72,18 +67,15 @@ status:
   latest_release_at: 2026-11-04
 
 strengths:
-  - Makes message processing and extension points visible instead of
-    framework-private
+  - Makes message processing and extension points visible instead of framework-private
   - Keeps human and agent interactions within the same runtime model
   - Allows channel adapters without changing the core turn pipeline
 
 caveats:
   - Requires Python 3.12 or newer and model configuration
   - The CLI and application dependencies require the app extra or app installer
-  - Extending behavior requires writing and packaging pluggy-compatible Python
-    plugins
-  - Telegram and other external channels require separate channel configuration
-    and credentials
+  - Extending behavior requires writing and packaging pluggy-compatible Python plugins
+  - Telegram and other external channels require separate channel configuration and credentials
 
 sources:
   - https://raw.githubusercontent.com/bubbuild/bub/ccf467857afb261fabee7e46ec9620dc5b55ee5b/README.md

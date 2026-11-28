@@ -20,7 +20,7 @@
     "sources"
   ],
   "properties": {
-    "schema_version": { "const": 2 },
+    "schema_version": { "const": 3 },
     "repository_id": { "type": "string", "pattern": "^github:[^/]+/[^/]+$" },
     "research": { "$ref": "#/$defs/research" },
     "classification": { "$ref": "#/$defs/classification" },
@@ -65,9 +65,10 @@
     "classification": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["primary_category", "topics"],
+      "required": ["primary_category", "topics", "ecosystems"],
       "properties": {
         "primary_category": { "type": ["string", "null"] },
+        "ecosystems": { "$ref": "#/$defs/uniqueStrings" },
         "topics": { "$ref": "#/$defs/uniqueStrings" }
       }
     },
@@ -79,11 +80,7 @@
         "name": { "type": "string", "minLength": 1 },
         "kind": {
           "type": ["string", "null"],
-          "enum": [
-            null, "application", "library", "framework", "cli", "service", "protocol",
-            "plugin", "starter-template", "curated-list", "documentation", "course",
-            "dataset", "model", "infrastructure", "monorepo", "other"
-          ]
+          "minLength": 1
         },
         "summary": { "$ref": "#/$defs/nullableString" },
         "best_for": { "$ref": "#/$defs/uniqueStrings" }

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:babycommando/entity-db
 research:
   state: complete
@@ -15,14 +15,13 @@ classification:
     - web
     - machine-learning
     - performance
+  ecosystems: []
 
 project:
   name: EntityDB
   kind: library
   summary: >-
-    A JavaScript browser library for persisting vector embeddings in IndexedDB
-    and searching them locally, with optional text embedding through
-    Transformers.js and experimental binary-vector query paths.
+    A JavaScript browser library for persisting vector embeddings in IndexedDB and searching them locally, with optional text embedding through Transformers.js and experimental binary-vector query paths.
   best_for:
     - Browser applications that need local vector storage without a server component
     - Prototypes or client-side search features that can use Transformers.js embeddings
@@ -36,8 +35,7 @@ key_features:
 
 usage:
   interfaces:
-    - JavaScript API
-    - browser IndexedDB storage
+    - sdk
   installation:
     - npm package (@babycommando/entity-db)
     - yarn package install
@@ -58,8 +56,7 @@ license:
   spdx: Apache-2.0
   name: Apache License 2.0
   notes: >-
-    Declared in the README and package manifest; the complete retained repository
-    tree contains no LICENSE file, so a repository copy of the license terms was not verified.
+    Declared in the README and package manifest; the complete retained repository tree contains no LICENSE file, so a repository copy of the license terms was not verified.
 
 status:
   lifecycle: unknown

@@ -7,18 +7,15 @@ analysis:
       - "typescript"
       - "nodejs"
     topics:
-      - "ai-agents"
-      - "llms"
-      - "cli"
-      - "code-generation"
+      - ai-agents
+      - llms
+      - code-generation
     use_cases:
       - "build-ai-products"
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the coding-agents category: A TypeScript monorepo for a multi-provider LLM API, tool-calling agent runtime, terminal UI library, and interactive coding-agent CLI.","source_type":"repository-file","url":"https://raw.githubusercontent.com/earendil-works/pi/9c4652688590abb836b40ebd1e4725ecf9a7c7d1/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Pi provides a unified multi-provider LLM API, an agent runtime with tool
-        calling and state management, an interactive coding-agent CLI, and a
-        terminal UI library."
+    - { "claim": "Primary purpose for the coding-agents category: A TypeScript monorepo for a multi-provider LLM API, tool-calling agent runtime, terminal UI library, and interactive coding-agent CLI.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/earendil-works/pi/9c4652688590abb836b40ebd1e4725ecf9a7c7d1/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Pi provides a unified multi-provider LLM API, an agent runtime with tool calling and state management, an interactive coding-agent CLI, and a terminal UI library."
       source_type: "repository-file"
       url: "https://github.com/earendil-works/pi/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -26,8 +23,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "A TypeScript agent harness with a unified LLM API and coding-agent CLI."
-    why_useful: "It supplies reusable agent runtime, tool-calling, terminal UI, and
-      multi-provider model components."
+    why_useful: "It supplies reusable agent runtime, tool-calling, terminal UI, and multi-provider model components."
 curation:
   confidence: null
   evidence: []

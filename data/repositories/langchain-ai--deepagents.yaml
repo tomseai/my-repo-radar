@@ -6,27 +6,23 @@ analysis:
     technologies:
       - "python"
     topics:
-      - "ai-agents"
-      - "agent-frameworks"
-      - "multi-agent"
+      - ai-agents
+      - agent-frameworks
+      - multi-agent
     use_cases:
       - "build-ai-products"
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the agent-frameworks category: An opinionated, extensible Python agent harness built on LangGraph that bundles planning, subagents, filesystem and shell tools, context management, persistent memory, human approval, skills, and pluggable model or sandbox backends.","source_type":"repository-file","url":"https://raw.githubusercontent.com/langchain-ai/deepagents/278a34d4a9358a4b461d4eb13c39df4a620191ae/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Deep Agents is an opinionated LangGraph-based agent harness with
-        subagents, filesystem and shell tools, context management, memory,
-        approvals, skills, and MCP support."
+    - { "claim": "Primary purpose for the agent-frameworks category: An opinionated, extensible Python agent harness built on LangGraph that bundles planning, subagents, filesystem and shell tools, context management, persistent memory, human approval, skills, and pluggable model or sandbox backends.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/langchain-ai/deepagents/278a34d4a9358a4b461d4eb13c39df4a620191ae/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Deep Agents is an opinionated LangGraph-based agent harness with subagents, filesystem and shell tools, context management, memory, approvals, skills, and MCP support."
       source_type: "repository-file"
       url: "https://github.com/langchain-ai/deepagents/blob/main/README.md"
       checked_at: "2026-07-20"
       confidence: "high"
   state: "complete"
   summary:
-    one_line: "A batteries-included Python harness for long-running agents with
-      subagents, memory, skills, and sandboxable tools."
-    why_useful: "It bundles common agent infrastructure behind extensible interfaces
-      instead of requiring teams to assemble each primitive."
+    one_line: "A batteries-included Python harness for long-running agents with subagents, memory, skills, and sandboxable tools."
+    why_useful: "It bundles common agent infrastructure behind extensible interfaces instead of requiring teams to assemble each primitive."
 curation:
   confidence: null
   evidence: []

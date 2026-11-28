@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:addyosmani/factory
 research:
   state: complete
@@ -21,14 +21,14 @@ classification:
     - github
     - automation
     - developer-productivity
+  ecosystems:
+    - claude-code
+    - codex
 project:
   name: Factory
-  kind: starter-template
+  kind: template
   summary: >-
-    A reference software-factory template and installer that adds a
-    repository-owned, human-governed delivery loop for Claude Code and Codex,
-    using GitHub issues and pull requests as the queue, deterministic gates,
-    independent verification, and human merge authority.
+    A reference software-factory template and installer that adds a repository-owned, human-governed delivery loop for Claude Code and Codex, using GitHub issues and pull requests as the queue, deterministic gates, independent verification, and human merge authority.
   best_for:
     - Teams introducing bounded coding-agent automation into an existing GitHub repository
     - Projects that need version-controlled agent policy, durable handoffs, and review back-pressure
@@ -40,10 +40,8 @@ key_features:
   - Keeps merges human-controlled and stops new work when the configured review queue is full
 usage:
   interfaces:
-    - shell installer
-    - Claude Code workflows and cloud routines
-    - Codex repository skills and instructions
-    - GitHub issues and pull requests
+    - cli
+    - agent-integration
   installation:
     - clone the repository and run install.sh --dry-run against a target Git repository
     - run install.sh, then configure the target repository's charter, gates, labels, and branch protection

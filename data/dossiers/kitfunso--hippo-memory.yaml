@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:kitfunso/hippo-memory
 research:
   state: complete
@@ -11,43 +11,35 @@ classification:
   topics:
     - agent-memory
     - ai-agents
-    - cli
     - mcp
     - local-first
     - self-hosted
     - multi-agent
-    - web-ui
     - open-source
+  ecosystems:
+    - codex
+    - openclaw
 project:
   name: Hippo
   kind: service
   summary: >-
-    A local-first, SQLite-backed memory system for AI agents that stores project
-    and global memories, retrieves context through a CLI, MCP, HTTP, and
-    integrations, and applies decay, retrieval strengthening, and sleep
-    consolidation to its memory layers.
+    A local-first, SQLite-backed memory system for AI agents that stores project and global memories, retrieves context through a CLI, MCP, HTTP, and integrations, and applies decay, retrieval strengthening, and sleep consolidation to its memory layers.
   best_for:
-    - Teams or individuals wanting persistent context across CLI agent tools and
-      projects
-    - Agent workflows that need inspectable local memory, recall, and session
-      handoffs
+    - Teams or individuals wanting persistent context across CLI agent tools and projects
+    - Agent workflows that need inspectable local memory, recall, and session handoffs
 key_features:
   - Buffer, episodic, and semantic memory layers with consolidation and decay
-  - CLI commands for initialization, recall, capture, import, snapshots, and
-    handoffs
+  - CLI commands for initialization, recall, capture, import, snapshots, and handoffs
   - Stdio MCP server plus HTTP API and an OpenClaw plugin
-  - Optional hybrid retrieval that combines BM25 with local or configured
-    embeddings
+  - Optional hybrid retrieval that combines BM25 with local or configured embeddings
   - Markdown mirrors alongside the SQLite store for inspection and Git tracking
-  - Cross-tool imports from ChatGPT exports, Claude files, Cursor rules,
-    Markdown, and text
+  - Cross-tool imports from ChatGPT exports, Claude files, Cursor rules, Markdown, and text
 usage:
   interfaces:
-    - CLI
-    - MCP server
-    - HTTP API
-    - local web dashboard
-    - OpenClaw plugin
+    - cli
+    - web
+    - agent-integration
+    - api
   installation:
     - npm global package
     - Python SDK
@@ -66,8 +58,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: The repository license grants the standard permissive MIT rights and
-    warranty disclaimer.
+  notes: The repository license grants the standard permissive MIT rights and warranty disclaimer.
 
 status:
   lifecycle: active
@@ -78,20 +69,14 @@ status:
 strengths:
   - Offers one local memory layer across several agent clients and projects
   - Makes recall explainable and persists both long-term and active-task context
-  - Supports a no-embedding BM25 fallback while allowing optional hybrid
-    retrieval
+  - Supports a no-embedding BM25 fallback while allowing optional hybrid retrieval
 
 caveats:
   - Requires Node.js 22.5 or later for the primary npm package
-  - Hippo init can create project stores, patch agent instruction files, alter a
-    detected Codex launcher, and install a daily runner unless disabled
-  - Embedding-backed retrieval is optional; without its optional packages it
-    falls back to BM25
-  - Published evaluation claims need careful reading because the repository
-    retracts a prior sequential-learning magnitude claim and reports no detected
-    goal-stack effect on its tested workloads
-  - The bundled Python SDK is a separate alpha-classified package that wraps the
-    HTTP API
+  - Hippo init can create project stores, patch agent instruction files, alter a detected Codex launcher, and install a daily runner unless disabled
+  - Embedding-backed retrieval is optional; without its optional packages it falls back to BM25
+  - Published evaluation claims need careful reading because the repository retracts a prior sequential-learning magnitude claim and reports no detected goal-stack effect on its tested workloads
+  - The bundled Python SDK is a separate alpha-classified package that wraps the HTTP API
 
 sources:
   - https://raw.githubusercontent.com/kitfunso/hippo-memory/cd5c89a3c4221049d1d9e603a77a65e16c3e9d4d/README.md

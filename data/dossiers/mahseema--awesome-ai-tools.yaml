@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:mahseema/awesome-ai-tools
 research:
   state: complete
@@ -9,17 +9,16 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - curated-lists
     - reference
     - llms
     - machine-learning
     - code-generation
+  ecosystems: []
 project:
   name: Awesome AI Tools
   kind: curated-list
   summary: >-
-    A Markdown directory of AI products and learning resources, grouped around
-    text, code, image, video, audio, marketing, phone, and general-purpose tools.
+    A Markdown directory of AI products and learning resources, grouped around text, code, image, video, audio, marketing, phone, and general-purpose tools.
   best_for:
     - Browsing categorized references to discover AI tools and models
     - Finding AI-focused developer and learning-resource lists
@@ -29,9 +28,7 @@ key_features:
   - Separate voice-cloning, music-generation, marketing, phone-agent, and learning-resource sections
   - Related-awesome-list links for AI models, coding tools, books, productivity, and workflow automation
 usage:
-  interfaces:
-    - GitHub Markdown README
-    - External hyperlinks to listed tools and resources
+  interfaces: []
   installation:
     - No installation; read README.md in a browser or cloned checkout
     - Follow a listed tool's own installation or access instructions
@@ -46,9 +43,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    The repository's own content is licensed under MIT, which permits use,
-    modification, distribution, sublicensing, and sale with the license notice;
-    the linked third-party tools and resources retain their own terms.
+    The repository's own content is licensed under MIT, which permits use, modification, distribution, sublicensing, and sale with the license notice; the linked third-party tools and resources retain their own terms.
 status:
   lifecycle: active
   archived: false

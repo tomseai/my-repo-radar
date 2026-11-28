@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:RayBytes/ChatMock
 research:
   state: complete
@@ -16,14 +16,13 @@ classification:
     - self-hosted
     - local-first
     - open-source
+  ecosystems: []
 
 project:
   name: ChatMock
   kind: service
   summary: >-
-    An MIT-licensed local compatibility server that signs in with a ChatGPT
-    account and exposes supported Codex models through OpenAI-compatible
-    responses and Ollama-compatible endpoints for other chat and coding tools.
+    An MIT-licensed local compatibility server that signs in with a ChatGPT account and exposes supported Codex models through OpenAI-compatible responses and Ollama-compatible endpoints for other chat and coding tools.
   best_for:
     - Developers connecting compatible local clients to their ChatGPT account
     - Tools that accept OpenAI-compatible or Ollama-compatible model endpoints
@@ -37,10 +36,9 @@ key_features:
 
 usage:
   interfaces:
-    - HTTP API
-    - WebSocket API
-    - CLI
-    - desktop GUI
+    - cli
+    - desktop
+    - api
   installation:
     - Homebrew
     - pipx or pip package
@@ -60,8 +58,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Permissive reuse is allowed when the copyright and permission notice are
-    retained; the software is provided without warranty.
+    Permissive reuse is allowed when the copyright and permission notice are retained; the software is provided without warranty.
 
 status:
   lifecycle: active
@@ -72,17 +69,13 @@ status:
 strengths:
   - Provides two documented compatibility surfaces for reuse in other clients
   - Keeps the default API listener on the local loopback address
-  - Exposes Codex-specific capabilities without requiring each client to
-    implement them
+  - Exposes Codex-specific capabilities without requiring each client to implement them
 
 caveats:
-  - The current README no longer describes a GUI download, although GUI
-    dependencies remain declared in the package manifest
-  - Requires signing in with a ChatGPT account before the local server can be
-    used
+  - The current README no longer describes a GUI download, although GUI dependencies remain declared in the package manifest
+  - Requires signing in with a ChatGPT account before the local server can be used
   - The project states that it is not affiliated with OpenAI
-  - Client behavior depends on its support for the documented OpenAI or Ollama
-    compatibility endpoints
+  - Client behavior depends on its support for the documented OpenAI or Ollama compatibility endpoints
 
 sources:
   - https://raw.githubusercontent.com/RayBytes/ChatMock/a26ef0a115db4d5822fbeab4fde36715b76bce41/README.md

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:johnpapa/ai-ready
 research:
   state: complete
@@ -17,34 +17,32 @@ classification:
     - pull-requests
     - mcp
     - developer-productivity
+  ecosystems:
+    - claude-code
+    - codex
+    - github-copilot
+    - cursor
 
 project:
   name: AI Ready
-  kind: plugin
+  kind: skill-or-plugin
   summary: >-
-    An Agent Skill that inspects a repository's code, workflows,
-    documentation, and review patterns, then reports on AI readiness and
-    proposes or creates repository-specific configuration for coding agents.
+    An Agent Skill that inspects a repository's code, workflows, documentation, and review patterns, then reports on AI readiness and proposes or creates repository-specific configuration for coding agents.
   best_for:
     - Maintainers preparing a repository for repeatable AI-agent contributions
-    - Teams that want agent instructions derived from their existing project
-      conventions
+    - Teams that want agent instructions derived from their existing project conventions
 
 key_features:
-  - Analyzes repository structure, manifests, tests, documentation, and existing
-    AI configuration
+  - Analyzes repository structure, manifests, tests, documentation, and existing AI configuration
   - Mines recent pull-request review comments for repeated team conventions
-  - Generates or audits AGENTS.md and GitHub Copilot instructions without
-    overwriting files
-  - Can prepare CI, issue and pull-request templates, contributing guidance, and
-    an MCP configuration
+  - Generates or audits AGENTS.md and GitHub Copilot instructions without overwriting files
+  - Can prepare CI, issue and pull-request templates, contributing guidance, and an MCP configuration
   - Produces an AI-readiness report based on eleven tracked repository assets
   - Supports monorepos with scoped instruction files and a maintenance matrix
 
 usage:
   interfaces:
-    - GitHub Copilot, Claude Code, Codex, Cursor, and compatible agent clients
-    - GitHub pull requests and issues
+    - agent-integration
   installation:
     - Install using the skills CLI
   setup: low
@@ -59,8 +57,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive license; the bundled text includes the standard warranty
-    disclaimer.
+  notes: Permissive license; the bundled text includes the standard warranty disclaimer.
 
 status:
   lifecycle: active
@@ -69,19 +66,14 @@ status:
   latest_release_at: 2026-09-05
 
 strengths:
-  - Uses the target repository's code and contribution history rather than
-    generic instruction templates
-  - Safe re-runs audit drift and propose changes instead of overwriting existing
-    files
-  - Covers both agent context and conventional contributor-facing project
-    metadata
+  - Uses the target repository's code and contribution history rather than generic instruction templates
+  - Safe re-runs audit drift and propose changes instead of overwriting existing files
+  - Covers both agent context and conventional contributor-facing project metadata
 
 caveats:
   - It is an Agent Skill and requires a compatible host agent
-  - GitHub-native discovery and PR-review mining depend on suitable GitHub
-    access and available history
-  - Generated recommendations still need maintainer review before they become
-    repository policy
+  - GitHub-native discovery and PR-review mining depend on suitable GitHub access and available history
+  - Generated recommendations still need maintainer review before they become repository policy
 
 sources:
   - https://raw.githubusercontent.com/johnpapa/ai-ready/c251292d2aaf264cd21ac624a98dc34a8baa6150/README.md

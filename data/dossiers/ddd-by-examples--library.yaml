@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:ddd-by-examples/library
 research:
   state: complete
@@ -8,7 +8,13 @@ research:
   confidence: high
 classification:
   primary_category: "learning-and-reference"
-  topics: ["learning","tutorials","reference","backend-development","testing"]
+  topics:
+    - learning
+    - tutorials
+    - reference
+    - backend-development
+    - testing
+  ecosystems: []
 project:
   name: DDD by Examples Library
   kind: application
@@ -22,12 +28,13 @@ key_features:
   - Domain events with immediate and eventual consistency examples
   - Behavioral and architecture tests
 usage:
-  interfaces: [source code, documentation, HTTP service]
-  installation: [build with Maven, Docker build]
+  interfaces:
+    - api
+  installation: [ build with Maven, Docker build ]
   setup: moderate
 technology:
-  languages: [Java, Groovy]
-  notable_components: [Spring Boot, Maven, Vavr, ArchUnit]
+  languages: [ Java, Groovy ]
+  notable_components: [ Spring Boot, Maven, Vavr, ArchUnit ]
 license:
   spdx: MIT
   name: MIT License

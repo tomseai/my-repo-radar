@@ -5,27 +5,23 @@ analysis:
     state: "provisional"
     technologies: []
     topics:
-      - "learning"
-      - "llms"
-      - "open-source"
+      - learning
+      - llms
+      - open-source
     use_cases:
       - "build-ai-products"
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: A practitioner-oriented Markdown collection of reusable generative-AI system patterns, explaining when to use a pattern, how to apply it, and relevant tradeoffs or failure cases. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/innowhyte/gen-ai-patterns/9a5671c230f365a6ed802837bbfb9c03f1276504/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Gen-AI Patterns is a practical collection of reusable patterns for
-        building generative-AI systems, covering areas such as chunking,
-        context, evaluation, orchestration, retrieval, and query optimization."
+    - { "claim": "Primary purpose for the learning-and-reference category: A practitioner-oriented Markdown collection of reusable generative-AI system patterns, explaining when to use a pattern, how to apply it, and relevant tradeoffs or failure cases. The learning topic identifies its instructional, tutoring, or educational-reference purpose.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/innowhyte/gen-ai-patterns/9a5671c230f365a6ed802837bbfb9c03f1276504/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Gen-AI Patterns is a practical collection of reusable patterns for building generative-AI systems, covering areas such as chunking, context, evaluation, orchestration, retrieval, and query optimization."
       source_type: "repository-file"
       url: "https://github.com/innowhyte/gen-ai-patterns/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "A practical reference collection of patterns for building
-      generative-AI systems."
-    why_useful: "It groups implementation-oriented guidance by common GenAI system
-      concerns, including retrieval, context, orchestration, and evaluation."
+    one_line: "A practical reference collection of patterns for building generative-AI systems."
+    why_useful: "It groups implementation-oriented guidance by common GenAI system concerns, including retrieval, context, orchestration, and evaluation."
 curation:
   confidence: null
   evidence: []

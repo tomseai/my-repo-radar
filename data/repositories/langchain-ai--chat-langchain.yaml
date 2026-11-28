@@ -8,28 +8,22 @@ analysis:
       - "typescript"
       - "nextjs"
     topics:
-      - "ai-agents"
-      - "chat-ui"
-      - "search"
+      - ai-agents
+      - chat-ui
+      - search
     use_cases:
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: A documentation assistant for LangChain, LangGraph, and LangSmith that combines managed agent deployment, documentation and support-base search, on-topic guardrails, URL validation, and a Next.js public chat interface.","source_type":"repository-file","url":"https://raw.githubusercontent.com/langchain-ai/chat-langchain/c749660383669548b356dfdf6eeb5f2ee6ac9838/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Chat LangChain is a managed documentation assistant agent for answering
-        questions about LangChain, LangGraph, and LangSmith; it searches
-        official documentation and a support knowledge base and includes a
-        Next.js public chat frontend."
+    - { "claim": "Primary purpose for the learning-and-reference category: A documentation assistant for LangChain, LangGraph, and LangSmith that combines managed agent deployment, documentation and support-base search, on-topic guardrails, URL validation, and a Next.js public chat interface.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/langchain-ai/chat-langchain/c749660383669548b356dfdf6eeb5f2ee6ac9838/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Chat LangChain is a managed documentation assistant agent for answering questions about LangChain, LangGraph, and LangSmith; it searches official documentation and a support knowledge base and includes a Next.js public chat frontend."
       source_type: "repository-file"
       url: "https://github.com/langchain-ai/chat-langchain/blob/master/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "complete"
   summary:
-    one_line: "A documentation assistant agent for answering questions about
-      LangChain, LangGraph, and LangSmith."
-    why_useful: "It demonstrates a production-oriented agent that combines
-      documentation search, support knowledge-base search, guardrails, and a web
-      chat interface."
+    one_line: "A documentation assistant agent for answering questions about LangChain, LangGraph, and LangSmith."
+    why_useful: "It demonstrates a production-oriented agent that combines documentation search, support knowledge-base search, guardrails, and a web chat interface."
 curation:
   confidence: null
   evidence: []

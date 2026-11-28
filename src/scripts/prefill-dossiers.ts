@@ -192,7 +192,7 @@ function makeDossier(record: InventoryRecord, manifest: BundleManifest): Record<
     ? snapshot.license_spdx
     : null;
   return {
-    schema_version: 2,
+    schema_version: 3,
     repository_id: record.id,
     research: {
       state: "queued",
@@ -202,6 +202,7 @@ function makeDossier(record: InventoryRecord, manifest: BundleManifest): Record<
       confidence: null,
     },
     classification: {
+      ecosystems: [],
       primary_category: record.analysis.classification.primary_category,
       topics: record.analysis.classification.topics,
     },

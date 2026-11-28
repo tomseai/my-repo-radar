@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:markmap/markmap
 research:
   state: complete
@@ -11,15 +11,12 @@ classification:
   topics:
     - visualization
     - documentation
-    - libraries
-    - cli
-    - web-ui
+  ecosystems: []
 project:
   name: Markmap
-  kind: monorepo
+  kind: library
   summary: >-
-    A set of tools and libraries that turn Markdown headings and lists
-    into interactive mind maps for the web, applications, and command line.
+    A set of tools and libraries that turn Markdown headings and lists into interactive mind maps for the web, applications, and command line.
   best_for:
     - Visualizing structured Markdown notes and documents
     - Embedding interactive mind maps into web tools
@@ -31,10 +28,10 @@ key_features:
   - Web component and modular parsing, rendering, and viewing packages
 usage:
   interfaces:
-    - browser editor
-    - CLI
-    - JavaScript API and web component
-    - VS Code extension
+    - cli
+    - web
+    - ide
+    - sdk
   installation:
     - browser editor
     - npm packages

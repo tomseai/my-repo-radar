@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:DrCatHicks/learning-opportunities
 research:
   state: complete
@@ -8,24 +8,33 @@ research:
   confidence: high
 classification:
   primary_category: "learning-and-reference"
-  topics: ["learning","agent-skills","coding-agents","tutorials","developer-productivity"]
+  topics:
+    - learning
+    - agent-skills
+    - coding-agents
+    - tutorials
+    - developer-productivity
+  ecosystems:
+    - claude-code
+    - codex
 project:
   name: Learning Opportunities
-  kind: plugin
+  kind: skill-or-plugin
   summary: An agent skill offering short interactive exercises grounded in a developer's AI-assisted coding work.
-  best_for: [Developers seeking deliberate practice while using Claude Code or Codex]
+  best_for: [ Developers seeking deliberate practice while using Claude Code or Codex ]
 key_features:
   - Optional exercises using prediction, generation, tracing, debugging, and retrieval
   - Adapts exercises to project work and pauses for learner input
   - Optional post-commit prompting companion
   - Repository orientation skill and team measurement playbook
 usage:
-  interfaces: [Claude Code plugin, Codex plugin]
-  installation: [plugin marketplace]
+  interfaces:
+    - agent-integration
+  installation: [ plugin marketplace ]
   setup: low
 technology:
-  languages: [Shell]
-  notable_components: [Claude Code, Codex]
+  languages: [ Shell ]
+  notable_components: [ Claude Code, Codex ]
 license:
   spdx: CC-BY-4.0
   name: Creative Commons Attribution 4.0 International

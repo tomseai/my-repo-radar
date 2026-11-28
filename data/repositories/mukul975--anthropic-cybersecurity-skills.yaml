@@ -6,28 +6,23 @@ analysis:
     technologies:
       - "python"
     topics:
-      - "ai-agents"
-      - "llms"
-      - "open-source"
+      - ai-agents
+      - llms
+      - open-source
     use_cases:
       - "secure-software"
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the security-and-safety category: An independent, agentskills.io-format library of cybersecurity workflows for AI agents, spanning defensive, investigative, governance, and authorized offensive-security work.","source_type":"repository-file","url":"https://raw.githubusercontent.com/mukul975/Anthropic-Cybersecurity-Skills/54a798831d2266a3ca61ce68a7acb80b81160d57/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Anthropic Cybersecurity Skills is an open-source library of structured
-        cybersecurity skills for AI agents, covering 29 security domains and
-        mapping skills to MITRE ATT&CK, NIST CSF, MITRE ATLAS, D3FEND, NIST AI
-        RMF, and MITRE F3."
+    - { "claim": "Primary purpose for the security-and-safety category: An independent, agentskills.io-format library of cybersecurity workflows for AI agents, spanning defensive, investigative, governance, and authorized offensive-security work.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/mukul975/Anthropic-Cybersecurity-Skills/54a798831d2266a3ca61ce68a7acb80b81160d57/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Anthropic Cybersecurity Skills is an open-source library of structured cybersecurity skills for AI agents, covering 29 security domains and mapping skills to MITRE ATT&CK, NIST CSF, MITRE ATLAS, D3FEND, NIST AI RMF, and MITRE F3."
       source_type: "repository-file"
-      url: "https://github.com/mukul975/Anthropic-Cybersecurity-Skills/blob/main/READ\
-        ME.md"
+      url: "https://github.com/mukul975/Anthropic-Cybersecurity-Skills/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "complete"
   summary:
     one_line: "An open-source library of structured cybersecurity skills for AI agents."
-    why_useful: "It provides mapped, step-by-step security workflows for authorized
-      defense, investigation, testing, and education scenarios."
+    why_useful: "It provides mapped, step-by-step security workflows for authorized defense, investigation, testing, and education scenarios."
 curation:
   confidence: null
   evidence: []
@@ -43,11 +38,7 @@ import:
     archived: false
     created_at: 2026-02-25T09:47:50Z
     default_branch: main
-    description: "817 structured cybersecurity skills for AI agents · Mapped to 6
-      frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF &
-      MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code,
-      GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29
-      security domains · Apache 2.0"
+    description: "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0"
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

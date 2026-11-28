@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:davis7dotsh/better-context
 research:
   state: complete
@@ -13,16 +13,13 @@ classification:
     - agent-skills
     - codebase-search
     - context-engineering
-    - cli
-    - web-ui
+  ecosystems: []
 
 project:
   name: btca (Better Context)
-  kind: monorepo
+  kind: skill-or-plugin
   summary: >-
-    An evolving coding-agent context tool whose current documented local form is
-    a skill that clones and searches library and framework source code; the
-    repository also contains CLI, server, web, sandbox, and documentation packages.
+    An evolving coding-agent context tool whose current documented local form is a skill that clones and searches library and framework source code; the repository also contains CLI, server, web, sandbox, and documentation packages.
   best_for:
     - Giving a compatible coding agent repository-derived context for library or framework questions
     - Trying the documented btca skill while tracking an in-progress local-product rewrite
@@ -36,10 +33,10 @@ key_features:
 
 usage:
   interfaces:
-    - Coding-agent skill
-    - CLI
-    - Web application
-    - Server API package
+    - cli
+    - web
+    - agent-integration
+    - api
   installation:
     - Run the documented npx skills add command for the btca-local skill
     - Invoke the installed skill through a compatible coding agent
@@ -60,9 +57,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    The repository is MIT-licensed, allowing use, modification, distribution,
-    sublicensing, and sale when the copyright and permission notice are retained;
-    it is provided without warranty.
+    The repository is MIT-licensed, allowing use, modification, distribution, sublicensing, and sale when the copyright and permission notice are retained; it is provided without warranty.
 
 status:
   lifecycle: active

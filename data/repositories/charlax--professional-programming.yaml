@@ -8,20 +8,19 @@ analysis:
     state: "confirmed"
     primary_category: "learning-and-reference"
     topics:
-      - "learning"
-      - "curated-lists"
-      - "reference"
-      - "developer-productivity"
-      - "code-review"
-      - "testing"
+      - learning
+      - reference
+      - developer-productivity
+      - code-review
+      - testing
     use_cases:
       - "learn-and-reference"
       - "improve-developer-workflow"
     technologies: []
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: An opinionated collection of books, articles, talks, and practical references for improving software engineering practice. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/charlax/professional-programming/b1813b88f595f9a29031f46b3ddd31e3f0c34e1f/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - {"claim":"An opinionated collection of books, articles, talks, and practical references for improving software engineering practice. Topic-organized links spanning technical and professional engineering skills; Highlighted books and articles provide starting points; Covers code review, testing, debugging, architecture, and team communication","source_type":"repository-file","url":"https://raw.githubusercontent.com/charlax/professional-programming/b1813b88f595f9a29031f46b3ddd31e3f0c34e1f/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - {"claim":"Contribution guidelines explain the selective curation approach","source_type":"repository-file","url":"https://raw.githubusercontent.com/charlax/professional-programming/b1813b88f595f9a29031f46b3ddd31e3f0c34e1f/CONTRIBUTING.md","checked_at":"2026-11-28","confidence":"high"}
+    - { "claim": "Primary purpose for the learning-and-reference category: An opinionated collection of books, articles, talks, and practical references for improving software engineering practice. The learning topic identifies its instructional, tutoring, or educational-reference purpose.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/charlax/professional-programming/b1813b88f595f9a29031f46b3ddd31e3f0c34e1f/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - { "claim": "An opinionated collection of books, articles, talks, and practical references for improving software engineering practice. Topic-organized links spanning technical and professional engineering skills; Highlighted books and articles provide starting points; Covers code review, testing, debugging, architecture, and team communication", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/charlax/professional-programming/b1813b88f595f9a29031f46b3ddd31e3f0c34e1f/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - { "claim": "Contribution guidelines explain the selective curation approach", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/charlax/professional-programming/b1813b88f595f9a29031f46b3ddd31e3f0c34e1f/CONTRIBUTING.md", "checked_at": "2026-11-28", "confidence": "high" }
 curation:
   confidence: null
   evidence: []

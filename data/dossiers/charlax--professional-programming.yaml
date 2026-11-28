@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: "github:charlax/professional-programming"
 research:
   state: "complete"
@@ -9,12 +9,12 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - "learning"
-    - "curated-lists"
-    - "reference"
-    - "developer-productivity"
-    - "code-review"
-    - "testing"
+    - learning
+    - reference
+    - developer-productivity
+    - code-review
+    - testing
+  ecosystems: []
 project:
   name: "Professional Programming"
   kind: "curated-list"
@@ -28,8 +28,7 @@ key_features:
   - "Covers code review, testing, debugging, architecture, and team communication"
   - "Contribution guidelines explain the selective curation approach"
 usage:
-  interfaces:
-    - "GitHub Markdown documentation"
+  interfaces: []
   installation:
     - "Read the repository online or clone the Markdown files"
   setup: "low"

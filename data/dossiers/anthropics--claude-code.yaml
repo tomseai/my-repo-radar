@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:anthropics/claude-code
 
 research:
@@ -13,19 +13,18 @@ classification:
   topics:
     - ai-agents
     - coding-agents
-    - cli
-    - terminal
     - git
     - code-generation
     - developer-productivity
     - agent-skills
+  ecosystems:
+    - claude-code
 
 project:
   name: Claude Code
-  kind: cli
+  kind: application
   summary: >-
-    An Anthropic agentic coding tool that works with a codebase through
-    natural-language commands in the terminal, IDEs, and GitHub.
+    An Anthropic agentic coding tool that works with a codebase through natural-language commands in the terminal, IDEs, and GitHub.
   best_for:
     - Developers who want an interactive coding agent in their existing workflow
     - Teams that need managed Claude Code settings and plugin extensions
@@ -40,10 +39,9 @@ key_features:
 
 usage:
   interfaces:
-    - CLI
-    - terminal
-    - IDE integration
-    - GitHub integration
+    - cli
+    - ide
+    - agent-integration
   installation:
     - official installer script
     - Homebrew cask
@@ -62,8 +60,7 @@ technology:
 license:
   spdx: null
   name: Proprietary; Anthropic Commercial Terms of Service
-  notes: The repository states all rights are reserved; use is subject to
-    Anthropic's commercial terms.
+  notes: The repository states all rights are reserved; use is subject to Anthropic's commercial terms.
 
 status:
   lifecycle: active
@@ -72,17 +69,13 @@ status:
   latest_release_at: 2026-11-20
 
 strengths:
-  - Integrates an agentic coding workflow across terminal, IDE, and GitHub
-    surfaces
-  - Provides frequent, detailed release notes and enterprise configuration
-    examples
+  - Integrates an agentic coding workflow across terminal, IDE, and GitHub surfaces
+  - Provides frequent, detailed release notes and enterprise configuration examples
 
 caveats:
   - It is not released under an open-source license
-  - Usage data and feedback collection are described in the project's data-use
-    policy
-  - npm installation is explicitly deprecated in favor of other installation
-    methods
+  - Usage data and feedback collection are described in the project's data-use policy
+  - npm installation is explicitly deprecated in favor of other installation methods
 
 sources:
   - https://raw.githubusercontent.com/anthropics/claude-code/1006c2e4f783f016963fb290d3eb4afaa2d448b1/README.md

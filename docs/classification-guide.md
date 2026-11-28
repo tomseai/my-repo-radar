@@ -2,8 +2,8 @@
 
 The catalog covers all public repositories starred by tomseai, not just AI.
 Classification describes purpose and capabilities, not quality or popularity.
-Controlled values live in [data/taxonomy.yaml](../data/taxonomy.yaml), version 2.
-The dossier structure remains version 2.
+Controlled values live in [data/taxonomy.yaml](../data/taxonomy.yaml), version 3.
+The dossier structure is version 3.
 
 ## Classification fields
 
@@ -11,6 +11,9 @@ The dossier structure remains version 2.
 |---|---|---|
 | primary_category | What does the project primarily help someone accomplish? | Exactly one after review |
 | topics | Which capabilities or properties help users find it? | Multiple, without an arbitrary limit |
+| project.kind | What form does the primary deliverable take? | One, or null pending review |
+| usage.interfaces | How can someone interact with the deliverable? | Multiple; [] when none is established |
+| ecosystems | Which named AI products does it directly belong to, integrate with, or teach? | Multiple; [] when none is established |
 | use_cases | What practical outcomes does it support? | Multiple |
 | technologies | Which implementation ecosystems are central? | Multiple |
 
@@ -68,8 +71,61 @@ do not necessarily have an instructional purpose.
 
 Prefer specific topics when supported; ai-agents can coexist with coding-agents
 for discovery. MCP is a protocol topic, not evidence of native integration with
-every MCP client. Existing interface and resource-form topics remain valid;
-their normalization into separate axes is a later migration.
+every MCP client. Interface and resource-form labels are separate axes, not topics.
+Keep semantic topics such as chat-ui, generative-ui, documentation, tutorials,
+reference and desktop-development: these describe capabilities or subject matter.
+
+## Kind
+
+Choose the primary deliverable, not the repository's directory layout:
+
+- application: primarily used by a human, including terminal tools and dashboards;
+- service: primarily consumed by another program, including gateways and databases;
+- library: imported building blocks; framework: a programmable application/runtime structure;
+- language: a language or DSL and its compiler/toolchain (BAML, Bend, LikeC4);
+- skill-or-plugin: installable skills, hooks, rules or host extensions;
+- mcp-server: primarily a server exposing tools to MCP clients; a product merely
+  offering an optional MCP endpoint keeps its primary kind;
+- template: a starter/reference project intended to be copied and adapted;
+- specification: a normative protocol/specification, even with reference SDKs;
+- curated-list: primarily discovery links or independent examples;
+- guide: sequenced instruction or a practical explanatory guide;
+- reference: a book, lookup resource, captured material or explanatory collection;
+- model or dataset: the primary reusable artifact is trained weights or data.
+
+An administrative dashboard alone does not turn a service into an application.
+Conversely, Langfuse and Opik primarily help people inspect and evaluate traces,
+so both are applications. A package collection can be a library; monorepo is not
+a kind. CLI is an interface, not a kind. Spec Kit is an application with an agent
+integration, not merely a template; BAML is not an agent framework.
+
+## Interfaces
+
+Normalize the existing usage.interfaces field; do not create a parallel field.
+Use cli, tui, web, desktop, mobile, ide, agent-integration, sdk, and api.
+SDK means an importable in-process API/library; API means a network/service or
+inter-process endpoint. Agent integration includes installable skills/hooks and
+MCP/ACP endpoints. A generic MCP endpoint does not establish any named ecosystem.
+Mobile means a native/companion mobile app, not merely a responsive website.
+Documentation, screenshots, illustrative examples and development scripts are
+not automatically shipped interfaces. Use [] for reading-only resources or when
+none of these interaction surfaces is established, never an invented `none` value.
+
+## Ecosystems
+
+Use a simple classification.ecosystems list. An association means the product
+itself, a documented product-specific integration/adapter, or content specifically
+about that product. It does not imply official endorsement or universal support;
+preview and platform limitations remain in caveats.
+
+Do not infer an ecosystem from GitHub tags, a comparison, a model name, a fork's
+ancestry, generic CLI/MCP compatibility, or a passing mention. Ollama and Vercel
+AI SDK qualify when a concrete integration is documented; TypeScript, React and
+Postgres remain implementation technologies. Empty means not established, not
+proof of incompatibility. The list is deliberately not an exhaustive integration
+matrix. Cite the supporting pinned source; retain the date of that source review.
+New ecosystems require a documented cluster and a targeted backfill, not a full
+catalogue re-research. Workers propose vocabulary changes to the root.
 
 ## Use cases and technologies
 
@@ -102,7 +158,7 @@ collection when a focused consistency check is enough.
 
 ## Migration scope
 
-Taxonomy v2 changes categories and adds learning. It does not normalize
-project.kind or usage.interfaces, or introduce ecosystems. In the later kind
-pass, application primarily serves a human, service primarily a program; a
-helper administration UI alone does not decide the distinction.
+Taxonomy v2 changed purpose categories and added learning. Version 3 separates
+kind, interfaces and ecosystems and removes duplicate form/interface topics.
+The normalization reuses reviewed evidence; it is not a fresh upstream metadata
+or release audit. Source commits, imported facts and curation stay unchanged.

@@ -6,27 +6,23 @@ analysis:
     technologies:
       - "csharp"
     topics:
-      - "automation"
-      - "observability"
-      - "open-source"
+      - automation
+      - observability
+      - open-source
     use_cases:
       - "build-backend-services"
       - "ship-and-operate-software"
   evidence:
-    - {"claim":"Primary purpose for the infrastructure-and-ops category: A multi-language, code-first toolchain for defining, running, observing, and deploying distributed applications and their connected resources.","source_type":"repository-file","url":"https://raw.githubusercontent.com/microsoft/aspire/2183e1634278e3701b95cbd6099c5de8edef77e0/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Aspire is a multi-language, code-first toolchain for building, running,
-        and deploying distributed applications; its CLI runs applications
-        locally and exposes OpenTelemetry-based observability."
+    - { "claim": "Primary purpose for the infrastructure-and-ops category: A multi-language, code-first toolchain for defining, running, observing, and deploying distributed applications and their connected resources.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/microsoft/aspire/2183e1634278e3701b95cbd6099c5de8edef77e0/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Aspire is a multi-language, code-first toolchain for building, running, and deploying distributed applications; its CLI runs applications locally and exposes OpenTelemetry-based observability."
       source_type: "repository-file"
       url: "https://github.com/microsoft/aspire/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "A code-first toolchain for developing, observing, and deploying
-      distributed applications."
-    why_useful: "It describes application topology in code, runs it locally, and
-      carries the same definition into deployment."
+    one_line: "A code-first toolchain for developing, observing, and deploying distributed applications."
+    why_useful: "It describes application topology in code, runs it locally, and carries the same definition into deployment."
 curation:
   confidence: null
   evidence: []

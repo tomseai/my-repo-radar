@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:statelyai/agent
 research:
   state: complete
@@ -17,12 +17,12 @@ classification:
     - observability
     - evaluation
     - testing
+  ecosystems: []
 project:
   name: Stately Agent
   kind: framework
   summary: >-
-    A TypeScript framework for representing LLM-agent control flow as XState
-    machines whose typed states, guards, and events constrain the actions a model may propose.
+    A TypeScript framework for representing LLM-agent control flow as XState machines whose typed states, guards, and events constrain the actions a model may propose.
   best_for:
     - Teams that need inspectable, resumable agent workflows with explicit legal transitions
     - Developers testing agent control flow independently from live model calls
@@ -33,8 +33,7 @@ key_features:
   - Includes scripted executors, evaluation tooling, observability, budgets, and reusable patterns
 usage:
   interfaces:
-    - TypeScript library
-    - XState machine definitions
+    - sdk
   installation:
     - pnpm add @statelyai/agent@alpha xstate@alpha zod ai
     - source checkout

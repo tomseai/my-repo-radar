@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:Significant-Gravitas/AutoGPT
 research:
   state: complete
@@ -15,33 +15,27 @@ classification:
     - agent-skills
     - automation
     - self-hosted
-    - web-ui
     - multi-provider
     - mcp
+  ecosystems: []
 project:
   name: AutoGPT
-  kind: monorepo
-  summary: An AI-agent platform for briefing specialist agents in conversation,
-    delegating work through a coordinator, and building recurring workflows. It
-    offers paid hosting and Docker-based self-hosting.
+  kind: application
+  summary: An AI-agent platform for briefing specialist agents in conversation, delegating work through a coordinator, and building recurring workflows. It offers paid hosting and Docker-based self-hosting.
   best_for:
     - Teams delegating recurring work to configurable specialist agents
-    - Builders defining repeatable tasks with connected applications and a
-      visual workflow editor
+    - Builders defining repeatable tasks with connected applications and a visual workflow editor
 key_features:
   - Otto routes a brief to specialist agents and brings their work back
-  - Specialists can be customized with instructions, skills, context, and
-    connected apps
-  - Routines enable recurring work; account access and spending controls can be
-    configured
+  - Specialists can be customized with instructions, skills, context, and connected apps
+  - Routines enable recurring work; account access and spending controls can be configured
   - Visual workflow builder supports connected blocks and branch logic
-  - Marketplace workflows can be adapted, and an API and MCP server expose
-    workflow operations
+  - Marketplace workflows can be adapted, and an API and MCP server expose workflow operations
 usage:
   interfaces:
-    - Web workspace and visual workflow builder
-    - API and MCP server
-    - AutoGPT Classic standalone agent
+    - web
+    - agent-integration
+    - api
   installation:
     - Hosted platform signup
     - Single-container Docker image
@@ -59,9 +53,7 @@ technology:
 license:
   spdx: null
   name: PolyForm Shield License 1.0.0 and MIT License
-  notes: The autogpt_platform directory is under PolyForm Shield 1.0.0, which
-    prohibits providing a competing product; classic and the rest of the
-    repository are MIT-licensed. Confirm the path-specific terms before reuse.
+  notes: The autogpt_platform directory is under PolyForm Shield 1.0.0, which prohibits providing a competing product; classic and the rest of the repository are MIT-licensed. Confirm the path-specific terms before reuse.
 status:
   lifecycle: active
   archived: false
@@ -72,16 +64,11 @@ strengths:
   - Provides both hosted and self-managed deployments
   - Supports specialist customization and reusable workflow templates
 caveats:
-  - Self-hosting requires Docker, configuration, model API keys, and ongoing
-    operations
+  - Self-hosting requires Docker, configuration, model API keys, and ongoing operations
   - The managed platform is paid and charges for agent usage
-  - License obligations differ by repository path; platform code is not
-    generally permissive
-  - The latest published primary-project entry in the retained evidence is
-    autogpt-platform-beta-v0.12.0 (2026-11-19). The stable release fields are
-    unset.
-  - AutoGPT Classic is a separate legacy surface within the monorepo and should
-    be evaluated separately
+  - License obligations differ by repository path; platform code is not generally permissive
+  - The latest published primary-project entry in the retained evidence is autogpt-platform-beta-v0.12.0 (2026-11-19). The stable release fields are unset.
+  - AutoGPT Classic is a separate legacy surface within the monorepo and should be evaluated separately
 sources:
   - https://raw.githubusercontent.com/Significant-Gravitas/AutoGPT/dd0b5f73266ea5f3dfab37ebccd93049af58e106/README.md
   - https://raw.githubusercontent.com/Significant-Gravitas/AutoGPT/dd0b5f73266ea5f3dfab37ebccd93049af58e106/LICENSE

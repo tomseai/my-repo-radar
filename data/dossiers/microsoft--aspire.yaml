@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:microsoft/aspire
 research:
   state: complete
@@ -10,41 +10,35 @@ research:
 classification:
   primary_category: "infrastructure-and-ops"
   topics:
-    - frameworks
-    - cli
     - observability
     - deployment
     - cloud
     - containers
     - developer-productivity
+  ecosystems: []
 
 project:
   name: aspire
   kind: framework
   summary: >-
-    A multi-language, code-first toolchain for defining, running, observing, and
-    deploying distributed applications and their connected resources.
+    A multi-language, code-first toolchain for defining, running, observing, and deploying distributed applications and their connected resources.
   best_for:
-    - Teams developing distributed applications with services and dependent
-      resources
-    - Workflows that need local orchestration and OpenTelemetry-based
-      observability
+    - Teams developing distributed applications with services and dependent resources
+    - Workflows that need local orchestration and OpenTelemetry-based observability
 
 key_features:
-  - Code-defined services, frontends, containers, databases, caches, and
-    connections
+  - Code-defined services, frontends, containers, databases, caches, and connections
   - CLI that runs the defined application locally
   - OpenTelemetry-based observability
   - Deployment from the same application definition
-  - AppHost SDK, dashboard, service-discovery infrastructure, templates, and
-    integrations
+  - AppHost SDK, dashboard, service-discovery infrastructure, templates, and integrations
   - Included Visual Studio Code extension
 
 usage:
   interfaces:
-    - CLI
-    - dashboard
-    - Visual Studio Code extension
+    - cli
+    - web
+    - ide
   installation:
     - official Windows PowerShell installer
     - official Linux and macOS shell installer
@@ -72,19 +66,14 @@ status:
   latest_release_at: 2026-11-18
 
 strengths:
-  - A single code definition connects local development, observability, and
-    deployment
+  - A single code definition connects local development, observability, and deployment
   - Supports multiple application languages and resource types
-  - Packages orchestration, service discovery, integrations, and developer
-    tooling together
+  - Packages orchestration, service discovery, integrations, and developer tooling together
 
 caveats:
-  - The retained sources do not establish universal deployment-target
-    compatibility
-  - Third-party containers used through resource integrations require
-    independent security and suitability review
-  - The repository spans several components, so source contribution setup is
-    broader than installing the CLI
+  - The retained sources do not establish universal deployment-target compatibility
+  - Third-party containers used through resource integrations require independent security and suitability review
+  - The repository spans several components, so source contribution setup is broader than installing the CLI
 
 sources:
   - https://raw.githubusercontent.com/microsoft/aspire/2183e1634278e3701b95cbd6099c5de8edef77e0/README.md

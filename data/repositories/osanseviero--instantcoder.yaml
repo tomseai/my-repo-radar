@@ -6,16 +6,15 @@ analysis:
     technologies:
       - "typescript"
     topics:
-      - "llms"
-      - "code-generation"
-      - "web"
-      - "open-source"
+      - llms
+      - code-generation
+      - web
+      - open-source
     use_cases:
       - "build-web-applications"
   evidence:
-    - {"claim":"Primary purpose for the coding-agents category: A small Next.js prompt-to-app project that sends a user prompt to the Gemini API and presents generated code in a Sandpack sandbox; the retained README says it is fully based on the llamacoder project and links a hosted demo.","source_type":"repository-file","url":"https://raw.githubusercontent.com/osanseviero/InstantCoder/f5cf516170ce6fadaabac9ee5ce3a45374398a9b/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "InstantCoder generates small applications from a single prompt using the
-        Gemini API and is based on the llamacoder project."
+    - { "claim": "Primary purpose for the coding-agents category: A small Next.js prompt-to-app project that sends a user prompt to the Gemini API and presents generated code in a Sandpack sandbox; the retained README says it is fully based on the llamacoder project and links a hosted demo.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/osanseviero/InstantCoder/f5cf516170ce6fadaabac9ee5ce3a45374398a9b/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "InstantCoder generates small applications from a single prompt using the Gemini API and is based on the llamacoder project."
       source_type: "repository-file"
       url: "https://github.com/osanseviero/InstantCoder/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -23,8 +22,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "A Gemini-powered tool for generating small applications from one prompt."
-    why_useful: "It provides a simple prompt-to-app workflow that can be tried
-      through its hosted demo."
+    why_useful: "It provides a simple prompt-to-app workflow that can be tried through its hosted demo."
 curation:
   confidence: null
   evidence: []

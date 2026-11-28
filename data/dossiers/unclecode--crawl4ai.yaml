@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:unclecode/crawl4ai
 research:
   state: complete
@@ -13,18 +13,17 @@ classification:
     - web-scraping
     - llms
     - web
-    - cli
     - browser-automation
     - document-processing
     - self-hosted
     - open-source
+  ecosystems: []
 
 project:
   name: Crawl4AI
   kind: library
   summary: >-
-    A Python crawler and scraper that uses browser automation to turn web pages
-    into LLM-ready Markdown or structured data for agents, RAG, and pipelines.
+    A Python crawler and scraper that uses browser automation to turn web pages into LLM-ready Markdown or structured data for agents, RAG, and pipelines.
   best_for:
     - Python projects that need controllable asynchronous web extraction
     - Preparing crawled web content for LLM, RAG, or structured-data workflows
@@ -39,10 +38,9 @@ key_features:
 
 usage:
   interfaces:
-    - Python API
-    - CLI
-    - local HTTP API
-    - hosted Crawl4AI Cloud API
+    - cli
+    - sdk
+    - api
   installation:
     - PyPI package
     - source checkout
@@ -63,9 +61,7 @@ license:
   spdx: null
   name: Apache License 2.0 with an additional attribution requirement
   notes: >-
-    The retained LICENSE includes Apache 2.0 text but additionally requires
-    prominent Crawl4AI attribution for distributions, public uses, and
-    derivatives.
+    The retained LICENSE includes Apache 2.0 text but additionally requires prominent Crawl4AI attribution for distributions, public uses, and derivatives.
 
 status:
   lifecycle: active
@@ -79,13 +75,10 @@ strengths:
   - Supports browser-backed, deep, and structured extraction workflows
 
 caveats:
-  - Browser-backed crawling requires Playwright setup and can need OS
-    dependencies
+  - Browser-backed crawling requires Playwright setup and can need OS dependencies
   - Optional machine-learning extras add sizeable model and runtime dependencies
-  - LLM extraction can require configuration and credentials for an external
-    provider
-  - The license's added attribution requirement is more restrictive than
-    standard Apache-2.0
+  - LLM extraction can require configuration and credentials for an external provider
+  - The license's added attribution requirement is more restrictive than standard Apache-2.0
 
 sources:
   - https://raw.githubusercontent.com/unclecode/crawl4ai/67a717723f6413eeb5a5b14569aef8308f888adc/README.md

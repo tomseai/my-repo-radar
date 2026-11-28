@@ -7,16 +7,13 @@ analysis:
       - "javascript"
       - "react"
     topics:
-      - "desktop-app"
-      - "web"
-      - "open-source"
+      - web
+      - open-source
     use_cases:
       - "design-interfaces"
   evidence:
-    - {"claim":"Primary purpose for the frontend-and-ui category: An archived React web application that recreates a Windows 11-like desktop experience in the browser, with desktop controls, windowed sample apps, themes, and an optional packaged desktop build; it is not a Microsoft operating system or cloud PC.","source_type":"repository-file","url":"https://raw.githubusercontent.com/blueedgetechno/win11React/afb02e797106c208314abbf837ec11bf50da9d62/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Win11React is an open-source web recreation of the Windows 11 desktop
-        experience, built with React, CSS/SCSS, JavaScript, and Redux; its
-        README states that it is not a Microsoft operating system or cloud PC."
+    - { "claim": "Primary purpose for the frontend-and-ui category: An archived React web application that recreates a Windows 11-like desktop experience in the browser, with desktop controls, windowed sample apps, themes, and an optional packaged desktop build; it is not a Microsoft operating system or cloud PC.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/blueedgetechno/win11React/afb02e797106c208314abbf837ec11bf50da9d62/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Win11React is an open-source web recreation of the Windows 11 desktop experience, built with React, CSS/SCSS, JavaScript, and Redux; its README states that it is not a Microsoft operating system or cloud PC."
       source_type: "repository-file"
       url: "https://github.com/blueedgetechno/win11React/blob/master/README.md"
       checked_at: "2026-07-19"
@@ -29,8 +26,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "An archived React web recreation of the Windows 11 desktop experience."
-    why_useful: "It serves as an interface-design and React implementation reference
-      for desktop-like web interactions."
+    why_useful: "It serves as an interface-design and React implementation reference for desktop-like web interactions."
 curation:
   confidence: null
   evidence: []

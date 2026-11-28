@@ -8,26 +8,21 @@ analysis:
       - "nodejs"
       - "docker"
     topics:
-      - "ai-agents"
-      - "code-generation"
-      - "git"
-      - "cli"
-      - "desktop-app"
-      - "web"
+      - ai-agents
+      - code-generation
+      - git
+      - web
     use_cases:
       - "improve-developer-workflow"
       - "collaborate-on-work"
   evidence:
-    - {"claim":"Primary purpose for the agent-workspaces category: A cross-device interface for OpenCode coding-agent sessions, with desktop, mobile-first web/PWA, CLI, and VS Code experiences plus Git-aware and multi-agent workflows.","source_type":"repository-file","url":"https://raw.githubusercontent.com/openchamber/openchamber/30c70496a5ca0105e04e60a783964576973edc8f/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "OpenChamber is a desktop, browser, and phone interface for OpenCode that
-        supports diff review, agent management, development servers, Git
-        workflows, remote access, and parallel agent runs."
+    - { "claim": "Primary purpose for the agent-workspaces category: A cross-device interface for OpenCode coding-agent sessions, with desktop, mobile-first web/PWA, CLI, and VS Code experiences plus Git-aware and multi-agent workflows.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/openchamber/openchamber/30c70496a5ca0105e04e60a783964576973edc8f/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "OpenChamber is a desktop, browser, and phone interface for OpenCode that supports diff review, agent management, development servers, Git workflows, remote access, and parallel agent runs."
       source_type: "repository-file"
       url: "https://github.com/openchamber/openchamber/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
-    - claim: "The project documents desktop releases, a Node.js 22+ CLI and web/PWA
-        server, a VS Code extension, and Docker deployment."
+    - claim: "The project documents desktop releases, a Node.js 22+ CLI and web/PWA server, a VS Code extension, and Docker deployment."
       source_type: "repository-file"
       url: "https://github.com/openchamber/openchamber/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -35,8 +30,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "Cross-device interface for managing OpenCode coding-agent sessions."
-    why_useful: "It adds visual, remote, Git-aware, and multi-agent workflows around
-      OpenCode across desktop, web, and mobile devices."
+    why_useful: "It adds visual, remote, Git-aware, and multi-agent workflows around OpenCode across desktop, web, and mobile devices."
 curation:
   confidence: null
   evidence: []

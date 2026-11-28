@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:obsidianmd/pele
 research:
   state: complete
@@ -8,24 +8,28 @@ research:
   confidence: high
 classification:
   primary_category: "frontend-and-ui"
-  topics: [visualization, libraries, frontend-development]
+  topics:
+    - visualization
+    - frontend-development
+  ecosystems: []
 project:
   name: Pele
   kind: library
   summary: A synchronous renderer that turns supported Mermaid diagrams into SVG and exposes color and font styling through CSS variables.
-  best_for: [Applications rendering Mermaid diagrams with customizable styling]
+  best_for: [ Applications rendering Mermaid diagrams with customizable styling ]
 key_features:
   - Supports the diagram types built into Mermaid 12.1.0
   - Renders SVG synchronously or mounts responsive diagrams in the browser
   - Uses CSS variables for colors and fonts
   - Supports individual diagram registration and lazy loading
 usage:
-  interfaces: [JavaScript API, browser global]
-  installation: [npm package, CDN]
+  interfaces:
+    - sdk
+  installation: [ npm package, CDN ]
   setup: low
 technology:
-  languages: [TypeScript]
-  notable_components: [Mermaid syntax, SVG]
+  languages: [ TypeScript ]
+  notable_components: [ Mermaid syntax, SVG ]
 license:
   spdx: MIT
   name: MIT License

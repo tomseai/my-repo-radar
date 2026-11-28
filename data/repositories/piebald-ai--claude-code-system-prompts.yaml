@@ -5,27 +5,22 @@ analysis:
     state: "confirmed"
     technologies: []
     topics:
-      - "ai-agents"
-      - "code-generation"
+      - ai-agents
+      - code-generation
     use_cases:
       - "improve-developer-workflow"
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: A versioned, Markdown-based reference that extracts and tracks Claude Code system prompts, tool descriptions, agent prompts, and their token counts from the current Claude Code npm release.","source_type":"repository-file","url":"https://raw.githubusercontent.com/Piebald-AI/claude-code-system-prompts/659d9f4cff186a44099048926a695647c0ba1814/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "The repository extracts and tracks Claude Code system prompts, tool
-        descriptions, subagent prompts, and utility prompts by Claude Code
-        version."
+    - { "claim": "Primary purpose for the learning-and-reference category: A versioned, Markdown-based reference that extracts and tracks Claude Code system prompts, tool descriptions, agent prompts, and their token counts from the current Claude Code npm release.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/Piebald-AI/claude-code-system-prompts/659d9f4cff186a44099048926a695647c0ba1814/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "The repository extracts and tracks Claude Code system prompts, tool descriptions, subagent prompts, and utility prompts by Claude Code version."
       confidence: "high"
       source_type: "repository-file"
-      url: "https://github.com/Piebald-AI/claude-code-system-prompts/blob/main/README\
-        .md"
+      url: "https://github.com/Piebald-AI/claude-code-system-prompts/blob/main/README.md"
       checked_at: "2026-07-19"
   state: "complete"
   summary:
-    one_line: "A versioned reference collection of Claude Code system, tool, and
-      agent prompts."
-    why_useful: "It makes the prompts and built-in instructions behind Claude Code
-      inspectable for reference and comparison."
+    one_line: "A versioned reference collection of Claude Code system, tool, and agent prompts."
+    why_useful: "It makes the prompts and built-in instructions behind Claude Code inspectable for reference and comparison."
 curation:
   confidence: null
   evidence: []
@@ -41,9 +36,7 @@ import:
     archived: false
     created_at: 2025-11-18T21:26:33Z
     default_branch: main
-    description: All parts of Claude Code's system prompt, builtin tool
-      descriptions, subagent prompts (Plan/Explore/Task), and utility
-      prompts.  Updated for each Claude Code version.
+    description: All parts of Claude Code's system prompt, builtin tool descriptions, subagent prompts (Plan/Explore/Task), and utility prompts.  Updated for each Claude Code version.
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

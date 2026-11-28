@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:awesome-vibe-coding/awesome-vibe-coding
 research:
   state: complete
@@ -9,18 +9,17 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - curated-lists
     - coding-agents
     - code-generation
     - prompt-engineering
     - developer-productivity
     - reference
+  ecosystems: []
 project:
   name: Awesome Vibe Coding
   kind: curated-list
   summary: >-
-    A hand-picked directory of tools and references for AI-assisted software
-    development, spanning builders, editors, agents, plugins, CLI tools, and reading.
+    A hand-picked directory of tools and references for AI-assisted software development, spanning builders, editors, agents, plugins, CLI tools, and reading.
   best_for:
     - Comparing categories of AI-assisted development tools before choosing one
     - Finding references and supporting tools for prompt-driven development workflows
@@ -30,9 +29,7 @@ key_features:
   - Links directly to official sites or repositories with concise descriptions
   - Defines contribution rules for relevance, factual wording, and focused changes
 usage:
-  interfaces:
-    - Markdown directory
-    - GitHub repository
+  interfaces: []
   installation:
     - browse the repository README
     - follow links to listed resources

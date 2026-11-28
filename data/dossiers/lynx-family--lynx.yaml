@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:lynx-family/lynx
 research:
   state: complete
@@ -13,17 +13,15 @@ classification:
     - mobile-development
     - web
     - frontend-development
-    - frameworks
     - performance
     - open-source
+  ecosystems: []
 
 project:
   name: Lynx
   kind: framework
   summary: >-
-    The core engine of an open-source family for creating native mobile and web
-    user interfaces from one codebase using web-oriented CSS and React
-    knowledge.
+    The core engine of an open-source family for creating native mobile and web user interfaces from one codebase using web-oriented CSS and React knowledge.
   best_for:
     - Web developers building Android, iOS, and web user interfaces
     - Teams that need a native mobile runtime with web-oriented authoring
@@ -37,9 +35,7 @@ key_features:
 
 usage:
   interfaces:
-    - native application runtime
-    - JavaScript libraries
-    - Lynx Explorer app
+    - sdk
   installation:
     - follow the official quick-start guide
     - integrate with an existing application
@@ -73,11 +69,9 @@ strengths:
   - Includes an official explorer for testing the runtime
 
 caveats:
-  - This repository provides the core engine, while other Lynx-family pieces
-    live elsewhere
+  - This repository provides the core engine, while other Lynx-family pieces live elsewhere
   - The maintained README recommends macOS for development
-  - Windows and Linux development are not verified or guaranteed by the retained
-    README
+  - Windows and Linux development are not verified or guaranteed by the retained README
   - The release feed also contains the 4.3.0-rc.1 preview
 
 sources:

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:ikaijua/Awesome-AITools
 research:
   state: complete
@@ -9,30 +9,25 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - curated-lists
     - reference
     - ai-agents
     - llms
     - code-generation
+  ecosystems: []
 project:
   name: Awesome AI Tools
   kind: curated-list
   summary: >-
-    A bilingual Markdown directory of AI tools and resources, organized across
-    chatbots, models, agents, coding, media, research, and other AI topics.
+    A bilingual Markdown directory of AI tools and resources, organized across chatbots, models, agents, coding, media, research, and other AI topics.
   best_for:
     - Finding a broad starting set of AI products, projects, and resources
     - Browsing AI-agent and AI-coding entries alongside topic-specific guides
 key_features:
-  - Groups entries into many topic sections, including AI chatbots, open-source
-    LLMs, AI agents, agent skills, and AI coding
+  - Groups entries into many topic sections, including AI chatbots, open-source LLMs, AI agents, agent skills, and AI coding
   - Provides English and Chinese top-level READMEs
-  - Includes a maintained changelog that records additions, removals, renames,
-    and category changes
+  - Includes a maintained changelog that records additions, removals, renames, and category changes
 usage:
-  interfaces:
-    - GitHub repository README
-    - Markdown documentation pages
+  interfaces: []
   installation:
     - No installation is required; browse the README or clone the repository
   setup: low
@@ -44,8 +39,7 @@ technology:
 license:
   spdx: CC-BY-4.0
   name: Creative Commons Attribution 4.0 International
-  notes: The list may be shared and adapted with attribution. Listed third-party
-    tools retain their own licenses.
+  notes: The list may be shared and adapted with attribution. Listed third-party tools retain their own licenses.
 status:
   lifecycle: active
   archived: false
@@ -53,15 +47,11 @@ status:
   latest_release_at: null
 strengths:
   - Covers a notably broad set of AI discovery areas in one navigable directory
-  - Records recent list maintenance in a changelog rather than leaving changes
-    implicit
+  - Records recent list maintenance in a changelog rather than leaving changes implicit
 caveats:
-  - This is a directory of third-party tools, not an implementation or
-    compatibility guarantee for any listed item
-  - Entry descriptions and external links can change faster than the list's
-    commit-pinned snapshot
-  - The releases feed contains weekly directory updates rather than a versioned
-    product release; no primary release is recorded
+  - This is a directory of third-party tools, not an implementation or compatibility guarantee for any listed item
+  - Entry descriptions and external links can change faster than the list's commit-pinned snapshot
+  - The releases feed contains weekly directory updates rather than a versioned product release; no primary release is recorded
 sources:
   - https://raw.githubusercontent.com/ikaijua/Awesome-AITools/fbc357c8999efb785e873f523e41273550637df6/README.md
   - https://raw.githubusercontent.com/ikaijua/Awesome-AITools/fbc357c8999efb785e873f523e41273550637df6/CHANGELOG.md

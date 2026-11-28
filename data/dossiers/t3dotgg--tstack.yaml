@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:t3dotgg/tstack
 research:
   state: complete
@@ -8,24 +8,32 @@ research:
   confidence: high
 classification:
   primary_category: "agent-workflows"
-  topics: [agent-skills, coding-agents, code-review, pull-requests, github, developer-productivity]
+  topics:
+    - agent-skills
+    - coding-agents
+    - code-review
+    - pull-requests
+    - github
+    - developer-productivity
+  ecosystems: []
 project:
   name: tstack
-  kind: other
+  kind: skill-or-plugin
   summary: A collection of reusable coding-agent skills for reviewing changes and managing GitHub pull requests.
-  best_for: [Claude Code or Codex users automating pull request workflows]
+  best_for: [ Claude Code or Codex users automating pull request workflows ]
 key_features:
   - Skills for filing and monitoring pull requests and addressing review findings
   - Full-send and full-stop workflows for completing changes with different merge boundaries
   - Multi-model review loops and a three-model council
   - Skills for taking over or modernizing existing pull requests
 usage:
-  interfaces: [coding-agent skills]
-  installation: [clone repository and copy skills]
+  interfaces:
+    - agent-integration
+  installation: [ clone repository and copy skills ]
   setup: moderate
 technology:
-  languages: [Python]
-  notable_components: [Claude Code, Codex, GitHub CLI]
+  languages: [ Python ]
+  notable_components: [ Claude Code, Codex, GitHub CLI ]
 license:
   spdx: MIT
   name: MIT License

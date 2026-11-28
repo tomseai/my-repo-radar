@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:supermemoryai/supermemory
 research:
   state: complete
@@ -18,37 +18,37 @@ classification:
     - self-hosted
     - local-models
     - open-source
+  ecosystems:
+    - claude-code
+    - codex
+    - opencode
+    - cursor
+    - openclaw
+    - hermes-agent
+    - ollama
 
 project:
   name: Supermemory
-  kind: monorepo
+  kind: service
   summary: >-
-    An AI memory and context platform repository containing a hosted API, client
-    integrations and MCP support, and a local server for persistent memory, user
-    profiles, hybrid retrieval, connectors, and file processing.
+    An AI memory and context platform repository containing a hosted API, client integrations and MCP support, and a local server for persistent memory, user profiles, hybrid retrieval, connectors, and file processing.
   best_for:
-    - AI-product developers adding persistent user context and retrieval to
-      agents or applications
-    - Users who want an MCP-connected memory layer or a local deployment with
-      compatible models
+    - AI-product developers adding persistent user context and retrieval to agents or applications
+    - Users who want an MCP-connected memory layer or a local deployment with compatible models
 
 key_features:
   - Extracts facts from conversations and maintains user profiles over time
   - Hybrid search combines document retrieval with stored memories
   - Processes text, files, images, videos, and code for searchable context
-  - Connectors synchronize data from services such as Google Drive, Gmail,
-    Notion, OneDrive, and GitHub
-  - An MCP server exposes memory, recall, and context tools to compatible AI
-    clients, with plugins for Claude Code, Muse Code, Cursor, Codex, OpenCode,
-    OpenClaw, and Hermes
-  - Local mode provides the API with local embeddings and optional fully offline
-    Ollama use
+  - Connectors synchronize data from services such as Google Drive, Gmail, Notion, OneDrive, and GitHub
+  - An MCP server exposes memory, recall, and context tools to compatible AI clients, with plugins for Claude Code, Muse Code, Cursor, Codex, OpenCode, OpenClaw, and Hermes
+  - Local mode provides the API with local embeddings and optional fully offline Ollama use
 
 usage:
   interfaces:
-    - API
-    - MCP server
-    - CLI
+    - cli
+    - agent-integration
+    - api
   installation:
     - npm package
     - Python package
@@ -69,8 +69,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Permissive reuse is allowed, provided that the copyright and permission
-    notice are included; the software is supplied without warranty.
+    Permissive reuse is allowed, provided that the copyright and permission notice are included; the software is supplied without warranty.
 
 status:
   lifecycle: active
@@ -79,17 +78,14 @@ status:
   latest_release_at: 2026-10-12
 
 strengths:
-  - Combines memory, user profiles, retrieval, connectors, and file processing
-    behind one API
+  - Combines memory, user profiles, retrieval, connectors, and file processing behind one API
   - Offers both hosted integrations and a local mode with the same API shape
   - Supports MCP clients as well as JavaScript and Python application development
 
 caveats:
   - Hosted API, connector, and MCP configurations can require OAuth or an API key
-  - Local mode initializes an embedded engine and credentials on first boot;
-    fully offline use needs a local model setup
-  - The selected server-v0.0.9 release is scoped to the self-hosted server and
-    does not version the whole monorepo
+  - Local mode initializes an embedded engine and credentials on first boot; fully offline use needs a local model setup
+  - The selected server-v0.0.9 release is scoped to the self-hosted server and does not version the whole monorepo
 sources:
   - https://raw.githubusercontent.com/supermemoryai/supermemory/fa2af930dd78ba5504d7f35875d57f62084fdb5a/README.md
   - https://raw.githubusercontent.com/supermemoryai/supermemory/fa2af930dd78ba5504d7f35875d57f62084fdb5a/LICENSE

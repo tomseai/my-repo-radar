@@ -5,34 +5,28 @@ analysis:
     state: "provisional"
     technologies: []
     topics:
-      - "ai-agents"
-      - "code-generation"
-      - "automation"
+      - ai-agents
+      - code-generation
+      - automation
     use_cases:
       - "improve-developer-workflow"
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the agent-workflows category: A coding-agent plugin and methodology built from composable skills and bootstrap instructions. It guides a workflow from requirements discovery and design through plans, test-driven implementation, review, worktree use, and branch completion.","source_type":"repository-file","url":"https://raw.githubusercontent.com/obra/superpowers/22f0b463e7a5e579904dd6211a520321035526f7/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Superpowers is a software-development methodology for coding agents
-        built from composable skills and initial instructions, emphasizing
-        specification, planning, test-driven development, and subagent-driven
-        implementation."
+    - { "claim": "Primary purpose for the agent-workflows category: A coding-agent plugin and methodology built from composable skills and bootstrap instructions. It guides a workflow from requirements discovery and design through plans, test-driven implementation, review, worktree use, and branch completion.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/obra/superpowers/22f0b463e7a5e579904dd6211a520321035526f7/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Superpowers is a software-development methodology for coding agents built from composable skills and initial instructions, emphasizing specification, planning, test-driven development, and subagent-driven implementation."
       source_type: "repository-file"
       url: "https://github.com/obra/superpowers/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
-    - claim: "The project documents installation for multiple coding-agent harnesses,
-        including Claude Code, Codex, Cursor, GitHub Copilot CLI, and OpenCode."
+    - claim: "The project documents installation for multiple coding-agent harnesses, including Claude Code, Codex, Cursor, GitHub Copilot CLI, and OpenCode."
       source_type: "repository-file"
       url: "https://github.com/obra/superpowers/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "Composable skill and methodology set for structured coding-agent
-      development."
-    why_useful: "It provides reusable workflow guidance for planning, testing, and
-      delegating implementation work to coding agents."
+    one_line: "Composable skill and methodology set for structured coding-agent development."
+    why_useful: "It provides reusable workflow guidance for planning, testing, and delegating implementation work to coding agents."
 curation:
   confidence: null
   evidence: []

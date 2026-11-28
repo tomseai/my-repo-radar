@@ -5,7 +5,7 @@ analysis:
     state: confirmed
     technologies: []
     topics:
-      - "learning"
+      - learning
       - agent-skills
       - coding-agents
       - tutorials
@@ -14,17 +14,15 @@ analysis:
       - learn-and-reference
       - improve-developer-workflow
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: An agent skill offering short interactive exercises grounded in a developer's AI-assisted coding work. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/DrCatHicks/learning-opportunities/3862d2eb6e93427f1f163a54360d11ef943b88b7/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: An agent skill offering short interactive exercises grounded in a
-        developer's AI-assisted coding work.
+    - { "claim": "Primary purpose for the learning-and-reference category: An agent skill offering short interactive exercises grounded in a developer's AI-assisted coding work. The learning topic identifies its instructional, tutoring, or educational-reference purpose.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/DrCatHicks/learning-opportunities/3862d2eb6e93427f1f163a54360d11ef943b88b7/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: An agent skill offering short interactive exercises grounded in a developer's AI-assisted coding work.
       source_type: repository-file
       url: https://raw.githubusercontent.com/DrCatHicks/learning-opportunities/3862d2eb6e93427f1f163a54360d11ef943b88b7/README.md
       checked_at: 2026-11-22
       confidence: high
   state: complete
   summary:
-    one_line: An agent skill offering short interactive exercises grounded in a
-      developer's AI-assisted coding work.
+    one_line: An agent skill offering short interactive exercises grounded in a developer's AI-assisted coding work.
     why_useful: Developers seeking deliberate practice while using Claude Code or Codex
 curation:
   confidence: null
@@ -41,8 +39,7 @@ import:
     archived: false
     created_at: 2026-02-07T20:48:22Z
     default_branch: main
-    description: A Claude or Codex skill for deliberate skill development during
-      AI-assisted coding
+    description: A Claude or Codex skill for deliberate skill development during AI-assisted coding
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

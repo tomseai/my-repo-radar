@@ -6,18 +6,15 @@ analysis:
     technologies:
       - "typescript"
     topics:
-      - "ai-agents"
-      - "llms"
-      - "mobile-app"
-      - "web"
+      - ai-agents
+      - llms
+      - web
     use_cases:
       - "improve-developer-workflow"
       - "run-personal-or-team-tools"
   evidence:
-    - {"claim":"Primary purpose for the agent-workspaces category: A local-first application that wraps supported coding-agent CLIs, persists their sessions through a hub, and lets users monitor, message, and approve work remotely from native mobile apps, a web PWA, or Telegram Mini App without restarting a session.","source_type":"repository-file","url":"https://raw.githubusercontent.com/tiann/hapi/201042a67a9086d75b2efd3bb9bcd6ee0758f633/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "HAPI runs supported coding-agent sessions locally while providing remote
-        control through a web interface, PWA, or Telegram mini app, with session
-        handoff, terminal access, and encrypted relay support."
+    - { "claim": "Primary purpose for the agent-workspaces category: A local-first application that wraps supported coding-agent CLIs, persists their sessions through a hub, and lets users monitor, message, and approve work remotely from native mobile apps, a web PWA, or Telegram Mini App without restarting a session.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/tiann/hapi/201042a67a9086d75b2efd3bb9bcd6ee0758f633/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "HAPI runs supported coding-agent sessions locally while providing remote control through a web interface, PWA, or Telegram mini app, with session handoff, terminal access, and encrypted relay support."
       source_type: "repository-file"
       url: "https://github.com/tiann/hapi/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -25,8 +22,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "Local-first remote-control interface for supported coding-agent sessions."
-    why_useful: "It lets developers continue and approve local agent work from
-      browser and mobile clients without restarting sessions."
+    why_useful: "It lets developers continue and approve local agent work from browser and mobile clients without restarting sessions."
 curation:
   confidence: null
   evidence: []
@@ -42,8 +38,7 @@ import:
     archived: false
     created_at: 2025-12-24T10:44:41Z
     default_branch: main
-    description: App for Codex / Claude Code / Pi / OpenCode / Kimi Code / Grok
-      Build, vibe coding anytime, anywhere
+    description: App for Codex / Claude Code / Pi / OpenCode / Kimi Code / Grok Build, vibe coding anytime, anywhere
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

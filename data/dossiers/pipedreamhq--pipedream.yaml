@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:PipedreamHQ/pipedream
 research:
   state: complete
@@ -14,37 +14,29 @@ classification:
     - api-development
     - cloud
     - developer-productivity
+  ecosystems: []
 
 project:
   name: pipedream
   kind: service
   summary: >-
-    A hosted developer integration platform for building event-driven workflows
-    with pre-built app components and custom Node.js, Python, Go, or Bash code;
-    this repository contains the components, documentation, roadmap, and related
-    source.
+    A hosted developer integration platform for building event-driven workflows with pre-built app components and custom Node.js, Python, Go, or Bash code; this repository contains the components, documentation, roadmap, and related source.
   best_for:
-    - Automating a workflow in response to HTTP, schedule, or
-      connected-application events
-    - Combining reusable API-integration steps with custom code for
-      application-specific logic
+    - Automating a workflow in response to HTTP, schedule, or connected-application events
+    - Combining reusable API-integration steps with custom code for application-specific logic
 
 key_features:
-  - Event-triggered workflows composed from pre-built actions or custom code
-    steps
-  - Event sources that emit data from connected third-party services and can
-    trigger workflows
-  - Reusable actions for API integrations, including community-publishable
-    custom actions
+  - Event-triggered workflows composed from pre-built actions or custom code steps
+  - Event sources that emit data from connected third-party services and can trigger workflows
+  - Reusable actions for API integrations, including community-publishable custom actions
   - Asynchronous destinations for Amazon S3, Snowflake, HTTP, email, and SSE
   - REST API and private real-time SSE access for consuming source events
 
 usage:
   interfaces:
-    - Hosted web platform
-    - Workflow and component code
-    - REST API
-    - Server-sent events stream
+    - web
+    - sdk
+    - api
   installation:
     - Create and run workflows on the hosted Pipedream platform
     - Clone the repository to inspect or contribute integration components
@@ -66,10 +58,7 @@ license:
   spdx: null
   name: Pipedream Source Available License Version 1.0
   notes: >-
-    The repository license permits use, modification, reproduction, and
-    distribution subject to its terms, but excludes commercial use that competes
-    with Pipedream products or services; it is source-available rather than an
-    OSI-style open-source license.
+    The repository license permits use, modification, reproduction, and distribution subject to its terms, but excludes commercial use that competes with Pipedream products or services; it is source-available rather than an OSI-style open-source license.
 
 status:
   lifecycle: active
@@ -78,24 +67,15 @@ status:
   latest_release_at: null
 
 strengths:
-  - Supports both ready-made application actions and arbitrary code when
-    pre-built steps do not fit
-  - Covers the full event path from trigger sources through workflows to
-    multiple asynchronous destinations
-  - Documents several language choices for custom code instead of limiting
-    workflows to one runtime
+  - Supports both ready-made application actions and arbitrary code when pre-built steps do not fit
+  - Covers the full event path from trigger sources through workflows to multiple asynchronous destinations
+  - Documents several language choices for custom code instead of limiting workflows to one runtime
 
 caveats:
-  - Running workflows depends on the hosted platform, its pricing tiers, and
-    documented runtime limits
-  - The root package is marked private and identifies itself as a monorepo, so
-    it is not a standalone package installation path for the hosted product
-  - The retained release feed is dominated by independently versioned platform
-    packages; it does not establish a current release for Pipedream as a hosted
-    platform
-  - The root package metadata says MIT while the repository-root LICENSE is the
-    more restrictive Pipedream Source Available License; confirm applicable
-    terms before reuse
+  - Running workflows depends on the hosted platform, its pricing tiers, and documented runtime limits
+  - The root package is marked private and identifies itself as a monorepo, so it is not a standalone package installation path for the hosted product
+  - The retained release feed is dominated by independently versioned platform packages; it does not establish a current release for Pipedream as a hosted platform
+  - The root package metadata says MIT while the repository-root LICENSE is the more restrictive Pipedream Source Available License; confirm applicable terms before reuse
 
 sources:
   - https://raw.githubusercontent.com/PipedreamHQ/pipedream/1d228b7230b3d3559e19d451d44d318e5725ec63/README.md

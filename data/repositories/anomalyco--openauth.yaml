@@ -7,27 +7,23 @@ analysis:
       - "typescript"
       - "javascript"
     topics:
-      - "authentication"
-      - "self-hosted"
-      - "web"
+      - authentication
+      - self-hosted
+      - web
     use_cases:
       - "secure-software"
       - "build-backend-services"
   evidence:
-    - {"claim":"Primary purpose for the backend-and-services category: A TypeScript library for deploying or embedding a self-hosted, OAuth 2.0 authorization provider, with configurable identity providers, storage, and user-subject handling for web, mobile, API, and third-party clients.","source_type":"repository-file","url":"https://raw.githubusercontent.com/anomalyco/openauth/98dc59625e656eace1d7be165500af8ec351be41/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "OpenAuth is a self-hosted, standards-based OAuth 2.0 authorization
-        provider for web, mobile, SPA, API, and third-party clients, deployable
-        on Node.js, Bun, AWS Lambda, and Cloudflare Workers."
+    - { "claim": "Primary purpose for the backend-and-services category: A TypeScript library for deploying or embedding a self-hosted, OAuth 2.0 authorization provider, with configurable identity providers, storage, and user-subject handling for web, mobile, API, and third-party clients.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/anomalyco/openauth/98dc59625e656eace1d7be165500af8ec351be41/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "OpenAuth is a self-hosted, standards-based OAuth 2.0 authorization provider for web, mobile, SPA, API, and third-party clients, deployable on Node.js, Bun, AWS Lambda, and Cloudflare Workers."
       source_type: "repository-file"
       url: "https://github.com/anomalyco/openauth/blob/master/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "complete"
   summary:
-    one_line: "A self-hosted OAuth 2.0 authorization provider for applications and
-      third-party clients."
-    why_useful: "It provides a centralized, customizable auth server that can be
-      embedded or deployed across common JavaScript runtimes."
+    one_line: "A self-hosted OAuth 2.0 authorization provider for applications and third-party clients."
+    why_useful: "It provides a centralized, customizable auth server that can be embedded or deployed across common JavaScript runtimes."
 curation:
   confidence: null
   evidence: []

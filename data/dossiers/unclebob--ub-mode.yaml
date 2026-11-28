@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:unclebob/ub-mode
 research:
   state: complete
@@ -8,20 +8,26 @@ research:
   confidence: medium
 classification:
   primary_category: "agent-workflows"
-  topics: [coding-agents, agent-skills, testing, developer-productivity]
+  topics:
+    - coding-agents
+    - agent-skills
+    - testing
+    - developer-productivity
+  ecosystems: []
 project:
   name: ub-mode
-  kind: plugin
+  kind: skill-or-plugin
   summary: An agent skill prescribing disciplined software engineering practices and companion quality gates for coding work.
-  best_for: [Coding-agent users who want a prescriptive test-driven workflow]
+  best_for: [ Coding-agent users who want a prescriptive test-driven workflow ]
 key_features:
   - Promotes test-driven development, domain modeling, and boundary discipline
   - Calls for root-cause fixes, behavior tests, and refactoring
   - References companion complexity, duplication, mutation-testing, and visualization tools
   - Provides guidance for logging, context management, and small commits
 usage:
-  interfaces: [agent skill]
-  installation: [copy skill file into an agent skills directory]
+  interfaces:
+    - agent-integration
+  installation: [ copy skill file into an agent skills directory ]
   setup: moderate
 technology:
   languages: []

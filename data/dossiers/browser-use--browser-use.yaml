@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:browser-use/browser-use
 research:
   state: complete
@@ -14,36 +14,30 @@ classification:
     - browser-automation
     - computer-use
     - tool-use
-    - cli
     - mcp
     - web-scraping
+  ecosystems: []
 
 project:
   name: Browser Use
   kind: library
   summary: >-
-    A Python library and CLI for language-model-driven browser tasks, built
-    around a persistent Python execution context and Chrome DevTools Protocol,
-    with local or hosted browser options.
+    A Python library and CLI for language-model-driven browser tasks, built around a persistent Python execution context and Chrome DevTools Protocol, with local or hosted browser options.
   best_for:
     - Developers embedding browser automation in an AI agent or product
     - Agent users who need a local CLI skill for one-off browser tasks
 
 key_features:
-  - Accepts a browser task and runs it through a model-backed agent based on
-    Pydantic AI
-  - Keeps Python execution state across task steps and operates a browser
-    through Chrome DevTools Protocol
-  - Offers a local Python API and CLI and can connect either to local Chromium
-    or cloud browsers
+  - Accepts a browser task and runs it through a model-backed agent based on Pydantic AI
+  - Keeps Python execution state across task steps and operates a browser through Chrome DevTools Protocol
+  - Offers a local Python API and CLI and can connect either to local Chromium or cloud browsers
   - Provides Docker support and a CLI-based Model Context Protocol interface
 
 usage:
   interfaces:
-    - Python library
-    - CLI
-    - MCP server
-    - Docker container
+    - cli
+    - agent-integration
+    - sdk
   installation:
     - uv package
     - pip package
@@ -64,8 +58,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: The MIT license applies to the open-source library; hosted services have
-    separate terms.
+  notes: The MIT license applies to the open-source library; hosted services have separate terms.
 
 status:
   lifecycle: active
@@ -79,13 +72,10 @@ strengths:
   - Provides local Python and container-based deployment options
 
 caveats:
-  - The package requires Python 3.11 or newer and is designed around a
-    configured model and browser
-  - The hosted agent API and hosted browser are distinct services, with their
-    own terms and costs
+  - The package requires Python 3.11 or newer and is designed around a configured model and browser
+  - The hosted agent API and hosted browser are distinct services, with their own terms and costs
   - The 1.0 execution model differs from 0.x and has a separate migration guide
-  - Browser automation depends on site stability, account access, and site
-    policies
+  - Browser automation depends on site stability, account access, and site policies
 
 sources:
   - https://raw.githubusercontent.com/browser-use/browser-use/753d629d76eb2b670f4cf467f3355bbe750f6845/README.md

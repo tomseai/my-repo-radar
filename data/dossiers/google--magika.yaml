@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:google/magika
 
 research:
@@ -12,39 +12,31 @@ classification:
   primary_category: "developer-tooling"
   topics:
     - machine-learning
-    - cli
-    - libraries
     - security
     - data-processing
+  ecosystems: []
 
 project:
   name: Magika
-  kind: cli
+  kind: application
   summary: >-
-    A deep-learning file-content detector available as a Rust command-line tool
-    and Python, Rust, JavaScript/TypeScript, and work-in-progress Go bindings,
-    designed to classify files even when names or extensions mislead.
+    A deep-learning file-content detector available as a Rust command-line tool and Python, Rust, JavaScript/TypeScript, and work-in-progress Go bindings, designed to classify files even when names or extensions mislead.
   best_for:
     - Routing untrusted files to suitable security or content-policy scanners
     - Adding content-type detection to Python, Rust, JavaScript, or CLI workflows
 
 key_features:
-  - The development branch targets over 1,000 content types using a model,
-    native format resolvers, and custom YARA rules
+  - The development branch targets over 1,000 content types using a model, native format resolvers, and custom YARA rules
   - Scans individual files, standard input, batches, or directories recursively
   - Emits human-readable, MIME-type, label, JSON, JSONL, score, or custom output
-  - Provides per-content-type thresholds and high-confidence, medium-confidence,
-    and best-guess modes
+  - Provides per-content-type thresholds and high-confidence, medium-confidence, and best-guess modes
   - Exposes a Python API and bindings beyond the Rust CLI
-  - Uses a limited subset of file content for near-constant inference time by
-    file size
+  - Uses a limited subset of file content for near-constant inference time by file size
 
 usage:
   interfaces:
-    - CLI
-    - Python API
-    - Rust library
-    - JavaScript and TypeScript package
+    - cli
+    - sdk
   installation:
     - pip or pipx
     - Homebrew
@@ -66,8 +58,7 @@ license:
   spdx: Apache-2.0
   name: Apache License 2.0
   notes: >-
-    Permissive license; redistributions must retain the required copyright,
-    license, and NOTICE information described by Apache-2.0.
+    Permissive license; redistributions must retain the required copyright, license, and NOTICE information described by Apache-2.0.
 
 status:
   lifecycle: active
@@ -81,14 +72,10 @@ strengths:
   - Lets callers trade coverage for confidence through explicit prediction modes
 
 caveats:
-  - The new major version on main is under development; the feed includes v2
-    release candidates while the recorded CLI v1.1.0 is stable
-  - Releases are versioned independently by component; the feed also lists
-    Python v1.0.3, so cli/v1.1.0 is scoped to the primary CLI
-  - The JavaScript and TypeScript package is described as experimental and the
-    Go binding as work in progress
-  - The repository disclaims official Google-project status and support or
-    fitness warranties
+  - The new major version on main is under development; the feed includes v2 release candidates while the recorded CLI v1.1.0 is stable
+  - Releases are versioned independently by component; the feed also lists Python v1.0.3, so cli/v1.1.0 is scoped to the primary CLI
+  - The JavaScript and TypeScript package is described as experimental and the Go binding as work in progress
+  - The repository disclaims official Google-project status and support or fitness warranties
 
 sources:
   - https://raw.githubusercontent.com/google/magika/9f2f5281a215f71ebfab72f90637df541e4a7113/README.md

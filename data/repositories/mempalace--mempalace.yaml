@@ -7,17 +7,15 @@ analysis:
       - "python"
       - "docker"
     topics:
-      - "ai-agents"
-      - "llms"
-      - "self-hosted"
-      - "open-source"
+      - ai-agents
+      - llms
+      - self-hosted
+      - open-source
     use_cases:
       - "build-ai-products"
   evidence:
-    - {"claim":"Primary purpose for the context-and-memory category: A local-first, Python-based memory tool that mines project files and AI conversations into verbatim searchable storage, exposes a CLI and MCP server, and organizes scoped memories with pluggable retrieval backends.","source_type":"repository-file","url":"https://raw.githubusercontent.com/MemPalace/mempalace/b2ef8fed22f53b48acbda1ffebac040cb8a22f69/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "MemPalace is a local-first AI-memory system with verbatim storage,
-        pluggable backends, and no required API calls; the repository includes
-        agent plugins, integrations, and Docker deployment files."
+    - { "claim": "Primary purpose for the context-and-memory category: A local-first, Python-based memory tool that mines project files and AI conversations into verbatim searchable storage, exposes a CLI and MCP server, and organizes scoped memories with pluggable retrieval backends.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/MemPalace/mempalace/b2ef8fed22f53b48acbda1ffebac040cb8a22f69/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "MemPalace is a local-first AI-memory system with verbatim storage, pluggable backends, and no required API calls; the repository includes agent plugins, integrations, and Docker deployment files."
       source_type: "repository-file"
       url: "https://github.com/MemPalace/mempalace/blob/develop/README.md"
       checked_at: "2026-07-19"
@@ -25,8 +23,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "A local-first, pluggable memory system for AI applications and agents."
-    why_useful: "It supports local memory storage and retrieval without requiring an
-      external model or API service."
+    why_useful: "It supports local memory storage and retrieval without requiring an external model or API service."
 curation:
   confidence: null
   evidence: []

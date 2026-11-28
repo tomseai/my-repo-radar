@@ -5,17 +5,15 @@ analysis:
     state: "provisional"
     technologies: []
     topics:
-      - "learning"
-      - "ai-agents"
-      - "llms"
+      - learning
+      - ai-agents
+      - llms
     use_cases:
       - "build-ai-products"
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: A six-week course repository for coding and deploying AI agents with several agent SDKs, frameworks, and Model Context Protocol material. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/ed-donner/agents/3d7c65bb4b0c632f02f5420ca158d45de50707ad/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "The repository contains a six-week Agentic AI Engineering course on
-        coding and deploying autonomous agents with multiple agent SDKs and
-        MCP."
+    - { "claim": "Primary purpose for the learning-and-reference category: A six-week course repository for coding and deploying AI agents with several agent SDKs, frameworks, and Model Context Protocol material. The learning topic identifies its instructional, tutoring, or educational-reference purpose.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/ed-donner/agents/3d7c65bb4b0c632f02f5420ca158d45de50707ad/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "The repository contains a six-week Agentic AI Engineering course on coding and deploying autonomous agents with multiple agent SDKs and MCP."
       source_type: "repository-file"
       url: "https://github.com/ed-donner/agents/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -23,8 +21,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "Course materials for building and deploying autonomous AI agents."
-    why_useful: "It offers a structured learning path across several agent
-      frameworks and tool-integration approaches."
+    why_useful: "It offers a structured learning path across several agent frameworks and tool-integration approaches."
 curation:
   confidence: null
   evidence: []

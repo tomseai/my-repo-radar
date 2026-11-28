@@ -6,28 +6,24 @@ analysis:
     technologies:
       - "python"
     topics:
-      - "learning"
-      - "ai-agents"
-      - "llms"
-      - "open-source"
+      - learning
+      - ai-agents
+      - llms
+      - open-source
     use_cases:
       - "build-ai-products"
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: An Apache-2.0 collection of 100-plus runnable AI-agent, agent-skill, RAG, generative-UI, and LLM application templates that users can clone and adapt. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/Shubhamsaboo/awesome-llm-apps/14c5f8ff0094659f321801385d2b52ccc65fea3b/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Awesome LLM Apps is a collection of more than 100 open-source AI-agent,
-        agent-skill, and RAG application examples intended to be cloned,
-        customized, and run with multiple model providers."
+    - { "claim": "Primary purpose for the learning-and-reference category: An Apache-2.0 collection of 100-plus runnable AI-agent, agent-skill, RAG, generative-UI, and LLM application templates that users can clone and adapt. The learning topic identifies its instructional, tutoring, or educational-reference purpose.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/Shubhamsaboo/awesome-llm-apps/14c5f8ff0094659f321801385d2b52ccc65fea3b/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Awesome LLM Apps is a collection of more than 100 open-source AI-agent, agent-skill, and RAG application examples intended to be cloned, customized, and run with multiple model providers."
       source_type: "repository-file"
       url: "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "A large collection of runnable open-source AI-agent, skill, and RAG
-      application examples."
-    why_useful: "It provides templates that developers can clone and adapt across
-      several supported model providers."
+    one_line: "A large collection of runnable open-source AI-agent, skill, and RAG application examples."
+    why_useful: "It provides templates that developers can clone and adapt across several supported model providers."
 curation:
   confidence: null
   evidence: []

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:garciaalan186/squeaky-clean
 research:
   state: complete
@@ -14,19 +14,16 @@ classification:
     - parallel-agents
     - code-generation
     - spec-driven-development
-    - cli
     - llms
     - evaluation
     - testing
     - developer-productivity
+  ecosystems: []
 project:
   name: Squeaky Clean
-  kind: cli
+  kind: application
   summary: >-
-    An agentic code-generation and architecture-recovery CLI that turns a
-    declarative ProblemSpec into Clean-Architecture applications by
-    orchestrating parallel, pattern-specialized agents through the compact
-    Squib architecture DSL.
+    An agentic code-generation and architecture-recovery CLI that turns a declarative ProblemSpec into Clean-Architecture applications by orchestrating parallel, pattern-specialized agents through the compact Squib architecture DSL.
   best_for:
     - Generating backend applications from explicit requirements while enforcing Clean Architecture boundaries
     - Experimenting with cost-tiered parallel coding-agent pipelines and reproducible evaluations
@@ -41,7 +38,7 @@ key_features:
   - Includes replicated benchmarks, micro-evals, regression gates, and cached replay
 usage:
   interfaces:
-    - command-line interface
+    - cli
   installation:
     - pip install from GitHub
     - editable source installation
@@ -60,8 +57,7 @@ license:
   spdx: Apache-2.0
   name: Apache License 2.0
   notes: >-
-    Permissive license with an express patent grant; redistributed licensed
-    material must retain the required license and notices.
+    Permissive license with an express patent grant; redistributed licensed material must retain the required license and notices.
 status:
   lifecycle: experimental
   archived: false

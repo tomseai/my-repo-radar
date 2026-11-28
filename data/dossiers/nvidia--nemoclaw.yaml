@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:NVIDIA/NemoClaw
 research:
   state: complete
@@ -15,13 +15,13 @@ classification:
     - security
     - policy-enforcement
     - self-hosted
-    - cli
+  ecosystems:
+    - openclaw
+    - hermes-agent
 project:
   name: NVIDIA NemoClaw
   kind: framework
-  summary: An alpha reference stack and CLI for running supported AI agents in NVIDIA
-    OpenShell sandboxes, with guided onboarding, managed inference and network
-    policy, and sandbox lifecycle tools.
+  summary: An alpha reference stack and CLI for running supported AI agents in NVIDIA OpenShell sandboxes, with guided onboarding, managed inference and network policy, and sandbox lifecycle tools.
   best_for:
     - Teams that need a reference deployment pattern for constrained always-on agents
     - Operators running supported agents with OpenShell sandbox and egress controls
@@ -33,8 +33,7 @@ key_features:
   - Supports OpenClaw, Hermes, and LangChain Deep Agents Code
 usage:
   interfaces:
-    - command-line interface
-    - terminal
+    - cli
   installation:
     - Interactive terminal installer after reviewing the documented prerequisites
     - Source checkout with the repository development-setup script for contributors
@@ -50,31 +49,22 @@ technology:
 license:
   spdx: Apache-2.0
   name: Apache License 2.0
-  notes: Permissive license with notice, license-copy, and modified-file notice
-    obligations for redistributed derivative works; it includes a patent grant.
+  notes: Permissive license with notice, license-copy, and modified-file notice obligations for redistributed derivative works; it includes a patent grant.
 status:
   lifecycle: experimental
   archived: false
   latest_release: null
   latest_release_at: null
 strengths:
-  - Combines sandboxing, inference routing, egress policy, and lifecycle management
-    in one reference stack
-  - Documents host-held credentials and operator approval for previously unknown
-    network destinations
+  - Combines sandboxing, inference routing, egress policy, and lifecycle management in one reference stack
+  - Documents host-held credentials and operator approval for previously unknown network destinations
   - Provides guided paths for three supported agent runtimes
 caveats:
-  - Maintainers label NemoClaw alpha and offer best-effort community response without
-    guaranteed timelines
-  - The retained documentation scopes the stack to OpenShell and its supported agent
-    runtimes
-  - Retrieved external materials are governed by their own terms and users must
-    assess their security and suitability
-  - The README directs new projects toward Agent Configs and provides migration
-    guidance; the existing main-branch experience remains available
-  - The feed includes v0.1.0 release candidates, mutable aliases, and a v0.0.145 tag
-    brief without a confirmed GitHub release; the retained evidence does not
-    establish a current stable release
+  - Maintainers label NemoClaw alpha and offer best-effort community response without guaranteed timelines
+  - The retained documentation scopes the stack to OpenShell and its supported agent runtimes
+  - Retrieved external materials are governed by their own terms and users must assess their security and suitability
+  - The README directs new projects toward Agent Configs and provides migration guidance; the existing main-branch experience remains available
+  - The feed includes v0.1.0 release candidates, mutable aliases, and a v0.0.145 tag brief without a confirmed GitHub release; the retained evidence does not establish a current stable release
 sources:
   - https://raw.githubusercontent.com/NVIDIA/NemoClaw/860c09d3c810ef926d49f0dd4e33ad2fab426f62/README.md
   - https://raw.githubusercontent.com/NVIDIA/NemoClaw/860c09d3c810ef926d49f0dd4e33ad2fab426f62/package.json

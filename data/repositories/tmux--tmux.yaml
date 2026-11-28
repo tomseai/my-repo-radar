@@ -4,15 +4,12 @@ analysis:
     primary_category: "developer-tooling"
     state: "provisional"
     technologies: []
-    topics:
-      - "cli"
+    topics: []
     use_cases:
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the developer-tooling category: A terminal multiplexer that creates, accesses, and controls multiple terminals from one screen, while allowing a session to detach, continue in the background, and later be reattached.","source_type":"repository-file","url":"https://raw.githubusercontent.com/tmux/tmux/78a19c87c833c0ae3312b4cd1194ee3fa2135e18/README","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "tmux is a terminal multiplexer that creates and controls multiple
-        terminals from one screen and allows sessions to be detached, kept
-        running in the background, and later reattached."
+    - { "claim": "Primary purpose for the developer-tooling category: A terminal multiplexer that creates, accesses, and controls multiple terminals from one screen, while allowing a session to detach, continue in the background, and later be reattached.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/tmux/tmux/78a19c87c833c0ae3312b4cd1194ee3fa2135e18/README", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "tmux is a terminal multiplexer that creates and controls multiple terminals from one screen and allows sessions to be detached, kept running in the background, and later reattached."
       source_type: "repository-file"
       url: "https://github.com/tmux/tmux/blob/master/README"
       checked_at: "2026-07-19"
@@ -20,8 +17,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "Terminal multiplexer for managing persistent multi-terminal sessions."
-    why_useful: "It enables developers to organize terminal work and resume sessions
-      after detaching from them."
+    why_useful: "It enables developers to organize terminal work and resume sessions after detaching from them."
 curation:
   confidence: null
   evidence: []

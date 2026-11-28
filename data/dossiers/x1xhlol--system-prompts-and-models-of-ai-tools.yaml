@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:x1xhlol/system-prompts-and-models-of-ai-tools
 research:
   state: complete
@@ -16,34 +16,28 @@ classification:
     - prompt-engineering
     - tool-use
     - code-generation
-    - curated-lists
     - reference
+  ecosystems: []
 
 project:
   name: System Prompts and Models of AI Tools
   kind: curated-list
   summary: >-
-    A file collection of system prompts, tool descriptions, and model-related
-    artifacts from a range of AI assistants and coding tools.
+    A file collection of system prompts, tool descriptions, and model-related artifacts from a range of AI assistants and coding tools.
   best_for:
-    - Studying prompt and tool-design patterns used by AI assistants and coding
-      agents
+    - Studying prompt and tool-design patterns used by AI assistants and coding agents
     - Comparing published prompt or tool artifacts across multiple AI products
 
 key_features:
   - Groups prompt and tool files by AI product or provider
-  - Includes artifacts for coding assistants, general assistants, and
-    browser-oriented tools
-  - Retains both natural-language prompts and structured JSON or YAML tool
-    definitions
-  - Covers proprietary-product artifacts alongside openly sourced prompt
-    collections
+  - Includes artifacts for coding assistants, general assistants, and browser-oriented tools
+  - Retains both natural-language prompts and structured JSON or YAML tool definitions
+  - Covers proprietary-product artifacts alongside openly sourced prompt collections
   - Includes multiple versions or modes for selected products
   - Maintains a simple repository layout for directly inspecting individual files
 
 usage:
-  interfaces:
-    - web-based file collection
+  interfaces: []
   installation:
     - browse the repository
     - clone the repository
@@ -60,9 +54,7 @@ license:
   spdx: GPL-3.0-only
   name: GNU General Public License v3.0
   notes: >-
-    The retained license text is GPL v3.0; it imposes copyleft obligations on
-    redistribution of covered work. It does not establish rights in every
-    collected third-party artifact.
+    The retained license text is GPL v3.0; it imposes copyleft obligations on redistribution of covered work. It does not establish rights in every collected third-party artifact.
 
 status:
   lifecycle: active
@@ -71,22 +63,15 @@ status:
   latest_release_at: null
 
 strengths:
-  - Puts prompt text and tool specifications from many AI products in one
-    inspectable layout
-  - Preserves structured artifacts as well as prose prompts, aiding comparative
-    analysis
-  - Recent retained metadata and the README's update notice indicate ongoing
-    updates
+  - Puts prompt text and tool specifications from many AI products in one inspectable layout
+  - Preserves structured artifacts as well as prose prompts, aiding comparative analysis
+  - Recent retained metadata and the README's update notice indicate ongoing updates
 
 caveats:
-  - The retained files do not establish the provenance, accuracy, or currency of
-    every artifact
-  - Collected prompts and tool definitions may be product-specific, incomplete,
-    or no longer reflect live behavior
-  - Verify authorization and applicable rights before reusing material
-    attributed to third parties
-  - The GPL file may not by itself grant reuse rights for every collected
-    third-party prompt or model artifact
+  - The retained files do not establish the provenance, accuracy, or currency of every artifact
+  - Collected prompts and tool definitions may be product-specific, incomplete, or no longer reflect live behavior
+  - Verify authorization and applicable rights before reusing material attributed to third parties
+  - The GPL file may not by itself grant reuse rights for every collected third-party prompt or model artifact
 
 sources:
   - https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools/tree/162db92f54d717d8ebd12292e155aeef32bb4b3c

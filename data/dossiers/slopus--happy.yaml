@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:slopus/happy
 research:
   state: complete
@@ -12,43 +12,35 @@ classification:
   topics:
     - coding-agents
     - remote-control
-    - mobile-app
-    - web-ui
-    - cli
     - realtime
     - security
     - open-source
+  ecosystems:
+    - claude-code
+    - codex
 
 project:
   name: Happy Engineering
-  kind: monorepo
+  kind: application
   summary: >-
-    A multi-model coding workspace with desktop and agent runtime companion
-    repositories, native mobile session access, and a CLI wrapper for existing
-    Claude Code and Codex users.
+    A multi-model coding workspace with desktop and agent runtime companion repositories, native mobile session access, and a CLI wrapper for existing Claude Code and Codex users.
   best_for:
-    - Developers who want to continue coding-agent sessions across desktop and
-      mobile
-    - Teams using the new desktop and harness stack to collaborate in shared
-      sessions
+    - Developers who want to continue coding-agent sessions across desktop and mobile
+    - Teams using the new desktop and harness stack to collaborate in shared sessions
 
 key_features:
-  - Coordinates Claude, Codex, Grok, and additional models or harnesses through
-    the desktop stack
-  - Supports multiplayer sessions that participants can observe and steer
-    together
-  - Continues sessions on native iOS and Android apps with documented end-to-end
-    encrypted sync
+  - Coordinates Claude, Codex, Grok, and additional models or harnesses through the desktop stack
+  - Supports multiplayer sessions that participants can observe and steer together
+  - Continues sessions on native iOS and Android apps with documented end-to-end encrypted sync
   - Retains a CLI path for existing Claude Code and Codex sessions
-  - Includes backend and push-service components for self-hosting and mobile
-    notifications
+  - Includes backend and push-service components for self-hosting and mobile notifications
 
 usage:
   interfaces:
-    - desktop app
-    - native mobile apps
-    - CLI
-    - sync server
+    - cli
+    - desktop
+    - mobile
+    - api
   installation:
     - official desktop installer
     - iOS and Android app stores
@@ -72,8 +64,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Permissive reuse is allowed, provided that the copyright and permission
-    notice are included; the software is supplied without warranty.
+    Permissive reuse is allowed, provided that the copyright and permission notice are included; the software is supplied without warranty.
 
 status:
   lifecycle: active
@@ -87,16 +78,11 @@ strengths:
   - Publishes native clients and self-hosting components
 
 caveats:
-  - The desktop app and their agent runtime are maintained in separate companion
-    repositories
-  - The legacy CLI wraps Claude Code or Codex. Multi-model and multiplayer
-    workflows use the desktop and harness stack
+  - The desktop app and their agent runtime are maintained in separate companion repositories
+  - The legacy CLI wraps Claude Code or Codex. Multi-model and multiplayer workflows use the desktop and harness stack
   - The documentation describes end-to-end encryption for session data
-  - The documented Node backend uses Postgres, Redis, and S3-compatible storage.
-    The Rust backend has a different deployment profile
-  - The release feed mixes native app builds and CLI releases. cli-1.2.5 is the
-    latest verified stable CLI release, and the feed also contains 1.2.6 beta
-    builds
+  - The documented Node backend uses Postgres, Redis, and S3-compatible storage. The Rust backend has a different deployment profile
+  - The release feed mixes native app builds and CLI releases. cli-1.2.5 is the latest verified stable CLI release, and the feed also contains 1.2.6 beta builds
 
 sources:
   - https://raw.githubusercontent.com/slopus/happy/42d90b4c786b3bcff6111b363ff8fe3fbc42b4f2/README.md

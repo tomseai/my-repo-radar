@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:DeusData/codebase-memory-mcp
 research:
   state: complete
@@ -17,29 +17,26 @@ classification:
     - agent-memory
     - local-first
     - visualization
+  ecosystems: []
 project:
   name: codebase-memory-mcp
-  kind: service
-  summary: A local MCP code-intelligence server and CLI that indexes repositories into
-    persistent SQLite knowledge graphs for structural codebase queries.
+  kind: mcp-server
+  summary: A local MCP code-intelligence server and CLI that indexes repositories into persistent SQLite knowledge graphs for structural codebase queries.
   best_for:
     - Giving MCP-compatible coding agents structural repository context
     - Exploring architecture, call paths, search results, and change impact
 key_features:
   - Builds a persistent SQLite graph from tree-sitter-based source analysis
-  - Exposes MCP tools for architecture, graph search, call paths, impact, and
-    dead-code queries
+  - Exposes MCP tools for architecture, graph search, call paths, impact, and dead-code queries
   - Provides full-text, structural, semantic, and code-search capabilities
-  - Supports automatic indexing and an optional CBM Lens browser interface in open
-    beta
+  - Supports automatic indexing and an optional CBM Lens browser interface in open beta
   - Distributes a CLI and prebuilt binaries for macOS, Linux, and Windows
-  - Connects documentation and supported infrastructure and CI configuration to code
-    relationships
+  - Connects documentation and supported infrastructure and CI configuration to code relationships
 usage:
   interfaces:
-    - MCP stdio server
-    - command line
-    - optional browser graph UI
+    - cli
+    - web
+    - agent-integration
   installation:
     - platform installer script
     - prebuilt release binary
@@ -69,12 +66,9 @@ strengths:
   - Combines MCP access with a CLI and an optional visual graph interface
   - Covers code search, call relationships, architecture, and change-impact workflows
 caveats:
-  - The installer modifies detected agent or editor configuration files, so its
-    scripts and planned configuration changes merit review before execution
-  - Indexes and runtime configuration are stored locally and may require cache,
-    memory, and worker-limit tuning for large repositories
-  - CBM Lens is in open beta. Its optional browser AI downloads a model after opt-in
-    and performs inference locally.
+  - The installer modifies detected agent or editor configuration files, so its scripts and planned configuration changes merit review before execution
+  - Indexes and runtime configuration are stored locally and may require cache, memory, and worker-limit tuning for large repositories
+  - CBM Lens is in open beta. Its optional browser AI downloads a model after opt-in and performs inference locally.
 sources:
   - https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/1111d9a9e1380a0429ef2250f63223706af6289a/README.md
   - https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/1111d9a9e1380a0429ef2250f63223706af6289a/LICENSE

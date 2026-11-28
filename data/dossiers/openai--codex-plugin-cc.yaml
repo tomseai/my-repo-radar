@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:openai/codex-plugin-cc
 
 research:
@@ -13,17 +13,17 @@ classification:
   topics:
     - ai-agents
     - coding-agents
-    - cli
     - code-review
     - developer-productivity
+  ecosystems:
+    - claude-code
+    - codex
 
 project:
   name: Codex plugin for Claude Code
-  kind: plugin
+  kind: skill-or-plugin
   summary: >-
-    A Claude Code plugin that runs Codex reviews, delegates implementation or
-    investigation tasks, transfers sessions to Codex, and manages its
-    background jobs from Claude Code slash commands.
+    A Claude Code plugin that runs Codex reviews, delegates implementation or investigation tasks, transfers sessions to Codex, and manages its background jobs from Claude Code slash commands.
   best_for:
     - Claude Code users who want Codex review and delegation commands
     - Developers who want to monitor or resume Codex work from a Claude Code session
@@ -37,9 +37,7 @@ key_features:
 
 usage:
   interfaces:
-    - Claude Code slash commands
-    - Claude Code subagent
-    - background-job controls
+    - agent-integration
   installation:
     - Claude Code plugin marketplace
     - npm installation of the Codex CLI when needed
@@ -57,9 +55,7 @@ license:
   spdx: Apache-2.0
   name: Apache License 2.0
   notes: >-
-    The root license covers this plugin under Apache-2.0; redistribution must
-    retain required notices, and its patent grant terminates for qualifying
-    patent litigation.
+    The root license covers this plugin under Apache-2.0; redistribution must retain required notices, and its patent grant terminates for qualifying patent litigation.
 
 status:
   lifecycle: active

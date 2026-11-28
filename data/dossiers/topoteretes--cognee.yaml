@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:topoteretes/cognee
 research:
   state: complete
@@ -16,37 +16,33 @@ classification:
     - search
     - self-hosted
     - mcp
-    - cli
-    - web-ui
     - codebase-indexing
     - open-source
+  ecosystems:
+    - claude-code
+    - openclaw
 project:
   name: Cognee
   kind: framework
   summary: >-
-    An open-source AI-memory platform that ingests data into a self-hosted
-    knowledge graph and combines graph and vector retrieval for persistent agent
-    context.
+    An open-source AI-memory platform that ingests data into a self-hosted knowledge graph and combines graph and vector retrieval for persistent agent context.
   best_for:
     - Adding long-term memory and retrieval to AI agents
-    - Self-hosting an agent knowledge layer with a Python API, CLI, or MCP
-      service
+    - Self-hosting an agent knowledge layer with a Python API, CLI, or MCP service
 key_features:
   - Ingests data and builds an evolving knowledge graph with vector embeddings
-  - Provides remember, recall, forget, and improve operations for persistent and
-    session memory
+  - Provides remember, recall, forget, and improve operations for persistent and session memory
   - Routes retrieval across graph, vector, and session-memory search strategies
   - Offers a local UI, API service, CLI, and MCP server deployment modes
-  - Supports embedded local development and Postgres, graph, vector, and cache
-    backends
+  - Supports embedded local development and Postgres, graph, vector, and cache backends
   - Includes Claude Code and OpenClaw integration paths
 usage:
   interfaces:
-    - Python API
-    - CLI
-    - web UI
-    - HTTP API
-    - MCP server
+    - cli
+    - web
+    - agent-integration
+    - sdk
+    - api
   installation:
     - Python package via pip, uv, or Poetry
     - Docker image or Docker Compose
@@ -65,25 +61,21 @@ license:
   spdx: Apache-2.0
   name: Apache License 2.0
   notes: >-
-    Permits commercial use, modification, and distribution; copies and
-    substantial derivative notices must retain the license and required notices.
+    Permits commercial use, modification, and distribution; copies and substantial derivative notices must retain the license and required notices.
 status:
   lifecycle: active
   archived: false
   latest_release: v1.6.10
   latest_release_at: 2026-11-18
 strengths:
-  - Combines persistent graph and vector retrieval rather than a single
-    retrieval mechanism
+  - Combines persistent graph and vector retrieval rather than a single retrieval mechanism
   - Exposes the memory layer through several local and service interfaces
   - Supports both embedded development and scalable self-hosted deployments
 caveats:
   - The release feed also includes independently versioned MCP and connector packages
-  - Local CPU models can run without an API key; other providers require
-    their own configuration
+  - Local CPU models can run without an API key; other providers require their own configuration
   - Docker-based UI and MCP workflows require a working OCI runtime
-  - Backend selection and access-control configuration add operational choices
-    for production deployments
+  - Backend selection and access-control configuration add operational choices for production deployments
 sources:
   - https://raw.githubusercontent.com/topoteretes/cognee/1961133d0c68b450fe8e71941a756371e94f7c04/README.md
   - https://raw.githubusercontent.com/topoteretes/cognee/1961133d0c68b450fe8e71941a756371e94f7c04/LICENSE

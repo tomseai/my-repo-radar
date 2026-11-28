@@ -5,26 +5,22 @@ analysis:
     state: "confirmed"
     technologies: []
     topics:
-      - "learning"
-      - "code-generation"
+      - learning
+      - code-generation
     use_cases:
       - "improve-developer-workflow"
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: A living software-design guide that argues for reducing extraneous cognitive load through concrete examples of code structure, abstraction, dependencies, services, and interfaces. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/zakirullin/cognitive-load/cb0ca8643e7d625de0705aae631f23f07dbd5a04/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Cognitive Load is a living software-design guide that explains reducing
-        extraneous cognitive load through examples covering code structure,
-        abstraction, dependencies, services, language features, and interfaces."
+    - { "claim": "Primary purpose for the learning-and-reference category: A living software-design guide that argues for reducing extraneous cognitive load through concrete examples of code structure, abstraction, dependencies, services, and interfaces. The learning topic identifies its instructional, tutoring, or educational-reference purpose.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/zakirullin/cognitive-load/cb0ca8643e7d625de0705aae631f23f07dbd5a04/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Cognitive Load is a living software-design guide that explains reducing extraneous cognitive load through examples covering code structure, abstraction, dependencies, services, language features, and interfaces."
       source_type: "repository-file"
       url: "https://github.com/zakirullin/cognitive-load/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "complete"
   summary:
-    one_line: "A software-design guide focused on reducing cognitive load in code
-      and systems."
-    why_useful: "It gives practical examples and principles for making software
-      easier to understand and change."
+    one_line: "A software-design guide focused on reducing cognitive load in code and systems."
+    why_useful: "It gives practical examples and principles for making software easier to understand and change."
 curation:
   confidence: null
   evidence: []

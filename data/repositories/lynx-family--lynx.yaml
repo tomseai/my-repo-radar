@@ -5,32 +5,26 @@ analysis:
     state: "provisional"
     technologies: []
     topics:
-      - "mobile-app"
-      - "web"
+      - web
     use_cases:
       - "build-web-applications"
       - "design-interfaces"
   evidence:
-    - {"claim":"Primary purpose for the frontend-and-ui category: The core engine of an open-source family for creating native mobile and web user interfaces from one codebase using web-oriented CSS and React knowledge.","source_type":"repository-file","url":"https://raw.githubusercontent.com/lynx-family/lynx/5955097ebf225243cd8efbd8e5df7d11445bc4cd/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Lynx is an open-source family of technologies for creating native mobile
-        and web UIs from one codebase, and this repository contains its core
-        engine."
+    - { "claim": "Primary purpose for the frontend-and-ui category: The core engine of an open-source family for creating native mobile and web user interfaces from one codebase using web-oriented CSS and React knowledge.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/lynx-family/lynx/5955097ebf225243cd8efbd8e5df7d11445bc4cd/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Lynx is an open-source family of technologies for creating native mobile and web UIs from one codebase, and this repository contains its core engine."
       source_type: "repository-file"
       url: "https://github.com/lynx-family/lynx/blob/develop/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
-    - claim: "The project describes rendering targets for Android, iOS, and the web,
-        with a design informed by CSS and React knowledge."
+    - claim: "The project describes rendering targets for Android, iOS, and the web, with a design informed by CSS and React knowledge."
       source_type: "repository-file"
       url: "https://github.com/lynx-family/lynx/blob/develop/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "Cross-platform UI engine for building native mobile and web
-      interfaces from one codebase."
-    why_useful: "It enables teams with web skills to target Android, iOS, and the
-      web through a shared UI technology."
+    one_line: "Cross-platform UI engine for building native mobile and web interfaces from one codebase."
+    why_useful: "It enables teams with web skills to target Android, iOS, and the web through a shared UI technology."
 curation:
   confidence: null
   evidence: []

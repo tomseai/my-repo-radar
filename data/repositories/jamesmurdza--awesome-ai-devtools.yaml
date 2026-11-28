@@ -5,18 +5,16 @@ analysis:
     state: "provisional"
     technologies: []
     topics:
-      - "ai-agents"
-      - "llms"
-      - "code-generation"
-      - "open-source"
+      - ai-agents
+      - llms
+      - code-generation
+      - open-source
     use_cases:
       - "improve-developer-workflow"
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: A GitHub-curated reference of AI-powered developer tools, organized by development environment, terminal, web, desktop, workflow, agent infrastructure, specialized-tool, and resource categories.","source_type":"repository-file","url":"https://raw.githubusercontent.com/jamesmurdza/awesome-ai-devtools/90b5d6207719bbffa7417eeee3d326145accfa33/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "Awesome AI-Powered Developer Tools is a curated list of tools that use
-        AI to help with code completion, refactoring, debugging, documentation,
-        and related development tasks."
+    - { "claim": "Primary purpose for the learning-and-reference category: A GitHub-curated reference of AI-powered developer tools, organized by development environment, terminal, web, desktop, workflow, agent infrastructure, specialized-tool, and resource categories.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/jamesmurdza/awesome-ai-devtools/90b5d6207719bbffa7417eeee3d326145accfa33/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "Awesome AI-Powered Developer Tools is a curated list of tools that use AI to help with code completion, refactoring, debugging, documentation, and related development tasks."
       source_type: "repository-file"
       url: "https://github.com/jamesmurdza/awesome-ai-devtools/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -24,8 +22,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "A curated reference list of AI-powered developer tools."
-    why_useful: "It organizes tools across IDEs, coding agents, workflows, testing,
-      agent infrastructure, and documentation."
+    why_useful: "It organizes tools across IDEs, coding agents, workflows, testing, agent infrastructure, and documentation."
 curation:
   confidence: null
   evidence: []

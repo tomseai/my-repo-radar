@@ -8,17 +8,14 @@ analysis:
       - "javascript"
       - "nodejs"
     topics:
-      - "git"
-      - "web"
-      - "cli"
+      - git
+      - web
     use_cases:
       - "design-interfaces"
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the frontend-and-ui category: A TypeScript library that parses Git or unified diffs and renders them as formatted HTML, with a browser UI wrapper and Node.js distribution.","source_type":"repository-file","url":"https://raw.githubusercontent.com/rtfpessoa/diff2html/72331ff5d13a8d4d1f11256a7b554dd0d69d7014/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "diff2html generates HTML from Git or unified diffs, offering
-        side-by-side and line-by-line views, syntax highlighting, browser and
-        Node.js libraries, and an npm CLI."
+    - { "claim": "Primary purpose for the frontend-and-ui category: A TypeScript library that parses Git or unified diffs and renders them as formatted HTML, with a browser UI wrapper and Node.js distribution.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/rtfpessoa/diff2html/72331ff5d13a8d4d1f11256a7b554dd0d69d7014/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "diff2html generates HTML from Git or unified diffs, offering side-by-side and line-by-line views, syntax highlighting, browser and Node.js libraries, and an npm CLI."
       source_type: "repository-file"
       url: "https://github.com/rtfpessoa/diff2html/blob/master/README.md"
       checked_at: "2026-07-19"
@@ -26,8 +23,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "Library and CLI for rendering Git and unified diffs as formatted HTML."
-    why_useful: "It provides reusable diff views for web interfaces, Node.js
-      applications, and command-line workflows."
+    why_useful: "It provides reusable diff views for web interfaces, Node.js applications, and command-line workflows."
 curation:
   confidence: null
   evidence: []

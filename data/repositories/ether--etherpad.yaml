@@ -11,26 +11,22 @@ analysis:
       - realtime-collaboration
       - realtime
       - self-hosted
-      - web-ui
       - document-processing
       - open-source
     use_cases:
       - collaborate-on-work
       - run-personal-or-team-tools
   evidence:
-    - {"claim":"Primary purpose for the productivity-and-content category: A self-hosted realtime collaborative text editor with authorship tracking, revision history, plugins, localization, and optional AI assistance.","source_type":"repository-file","url":"https://raw.githubusercontent.com/ether/etherpad/63c417d4f93799bc22228f9028ed8835a9e1ad48/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: A mature self-hosted realtime editor with revision history, plugins, and
-        optional AI.
+    - { "claim": "Primary purpose for the productivity-and-content category: A self-hosted realtime collaborative text editor with authorship tracking, revision history, plugins, localization, and optional AI assistance.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/ether/etherpad/63c417d4f93799bc22228f9028ed8835a9e1ad48/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: A mature self-hosted realtime editor with revision history, plugins, and optional AI.
       source_type: repository-file
       url: https://raw.githubusercontent.com/ether/etherpad/671b15c18c74a62c3d882becc5c3e01d6101a5a8/README.md
       checked_at: 2026-08-15
       confidence: high
   state: complete
   summary:
-    one_line: A mature self-hosted realtime editor with revision history, plugins,
-      and optional AI.
-    why_useful: Teams and communities that need a controllable collaborative
-      document editor
+    one_line: A mature self-hosted realtime editor with revision history, plugins, and optional AI.
+    why_useful: Teams and communities that need a controllable collaborative document editor
 curation:
   confidence: null
   evidence: []

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:staltz/fabrica
 research:
   state: complete
@@ -8,13 +8,20 @@ research:
   confidence: high
 classification:
   primary_category: "agent-workflows"
-  topics: [coding-agents, agent-skills, agent-governance, mcp, automation, observability, cli]
+  topics:
+    - coding-agents
+    - agent-skills
+    - agent-governance
+    - mcp
+    - automation
+    - observability
+  ecosystems:
+    - cursor
 project:
   name: Fabrica
   kind: framework
   summary: >-
-    A software factory framework for versioning and deploying reusable coding-agent
-    skills, rules, and routines across repositories and supported tools.
+    A software factory framework for versioning and deploying reusable coding-agent skills, rules, and routines across repositories and supported tools.
   best_for:
     - Teams sharing coding-agent workflows across projects and tools
 key_features:
@@ -24,12 +31,16 @@ key_features:
   - Records agent runs for CLI inspection and a local dashboard
   - Supports import locking and previewing blueprint updates
 usage:
-  interfaces: [CLI, MCP server, web dashboard, macOS menu bar app]
-  installation: [install script, macOS app download, Go install]
+  interfaces:
+    - cli
+    - web
+    - desktop
+    - agent-integration
+  installation: [ install script, macOS app download, Go install ]
   setup: moderate
 technology:
-  languages: [Go]
-  notable_components: [Model Context Protocol, SQLite, Git]
+  languages: [ Go ]
+  notable_components: [ Model Context Protocol, SQLite, Git ]
 license:
   spdx: MIT
   name: MIT License

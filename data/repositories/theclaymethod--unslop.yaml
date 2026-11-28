@@ -11,17 +11,15 @@ analysis:
     use_cases:
       - improve-developer-workflow
   evidence:
-    - {"claim":"Primary purpose for the productivity-and-content category: An agent writing skill and standalone scanners for identifying formulaic prose, rewriting drafts, and learning a supplied voice.","source_type":"repository-file","url":"https://raw.githubusercontent.com/theclaymethod/unslop/0f4a07f5ca8bb400b4d4450b00d67c6e4a30b85a/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: An agent writing skill and standalone scanners for identifying formulaic
-        prose, rewriting drafts, and learning a supplied voice.
+    - { "claim": "Primary purpose for the productivity-and-content category: An agent writing skill and standalone scanners for identifying formulaic prose, rewriting drafts, and learning a supplied voice.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/theclaymethod/unslop/0f4a07f5ca8bb400b4d4450b00d67c6e4a30b85a/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: An agent writing skill and standalone scanners for identifying formulaic prose, rewriting drafts, and learning a supplied voice.
       source_type: repository-file
       url: https://raw.githubusercontent.com/theclaymethod/unslop/0f4a07f5ca8bb400b4d4450b00d67c6e4a30b85a/README.md
       checked_at: 2026-11-22
       confidence: medium
   state: complete
   summary:
-    one_line: An agent writing skill and standalone scanners for identifying
-      formulaic prose, rewriting drafts, and learning a supplied voice.
+    one_line: An agent writing skill and standalone scanners for identifying formulaic prose, rewriting drafts, and learning a supplied voice.
     why_useful: Writers reviewing English AI-assisted prose
 curation:
   confidence: null

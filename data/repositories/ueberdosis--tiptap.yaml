@@ -8,10 +8,9 @@ analysis:
     state: "confirmed"
     primary_category: "frontend-and-ui"
     topics:
-      - "ui-components"
-      - "frontend-development"
-      - "libraries"
-      - "realtime-collaboration"
+      - ui-components
+      - frontend-development
+      - realtime-collaboration
     use_cases:
       - "build-web-applications"
       - "design-interfaces"
@@ -21,9 +20,9 @@ analysis:
       - "react"
       - "vue"
   evidence:
-    - {"claim":"Primary purpose for the frontend-and-ui category: A headless rich-text editor framework built on ProseMirror, with extensible document structures and integrations for React, Vue, and plain JavaScript.","source_type":"repository-file","url":"https://raw.githubusercontent.com/ueberdosis/tiptap/018ab5478ccc7f3120486d0f94f3268732f5311b/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - {"claim":"A headless rich-text editor framework built on ProseMirror, with extensible document structures and integrations for React, Vue, and plain JavaScript. Headless editor leaves toolbar and visual design to the application; Extension-based document nodes and configurable editing behavior; React, Vue, and framework-independent integrations; Supports collaboration using Yjs and the separate Hocuspocus backend","source_type":"repository-file","url":"https://raw.githubusercontent.com/ueberdosis/tiptap/018ab5478ccc7f3120486d0f94f3268732f5311b/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - {"claim":"The core package exposes TypeScript declarations for its editor API.","source_type":"repository-file","url":"https://raw.githubusercontent.com/ueberdosis/tiptap/018ab5478ccc7f3120486d0f94f3268732f5311b/packages/core/package.json","checked_at":"2026-11-28","confidence":"high"}
+    - { "claim": "Primary purpose for the frontend-and-ui category: A headless rich-text editor framework built on ProseMirror, with extensible document structures and integrations for React, Vue, and plain JavaScript.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/ueberdosis/tiptap/018ab5478ccc7f3120486d0f94f3268732f5311b/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - { "claim": "A headless rich-text editor framework built on ProseMirror, with extensible document structures and integrations for React, Vue, and plain JavaScript. Headless editor leaves toolbar and visual design to the application; Extension-based document nodes and configurable editing behavior; React, Vue, and framework-independent integrations; Supports collaboration using Yjs and the separate Hocuspocus backend", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/ueberdosis/tiptap/018ab5478ccc7f3120486d0f94f3268732f5311b/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - { "claim": "The core package exposes TypeScript declarations for its editor API.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/ueberdosis/tiptap/018ab5478ccc7f3120486d0f94f3268732f5311b/packages/core/package.json", "checked_at": "2026-11-28", "confidence": "high" }
 curation:
   confidence: null
   evidence: []

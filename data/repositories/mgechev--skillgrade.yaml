@@ -12,24 +12,20 @@ analysis:
       - evaluation
       - testing
       - multi-provider
-      - cli
-      - web-ui
       - automation
     use_cases:
       - test-software
       - build-ai-products
   evidence:
-    - {"claim":"Primary purpose for the llm-observability category: A test and evaluation runner for agent skills that checks whether different agents discover and use SKILL.md instructions with deterministic or model-based graders.","source_type":"repository-file","url":"https://raw.githubusercontent.com/mgechev/skillgrade/ab2afd7c13e56c4bf9db173d68752a931cc8a400/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: A multi-harness evaluation runner for testing whether agents discover and
-        use skills correctly.
+    - { "claim": "Primary purpose for the llm-observability category: A test and evaluation runner for agent skills that checks whether different agents discover and use SKILL.md instructions with deterministic or model-based graders.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/mgechev/skillgrade/ab2afd7c13e56c4bf9db173d68752a931cc8a400/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: A multi-harness evaluation runner for testing whether agents discover and use skills correctly.
       source_type: repository-file
       url: https://raw.githubusercontent.com/mgechev/skillgrade/ed90fbc24d3b067a7685dec3d82e2c05271ce828/README.md
       checked_at: 2026-08-15
       confidence: high
   state: complete
   summary:
-    one_line: A multi-harness evaluation runner for testing whether agents discover
-      and use skills correctly.
+    one_line: A multi-harness evaluation runner for testing whether agents discover and use skills correctly.
     why_useful: Skill authors validating behavior across several agent harnesses and models
 curation:
   confidence: null

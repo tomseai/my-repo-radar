@@ -7,28 +7,24 @@ analysis:
       - "nextjs"
       - "python"
     topics:
-      - "ai-agents"
-      - "llms"
-      - "web"
-      - "open-source"
+      - ai-agents
+      - llms
+      - web
+      - open-source
     use_cases:
       - "design-interfaces"
       - "build-ai-products"
   evidence:
-    - {"claim":"Primary purpose for the frontend-and-ui category: An open-source CopilotKit and AG-UI chat application that can answer with text, native components, or generated interactive tools and visualizations for the current conversation.","source_type":"repository-file","url":"https://raw.githubusercontent.com/CopilotKit/OpenIntelligentUI/8391a94c1c3939c679e40ddd7bfc08a9ef690e70/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: An open-source chat application that generates interactive interfaces in
-        conversation. It shows how a CopilotKit agent can choose between text,
-        native components, and working tools or visualizations.
+    - { "claim": "Primary purpose for the frontend-and-ui category: An open-source CopilotKit and AG-UI chat application that can answer with text, native components, or generated interactive tools and visualizations for the current conversation.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/CopilotKit/OpenIntelligentUI/8391a94c1c3939c679e40ddd7bfc08a9ef690e70/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: An open-source chat application that generates interactive interfaces in conversation. It shows how a CopilotKit agent can choose between text, native components, and working tools or visualizations.
       source_type: repository-file
       url: https://raw.githubusercontent.com/CopilotKit/OpenIntelligentUI/8391a94c1c3939c679e40ddd7bfc08a9ef690e70/README.md
       checked_at: 2026-11-22
       confidence: high
   state: "researched"
   summary:
-    one_line: An open-source chat application that generates interactive interfaces
-      in conversation.
-    why_useful: It shows how a CopilotKit agent can choose between text, native
-      components, and working tools or visualizations.
+    one_line: An open-source chat application that generates interactive interfaces in conversation.
+    why_useful: It shows how a CopilotKit agent can choose between text, native components, and working tools or visualizations.
 curation:
   confidence: null
   evidence: []

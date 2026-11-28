@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:nomic-ai/gpt4all
 
 research:
@@ -13,17 +13,16 @@ classification:
   topics:
     - llms
     - local-models
-    - desktop-app
     - chat-ui
     - self-hosted
     - local-first
+  ecosystems: []
 
 project:
   name: GPT4All
   kind: application
   summary: >-
-    A desktop application and Python client for downloading and running local
-    large language models on personal computers without hosted API calls.
+    A desktop application and Python client for downloading and running local large language models on personal computers without hosted API calls.
   best_for:
     - Private local LLM chat on supported desktop operating systems
     - Python applications that need to load and generate with local models
@@ -37,9 +36,9 @@ key_features:
 
 usage:
   interfaces:
-    - desktop app
-    - Python API
-    - local HTTP API
+    - desktop
+    - sdk
+    - api
   installation:
     - official platform installer
     - Flathub package

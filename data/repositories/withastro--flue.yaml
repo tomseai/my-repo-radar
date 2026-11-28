@@ -8,17 +8,15 @@ analysis:
       - "postgres"
       - "typescript"
     topics:
-      - "ai-agents"
-      - "automation"
-      - "llms"
-      - "observability"
+      - ai-agents
+      - automation
+      - llms
+      - observability
     use_cases:
       - "build-ai-products"
   evidence:
-    - {"claim":"Primary purpose for the agent-frameworks category: A TypeScript agent-harness framework for building agents with persistent sessions, typed tools, reusable skills, and local, virtual, or remote sandbox execution.","source_type":"repository-file","url":"https://raw.githubusercontent.com/withastro/flue/129c6796fca8ea9b64fcfc86211b0dff5cfe05df/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "Flue is a TypeScript agent harness framework for building autonomous
-        agents and AI workflows with sessions, tools, skills, secure sandboxes,
-        durable execution, subagents, and observability."
+    - { "claim": "Primary purpose for the agent-frameworks category: A TypeScript agent-harness framework for building agents with persistent sessions, typed tools, reusable skills, and local, virtual, or remote sandbox execution.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/withastro/flue/129c6796fca8ea9b64fcfc86211b0dff5cfe05df/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "Flue is a TypeScript agent harness framework for building autonomous agents and AI workflows with sessions, tools, skills, secure sandboxes, durable execution, subagents, and observability."
       source_type: "repository-file"
       url: "https://github.com/withastro/flue/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -26,8 +24,7 @@ analysis:
   state: "complete"
   summary:
     one_line: "A TypeScript framework for building autonomous AI agents and workflows."
-    why_useful: "It provides an agent harness with tools, skills, sandboxing,
-      durable execution, and deployment options."
+    why_useful: "It provides an agent harness with tools, skills, sandboxing, durable execution, and deployment options."
 curation:
   confidence: null
   evidence: []

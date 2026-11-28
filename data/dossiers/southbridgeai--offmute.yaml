@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:SouthBridgeAI/offmute
 
 research:
@@ -12,19 +12,17 @@ classification:
   primary_category: "document-and-media"
   topics:
     - llms
-    - cli
     - speech-to-text
     - multimodal
     - automation
     - open-source
+  ecosystems: []
 
 project:
   name: offmute
-  kind: cli
+  kind: application
   summary: >-
-    A TypeScript CLI and package that uses Google Gemini models to analyze
-    meeting audio or video, produce speaker-labeled transcripts, and
-    optionally generate structured reports with meeting context and action items.
+    A TypeScript CLI and package that uses Google Gemini models to analyze meeting audio or video, produce speaker-labeled transcripts, and optionally generate structured reports with meeting context and action items.
   best_for:
     - Processing recorded meetings into transcripts and reports
     - Teams that can supply a Google Gemini API key and local ffmpeg
@@ -39,8 +37,8 @@ key_features:
 
 usage:
   interfaces:
-    - CLI
-    - TypeScript package
+    - cli
+    - sdk
   installation:
     - npx offmute
     - npm install offmute
@@ -58,8 +56,7 @@ license:
   spdx: Apache-2.0
   name: Apache License 2.0
   notes: >-
-    Permissive license with notice-retention requirements and the standard
-    Apache patent-license termination condition for patent litigation.
+    Permissive license with notice-retention requirements and the standard Apache patent-license termination condition for patent litigation.
 
 status:
   lifecycle: unknown

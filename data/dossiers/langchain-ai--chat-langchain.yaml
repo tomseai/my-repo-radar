@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:langchain-ai/chat-langchain
 research:
   state: complete
@@ -15,16 +15,16 @@ classification:
     - documentation
     - search
     - tool-use
-    - web-ui
     - deployment
+  ecosystems:
+    - langchain
+    - langgraph
 
 project:
   name: Chat LangChain
   kind: application
   summary: >-
-    A documentation assistant for LangChain, LangGraph, and LangSmith that
-    combines managed agent deployment, documentation and support-base search,
-    on-topic guardrails, URL validation, and a Next.js public chat interface.
+    A documentation assistant for LangChain, LangGraph, and LangSmith that combines managed agent deployment, documentation and support-base search, on-topic guardrails, URL validation, and a Next.js public chat interface.
   best_for:
     - Teams building a managed documentation-support assistant
     - Developers studying a LangChain agent with a separate public web UI
@@ -39,9 +39,7 @@ key_features:
 
 usage:
   interfaces:
-    - web chat UI
-    - managed agent service
-    - local development server
+    - web
   installation:
     - uv or pip for the Python backend
     - npm for the Next.js frontend
@@ -61,8 +59,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Permissive reuse is allowed provided copyright and license notices are
-    included; the software is provided without warranty.
+    Permissive reuse is allowed provided copyright and license notices are included; the software is provided without warranty.
 
 status:
   lifecycle: active
@@ -76,8 +73,7 @@ strengths:
   - Documents local development and managed deployment paths
 
 caveats:
-  - Local use requires multiple third-party API credentials and service
-    configuration
+  - Local use requires multiple third-party API credentials and service configuration
   - The maintained deployment path depends on Managed Deep Agents infrastructure
   - Signed-in and anonymous access uses Supabase authentication
   - The retained release feed contains no releases

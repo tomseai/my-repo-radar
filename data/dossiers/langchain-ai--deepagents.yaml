@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:langchain-ai/deepagents
 research:
   state: complete
@@ -19,31 +19,25 @@ classification:
     - mcp
     - sandboxing
     - llms
+  ecosystems:
+    - langgraph
 project:
   name: Deep Agents
   kind: framework
   summary: >-
-    An opinionated, extensible Python agent harness built on LangGraph that
-    bundles planning, subagents, filesystem and shell tools, context management,
-    persistent memory, human approval, skills, and pluggable model or sandbox
-    backends.
+    An opinionated, extensible Python agent harness built on LangGraph that bundles planning, subagents, filesystem and shell tools, context management, persistent memory, human approval, skills, and pluggable model or sandbox backends.
   best_for:
-    - Teams that want a batteries-included harness for long-running, multi-step
-      agents
-    - Developers who need subagents, memory, skills, and sandbox controls
-      without assembling each primitive
+    - Teams that want a batteries-included harness for long-running, multi-step agents
+    - Developers who need subagents, memory, skills, and sandbox controls without assembling each primitive
 key_features:
   - Delegates work to subagents with isolated context windows
   - Provides pluggable filesystem, shell, sandbox, and remote execution backends
   - Summarizes long conversations and offloads large tool results to files
-  - Supports persistent memory, human tool-call approval, reusable skills, and
-    MCP tools
-  - Uses LangGraph for streaming, persistence, checkpointing, and production
-    deployment paths
+  - Supports persistent memory, human tool-call approval, reusable skills, and MCP tools
+  - Uses LangGraph for streaming, persistence, checkpointing, and production deployment paths
 usage:
   interfaces:
-    - Python library
-    - terminal coding agent
+    - sdk
   installation:
     - Python package via uv or pip
     - shell installer for Deep Agents Code
@@ -62,29 +56,21 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Repository code is permissively licensed for use, modification,
-    distribution, and commercial use when the copyright and license notice are
-    retained.
+    Repository code is permissively licensed for use, modification, distribution, and commercial use when the copyright and license notice are retained.
 status:
   lifecycle: active
   archived: false
   latest_release: deepagents==0.7.41
   latest_release_at: 2026-11-20
 strengths:
-  - Supplies the common infrastructure needed by long-horizon agents behind
-    replaceable interfaces
-  - Model-agnostic design supports hosted, open-weight, and local tool-calling
-    models
-  - Explicit security guidance places enforcement at the tool and sandbox
-    boundary
+  - Supplies the common infrastructure needed by long-horizon agents behind replaceable interfaces
+  - Model-agnostic design supports hosted, open-weight, and local tool-calling models
+  - Explicit security guidance places enforcement at the tool and sandbox boundary
 caveats:
-  - The retained feed includes separately versioned components; the release
-    shown is for the primary deepagents package
+  - The retained feed includes separately versioned components; the release shown is for the primary deepagents package
   - The Deep Agents Code package requires Python 3.14 according to its manifest
-  - The harness follows a trust-the-LLM model; applications must enforce
-    permissions in tools and sandboxes
-  - Production tracing, evaluation, and managed deployment guidance prominently
-    uses the separate LangSmith service
+  - The harness follows a trust-the-LLM model; applications must enforce permissions in tools and sandboxes
+  - Production tracing, evaluation, and managed deployment guidance prominently uses the separate LangSmith service
 sources:
   - https://raw.githubusercontent.com/langchain-ai/deepagents/278a34d4a9358a4b461d4eb13c39df4a620191ae/README.md
   - https://raw.githubusercontent.com/langchain-ai/deepagents/278a34d4a9358a4b461d4eb13c39df4a620191ae/LICENSE

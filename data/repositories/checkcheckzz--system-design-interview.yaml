@@ -4,24 +4,21 @@ analysis:
     primary_category: "learning-and-reference"
     state: "confirmed"
     technologies: []
-    topics: ["learning"]
+    topics:
+      - learning
     use_cases:
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: A compact interview-preparation guide that combines a suggested design discussion approach with categorized links to system-design articles, real-system references, questions, books, and object-oriented-design material. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/checkcheckzz/system-design-interview/7c1d5d6debd51b0095d80d521bf23e929cab4117/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "System Design Interview is a reference repository that presents a
-        systematic approach to system-design interviews, plus reading lists,
-        engineering blogs, design questions, and architecture references."
+    - { "claim": "Primary purpose for the learning-and-reference category: A compact interview-preparation guide that combines a suggested design discussion approach with categorized links to system-design articles, real-system references, questions, books, and object-oriented-design material. The learning topic identifies its instructional, tutoring, or educational-reference purpose.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/checkcheckzz/system-design-interview/7c1d5d6debd51b0095d80d521bf23e929cab4117/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "System Design Interview is a reference repository that presents a systematic approach to system-design interviews, plus reading lists, engineering blogs, design questions, and architecture references."
       source_type: "repository-file"
-      url: "https://github.com/checkcheckzz/system-design-interview/blob/master/READM\
-        E.md"
+      url: "https://github.com/checkcheckzz/system-design-interview/blob/master/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "complete"
   summary:
     one_line: "A study guide and reading collection for system-design interviews."
-    why_useful: "It organizes interview preparation around requirements, high-level
-      architecture, component design, and real-system references."
+    why_useful: "It organizes interview preparation around requirements, high-level architecture, component design, and real-system references."
 curation:
   confidence: null
   evidence: []

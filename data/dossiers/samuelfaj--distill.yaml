@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:samuelfaj/distill
 research:
   state: complete
@@ -11,31 +11,25 @@ classification:
   topics:
     - ai-agents
     - coding-agents
-    - cli
     - llms
     - developer-productivity
+  ecosystems: []
 project:
   name: Distill
-  kind: cli
-  summary: A terminal coding-agent harness that assigns planning, delegated coding
-    work, and context compression to separately configurable language-model
-    tiers.
+  kind: application
+  summary: A terminal coding-agent harness that assigns planning, delegated coding work, and context compression to separately configurable language-model tiers.
   best_for:
-    - Developers who want a terminal agent with separate models for planning and
-      delegated work
-    - Teams evaluating different coding-agent execution modes with their own
-      provider accounts
+    - Developers who want a terminal agent with separate models for planning and delegated work
+    - Teams evaluating different coding-agent execution modes with their own provider accounts
 key_features:
-  - Configures a required main model, an optional worker model, and a utility
-    model
+  - Configures a required main model, an optional worker model, and a utility model
   - Lets the main model specify and review work delegated to the worker
   - Uses the utility tier for extraction, summarization, and context compression
-  - Offers five execution modes and documents Grok, Claude, Codex, and
-    OpenAI-compatible model paths
+  - Offers five execution modes and documents Grok, Claude, Codex, and OpenAI-compatible model paths
 usage:
   interfaces:
-    - Terminal user interface
-    - CLI
+    - cli
+    - tui
   installation:
     - macOS and Linux release installer
     - Windows PowerShell release installer
@@ -49,25 +43,20 @@ technology:
 license:
   spdx: Apache-2.0
   name: Apache License 2.0
-  notes: The root license identifies both upstream and Distill modification
-    copyright holders.
+  notes: The root license identifies both upstream and Distill modification copyright holders.
 status:
   lifecycle: active
   archived: false
   latest_release: v2.0.83
   latest_release_at: 2026-11-20
 strengths:
-  - Lets users choose different models for planning, implementation, and context
-    handling
+  - Lets users choose different models for planning, implementation, and context handling
   - Publishes installers for macOS, Linux, and Windows
   - Documents execution modes with example output, runtime, and cost
 caveats:
-  - Setup depends on credentials and model availability for the selected
-    providers
-  - Concise output and the built-in Ponytail coding rules apply across sessions;
-    the README says both are always enabled
-  - The maintainer's benchmark results depend on its chosen tasks, models, and
-    pricing assumptions
+  - Setup depends on credentials and model availability for the selected providers
+  - Concise output and the built-in Ponytail coding rules apply across sessions; the README says both are always enabled
+  - The maintainer's benchmark results depend on its chosen tasks, models, and pricing assumptions
 sources:
   - https://raw.githubusercontent.com/samuelfaj/distill/4da0b4ed81d6db75327b1e005acaa4026a5c0f6b/README.md
   - https://raw.githubusercontent.com/samuelfaj/distill/4da0b4ed81d6db75327b1e005acaa4026a5c0f6b/LICENSE

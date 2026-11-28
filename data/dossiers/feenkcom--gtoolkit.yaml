@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:feenkcom/gtoolkit
 research:
   state: complete
@@ -8,24 +8,29 @@ research:
   confidence: high
 classification:
   primary_category: "developer-tooling"
-  topics: [developer-productivity, visualization, documentation, desktop-app]
+  topics:
+    - developer-productivity
+    - visualization
+    - documentation
+  ecosystems: []
 project:
   name: Glamorous Toolkit
   kind: application
   summary: A moldable development environment for understanding systems by creating contextual, interactive tools around a specific problem.
-  best_for: [Developers exploring and explaining unfamiliar systems and artifacts]
+  best_for: [ Developers exploring and explaining unfamiliar systems and artifacts ]
 key_features:
   - Integrated environment for building contextual exploration tools
   - Composable visual and interactive operators
   - Distribution includes many tools used to develop and explain the environment
   - Live book with tutorials, setup guidance, and case studies
 usage:
-  interfaces: [desktop GUI]
-  installation: [official distribution, build from source]
+  interfaces:
+    - desktop
+  installation: [ official distribution, build from source ]
   setup: moderate
 technology:
-  languages: [Smalltalk]
-  notable_components: [Glamorous Toolkit virtual machine]
+  languages: [ Smalltalk ]
+  notable_components: [ Glamorous Toolkit virtual machine ]
 license:
   spdx: MIT
   name: MIT License

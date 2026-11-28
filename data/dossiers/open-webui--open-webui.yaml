@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:open-webui/open-webui
 research:
   state: complete
@@ -16,37 +16,29 @@ classification:
     - mcp
     - document-processing
     - web-search
+  ecosystems:
+    - ollama
 project:
   name: Open WebUI
   kind: application
   summary: >-
-    A self-hosted, offline-capable AI platform and web interface for local
-    Ollama models and OpenAI-compatible APIs, with RAG, plugins and tools,
-    role-based access control, persistent storage, and multiple deployment
-    paths.
+    A self-hosted, offline-capable AI platform and web interface for local Ollama models and OpenAI-compatible APIs, with RAG, plugins and tools, role-based access control, persistent storage, and multiple deployment paths.
   best_for:
-    - Individuals or teams hosting a configurable chat interface for local or
-      API-based models
-    - Administrators who need RAG, access controls, and extensibility in one
-      self-hosted application
+    - Individuals or teams hosting a configurable chat interface for local or API-based models
+    - Administrators who need RAG, access controls, and extensibility in one self-hosted application
 
 key_features:
   - Connects Ollama and OpenAI-compatible model APIs
-  - Provides RAG with document extraction, vector stores, hybrid search, and
-    reranking
-  - Extends chats with filters, actions, pipes, tools, skills, MCP, MCPO, and
-    OpenAPI servers
+  - Provides RAG with document extraction, vector stores, hybrid search, and reranking
+  - Extends chats with filters, actions, pipes, tools, skills, MCP, MCPO, and OpenAPI servers
   - Supports administrator-defined roles, groups, permissions, and user access
-  - Offers persistent memory, shared channels, notes, automations, and
-    multi-model conversations
-  - Supports SQLite or PostgreSQL plus local, S3, Google Cloud Storage, or Azure
-    Blob Storage
+  - Offers persistent memory, shared channels, notes, automations, and multi-model conversations
+  - Supports SQLite or PostgreSQL plus local, S3, Google Cloud Storage, or Azure Blob Storage
 
 usage:
   interfaces:
-    - web application
-    - progressive web app
-    - HTTP service
+    - web
+    - api
   installation:
     - Python pip package
     - uv
@@ -69,10 +61,7 @@ license:
   spdx: null
   name: Open WebUI License and prior original licenses
   notes: >-
-    The root license permits redistribution but prohibits changing, removing,
-    obscuring, or replacing Open WebUI branding, except for deployments of at
-    most 50 end users in 30 days or with written permission or an enterprise
-    license.
+    The root license permits redistribution but prohibits changing, removing, obscuring, or replacing Open WebUI branding, except for deployments of at most 50 end users in 30 days or with written permission or an enterprise license.
 
 status:
   lifecycle: active
@@ -83,16 +72,12 @@ status:
 strengths:
   - Broad deployment and model-connection options cover local and API-backed use
   - Combines chat, RAG, plugins, access control, and operational storage choices
-  - The retained release feed and project files document a recently released
-    Python/Svelte application
+  - The retained release feed and project files document a recently released Python/Svelte application
 
 caveats:
-  - The root license imposes a material branding-preservation requirement and is
-    not identified by a standard SPDX expression
-  - The README states that earlier portions remain under their original
-    licenses, but LICENSE_HISTORY was not retained in this bundle
-  - Production use requires reviewing deployment, model-provider, storage, and
-    access-control configuration
+  - The root license imposes a material branding-preservation requirement and is not identified by a standard SPDX expression
+  - The README states that earlier portions remain under their original licenses, but LICENSE_HISTORY was not retained in this bundle
+  - Production use requires reviewing deployment, model-provider, storage, and access-control configuration
 
 sources:
   - https://raw.githubusercontent.com/open-webui/open-webui/0666e59d26a4d056e0bacee41742486badd71cf8/README.md

@@ -8,27 +8,23 @@ analysis:
       - "python"
       - "typescript"
     topics:
-      - "ai-agents"
-      - "llms"
-      - "search"
-      - "self-hosted"
+      - ai-agents
+      - llms
+      - search
+      - self-hosted
     use_cases:
       - "build-ai-products"
   evidence:
-    - {"claim":"Primary purpose for the context-and-memory category: A FastAPI-based memory service for stateful agents that stores interactions, processes them asynchronously into peer and session insights, and exposes context, search, representation, and chat capabilities through SDKs and APIs.","source_type":"repository-file","url":"https://raw.githubusercontent.com/plastic-labs/honcho/dcd320347313d495e539fd125c0529418c1741fb/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Honcho provides memory infrastructure for stateful agents, with message
-        and event storage, background reasoning, search, and a self-hostable
-        FastAPI service with Python and TypeScript SDKs."
+    - { "claim": "Primary purpose for the context-and-memory category: A FastAPI-based memory service for stateful agents that stores interactions, processes them asynchronously into peer and session insights, and exposes context, search, representation, and chat capabilities through SDKs and APIs.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/plastic-labs/honcho/dcd320347313d495e539fd125c0529418c1741fb/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Honcho provides memory infrastructure for stateful agents, with message and event storage, background reasoning, search, and a self-hostable FastAPI service with Python and TypeScript SDKs."
       confidence: "high"
       source_type: "repository-file"
       url: "https://github.com/plastic-labs/honcho/blob/main/README.md"
       checked_at: "2026-07-19"
   state: "complete"
   summary:
-    one_line: "Memory infrastructure for stateful AI agents, available as a managed
-      API or self-hosted service."
-    why_useful: "It adds persistent context, reasoning, and search capabilities to
-      agent applications."
+    one_line: "Memory infrastructure for stateful AI agents, available as a managed API or self-hosted service."
+    why_useful: "It adds persistent context, reasoning, and search capabilities to agent applications."
 curation:
   confidence: null
   evidence: []

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:davidkpiano/useEffectReducer
 research:
   state: complete
@@ -8,24 +8,27 @@ research:
   confidence: high
 classification:
   primary_category: "frontend-and-ui"
-  topics: [frontend-development, libraries]
+  topics:
+    - frontend-development
+  ecosystems: []
 project:
   name: useEffectReducer
   kind: library
   summary: A React hook that lets reducers describe effects alongside state transitions and executes the queued effects after React commits the state.
-  best_for: [React developers coordinating asynchronous effects with reducer events]
+  best_for: [ React developers coordinating asynchronous effects with reducer events ]
 key_features:
   - Queue effects to run after React commits state
   - Stop or replace effects using effect entities and abort signals
   - Dispatch events from asynchronous effects and run cleanup on stop
   - TypeScript types for state, events, and effect implementations
 usage:
-  interfaces: [React hook API]
-  installation: [npm package]
+  interfaces:
+    - sdk
+  installation: [ npm package ]
   setup: low
 technology:
-  languages: [TypeScript]
-  notable_components: [React]
+  languages: [ TypeScript ]
+  notable_components: [ React ]
 license:
   spdx: MIT
   name: MIT License

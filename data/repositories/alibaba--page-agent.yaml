@@ -7,28 +7,24 @@ analysis:
       - "typescript"
       - "javascript"
     topics:
-      - "ai-agents"
-      - "llms"
-      - "automation"
-      - "web"
+      - ai-agents
+      - llms
+      - automation
+      - web
     use_cases:
       - "build-ai-products"
       - "build-web-applications"
   evidence:
-    - {"claim":"Primary purpose for the automation-and-tools category: A TypeScript library for embedding an AI GUI agent into a web page, where a configured language model performs text-based DOM interactions through the in-page PageAgent API rather than a headless browser or backend service.","source_type":"repository-file","url":"https://raw.githubusercontent.com/alibaba/page-agent/d8dd334487cb2de14206aa8ca939a1613cd612dc/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Page Agent is an in-page JavaScript GUI agent that uses text-based DOM
-        manipulation and a configured LLM to operate web interfaces from
-        natural-language instructions."
+    - { "claim": "Primary purpose for the automation-and-tools category: A TypeScript library for embedding an AI GUI agent into a web page, where a configured language model performs text-based DOM interactions through the in-page PageAgent API rather than a headless browser or backend service.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/alibaba/page-agent/d8dd334487cb2de14206aa8ca939a1613cd612dc/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Page Agent is an in-page JavaScript GUI agent that uses text-based DOM manipulation and a configured LLM to operate web interfaces from natural-language instructions."
       source_type: "repository-file"
       url: "https://github.com/alibaba/page-agent/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "complete"
   summary:
-    one_line: "An embeddable in-page agent for controlling web interfaces with
-      natural language."
-    why_useful: "It lets web applications add DOM-based AI assistance without a
-      browser extension, headless browser, or backend rewrite."
+    one_line: "An embeddable in-page agent for controlling web interfaces with natural language."
+    why_useful: "It lets web applications add DOM-based AI assistance without a browser extension, headless browser, or backend rewrite."
 curation:
   confidence: null
   evidence: []

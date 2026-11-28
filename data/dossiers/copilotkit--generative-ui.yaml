@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:CopilotKit/generative-ui
 research:
   state: complete
@@ -9,7 +9,7 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - "learning"
+    - learning
     - ai-agents
     - generative-ui
     - agent-protocols
@@ -17,12 +17,12 @@ classification:
     - documentation
     - reference
     - web
+  ecosystems: []
 project:
   name: generative-ui
-  kind: documentation
+  kind: guide
   summary: >-
-    A conceptual guide and set of examples that compares controlled,
-    declarative, and open-ended generative UI patterns for agentic apps.
+    A conceptual guide and set of examples that compares controlled, declarative, and open-ended generative UI patterns for agentic apps.
   best_for:
     - Developers choosing a generative UI pattern or agent-to-application protocol
     - Learners who want implementation-oriented examples for CopilotKit-based generative UI
@@ -32,10 +32,7 @@ key_features:
   - Covers open-ended UI through MCP Apps and a separate useComponent approach
   - Includes code examples, a linked playground, and further protocol and design resources
 usage:
-  interfaces:
-    - README documentation
-    - linked browser playground and demos
-    - TypeScript, JavaScript, and Python code examples
+  interfaces: []
   installation:
     - read the repository README
     - follow linked CopilotKit examples and playground resources
@@ -52,8 +49,7 @@ license:
   spdx: null
   name: No license terms established
   notes: >-
-    License terms are not established: the complete retained 11-entry tree
-    contains no LICENSE file, and the README does not state a license.
+    License terms are not established: the complete retained 11-entry tree contains no LICENSE file, and the README does not state a license.
 status:
   lifecycle: deprecated
   archived: false

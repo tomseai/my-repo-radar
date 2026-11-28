@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:ericciarla/trendFinder
 research:
   state: complete
@@ -15,13 +15,13 @@ classification:
     - web
     - web-scraping
     - containers
+  ecosystems: []
 
 project:
   name: trendFinder
   kind: application
   summary: >-
-    A scheduled TypeScript application that collects selected X posts and web
-    pages, uses an AI provider to identify trends, and sends Slack or Discord notifications.
+    A scheduled TypeScript application that collects selected X posts and web pages, uses an AI provider to identify trends, and sends Slack or Discord notifications.
   best_for:
     - Teams monitoring selected social accounts and websites for emerging topics
     - Marketing workflows that need notifications about detected launches or trends
@@ -34,8 +34,7 @@ key_features:
   - Node.js development workflow and Docker Compose deployment option
 
 usage:
-  interfaces:
-    - scheduled service
+  interfaces: []
   installation:
     - npm
     - Docker
@@ -56,8 +55,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    The root LICENSE grants MIT terms, while package.json declares ISC; this
-    creates a conflicting package-metadata label that the retained bundle does not resolve.
+    The root LICENSE grants MIT terms, while package.json declares ISC; this creates a conflicting package-metadata label that the retained bundle does not resolve.
 
 status:
   lifecycle: unknown

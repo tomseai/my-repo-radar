@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:agegr/pi-web
 research:
   state: complete
@@ -11,31 +11,28 @@ classification:
   topics:
     - coding-agents
     - agent-development-environments
-    - web-ui
     - git
     - worktrees
     - local-first
     - multi-provider
+  ecosystems:
+    - pi
 project:
   name: pi-web
   kind: application
   summary: >-
-    A local web interface for the pi coding agent that reuses pi sessions and
-    configuration while adding project browsing, Git diffs, worktrees, and model
-    setup.
+    A local web interface for the pi coding agent that reuses pi sessions and configuration while adding project browsing, Git diffs, worktrees, and model setup.
   best_for:
     - Pi users who prefer a browser workspace over a terminal-only interface
-    - Developers managing pi sessions, files, diffs, and worktrees from one
-      local UI
+    - Developers managing pi sessions, files, diffs, and worktrees from one local UI
 key_features:
   - Resumes, branches, exports, and deletes existing pi sessions
   - Browses project files and renders Git diffs and file previews
   - Switches Git worktrees and configures providers, models, plugins, and skills
-  - Shares pi configuration and session files instead of creating a separate
-    store
+  - Shares pi configuration and session files instead of creating a separate store
 usage:
   interfaces:
-    - local web UI
+    - web
   installation:
     - npx @agegr/pi-web@latest
     - global npm package
@@ -50,21 +47,18 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive license requiring preservation of the copyright and license
-    notice.
+  notes: Permissive license requiring preservation of the copyright and license notice.
 status:
   lifecycle: active
   archived: false
   latest_release: v0.18.0
   latest_release_at: 2026-11-20
 strengths:
-  - Adds visual session and repository controls without replacing pi's local
-    state
+  - Adds visual session and repository controls without replacing pi's local state
   - Binds to loopback by default for a simple local workflow
 caveats:
   - Requires Node.js 22.19 or newer and an existing pi-compatible environment
-  - Remote exposure should use a password plus HTTPS or a private network
-    because the agent can execute privileged actions
+  - Remote exposure should use a password plus HTTPS or a private network because the agent can execute privileged actions
 sources:
   - https://raw.githubusercontent.com/agegr/pi-web/432366bd510c72ce7b678a6cb1220f9cac1ed56c/README.md
   - https://raw.githubusercontent.com/agegr/pi-web/432366bd510c72ce7b678a6cb1220f9cac1ed56c/LICENSE

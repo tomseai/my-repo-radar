@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:BuilderIO/agent-native
 research:
   state: complete
@@ -13,34 +13,26 @@ classification:
     - agent-frameworks
     - mcp
     - agent-protocols
-    - cli
-    - web-ui
+  ecosystems: []
 project:
   name: Agent-Native
   kind: framework
-  summary: A TypeScript framework for building agent-centric applications whose actions
-    can be exposed through UI, agent, HTTP, MCP, A2A, and CLI surfaces.
+  summary: A TypeScript framework for building agent-centric applications whose actions can be exposed through UI, agent, HTTP, MCP, A2A, and CLI surfaces.
   best_for:
-    - Teams building a customizable agent application rather than a standalone coding
-      agent
-    - Projects that want one action definition shared by application and agent
-      interfaces
+    - Teams building a customizable agent application rather than a standalone coding agent
+    - Projects that want one action definition shared by application and agent interfaces
 key_features:
-  - Defines reusable actions with a schema and run function for multiple application
-    surfaces
-  - Includes an agent runtime with chat, tools, skills, memory, jobs, observability,
-    and handoffs
+  - Defines reusable actions with a schema and run function for multiple application surfaces
+  - Includes an agent runtime with chat, tools, skills, memory, jobs, observability, and handoffs
   - Supports Drizzle-compatible SQL databases and Nitro-compatible hosting
-  - Provides reusable toolkit building blocks for collaboration, sharing, settings,
-    teams, and observability
+  - Provides reusable toolkit building blocks for collaboration, sharing, settings, teams, and observability
   - Includes templates and a create command for starting a local application
 usage:
   interfaces:
-    - web application UI
-    - HTTP API
-    - Model Context Protocol server
-    - Agent-to-Agent protocol
-    - command-line interface
+    - cli
+    - web
+    - agent-integration
+    - api
   installation:
     - npx @agent-native/core@latest create my-app
     - pnpm install and pnpm dev in the generated application
@@ -56,8 +48,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: The root MIT license requires retaining its copyright and permission notice in
-    copies or substantial portions.
+  notes: The root MIT license requires retaining its copyright and permission notice in copies or substantial portions.
 status:
   lifecycle: active
   archived: false
@@ -65,18 +56,12 @@ status:
   latest_release_at: null
 strengths:
   - Shares one action model across human-facing and agent-facing application surfaces
-  - Combines agent-runtime facilities with scaffolding and reusable application
-    toolkits
-  - Documents a direct local starter workflow rather than requiring manual framework
-    assembly
+  - Combines agent-runtime facilities with scaffolding and reusable application toolkits
+  - Documents a direct local starter workflow rather than requiring manual framework assembly
 caveats:
-  - This is a framework and template collection, so teams still own the application's
-    model, authentication, data, and deployment choices
-  - The retained release feed contains desktop and Clips nightlies, including
-    Agent-Native Nightly v0.1.150-nightly.458; the core package manifest reports
-    0.231.0, but this does not establish a published stable framework release
-  - The retained root package requires Node.js 22.22 or newer and pnpm, while project
-    setup needs additional application-specific configuration
+  - This is a framework and template collection, so teams still own the application's model, authentication, data, and deployment choices
+  - The retained release feed contains desktop and Clips nightlies, including Agent-Native Nightly v0.1.150-nightly.458; the core package manifest reports 0.231.0, but this does not establish a published stable framework release
+  - The retained root package requires Node.js 22.22 or newer and pnpm, while project setup needs additional application-specific configuration
 sources:
   - https://raw.githubusercontent.com/BuilderIO/agent-native/6d92e0a879d1bda55e2325e4f6fb6577bbb9b623/README.md
   - https://raw.githubusercontent.com/BuilderIO/agent-native/6d92e0a879d1bda55e2325e4f6fb6577bbb9b623/package.json

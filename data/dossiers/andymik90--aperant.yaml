@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:AndyMik90/Aperant
 research:
   state: complete
@@ -16,17 +16,15 @@ classification:
     - parallel-agents
     - worktrees
     - git
-    - desktop-app
     - task-planning
     - testing
+  ecosystems: []
 
 project:
   name: Aperant
   kind: application
   summary: >-
-    An Electron desktop application for planning, executing, and validating
-    parallel AI coding tasks in isolated Git worktrees, with a visual task
-    board, agent terminals, review loops, and project-management integrations.
+    An Electron desktop application for planning, executing, and validating parallel AI coding tasks in isolated Git worktrees, with a visual task board, agent terminals, review loops, and project-management integrations.
   best_for:
     - Claude Code users running parallel implementation tasks in Git repositories
     - Developers who prefer a visual desktop workflow for autonomous coding sessions
@@ -41,9 +39,7 @@ key_features:
 
 usage:
   interfaces:
-    - desktop GUI
-    - agent terminals
-    - Kanban board
+    - desktop
   installation:
     - official Windows, macOS, or Linux download
     - build from source

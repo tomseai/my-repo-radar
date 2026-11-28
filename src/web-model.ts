@@ -8,6 +8,8 @@ export type { CatalogArtifact, CatalogRepository, SearchArtifact };
 export const filterKeys = [
   "category",
   "topic",
+  "ecosystem",
+  "interface",
   "language",
   "technology",
   "license",
@@ -29,6 +31,8 @@ export const emptyState: ViewState = {
   q: "",
   category: "",
   topic: "",
+  ecosystem: "",
+  interface: "",
   language: "",
   technology: "",
   license: "",
@@ -81,6 +85,8 @@ export function toHash(state: ViewState): string {
   return `#/${query.size ? `?${query}` : ""}`;
 }
 const words: Record<string, string> = {
+  sdk: "SDK",
+  ide: "IDE",
   ai: "AI",
   api: "API",
   apis: "APIs",
@@ -94,6 +100,12 @@ const words: Record<string, string> = {
   devops: "DevOps",
 };
 export function label(value: string | null | undefined): string {
+  const products: Record<string, string> = {
+    opencode: "OpenCode", openclaw: "OpenClaw", langchain: "LangChain", langgraph: "LangGraph",
+    "github-copilot": "GitHub Copilot", "vercel-ai-sdk": "Vercel AI SDK",
+    "agent-integration": "Agent integration", "skill-or-plugin": "Skill or plugin",
+  };
+  if (value && products[value]) return products[value];
   return value
     ? value
         .split("-")
@@ -119,6 +131,10 @@ export function filterValues(
       return [repo.classification.primary_category ?? "unknown"];
     case "topic":
       return repo.classification.topics;
+    case "ecosystem":
+      return repo.classification.ecosystems;
+    case "interface":
+      return repo.usage.interfaces;
     case "language":
       return repo.technology.languages;
     case "technology":
@@ -210,9 +226,9 @@ export function assertCompatible(
   search: SearchArtifact,
 ): void {
   if (
-    catalog.schema_version !== 1 ||
-    search.schema_version !== 1 ||
-    search.catalog_schema_version !== 1 ||
+    catalog.schema_version !== 2 ||
+    search.schema_version !== 2 ||
+    search.catalog_schema_version !== 2 ||
     !Array.isArray(catalog.repositories) ||
     !Array.isArray(search.entries)
   )

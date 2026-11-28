@@ -6,7 +6,7 @@
   "additionalProperties": false,
   "required": ["schema_version", "source_versions", "counts", "repositories"],
   "properties": {
-    "schema_version": { "const": 1 },
+    "schema_version": { "const": 2 },
     "source_versions": {
       "type": "object",
       "additionalProperties": false,
@@ -89,10 +89,11 @@
     "classification": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["primary_category", "technologies", "topics", "use_cases"],
+      "required": ["primary_category", "technologies", "topics", "use_cases", "ecosystems"],
       "properties": {
         "primary_category": { "$ref": "#/$defs/nullableString" },
         "technologies": { "$ref": "#/$defs/strings" },
+        "ecosystems": { "$ref": "#/$defs/strings" },
         "topics": { "$ref": "#/$defs/strings" },
         "use_cases": { "$ref": "#/$defs/strings" }
       }

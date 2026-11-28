@@ -6,27 +6,23 @@ analysis:
     technologies:
       - "python"
     topics:
-      - "llms"
-      - "chat-ui"
-      - "web"
+      - llms
+      - chat-ui
+      - web
     use_cases:
       - "build-ai-products"
       - "build-backend-services"
   evidence:
-    - {"claim":"Primary purpose for the model-access category: An MIT-licensed local compatibility server that signs in with a ChatGPT account and exposes supported Codex models through OpenAI-compatible responses and Ollama-compatible endpoints for other chat and coding tools.","source_type":"repository-file","url":"https://raw.githubusercontent.com/RayBytes/ChatMock/a26ef0a115db4d5822fbeab4fde36715b76bce41/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "ChatMock runs a local server that exposes Codex through
-        OpenAI-compatible responses endpoints and Ollama-compatible endpoints,
-        with tool calling, image input, and web-search support."
+    - { "claim": "Primary purpose for the model-access category: An MIT-licensed local compatibility server that signs in with a ChatGPT account and exposes supported Codex models through OpenAI-compatible responses and Ollama-compatible endpoints for other chat and coding tools.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/RayBytes/ChatMock/a26ef0a115db4d5822fbeab4fde36715b76bce41/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "ChatMock runs a local server that exposes Codex through OpenAI-compatible responses endpoints and Ollama-compatible endpoints, with tool calling, image input, and web-search support."
       source_type: "repository-file"
       url: "https://github.com/RayBytes/ChatMock/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "Local API compatibility server for accessing Codex from chat and
-      coding tools."
-    why_useful: "It exposes a local API endpoint that compatible clients can use to
-      access Codex models."
+    one_line: "Local API compatibility server for accessing Codex from chat and coding tools."
+    why_useful: "It exposes a local API endpoint that compatible clients can use to access Codex models."
 curation:
   confidence: null
   evidence: []

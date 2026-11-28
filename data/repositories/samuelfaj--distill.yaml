@@ -9,14 +9,11 @@ analysis:
       - coding-agents
       - agent-harnesses
       - llms
-      - cli
     use_cases:
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the coding-agents category: A terminal coding-agent harness that assigns planning, delegated coding work, and context compression to separately configurable language-model tiers.","source_type":"repository-file","url":"https://raw.githubusercontent.com/samuelfaj/distill/4da0b4ed81d6db75327b1e005acaa4026a5c0f6b/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: A Rust terminal coding-agent harness with configurable model tiers. It
-        lets developers select models for different levels of work within a
-        single terminal workflow.
+    - { "claim": "Primary purpose for the coding-agents category: A terminal coding-agent harness that assigns planning, delegated coding work, and context compression to separately configurable language-model tiers.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/samuelfaj/distill/4da0b4ed81d6db75327b1e005acaa4026a5c0f6b/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: A Rust terminal coding-agent harness with configurable model tiers. It lets developers select models for different levels of work within a single terminal workflow.
       source_type: repository-file
       url: https://raw.githubusercontent.com/samuelfaj/distill/4da0b4ed81d6db75327b1e005acaa4026a5c0f6b/README.md
       checked_at: 2026-11-22
@@ -24,8 +21,7 @@ analysis:
   state: "researched"
   summary:
     one_line: A Rust terminal coding-agent harness with configurable model tiers.
-    why_useful: It lets developers select models for different levels of work within
-      a single terminal workflow.
+    why_useful: It lets developers select models for different levels of work within a single terminal workflow.
 curation:
   confidence: null
   evidence: []

@@ -6,30 +6,25 @@ analysis:
     technologies:
       - "python"
     topics:
-      - "ai-agents"
-      - "llms"
-      - "automation"
-      - "mobile-app"
-      - "observability"
+      - ai-agents
+      - llms
+      - automation
+      - observability
     use_cases:
       - "build-ai-products"
       - "test-software"
       - "run-personal-or-team-tools"
   evidence:
-    - {"claim":"Primary purpose for the automation-and-tools category: A Python framework for LLM agents that control Android and iOS devices with mobile-native UI tools through a CLI, terminal UI, Docker, or Python API.","source_type":"repository-file","url":"https://raw.githubusercontent.com/droidrun/mobilerun/e34004270a9d7b68824b94a3a5ba6698cefea69d/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Mobilerun is a Python framework for LLM-agent control of Android and iOS
-        devices through natural-language commands, with a CLI, extensible API,
-        screenshot analysis, planning, and execution tracing."
+    - { "claim": "Primary purpose for the automation-and-tools category: A Python framework for LLM agents that control Android and iOS devices with mobile-native UI tools through a CLI, terminal UI, Docker, or Python API.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/droidrun/mobilerun/e34004270a9d7b68824b94a3a5ba6698cefea69d/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Mobilerun is a Python framework for LLM-agent control of Android and iOS devices through natural-language commands, with a CLI, extensible API, screenshot analysis, planning, and execution tracing."
       source_type: "repository-file"
       url: "https://github.com/droidrun/mobilerun/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "complete"
   summary:
-    one_line: "A Python framework for controlling Android and iOS devices through
-      LLM agents."
-    why_useful: "It enables natural-language mobile automation for workflows, UI
-      testing, remote assistance, and device exploration."
+    one_line: "A Python framework for controlling Android and iOS devices through LLM agents."
+    why_useful: "It enables natural-language mobile automation for workflows, UI testing, remote assistance, and device exploration."
 curation:
   confidence: null
   evidence: []
@@ -45,8 +40,7 @@ import:
     archived: false
     created_at: 2025-04-12T22:03:47Z
     default_branch: main
-    description: Automate your mobile devices with natural language commands - an
-      LLM agnostic mobile Agent 🤖
+    description: Automate your mobile devices with natural language commands - an LLM agnostic mobile Agent 🤖
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

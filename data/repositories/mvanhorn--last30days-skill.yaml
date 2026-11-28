@@ -5,26 +5,22 @@ analysis:
     state: "confirmed"
     technologies: []
     topics:
-      - "ai-agents"
-      - "llms"
-      - "search"
+      - ai-agents
+      - llms
+      - search
     use_cases:
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the productivity-and-content category: An agent skill and plugin for producing recent, cited research briefs by searching and ranking signals from multiple public and connected sources.","source_type":"repository-file","url":"https://raw.githubusercontent.com/mvanhorn/last30days-skill/64b1f006f800640022ce07f51de5ce56aad34b76/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "last30days is an AI-agent-led search skill that searches multiple
-        sources such as Reddit, Hacker News, Polymarket, and GitHub in parallel,
-        scores engagement signals, and synthesizes a research brief."
+    - { "claim": "Primary purpose for the productivity-and-content category: An agent skill and plugin for producing recent, cited research briefs by searching and ranking signals from multiple public and connected sources.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/mvanhorn/last30days-skill/64b1f006f800640022ce07f51de5ce56aad34b76/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "last30days is an AI-agent-led search skill that searches multiple sources such as Reddit, Hacker News, Polymarket, and GitHub in parallel, scores engagement signals, and synthesizes a research brief."
       source_type: "repository-file"
       url: "https://github.com/mvanhorn/last30days-skill/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "complete"
   summary:
-    one_line: "An agent skill for researching recent public discussion and
-      engagement signals across multiple web platforms."
-    why_useful: "It combines parallel source search and agent synthesis to produce
-      timely briefs on people, companies, topics, and trends."
+    one_line: "An agent skill for researching recent public discussion and engagement signals across multiple web platforms."
+    why_useful: "It combines parallel source search and agent synthesis to produce timely briefs on people, companies, topics, and trends."
 curation:
   confidence: null
   evidence: []
@@ -40,8 +36,7 @@ import:
     archived: false
     created_at: 2026-01-23T20:37:37Z
     default_branch: main
-    description: AI agent skill that researches any topic across Reddit, X, YouTube,
-      HN, Polymarket, and the web - then synthesizes a grounded summary
+    description: AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

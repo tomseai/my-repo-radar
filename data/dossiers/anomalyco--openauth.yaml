@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:anomalyco/openauth
 research:
   state: complete
@@ -14,14 +14,13 @@ classification:
     - self-hosted
     - web
     - api-development
+  ecosystems: []
 
 project:
   name: OpenAuth
   kind: library
   summary: >-
-    A TypeScript library for deploying or embedding a self-hosted, OAuth 2.0
-    authorization provider, with configurable identity providers, storage, and
-    user-subject handling for web, mobile, API, and third-party clients.
+    A TypeScript library for deploying or embedding a self-hosted, OAuth 2.0 authorization provider, with configurable identity providers, storage, and user-subject handling for web, mobile, API, and third-party clients.
   best_for:
     - Teams that need a customizable, self-hosted OAuth authorization server
     - JavaScript applications that need to issue and verify access and refresh tokens
@@ -35,9 +34,9 @@ key_features:
 
 usage:
   interfaces:
-    - TypeScript API
-    - OAuth 2.0 HTTP endpoints
-    - themeable web authentication UI
+    - web
+    - sdk
+    - api
   installation:
     - npm package (@openauthjs/openauth)
     - source examples

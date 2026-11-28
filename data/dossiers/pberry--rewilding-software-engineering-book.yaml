@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: "github:pberry/rewilding-software-engineering-book"
 research:
   state: "complete"
@@ -9,13 +9,14 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - "learning"
-    - "reference"
-    - "documentation"
-    - "developer-productivity"
+    - learning
+    - reference
+    - documentation
+    - developer-productivity
+  ecosystems: []
 project:
   name: "Rewilding Software Engineering Book"
-  kind: "documentation"
+  kind: "reference"
   summary: "An AsciiDoc compilation of Tudor Girba and Simon Wardley's Rewilding Software Engineering essays with editable chapters and book-generation instructions."
   best_for:
     - "Reading the essay series as a collected book"
@@ -26,9 +27,7 @@ key_features:
   - "Documents HTML and PDF generation with Asciidoctor"
   - "Release 1.1.0 and the retained tree include chapter six"
 usage:
-  interfaces:
-    - "Book sources"
-    - "HTML and PDF output"
+  interfaces: []
   installation:
     - "Download a release or read the source chapters"
     - "Build with Asciidoctor and asciidoctor-pdf"

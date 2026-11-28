@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:github/awesome-copilot
 research:
   state: complete
@@ -15,18 +15,16 @@ classification:
     - prompt-engineering
     - mcp
     - developer-productivity
-    - curated-lists
     - tutorials
+  ecosystems:
+    - github-copilot
 project:
   name: Awesome GitHub Copilot
-  kind: curated-list
-  summary: A community-created collection of GitHub Copilot agents, instructions,
-    skills, hooks, workflows, plugins, API recipes, and learning resources for
-    adapting Copilot to development workflows.
+  kind: skill-or-plugin
+  summary: A community-created collection of GitHub Copilot agents, instructions, skills, hooks, workflows, plugins, API recipes, and learning resources for adapting Copilot to development workflows.
   best_for:
     - Developers looking for reusable Copilot customizations by workflow
-    - Teams that want examples before authoring their own agents, skills, or
-      instructions
+    - Teams that want examples before authoring their own agents, skills, or instructions
 key_features:
   - Specialized Copilot agents that integrate with MCP servers
   - File-pattern instructions for automatically applied coding standards
@@ -36,9 +34,7 @@ key_features:
   - Searchable website, Learning Hub, and machine-readable llms.txt listings
 usage:
   interfaces:
-    - GitHub repository
-    - documentation website
-    - Copilot CLI and VS Code plugin marketplace
+    - agent-integration
   installation:
     - Copilot plugin marketplace
     - manual browsing or copying from the repository
@@ -52,21 +48,18 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Requires preservation of the copyright and permission notice; provided without
-    warranty.
+  notes: Requires preservation of the copyright and permission notice; provided without warranty.
 status:
   lifecycle: active
   archived: false
   latest_release: null
   latest_release_at: null
 strengths:
-  - Covers reusable customizations, API recipes, and introductory material in one
-    collection
+  - Covers reusable customizations, API recipes, and introductory material in one collection
   - Supports discovery through both a searchable website and structured llms.txt
   - Includes marketplace installation guidance for plugin bundles
 caveats:
-  - Resources are third-party contributions, so each agent and its documentation
-    should be inspected before installation
+  - Resources are third-party contributions, so each agent and its documentation should be inspected before installation
   - This collection supplies Copilot customizations rather than GitHub Copilot itself
   - The retained release feed has no published release entries
 sources:

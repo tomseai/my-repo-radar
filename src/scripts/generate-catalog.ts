@@ -54,7 +54,7 @@ interface InventoryRecord {
 
 interface Dossier {
   caveats: string[];
-  classification: { primary_category: NullableString; topics: string[] };
+  classification: { primary_category: NullableString; topics: string[]; ecosystems: string[] };
   key_features: string[];
   license: { name: NullableString; notes: NullableString; spdx: NullableString };
   project: { best_for: string[]; kind: NullableString; name: string; summary: NullableString };
@@ -88,6 +88,7 @@ export interface CatalogRepository {
   identity: { aliases: string[]; name: string; owner: string; url: string };
   project: Dossier["project"];
   classification: {
+    ecosystems: string[];
     primary_category: NullableString;
     technologies: string[];
     topics: string[];
@@ -106,7 +107,7 @@ export interface CatalogRepository {
 }
 
 export interface CatalogArtifact {
-  schema_version: 1;
+  schema_version: 2;
   source_versions: { dossier: number; inventory: number; taxonomy: number };
   counts: {
     repositories: number;
@@ -123,6 +124,8 @@ export interface SearchEntry {
   url: string;
   category: NullableString;
   topics: string[];
+  ecosystems: string[];
+  interfaces: string[];
   kind: NullableString;
   languages: string[];
   technologies: string[];
@@ -135,8 +138,8 @@ export interface SearchEntry {
 }
 
 export interface SearchArtifact {
-  schema_version: 1;
-  catalog_schema_version: 1;
+  schema_version: 2;
+  catalog_schema_version: 2;
   count: number;
   entries: SearchEntry[];
 }
@@ -160,6 +163,8 @@ function searchText(repository: CatalogRepository): string {
     ...repository.project.best_for,
     repository.classification.primary_category,
     ...repository.classification.topics,
+    ...repository.classification.ecosystems,
+    ...repository.classification.ecosystems.map(value => value.replaceAll("-", " ")),
     ...repository.classification.use_cases,
     ...repository.classification.technologies,
     ...repository.key_features,
@@ -201,6 +206,7 @@ export function buildArtifacts(
         },
         project: dossier.project,
         classification: {
+          ecosystems: dossier.classification.ecosystems,
           primary_category: dossier.classification.primary_category,
           technologies: inventory.analysis.classification.technologies,
           topics: dossier.classification.topics,
@@ -227,7 +233,7 @@ export function buildArtifacts(
   }
 
   const catalog: CatalogArtifact = {
-    schema_version: 1,
+    schema_version: 2,
     source_versions: {
       dossier: [...dossierVersions][0] ?? 0,
       inventory: [...inventoryVersions][0] ?? 0,
@@ -248,6 +254,8 @@ export function buildArtifacts(
     url: repository.identity.url,
     category: repository.classification.primary_category,
     topics: repository.classification.topics,
+    ecosystems: repository.classification.ecosystems,
+    interfaces: repository.usage.interfaces,
     kind: repository.project.kind,
     languages: repository.technology.languages,
     technologies: repository.classification.technologies,
@@ -261,8 +269,8 @@ export function buildArtifacts(
   return {
     catalog,
     search: {
-      schema_version: 1,
-      catalog_schema_version: 1,
+      schema_version: 2,
+      catalog_schema_version: 2,
       count: entries.length,
       entries,
     },

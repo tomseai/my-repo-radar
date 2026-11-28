@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:CopilotKit/CopilotKit
 research:
   state: complete
@@ -13,33 +13,25 @@ classification:
     - chat-ui
     - generative-ui
     - agent-protocols
-    - web-ui
     - web
+  ecosystems: []
 project:
   name: CopilotKit
   kind: framework
   summary: >-
-    A multi-platform framework for adding agent-driven chat, generative UI,
-    shared state, and approval workflows to application front ends.
+    A multi-platform framework for adding agent-driven chat, generative UI, shared state, and approval workflows to application front ends.
   best_for:
     - Product teams building agent-facing web or mobile application interfaces
-    - Teams that need one agent interaction model across supported front-end
-      surfaces
+    - Teams that need one agent interaction model across supported front-end surfaces
 key_features:
-  - Provides customizable chat UI with streamed messages, tool calls, and agent
-    responses
+  - Provides customizable chat UI with streamed messages, tool calls, and agent responses
   - Renders agent-selected or dynamically updated UI components in the client
-  - Synchronizes application state that agents and UI components can both update
-    in real time
+  - Synchronizes application state that agents and UI components can both update in real time
   - Lets agents pause for user input, confirmation, or edits before continuing
-  - Supports React and Next.js, Angular, Vue, React Native, and
-    collaboration-channel integrations
+  - Supports React and Next.js, Angular, Vue, React Native, and collaboration-channel integrations
 usage:
   interfaces:
-    - web UI components and hooks
-    - React Native UI
-    - Slack and Microsoft Teams channels
-    - JavaScript and Python SDK packages
+    - sdk
   installation:
     - npx copilotkit@latest create starter command
     - npm or pnpm packages
@@ -60,27 +52,20 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Permissive license; copyright and license notices must be retained, and the
-    software is provided without warranty.
+    Permissive license; copyright and license notices must be retained, and the software is provided without warranty.
 status:
   lifecycle: active
   archived: false
   latest_release: v1.90.0
   latest_release_at: 2026-11-20
 strengths:
-  - Combines chat, UI rendering, shared state, and human-approval primitives in
-    one framework
-  - Supports multiple major web and mobile front-end targets from a shared agent
-    interaction model
-  - Includes a generator command, package SDKs, agent-installable skills, and
-    source examples
+  - Combines chat, UI rendering, shared state, and human-approval primitives in one framework
+  - Supports multiple major web and mobile front-end targets from a shared agent interaction model
+  - Includes a generator command, package SDKs, agent-installable skills, and source examples
 caveats:
-  - A working application still requires an LLM provider key and integration
-    with the chosen agent backend
-  - Slack and Microsoft Teams channels are generally available through the
-    cloud-hosted Intelligence service
-  - The monorepo feed also contains independently versioned channel packages;
-    v1.90.0 is the primary CopilotKit release, not the newest feed entry
+  - A working application still requires an LLM provider key and integration with the chosen agent backend
+  - Slack and Microsoft Teams channels are generally available through the cloud-hosted Intelligence service
+  - The monorepo feed also contains independently versioned channel packages; v1.90.0 is the primary CopilotKit release, not the newest feed entry
 sources:
   - https://raw.githubusercontent.com/CopilotKit/CopilotKit/4bf3945125a27a9eb21fe722d26bc90779e296fc/README.md
   - https://raw.githubusercontent.com/CopilotKit/CopilotKit/4bf3945125a27a9eb21fe722d26bc90779e296fc/LICENSE

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:lethain/staff-eng
 research:
   state: complete
@@ -11,12 +11,12 @@ classification:
   topics:
     - documentation
     - reference
+  ecosystems: []
 project:
   name: staff-eng
-  kind: documentation
+  kind: reference
   summary: >-
-    The Hugo source repository for staffeng.com, a collection of stories about
-    reaching Staff-plus roles in technology.
+    The Hugo source repository for staffeng.com, a collection of stories about reaching Staff-plus roles in technology.
   best_for:
     - Engineers exploring Staff-plus career paths through collected stories
     - Contributors who want to submit a story or maintain the staffeng.com site
@@ -26,10 +26,7 @@ key_features:
   - Supports local preview with Hugo's development server at localhost:1313
   - Builds and deploys the site automatically to GitHub Pages after pushes to main
 usage:
-  interfaces:
-    - Published website
-    - Hugo local development server
-    - GitHub contribution workflow
+  interfaces: []
   installation:
     - Read the published staffeng.com site
     - Install Hugo and run hugo -D serve to preview a source checkout
@@ -47,9 +44,7 @@ license:
   spdx: null
   name: No license identified
   notes: >-
-    No repository-wide license grant appears in the retained complete source
-    tree; license files under themes/ananke apply to bundled theme components,
-    not clearly to the site's original stories and other content.
+    No repository-wide license grant appears in the retained complete source tree; license files under themes/ananke apply to bundled theme components, not clearly to the site's original stories and other content.
 status:
   lifecycle: unknown
   archived: false

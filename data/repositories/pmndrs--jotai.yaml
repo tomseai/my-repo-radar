@@ -7,13 +7,12 @@ analysis:
       - "react"
       - "typescript"
     topics:
-      - "web"
+      - web
     use_cases:
       - "build-web-applications"
   evidence:
-    - {"claim":"Primary purpose for the frontend-and-ui category: An atom-based state-management library for React that composes primitive and derived atoms into application state, with React hooks and store APIs.","source_type":"repository-file","url":"https://raw.githubusercontent.com/pmndrs/jotai/5fe0e825f9674b16162e6952c0a1afea01c1485f/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Jotai is an atom-based state-management library for React applications
-        that scales from a useState replacement to TypeScript applications."
+    - { "claim": "Primary purpose for the frontend-and-ui category: An atom-based state-management library for React that composes primitive and derived atoms into application state, with React hooks and store APIs.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/pmndrs/jotai/5fe0e825f9674b16162e6952c0a1afea01c1485f/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Jotai is an atom-based state-management library for React applications that scales from a useState replacement to TypeScript applications."
       confidence: "high"
       source_type: "repository-file"
       url: "https://github.com/pmndrs/jotai/blob/main/README.md"
@@ -21,8 +20,7 @@ analysis:
   state: "complete"
   summary:
     one_line: "An atom-based state-management library for React applications."
-    why_useful: "It provides a minimal state primitive and derived-state model for
-      React components."
+    why_useful: "It provides a minimal state primitive and derived-state model for React components."
 curation:
   confidence: null
   evidence: []

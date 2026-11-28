@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:PatrickJS/awesome-cursorrules
 research:
   state: complete
@@ -14,16 +14,15 @@ classification:
     - prompt-engineering
     - context-engineering
     - developer-productivity
-    - curated-lists
     - documentation
+  ecosystems:
+    - cursor
 
 project:
   name: Awesome Cursor Rules
-  kind: curated-list
+  kind: skill-or-plugin
   summary: >-
-    A curated collection of Markdown-based Cursor Project Rules (`.mdc`)
-    that provide project, framework, file-type, and workflow guidance for
-    Cursor's AI-assisted code editor.
+    A curated collection of Markdown-based Cursor Project Rules (`.mdc`) that provide project, framework, file-type, and workflow guidance for Cursor's AI-assisted code editor.
   best_for:
     - Cursor users adapting reusable guidance to a specific codebase or framework
     - Teams sharing AI-editor conventions, coding standards, and project context
@@ -37,8 +36,7 @@ key_features:
 
 usage:
   interfaces:
-    - Markdown rule files
-    - GitHub repository
+    - agent-integration
   installation:
     - copy selected .mdc files into .cursor/rules/
     - clone or download repository

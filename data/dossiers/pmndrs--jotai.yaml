@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:pmndrs/jotai
 research:
   state: complete
@@ -11,13 +11,12 @@ classification:
   topics:
     - web
     - frontend-development
-    - libraries
+  ecosystems: []
 project:
   name: Jotai
   kind: library
   summary: >-
-    An atom-based state-management library for React that composes primitive and
-    derived atoms into application state, with React hooks and store APIs.
+    An atom-based state-management library for React that composes primitive and derived atoms into application state, with React hooks and store APIs.
   best_for:
     - React applications that benefit from independently composable state units
     - Teams that want derived state expressed directly from other atoms
@@ -28,8 +27,7 @@ key_features:
   - Provides Provider and store APIs for explicit state-store scoping
 usage:
   interfaces:
-    - React hooks
-    - JavaScript and TypeScript APIs
+    - sdk
   installation:
     - npm install jotai
   setup: low
@@ -54,12 +52,9 @@ strengths:
   - Documents both React hook usage and explicit provider or store APIs
   - Provides examples and focused core documentation for atom composition
 caveats:
-  - Its core concepts are atom composition and derived state, so teams need
-    conventions for organizing a larger state graph
-  - The documented asynchronous-atom Suspense behavior is described as needing
-    further experimentation
-  - The package declares React as a peer dependency, making React the central
-    supported UI integration
+  - Its core concepts are atom composition and derived state, so teams need conventions for organizing a larger state graph
+  - The documented asynchronous-atom Suspense behavior is described as needing further experimentation
+  - The package declares React as a peer dependency, making React the central supported UI integration
 sources:
   - https://raw.githubusercontent.com/pmndrs/jotai/5fe0e825f9674b16162e6952c0a1afea01c1485f/README.md
   - https://raw.githubusercontent.com/pmndrs/jotai/5fe0e825f9674b16162e6952c0a1afea01c1485f/LICENSE

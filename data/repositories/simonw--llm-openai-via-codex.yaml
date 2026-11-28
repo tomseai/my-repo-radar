@@ -6,27 +6,22 @@ analysis:
     technologies:
       - "python"
     topics:
-      - "llms"
-      - "cli"
-      - "open-source"
+      - llms
+      - open-source
     use_cases:
       - "build-ai-products"
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the model-access category: A Python plugin for Simon Willison's LLM command-line tool that exposes OpenAI models through an existing authenticated OpenAI Codex CLI subscription instead of requiring a separately configured model API key.","source_type":"repository-file","url":"https://raw.githubusercontent.com/simonw/llm-openai-via-codex/ba5b0234b9850440b8a4a4eb97faa9667dbe0761/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "llm-openai-via-codex is an LLM plugin that accesses OpenAI models
-        through an existing Codex subscription and installs into the same
-        environment as the LLM command-line tool."
+    - { "claim": "Primary purpose for the model-access category: A Python plugin for Simon Willison's LLM command-line tool that exposes OpenAI models through an existing authenticated OpenAI Codex CLI subscription instead of requiring a separately configured model API key.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/simonw/llm-openai-via-codex/ba5b0234b9850440b8a4a4eb97faa9667dbe0761/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "llm-openai-via-codex is an LLM plugin that accesses OpenAI models through an existing Codex subscription and installs into the same environment as the LLM command-line tool."
       source_type: "repository-file"
       url: "https://github.com/simonw/llm-openai-via-codex/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "An LLM CLI plugin for accessing OpenAI models through an existing
-      Codex subscription."
-    why_useful: "It adds Codex-backed OpenAI models to Simon Willison's LLM
-      command-line tool."
+    one_line: "An LLM CLI plugin for accessing OpenAI models through an existing Codex subscription."
+    why_useful: "It adds Codex-backed OpenAI models to Simon Willison's LLM command-line tool."
 curation:
   confidence: null
   evidence: []

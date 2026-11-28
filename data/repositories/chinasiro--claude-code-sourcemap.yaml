@@ -5,26 +5,20 @@ analysis:
     state: "provisional"
     technologies:
       - "typescript"
-    topics:
-      - "cli"
+    topics: []
     use_cases:
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: An unofficial research reference that reconstructs TypeScript source files from the public @anthropic-ai/claude-code 2.1.88 package source map, while explicitly disclaiming that it reflects Anthropic's original internal repository.","source_type":"repository-file","url":"https://raw.githubusercontent.com/ChinaSiro/claude-code-sourcemap/a8a678cb6244e6770e1e421767ff0987a1d95549/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "claude-code-sourcemap is an unofficial research reconstruction of
-        TypeScript sources extracted from the public @anthropic-ai/claude-code
-        2.1.88 package source map; its README states that it does not represent
-        Anthropic's original internal repository structure."
+    - { "claim": "Primary purpose for the learning-and-reference category: An unofficial research reference that reconstructs TypeScript source files from the public @anthropic-ai/claude-code 2.1.88 package source map, while explicitly disclaiming that it reflects Anthropic's original internal repository.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/ChinaSiro/claude-code-sourcemap/a8a678cb6244e6770e1e421767ff0987a1d95549/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "claude-code-sourcemap is an unofficial research reconstruction of TypeScript sources extracted from the public @anthropic-ai/claude-code 2.1.88 package source map; its README states that it does not represent Anthropic's original internal repository structure."
       source_type: "repository-file"
       url: "https://github.com/ChinaSiro/claude-code-sourcemap/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "An unofficial research reconstruction of a Claude Code package source
-      map."
-    why_useful: "It can support study of the published package source map, while its
-      stated reconstruction limits remain explicit."
+    one_line: "An unofficial research reconstruction of a Claude Code package source map."
+    why_useful: "It can support study of the published package source map, while its stated reconstruction limits remain explicit."
 curation:
   confidence: null
   evidence: []

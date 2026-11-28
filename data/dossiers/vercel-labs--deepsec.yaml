@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:vercel-labs/deepsec
 research:
   state: complete
@@ -11,32 +11,28 @@ classification:
   topics:
     - coding-agents
     - agent-harnesses
-    - cli
     - security
     - code-review
     - sandboxing
+  ecosystems:
+    - codex
+    - pi
 project:
   name: Deepsec
-  kind: cli
-  summary: An agent-powered vulnerability-scanning CLI that combines matcher-based
-    candidate discovery with AI investigation, finding revalidation, and report
-    export for application codebases.
+  kind: application
+  summary: An agent-powered vulnerability-scanning CLI that combines matcher-based candidate discovery with AI investigation, finding revalidation, and report export for application codebases.
   best_for:
-    - Security teams reviewing established or large codebases for
-      application-specific vulnerabilities
-    - Teams that can budget model usage and want repeatable pull-request or CI
-      security review
+    - Security teams reviewing established or large codebases for application-specific vulnerabilities
+    - Teams that can budget model usage and want repeatable pull-request or CI security review
 key_features:
   - Fast regex matcher scans to find candidate code locations before AI investigation
   - AI-powered process and revalidate stages with Codex, Claude, or Pi backends
   - Resumable, append-only runs that preserve findings and analysis history
   - Diff-only processing for pull-request review and CI gating
-  - Markdown-directory or JSON finding exports, with optional distributed Vercel
-    Sandbox execution
+  - Markdown-directory or JSON finding exports, with optional distributed Vercel Sandbox execution
 usage:
   interfaces:
-    - CLI
-    - configuration file
+    - cli
   installation:
     - npx deepsec init
     - pnpm package installation in the generated .deepsec workspace
@@ -60,17 +56,12 @@ status:
   latest_release_at: null
 strengths:
   - Separates inexpensive candidate discovery from targeted agent investigation
-  - Revalidation and append-only history make findings easier to revisit without
-    replacing earlier evidence
-  - Supports local operation and optional parallel sandbox execution for large
-    repositories
+  - Revalidation and append-only history make findings easier to revisit without replacing earlier evidence
+  - Supports local operation and optional parallel sandbox execution for large repositories
 caveats:
-  - Deepsec runs coding agents with full shell access, so it should be used only on
-    trusted code or in an appropriate sandbox
-  - Full scans of large repositories can require substantial model spend; the
-    documentation cites costs in the thousands or tens of thousands of dollars
-  - Scans need provider credentials such as a direct OpenAI or Anthropic API key or
-    Vercel AI Gateway; Vercel-hosted worker sandboxes require a Vercel account
+  - Deepsec runs coding agents with full shell access, so it should be used only on trusted code or in an appropriate sandbox
+  - Full scans of large repositories can require substantial model spend; the documentation cites costs in the thousands or tens of thousands of dollars
+  - Scans need provider credentials such as a direct OpenAI or Anthropic API key or Vercel AI Gateway; Vercel-hosted worker sandboxes require a Vercel account
   - The retained evidence establishes no GitHub project release
 sources:
   - https://raw.githubusercontent.com/vercel-labs/deepsec/9444b896ca60eb399f9cebaea0bef61655781d42/README.md

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:mattpocock/skills
 research:
   state: complete
@@ -15,13 +15,15 @@ classification:
     - testing
     - debugging
     - code-review
+  ecosystems:
+    - claude-code
+    - codex
+    - github-copilot
 project:
   name: Skills For Real Engineers
-  kind: plugin
+  kind: skill-or-plugin
   summary: >-
-    A composable collection of coding-agent skills and Markdown guidance for
-    structured engineering workflows, available through skills.sh and as a
-    managed plugins for multiple coding agents.
+    A composable collection of coding-agent skills and Markdown guidance for structured engineering workflows, available through skills.sh and as a managed plugins for multiple coding agents.
   best_for:
     - Teams wanting reusable agent instructions for planning, implementation, testing, debugging, and review
     - Developers who want to adapt installed skill files to their own project workflow
@@ -33,9 +35,8 @@ key_features:
   - Includes productivity skills for handoffs, teaching, and authoring or refining agent skills
 usage:
   interfaces:
-    - Agent skill commands and Markdown instruction files
-    - skills.sh command-line installer
-    - Managed agent plugin
+    - cli
+    - agent-integration
   installation:
     - npx skills@latest add mattpocock/skills
     - Select /setup-matt-pocock-skills and run it once per repository
@@ -53,8 +54,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    The repository is MIT licensed, permitting reuse and modification with the
-    copyright and license notice retained; installed skills may be adapted by users.
+    The repository is MIT licensed, permitting reuse and modification with the copyright and license notice retained; installed skills may be adapted by users.
 status:
   lifecycle: active
   archived: false

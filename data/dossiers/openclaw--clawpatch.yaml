@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:openclaw/clawpatch
 research:
   state: complete
@@ -11,36 +11,28 @@ classification:
   topics:
     - coding-agents
     - code-review
-    - cli
     - git
     - automation
     - testing
     - open-source
+  ecosystems: []
 project:
   name: Clawpatch
-  kind: cli
+  kind: application
   summary: >-
-    An early command-line tool that maps a codebase into feature slices, reviews
-    them through a local coding-agent provider, records findings, and supports
-    an explicit, validated patch attempt for one selected finding.
+    An early command-line tool that maps a codebase into feature slices, reviews them through a local coding-agent provider, records findings, and supports an explicit, validated patch attempt for one selected finding.
   best_for:
-    - Teams wanting an agent-assisted review workflow with persisted,
-      inspectable findings
-    - Developers who want to review and manually approve generated fixes in Git
-      repositories
+    - Teams wanting an agent-assisted review workflow with persisted, inspectable findings
+    - Developers who want to review and manually approve generated fixes in Git repositories
 key_features:
   - Maps repository structure and language-specific features before review
-  - Runs provider-backed reviews in parallel and persists findings under
-    .clawpatch/
-  - Produces Markdown or JSON reports and supports triage and revalidation of
-    findings
+  - Runs provider-backed reviews in parallel and persists findings under .clawpatch/
+  - Produces Markdown or JSON reports and supports triage and revalidation of findings
   - Runs an explicit single-finding fix loop with configured validation commands
-  - Can commit an applied patch attempt and open a draft pull request only
-    through an explicit command
+  - Can commit an applied patch attempt and open a draft pull request only through an explicit command
 usage:
   interfaces:
-    - Command-line interface
-    - JSON and Markdown report output
+    - cli
   installation:
     - Install globally with pnpm add -g clawpatch
     - Build from source with pnpm install, pnpm build, and pnpm link --global
@@ -57,27 +49,21 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Permissive license requiring preservation of the copyright and permission
-    notice in copies or substantial portions; it is provided without warranty.
+    Permissive license requiring preservation of the copyright and permission notice in copies or substantial portions; it is provided without warranty.
 status:
   lifecycle: experimental
   archived: false
   latest_release: v0.8.4
   latest_release_at: 2026-10-21
 strengths:
-  - Review state, feature records, findings, and patch attempts are stored
-    locally for auditability
+  - Review state, feature records, findings, and patch attempts are stored locally for auditability
   - The default review and revalidation paths use read-only provider constraints
-  - The documented workflow keeps patch selection, review, commit, and
-    pull-request creation explicit
+  - The documented workflow keeps patch selection, review, commit, and pull-request creation explicit
 caveats:
   - The tool is evolving, and provider capabilities and restrictions vary
-  - A fix can modify the working tree and requires manual inspection and testing
-    before committing
-  - "Some provider safety depends on the underlying agent: ACP agents that
-    bypass their own permissions may not be strictly sandboxed"
-  - Automatic commits, pull requests, landing changes, rollback snapshots, and
-    global process locks are not implemented
+  - A fix can modify the working tree and requires manual inspection and testing before committing
+  - "Some provider safety depends on the underlying agent: ACP agents that bypass their own permissions may not be strictly sandboxed"
+  - Automatic commits, pull requests, landing changes, rollback snapshots, and global process locks are not implemented
 sources:
   - https://raw.githubusercontent.com/openclaw/clawpatch/5b8c90e33fd667f6a93119a326d6729dfe1697cb/README.md
   - https://raw.githubusercontent.com/openclaw/clawpatch/5b8c90e33fd667f6a93119a326d6729dfe1697cb/docs/quickstart.md

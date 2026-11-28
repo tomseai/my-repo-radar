@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:coleam00/excalidraw-diagram-skill
 research:
   state: complete
@@ -8,10 +8,15 @@ research:
   confidence: medium
 classification:
   primary_category: "productivity-and-content"
-  topics: [coding-agents, agent-skills, visualization, developer-productivity]
+  topics:
+    - coding-agents
+    - agent-skills
+    - visualization
+    - developer-productivity
+  ecosystems: []
 project:
   name: Excalidraw Diagram Skill
-  kind: plugin
+  kind: skill-or-plugin
   summary: A coding-agent skill for generating editable Excalidraw diagrams from natural-language descriptions.
   best_for:
     - Coding-agent users creating and visually checking technical diagrams
@@ -21,12 +26,13 @@ key_features:
   - Customizable color palette
   - Reference materials for Excalidraw elements and JSON
 usage:
-  interfaces: [coding-agent skill]
-  installation: [copy repository into agent skills directory]
+  interfaces:
+    - agent-integration
+  installation: [ copy repository into agent skills directory ]
   setup: moderate
 technology:
-  languages: [Python]
-  notable_components: [Excalidraw, Playwright]
+  languages: [ Python ]
+  notable_components: [ Excalidraw, Playwright ]
 license:
   spdx: null
   name: No license declaration found

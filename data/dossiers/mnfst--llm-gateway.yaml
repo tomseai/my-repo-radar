@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:mnfst/llm-gateway
 research:
   state: complete
@@ -15,32 +15,25 @@ classification:
     - multi-provider
     - observability
     - self-hosted
+  ecosystems: []
 project:
   name: Manifest LLM Gateway
   kind: service
-  summary: An open-source service for routing AI-agent and application requests
-    through one OpenAI-compatible endpoint while connecting provider keys,
-    subscriptions, local models, fallbacks, and usage tracking.
+  summary: An open-source service for routing AI-agent and application requests through one OpenAI-compatible endpoint while connecting provider keys, subscriptions, local models, fallbacks, and usage tracking.
   best_for:
     - Teams centralizing provider access and model routing for AI applications
-    - Self-hosted deployments that need model fallbacks and spend or token
-      visibility
+    - Self-hosted deployments that need model fallbacks and spend or token visibility
 key_features:
-  - Routes requests according to complexity, specificity, and custom HTTP
-    headers
-  - Mixes API-key providers, subscription flows, local models, and custom
-    compatible endpoints
+  - Routes requests according to complexity, specificity, and custom HTTP headers
+  - Mixes API-key providers, subscription flows, local models, and custom compatible endpoints
   - Provides fallback routing when a model query fails
   - Tracks spending and supports notifications and limits
-  - Offers a Docker image, hosted version, and documented one-click deployment
-    paths
-  - Records full request bodies for successful and failed calls in supported
-    deployments
+  - Offers a Docker image, hosted version, and documented one-click deployment paths
+  - Records full request bodies for successful and failed calls in supported deployments
 usage:
   interfaces:
-    - OpenAI-compatible HTTP endpoint
-    - hosted web application
-    - self-hosted web application
+    - web
+    - api
   installation:
     - hosted account at app.manifest.build
     - Docker image self-hosting
@@ -57,32 +50,22 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive license that allows use, modification, distribution, and
-    sublicensing when the copyright and license notice are retained.
+  notes: Permissive license that allows use, modification, distribution, and sublicensing when the copyright and license notice are retained.
 status:
   lifecycle: active
   archived: false
   latest_release: manifest@6.29.2
   latest_release_at: 2026-11-17
 strengths:
-  - Consolidates routing, fallback, provider connections, and usage tracking
-    behind one documented endpoint
-  - Supports cloud use, Docker self-hosting, and several platform-specific
-    deployment guides
-  - The published Manifest package has its own release stream alongside the
-    monorepo.
+  - Consolidates routing, fallback, provider connections, and usage tracking behind one documented endpoint
+  - Supports cloud use, Docker self-hosting, and several platform-specific deployment guides
+  - The published Manifest package has its own release stream alongside the monorepo.
 caveats:
-  - Provider catalogs are discovered after credentials are connected, so the
-    available models depend on configured accounts and endpoints
-  - Self-hosting uses a Docker image or deployment template. Volume-backed
-    recording storage is single-instance, with S3-compatible storage
-    documented for horizontal scaling
-  - Routing quality and fallback behavior depend on the configured providers,
-    models, rules, and credentials
-  - The root package is an unpublished workspace package; the repository's
-    dedicated manifest package is used for the project release
-  - Request recordings can include sensitive input and output, making storage
-    access and retention part of deployment setup
+  - Provider catalogs are discovered after credentials are connected, so the available models depend on configured accounts and endpoints
+  - Self-hosting uses a Docker image or deployment template. Volume-backed recording storage is single-instance, with S3-compatible storage documented for horizontal scaling
+  - Routing quality and fallback behavior depend on the configured providers, models, rules, and credentials
+  - The root package is an unpublished workspace package; the repository's dedicated manifest package is used for the project release
+  - Request recordings can include sensitive input and output, making storage access and retention part of deployment setup
 sources:
   - https://raw.githubusercontent.com/mnfst/llm-gateway/8f6330ee8decf0940e511c17a2378f8bd27c00fa/README.md
   - https://raw.githubusercontent.com/mnfst/llm-gateway/8f6330ee8decf0940e511c17a2378f8bd27c00fa/LICENSE

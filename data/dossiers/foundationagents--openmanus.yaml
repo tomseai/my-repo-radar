@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:FoundationAgents/OpenManus
 research:
   state: complete
@@ -18,14 +18,13 @@ classification:
     - data-processing
     - llms
     - containers
+  ecosystems: []
 
 project:
   name: OpenManus
   kind: framework
   summary: >-
-    A Python framework and command-line runtime for configuring LLM-backed
-    general agents with browser automation, MCP tools, and multi-agent
-    flows.
+    A Python framework and command-line runtime for configuring LLM-backed general agents with browser automation, MCP tools, and multi-agent flows.
   best_for:
     - Developers experimenting with configurable general-purpose AI agents
     - Agent workflows that need optional browser, MCP, or data-analysis tools
@@ -35,15 +34,13 @@ key_features:
   - Configurable global and vision-model API settings
   - Browser Use CLI is started as a default MCP server for browser automation
   - MCP tool server launched through run_mcp.py
-  - Optional multi-agent flow with a DataAnalysis Agent for analysis and
-    visualization tasks
+  - Optional multi-agent flow with a DataAnalysis Agent for analysis and visualization tasks
   - Conda, uv, and Docker installation paths
 
 usage:
   interfaces:
-    - CLI
-    - terminal
-    - MCP server
+    - cli
+    - agent-integration
   installation:
     - conda
     - uv
@@ -63,8 +60,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permission notice and warranty disclaimer are retained in the repository
-    LICENSE file.
+  notes: Permission notice and warranty disclaimer are retained in the repository LICENSE file.
 
 status:
   lifecycle: active
@@ -80,8 +76,7 @@ strengths:
 caveats:
   - Running the project requires configuring LLM API credentials
   - The README labels the multi-agent flow as unstable
-  - setup.py at the retained commit reports version 0.1.0, while the releases
-    feed's latest project tag is v0.3.0
+  - setup.py at the retained commit reports version 0.1.0, while the releases feed's latest project tag is v0.3.0
 
 sources:
   - https://raw.githubusercontent.com/FoundationAgents/OpenManus/3309bf4e416fb1c74b008f3e86494439a31bad53/README.md

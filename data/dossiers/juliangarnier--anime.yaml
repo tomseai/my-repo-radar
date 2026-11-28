@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:juliangarnier/anime
 research:
   state: complete
@@ -11,29 +11,26 @@ classification:
   topics:
     - web
     - frontend-development
-    - libraries
     - visualization
+  ecosystems: []
 project:
   name: Anime.js
   kind: library
   summary: >-
-    A JavaScript animation library for animating CSS properties, SVG, DOM
-    attributes, and JavaScript objects through a modular API.
+    A JavaScript animation library for animating CSS properties, SVG, DOM attributes, and JavaScript objects through a modular API.
   best_for:
     - Adding programmatic motion and timelines to a web interface
     - Projects that need one animation API across DOM, SVG, and object targets
 key_features:
   - Core animate API with easing, stagger, loop, alternate, and timeline modules
   - ESM, CommonJS, UMD, and TypeScript declaration package outputs
-  - Modules for SVG, text, layout, scroll, draggable interactions, and the Web
-    Animations API
+  - Modules for SVG, text, layout, scroll, draggable interactions, and the Web Animations API
   - Optional Three.js adapter for supported Three.js targets
-  - Release 4.5 adds an adapter registration API and three-dimensional stagger
-    layouts
+  - Release 4.5 adds an adapter registration API and three-dimensional stagger layouts
 usage:
   interfaces:
-    - JavaScript and TypeScript module API
-    - Browser UMD bundle
+    - web
+    - sdk
   installation:
     - npm package
     - CDN-compatible UMD bundle
@@ -51,29 +48,21 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Permissive license allowing use, modification, distribution, sublicensing,
-    and sale when the copyright and license notice are retained; provided
-    without warranty.
+    Permissive license allowing use, modification, distribution, sublicensing, and sale when the copyright and license notice are retained; provided without warranty.
 status:
   lifecycle: active
   archived: false
   latest_release: v4.5.0
   latest_release_at: "2026-06-22"
 strengths:
-  - Targets CSS, SVG, DOM attributes, and JavaScript objects through a single
-    library
-  - Offers modular imports and multiple package formats for different
-    integration styles
-  - Provides advanced composition tools such as timelines, easings, staggering,
-    and adapters
+  - Targets CSS, SVG, DOM attributes, and JavaScript objects through a single library
+  - Offers modular imports and multiple package formats for different integration styles
+  - Provides advanced composition tools such as timelines, easings, staggering, and adapters
 caveats:
-  - It supplies animation primitives, not a ready-made component or visual
-    design system
+  - It supplies animation primitives, not a ready-made component or visual design system
   - The optional Three.js adapter requires compatible Three.js peer dependencies
-  - Version 4 includes migration guidance, and the 4.4 release documents
-    behavior and callback-signature changes
-  - Animation choices still need application-specific accessibility and
-    performance review
+  - Version 4 includes migration guidance, and the 4.4 release documents behavior and callback-signature changes
+  - Animation choices still need application-specific accessibility and performance review
 sources:
   - https://raw.githubusercontent.com/juliangarnier/anime/01b81be1df6843ccfe0a71c0699a746bf740dd77/README.md
   - https://raw.githubusercontent.com/juliangarnier/anime/01b81be1df6843ccfe0a71c0699a746bf740dd77/package.json

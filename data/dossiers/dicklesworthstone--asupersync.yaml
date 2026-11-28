@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:Dicklesworthstone/asupersync
 research:
   state: complete
@@ -10,37 +10,31 @@ research:
 classification:
   primary_category: "backend-and-services"
   topics:
-    - libraries
     - testing
     - observability
     - security
+  ecosystems: []
 
 project:
   name: Asupersync
   kind: framework
   summary: >-
-    An experimental Rust async runtime that uses region-owned tasks, explicit
-    cancellation protocols, capability-gated effects, and deterministic replay
-    testing.
+    An experimental Rust async runtime that uses region-owned tasks, explicit cancellation protocols, capability-gated effects, and deterministic replay testing.
   best_for:
-    - Experimental Rust systems that can validate selected adapters and
-      cancellation boundaries
-    - Teams investigating structured shutdown and reproducible concurrency
-      failures
+    - Experimental Rust systems that can validate selected adapters and cancellation boundaries
+    - Teams investigating structured shutdown and reproducible concurrency failures
 
 key_features:
   - Region-owned tasks that close to quiescence instead of detaching children
   - Request, drain, and finalize cancellation protocol for covered primitives
   - Capability-gated runtime-managed effects and obligation tracking
   - Lab runtime with virtual time, deterministic scheduling, and trace replay
-  - Tokio compatibility layer and native runtime, synchronization, and channel
-    primitives
+  - Tokio compatibility layer and native runtime, synchronization, and channel primitives
 
 usage:
   interfaces:
-    - Rust crate
-    - command-line binary
-    - WebAssembly browser packages
+    - cli
+    - sdk
   installation:
     - Cargo Git dependency
     - build from source
@@ -60,9 +54,7 @@ license:
   spdx: LicenseRef-MIT-OpenAI-Anthropic-Rider
   name: MIT License with OpenAI/Anthropic Rider
   notes: >-
-    The rider denies rights to OpenAI, Anthropic, their affiliates, and parties
-    acting for them; it also restricts providing the software or derivatives to
-    them.
+    The rider denies rights to OpenAI, Anthropic, their affiliates, and parties acting for them; it also restricts providing the software or derivatives to them.
 
 status:
   lifecycle: experimental
@@ -71,23 +63,16 @@ status:
   latest_release_at: 2026-11-21
 
 strengths:
-  - Makes task ownership and cancellation boundaries explicit in the runtime
-    model
-  - Includes deterministic scheduling and replay facilities for concurrency
-    testing
+  - Makes task ownership and cancellation boundaries explicit in the runtime model
+  - Includes deterministic scheduling and replay facilities for concurrency testing
   - Documents compatibility and platform boundaries in detail
 
 caveats:
-  - Production cleanup budgets are advisory; non-cooperative work can continue
-    past its budget and public I/O entry points do not all check capabilities
-  - The project describes itself as experimental and pre-1.0, not an established
-    broad runtime replacement
-  - Default contributor and release lanes require a pinned nightly Rust
-    toolchain; a restricted stable subset is documented
-  - It is not drop-in compatible with Tokio-bound crates, and some adapters and
-    platform paths remain scoped or partial
-  - The nonstandard license rider materially limits who may use or receive the
-    software
+  - Production cleanup budgets are advisory; non-cooperative work can continue past its budget and public I/O entry points do not all check capabilities
+  - The project describes itself as experimental and pre-1.0, not an established broad runtime replacement
+  - Default contributor and release lanes require a pinned nightly Rust toolchain; a restricted stable subset is documented
+  - It is not drop-in compatible with Tokio-bound crates, and some adapters and platform paths remain scoped or partial
+  - The nonstandard license rider materially limits who may use or receive the software
 
 sources:
   - https://raw.githubusercontent.com/Dicklesworthstone/asupersync/3ef3cedd1c1fd52f93047721e97ce48878766c12/README.md

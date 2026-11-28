@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:siyuan-note/siyuan
 research:
   state: complete
@@ -10,20 +10,17 @@ research:
 classification:
   primary_category: "productivity-and-content"
   topics:
-    - desktop-app
-    - mobile-app
     - self-hosted
     - local-first
     - search
     - open-source
+  ecosystems: []
 
 project:
   name: SiYuan
   kind: application
   summary: >-
-    A privacy-first personal knowledge-management application with a
-    block-based Markdown WYSIWYG editor, desktop and mobile clients, a
-    built-in command-line interface, and optional browser-based Docker hosting.
+    A privacy-first personal knowledge-management application with a block-based Markdown WYSIWYG editor, desktop and mobile clients, a built-in command-line interface, and optional browser-based Docker hosting.
   best_for:
     - Individuals who want a block-oriented personal knowledge base
     - Self-hosters who want local workspace data with a browser interface
@@ -38,10 +35,10 @@ key_features:
 
 usage:
   interfaces:
-    - desktop application
-    - mobile application
-    - CLI
-    - browser UI
+    - cli
+    - web
+    - desktop
+    - mobile
   installation:
     - desktop or mobile application marketplace
     - release download
@@ -60,8 +57,7 @@ license:
   spdx: AGPL-3.0
   name: GNU Affero General Public License v3.0
   notes: >-
-    Copyleft terms apply; an operator that modifies and publicly runs the
-    software as a network service must offer the corresponding modified source.
+    Copyleft terms apply; an operator that modifies and publicly runs the software as a network service must offer the corresponding modified source.
 
 status:
   lifecycle: active

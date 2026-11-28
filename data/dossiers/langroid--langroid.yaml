@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:langroid/langroid
 research:
   state: complete
@@ -19,33 +19,25 @@ classification:
     - mcp
     - document-processing
     - local-models
-    - libraries
-    - frameworks
+  ecosystems: []
 project:
   name: Langroid
   kind: framework
   summary: >-
-    A Python framework for building LLM applications through first-class agents
-    and tasks that exchange messages, delegate sub-tasks, use typed tools and
-    vector stores, and support multi-agent workflows with local or remote
-    language models.
+    A Python framework for building LLM applications through first-class agents and tasks that exchange messages, delegate sub-tasks, use typed tools and vector stores, and support multi-agent workflows with local or remote language models.
   best_for:
-    - Python developers who want explicit Agent and Task abstractions for
-      collaborative LLM workflows
-    - Applications combining LLMs with typed tools, document retrieval, vector
-      stores, or MCP servers
+    - Python developers who want explicit Agent and Task abstractions for collaborative LLM workflows
+    - Applications combining LLMs with typed tools, document retrieval, vector stores, or MCP servers
 key_features:
-  - Agent and Task abstractions that coordinate hierarchical, recursive sub-task
-    delegation
+  - Agent and Task abstractions that coordinate hierarchical, recursive sub-task delegation
   - Message-based multi-agent orchestration inspired by the actor model
   - Pydantic-based typed tools and function calling with validation feedback
   - MCP tool adapter that exposes server tools as Langroid ToolMessage instances
   - Document-chat and table-chat agents with retrieval-augmented workflows
-  - Support for local, remote, and OpenAI-compatible LLMs plus multiple
-    vector-store options
+  - Support for local, remote, and OpenAI-compatible LLMs plus multiple vector-store options
 usage:
   interfaces:
-    - Python library
+    - sdk
   installation:
     - Python package via pip
     - uv environment
@@ -64,28 +56,20 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Permissive license allowing use, modification, distribution, and commercial
-    use when the copyright and license notice are retained; supplied without
-    warranty.
+    Permissive license allowing use, modification, distribution, and commercial use when the copyright and license notice are retained; supplied without warranty.
 status:
   lifecycle: active
   archived: false
   latest_release: 0.70.3
   latest_release_at: 2026-11-21
 strengths:
-  - Agent and Task are concrete, composable primitives for message-based
-    multi-agent design
-  - Typed tools, MCP adaptation, retrieval, and document workflows are
-    integrated in the framework surface
-  - Works with local and remote models instead of binding users to one model
-    provider
+  - Agent and Task are concrete, composable primitives for message-based multi-agent design
+  - Typed tools, MCP adaptation, retrieval, and document workflows are integrated in the framework surface
+  - Works with local and remote models instead of binding users to one model provider
 caveats:
-  - The core package has a broad dependency set, while document, database, and
-    transformer features add further optional dependencies
-  - Basic setup assumes a model provider credential; local-model and
-    provider-specific configurations require additional setup
-  - Hierarchical task delegation and tool-enabled multi-agent behavior still
-    require application-specific prompts, termination conditions, and safeguards
+  - The core package has a broad dependency set, while document, database, and transformer features add further optional dependencies
+  - Basic setup assumes a model provider credential; local-model and provider-specific configurations require additional setup
+  - Hierarchical task delegation and tool-enabled multi-agent behavior still require application-specific prompts, termination conditions, and safeguards
 sources:
   - https://raw.githubusercontent.com/langroid/langroid/7aa8490578aa2a6cfe5b07b2384f6dc09bc688fe/README.md
   - https://raw.githubusercontent.com/langroid/langroid/7aa8490578aa2a6cfe5b07b2384f6dc09bc688fe/LICENSE

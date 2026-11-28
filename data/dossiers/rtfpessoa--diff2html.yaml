@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:rtfpessoa/diff2html
 research:
   state: complete
@@ -12,13 +12,12 @@ classification:
     - git
     - web
     - ui-components
-    - libraries
+  ecosystems: []
 project:
   name: diff2html
   kind: library
   summary: >-
-    A TypeScript library that parses Git or unified diffs and renders them as
-    formatted HTML, with a browser UI wrapper and Node.js distribution.
+    A TypeScript library that parses Git or unified diffs and renders them as formatted HTML, with a browser UI wrapper and Node.js distribution.
   best_for:
     - Adding rendered file diffs to web interfaces
     - Converting Git or unified-diff output into embeddable HTML
@@ -30,10 +29,8 @@ key_features:
   - Offers npm, CDN, Node.js-library, and separate CLI distributions
 usage:
   interfaces:
-    - TypeScript or JavaScript library API
-    - browser UI bundle
-    - Node.js library
-    - separate npm CLI package
+    - cli
+    - sdk
   installation:
     - npm package
     - CDN browser bundle
@@ -62,10 +59,8 @@ strengths:
   - Documents several consumption paths for browser and Node.js use
 caveats:
   - Input support excludes combined and word-diff formats
-  - Full syntax highlighting increases the browser bundle; the base UI can use a
-    supplied implementation instead
-  - The pinned package manifest declares 3.0.0-beta.1. GitHub's Latest
-    release is 3.4.55, while the recovered feed also lists tag 3.4.56.
+  - Full syntax highlighting increases the browser bundle; the base UI can use a supplied implementation instead
+  - The pinned package manifest declares 3.0.0-beta.1. GitHub's Latest release is 3.4.55, while the recovered feed also lists tag 3.4.56.
 sources:
   - https://raw.githubusercontent.com/rtfpessoa/diff2html/72331ff5d13a8d4d1f11256a7b554dd0d69d7014/README.md
   - https://raw.githubusercontent.com/rtfpessoa/diff2html/72331ff5d13a8d4d1f11256a7b554dd0d69d7014/LICENSE.md

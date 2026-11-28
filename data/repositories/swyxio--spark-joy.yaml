@@ -5,25 +5,21 @@ analysis:
     state: "confirmed"
     technologies: []
     topics:
-      - "web"
+      - web
     use_cases:
       - "design-interfaces"
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: A large, hand-curated README index of resources for adding visual flair, usability, and whimsy to product interfaces, spanning web design, CSS, typography, graphics, interaction, and design inspiration.","source_type":"repository-file","url":"https://raw.githubusercontent.com/swyxio/spark-joy/b44a1f660bffbd411fa505b69eae513a001eaf61/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Spark Joy is a curated collection of more than 2,000 design resources
-        and ideas for adding user delight and visual flair to products,
-        organized around web design and CSS/UI topics."
+    - { "claim": "Primary purpose for the learning-and-reference category: A large, hand-curated README index of resources for adding visual flair, usability, and whimsy to product interfaces, spanning web design, CSS, typography, graphics, interaction, and design inspiration.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/swyxio/spark-joy/b44a1f660bffbd411fa505b69eae513a001eaf61/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Spark Joy is a curated collection of more than 2,000 design resources and ideas for adding user delight and visual flair to products, organized around web design and CSS/UI topics."
       source_type: "repository-file"
       url: "https://github.com/swyxio/spark-joy/blob/master/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "complete"
   summary:
-    one_line: "A curated reference collection for adding visual flair and user
-      delight to product interfaces."
-    why_useful: "It gathers web design, CSS, layout, typography, color, and
-      component resources in one place."
+    one_line: "A curated reference collection for adding visual flair and user delight to product interfaces."
+    why_useful: "It gathers web design, CSS, layout, typography, color, and component resources in one place."
 curation:
   confidence: null
   evidence: []

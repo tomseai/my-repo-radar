@@ -8,18 +8,16 @@ analysis:
       - "docker"
       - "postgres"
     topics:
-      - "ai-agents"
-      - "llms"
-      - "observability"
-      - "self-hosted"
+      - ai-agents
+      - llms
+      - observability
+      - self-hosted
     use_cases:
       - "build-ai-products"
       - "ship-and-operate-software"
   evidence:
-    - {"claim":"Primary purpose for the model-access category: An open-source service for routing AI-agent and application requests through one OpenAI-compatible endpoint while connecting provider keys, subscriptions, local models, fallbacks, and usage tracking.","source_type":"repository-file","url":"https://raw.githubusercontent.com/mnfst/llm-gateway/8f6330ee8decf0940e511c17a2378f8bd27c00fa/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: An OpenAI-compatible model gateway for AI agents and applications. It
-        connects API keys, subscriptions, and local models while centralizing
-        model routing.
+    - { "claim": "Primary purpose for the model-access category: An open-source service for routing AI-agent and application requests through one OpenAI-compatible endpoint while connecting provider keys, subscriptions, local models, fallbacks, and usage tracking.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/mnfst/llm-gateway/8f6330ee8decf0940e511c17a2378f8bd27c00fa/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: An OpenAI-compatible model gateway for AI agents and applications. It connects API keys, subscriptions, and local models while centralizing model routing.
       source_type: repository-file
       url: https://raw.githubusercontent.com/mnfst/llm-gateway/8f6330ee8decf0940e511c17a2378f8bd27c00fa/README.md
       checked_at: 2026-11-22
@@ -27,8 +25,7 @@ analysis:
   state: "researched"
   summary:
     one_line: An OpenAI-compatible model gateway for AI agents and applications.
-    why_useful: It connects API keys, subscriptions, and local models while
-      centralizing model routing.
+    why_useful: It connects API keys, subscriptions, and local models while centralizing model routing.
 curation:
   confidence: null
   evidence: []

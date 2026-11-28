@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:CodeBoarding/CodeBoarding
 research:
   state: complete
@@ -12,34 +12,28 @@ classification:
     - developer-productivity
     - visualization
     - documentation
-    - cli
     - llms
     - multi-provider
+  ecosystems: []
 project:
   name: CodeBoarding
-  kind: cli
+  kind: application
   summary: >-
-    A codebase-analysis tool that combines static analysis and LLM reasoning to
-    produce architecture diagrams, component documentation, and incremental
-    updates in a repository's .codeboarding directory.
+    A codebase-analysis tool that combines static analysis and LLM reasoning to produce architecture diagrams, component documentation, and incremental updates in a repository's .codeboarding directory.
   best_for:
     - Developers and coding agents building a shared map of a codebase
-    - Teams that want architecture diagrams and documentation in local, IDE, or
-      CI workflows
+    - Teams that want architecture diagrams and documentation in local, IDE, or CI workflows
 key_features:
   - Generates high-level and component-level Mermaid architecture diagrams
   - Writes Markdown documentation and analysis output under .codeboarding
-  - Uses static analysis, language servers, and LLM interpretation for
-    architectural insights
-  - Supports full, incremental, partial-component, and remote-GitHub analysis
-    commands
+  - Uses static analysis, language servers, and LLM interpretation for architectural insights
+  - Supports full, incremental, partial-component, and remote-GitHub analysis commands
   - Offers a CLI, VS Code extension, web platform, and pull-request integration through a GitHub Action
 usage:
   interfaces:
-    - command-line interface
-    - VS Code extension
-    - web platform
-    - GitHub Action
+    - cli
+    - web
+    - ide
   installation:
     - pipx install codeboarding with Python 3.12
     - pip install codeboarding from the documented package index
@@ -58,31 +52,22 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Permissive license that requires retaining the copyright and license notice;
-    the software is supplied without warranty or liability.
+    Permissive license that requires retaining the copyright and license notice; the software is supplied without warranty or liability.
 status:
   lifecycle: active
   archived: false
   latest_release: v0.14.3
   latest_release_at: 2026-11-09
 strengths:
-  - Combines structural analysis with generated visual and written architecture
-    output
-  - Supports multiple documented source languages, including Kotlin, and several LLM-provider
-    configuration paths
-  - Incremental analysis can avoid rebuilding unaffected areas when a prior
-    baseline exists
+  - Combines structural analysis with generated visual and written architecture output
+  - Supports multiple documented source languages, including Kotlin, and several LLM-provider configuration paths
+  - Incremental analysis can avoid rebuilding unaffected areas when a prior baseline exists
 caveats:
-  - Analysis requires configuring an LLM provider or a compatible local or proxy
-    endpoint. The configured provider can receive code excerpts.
-  - Initial setup downloads language-server binaries and may provision a pinned
-    Node.js runtime
-  - Incremental analysis needs a prior .codeboarding baseline and otherwise
-    fails rather than falling back to a full run
-  - The source package declares version 0.15.6, while the retained release
-    feed's newest project release is v0.14.3
-  - Anonymous aggregate telemetry is enabled by default, although documented
-    environment-variable opt-outs are available
+  - Analysis requires configuring an LLM provider or a compatible local or proxy endpoint. The configured provider can receive code excerpts.
+  - Initial setup downloads language-server binaries and may provision a pinned Node.js runtime
+  - Incremental analysis needs a prior .codeboarding baseline and otherwise fails rather than falling back to a full run
+  - The source package declares version 0.15.6, while the retained release feed's newest project release is v0.14.3
+  - Anonymous aggregate telemetry is enabled by default, although documented environment-variable opt-outs are available
 sources:
   - https://raw.githubusercontent.com/CodeBoarding/CodeBoarding/b5341f2e2af2dd951a5bbe87cccee4c48eaf8bf8/README.md
   - https://raw.githubusercontent.com/CodeBoarding/CodeBoarding/b5341f2e2af2dd951a5bbe87cccee4c48eaf8bf8/pyproject.toml

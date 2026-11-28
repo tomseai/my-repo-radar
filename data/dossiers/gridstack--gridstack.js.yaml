@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:gridstack/gridstack.js
 research:
   state: complete
@@ -12,29 +12,24 @@ classification:
     - web
     - ui-components
     - frontend-development
-    - libraries
+  ecosystems: []
 project:
   name: gridstack.js
   kind: library
   summary: >-
-    A TypeScript library for building responsive, draggable, resizable dashboard
-    grids and managing their widget layouts.
+    A TypeScript library for building responsive, draggable, resizable dashboard grids and managing their widget layouts.
   best_for:
     - Adding configurable multi-column dashboard layouts to a web application
     - Applications that need to save and restore user-arranged widget positions
 key_features:
   - Responsive multi-column grids with drag-and-drop and resize interactions
-  - Native mouse and touch support without runtime dependencies in the core
-    library
+  - Native mouse and touch support without runtime dependencies in the core library
   - APIs for creating widgets, loading serialized layouts, and saving layouts
   - Included Angular, React, and Vue wrappers alongside the core package
   - Extensible layout engine and drag-in setup APIs
 usage:
   interfaces:
-    - Browser JavaScript or TypeScript API
-    - Angular component wrapper
-    - React component wrapper
-    - Vue component wrapper
+    - sdk
   installation:
     - npm package
     - yarn package
@@ -52,9 +47,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Permissive license allowing use, modification, distribution, sublicensing,
-    and sale when the copyright and license notice are retained; provided
-    without warranty.
+    Permissive license allowing use, modification, distribution, sublicensing, and sale when the copyright and license notice are retained; provided without warranty.
 status:
   lifecycle: active
   archived: false
@@ -63,17 +56,12 @@ status:
 strengths:
   - Covers layout interaction and persistence through a documented core API
   - Provides maintained framework wrappers instead of requiring custom bindings
-  - Supports responsive layouts and touch interaction for dashboard-style
-    interfaces
+  - Supports responsive layouts and touch interaction for dashboard-style interfaces
 caveats:
-  - It manages grid layout and widget placement, not the data or rendering logic
-    inside dashboard widgets
-  - Integrating a wrapper still requires application-specific component
-    registration and state handling
-  - Version 13 changes the Angular wrapper's widget property and registration
-    names, so Angular upgrades require review
-  - Internet Explorer support was removed again in version 12; the documented
-    current approach targets modern browsers
+  - It manages grid layout and widget placement, not the data or rendering logic inside dashboard widgets
+  - Integrating a wrapper still requires application-specific component registration and state handling
+  - Version 13 changes the Angular wrapper's widget property and registration names, so Angular upgrades require review
+  - Internet Explorer support was removed again in version 12; the documented current approach targets modern browsers
 sources:
   - https://raw.githubusercontent.com/gridstack/gridstack.js/a7f828af1c5366c02aff8a8c8fafda2abbff58a6/README.md
   - https://raw.githubusercontent.com/gridstack/gridstack.js/a7f828af1c5366c02aff8a8c8fafda2abbff58a6/doc/API.md

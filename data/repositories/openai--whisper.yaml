@@ -6,31 +6,25 @@ analysis:
     technologies:
       - "python"
     topics:
-      - "machine-learning"
-      - "cli"
+      - machine-learning
     use_cases:
       - "build-ai-products"
   evidence:
-    - {"claim":"Primary purpose for the document-and-media category: A general-purpose Transformer speech-recognition model with Python and CLI tooling for multilingual transcription, translation into English, and language identification.","source_type":"repository-file","url":"https://raw.githubusercontent.com/openai/whisper/86098128c0b4f24f0e2aa2994de830614b474227/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Whisper is a general-purpose speech-recognition model that supports
-        multilingual transcription, speech translation, and language
-        identification."
+    - { "claim": "Primary purpose for the document-and-media category: A general-purpose Transformer speech-recognition model with Python and CLI tooling for multilingual transcription, translation into English, and language identification.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/openai/whisper/86098128c0b4f24f0e2aa2994de830614b474227/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Whisper is a general-purpose speech-recognition model that supports multilingual transcription, speech translation, and language identification."
       source_type: "repository-file"
       url: "https://github.com/openai/whisper/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
-    - claim: "The repository provides Python and command-line interfaces for loading
-        models and transcribing audio."
+    - claim: "The repository provides Python and command-line interfaces for loading models and transcribing audio."
       source_type: "repository-file"
       url: "https://github.com/openai/whisper/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "Open-source speech-recognition model with transcription and
-      translation capabilities."
-    why_useful: "It provides Python and CLI interfaces for integrating multilingual
-      speech processing into applications."
+    one_line: "Open-source speech-recognition model with transcription and translation capabilities."
+    why_useful: "It provides Python and CLI interfaces for integrating multilingual speech processing into applications."
 curation:
   confidence: null
   evidence: []

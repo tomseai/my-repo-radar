@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:liaohch3/claude-tap
 research:
   state: complete
@@ -13,33 +13,33 @@ classification:
     - coding-agents
     - llms
     - observability
-    - cli
     - tracing
     - developer-productivity
+  ecosystems:
+    - claude-code
+    - codex
+    - opencode
+    - gemini-cli
+    - pi
 project:
   name: claude-tap
-  kind: cli
+  kind: application
   summary: >-
-    A local proxy and trace viewer for inspecting coding-agent API traffic,
-    including agent context, tool calls, streaming responses, token use, and
-    request differences.
+    A local proxy and trace viewer for inspecting coding-agent API traffic, including agent context, tool calls, streaming responses, token use, and request differences.
   best_for:
     - Developers debugging the prompts, tools, and context sent by coding agents
-    - Reviewing or exporting local traces from supported agent CLIs and the
-      Codex App
+    - Reviewing or exporting local traces from supported agent CLIs and the Codex App
 key_features:
   - Reverse and forward proxy modes for supported coding-agent clients
   - Local capture of prompts, messages, tool schemas, tool calls, and token usage
-  - Self-contained HTML trace viewer with search, filtering, and structured
-    request diffs
+  - Self-contained HTML trace viewer with search, filtering, and structured request diffs
   - Live browser viewer that receives trace updates through server-sent events
   - Portable compact-trace export and later HTML rendering
-  - Support for Claude Code, Codex CLI and App, Gemini CLI, OpenCode, Pi, and
-    other listed clients
+  - Support for Claude Code, Codex CLI and App, Gemini CLI, OpenCode, Pi, and other listed clients
 usage:
   interfaces:
-    - CLI
-    - local browser viewer
+    - cli
+    - web
   installation:
     - uv tool
     - Python package
@@ -66,8 +66,7 @@ strengths:
   - Supports a wide range of coding-agent clients through one workflow
 caveats:
   - Captured traces can contain sensitive prompts, messages, tools, and results
-  - The tool redacts common authentication headers, but users should review
-    trace handling before sharing exports
+  - The tool redacts common authentication headers, but users should review trace handling before sharing exports
   - Raw SSE and WebSocket event arrays are not retained unless explicitly enabled
 sources:
   - https://raw.githubusercontent.com/liaohch3/claude-tap/b21d17157b674a0562e0ed08f4c4c607e8e5a56f/README.md

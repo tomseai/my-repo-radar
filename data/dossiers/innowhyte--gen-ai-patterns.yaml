@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:innowhyte/gen-ai-patterns
 research:
   state: complete
@@ -9,19 +9,18 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - "learning"
+    - learning
     - reference
     - documentation
     - llms
     - evaluation
     - agent-orchestration
+  ecosystems: []
 project:
   name: Gen-AI Patterns
-  kind: documentation
+  kind: reference
   summary: >-
-    A practitioner-oriented Markdown collection of reusable generative-AI
-    system patterns, explaining when to use a pattern, how to apply it, and
-    relevant tradeoffs or failure cases.
+    A practitioner-oriented Markdown collection of reusable generative-AI system patterns, explaining when to use a pattern, how to apply it, and relevant tradeoffs or failure cases.
   best_for:
     - Teams designing retrieval, context, evaluation, extraction, or orchestration parts of a GenAI system
     - Contributors who want a lightweight structure for documenting practical GenAI patterns
@@ -31,9 +30,7 @@ key_features:
   - "Gives a problem-first usage workflow: choose a pattern, adapt it, and document successes and failures"
   - Defines contribution expectations for clear problem statements, actionable solutions, examples, tradeoffs, and failure modes
 usage:
-  interfaces:
-    - GitHub repository README
-    - Markdown pattern documents
+  interfaces: []
   installation:
     - No installation is required; browse the Markdown files or clone the repository
   setup: low
@@ -48,9 +45,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Permissive license that allows use, modification, distribution, sublicensing,
-    and sale, provided the copyright and permission notice are retained; the
-    materials are provided without warranty.
+    Permissive license that allows use, modification, distribution, sublicensing, and sale, provided the copyright and permission notice are retained; the materials are provided without warranty.
 status:
   lifecycle: active
   archived: false

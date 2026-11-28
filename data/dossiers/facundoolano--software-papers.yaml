@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:facundoolano/software-papers
 
 research:
@@ -11,41 +11,31 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - curated-lists
     - reference
     - developer-productivity
     - documentation
     - databases
     - security
+  ecosystems: []
 
 project:
   name: Papers for Software Engineers
   kind: curated-list
   summary: >-
-    A curated, topic-organized reading list of accessible papers for software
-    engineering students and practitioners, spanning programming, design,
-    systems, data, networking, security, operations, and related fields.
+    A curated, topic-organized reading list of accessible papers for software engineering students and practitioners, spanning programming, design, systems, data, networking, security, operations, and related fields.
   best_for:
-    - Building a guided reading path through influential software-engineering
-      and computer-science papers
+    - Building a guided reading path through influential software-engineering and computer-science papers
     - Finding concise primary and follow-up reading for a software practice topic
 
 key_features:
-  - Topic-organized reading list covering programming, algorithms, software
-    design, compilers, and project management
-  - Systems sections for concurrency, operating systems, databases, networking,
-    distributed systems, and operations
-  - Additional coverage of cryptography, human-computer interaction, search,
-    machine learning, and decentralized systems
+  - Topic-organized reading list covering programming, algorithms, software design, compilers, and project management
+  - Systems sections for concurrency, operating systems, databases, networking, distributed systems, and operations
+  - Additional coverage of cryptography, human-computer interaction, search, machine learning, and decentralized systems
   - Sources and meta-reading links for finding and reading technical papers
-  - Explicit selection criteria favoring a short, approachable, freely available
-    list with practical relevance
+  - Explicit selection criteria favoring a short, approachable, freely available list with practical relevance
 
 usage:
-  interfaces:
-    - Markdown reading list
-    - Direct links to external papers and resources
-    - GitHub repository
+  interfaces: []
   installation:
     - Browse README.md on GitHub
     - Open the linked papers and external reading resources
@@ -64,9 +54,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    The repository materials are MIT-licensed, permitting reuse, modification,
-    distribution, sublicensing, and sale when the notice is retained; linked
-    papers and websites have their own availability and usage terms.
+    The repository materials are MIT-licensed, permitting reuse, modification, distribution, sublicensing, and sale when the notice is retained; linked papers and websites have their own availability and usage terms.
 
 status:
   lifecycle: active
@@ -75,20 +63,15 @@ status:
   latest_release_at: null
 
 strengths:
-  - Curates a broad software-engineering reading path instead of an unbounded
-    bibliography
+  - Curates a broad software-engineering reading path instead of an unbounded bibliography
   - Provides topical groupings with principal papers and related follow-up items
   - Publishes transparent selection criteria and automated README/link checks
 
 caveats:
-  - This is a reference list, not a course, searchable paper database, or
-    implementation library
-  - The list intentionally favors accessible and practical papers, so it is not
-    comprehensive for any topic
-  - Individual paper links and reuse rights are controlled by their external
-    hosts or publishers
-  - The retained release feed has no entries, so no latest versioned project
-    release can be established
+  - This is a reference list, not a course, searchable paper database, or implementation library
+  - The list intentionally favors accessible and practical papers, so it is not comprehensive for any topic
+  - Individual paper links and reuse rights are controlled by their external hosts or publishers
+  - The retained release feed has no entries, so no latest versioned project release can be established
 
 sources:
   - https://raw.githubusercontent.com/facundoolano/software-papers/f20516a495d19f1031941a2fcf0744059d36d72d/README.md

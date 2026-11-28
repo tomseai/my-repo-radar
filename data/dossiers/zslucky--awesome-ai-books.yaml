@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:zslucky/awesome-AI-books
 research:
   state: complete
@@ -10,19 +10,18 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - curated-lists
     - documentation
     - reference
     - tutorials
     - machine-learning
     - llms
+  ecosystems: []
 
 project:
   name: Awesome AI books
   kind: curated-list
   summary: >-
-    A curated README-based collection of AI reading links, books, papers,
-    research organizations, training environments, and selected notebooks.
+    A curated README-based collection of AI reading links, books, papers, research organizations, training environments, and selected notebooks.
   best_for:
     - Finding introductory and reference material across AI and machine learning subjects
     - Browsing learning links for reinforcement learning, deep learning, quantum AI, and related areas
@@ -36,9 +35,7 @@ key_features:
   - Included Jupyter notebooks from Machine Learning for OpenCV material
 
 usage:
-  interfaces:
-    - GitHub README
-    - Jupyter notebooks
+  interfaces: []
   installation:
     - no installation required for the reading list
   setup: low
@@ -54,8 +51,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    The repository has an MIT license file, but its README says not to use the
-    collection for business; neither statement establishes rights in third-party books or PDFs.
+    The repository has an MIT license file, but its README says not to use the collection for business; neither statement establishes rights in third-party books or PDFs.
 
 status:
   lifecycle: active

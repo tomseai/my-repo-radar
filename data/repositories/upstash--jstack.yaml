@@ -7,16 +7,14 @@ analysis:
       - "typescript"
       - "nextjs"
     topics:
-      - "web"
-      - "open-source"
+      - web
+      - open-source
     use_cases:
       - "build-web-applications"
       - "build-backend-services"
   evidence:
-    - {"claim":"Primary purpose for the backend-and-services category: A type-safe application stack for building lightweight end-to-end Next.js applications with a Hono server layer and React client support.","source_type":"repository-file","url":"https://raw.githubusercontent.com/upstash/jstack/4c241093d6beb4a9ffcb2863439af87355f70327/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "JStack is a stack for building fast, lightweight, end-to-end type-safe
-        Next.js applications, built on Next.js, Hono, Tailwind, and Drizzle
-        ORM."
+    - { "claim": "Primary purpose for the backend-and-services category: A type-safe application stack for building lightweight end-to-end Next.js applications with a Hono server layer and React client support.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/upstash/jstack/4c241093d6beb4a9ffcb2863439af87355f70327/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "JStack is a stack for building fast, lightweight, end-to-end type-safe Next.js applications, built on Next.js, Hono, Tailwind, and Drizzle ORM."
       source_type: "repository-file"
       url: "https://github.com/upstash/jstack/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -24,8 +22,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "A type-safe application stack for building Next.js applications."
-    why_useful: "It combines Next.js with Hono, Tailwind, and Drizzle ORM for
-      lightweight end-to-end web projects."
+    why_useful: "It combines Next.js with Hono, Tailwind, and Drizzle ORM for lightweight end-to-end web projects."
 curation:
   confidence: null
   evidence: []

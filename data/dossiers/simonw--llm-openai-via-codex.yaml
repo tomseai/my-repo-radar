@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:simonw/llm-openai-via-codex
 
 research:
@@ -12,18 +12,16 @@ classification:
   primary_category: "model-access"
   topics:
     - llms
-    - cli
-    - libraries
     - developer-productivity
     - open-source
+  ecosystems:
+    - codex
 
 project:
   name: llm-openai-via-codex
-  kind: plugin
+  kind: skill-or-plugin
   summary: >-
-    A Python plugin for Simon Willison's LLM command-line tool that exposes
-    OpenAI models through an existing authenticated OpenAI Codex CLI
-    subscription instead of requiring a separately configured model API key.
+    A Python plugin for Simon Willison's LLM command-line tool that exposes OpenAI models through an existing authenticated OpenAI Codex CLI subscription instead of requiring a separately configured model API key.
   best_for:
     - LLM CLI users with an authenticated OpenAI Codex CLI subscription
     - Prompting OpenAI models through LLM's existing command-line workflows
@@ -36,8 +34,7 @@ key_features:
 
 usage:
   interfaces:
-    - CLI
-    - Python package plugin
+    - cli
   installation:
     - llm install llm-openai-via-codex
     - local checkout with uv
@@ -55,8 +52,7 @@ license:
   spdx: Apache-2.0
   name: Apache License 2.0
   notes: >-
-    Permissive license with notice-retention requirements and the standard
-    Apache patent-license termination condition for patent litigation.
+    Permissive license with notice-retention requirements and the standard Apache patent-license termination condition for patent litigation.
 
 status:
   lifecycle: unknown

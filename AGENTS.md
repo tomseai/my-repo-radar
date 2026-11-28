@@ -21,6 +21,9 @@ Do not restrict collection or classification to AI-related projects.
 - Treat GitHub stars as popularity context, not as a quality score.
 - Attach a primary-source URL and verification date to non-obvious claims.
 - Do not describe generic command-line compatibility as a native integration.
+- Use taxonomy-controlled kinds, interfaces and ecosystems. Ecosystems need a
+  documented product-specific relationship; GitHub tags alone are not evidence.
+- Keep author-supplied GitHub tags separate from reviewed topics and ecosystems.
 - Keep generated files deterministic and never edit them manually.
 
 ## Agent workflow

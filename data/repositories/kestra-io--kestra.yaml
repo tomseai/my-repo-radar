@@ -8,29 +8,24 @@ analysis:
       - "docker"
       - "terraform"
     topics:
-      - "automation"
-      - "git"
-      - "self-hosted"
-      - "open-source"
+      - automation
+      - git
+      - self-hosted
+      - open-source
     use_cases:
       - "manage-data"
       - "ship-and-operate-software"
   evidence:
-    - {"claim":"Primary purpose for the infrastructure-and-ops category: An open-source, event-driven orchestration platform for declarative YAML workflows across data, AI, infrastructure, and process automation, with a web UI, APIs, scheduling, event triggers, and a plugin ecosystem.","source_type":"repository-file","url":"https://raw.githubusercontent.com/kestra-io/kestra/ad57636df342f0a211db4e5da88c3f7af95c404c/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Kestra is an open-source, event-driven orchestration platform for data,
-        AI, and infrastructure workflows, with scheduled and event-driven
-        automation, declarative YAML workflows, plugin integrations, and Docker
-        deployment guidance."
+    - { "claim": "Primary purpose for the infrastructure-and-ops category: An open-source, event-driven orchestration platform for declarative YAML workflows across data, AI, infrastructure, and process automation, with a web UI, APIs, scheduling, event triggers, and a plugin ecosystem.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/kestra-io/kestra/ad57636df342f0a211db4e5da88c3f7af95c404c/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Kestra is an open-source, event-driven orchestration platform for data, AI, and infrastructure workflows, with scheduled and event-driven automation, declarative YAML workflows, plugin integrations, and Docker deployment guidance."
       source_type: "repository-file"
       url: "https://github.com/kestra-io/kestra/blob/develop/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "An event-driven orchestration platform for data, AI, and
-      infrastructure workflows."
-    why_useful: "It combines declarative YAML workflows, scheduling, event triggers,
-      plugins, and version-control-oriented automation."
+    one_line: "An event-driven orchestration platform for data, AI, and infrastructure workflows."
+    why_useful: "It combines declarative YAML workflows, scheduling, event triggers, plugins, and version-control-oriented automation."
 curation:
   confidence: null
   evidence: []
@@ -46,10 +41,7 @@ import:
     archived: false
     created_at: 2019-08-24T13:56:15Z
     default_branch: develop
-    description: Orchestrate everything, everywhere. The open-source control plane
-      for workflows across data, infrastructure, business processes and AI
-      agents. Declarative YAML, event-driven, any language, Git-versioned,
-      scalable to millions of executions.
+    description: Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

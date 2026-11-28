@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:psmux/psnet
 research:
   state: complete
@@ -9,36 +9,30 @@ research:
 classification:
   primary_category: "infrastructure-and-ops"
   topics:
-    - tui
-    - terminal
     - observability
     - security
     - visualization
     - local-first
     - performance
+  ecosystems: []
 project:
   name: PSNET
   kind: application
   summary: >-
-    A native Rust TUI network monitor for Windows that combines connection and
-    bandwidth views, listening-port inspection, packet details, GeoIP maps, LAN
-    discovery, topology, alerts, and firewall controls in a standalone binary.
+    A native Rust TUI network monitor for Windows that combines connection and bandwidth views, listening-port inspection, packet details, GeoIP maps, LAN discovery, topology, alerts, and firewall controls in a standalone binary.
   best_for:
-    - Windows users wanting a terminal-first overview of connections, services,
-      devices, and traffic
-    - Developers diagnosing local ports, adapters, process traffic, or network
-      exposure without a full GUI suite
+    - Windows users wanting a terminal-first overview of connections, services, devices, and traffic
+    - Developers diagnosing local ports, adapters, process traffic, or network exposure without a full GUI suite
 key_features:
-  - Presents nine tabs for dashboards, connections, servers, packets, topology,
-    alerts, firewall, devices, and networks
+  - Presents nine tabs for dashboards, connections, servers, packets, topology, alerts, firewall, devices, and networks
   - Resolves DNS names and fingerprints listening services and web technologies
   - Embeds GeoIP, server fingerprints, web signatures, and OUI vendor data
   - Discovers LAN devices and visualizes network topology and adapters
   - Supports per-application firewall actions and optional raw packet preview
 usage:
   interfaces:
-    - TUI
-    - CLI
+    - cli
+    - tui
   installation:
     - Cargo package
     - Chocolatey package
@@ -57,8 +51,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Permissive repository license allowing use, modification, distribution, and
-    commercial use when the copyright and license notice are retained.
+    Permissive repository license allowing use, modification, distribution, and commercial use when the copyright and license notice are retained.
 status:
   lifecycle: active
   archived: false
@@ -66,16 +59,12 @@ status:
   latest_release_at: 2026-11-08
 strengths:
   - Consolidates many Windows network diagnostics into one terminal interface
-  - Ships embedded enrichment databases and needs no Npcap or WinPcap
-    installation
+  - Ships embedded enrichment databases and needs no Npcap or WinPcap installation
   - Tagged Windows builds are signed by the release workflow
-  - Multiple package channels and a small standalone binary simplify local
-    adoption
+  - Multiple package channels and a small standalone binary simplify local adoption
 caveats:
-  - Windows 10 or 11 is required because collection and control use native
-    Windows APIs
-  - Administrator rights are needed for raw packet preview and some active
-    controls
+  - Windows 10 or 11 is required because collection and control use native Windows APIs
+  - Administrator rights are needed for raw packet preview and some active controls
 sources:
   - https://raw.githubusercontent.com/psmux/psnet/60806b628c5573d4e85d1753f3b3664a49b00a4d/README.md
   - https://raw.githubusercontent.com/psmux/psnet/60806b628c5573d4e85d1753f3b3664a49b00a4d/LICENSE

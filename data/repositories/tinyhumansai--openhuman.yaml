@@ -7,29 +7,25 @@ analysis:
       - "rust"
       - "sqlite"
     topics:
-      - "ai-agents"
-      - "llms"
-      - "automation"
-      - "search"
-      - "self-hosted"
+      - ai-agents
+      - llms
+      - automation
+      - search
+      - self-hosted
     use_cases:
       - "run-personal-or-team-tools"
       - "collaborate-on-work"
   evidence:
-    - {"claim":"Primary purpose for the ai-assistants category: An early-beta agent harness for desktop, terminal, headless, and embedded Rust use, with persistent memory, workflow graphs, tools, and integrations.","source_type":"repository-file","url":"https://raw.githubusercontent.com/tinyhumansai/openhuman/7c3ae314275337b9a9cd1c88f3e8ed16b0843e3b/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "OpenHuman is a local-first personal AI system with persistent local
-        memory, agent orchestration, research tools, visual workflows,
-        integrations, and on-device privacy controls."
+    - { "claim": "Primary purpose for the ai-assistants category: An early-beta agent harness for desktop, terminal, headless, and embedded Rust use, with persistent memory, workflow graphs, tools, and integrations.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/tinyhumansai/openhuman/7c3ae314275337b9a9cd1c88f3e8ed16b0843e3b/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "OpenHuman is a local-first personal AI system with persistent local memory, agent orchestration, research tools, visual workflows, integrations, and on-device privacy controls."
       source_type: "repository-file"
       url: "https://github.com/tinyhumansai/openhuman/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "Local-first personal AI system for memory, agent orchestration, and
-      research."
-    why_useful: "It combines a persistent local knowledge store with workflow and
-      agent tools for personal or team work."
+    one_line: "Local-first personal AI system for memory, agent orchestration, and research."
+    why_useful: "It combines a persistent local knowledge store with workflow and agent tools for personal or team work."
 curation:
   confidence: null
   evidence: []
@@ -45,8 +41,7 @@ import:
     archived: false
     created_at: 2026-02-18T20:01:27Z
     default_branch: main
-    description: The fastest, cheapest, most efficient open-source agent harness.
-      Run more than 500 agents on a $10 VPS.
+    description: The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

@@ -34,6 +34,8 @@ test("URL state round-trips filters, detail, focused repo and comparisons", () =
     ...emptyState,
     q: "memory & MCP",
     topic: "agent-memory",
+    ecosystem: "claude-code",
+    interface: "cli",
     category: "ai-assistants",
     repo: catalog.repositories[0]!.id,
     focus: catalog.repositories[1]!.id,
@@ -75,7 +77,7 @@ test("catalog and search artifacts must share a version and exact identities", (
     () =>
       assertCompatible(catalog, {
         ...search,
-        schema_version: 2,
+        schema_version: 1,
       } as unknown as SearchArtifact),
     /format/,
   );
@@ -115,6 +117,20 @@ test("topics include secondary topics, not only the first listed topic", () => {
       topic,
     }).some((item) => item.id === repo.id),
   );
+});
+
+test("ecosystem, kind and interface filters intersect and keep content discoverable", () => {
+  const content = selectRepositories(catalog.repositories, search, {
+    ...emptyState, ecosystem: "claude-code", kind: "curated-list",
+  });
+  assert.ok(content.some(repo => repo.id === "github:hesreallyhim/awesome-claude-code"));
+  const plugins = selectRepositories(catalog.repositories, search, {
+    ...emptyState, ecosystem: "codex", kind: "skill-or-plugin", interface: "agent-integration",
+  });
+  assert.ok(plugins.some(repo => repo.id === "github:openai/codex-plugin-cc"));
+  assert.equal(selectRepositories(catalog.repositories, search, {
+    ...emptyState, ecosystem: "not-a-product",
+  }).length, 0);
 });
 test("search is case-insensitive and ANDs terms and filters", () => {
   const terms = "AGENT MEMORY";

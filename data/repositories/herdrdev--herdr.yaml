@@ -9,28 +9,22 @@ analysis:
       - ai-agents
       - coding-agents
       - agent-orchestration
-      - cli
-      - terminal
-      - tui
       - remote-control
       - developer-productivity
     use_cases:
       - improve-developer-workflow
       - run-personal-or-team-tools
   evidence:
-    - {"claim":"Primary purpose for the agent-workspaces category: A Rust terminal workspace and runtime for coding agents that preserves real processes, displays agent state, and exposes CLI and socket controls for coordination.","source_type":"repository-file","url":"https://raw.githubusercontent.com/herdrdev/herdr/e8d7d9705a7a2c89cef4dd42079379f05685af87/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: A persistent terminal runtime and multiplexer for supervising and
-        coordinating coding agents.
+    - { "claim": "Primary purpose for the agent-workspaces category: A Rust terminal workspace and runtime for coding agents that preserves real processes, displays agent state, and exposes CLI and socket controls for coordination.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/herdrdev/herdr/e8d7d9705a7a2c89cef4dd42079379f05685af87/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: A persistent terminal runtime and multiplexer for supervising and coordinating coding agents.
       source_type: repository-file
       url: https://raw.githubusercontent.com/herdrdev/herdr/15539d3dec40bcc40e6f4bb0eaa4f073ad26b74f/README.md
       checked_at: 2026-08-15
       confidence: high
   state: complete
   summary:
-    one_line: A persistent terminal runtime and multiplexer for supervising and
-      coordinating coding agents.
-    why_useful: Developers supervising multiple coding-agent sessions in terminal
-      workspaces
+    one_line: A persistent terminal runtime and multiplexer for supervising and coordinating coding agents.
+    why_useful: Developers supervising multiple coding-agent sessions in terminal workspaces
 curation:
   confidence: null
   evidence: []

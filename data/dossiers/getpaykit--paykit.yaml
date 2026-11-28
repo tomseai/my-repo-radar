@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:getpaykit/paykit
 research:
   state: complete
@@ -12,20 +12,17 @@ classification:
   topics:
     - payments
     - backend-development
-    - libraries
     - developer-productivity
     - open-source
+  ecosystems: []
 
 project:
   name: PayKit
   kind: framework
   summary: >-
-    An embedded Stripe billing framework for TypeScript that keeps billing state in an
-    application's database while managing products, subscriptions, entitlements,
-    usage billing, and Stripe webhooks.
+    An embedded Stripe billing framework for TypeScript that keeps billing state in an application's database while managing products, subscriptions, entitlements, usage billing, and Stripe webhooks.
   best_for:
-    - TypeScript applications that want billing logic and state inside their own
-      backend
+    - TypeScript applications that want billing logic and state inside their own backend
     - SaaS products defining plans and feature access as code
 
 key_features:
@@ -38,8 +35,8 @@ key_features:
 
 usage:
   interfaces:
-    - TypeScript library
-    - CLI
+    - cli
+    - sdk
   installation:
     - npx paykitjs init
     - npm package
@@ -72,11 +69,9 @@ strengths:
   - Includes CLI initialization and a monorepo development workflow
 
 caveats:
-  - The core package describes itself as a Stripe billing framework, so Stripe
-    is central to the documented flow
+  - The core package describes itself as a Stripe billing framework, so Stripe is central to the documented flow
   - The latest release is pre-1.0, so APIs and workflows may change
-  - A working deployment needs a database connection plus Stripe secret and
-    webhook credentials
+  - A working deployment needs a database connection plus Stripe secret and webhook credentials
   - Local contributor setup requires Node.js 22 or later and pnpm
 
 sources:

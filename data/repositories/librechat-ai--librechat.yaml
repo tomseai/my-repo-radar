@@ -6,32 +6,28 @@ analysis:
     technologies:
       - "docker"
     topics:
-      - "ai-agents"
-      - "llms"
-      - "chat-ui"
-      - "authentication"
-      - "search"
-      - "self-hosted"
-      - "open-source"
+      - ai-agents
+      - llms
+      - chat-ui
+      - authentication
+      - search
+      - self-hosted
+      - open-source
     use_cases:
       - "run-personal-or-team-tools"
       - "build-ai-products"
       - "collaborate-on-work"
   evidence:
-    - {"claim":"Primary purpose for the ai-assistants category: A self-hosted, multi-user AI chat platform that unifies hosted, custom, and local model endpoints with configurable agents, MCP tools, file workflows, web search, and Docker-based deployment.","source_type":"repository-file","url":"https://raw.githubusercontent.com/LibreChat-AI/LibreChat/4700c44eb77c142b4f9f8b87476924f22890eb39/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: A self-hosted multi-provider chat application with configurable agents
-        and access controls. It combines model endpoints, search, artifacts, and
-        agent tools in a single interface.
+    - { "claim": "Primary purpose for the ai-assistants category: A self-hosted, multi-user AI chat platform that unifies hosted, custom, and local model endpoints with configurable agents, MCP tools, file workflows, web search, and Docker-based deployment.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/LibreChat-AI/LibreChat/4700c44eb77c142b4f9f8b87476924f22890eb39/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: A self-hosted multi-provider chat application with configurable agents and access controls. It combines model endpoints, search, artifacts, and agent tools in a single interface.
       source_type: repository-file
       url: https://raw.githubusercontent.com/LibreChat-AI/LibreChat/4700c44eb77c142b4f9f8b87476924f22890eb39/README.md
       checked_at: 2026-11-22
       confidence: high
   state: "researched"
   summary:
-    one_line: A self-hosted multi-provider chat application with configurable agents
-      and access controls.
-    why_useful: It combines model endpoints, search, artifacts, and agent tools in a
-      single interface.
+    one_line: A self-hosted multi-provider chat application with configurable agents and access controls.
+    why_useful: It combines model endpoints, search, artifacts, and agent tools in a single interface.
 curation:
   confidence: null
   evidence: []
@@ -47,11 +43,7 @@ import:
     archived: false
     created_at: 2023-02-12T01:06:52Z
     default_branch: main
-    description: "Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek,
-      Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral,
-      OpenRouter, Vertex AI, Gemini, Artifacts, AI model switching, message
-      search, Code Interpreter, langchain, DALL-E-3, OpenAPI Actions, Functions,
-      Secure Multi-User Auth, Presets, open-source for self-hosting. Active"
+    description: "Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI, Gemini, Artifacts, AI model switching, message search, Code Interpreter, langchain, DALL-E-3, OpenAPI Actions, Functions, Secure Multi-User Auth, Presets, open-source for self-hosting. Active"
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

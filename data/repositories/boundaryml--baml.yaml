@@ -8,27 +8,23 @@ analysis:
       - "typescript"
       - "go"
     topics:
-      - "ai-agents"
-      - "llms"
-      - "code-generation"
+      - ai-agents
+      - llms
+      - code-generation
     use_cases:
       - "build-ai-products"
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the developer-tooling category: A statically typed programming language and toolchain for defining reliable agent and LLM programs, with runtime-preserved types, analyzed errors, filesystem modules, standalone execution, and generated clients for multiple host languages.","source_type":"repository-file","url":"https://raw.githubusercontent.com/BoundaryML/baml/ae11385a781c2b61a13fde186962132bbf1835fc/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "BAML is a statically typed programming language and toolchain for agent
-        programs that can run standalone or generate clients for multiple host
-        languages."
+    - { "claim": "Primary purpose for the developer-tooling category: A statically typed programming language and toolchain for defining reliable agent and LLM programs, with runtime-preserved types, analyzed errors, filesystem modules, standalone execution, and generated clients for multiple host languages.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/BoundaryML/baml/ae11385a781c2b61a13fde186962132bbf1835fc/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "BAML is a statically typed programming language and toolchain for agent programs that can run standalone or generate clients for multiple host languages."
       source_type: "repository-file"
       url: "https://github.com/BoundaryML/baml/blob/canary/README.md"
       checked_at: "2026-07-20"
       confidence: "high"
   state: "complete"
   summary:
-    one_line: "A typed programming language and multi-language toolchain for
-      defining agent and LLM programs."
-    why_useful: "It makes model-facing contracts statically checked,
-      runtime-visible, and reusable across polyglot applications."
+    one_line: "A typed programming language and multi-language toolchain for defining agent and LLM programs."
+    why_useful: "It makes model-facing contracts statically checked, runtime-visible, and reusable across polyglot applications."
 curation:
   confidence: null
   evidence: []

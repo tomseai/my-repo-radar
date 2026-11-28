@@ -5,7 +5,7 @@ analysis:
     state: confirmed
     technologies: []
     topics:
-      - "learning"
+      - learning
       - documentation
       - tutorials
       - reference
@@ -15,19 +15,16 @@ analysis:
     use_cases:
       - learn-and-reference
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: Work-in-progress chapter notes and architecture diagrams based on both volumes of System Design Interview – An Insider's Guide, covering system design fundamentals and 25 concrete distributed-system design exercises. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/liquidslr/system-design-notes/9d8388721e7231442763ad37398b8d82224aa68f/Readme.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: Work-in-progress system-design interview notes and diagrams covering
-        fundamentals and distributed-system case studies.
+    - { "claim": "Primary purpose for the learning-and-reference category: Work-in-progress chapter notes and architecture diagrams based on both volumes of System Design Interview – An Insider's Guide, covering system design fundamentals and 25 concrete distributed-system design exercises. The learning topic identifies its instructional, tutoring, or educational-reference purpose.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/liquidslr/system-design-notes/9d8388721e7231442763ad37398b8d82224aa68f/Readme.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: Work-in-progress system-design interview notes and diagrams covering fundamentals and distributed-system case studies.
       source_type: repository-file
       url: https://raw.githubusercontent.com/liquidslr/system-design-notes/9d8388721e7231442763ad37398b8d82224aa68f/Readme.md
       checked_at: 2026-09-16
       confidence: medium
   state: complete
   summary:
-    one_line: Work-in-progress system-design interview notes and diagrams covering
-      fundamentals and distributed-system case studies.
-    why_useful: Readers reviewing system-design interview concepts alongside the
-      source books
+    one_line: Work-in-progress system-design interview notes and diagrams covering fundamentals and distributed-system case studies.
+    why_useful: Readers reviewing system-design interview concepts alongside the source books
 curation:
   confidence: null
   evidence: []

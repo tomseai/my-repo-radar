@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:coleam00/context-engineering-intro
 research:
   state: complete
@@ -16,13 +16,13 @@ classification:
     - task-planning
     - testing
     - documentation
+  ecosystems:
+    - claude-code
 project:
   name: Context Engineering Template
-  kind: starter-template
+  kind: template
   summary: >-
-    A Claude Code-centered starter template for supplying AI coding assistants
-    with project rules, examples, feature requests, and Product Requirements
-    Prompts (PRPs) that guide planned and validated implementation.
+    A Claude Code-centered starter template for supplying AI coding assistants with project rules, examples, feature requests, and Product Requirements Prompts (PRPs) that guide planned and validated implementation.
   best_for:
     - Teams establishing reusable project context for AI-assisted feature work
     - Claude Code users who want a repeatable feature-request-to-implementation workflow
@@ -35,9 +35,7 @@ key_features:
   - Additional use-case directories for workflows, agent teams, Pydantic AI, template generation, and an MCP server
 usage:
   interfaces:
-    - Markdown template files
-    - Claude Code slash commands
-    - Repository use-case examples
+    - agent-integration
   installation:
     - Clone the template and customize its context files
     - Copy selected template files into an existing project
@@ -55,8 +53,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Permissive license allowing use, modification, distribution, sublicensing,
-    and sale when the copyright and license notice are retained.
+    Permissive license allowing use, modification, distribution, sublicensing, and sale when the copyright and license notice are retained.
 status:
   lifecycle: active
   archived: false

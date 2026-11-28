@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:Fission-AI/OpenSpec
 research:
   state: complete
@@ -13,19 +13,16 @@ classification:
     - spec-driven-development
     - task-planning
     - context-engineering
-    - cli
     - documentation
     - developer-productivity
+  ecosystems: []
 project:
   name: OpenSpec
-  kind: cli
-  summary: A CLI and coding-agent workflow for keeping Markdown specifications
-    and change artifacts alongside code before and during implementation.
+  kind: application
+  summary: A CLI and coding-agent workflow for keeping Markdown specifications and change artifacts alongside code before and during implementation.
   best_for:
-    - Teams using coding agents for changes that need shared, reviewable
-      requirements
-    - Existing repositories that need focused specification deltas instead of
-      a rewrite
+    - Teams using coding agents for changes that need shared, reviewable requirements
+    - Existing repositories that need focused specification deltas instead of a rewrite
 key_features:
   - Project specs expressed as Markdown requirements and concrete scenarios
   - Per-change proposal, design, task, and delta-spec artifacts
@@ -35,9 +32,8 @@ key_features:
   - Generated skills and commands for configured coding-agent tools
 usage:
   interfaces:
-    - CLI
-    - coding-agent slash commands
-    - Markdown project artifacts
+    - cli
+    - agent-integration
   installation:
     - standalone installer for macOS, Linux, and Windows
     - Homebrew formula
@@ -56,25 +52,20 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive reuse subject to retaining the copyright and license notice;
-    provided without warranty.
+  notes: Permissive reuse subject to retaining the copyright and license notice; provided without warranty.
 status:
   lifecycle: active
   archived: false
   latest_release: v2.1.1
   latest_release_at: 2026-11-19
 strengths:
-  - Keeps change intent and scenarios in version-controlled, agent-readable
-    files
+  - Keeps change intent and scenarios in version-controlled, agent-readable files
   - Supports iterative planning rather than imposing a rigid waterfall gate
   - Works with existing codebases through focused delta specifications
 caveats:
-  - OpenSpec adds planning and artifact-maintenance overhead that may not suit
-    one-line fixes
-  - Its agent commands depend on the configured host tool and generated
-    project files
-  - The standalone installer does not require Node.js. Package-manager
-    installs require Node.js 22.20.0 or later
+  - OpenSpec adds planning and artifact-maintenance overhead that may not suit one-line fixes
+  - Its agent commands depend on the configured host tool and generated project files
+  - The standalone installer does not require Node.js. Package-manager installs require Node.js 22.20.0 or later
   - Teams still need to review and maintain specifications as behavior changes
   - The cross-repository Stores feature is in beta
 sources:

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:adithya-s-k/GitVizz
 research:
   state: complete
@@ -14,14 +14,13 @@ classification:
     - codebase-search
     - visualization
     - llms
-    - web-ui
     - observability
+  ecosystems: []
 project:
   name: GitVizz
   kind: application
   summary: >-
-    A web application for exploring GitHub repositories through dependency
-    graphs, code navigation, LLM-assisted repository chat, and generated documentation.
+    A web application for exploring GitHub repositories through dependency graphs, code navigation, LLM-assisted repository chat, and generated documentation.
   best_for:
     - Developers onboarding to, reviewing, or investigating an unfamiliar GitHub codebase
     - Teams that want visual code relationships and LLM context-building alongside a repository browser
@@ -33,9 +32,8 @@ key_features:
   - Standalone Python library for AST-based dependency-graph generation
 usage:
   interfaces:
-    - web UI
-    - Docker Compose deployment
-    - Python library
+    - web
+    - sdk
   installation:
     - Docker Compose
     - Manual Python and pnpm setup
@@ -56,8 +54,7 @@ license:
   spdx: null
   name: Component-specific AGPL-3.0 and Apache-2.0/MIT declarations
   notes: >-
-    The README assigns AGPL-3.0 to the frontend and backend applications; it
-    assigns Apache-2.0 to the GitVizz core library, whose pyproject also declares MIT.
+    The README assigns AGPL-3.0 to the frontend and backend applications; it assigns Apache-2.0 to the GitVizz core library, whose pyproject also declares MIT.
 status:
   lifecycle: active
   archived: false

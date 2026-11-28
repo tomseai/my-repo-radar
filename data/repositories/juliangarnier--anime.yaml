@@ -6,25 +6,22 @@ analysis:
     technologies:
       - "javascript"
     topics:
-      - "web"
-      - "open-source"
+      - web
+      - open-source
     use_cases:
       - "build-web-applications"
       - "design-interfaces"
   evidence:
-    - {"claim":"Primary purpose for the frontend-and-ui category: A JavaScript animation library for animating CSS properties, SVG, DOM attributes, and JavaScript objects through a modular API.","source_type":"repository-file","url":"https://raw.githubusercontent.com/juliangarnier/anime/01b81be1df6843ccfe0a71c0699a746bf740dd77/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Anime.js is a lightweight JavaScript animation library with an API for
-        CSS properties, SVG, DOM attributes, and JavaScript objects."
+    - { "claim": "Primary purpose for the frontend-and-ui category: A JavaScript animation library for animating CSS properties, SVG, DOM attributes, and JavaScript objects through a modular API.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/juliangarnier/anime/01b81be1df6843ccfe0a71c0699a746bf740dd77/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Anime.js is a lightweight JavaScript animation library with an API for CSS properties, SVG, DOM attributes, and JavaScript objects."
       source_type: "repository-file"
       url: "https://github.com/juliangarnier/anime/blob/master/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "A lightweight JavaScript library for animating web and
-      JavaScript-object properties."
-    why_useful: "It provides a general animation API across CSS, SVG, and DOM
-      attributes for richer interfaces."
+    one_line: "A lightweight JavaScript library for animating web and JavaScript-object properties."
+    why_useful: "It provides a general animation API across CSS, SVG, and DOM attributes for richer interfaces."
 curation:
   confidence: null
   evidence: []

@@ -8,17 +8,15 @@ analysis:
       - "nodejs"
       - "docker"
     topics:
-      - "llms"
-      - "automation"
-      - "web"
+      - llms
+      - automation
+      - web
     use_cases:
       - "collaborate-on-work"
       - "run-personal-or-team-tools"
   evidence:
-    - {"claim":"Primary purpose for the productivity-and-content category: A scheduled TypeScript application that collects selected X posts and web pages, uses an AI provider to identify trends, and sends Slack or Discord notifications.","source_type":"repository-file","url":"https://raw.githubusercontent.com/ericciarla/trendFinder/b8098dad5348e3d177229534a6b3a98a55fe1a2c/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "Trend Finder monitors selected social-media accounts and websites on a
-        schedule, uses AI to identify trends and launches, and notifies Slack or
-        Discord."
+    - { "claim": "Primary purpose for the productivity-and-content category: A scheduled TypeScript application that collects selected X posts and web pages, uses an AI provider to identify trends, and sends Slack or Discord notifications.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/ericciarla/trendFinder/b8098dad5348e3d177229534a6b3a98a55fe1a2c/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "Trend Finder monitors selected social-media accounts and websites on a schedule, uses AI to identify trends and launches, and notifies Slack or Discord."
       source_type: "repository-file"
       url: "https://github.com/ericciarla/trendFinder/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -26,8 +24,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "An AI-assisted trend-monitoring tool for social media and websites."
-    why_useful: "It automates collection, analysis, and team notifications for
-      emerging topics and product launches."
+    why_useful: "It automates collection, analysis, and team notifications for emerging topics and product launches."
 curation:
   confidence: null
   evidence: []

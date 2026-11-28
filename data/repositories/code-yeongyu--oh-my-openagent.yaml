@@ -7,19 +7,15 @@ analysis:
       - "typescript"
       - "nodejs"
     topics:
-      - "ai-agents"
-      - "llms"
-      - "automation"
-      - "cli"
-      - "code-generation"
+      - ai-agents
+      - llms
+      - automation
+      - code-generation
     use_cases:
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the coding-agents category: A coding-agent CLI built on the senpi fork of Pi that combines persistent Markdown memory, model routing, and project workflows. The repository also contains OpenCode and Codex components.","source_type":"repository-file","url":"https://raw.githubusercontent.com/code-yeongyu/oh-my-openagent/7e0921df8ae2e0323a7079fe40bc55b39473a8a2/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "oh-my-openagent provides an OpenCode edition with agents, hooks, MCPs,
-        and team mode, plus a Codex CLI edition with portable rules, skills,
-        MCPs, and installation tooling; its README also says a multi-harness
-        refactor is in progress."
+    - { "claim": "Primary purpose for the coding-agents category: A coding-agent CLI built on the senpi fork of Pi that combines persistent Markdown memory, model routing, and project workflows. The repository also contains OpenCode and Codex components.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/code-yeongyu/oh-my-openagent/7e0921df8ae2e0323a7079fe40bc55b39473a8a2/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "oh-my-openagent provides an OpenCode edition with agents, hooks, MCPs, and team mode, plus a Codex CLI edition with portable rules, skills, MCPs, and installation tooling; its README also says a multi-harness refactor is in progress."
       source_type: "repository-file"
       url: "https://github.com/code-yeongyu/oh-my-openagent/blob/dev/README.md"
       checked_at: "2026-07-19"
@@ -27,8 +23,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "An agent-harness extension suite for OpenCode and Codex CLI workflows."
-    why_useful: "It packages agents, rules, skills, hooks, and MCP integrations for
-      the documented OpenCode and Codex CLI editions."
+    why_useful: "It packages agents, rules, skills, hooks, and MCP integrations for the documented OpenCode and Codex CLI editions."
 curation:
   confidence: null
   evidence: []
@@ -44,8 +39,7 @@ import:
     archived: false
     created_at: 2025-12-03T01:40:05Z
     default_branch: dev
-    description: 'OmO: Just type "mass ulw" keyword with your prompt. Now you are
-      the master of graph engineering.'
+    description: 'OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.'
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

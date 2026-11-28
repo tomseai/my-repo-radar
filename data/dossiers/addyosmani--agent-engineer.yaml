@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:addyosmani/agent-engineer
 research:
   state: complete
@@ -9,7 +9,7 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - "learning"
+    - learning
     - ai-agents
     - task-planning
     - agent-memory
@@ -22,13 +22,12 @@ classification:
     - security
     - tutorials
     - documentation
+  ecosystems: []
 project:
   name: Agent Engineer
-  kind: course
+  kind: guide
   summary: >-
-    A practical, beginner-oriented course that teaches AI-agent fundamentals,
-    then introduces building and shipping agents with Google Cloud AI, Vertex
-    AI, and the Agent Development Kit (ADK).
+    A practical, beginner-oriented course that teaches AI-agent fundamentals, then introduces building and shipping agents with Google Cloud AI, Vertex AI, and the Agent Development Kit (ADK).
   best_for:
     - Software engineers learning core AI-agent concepts before choosing tools
     - Developers seeking a structured introduction to Google Cloud agent development
@@ -39,8 +38,7 @@ key_features:
   - Coverage of MCP, A2A, AGENTS.md, reusable agent skills, and orchestrators
   - Links to maintained official documentation and codelabs instead of copied API references
 usage:
-  interfaces:
-    - GitHub Markdown lessons
+  interfaces: []
   installation:
     - No installation; read the lessons in the repository
     - Follow linked official documentation and codelabs for hands-on practice
@@ -58,8 +56,7 @@ license:
   spdx: Apache-2.0
   name: Apache License 2.0
   notes: >-
-    Permissive license with notice, license-copy, and modified-file notice
-    obligations when redistributing derivative works; it also includes a patent grant.
+    Permissive license with notice, license-copy, and modified-file notice obligations when redistributing derivative works; it also includes a patent grant.
 status:
   lifecycle: active
   archived: false

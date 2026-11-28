@@ -8,7 +8,7 @@ const repository = {
   id: "github:example/tool",
   identity: { aliases: [], name: "tool", owner: "example", url: "https://github.com/example/tool" },
   project: { best_for: ["Developers"], kind: "cli", name: "Tool", summary: "A useful command-line tool." },
-  classification: { primary_category: "developer-tooling", technologies: ["typescript"], topics: ["cli", "testing"], use_cases: [] },
+  classification: { primary_category: "developer-tooling", technologies: ["typescript"], topics: ["codebase-search", "testing"], use_cases: [], ecosystems: [] },
   key_features: ["Fast", "Small", "Portable"],
   usage: { installation: ["npm"], interfaces: ["CLI"], setup: "low" },
   technology: { languages: ["TypeScript"], notable_components: ["Node.js"] },
@@ -25,8 +25,8 @@ const repository = {
 } satisfies CatalogRepository;
 
 const catalog: CatalogArtifact = {
-  schema_version: 1,
-  source_versions: { dossier: 2, inventory: 1, taxonomy: 2 },
+  schema_version: 2,
+  source_versions: { dossier: 3, inventory: 1, taxonomy: 3 },
   counts: { repositories: 1, research_states: { complete: 1 }, confidence: { high: 1 } },
   repositories: [repository],
 };
@@ -43,17 +43,17 @@ test("repositoryAnchor is stable and unique to the GitHub identity", () => {
 test("buildMarkdownPages creates the root, category, and used topic pages", () => {
   const pages = buildMarkdownPages(catalog, {
     primary_categories: ["developer-tooling", "other"],
-    topics: ["cli", "testing", "unused"],
+    topics: ["codebase-search", "testing", "unused"],
   });
   assert.deepEqual(pages.map((page) => page.path), [
     "README.md",
     "categories/developer-tooling.md",
-    "topics/cli.md",
+    "topics/codebase-search.md",
     "topics/testing.md",
   ]);
   assert.match(pages[0].content, /Repositories by primary category/);
   assert.doesNotMatch(pages[0].content, /Browse by topic/);
-  assert.match(pages[0].content, /topics\/cli\.md#repo-example--tool/);
+  assert.match(pages[0].content, /topics\/codebase-search\.md#repo-example--tool/);
   assert.match(pages[1].content, /\*\*Key features\*\*/);
   assert.match(pages[2].content, /Primary categories represented/);
   assert.match(pages[2].content, /<a id="repo-example--tool"><\/a>/);

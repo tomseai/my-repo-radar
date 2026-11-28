@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:coleam00/local-ai-packaged
 research:
   state: complete
@@ -16,13 +16,13 @@ classification:
     - local-models
     - containers
     - observability
+  ecosystems:
+    - ollama
 project:
   name: local-ai-packaged
-  kind: starter-template
+  kind: template
   summary: >-
-    A Docker Compose starter template for assembling a self-hosted local-AI and
-    low-code environment around Ollama, n8n, Open WebUI, Supabase, and related
-    data, search, graph, proxy, and observability services.
+    A Docker Compose starter template for assembling a self-hosted local-AI and low-code environment around Ollama, n8n, Open WebUI, Supabase, and related data, search, graph, proxy, and observability services.
   best_for:
     - Developers prototyping self-hosted AI workflows with local models
     - Teams willing to operate a multi-service stack and configure its secrets
@@ -33,9 +33,7 @@ key_features:
   - Supports a public deployment mode that closes all ports except HTTP and HTTPS
 usage:
   interfaces:
-    - Docker Compose services
-    - n8n web interface
-    - Open WebUI web interface
+    - web
   installation:
     - Clone the repository's stable branch
     - Configure a .env file and start services with the Python helper script
@@ -56,8 +54,7 @@ license:
   spdx: Apache-2.0
   name: Apache License 2.0
   notes: >-
-    Apache-2.0 applies to this repository's code and configuration; the
-    configured container images and upstream services have their own licenses.
+    Apache-2.0 applies to this repository's code and configuration; the configured container images and upstream services have their own licenses.
 status:
   lifecycle: active
   archived: false

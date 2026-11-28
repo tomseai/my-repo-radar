@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:aandrew-me/ytDownloader
 research:
   state: complete
@@ -9,15 +9,13 @@ research:
 classification:
   primary_category: "productivity-and-content"
   topics:
-    - desktop-app
     - open-source
+  ecosystems: []
 project:
   name: ytDownloader
   kind: application
   summary: >-
-    An Electron desktop application for downloading video or audio from hundreds
-    of sites through yt-dlp, with playlist support, subtitles, range selection,
-    and a built-in video compressor.
+    An Electron desktop application for downloading video or audio from hundreds of sites through yt-dlp, with playlist support, subtitles, range selection, and a built-in video compressor.
   best_for:
     - Downloading supported online video or audio through a desktop GUI
     - Managing playlist downloads and basic post-download media options
@@ -29,7 +27,7 @@ key_features:
   - Publishes installers for Windows, Linux, and macOS
 usage:
   interfaces:
-    - Desktop GUI
+    - desktop
   installation:
     - GitHub release installers
     - Microsoft Store, Chocolatey, Scoop, or WinGet on Windows
@@ -47,25 +45,20 @@ license:
   spdx: GPL-3.0
   name: GNU General Public License v3.0
   notes: >-
-    Strong copyleft license; redistributed modified covered work must remain
-    available under GPLv3 with corresponding source.
+    Strong copyleft license; redistributed modified covered work must remain available under GPLv3 with corresponding source.
 status:
   lifecycle: active
   archived: false
   latest_release: v4.1.0
   latest_release_at: "2026-11-11"
 strengths:
-  - Combines downloads, playlists, subtitles, range selection, and compression
-    in one GUI
+  - Combines downloads, playlists, subtitles, range selection, and compression in one GUI
   - Offers several native distribution channels across Windows, Linux, and macOS
   - Ships from a cross-platform release workflow tied to the package version
 caveats:
-  - Supported-site coverage depends on the bundled yt-dlp integration and
-    upstream site changes
-  - The macOS build is unsigned and the README requires both quarantine removal
-    and Homebrew yt-dlp
-  - Building from source requires Node.js, npm, and platform-appropriate FFmpeg
-    binaries
+  - Supported-site coverage depends on the bundled yt-dlp integration and upstream site changes
+  - The macOS build is unsigned and the README requires both quarantine removal and Homebrew yt-dlp
+  - Building from source requires Node.js, npm, and platform-appropriate FFmpeg binaries
   - GPL-3.0 copyleft may not suit proprietary redistribution or embedding plans
 sources:
   - https://raw.githubusercontent.com/aandrew-me/ytDownloader/6653f719c8fae81fefa8fa9a1c78bcf3d5f1f532/README.md

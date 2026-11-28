@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:nesquena/hermes-webui
 
 research:
@@ -13,17 +13,17 @@ classification:
   topics:
     - ai-agents
     - chat-ui
-    - web-ui
     - self-hosted
     - local-first
     - multi-provider
+  ecosystems:
+    - hermes-agent
 
 project:
   name: Hermes WebUI
   kind: application
   summary: >-
-    A self-hosted browser interface for Hermes Agent that provides chat,
-    session, workspace, profile, task, memory, and settings workflows.
+    A self-hosted browser interface for Hermes Agent that provides chat, session, workspace, profile, task, memory, and settings workflows.
   best_for:
     - Operating an existing Hermes Agent installation from a browser
     - Accessing a persistent agent workspace from desktop or mobile devices
@@ -37,9 +37,8 @@ key_features:
 
 usage:
   interfaces:
-    - web UI
-    - browser PWA
-    - local HTTP server
+    - web
+    - api
   installation:
     - Python bootstrap script
     - Docker Compose
@@ -59,8 +58,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive reuse is allowed with copyright and license notices; the
-    software is provided without warranty.
+  notes: Permissive reuse is allowed with copyright and license notices; the software is provided without warranty.
 
 status:
   lifecycle: active
@@ -70,17 +68,13 @@ status:
 
 strengths:
   - Extends a Hermes installation without requiring a frontend build pipeline
-  - Brings CLI sessions and workspace files into a visual, mobile-responsive
-    interface
+  - Brings CLI sessions and workspace files into a visual, mobile-responsive interface
   - Provides several documented self-hosting and authentication options
 
 caveats:
-  - It depends on a working Hermes Agent installation and its configured
-    providers or models
-  - Password authentication is disabled by default for localhost; network
-    exposure requires suitable access controls
-  - The feed has newer exp-v0.52.734 experimental releases; v0.52.727 is the
-    newest non-experimental release retained in the feed
+  - It depends on a working Hermes Agent installation and its configured providers or models
+  - Password authentication is disabled by default for localhost; network exposure requires suitable access controls
+  - The feed has newer exp-v0.52.734 experimental releases; v0.52.727 is the newest non-experimental release retained in the feed
 
 sources:
   - https://raw.githubusercontent.com/nesquena/hermes-webui/c07f3b0cb4a19d69ffe42c3e1128c17b9bd3f048/README.md

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:gastownhall/beads
 
 research:
@@ -14,19 +14,20 @@ classification:
     - coding-agents
     - agent-memory
     - task-planning
-    - cli
     - mcp
     - developer-productivity
+  ecosystems:
+    - claude-code
+    - codex
+    - cursor
 
 project:
   name: Beads
-  kind: cli
+  kind: application
   summary: >-
-    A distributed, dependency-aware issue tracker and persistent memory system
-    for coding agents, backed by the version-controlled SQL database Dolt.
+    A distributed, dependency-aware issue tracker and persistent memory system for coding agents, backed by the version-controlled SQL database Dolt.
   best_for:
-    - Coding-agent workflows that need durable, claimable tasks instead of
-      Markdown plans
+    - Coding-agent workflows that need durable, claimable tasks instead of Markdown plans
     - Teams coordinating dependent work across branches, worktrees, or machines
 
 key_features:
@@ -34,16 +35,14 @@ key_features:
   - Atomic task claiming, JSON output, and agent-oriented workflow guidance
   - Content-derived issue IDs designed to avoid collisions across concurrent work
   - Persistent project memories injected through bd prime
-  - Dolt-backed version history, branching, cell-level merges, and push/pull
-    synchronization
+  - Dolt-backed version history, branching, cell-level merges, and push/pull synchronization
   - Optional Claude Code plugin and MCP server alongside the core CLI
   - Project setup can install Claude Code, Codex, and Cursor integrations
 
 usage:
   interfaces:
-    - CLI
-    - Claude Code plugin
-    - MCP server
+    - cli
+    - agent-integration
   installation:
     - Homebrew
     - npm package, including supported Android devices through Termux
@@ -62,8 +61,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive license; copyright and license notices must be retained, and
-    the software is provided without warranty.
+  notes: Permissive license; copyright and license notices must be retained, and the software is provided without warranty.
 
 status:
   lifecycle: active
@@ -72,20 +70,15 @@ status:
   latest_release_at: 2026-11-04
 
 strengths:
-  - Replaces ephemeral plans with queryable, dependency-aware work state for
-    people and agents
+  - Replaces ephemeral plans with queryable, dependency-aware work state for people and agents
   - Offers both simple embedded storage and server mode for concurrent writers
   - Supports common coding-agent integrations without making Git mandatory
 
 caveats:
-  - Embedded Dolt mode is single-writer; concurrent-agent deployments need
-    server mode and its operational setup
-  - The shell installer uses desktop Linux binaries; Termux requires the npm
-    package, an Android build, or a source build
-  - Multi-machine work requires deliberate Dolt push and pull discipline to
-    avoid synchronization issues
-  - The MCP server is an alternative for environments without shell access, not
-    a replacement for the CLI in typical local workflows
+  - Embedded Dolt mode is single-writer; concurrent-agent deployments need server mode and its operational setup
+  - The shell installer uses desktop Linux binaries; Termux requires the npm package, an Android build, or a source build
+  - Multi-machine work requires deliberate Dolt push and pull discipline to avoid synchronization issues
+  - The MCP server is an alternative for environments without shell access, not a replacement for the CLI in typical local workflows
 
 sources:
   - https://raw.githubusercontent.com/gastownhall/beads/78624109904655d7a4609f27d34eb0982cd8963f/README.md

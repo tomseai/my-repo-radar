@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:alirezadir/Agentic-AI-Systems
 
 research:
@@ -11,21 +11,22 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - "learning"
+    - learning
     - ai-agents
     - multi-agent
     - llms
     - agent-frameworks
     - tutorials
     - reference
+  ecosystems:
+    - langchain
+    - langgraph
 
 project:
   name: Agentic AI Systems
-  kind: documentation
+  kind: guide
   summary: >-
-    A curated, hands-on knowledge base for learning how to design and build
-    production-oriented AI agents and multi-agent systems, with foundations,
-    framework tutorials, system-design material, examples, and reference links.
+    A curated, hands-on knowledge base for learning how to design and build production-oriented AI agents and multi-agent systems, with foundations, framework tutorials, system-design material, examples, and reference links.
   best_for:
     - Learners mapping the concepts and design choices behind agentic systems
     - Developers comparing example workflows across several agent frameworks
@@ -38,9 +39,7 @@ key_features:
   - Curated resources plus interview-design frameworks, prompts, and practice templates
 
 usage:
-  interfaces:
-    - Markdown documentation
-    - Python example projects
+  interfaces: []
   installation:
     - Browse the repository
     - Clone the repository for individual examples

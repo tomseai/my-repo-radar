@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:strapi/strapi
 research:
   state: complete
@@ -14,35 +14,29 @@ classification:
     - authentication
     - self-hosted
     - web
+  ecosystems: []
 project:
   name: Strapi
   kind: application
   summary: >-
-    A self-hosted, JavaScript and TypeScript headless CMS for visually modeling
-    content and supplying it to web, mobile, and IoT clients through generated
-    REST or GraphQL APIs and a customizable administration interface.
+    A self-hosted, JavaScript and TypeScript headless CMS for visually modeling content and supplying it to web, mobile, and IoT clients through generated REST or GraphQL APIs and a customizable administration interface.
   best_for:
     - Teams that need a customizable content API and editor workflow
-    - Applications that want self-hosted content management with multiple
-      database choices
+    - Applications that want self-hosted content management with multiple database choices
 key_features:
-  - Visual Content-Type Builder for defining content structures without
-    hand-writing the model UI
+  - Visual Content-Type Builder for defining content structures without hand-writing the model UI
   - Generated REST and GraphQL APIs for each content type
-  - Built-in roles and permissions, media library, internationalization, and
-    draft-and-publish workflows
+  - Built-in roles and permissions, media library, internationalization, and draft-and-publish workflows
   - Extensible plugins and a customizable administration dashboard
   - TypeScript support with SQLite, PostgreSQL, MySQL, and MariaDB options
 usage:
   interfaces:
-    - web administration dashboard
-    - REST API
-    - GraphQL API
-    - command-line project generator
+    - cli
+    - web
+    - api
   installation:
     - create a project with npx create-strapi@latest my-project
-    - deploy a self-managed project using the documented database and hosting
-      requirements
+    - deploy a self-managed project using the documented database and hosting requirements
     - use Strapi Cloud for the managed-hosting option
   setup: moderate
 technology:
@@ -56,31 +50,22 @@ technology:
     - Yarn workspaces
 license:
   spdx: NOASSERTION
-  name: MIT Expat License for Community Edition; Enterprise Edition separately
-    licensed
+  name: MIT Expat License for Community Edition; Enterprise Edition separately licensed
   notes: >-
-    The root license grants MIT Expat terms only outside ee/ directories for
-    Community Edition use without a Strapi Cloud account; enterprise components
-    and relevant cloud use have separate licensing terms.
+    The root license grants MIT Expat terms only outside ee/ directories for Community Edition use without a Strapi Cloud account; enterprise components and relevant cloud use have separate licensing terms.
 status:
   lifecycle: active
   archived: false
   latest_release: v5.63.0
   latest_release_at: 2026-11-18
 strengths:
-  - Couples a content-editor workflow with generated APIs rather than requiring
-    separate CMS and backend services
-  - Covers common content operations, localization, media, publishing, and
-    authorization in the core product
-  - Supports self-managed deployments while also offering an official hosted
-    option
+  - Couples a content-editor workflow with generated APIs rather than requiring separate CMS and backend services
+  - Covers common content operations, localization, media, publishing, and authorization in the core product
+  - Supports self-managed deployments while also offering an official hosted option
 caveats:
-  - Production setup still requires selecting, operating, and securing a
-    supported database and deployment environment
-  - "The license is not uniformly MIT across the repository: ee/ code and
-    cloud-related use have separate terms"
-  - API, plugin, and database configuration require project-specific design and
-    maintenance
+  - Production setup still requires selecting, operating, and securing a supported database and deployment environment
+  - "The license is not uniformly MIT across the repository: ee/ code and cloud-related use have separate terms"
+  - API, plugin, and database configuration require project-specific design and maintenance
 sources:
   - https://raw.githubusercontent.com/strapi/strapi/d42ae3fd836a35e23b42a8b0a32cb3c19fdd20a2/README.md
   - https://raw.githubusercontent.com/strapi/strapi/d42ae3fd836a35e23b42a8b0a32cb3c19fdd20a2/LICENSE

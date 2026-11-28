@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:BetterDB-inc/monitor
 research:
   state: complete
@@ -11,15 +11,13 @@ classification:
   topics:
     - observability
     - databases
-    - web-ui
-    - cli
     - self-hosted
+  ecosystems: []
 project:
   name: BetterDB Monitor
   kind: application
   summary: >-
-    A self-hosted monitoring application for Valkey and Redis that presents
-    real-time activity, slowlog analysis, audit trails, and database metrics.
+    A self-hosted monitoring application for Valkey and Redis that presents real-time activity, slowlog analysis, audit trails, and database metrics.
   best_for:
     - Operators who need a web interface for a Valkey or Redis instance
     - Teams that want either an interactive CLI setup or a Docker deployment
@@ -30,9 +28,9 @@ key_features:
   - Supports Docker and Helm deployments, and the CLI supports SQLite, PostgreSQL, and in-memory storage
 usage:
   interfaces:
-    - web UI
-    - CLI
-    - backend HTTP API
+    - cli
+    - web
+    - api
   installation:
     - npx or global npm package
     - pnpm monorepo development setup
@@ -52,8 +50,7 @@ license:
   spdx: null
   name: MIT Expat outside separately licensed paths
   notes: >-
-    The root LICENSE grants MIT Expat terms outside proprietary/ and docs/.
-    Documentation uses CC BY-SA 4.0, proprietary/ uses a commercial license, and third-party components retain their licenses.
+    The root LICENSE grants MIT Expat terms outside proprietary/ and docs/. Documentation uses CC BY-SA 4.0, proprietary/ uses a commercial license, and third-party components retain their licenses.
 status:
   lifecycle: active
   archived: false

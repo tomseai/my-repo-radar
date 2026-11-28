@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:addyosmani/web-quality-skills
 research:
   state: complete
@@ -16,38 +16,30 @@ classification:
     - performance
     - accessibility
     - web
+  ecosystems:
+    - claude-code
+    - codex
+    - gemini-cli
 project:
   name: Web Quality Skills
-  kind: plugin
+  kind: skill-or-plugin
   summary: >-
-    A stack-agnostic collection of six agent skills for reviewing and improving
-    web performance, Core Web Vitals, accessibility, SEO, and best practices.
+    A stack-agnostic collection of six agent skills for reviewing and improving web performance, Core Web Vitals, accessibility, SEO, and best practices.
   best_for:
-    - Developers asking coding agents for focused web-quality reviews or
-      improvements
-    - Teams that want reusable Lighthouse-, Core Web Vitals-, and WCAG-informed
-      guidance
+    - Developers asking coding agents for focused web-quality reviews or improvements
+    - Teams that want reusable Lighthouse-, Core Web Vitals-, and WCAG-informed guidance
 key_features:
-  - A full web-quality audit skill that coordinates performance, accessibility,
-    SEO, and best-practice checks
-  - Dedicated performance guidance covering rendering, code splitting, images,
-    fonts, caching, and server response
-  - Core Web Vitals guidance for LCP, INP, and CLS with documented target
-    thresholds
-  - Accessibility review guidance based on WCAG 2.2, including screen-reader and
-    keyboard-navigation concerns
-  - SEO guidance for crawlability, metadata, structured data, mobile
-    friendliness, and performance signals
+  - A full web-quality audit skill that coordinates performance, accessibility, SEO, and best-practice checks
+  - Dedicated performance guidance covering rendering, code splitting, images, fonts, caching, and server response
+  - Core Web Vitals guidance for LCP, INP, and CLS with documented target thresholds
+  - Accessibility review guidance based on WCAG 2.2, including screen-reader and keyboard-navigation concerns
+  - SEO guidance for crawlability, metadata, structured data, mobile friendliness, and performance signals
   - Shared skill files packaged for Claude Code, Codex, and Gemini CLI
 usage:
   interfaces:
-    - Agent skill prompts
-    - Codex plugin
-    - Claude Code plugin
-    - Gemini CLI extension
+    - agent-integration
   installation:
-    - Install with npx skills add addyosmani/web-quality-skills or npx add-skill
-      addyosmani/web-quality-skills
+    - Install with npx skills add addyosmani/web-quality-skills or npx add-skill addyosmani/web-quality-skills
     - Add the repository as a Codex plugin marketplace
     - Install the repository as a Claude Code plugin or Gemini CLI extension
     - Copy the skills directory manually for compatible agents
@@ -59,30 +51,21 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive license allowing use, modification, distribution,
-    sublicensing, and sale when the copyright and license notice are included;
-    provided without warranty.
+  notes: Permissive license allowing use, modification, distribution, sublicensing, and sale when the copyright and license notice are included; provided without warranty.
 status:
   lifecycle: active
   archived: false
   latest_release: null
   latest_release_at: null
 strengths:
-  - Covers the main Lighthouse quality categories in one installable,
-    stack-agnostic skill collection
-  - Offers focused skills as well as an orchestrating audit skill, so prompts
-    can match the scope of the task
-  - Reuses one skills directory across supported agent integrations instead of
-    maintaining separate guidance
+  - Covers the main Lighthouse quality categories in one installable, stack-agnostic skill collection
+  - Offers focused skills as well as an orchestrating audit skill, so prompts can match the scope of the task
+  - Reuses one skills directory across supported agent integrations instead of maintaining separate guidance
 caveats:
-  - Live Lighthouse audits require Chrome DevTools MCP; without browser tools
-    the skills cannot perform those measurements
-  - The stated performance budgets and score targets are recommendations, so
-    projects still need context-specific measurement and prioritization
-  - Codex plugin installation requires Codex CLI v0.122 or later; the documented
-    symlink-based layout may need a local copy on Windows
-  - The cached release feed has no entries, so a latest versioned release cannot
-    be established
+  - Live Lighthouse audits require Chrome DevTools MCP; without browser tools the skills cannot perform those measurements
+  - The stated performance budgets and score targets are recommendations, so projects still need context-specific measurement and prioritization
+  - Codex plugin installation requires Codex CLI v0.122 or later; the documented symlink-based layout may need a local copy on Windows
+  - The cached release feed has no entries, so a latest versioned release cannot be established
 sources:
   - https://raw.githubusercontent.com/addyosmani/web-quality-skills/afa8da942115f2961fdbfa80807ea0b232ff6c00/README.md
   - https://raw.githubusercontent.com/addyosmani/web-quality-skills/afa8da942115f2961fdbfa80807ea0b232ff6c00/LICENSE

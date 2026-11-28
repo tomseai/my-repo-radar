@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:jamesmurdza/awesome-ai-devtools
 research:
   state: complete
@@ -12,15 +12,13 @@ classification:
     - coding-agents
     - code-generation
     - developer-productivity
-    - curated-lists
     - documentation
+  ecosystems: []
 project:
   name: Awesome AI-Powered Developer Tools
   kind: curated-list
   summary: >-
-    A GitHub-curated reference of AI-powered developer tools, organized by
-    development environment, terminal, web, desktop, workflow, agent
-    infrastructure, specialized-tool, and resource categories.
+    A GitHub-curated reference of AI-powered developer tools, organized by development environment, terminal, web, desktop, workflow, agent infrastructure, specialized-tool, and resource categories.
   best_for:
     - Developers comparing AI-assisted development tools across several interface types
     - Researchers who need a broad starting index for developer-focused AI tools
@@ -31,9 +29,7 @@ key_features:
   - Includes agent-infrastructure sections for orchestration, sandboxing, context management, and usage analytics
   - Enforces contribution-template checks for AI and developer focus, clear descriptions, and consistent entry style
 usage:
-  interfaces:
-    - GitHub README
-    - Markdown reference list
+  interfaces: []
   installation:
     - Browse the repository README; the list itself has no installable package
   setup: low
@@ -47,8 +43,7 @@ license:
   spdx: null
   name: No license file or SPDX identifier found in the retained source bundle
   notes: >-
-    Reuse terms are unspecified. Do not assume permission to reproduce or
-    redistribute the list beyond rights that otherwise apply.
+    Reuse terms are unspecified. Do not assume permission to reproduce or redistribute the list beyond rights that otherwise apply.
 status:
   lifecycle: active
   archived: false

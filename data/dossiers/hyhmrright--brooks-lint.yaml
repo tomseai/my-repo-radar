@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:hyhmrright/brooks-lint
 research:
   state: complete
@@ -18,33 +18,26 @@ classification:
     - documentation
     - automation
     - developer-productivity
+  ecosystems:
+    - claude-code
+    - codex
 project:
   name: brooks-lint
-  kind: plugin
+  kind: skill-or-plugin
   summary: >-
-    A portable agent-skill and Claude Code plugin for reviewing production code,
-    architecture, technical debt, and tests against risk dimensions synthesized
-    from twelve software-engineering books.
+    A portable agent-skill and Claude Code plugin for reviewing production code, architecture, technical debt, and tests against risk dimensions synthesized from twelve software-engineering books.
   best_for:
     - Developers who want structured AI-assisted code and architecture reviews
-    - Teams auditing technical debt and test quality across several agent
-      platforms
+    - Teams auditing technical debt and test quality across several agent platforms
 key_features:
-  - Produces symptom, source, consequence, and remedy chains with book citations
-    and severity
-  - Covers production-code decay, test-suite decay, architecture, debt, health,
-    and sweep modes
-  - Generates Mermaid dependency graphs, health scores, SARIF output, and CI
-    gates
-  - Supports strict, balanced, and legacy-friendly scoring plus project-specific
-    suppressions
+  - Produces symptom, source, consequence, and remedy chains with book citations and severity
+  - Covers production-code decay, test-suite decay, architecture, debt, health, and sweep modes
+  - Generates Mermaid dependency graphs, health scores, SARIF output, and CI gates
+  - Supports strict, balanced, and legacy-friendly scoring plus project-specific suppressions
   - Installs as standard Agent Skills across many coding-agent platforms
 usage:
   interfaces:
-    - agent skills
-    - Claude Code plugin
-    - slash commands
-    - CI and SARIF output
+    - agent-integration
   installation:
     - Claude Code plugin marketplace
     - platform-aware shell installer
@@ -62,29 +55,21 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive license requiring preservation of the copyright and license
-    notice.
+  notes: Permissive license requiring preservation of the copyright and license notice.
 status:
   lifecycle: active
   archived: false
   latest_release: v2.0.0
   latest_release_at: 2026-11-17
 strengths:
-  - Gives review findings a consistent structure, severity vocabulary, and cited
-    rationale
-  - Covers architectural and test-quality concerns that syntax-oriented linters
-    do not model
-  - Provides deterministic parser benchmarks and a separate live model
-    evaluation suite
+  - Gives review findings a consistent structure, severity vocabulary, and cited rationale
+  - Covers architectural and test-quality concerns that syntax-oriented linters do not model
+  - Provides deterministic parser benchmarks and a separate live model evaluation suite
 caveats:
-  - Review correctness still depends on the selected model, supplied context,
-    and agent execution
-  - The advertised deterministic benchmark measures report-parser fidelity, not
-    whether model findings are correct
-  - Health scores and severities encode the project's rubric and should support,
-    not replace, human judgment
-  - Only Codex is currently maintainer-verified end to end; other integrations
-    are available but layout tests do not establish end-to-end compatibility
+  - Review correctness still depends on the selected model, supplied context, and agent execution
+  - The advertised deterministic benchmark measures report-parser fidelity, not whether model findings are correct
+  - Health scores and severities encode the project's rubric and should support, not replace, human judgment
+  - Only Codex is currently maintainer-verified end to end; other integrations are available but layout tests do not establish end-to-end compatibility
 sources:
   - https://raw.githubusercontent.com/hyhmrright/brooks-lint/5e2d4b92e8e11a0af7e0da6fc074a13b3cf9288c/README.md
   - https://raw.githubusercontent.com/hyhmrright/brooks-lint/5e2d4b92e8e11a0af7e0da6fc074a13b3cf9288c/package.json

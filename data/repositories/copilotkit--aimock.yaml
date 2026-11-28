@@ -5,17 +5,15 @@ analysis:
     state: "provisional"
     technologies: []
     topics:
-      - "ai-agents"
-      - "llms"
-      - "automation"
+      - ai-agents
+      - llms
+      - automation
     use_cases:
       - "test-software"
       - "build-ai-products"
   evidence:
-    - {"claim":"Primary purpose for the testing-and-quality category: A zero-dependency TypeScript mock server and library for exercising AI application integrations without calling their live dependencies.","source_type":"repository-file","url":"https://raw.githubusercontent.com/CopilotKit/aimock/53521a2dce814d27fc67818a63f557da4f64e64f/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "aimock is a zero-dependency TypeScript package for mocking AI
-        application dependencies, including LLM APIs, MCP tools, A2A agents,
-        AG-UI streams, vector databases, search, reranking, and moderation."
+    - { "claim": "Primary purpose for the testing-and-quality category: A zero-dependency TypeScript mock server and library for exercising AI application integrations without calling their live dependencies.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/CopilotKit/aimock/53521a2dce814d27fc67818a63f557da4f64e64f/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "aimock is a zero-dependency TypeScript package for mocking AI application dependencies, including LLM APIs, MCP tools, A2A agents, AG-UI streams, vector databases, search, reranking, and moderation."
       source_type: "repository-file"
       url: "https://github.com/CopilotKit/aimock/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -23,8 +21,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "A TypeScript mock infrastructure package for AI application dependencies."
-    why_useful: "It enables controlled tests of model APIs, agent protocols, tool
-      servers, vector stores, and related services on one local port."
+    why_useful: "It enables controlled tests of model APIs, agent protocols, tool servers, vector stores, and related services on one local port."
 curation:
   confidence: null
   evidence: []
@@ -40,8 +37,7 @@ import:
     archived: false
     created_at: 2026-03-03T02:40:16Z
     default_branch: main
-    description: Mock everything your AI app talks to — LLM APIs, MCP, A2A, AG-UI,
-      vector DBs, search. One package, one port, zero dependencies.
+    description: Mock everything your AI app talks to — LLM APIs, MCP, A2A, AG-UI, vector DBs, search. One package, one port, zero dependencies.
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

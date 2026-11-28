@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:dolthub/dolt
 research:
   state: complete
@@ -11,31 +11,26 @@ classification:
   topics:
     - databases
     - git
-    - cli
     - self-hosted
     - backend-development
+  ecosystems: []
 project:
   name: Dolt
   kind: service
-  summary: A Go SQL database that versions tables and schema with Git-like cloning,
-    branching, merging, diffing, commits, and remotes, exposed through both a
-    command-line client and a MySQL-compatible server.
+  summary: A Go SQL database that versions tables and schema with Git-like cloning, branching, merging, diffing, commits, and remotes, exposed through both a command-line client and a MySQL-compatible server.
   best_for:
     - Teams that need versioned data and schema changes alongside SQL workflows
-    - Isolating, comparing, merging, and restoring database changes with Git-like
-      operations
+    - Isolating, comparing, merging, and restoring database changes with Git-like operations
 key_features:
-  - Git-like clone, branch, merge, push, pull, commit, diff, and history operations
-    for tables
+  - Git-like clone, branch, merge, push, pull, commit, diff, and history operations for tables
   - MySQL-compatible server and client interfaces for SQL data and schema access
   - SQL system tables, functions, and stored procedures for version-control operations
   - CSV import plus command-line data-repository and remote-management workflows
   - Branch-specific schema changes and SQL queries against historical revisions
 usage:
   interfaces:
-    - command-line interface
-    - MySQL-compatible SQL server
-    - MySQL-compatible clients
+    - cli
+    - api
   installation:
     - official release binaries and installers
     - Homebrew, Chocolatey, Arch Linux, or MacPorts packages
@@ -58,16 +53,12 @@ status:
   latest_release: v2.7.6
   latest_release_at: 2026-11-21
 strengths:
-  - Makes data and schema history available through both SQL and familiar Git-style
-    commands
+  - Makes data and schema history available through both SQL and familiar Git-style commands
   - Supports standard MySQL-compatible clients as well as its own CLI
-  - Lets teams branch and merge database changes instead of coordinating only through
-    migrations
+  - Lets teams branch and merge database changes instead of coordinating only through migrations
 caveats:
-  - The database model and operational workflow differ materially from a conventional
-    MySQL deployment
-  - The README documents MySQL 9 authentication as not connecting by default without
-    additional configuration
+  - The database model and operational workflow differ materially from a conventional MySQL deployment
+  - The README documents MySQL 9 authentication as not connecting by default without additional configuration
   - Building from source requires Go plus a working C compiler and cgo toolchain
 sources:
   - https://raw.githubusercontent.com/dolthub/dolt/1dc4f710c87b75f8560d168e8df4fd2bd391834f/README.md

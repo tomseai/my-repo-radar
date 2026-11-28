@@ -5,25 +5,21 @@ analysis:
     state: "confirmed"
     technologies: []
     topics:
-      - "ai-agents"
-      - "llms"
+      - ai-agents
+      - llms
     use_cases:
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: A curated reference directory for the LangChain ecosystem, covering the core framework, language ports, tools, agents, templates, platforms, open-source projects, and learning material.","source_type":"repository-file","url":"https://raw.githubusercontent.com/kyrolabs/awesome-langchain/0e9082c04603b43e791a6c5c6c5a67b2e24109dc/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Awesome LangChain is a curated list tracking tools, projects, learning
-        material, agents, services, and ports that use or relate to the
-        LangChain framework."
+    - { "claim": "Primary purpose for the learning-and-reference category: A curated reference directory for the LangChain ecosystem, covering the core framework, language ports, tools, agents, templates, platforms, open-source projects, and learning material.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/kyrolabs/awesome-langchain/0e9082c04603b43e791a6c5c6c5a67b2e24109dc/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Awesome LangChain is a curated list tracking tools, projects, learning material, agents, services, and ports that use or relate to the LangChain framework."
       source_type: "repository-file"
       url: "https://github.com/kyrolabs/awesome-langchain/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "complete"
   summary:
-    one_line: "A curated reference list of tools, projects, and learning resources
-      in the LangChain ecosystem."
-    why_useful: "It provides a starting point for finding LangChain integrations,
-      applications, agent projects, and educational material."
+    one_line: "A curated reference list of tools, projects, and learning resources in the LangChain ecosystem."
+    why_useful: "It provides a starting point for finding LangChain integrations, applications, agent projects, and educational material."
 curation:
   confidence: null
   evidence: []

@@ -9,30 +9,26 @@ analysis:
       - "docker"
       - "kubernetes"
     topics:
-      - "ai-agents"
-      - "llms"
-      - "observability"
-      - "self-hosted"
-      - "open-source"
+      - ai-agents
+      - llms
+      - observability
+      - self-hosted
+      - open-source
     use_cases:
       - "test-software"
       - "build-ai-products"
       - "ship-and-operate-software"
   evidence:
-    - {"claim":"Primary purpose for the llm-observability category: An open-source platform for tracing, evaluating, testing, monitoring, and optimizing LLM applications and AI agents across development and production.","source_type":"repository-file","url":"https://raw.githubusercontent.com/comet-ml/opik/02a29b86abd630e99edb248a2c2b39659170668e/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Opik is an open-source platform for tracing, evaluating, testing,
-        monitoring, and optimizing LLM applications and agentic systems, with
-        client SDKs and Docker or Kubernetes self-hosting."
+    - { "claim": "Primary purpose for the llm-observability category: An open-source platform for tracing, evaluating, testing, monitoring, and optimizing LLM applications and AI agents across development and production.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/comet-ml/opik/02a29b86abd630e99edb248a2c2b39659170668e/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Opik is an open-source platform for tracing, evaluating, testing, monitoring, and optimizing LLM applications and agentic systems, with client SDKs and Docker or Kubernetes self-hosting."
       source_type: "repository-file"
       url: "https://github.com/comet-ml/opik/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "An open-source observability and evaluation platform for LLM
-      applications and agentic systems."
-    why_useful: "It supplies tracing, automated evaluations, dashboards, and
-      optimization tools from development through production."
+    one_line: "An open-source observability and evaluation platform for LLM applications and agentic systems."
+    why_useful: "It supplies tracing, automated evaluations, dashboards, and optimization tools from development through production."
 curation:
   confidence: null
   evidence: []
@@ -48,9 +44,7 @@ import:
     archived: false
     created_at: 2023-05-10T12:57:13Z
     default_branch: main
-    description: Debug, evaluate, and monitor your LLM applications, RAG systems,
-      and agentic workflows with comprehensive tracing, automated evaluations,
-      and production-ready dashboards.
+    description: Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

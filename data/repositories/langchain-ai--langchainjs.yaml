@@ -9,27 +9,22 @@ analysis:
       - "nodejs"
       - "nextjs"
     topics:
-      - "ai-agents"
-      - "llms"
+      - ai-agents
+      - llms
     use_cases:
       - "build-ai-products"
       - "build-web-applications"
   evidence:
-    - {"claim":"Primary purpose for the agent-frameworks category: A TypeScript framework for assembling LLM-powered applications from interoperable abstractions for agents, models, embeddings, vector stores, tools, retrievers, and third-party integrations across server and browser JavaScript runtimes.","source_type":"repository-file","url":"https://raw.githubusercontent.com/langchain-ai/langchainjs/f115c47f6f25032c485103b1548fd47c134f42ac/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "LangChain.js is a TypeScript framework for LLM-powered applications,
-        providing interfaces for agents, models, embeddings, vector stores,
-        tools, and integrations across Node.js, browser, and Next.js
-        environments."
+    - { "claim": "Primary purpose for the agent-frameworks category: A TypeScript framework for assembling LLM-powered applications from interoperable abstractions for agents, models, embeddings, vector stores, tools, retrievers, and third-party integrations across server and browser JavaScript runtimes.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/langchain-ai/langchainjs/f115c47f6f25032c485103b1548fd47c134f42ac/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "LangChain.js is a TypeScript framework for LLM-powered applications, providing interfaces for agents, models, embeddings, vector stores, tools, and integrations across Node.js, browser, and Next.js environments."
       source_type: "repository-file"
       url: "https://github.com/langchain-ai/langchainjs/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "complete"
   summary:
-    one_line: "A TypeScript framework for building LLM-powered applications with
-      composable agents, models, tools, and data integrations."
-    why_useful: "It supports building AI applications across Node.js, browser, and
-      Next.js environments through shared abstractions and integrations."
+    one_line: "A TypeScript framework for building LLM-powered applications with composable agents, models, tools, and data integrations."
+    why_useful: "It supports building AI applications across Node.js, browser, and Next.js environments through shared abstractions and integrations."
 curation:
   confidence: null
   evidence: []

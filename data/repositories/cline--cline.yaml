@@ -7,31 +7,25 @@ analysis:
       - "typescript"
       - "nodejs"
     topics:
-      - "ai-agents"
-      - "llms"
-      - "automation"
-      - "cli"
-      - "git"
-      - "code-generation"
+      - ai-agents
+      - llms
+      - automation
+      - git
+      - code-generation
     use_cases:
       - "improve-developer-workflow"
       - "build-ai-products"
   evidence:
-    - {"claim":"Primary purpose for the coding-agents category: An open-source coding-agent suite offering an IDE extension, terminal CLI, desktop app, Node.js SDK, and supported integrations for supervised or automated development workflows.","source_type":"repository-file","url":"https://raw.githubusercontent.com/cline/cline/8075d2e35cf5cad67c24f180c80a05d311b74a3e/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Cline is an open-source coding agent available through IDE plugins, a
-        terminal CLI, a web-based multi-agent Kanban board, and an SDK; it can
-        make coordinated code changes, run commands, and use configurable model
-        providers."
+    - { "claim": "Primary purpose for the coding-agents category: An open-source coding-agent suite offering an IDE extension, terminal CLI, desktop app, Node.js SDK, and supported integrations for supervised or automated development workflows.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/cline/cline/8075d2e35cf5cad67c24f180c80a05d311b74a3e/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Cline is an open-source coding agent available through IDE plugins, a terminal CLI, a web-based multi-agent Kanban board, and an SDK; it can make coordinated code changes, run commands, and use configurable model providers."
       source_type: "repository-file"
       url: "https://github.com/cline/cline/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "An open-source coding agent delivered through IDE, terminal, web, and
-      SDK interfaces."
-    why_useful: "It supports supervised or autonomous code changes, command
-      execution, and multi-agent development workflows."
+    one_line: "An open-source coding agent delivered through IDE, terminal, web, and SDK interfaces."
+    why_useful: "It supports supervised or autonomous code changes, command execution, and multi-agent development workflows."
 curation:
   confidence: null
   evidence: []

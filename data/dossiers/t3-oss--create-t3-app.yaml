@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:t3-oss/create-t3-app
 research:
   state: complete
@@ -9,20 +9,18 @@ research:
 classification:
   primary_category: "developer-tooling"
   topics:
-    - cli
     - web
-    - starter-templates
     - frontend-development
     - backend-development
     - authentication
     - databases
     - developer-productivity
+  ecosystems: []
 project:
   name: create-t3-app
-  kind: cli
+  kind: application
   summary: >-
-    An interactive CLI that scaffolds modular, type-safe full-stack Next.js
-    applications from a selectable T3 Stack configuration.
+    An interactive CLI that scaffolds modular, type-safe full-stack Next.js applications from a selectable T3 Stack configuration.
   best_for:
     - Starting a TypeScript-based Next.js application with common full-stack components
     - Teams that want a maintained baseline rather than assembling the stack manually
@@ -34,7 +32,7 @@ key_features:
   - Monorepo includes CLI, documentation site, CI checks, and Changesets release automation
 usage:
   interfaces:
-    - CLI
+    - cli
   installation:
     - npm package executable
     - Source checkout with pnpm
@@ -54,8 +52,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Permissive license allowing use, modification, distribution, sublicensing,
-    and sale with the copyright and license notice retained; provided without warranty.
+    Permissive license allowing use, modification, distribution, sublicensing, and sale with the copyright and license notice retained; provided without warranty.
 status:
   lifecycle: maintenance
   archived: false

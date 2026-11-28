@@ -13,21 +13,17 @@
 - [AI Agents](../topics/ai-agents.md) (6)
 - [Automation](../topics/automation.md) (1)
 - [Chat UI](../topics/chat-ui.md) (4)
-- [CLI](../topics/cli.md) (3)
 - [Code Generation](../topics/code-generation.md) (4)
 - [Code Review](../topics/code-review.md) (1)
 - [Coding Agents](../topics/coding-agents.md) (3)
 - [Design Systems](../topics/design-systems.md) (7)
-- [Desktop App](../topics/desktop-app.md) (2)
 - [Desktop Development](../topics/desktop-development.md) (1)
 - [Developer Productivity](../topics/developer-productivity.md) (2)
 - [Documentation](../topics/documentation.md) (2)
 - [Forms](../topics/forms.md) (1)
-- [Frameworks](../topics/frameworks.md) (4)
 - [Frontend Development](../topics/frontend-development.md) (23)
 - [Generative UI](../topics/generative-ui.md) (5)
 - [Git](../topics/git.md) (1)
-- [Libraries](../topics/libraries.md) (14)
 - [LLMs](../topics/llms.md) (3)
 - [Local First](../topics/local-first.md) (1)
 - [MCP](../topics/mcp.md) (7)
@@ -38,14 +34,11 @@
 - [Realtime](../topics/realtime.md) (1)
 - [Realtime Collaboration](../topics/realtime-collaboration.md) (1)
 - [Sandboxing](../topics/sandboxing.md) (1)
-- [Terminal](../topics/terminal.md) (1)
 - [Testing](../topics/testing.md) (2)
 - [Tool Use](../topics/tool-use.md) (3)
-- [TUI](../topics/tui.md) (1)
 - [UI Components](../topics/ui-components.md) (13)
 - [Visualization](../topics/visualization.md) (3)
 - [Web](../topics/web.md) (14)
-- [Web UI](../topics/web-ui.md) (5)
 
 <a id="repo-addyosmani--tunnel-bear-login"></a>
 
@@ -56,6 +49,8 @@ An educational React recreation of a TunnelBear-inspired login form with a bear 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-addyosmani--tunnel-bear-login)
 - **Topics:** [Web](../topics/web.md#repo-addyosmani--tunnel-bear-login) | [Frontend Development](../topics/frontend-development.md#repo-addyosmani--tunnel-bear-login) | [Forms](../topics/forms.md#repo-addyosmani--tunnel-bear-login) | [UI Components](../topics/ui-components.md#repo-addyosmani--tunnel-bear-login)
 - **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** None established
 - **Best for:** Studying a compact, animated React form implementation; Prototyping playful input-state feedback in a Vite web application
 - **Languages:** TypeScript, JavaScript
 - **License:** No open-source license declared
@@ -76,7 +71,9 @@ An open event-based protocol and reference implementation for connecting AI-agen
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-ag-ui-protocol--ag-ui)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-ag-ui-protocol--ag-ui) | [Agent Protocols](../topics/agent-protocols.md#repo-ag-ui-protocol--ag-ui) | [Realtime](../topics/realtime.md#repo-ag-ui-protocol--ag-ui) | [Generative UI](../topics/generative-ui.md#repo-ag-ui-protocol--ag-ui) | [Tool Use](../topics/tool-use.md#repo-ag-ui-protocol--ag-ui) | [MCP](../topics/mcp.md#repo-ag-ui-protocol--ag-ui)
-- **Kind:** Protocol
+- **Kind:** Specification
+- **Interfaces:** SDK, API
+- **Ecosystems:** None established
 - **Best for:** Teams adding real-time agent interactions to frontend applications; Builders of interoperable agent clients, server adapters, and middleware
 - **Languages:** TypeScript, Python
 - **License:** MIT
@@ -96,8 +93,10 @@ An open event-based protocol and reference implementation for connecting AI-agen
 A terminal UI library with a Zig core, C ABI, Rust and TypeScript interfaces, and React and Solid rendering layers.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-anomalyco--opentui)
-- **Topics:** [Terminal](../topics/terminal.md#repo-anomalyco--opentui) | [TUI](../topics/tui.md#repo-anomalyco--opentui) | [Libraries](../topics/libraries.md#repo-anomalyco--opentui) | [UI Components](../topics/ui-components.md#repo-anomalyco--opentui) | [Frameworks](../topics/frameworks.md#repo-anomalyco--opentui)
+- **Topics:** [UI Components](../topics/ui-components.md#repo-anomalyco--opentui)
 - **Kind:** Library
+- **Interfaces:** SDK
+- **Ecosystems:** None established
 - **Best for:** Developers building terminal applications in TypeScript or Rust; Teams wanting a native core with optional React or Solid rendering layers
 - **Languages:** Zig, TypeScript, Rust
 - **License:** MIT
@@ -117,8 +116,10 @@ A terminal UI library with a Zig core, C ABI, Rust and TypeScript interfaces, an
 A TypeScript and React library for composing production AI chat interfaces from UI primitives and runtime adapters.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-assistant-ui--assistant-ui)
-- **Topics:** [Chat UI](../topics/chat-ui.md#repo-assistant-ui--assistant-ui) | [Generative UI](../topics/generative-ui.md#repo-assistant-ui--assistant-ui) | [UI Components](../topics/ui-components.md#repo-assistant-ui--assistant-ui) | [LLMs](../topics/llms.md#repo-assistant-ui--assistant-ui) | [Tool Use](../topics/tool-use.md#repo-assistant-ui--assistant-ui) | [Web UI](../topics/web-ui.md#repo-assistant-ui--assistant-ui)
+- **Topics:** [Chat UI](../topics/chat-ui.md#repo-assistant-ui--assistant-ui) | [Generative UI](../topics/generative-ui.md#repo-assistant-ui--assistant-ui) | [UI Components](../topics/ui-components.md#repo-assistant-ui--assistant-ui) | [LLMs](../topics/llms.md#repo-assistant-ui--assistant-ui) | [Tool Use](../topics/tool-use.md#repo-assistant-ui--assistant-ui)
 - **Kind:** Library
+- **Interfaces:** CLI, SDK
+- **Ecosystems:** LangChain, LangGraph, Vercel AI SDK
 - **Best for:** React teams building custom AI chat or copilot experiences; Projects that need to connect a chat UI to the AI SDK, agent frameworks, or a custom backend
 - **Languages:** TypeScript
 - **License:** MIT
@@ -138,8 +139,10 @@ A TypeScript and React library for composing production AI chat interfaces from 
 An archived React web application that recreates a Windows 11-like desktop experience in the browser, with desktop controls, windowed sample apps, themes, and an optional packaged desktop build; it is not a Microsoft operating system or cloud PC.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-blueedgetechno--win11react)
-- **Topics:** [Web UI](../topics/web-ui.md#repo-blueedgetechno--win11react) | [Desktop App](../topics/desktop-app.md#repo-blueedgetechno--win11react) | [Frontend Development](../topics/frontend-development.md#repo-blueedgetechno--win11react) | [Open Source](../topics/open-source.md#repo-blueedgetechno--win11react)
+- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-blueedgetechno--win11react) | [Open Source](../topics/open-source.md#repo-blueedgetechno--win11react)
 - **Kind:** Application
+- **Interfaces:** Web, Desktop
+- **Ecosystems:** None established
 - **Best for:** Inspecting a desktop-style web UI implemented with React and Redux; Exploring interaction patterns such as movable, resizable, and snapped windows
 - **Languages:** JavaScript
 - **License:** CC0-1.0
@@ -160,7 +163,9 @@ A Cursor skill and Markdown knowledge pack for AI-assisted UI development, suppl
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-carmahhawwari--ui-design-brain)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-carmahhawwari--ui-design-brain) | [Agent Skills](../topics/agent-skills.md#repo-carmahhawwari--ui-design-brain) | [Code Generation](../topics/code-generation.md#repo-carmahhawwari--ui-design-brain) | [Design Systems](../topics/design-systems.md#repo-carmahhawwari--ui-design-brain) | [Accessibility](../topics/accessibility.md#repo-carmahhawwari--ui-design-brain) | [Frontend Development](../topics/frontend-development.md#repo-carmahhawwari--ui-design-brain)
-- **Kind:** Plugin
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration
+- **Ecosystems:** Cursor
 - **Best for:** Cursor users who want reusable UI design guidance applied while generating interfaces; Teams sharing component and layout conventions through a project-local Cursor skill
 - **Languages:** Unknown
 - **License:** MIT
@@ -180,8 +185,10 @@ A Cursor skill and Markdown knowledge pack for AI-assisted UI development, suppl
 A JavaScript and TypeScript library for calculating multiline text layout without DOM measurement or reflow, using cached canvas-based measurement and Unicode-aware line breaking for height prediction and manual rendering in DOM, Canvas, SVG, or future server-side targets.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-chenglou--pretext)
-- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-chenglou--pretext) | [Web](../topics/web.md#repo-chenglou--pretext) | [Performance](../topics/performance.md#repo-chenglou--pretext) | [Libraries](../topics/libraries.md#repo-chenglou--pretext)
+- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-chenglou--pretext) | [Web](../topics/web.md#repo-chenglou--pretext) | [Performance](../topics/performance.md#repo-chenglou--pretext)
 - **Kind:** Library
+- **Interfaces:** SDK
+- **Ecosystems:** None established
 - **Best for:** Predicting text heights for virtualized or dynamically sized web interfaces; Building custom multiline layouts or renderers that need line-level geometry
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
@@ -201,8 +208,10 @@ A JavaScript and TypeScript library for calculating multiline text layout withou
 A TypeScript library that combines Markdown and React for technical content sites, with published code, MDX, block, and syntax-highlighting utilities.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-code-hike--codehike)
-- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-code-hike--codehike) | [Documentation](../topics/documentation.md#repo-code-hike--codehike) | [Libraries](../topics/libraries.md#repo-code-hike--codehike) | [Web](../topics/web.md#repo-code-hike--codehike)
+- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-code-hike--codehike) | [Documentation](../topics/documentation.md#repo-code-hike--codehike) | [Web](../topics/web.md#repo-code-hike--codehike)
 - **Kind:** Library
+- **Interfaces:** SDK
+- **Ecosystems:** None established
 - **Best for:** React teams building technical documentation, tutorials, or code-focused sites; Authors who want interactive code content from Markdown and MDX
 - **Languages:** TypeScript
 - **License:** MIT
@@ -222,8 +231,10 @@ A TypeScript library that combines Markdown and React for technical content site
 A multi-platform framework for adding agent-driven chat, generative UI, shared state, and approval workflows to application front ends.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-copilotkit--copilotkit)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-copilotkit--copilotkit) | [Chat UI](../topics/chat-ui.md#repo-copilotkit--copilotkit) | [Generative UI](../topics/generative-ui.md#repo-copilotkit--copilotkit) | [Agent Protocols](../topics/agent-protocols.md#repo-copilotkit--copilotkit) | [Web UI](../topics/web-ui.md#repo-copilotkit--copilotkit) | [Web](../topics/web.md#repo-copilotkit--copilotkit)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-copilotkit--copilotkit) | [Chat UI](../topics/chat-ui.md#repo-copilotkit--copilotkit) | [Generative UI](../topics/generative-ui.md#repo-copilotkit--copilotkit) | [Agent Protocols](../topics/agent-protocols.md#repo-copilotkit--copilotkit) | [Web](../topics/web.md#repo-copilotkit--copilotkit)
 - **Kind:** Framework
+- **Interfaces:** SDK
+- **Ecosystems:** None established
 - **Best for:** Product teams building agent-facing web or mobile application interfaces; Teams that need one agent interaction model across supported front-end surfaces
 - **Languages:** TypeScript, Python
 - **License:** MIT
@@ -243,8 +254,10 @@ A multi-platform framework for adding agent-driven chat, generative UI, shared s
 An open-source CopilotKit and AG-UI chat application that can answer with text, native components, or generated interactive tools and visualizations for the current conversation.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-copilotkit--openintelligentui)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-copilotkit--openintelligentui) | [Generative UI](../topics/generative-ui.md#repo-copilotkit--openintelligentui) | [Web UI](../topics/web-ui.md#repo-copilotkit--openintelligentui) | [MCP](../topics/mcp.md#repo-copilotkit--openintelligentui) | [Tool Use](../topics/tool-use.md#repo-copilotkit--openintelligentui) | [Visualization](../topics/visualization.md#repo-copilotkit--openintelligentui)
-- **Kind:** Starter Template
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-copilotkit--openintelligentui) | [Generative UI](../topics/generative-ui.md#repo-copilotkit--openintelligentui) | [MCP](../topics/mcp.md#repo-copilotkit--openintelligentui) | [Tool Use](../topics/tool-use.md#repo-copilotkit--openintelligentui) | [Visualization](../topics/visualization.md#repo-copilotkit--openintelligentui)
+- **Kind:** Template
+- **Interfaces:** Web, Agent integration
+- **Ecosystems:** LangGraph
 - **Best for:** Developers exploring agent-generated interactive interfaces in a Next.js application; Teams adapting CopilotKit and LangGraph patterns for stateful generative UI
 - **Languages:** TypeScript, Python
 - **License:** MIT
@@ -264,8 +277,10 @@ An open-source CopilotKit and AG-UI chat application that can answer with text, 
 A React hook that lets reducers describe effects alongside state transitions and executes the queued effects after React commits the state.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-davidkpiano--useeffectreducer)
-- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-davidkpiano--useeffectreducer) | [Libraries](../topics/libraries.md#repo-davidkpiano--useeffectreducer)
+- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-davidkpiano--useeffectreducer)
 - **Kind:** Library
+- **Interfaces:** SDK
+- **Ecosystems:** None established
 - **Best for:** React developers coordinating asynchronous effects with reducer events
 - **Languages:** TypeScript
 - **License:** MIT
@@ -285,8 +300,10 @@ A React hook that lets reducers describe effects alongside state transitions and
 A TypeScript frontend framework built on Effect and Elm-style architecture, with explicit models, updates, effects, routing, UI components, and deterministic testing.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-foldkit--foldkit)
-- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-foldkit--foldkit) | [Frameworks](../topics/frameworks.md#repo-foldkit--foldkit) | [UI Components](../topics/ui-components.md#repo-foldkit--foldkit) | [Testing](../topics/testing.md#repo-foldkit--foldkit) | [MCP](../topics/mcp.md#repo-foldkit--foldkit) | [Developer Productivity](../topics/developer-productivity.md#repo-foldkit--foldkit)
+- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-foldkit--foldkit) | [UI Components](../topics/ui-components.md#repo-foldkit--foldkit) | [Testing](../topics/testing.md#repo-foldkit--foldkit) | [MCP](../topics/mcp.md#repo-foldkit--foldkit) | [Developer Productivity](../topics/developer-productivity.md#repo-foldkit--foldkit)
 - **Kind:** Framework
+- **Interfaces:** Agent integration, SDK
+- **Ecosystems:** None established
 - **Best for:** Teams prioritizing explicit state transitions and testable frontend behavior; Effect users who want an Elm-like architecture with TypeScript tooling
 - **Languages:** TypeScript
 - **License:** MIT
@@ -306,8 +323,10 @@ A TypeScript frontend framework built on Effect and Elm-style architecture, with
 A TypeScript library for building responsive, draggable, resizable dashboard grids and managing their widget layouts.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-gridstack--gridstack.js)
-- **Topics:** [Web](../topics/web.md#repo-gridstack--gridstack.js) | [UI Components](../topics/ui-components.md#repo-gridstack--gridstack.js) | [Frontend Development](../topics/frontend-development.md#repo-gridstack--gridstack.js) | [Libraries](../topics/libraries.md#repo-gridstack--gridstack.js)
+- **Topics:** [Web](../topics/web.md#repo-gridstack--gridstack.js) | [UI Components](../topics/ui-components.md#repo-gridstack--gridstack.js) | [Frontend Development](../topics/frontend-development.md#repo-gridstack--gridstack.js)
 - **Kind:** Library
+- **Interfaces:** SDK
+- **Ecosystems:** None established
 - **Best for:** Adding configurable multi-column dashboard layouts to a web application; Applications that need to save and restore user-arranged widget positions
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
@@ -327,8 +346,10 @@ A TypeScript library for building responsive, draggable, resizable dashboard gri
 A zero-configuration Node.js CLI that turns a folder of Markdown or MDX files into a documentation site with an Astro runtime, static output, navigation, search, theming, and optional AI-oriented features.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-haydenbleasel--blume)
-- **Topics:** [CLI](../topics/cli.md#repo-haydenbleasel--blume) | [Web](../topics/web.md#repo-haydenbleasel--blume) | [Documentation](../topics/documentation.md#repo-haydenbleasel--blume) | [Frontend Development](../topics/frontend-development.md#repo-haydenbleasel--blume) | [MCP](../topics/mcp.md#repo-haydenbleasel--blume) | [Agent Skills](../topics/agent-skills.md#repo-haydenbleasel--blume)
-- **Kind:** CLI
+- **Topics:** [Web](../topics/web.md#repo-haydenbleasel--blume) | [Documentation](../topics/documentation.md#repo-haydenbleasel--blume) | [Frontend Development](../topics/frontend-development.md#repo-haydenbleasel--blume) | [MCP](../topics/mcp.md#repo-haydenbleasel--blume) | [Agent Skills](../topics/agent-skills.md#repo-haydenbleasel--blume)
+- **Kind:** Application
+- **Interfaces:** CLI, Agent integration
+- **Ecosystems:** None established
 - **Best for:** Teams that want a docs site without maintaining an Astro application scaffold; Documentation authors who need Markdown or MDX content, local search, and static-host deployment
 - **Languages:** TypeScript, MDX
 - **License:** MIT
@@ -348,8 +369,10 @@ A zero-configuration Node.js CLI that turns a folder of Markdown or MDX files in
 A JavaScript animation library for animating CSS properties, SVG, DOM attributes, and JavaScript objects through a modular API.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-juliangarnier--anime)
-- **Topics:** [Web](../topics/web.md#repo-juliangarnier--anime) | [Frontend Development](../topics/frontend-development.md#repo-juliangarnier--anime) | [Libraries](../topics/libraries.md#repo-juliangarnier--anime) | [Visualization](../topics/visualization.md#repo-juliangarnier--anime)
+- **Topics:** [Web](../topics/web.md#repo-juliangarnier--anime) | [Frontend Development](../topics/frontend-development.md#repo-juliangarnier--anime) | [Visualization](../topics/visualization.md#repo-juliangarnier--anime)
 - **Kind:** Library
+- **Interfaces:** Web, SDK
+- **Ecosystems:** None established
 - **Best for:** Adding programmatic motion and timelines to a web interface; Projects that need one animation API across DOM, SVG, and object targets
 - **Languages:** JavaScript, TypeScript
 - **License:** MIT
@@ -370,7 +393,9 @@ A frontend-design skill for coding agents that guides visual direction, website 
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-leonxlnx--taste-skill)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-leonxlnx--taste-skill) | [Agent Skills](../topics/agent-skills.md#repo-leonxlnx--taste-skill) | [Frontend Development](../topics/frontend-development.md#repo-leonxlnx--taste-skill) | [Code Generation](../topics/code-generation.md#repo-leonxlnx--taste-skill) | [Design Systems](../topics/design-systems.md#repo-leonxlnx--taste-skill)
-- **Kind:** Library
+- **Kind:** Skill Or Plugin
+- **Interfaces:** CLI, Agent integration
+- **Ecosystems:** Claude Code, Codex
 - **Best for:** Developers directing coding agents to build or redesign web interfaces; Teams that want design guidance and repeatable checks for finished websites
 - **Languages:** Markdown, JavaScript
 - **License:** MIT
@@ -392,6 +417,8 @@ A TypeScript framework of core, React, Angular, and provider packages for adding
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-liveloveapp--hashbrown)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-liveloveapp--hashbrown) | [Agent Frameworks](../topics/agent-frameworks.md#repo-liveloveapp--hashbrown) | [LLMs](../topics/llms.md#repo-liveloveapp--hashbrown) | [Code Generation](../topics/code-generation.md#repo-liveloveapp--hashbrown) | [Generative UI](../topics/generative-ui.md#repo-liveloveapp--hashbrown) | [Multi Provider](../topics/multi-provider.md#repo-liveloveapp--hashbrown) | [Frontend Development](../topics/frontend-development.md#repo-liveloveapp--hashbrown) | [UI Components](../topics/ui-components.md#repo-liveloveapp--hashbrown)
 - **Kind:** Framework
+- **Interfaces:** SDK
+- **Ecosystems:** Ollama
 - **Best for:** React or Angular teams building interactive, LLM-powered web interfaces; Applications that need consistent provider wrappers between a Node backend and UI state
 - **Languages:** TypeScript
 - **License:** MIT
@@ -411,8 +438,10 @@ A TypeScript framework of core, React, Angular, and provider packages for adding
 The core engine of an open-source family for creating native mobile and web user interfaces from one codebase using web-oriented CSS and React knowledge.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-lynx-family--lynx)
-- **Topics:** [Mobile Development](../topics/mobile-development.md#repo-lynx-family--lynx) | [Web](../topics/web.md#repo-lynx-family--lynx) | [Frontend Development](../topics/frontend-development.md#repo-lynx-family--lynx) | [Frameworks](../topics/frameworks.md#repo-lynx-family--lynx) | [Performance](../topics/performance.md#repo-lynx-family--lynx) | [Open Source](../topics/open-source.md#repo-lynx-family--lynx)
+- **Topics:** [Mobile Development](../topics/mobile-development.md#repo-lynx-family--lynx) | [Web](../topics/web.md#repo-lynx-family--lynx) | [Frontend Development](../topics/frontend-development.md#repo-lynx-family--lynx) | [Performance](../topics/performance.md#repo-lynx-family--lynx) | [Open Source](../topics/open-source.md#repo-lynx-family--lynx)
 - **Kind:** Framework
+- **Interfaces:** SDK
+- **Ecosystems:** None established
 - **Best for:** Web developers building Android, iOS, and web user interfaces; Teams that need a native mobile runtime with web-oriented authoring
 - **Languages:** C++, TypeScript, JavaScript
 - **License:** Apache-2.0
@@ -432,8 +461,10 @@ The core engine of an open-source family for creating native mobile and web user
 A specification and TypeScript SDK for delivering interactive HTML views from MCP tools so compliant chat clients can render forms, charts, dashboards, and other embedded interfaces inline in a conversation.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-modelcontextprotocol--ext-apps)
-- **Topics:** [MCP](../topics/mcp.md#repo-modelcontextprotocol--ext-apps) | [Chat UI](../topics/chat-ui.md#repo-modelcontextprotocol--ext-apps) | [Web UI](../topics/web-ui.md#repo-modelcontextprotocol--ext-apps) | [UI Components](../topics/ui-components.md#repo-modelcontextprotocol--ext-apps)
-- **Kind:** Framework
+- **Topics:** [MCP](../topics/mcp.md#repo-modelcontextprotocol--ext-apps) | [Chat UI](../topics/chat-ui.md#repo-modelcontextprotocol--ext-apps) | [UI Components](../topics/ui-components.md#repo-modelcontextprotocol--ext-apps)
+- **Kind:** Specification
+- **Interfaces:** Agent integration, SDK
+- **Ecosystems:** None established
 - **Best for:** MCP server authors adding interactive UI resources to tool results; Chat-client and web-view developers embedding and communicating with MCP App views
 - **Languages:** TypeScript, JavaScript
 - **License:** Mixed licensing during Apache-2.0 transition
@@ -453,8 +484,10 @@ A specification and TypeScript SDK for delivering interactive HTML views from MC
 A collaborative design workspace that uses installed coding agents or OpenDesign Cloud to create prototypes, decks, and motion graphics from briefs and shared design systems.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-nexu-io--open-design)
-- **Topics:** [Desktop App](../topics/desktop-app.md#repo-nexu-io--open-design) | [Design Systems](../topics/design-systems.md#repo-nexu-io--open-design) | [Code Generation](../topics/code-generation.md#repo-nexu-io--open-design) | [Coding Agents](../topics/coding-agents.md#repo-nexu-io--open-design) | [MCP](../topics/mcp.md#repo-nexu-io--open-design) | [Local First](../topics/local-first.md#repo-nexu-io--open-design)
+- **Topics:** [Design Systems](../topics/design-systems.md#repo-nexu-io--open-design) | [Code Generation](../topics/code-generation.md#repo-nexu-io--open-design) | [Coding Agents](../topics/coding-agents.md#repo-nexu-io--open-design) | [MCP](../topics/mcp.md#repo-nexu-io--open-design) | [Local First](../topics/local-first.md#repo-nexu-io--open-design)
 - **Kind:** Application
+- **Interfaces:** CLI, Web, Desktop, Agent integration
+- **Ecosystems:** None established
 - **Best for:** Designers and developers prototyping interfaces with a local coding agent or hosted model access; Teams that want reusable DESIGN.md-based brand and design-system inputs
 - **Languages:** TypeScript, JavaScript
 - **License:** Apache-2.0
@@ -474,8 +507,10 @@ A collaborative design workspace that uses installed coding agents or OpenDesign
 A synchronous renderer that turns supported Mermaid diagrams into SVG and exposes color and font styling through CSS variables.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-obsidianmd--pele)
-- **Topics:** [Visualization](../topics/visualization.md#repo-obsidianmd--pele) | [Libraries](../topics/libraries.md#repo-obsidianmd--pele) | [Frontend Development](../topics/frontend-development.md#repo-obsidianmd--pele)
+- **Topics:** [Visualization](../topics/visualization.md#repo-obsidianmd--pele) | [Frontend Development](../topics/frontend-development.md#repo-obsidianmd--pele)
 - **Kind:** Library
+- **Interfaces:** SDK
+- **Ecosystems:** None established
 - **Best for:** Applications rendering Mermaid diagrams with customizable styling
 - **Languages:** TypeScript
 - **License:** MIT
@@ -495,8 +530,10 @@ A synchronous renderer that turns supported Mermaid diagrams into SVG and expose
 A design skill and command suite for AI coding tools, paired with browser iteration and a standalone CLI that detects deterministic frontend anti-patterns in source files, directories, and URLs.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-pbakaus--impeccable)
-- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-pbakaus--impeccable) | [Agent Skills](../topics/agent-skills.md#repo-pbakaus--impeccable) | [Frontend Development](../topics/frontend-development.md#repo-pbakaus--impeccable) | [Design Systems](../topics/design-systems.md#repo-pbakaus--impeccable) | [Accessibility](../topics/accessibility.md#repo-pbakaus--impeccable) | [CLI](../topics/cli.md#repo-pbakaus--impeccable)
-- **Kind:** Plugin
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-pbakaus--impeccable) | [Agent Skills](../topics/agent-skills.md#repo-pbakaus--impeccable) | [Frontend Development](../topics/frontend-development.md#repo-pbakaus--impeccable) | [Design Systems](../topics/design-systems.md#repo-pbakaus--impeccable) | [Accessibility](../topics/accessibility.md#repo-pbakaus--impeccable)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** CLI, Agent integration
+- **Ecosystems:** Claude Code, Codex, OpenCode, Gemini CLI, GitHub Copilot, Cursor, Pi, Hermes Agent
 - **Best for:** Teams guiding AI coding agents toward an established frontend design language; Reviewing generated interface code for repeatable design and accessibility issues
 - **Languages:** JavaScript
 - **License:** Apache-2.0
@@ -516,8 +553,10 @@ A design skill and command suite for AI coding tools, paired with browser iterat
 A TypeScript monorepo for public packages that render code diffs and file trees, with React, server-rendered, worker, and web-component entry points.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-pierrecomputer--pierre)
-- **Topics:** [Web](../topics/web.md#repo-pierrecomputer--pierre) | [UI Components](../topics/ui-components.md#repo-pierrecomputer--pierre) | [Frontend Development](../topics/frontend-development.md#repo-pierrecomputer--pierre) | [Code Review](../topics/code-review.md#repo-pierrecomputer--pierre) | [Libraries](../topics/libraries.md#repo-pierrecomputer--pierre)
-- **Kind:** Monorepo
+- **Topics:** [Web](../topics/web.md#repo-pierrecomputer--pierre) | [UI Components](../topics/ui-components.md#repo-pierrecomputer--pierre) | [Frontend Development](../topics/frontend-development.md#repo-pierrecomputer--pierre) | [Code Review](../topics/code-review.md#repo-pierrecomputer--pierre)
+- **Kind:** Library
+- **Interfaces:** SDK
+- **Ecosystems:** None established
 - **Best for:** Building polished code-review, change-inspection, or repository-navigation interfaces; Teams that need reusable diff and tree renderers rather than a complete Git client
 - **Languages:** TypeScript
 - **License:** Apache-2.0
@@ -537,8 +576,10 @@ A TypeScript monorepo for public packages that render code diffs and file trees,
 An atom-based state-management library for React that composes primitive and derived atoms into application state, with React hooks and store APIs.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-pmndrs--jotai)
-- **Topics:** [Web](../topics/web.md#repo-pmndrs--jotai) | [Frontend Development](../topics/frontend-development.md#repo-pmndrs--jotai) | [Libraries](../topics/libraries.md#repo-pmndrs--jotai)
+- **Topics:** [Web](../topics/web.md#repo-pmndrs--jotai) | [Frontend Development](../topics/frontend-development.md#repo-pmndrs--jotai)
 - **Kind:** Library
+- **Interfaces:** SDK
+- **Ecosystems:** None established
 - **Best for:** React applications that benefit from independently composable state units; Teams that want derived state expressed directly from other atoms
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
@@ -558,8 +599,10 @@ An atom-based state-management library for React that composes primitive and der
 A small, hook-based state-management library for React that creates stores without requiring context providers and also exposes a vanilla store API.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-pmndrs--zustand)
-- **Topics:** [Web](../topics/web.md#repo-pmndrs--zustand) | [Frontend Development](../topics/frontend-development.md#repo-pmndrs--zustand) | [Libraries](../topics/libraries.md#repo-pmndrs--zustand)
+- **Topics:** [Web](../topics/web.md#repo-pmndrs--zustand) | [Frontend Development](../topics/frontend-development.md#repo-pmndrs--zustand)
 - **Kind:** Library
+- **Interfaces:** SDK
+- **Ecosystems:** None established
 - **Best for:** React applications that need concise, provider-free application state; JavaScript applications that need a standalone observable store
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
@@ -579,8 +622,10 @@ A small, hook-based state-management library for React that creates stores witho
 An open-source browser platform for building Python applications with Pyodide or MicroPython, WebAssembly, and modern web technologies.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-pyscript--pyscript)
-- **Topics:** [Web](../topics/web.md#repo-pyscript--pyscript) | [Frontend Development](../topics/frontend-development.md#repo-pyscript--pyscript) | [Libraries](../topics/libraries.md#repo-pyscript--pyscript)
+- **Topics:** [Web](../topics/web.md#repo-pyscript--pyscript) | [Frontend Development](../topics/frontend-development.md#repo-pyscript--pyscript)
 - **Kind:** Framework
+- **Interfaces:** SDK
+- **Ecosystems:** None established
 - **Best for:** Browser applications that need Python embedded directly in an HTML page; Prototypes and web experiences that can use Pyodide or MicroPython runtimes
 - **Languages:** Python, JavaScript, HTML
 - **License:** Apache-2.0
@@ -600,8 +645,10 @@ An open-source browser platform for building Python applications with Pyodide or
 A TypeScript library that parses Git or unified diffs and renders them as formatted HTML, with a browser UI wrapper and Node.js distribution.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-rtfpessoa--diff2html)
-- **Topics:** [Git](../topics/git.md#repo-rtfpessoa--diff2html) | [Web](../topics/web.md#repo-rtfpessoa--diff2html) | [UI Components](../topics/ui-components.md#repo-rtfpessoa--diff2html) | [Libraries](../topics/libraries.md#repo-rtfpessoa--diff2html)
+- **Topics:** [Git](../topics/git.md#repo-rtfpessoa--diff2html) | [Web](../topics/web.md#repo-rtfpessoa--diff2html) | [UI Components](../topics/ui-components.md#repo-rtfpessoa--diff2html)
 - **Kind:** Library
+- **Interfaces:** CLI, SDK
+- **Ecosystems:** None established
 - **Best for:** Adding rendered file diffs to web interfaces; Converting Git or unified-diff output into embeddable HTML
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
@@ -621,8 +668,10 @@ A TypeScript library that parses Git or unified diffs and renders them as format
 An Angular monorepo for accessible headless UI primitives, copy-paste shadcn-style components, workspace tooling, and an optional full-stack setup.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-spartan-ng--spartan)
-- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-spartan-ng--spartan) | [UI Components](../topics/ui-components.md#repo-spartan-ng--spartan) | [Design Systems](../topics/design-systems.md#repo-spartan-ng--spartan) | [Accessibility](../topics/accessibility.md#repo-spartan-ng--spartan) | [CLI](../topics/cli.md#repo-spartan-ng--spartan) | [MCP](../topics/mcp.md#repo-spartan-ng--spartan)
-- **Kind:** Monorepo
+- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-spartan-ng--spartan) | [UI Components](../topics/ui-components.md#repo-spartan-ng--spartan) | [Design Systems](../topics/design-systems.md#repo-spartan-ng--spartan) | [Accessibility](../topics/accessibility.md#repo-spartan-ng--spartan) | [MCP](../topics/mcp.md#repo-spartan-ng--spartan)
+- **Kind:** Library
+- **Interfaces:** Agent integration, SDK
+- **Ecosystems:** None established
 - **Best for:** Angular teams building accessible, customizable component interfaces; Nx or Angular workspaces that want generated spartan UI integration
 - **Languages:** TypeScript
 - **License:** MIT
@@ -642,8 +691,10 @@ An Angular monorepo for accessible headless UI primitives, copy-paste shadcn-sty
 A TypeScript reactive UI framework centered on JavaScript modules, tagged templates, and direct DOM updates, with optional asynchronous components, server-side rendering, hydration, Vite integration, and a QuickJS/WASM sandbox.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-standardagents--arrow-js)
-- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-standardagents--arrow-js) | [Agent Skills](../topics/agent-skills.md#repo-standardagents--arrow-js) | [Frameworks](../topics/frameworks.md#repo-standardagents--arrow-js) | [Frontend Development](../topics/frontend-development.md#repo-standardagents--arrow-js) | [Sandboxing](../topics/sandboxing.md#repo-standardagents--arrow-js) | [Web](../topics/web.md#repo-standardagents--arrow-js)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-standardagents--arrow-js) | [Agent Skills](../topics/agent-skills.md#repo-standardagents--arrow-js) | [Frontend Development](../topics/frontend-development.md#repo-standardagents--arrow-js) | [Sandboxing](../topics/sandboxing.md#repo-standardagents--arrow-js) | [Web](../topics/web.md#repo-standardagents--arrow-js)
 - **Kind:** Framework
+- **Interfaces:** SDK
+- **Ecosystems:** None established
 - **Best for:** Developers who want a small reactive DOM runtime with a minimal core API; Projects that need to add async components, SSR, and hydration without changing component models
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
@@ -663,8 +714,10 @@ A TypeScript reactive UI framework centered on JavaScript modules, tagged templa
 A headless rich-text editor framework built on ProseMirror, with extensible document structures and integrations for React, Vue, and plain JavaScript.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-ueberdosis--tiptap)
-- **Topics:** [UI Components](../topics/ui-components.md#repo-ueberdosis--tiptap) | [Frontend Development](../topics/frontend-development.md#repo-ueberdosis--tiptap) | [Libraries](../topics/libraries.md#repo-ueberdosis--tiptap) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-ueberdosis--tiptap)
+- **Topics:** [UI Components](../topics/ui-components.md#repo-ueberdosis--tiptap) | [Frontend Development](../topics/frontend-development.md#repo-ueberdosis--tiptap) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-ueberdosis--tiptap)
 - **Kind:** Library
+- **Interfaces:** SDK
+- **Ecosystems:** None established
 - **Best for:** Building a custom rich-text or block editor inside a web application; Adding collaborative document editing with a separately configured backend
 - **Languages:** TypeScript
 - **License:** MIT
@@ -686,6 +739,8 @@ A declarative toolkit for compiling TypeScript-authored desktop interfaces to na
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-vercel-labs--native)
 - **Topics:** [Desktop Development](../topics/desktop-development.md#repo-vercel-labs--native) | [UI Components](../topics/ui-components.md#repo-vercel-labs--native) | [Design Systems](../topics/design-systems.md#repo-vercel-labs--native) | [Testing](../topics/testing.md#repo-vercel-labs--native) | [Agent Skills](../topics/agent-skills.md#repo-vercel-labs--native) | [Automation](../topics/automation.md#repo-vercel-labs--native) | [Developer Productivity](../topics/developer-productivity.md#repo-vercel-labs--native)
 - **Kind:** Framework
+- **Interfaces:** CLI, SDK, API
+- **Ecosystems:** None established
 - **Best for:** Developers building lightweight native desktop applications from TypeScript; Agent-driven UI workflows that benefit from deterministic record and replay
 - **Languages:** Zig, TypeScript
 - **License:** Apache-2.0
@@ -705,8 +760,10 @@ A declarative toolkit for compiling TypeScript-authored desktop interfaces to na
 A shadcn/ui-based React component library and registry for adding customizable conversation, message, code, reasoning, and other AI interface elements to Next.js applications.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-vercel--ai-elements)
-- **Topics:** [LLMs](../topics/llms.md#repo-vercel--ai-elements) | [Chat UI](../topics/chat-ui.md#repo-vercel--ai-elements) | [UI Components](../topics/ui-components.md#repo-vercel--ai-elements) | [Design Systems](../topics/design-systems.md#repo-vercel--ai-elements) | [Frontend Development](../topics/frontend-development.md#repo-vercel--ai-elements) | [Libraries](../topics/libraries.md#repo-vercel--ai-elements) | [Open Source](../topics/open-source.md#repo-vercel--ai-elements)
+- **Topics:** [LLMs](../topics/llms.md#repo-vercel--ai-elements) | [Chat UI](../topics/chat-ui.md#repo-vercel--ai-elements) | [UI Components](../topics/ui-components.md#repo-vercel--ai-elements) | [Design Systems](../topics/design-systems.md#repo-vercel--ai-elements) | [Frontend Development](../topics/frontend-development.md#repo-vercel--ai-elements) | [Open Source](../topics/open-source.md#repo-vercel--ai-elements)
 - **Kind:** Library
+- **Interfaces:** CLI, SDK
+- **Ecosystems:** None established
 - **Best for:** Teams building a customizable chat or generative-AI interface with Next.js; Projects that already use shadcn/ui, Tailwind CSS, and the AI SDK
 - **Languages:** TypeScript
 - **License:** Apache-2.0

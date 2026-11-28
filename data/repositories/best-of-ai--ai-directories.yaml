@@ -8,19 +8,16 @@ analysis:
     use_cases:
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: A Markdown directory of third-party AI-product directories, intended to help AI product teams find places to discover tools or submit a listing.","source_type":"repository-file","url":"https://raw.githubusercontent.com/best-of-ai/ai-directories/35d6cb64dd26ecb01fb490d305ff74afa2e34111/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "AI Directories is a curated list of directories for discovering AI tools
-        and submitting AI products."
+    - { "claim": "Primary purpose for the learning-and-reference category: A Markdown directory of third-party AI-product directories, intended to help AI product teams find places to discover tools or submit a listing.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/best-of-ai/ai-directories/35d6cb64dd26ecb01fb490d305ff74afa2e34111/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "AI Directories is a curated list of directories for discovering AI tools and submitting AI products."
       source_type: "repository-file"
       url: "https://github.com/best-of-ai/ai-directories/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "A curated reference list of directories for discovering and
-      submitting AI products."
-    why_useful: "It gives AI product teams a starting point for finding directory
-      listings and submission destinations."
+    one_line: "A curated reference list of directories for discovering and submitting AI products."
+    why_useful: "It gives AI product teams a starting point for finding directory listings and submission destinations."
 curation:
   confidence: null
   evidence: []

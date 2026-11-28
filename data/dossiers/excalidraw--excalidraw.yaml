@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:excalidraw/excalidraw
 research:
   state: complete
@@ -10,19 +10,17 @@ research:
 classification:
   primary_category: "productivity-and-content"
   topics:
-    - web-ui
     - realtime-collaboration
     - local-first
     - visualization
     - open-source
+  ecosystems: []
 
 project:
   name: Excalidraw
   kind: application
   summary: >-
-    An open-source, hand-drawn-style virtual whiteboard for diagrams and
-    wireframes, with a hosted collaborative editor and a React component
-    package for embedding the editor in another application.
+    An open-source, hand-drawn-style virtual whiteboard for diagrams and wireframes, with a hosted collaborative editor and a React component package for embedding the editor in another application.
   best_for:
     - Visual ideation, diagramming, and wireframing in a browser
     - React applications that need an embeddable canvas-based whiteboard
@@ -36,8 +34,8 @@ key_features:
 
 usage:
   interfaces:
-    - hosted browser-based whiteboard
-    - React component package
+    - web
+    - sdk
   installation:
     - npm or Yarn package
     - source checkout with Yarn

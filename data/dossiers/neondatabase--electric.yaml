@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:neondatabase/electric
 research:
   state: "needs-review"
@@ -15,32 +15,27 @@ classification:
     - sandboxing
     - databases
     - realtime
+  ecosystems: []
 project:
   name: Electric
-  kind: monorepo
+  kind: service
   summary: >-
-    A monorepo for an agent platform built on Electric's Postgres read-path sync
-    engine, combining agent runtime and application packages with partial
-    replication, HTTP data delivery, and client integrations.
+    A monorepo for an agent platform built on Electric's Postgres read-path sync engine, combining agent runtime and application packages with partial replication, HTTP data delivery, and client integrations.
   best_for:
     - Teams building stateful agent applications around live Postgres data
-    - Applications that need selective real-time replication from Postgres to
-      clients
+    - Applications that need selective real-time replication from Postgres to clients
 key_features:
-  - Agent runtime, server, desktop, mobile, and MCP-oriented packages in the
-    commit-pinned monorepo
-  - Read-path synchronization from Postgres with partial replication through
-    Shapes
+  - Agent runtime, server, desktop, mobile, and MCP-oriented packages in the commit-pinned monorepo
+  - Read-path synchronization from Postgres with partial replication through Shapes
   - Low-level HTTP API designed to work with CDNs for scalable data delivery
   - TypeScript client libraries and a React useShape integration
   - Optional Phoenix LiveDashboard for runtime monitoring
 usage:
   interfaces:
-    - TypeScript agent runtime API
-    - HTTP sync API
-    - TypeScript client API
-    - React hooks
-    - desktop and mobile agent applications
+    - desktop
+    - mobile
+    - sdk
+    - api
   installation:
     - Docker Compose or Docker image for the Electric sync service
     - pnpm workspace packages for clients, integrations, and agent components
@@ -68,29 +63,19 @@ status:
   latest_release: "@core/sync-service@1.8.1"
   latest_release_at: 2026-09-07
 strengths:
-  - Combines an agent-oriented runtime and applications with an established
-    Postgres synchronization layer
-  - Uses an HTTP protocol that can integrate with CDNs and multiple client
-    frameworks
-  - Supports selective replication rather than requiring clients to consume an
-    entire database
-  - Provides multiple examples plus explicit security-reporting and
-    supported-version guidance
+  - Combines an agent-oriented runtime and applications with an established Postgres synchronization layer
+  - Uses an HTTP protocol that can integrate with CDNs and multiple client frameworks
+  - Supports selective replication rather than requiring clients to consume an entire database
+  - Provides multiple examples plus explicit security-reporting and supported-version guidance
 caveats:
   - "Primary category remains provisional: the sync-engine README and agent-platform description still differ at the source commit checked on 2026-11-28."
-  - The retained GitHub metadata describes an agent platform, while the root
-    README still primarily describes a Postgres sync engine; detailed agent
-    package documentation was not retained
-  - Electric is a read-path engine that syncs data out of Postgres and should
-    not be assumed to provide general bidirectional write synchronization
-  - Self-hosting requires PostgreSQL logical replication and a separately
-    running Electric service
-  - The optional Phoenix LiveDashboard is unauthenticated and must be
-    network-restricted in production
-  - Releases are component-scoped; @core/sync-service@1.8.1 is the latest
-    retained stable sync-service release. GitHub's Latest points to the
-    separate @electric-sql/y-electric@0.1.54 package.
+  - The agent development guide confirms a runtime, orchestration server and applications alongside the Postgres sync engine. The root README still leads with sync, so the primary-purpose boundary remains provisional rather than being decided from GitHub metadata alone.
+  - Electric is a read-path engine that syncs data out of Postgres and should not be assumed to provide general bidirectional write synchronization
+  - Self-hosting requires PostgreSQL logical replication and a separately running Electric service
+  - The optional Phoenix LiveDashboard is unauthenticated and must be network-restricted in production
+  - Releases are component-scoped; @core/sync-service@1.8.1 is the latest retained stable sync-service release. GitHub's Latest points to the separate @electric-sql/y-electric@0.1.54 package.
 sources:
+  - https://raw.githubusercontent.com/neondatabase/electric/3f9809fb0bd894cb74470d434749673492ad7acf/docs/agents-development.md
   - https://raw.githubusercontent.com/neondatabase/electric/3f9809fb0bd894cb74470d434749673492ad7acf/README.md
   - https://raw.githubusercontent.com/neondatabase/electric/3f9809fb0bd894cb74470d434749673492ad7acf/LICENSE
   - https://raw.githubusercontent.com/neondatabase/electric/3f9809fb0bd894cb74470d434749673492ad7acf/SECURITY.md

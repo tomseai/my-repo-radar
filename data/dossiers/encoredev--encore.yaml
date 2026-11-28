@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:encoredev/encore
 research:
   state: complete
@@ -8,12 +8,18 @@ research:
   confidence: high
 classification:
   primary_category: "backend-and-services"
-  topics: [backend-development, api-development, cloud, deployment, observability, frameworks, cli]
+  topics:
+    - backend-development
+    - api-development
+    - cloud
+    - deployment
+    - observability
+  ecosystems: []
 project:
   name: Encore
   kind: framework
   summary: A Go and TypeScript backend framework with local infrastructure orchestration and an optional managed cloud deployment platform.
-  best_for: [Teams building backend services with consistent local and cloud infrastructure]
+  best_for: [ Teams building backend services with consistent local and cloud infrastructure ]
 key_features:
   - Declare services, databases, messaging, storage, and other infrastructure in application code
   - Run local infrastructure with a dashboard and distributed traces
@@ -21,12 +27,16 @@ key_features:
   - Generate standalone Docker images for self-hosting
   - Configure an MCP server for agent inspection of application resources
 usage:
-  interfaces: [SDK, CLI, local dashboard, managed platform dashboard, MCP server]
-  installation: [Homebrew, install script, build from source]
+  interfaces:
+    - cli
+    - web
+    - agent-integration
+    - sdk
+  installation: [ Homebrew, install script, build from source ]
   setup: moderate
 technology:
-  languages: [Go, TypeScript, Rust]
-  notable_components: [Node.js, PostgreSQL, Docker, AWS, Google Cloud]
+  languages: [ Go, TypeScript, Rust ]
+  notable_components: [ Node.js, PostgreSQL, Docker, AWS, Google Cloud ]
 license:
   spdx: MPL-2.0
   name: Mozilla Public License 2.0

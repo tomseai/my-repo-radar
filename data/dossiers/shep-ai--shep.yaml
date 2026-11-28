@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:shep-ai/shep
 research:
   state: complete
@@ -14,19 +14,22 @@ classification:
     - agent-orchestration
     - parallel-agents
     - worktrees
-    - cli
-    - web-ui
     - git
     - pull-requests
     - local-first
     - spec-driven-development
+  ecosystems:
+    - claude-code
+    - codex
+    - gemini-cli
+    - github-copilot
+    - cursor
+    - cline
 project:
   name: Shep
   kind: application
   summary: >-
-    A local-first orchestrator that runs parallel coding agents in isolated Git
-    worktrees and drives feature branches through implementation, optional
-    specification gates, commits, CI retry fixes, and draft pull requests.
+    A local-first orchestrator that runs parallel coding agents in isolated Git worktrees and drives feature branches through implementation, optional specification gates, commits, CI retry fixes, and draft pull requests.
   best_for:
     - Developers coordinating several AI coding-agent tasks against one repository
     - Teams that want agent output isolated in reviewable draft pull-request workflows
@@ -41,9 +44,9 @@ key_features:
 
 usage:
   interfaces:
-    - CLI
-    - terminal UI
-    - local web dashboard
+    - cli
+    - tui
+    - web
   installation:
     - npx package execution
     - npm global package

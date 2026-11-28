@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:decolua/9router
 research:
   state: complete
@@ -13,34 +13,28 @@ classification:
     - llm-gateways
     - model-routing
     - multi-provider
-    - cli
-    - web-ui
     - self-hosted
     - token-usage
+  ecosystems: []
 project:
   name: 9Router
   kind: service
-  summary: A self-hosted AI gateway and dashboard that presents one
-    OpenAI-compatible endpoint to coding tools while routing requests across
-    configured model providers, accounts, and fallback combinations.
+  summary: A self-hosted AI gateway and dashboard that presents one OpenAI-compatible endpoint to coding tools while routing requests across configured model providers, accounts, and fallback combinations.
   best_for:
     - Running local or self-hosted model routing for compatible coding tools
-    - Combining provider subscriptions, API keys, and fallback models behind one
-      endpoint
+    - Combining provider subscriptions, API keys, and fallback models behind one endpoint
 key_features:
-  - OpenAI-compatible API plus translation among OpenAI, Claude, Gemini, Cursor,
-    Kiro, Vertex, and other formats
+  - OpenAI-compatible API plus translation among OpenAI, Claude, Gemini, Cursor, Kiro, Vertex, and other formats
   - Configurable model combinations with account- and provider-level fallback
   - OAuth and API-key provider connections with token refresh and quota tracking
   - RTK compression for tool-result content before upstream format translation
-  - Dashboard for provider configuration, request logs, usage analytics, and
-    costs
+  - Dashboard for provider configuration, request logs, usage analytics, and costs
   - Local SQLite-backed storage with Docker and VPS deployment guidance
 usage:
   interfaces:
-    - Web dashboard
-    - CLI
-    - OpenAI-compatible HTTP API
+    - cli
+    - web
+    - api
   installation:
     - npm global package
     - Docker image
@@ -57,9 +51,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permits use, modification, distribution, sublicensing, and sale when the
-    copyright and permission notice are retained; it is provided without
-    warranty.
+  notes: Permits use, modification, distribution, sublicensing, and sale when the copyright and permission notice are retained; it is provided without warranty.
 status:
   lifecycle: active
   archived: false
@@ -67,21 +59,14 @@ status:
   latest_release_at: 2026-07-16
 strengths:
   - Adapts one compatible endpoint to several upstream provider formats
-  - Includes both routing resilience and operational visibility in a local
-    dashboard
-  - Offers low-friction npm and Docker starts alongside self-hosted deployment
-    instructions
+  - Includes both routing resilience and operational visibility in a local dashboard
+  - Offers low-friction npm and Docker starts alongside self-hosted deployment instructions
 caveats:
-  - Connecting providers requires credentials, provider-specific quotas, and
-    configuration choices
-  - Tool-result compression and output-shaping features can change content sent
-    to or returned from models
-  - The documented initial dashboard password and default secrets must be
-    changed for real or internet-exposed deployments
-  - Cloud sync is optional but introduces an external sync endpoint beyond a
-    purely local installation
-  - The candidate CLI manifest and newest repository tag are v0.5.119. The
-    release field records the verified GitHub publication v0.5.35.
+  - Connecting providers requires credentials, provider-specific quotas, and configuration choices
+  - Tool-result compression and output-shaping features can change content sent to or returned from models
+  - The documented initial dashboard password and default secrets must be changed for real or internet-exposed deployments
+  - Cloud sync is optional but introduces an external sync endpoint beyond a purely local installation
+  - The candidate CLI manifest and newest repository tag are v0.5.119. The release field records the verified GitHub publication v0.5.35.
 sources:
   - https://raw.githubusercontent.com/decolua/9router/1855aa44473e88feac9d3f131b9c0c5fc9706b68/README.md
   - https://raw.githubusercontent.com/decolua/9router/1855aa44473e88feac9d3f131b9c0c5fc9706b68/LICENSE

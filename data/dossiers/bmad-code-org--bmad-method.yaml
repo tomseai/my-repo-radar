@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:bmad-code-org/BMAD-METHOD
 research:
   state: complete
@@ -14,27 +14,24 @@ classification:
     - task-planning
     - spec-driven-development
     - multi-agent
-    - cli
     - developer-productivity
+  ecosystems: []
 project:
   name: BMad Method
-  kind: framework
-  summary: An AI-assisted software development method with agent skills and workflows
-    for planning, architecture, implementation, and change delivery.
+  kind: skill-or-plugin
+  summary: An AI-assisted software development method with agent skills and workflows for planning, architecture, implementation, and change delivery.
   best_for:
     - Teams wanting a structured, scale-adaptive workflow for AI-assisted development
-    - Developers using a compatible AI-powered IDE for planning and implementation
-      work
+    - Developers using a compatible AI-powered IDE for planning and implementation work
 key_features:
-  - Guided workflows for planning requirements, user experience, architecture, and
-    implementation
+  - Guided workflows for planning requirements, user experience, architecture, and implementation
   - Specialized agent skills with context-sensitive help
   - Modular installation with official domain-specific extensions
   - Stable v6.12 branch plus separately installed v7 preview modules
 usage:
   interfaces:
-    - CLI
-    - AI IDE skills
+    - cli
+    - agent-integration
   installation:
     - Stable npm installer via npx
     - Separate v7 preview module installers
@@ -50,8 +47,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Project trademarks are not licensed for uses beyond describing the software's
-    origin.
+  notes: Project trademarks are not licensed for uses beyond describing the software's origin.
 status:
   lifecycle: active
   archived: false
@@ -62,12 +58,9 @@ strengths:
   - Offers guided entry points instead of requiring users to memorize every workflow
   - Supports both interactive and headless installation paths
 caveats:
-  - Stable v6.12 requires Node.js 20.12+, Python 3.10+, and a compatible AI coding
-    tool
-  - Workflow quality still depends on human review of generated outputs and tool
-    permissions
-  - The default branch is the v7 preview alpha; its module installation, skills, and
-    documentation are changing while v6.12 receives bug fixes
+  - Stable v6.12 requires Node.js 20.12+, Python 3.10+, and a compatible AI coding tool
+  - Workflow quality still depends on human review of generated outputs and tool permissions
+  - The default branch is the v7 preview alpha; its module installation, skills, and documentation are changing while v6.12 receives bug fixes
 sources:
   - https://raw.githubusercontent.com/bmad-code-org/BMAD-METHOD/e435a22574fe55722841086e5566420178b98df3/README.md
   - https://raw.githubusercontent.com/bmad-code-org/BMAD-METHOD/e435a22574fe55722841086e5566420178b98df3/LICENSE

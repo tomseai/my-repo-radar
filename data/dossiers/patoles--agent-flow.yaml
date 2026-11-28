@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:patoles/agent-flow
 research:
   state: complete
@@ -14,22 +14,21 @@ classification:
     - agent-orchestration
     - observability
     - developer-productivity
-    - web-ui
+  ecosystems:
+    - claude-code
+    - codex
 
 project:
   name: Agent Flow
   kind: application
   summary: >-
-    A real-time visualizer for Claude Code and Codex execution that displays
-    detected sessions, branching, tool calls, timelines, transcripts, and
-    file-attention data in a browser or VS Code webview.
+    A real-time visualizer for Claude Code and Codex execution that displays detected sessions, branching, tool calls, timelines, transcripts, and file-attention data in a browser or VS Code webview.
   best_for:
     - Debugging and understanding active Claude Code or Codex sessions
     - Comparing concurrent agent sessions and tool-call sequences
 
 key_features:
-  - Interactive live graph of agent execution, tool calls, branches, and return
-    flows
+  - Interactive live graph of agent execution, tool calls, branches, and return flows
   - Concurrent Claude Code and Codex session discovery with runtime filtering
   - Codex rollout tailing with tool calls, reasoning, and token-count display
   - Multi-session tabs, timeline, transcript, and file-attention heatmap
@@ -37,9 +36,9 @@ key_features:
 
 usage:
   interfaces:
-    - web UI
-    - VS Code extension
-    - CLI
+    - cli
+    - web
+    - ide
   installation:
     - npx agent-flow-app
     - VS Code Marketplace extension
@@ -58,8 +57,7 @@ technology:
 license:
   spdx: Apache-2.0
   name: Apache License 2.0
-  notes: The Apache license does not grant rights to the Agent Flow name or
-    associated logos.
+  notes: The Apache license does not grant rights to the Agent Flow name or associated logos.
 
 status:
   lifecycle: active
@@ -69,16 +67,13 @@ status:
 
 strengths:
   - Makes otherwise opaque coding-agent execution inspectable in real time
-  - Supports both Claude Code and Codex across browser, extension, and source
-    workflows
+  - Supports both Claude Code and Codex across browser, extension, and source workflows
   - Can replay arbitrary JSONL event logs as well as watch live sessions
 
 caveats:
   - Requires Node.js 20 or later and pnpm for the source workflow
-  - Claude Code hooks are configured for live streaming in the source and
-    extension workflows
-  - The published npx binary enables opt-out anonymous aggregate telemetry by
-    default
+  - Claude Code hooks are configured for live streaming in the source and extension workflows
+  - The published npx binary enables opt-out anonymous aggregate telemetry by default
 
 sources:
   - https://raw.githubusercontent.com/patoles/agent-flow/adc019c95a10320aba739954da097adedebe1952/README.md

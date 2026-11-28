@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:mattpocock/sandcastle
 research:
   state: complete
@@ -14,33 +14,25 @@ classification:
     - sandboxing
     - worktrees
     - git
-    - cli
+  ecosystems: []
 project:
   name: Sandcastle
   kind: library
   summary: >-
-    A TypeScript library and CLI for running coding agents in configurable
-    sandboxed Git workflows, then collecting or merging their commits.
+    A TypeScript library and CLI for running coding agents in configurable sandboxed Git workflows, then collecting or merging their commits.
   best_for:
     - Automating isolated coding-agent runs from TypeScript, scripts, or CI
-    - Building parallel agent or review workflows with explicit Git branch
-      handling
+    - Building parallel agent or review workflows with explicit Git branch handling
 key_features:
-  - The run API invokes an agent, applies a configurable branch strategy, and
-    returns commits and iteration results
-  - Native OS, Docker, Podman, and cloud sandbox providers plus APIs for custom
-    providers
-  - The initializer scaffolds a .sandcastle directory with configuration,
-    Dockerfile, prompt, and environment files
-  - Documents configurable prompts, hooks, iterations, structured output, and
-    run logs
-  - Provides a no-sandbox provider for deliberate host execution when container
-    isolation is not wanted
+  - The run API invokes an agent, applies a configurable branch strategy, and returns commits and iteration results
+  - Native OS, Docker, Podman, and cloud sandbox providers plus APIs for custom providers
+  - The initializer scaffolds a .sandcastle directory with configuration, Dockerfile, prompt, and environment files
+  - Documents configurable prompts, hooks, iterations, structured output, and run logs
+  - Provides a no-sandbox provider for deliberate host execution when container isolation is not wanted
 usage:
   interfaces:
-    - TypeScript and JavaScript API
-    - sandcastle command-line interface
-    - Generated .sandcastle configuration and prompt files
+    - cli
+    - sdk
   installation:
     - npm install --save-dev @ai-hero/sandcastle
     - Run npx @ai-hero/sandcastle init
@@ -58,8 +50,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    The package metadata and retained license identify the project as MIT; reuse
-    is permissive subject to retaining the copyright and license notice.
+    The package metadata and retained license identify the project as MIT; reuse is permissive subject to retaining the copyright and license notice.
 status:
   lifecycle: active
   archived: false
@@ -67,16 +58,12 @@ status:
   latest_release_at: 2026-11-02
 strengths:
   - Separates agent execution from a pluggable sandbox-provider choice
-  - Makes branch and commit collection explicit rather than leaving Git workflow
-    to each caller
+  - Makes branch and commit collection explicit rather than leaving Git workflow to each caller
   - Offers both a programmatic API and a quick-start initializer
 caveats:
-  - A run needs Git, an agent credential or setup token, and a compatible
-    sandbox provider
-  - Native, container, and cloud providers have different isolation and
-    environment requirements
-  - Choosing noSandbox intentionally runs the agent on the host and skips
-    container isolation
+  - A run needs Git, an agent credential or setup token, and a compatible sandbox provider
+  - Native, container, and cloud providers have different isolation and environment requirements
+  - Choosing noSandbox intentionally runs the agent on the host and skips container isolation
 sources:
   - https://raw.githubusercontent.com/mattpocock/sandcastle/1b380ca5e7a9fbece96c49d9edba264c1f512c4e/README.md
   - https://raw.githubusercontent.com/mattpocock/sandcastle/1b380ca5e7a9fbece96c49d9edba264c1f512c4e/package.json

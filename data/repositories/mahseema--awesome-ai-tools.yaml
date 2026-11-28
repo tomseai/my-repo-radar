@@ -5,29 +5,25 @@ analysis:
     state: "provisional"
     technologies: []
     topics:
-      - "machine-learning"
-      - "llms"
-      - "chat-ui"
-      - "ai-agents"
-      - "code-generation"
+      - machine-learning
+      - llms
+      - chat-ui
+      - ai-agents
+      - code-generation
     use_cases:
       - "learn-and-reference"
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: A Markdown directory of AI products and learning resources, grouped around text, code, image, video, audio, marketing, phone, and general-purpose tools.","source_type":"repository-file","url":"https://raw.githubusercontent.com/mahseema/awesome-ai-tools/9d8b9d49fa26114fcc635a80ac1db1e950d3542a/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Awesome AI Tools is a curated directory of generative-AI tools and LLMs,
-        with categories for text, coding, media generation, productivity,
-        learning, and developer tools."
+    - { "claim": "Primary purpose for the learning-and-reference category: A Markdown directory of AI products and learning resources, grouped around text, code, image, video, audio, marketing, phone, and general-purpose tools.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/mahseema/awesome-ai-tools/9d8b9d49fa26114fcc635a80ac1db1e950d3542a/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Awesome AI Tools is a curated directory of generative-AI tools and LLMs, with categories for text, coding, media generation, productivity, learning, and developer tools."
       source_type: "repository-file"
       url: "https://github.com/mahseema/awesome-ai-tools/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "Curated directory of AI tools, models, assistants, and developer
-      resources."
-    why_useful: "It offers categorized references for discovering AI products,
-      models, and development tooling."
+    one_line: "Curated directory of AI tools, models, assistants, and developer resources."
+    why_useful: "It offers categorized references for discovering AI products, models, and development tooling."
 curation:
   confidence: null
   evidence: []

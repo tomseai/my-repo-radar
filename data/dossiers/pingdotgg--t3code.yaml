@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:pingdotgg/t3code
 research:
   state: complete
@@ -11,33 +11,31 @@ classification:
   topics:
     - coding-agents
     - ai-agents
-    - desktop-app
-    - web-ui
-    - cli
     - multi-provider
+  ecosystems:
+    - claude-code
+    - codex
+    - opencode
+    - cursor
 project:
   name: T3 Code
   kind: application
-  summary: A desktop, web, and mobile interface for running coding agents on the
-    user’s computer and following the same threads across clients.
+  summary: A desktop, web, and mobile interface for running coding agents on the user’s computer and following the same threads across clients.
   best_for:
     - Developers who already use a supported coding-agent CLI and want one GUI
-    - Trying several supported coding-agent providers without changing
-      interfaces
+    - Trying several supported coding-agent providers without changing interfaces
 key_features:
-  - Runs Claude Code, Codex, Cursor, OpenCode, and other installed providers,
-    including agents supporting ACP
+  - Runs Claude Code, Codex, Cursor, OpenCode, and other installed providers, including agents supporting ACP
   - Browser launch without a global install through npx t3@latest
-  - Desktop distribution through GitHub Releases, winget, Homebrew Cask, and
-    the Arch AUR
+  - Desktop distribution through GitHub Releases, winget, Homebrew Cask, and the Arch AUR
   - Separate web and Electron desktop applications in the TypeScript monorepo
   - Synchronizes threads across desktop, web, iOS, and Android clients
 usage:
   interfaces:
-    - web GUI
-    - desktop application
-    - CLI launcher
-    - iOS and Android companion apps
+    - cli
+    - web
+    - desktop
+    - mobile
   installation:
     - npx t3@latest
     - Desktop release download
@@ -55,23 +53,19 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive reuse, modification, distribution, sublicensing, and sale
-    are allowed with notice inclusion; it is provided without warranty.
+  notes: Permissive reuse, modification, distribution, sublicensing, and sale are allowed with notice inclusion; it is provided without warranty.
 status:
   lifecycle: active
   archived: false
   latest_release: v0.1.11
   latest_release_at: 2026-11-20
 strengths:
-  - Provides one intentionally minimal interface across four named
-    coding-agent providers
-  - Offers both no-install browser launch and native desktop distribution
-    options
+  - Provides one intentionally minimal interface across four named coding-agent providers
+  - Offers both no-install browser launch and native desktop distribution options
   - The MIT license permits broad reuse and modification
 caveats:
   - The retained feed also includes newer nightlies
-  - A supported provider CLI must already be installed and authenticated
-    before use
+  - A supported provider CLI must already be installed and authenticated before use
   - Available agent capabilities vary with the configured provider
 sources:
   - https://raw.githubusercontent.com/pingdotgg/t3code/9f19a6ddf57d5d764c9d36eb58f07a4bb196ff05/README.md

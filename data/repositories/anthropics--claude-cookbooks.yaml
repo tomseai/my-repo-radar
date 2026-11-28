@@ -6,18 +6,16 @@ analysis:
     technologies:
       - "python"
     topics:
-      - "learning"
-      - "llms"
-      - "ai-agents"
-      - "automation"
+      - learning
+      - llms
+      - ai-agents
+      - automation
     use_cases:
       - "build-ai-products"
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: A collection of copyable code snippets, notebooks, and guides for building with Claude, covering common LLM capabilities, tool integrations, multimodal work, evaluation, and selected agent-oriented examples. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/anthropics/claude-cookbooks/8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Claude Cookbooks provides code and guides for building with Claude, with
-        primarily Python examples spanning classification, retrieval-augmented
-        generation, tool use, multimodal work, and evaluations."
+    - { "claim": "Primary purpose for the learning-and-reference category: A collection of copyable code snippets, notebooks, and guides for building with Claude, covering common LLM capabilities, tool integrations, multimodal work, evaluation, and selected agent-oriented examples. The learning topic identifies its instructional, tutoring, or educational-reference purpose.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/anthropics/claude-cookbooks/8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Claude Cookbooks provides code and guides for building with Claude, with primarily Python examples spanning classification, retrieval-augmented generation, tool use, multimodal work, and evaluations."
       source_type: "repository-file"
       url: "https://github.com/anthropics/claude-cookbooks/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -25,8 +23,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "A collection of code examples and guides for building with Claude."
-    why_useful: "It offers reusable recipes for common LLM application capabilities
-      and integrations."
+    why_useful: "It offers reusable recipes for common LLM application capabilities and integrations."
 curation:
   confidence: null
   evidence: []
@@ -42,8 +39,7 @@ import:
     archived: false
     created_at: 2023-08-15T20:23:51Z
     default_branch: main
-    description: A collection of notebooks/recipes showcasing some fun and effective
-      ways of using Claude.
+    description: A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

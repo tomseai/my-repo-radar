@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:arunalabs/mode
 research:
   state: complete
@@ -14,14 +14,14 @@ classification:
     - multi-provider
     - local-models
     - developer-productivity
+  ecosystems:
+    - github-copilot
+    - ollama
 project:
   name: Mode
-  kind: plugin
+  kind: skill-or-plugin
   summary: >-
-    A Visual Studio Code extension that provides chat, autonomous coding,
-    contextual file and image input, suggestion application, and experimental
-    autocomplete while connecting directly to configured hosted, local, or
-    VS Code language-model providers.
+    A Visual Studio Code extension that provides chat, autonomous coding, contextual file and image input, suggestion application, and experimental autocomplete while connecting directly to configured hosted, local, or VS Code language-model providers.
   best_for:
     - VS Code users who want a configurable coding-assistant extension
     - Developers bringing their own provider API keys or running supported local models
@@ -33,10 +33,7 @@ key_features:
   - Provides experimental autocomplete alongside chat and coding workflows
 usage:
   interfaces:
-    - Visual Studio Code extension
-    - chat webview
-    - command palette
-    - extension settings
+    - ide
   installation:
     - Visual Studio Marketplace extension
     - source build as a VS Code extension
@@ -53,8 +50,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Permissive license that requires retaining the copyright and permission
-    notice in copies or substantial portions; the software is supplied without warranty.
+    Permissive license that requires retaining the copyright and permission notice in copies or substantial portions; the software is supplied without warranty.
 status:
   lifecycle: unknown
   archived: false

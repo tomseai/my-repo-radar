@@ -12,22 +12,19 @@ analysis:
       - llms
       - multi-provider
       - automation
-      - cli
     use_cases:
       - build-ai-products
       - improve-developer-workflow
   evidence:
-    - {"claim":"Primary purpose for the agent-frameworks category: A Ruby DSL for composing structured AI workflows from reusable chat, coding-agent, Ruby, and command steps with explicit control flow.","source_type":"repository-file","url":"https://raw.githubusercontent.com/Shopify/roast/c55ba249d71db12f98e38dd254aeef0bb4ddc03b/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: A Ruby DSL for composing structured AI workflows from reusable chat,
-        coding-agent, Ruby, and command steps with explicit control flow.
+    - { "claim": "Primary purpose for the agent-frameworks category: A Ruby DSL for composing structured AI workflows from reusable chat, coding-agent, Ruby, and command steps with explicit control flow.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/Shopify/roast/c55ba249d71db12f98e38dd254aeef0bb4ddc03b/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: A Ruby DSL for composing structured AI workflows from reusable chat, coding-agent, Ruby, and command steps with explicit control flow.
       source_type: repository-file
       url: https://raw.githubusercontent.com/Shopify/roast/c55ba249d71db12f98e38dd254aeef0bb4ddc03b/README.md
       checked_at: 2026-11-22
       confidence: high
   state: complete
   summary:
-    one_line: A Ruby DSL for composing structured AI workflows from reusable chat,
-      coding-agent, Ruby, and command steps with explicit control flow.
+    one_line: A Ruby DSL for composing structured AI workflows from reusable chat, coding-agent, Ruby, and command steps with explicit control flow.
     why_useful: Ruby developers automating multi-step AI workflows
 curation:
   confidence: null

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:spacering-net/codeg
 research:
   state: complete
@@ -12,44 +12,44 @@ classification:
     - coding-agents
     - agent-development-environments
     - multi-agent
-    - desktop-app
     - git
     - worktrees
     - mcp
     - agent-skills
     - automation
-    - web-ui
     - self-hosted
     - local-first
+  ecosystems:
+    - claude-code
+    - codex
+    - opencode
+    - gemini-cli
+    - cursor
+    - cline
+    - pi
+    - openclaw
+    - hermes-agent
 project:
   name: codeg
   kind: application
   summary: >-
-    A local-first multi-agent coding workspace that aggregates sessions from
-    many coding-agent CLIs and adds collaboration, Git worktrees, MCP and skill
-    management, automation, and desktop, browser-server, or Docker deployment.
+    A local-first multi-agent coding workspace that aggregates sessions from many coding-agent CLIs and adds collaboration, Git worktrees, MCP and skill management, automation, and desktop, browser-server, or Docker deployment.
   best_for:
-    - Developers coordinating sessions from several local coding agents in one
-      workspace
-    - Teams that need a self-hosted browser workspace or desktop interface for
-      agent-assisted Git work
+    - Developers coordinating sessions from several local coding agents in one workspace
+    - Teams that need a self-hosted browser workspace or desktop interface for agent-assisted Git work
 key_features:
-  - Imports existing agent sessions and supports multiple built-in agents plus
-    Agent Client Protocol integrations
+  - Imports existing agent sessions and supports multiple built-in agents plus Agent Client Protocol integrations
   - Multi-agent delegation through the bundled codeg-mcp companion
   - Parallel development with built-in Git worktree flows
-  - Local and project-scoped skill management plus MCP discovery, registry
-    search, and installation
+  - Local and project-scoped skill management plus MCP discovery, registry search, and installation
   - Reusable scheduled or on-demand headless automations
   - Desktop app, standalone HTTP/WebSocket server, and Docker deployment modes
 usage:
   interfaces:
-    - Tauri desktop app
-    - browser-based web workspace
-    - iOS and Android apps
-    - standalone server
-    - Docker container
-    - MCP companion
+    - web
+    - desktop
+    - mobile
+    - agent-integration
   installation:
     - GitHub release binaries
     - Linux/macOS shell installer
@@ -78,21 +78,14 @@ status:
   latest_release: v0.47.0
   latest_release_at: 2026-11-20
 strengths:
-  - Centralizes sessions from many coding-agent CLIs while preserving desktop,
-    browser, and self-hosted deployment choices
-  - Combines delegation, worktrees, Git operations, MCP, skills, and automations
-    in one workspace
-  - Provides documented installer, binary, Docker, and source-build paths for
-    server use
+  - Centralizes sessions from many coding-agent CLIs while preserving desktop, browser, and self-hosted deployment choices
+  - Combines delegation, worktrees, Git operations, MCP, skills, and automations in one workspace
+  - Provides documented installer, binary, Docker, and source-build paths for server use
 caveats:
-  - Agent availability, credentials, and session import behavior depend on the
-    separately configured coding-agent tools
+  - Agent availability, credentials, and session import behavior depend on the separately configured coding-agent tools
   - The repository transferred from xintaofei/codeg to spacering-net/codeg
-  - Desktop source builds require Node.js, pnpm, Rust, and Tauri platform
-    dependencies
-  - Server deployments should retain the generated or configured access token
-    and persist the data volume; custom binary layouts must keep the MCP
-    companion discoverable for delegation
+  - Desktop source builds require Node.js, pnpm, Rust, and Tauri platform dependencies
+  - Server deployments should retain the generated or configured access token and persist the data volume; custom binary layouts must keep the MCP companion discoverable for delegation
 sources:
   - https://raw.githubusercontent.com/spacering-net/codeg/a7427c4e66926f1de7f928d1b963cdb7f8566fe5/README.md
   - https://raw.githubusercontent.com/spacering-net/codeg/a7427c4e66926f1de7f928d1b963cdb7f8566fe5/LICENSE

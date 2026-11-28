@@ -10,7 +10,6 @@ analysis:
     topics:
       - coding-agents
       - agent-development-environments
-      - web-ui
       - git
       - worktrees
       - local-first
@@ -19,17 +18,15 @@ analysis:
       - build-ai-products
       - improve-developer-workflow
   evidence:
-    - {"claim":"Primary purpose for the agent-workspaces category: A local web interface for the pi coding agent that reuses pi sessions and configuration while adding project browsing, Git diffs, worktrees, and model setup.","source_type":"repository-file","url":"https://raw.githubusercontent.com/agegr/pi-web/432366bd510c72ce7b678a6cb1220f9cac1ed56c/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: A local browser workspace for pi sessions, files, diffs, worktrees,
-        models, and skills.
+    - { "claim": "Primary purpose for the agent-workspaces category: A local web interface for the pi coding agent that reuses pi sessions and configuration while adding project browsing, Git diffs, worktrees, and model setup.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/agegr/pi-web/432366bd510c72ce7b678a6cb1220f9cac1ed56c/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: A local browser workspace for pi sessions, files, diffs, worktrees, models, and skills.
       source_type: repository-file
       url: https://raw.githubusercontent.com/agegr/pi-web/77e482ddf74b40b9b648e4591a67817c0fa704a1/README.md
       checked_at: 2026-08-15
       confidence: high
   state: complete
   summary:
-    one_line: A local browser workspace for pi sessions, files, diffs, worktrees,
-      models, and skills.
+    one_line: A local browser workspace for pi sessions, files, diffs, worktrees, models, and skills.
     why_useful: Pi users who prefer a browser workspace over a terminal-only interface
 curation:
   confidence: null

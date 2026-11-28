@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:vercel/ai-elements
 research:
   state: complete
@@ -14,30 +14,24 @@ classification:
     - ui-components
     - design-systems
     - frontend-development
-    - libraries
     - open-source
+  ecosystems: []
 project:
   name: AI Elements
   kind: library
-  summary: A shadcn/ui-based React component library and registry for adding
-    customizable conversation, message, code, reasoning, and other AI
-    interface elements to Next.js applications.
+  summary: A shadcn/ui-based React component library and registry for adding customizable conversation, message, code, reasoning, and other AI interface elements to Next.js applications.
   best_for:
-    - Teams building a customizable chat or generative-AI interface with
-      Next.js
+    - Teams building a customizable chat or generative-AI interface with Next.js
     - Projects that already use shadcn/ui, Tailwind CSS, and the AI SDK
 key_features:
-  - Customizable React components for conversations, messages, code blocks,
-    and reasoning displays
+  - Customizable React components for conversations, messages, code blocks, and reasoning displays
   - CLI installation of all components or individually selected components
   - shadcn/ui registry compatibility as an alternative installation path
-  - Components are copied into the application's configured component
-    directory for direct customization
+  - Components are copied into the application's configured component directory for direct customization
 usage:
   interfaces:
-    - React components
-    - CLI
-    - shadcn/ui registry
+    - cli
+    - sdk
   installation:
     - npx ai-elements
     - shadcn CLI registry URL
@@ -53,29 +47,21 @@ technology:
 license:
   spdx: Apache-2.0
   name: Apache License 2.0
-  notes: The root Apache-2.0 license includes notice requirements and an express
-    patent grant.
+  notes: The root Apache-2.0 license includes notice requirements and an express patent grant.
 status:
   lifecycle: maintenance
   archived: false
   latest_release: ai-elements@1.9.1
   latest_release_at: 2026-10-14
 strengths:
-  - Delivers AI-specific interface primitives instead of requiring each
-    project to build them from scratch
-  - Uses source-installed components, allowing teams to adapt markup and
-    styling directly
+  - Delivers AI-specific interface primitives instead of requiring each project to build them from scratch
+  - Uses source-installed components, allowing teams to adapt markup and styling directly
   - Supports either its own CLI or the existing shadcn/ui installation workflow
 caveats:
-  - It is designed around Next.js, shadcn/ui, Tailwind CSS variables, and the
-    Vercel AI SDK rather than as a framework-agnostic package
-  - The README lists Node.js 18 or later, while the root package manifest
-    requires Node.js 20.12 or later; verify the applicable requirement
-  - The release tag identifies the CLI package, while the repository also
-    contains a component registry and private workspace packages
-  - The project announces end-of-November 2026 deprecation and a move to
-    shadcn/ui. Availability of the replacement is not established in the
-    retained sources
+  - It is designed around Next.js, shadcn/ui, Tailwind CSS variables, and the Vercel AI SDK rather than as a framework-agnostic package
+  - The README lists Node.js 18 or later, while the root package manifest requires Node.js 20.12 or later; verify the applicable requirement
+  - The release tag identifies the CLI package, while the repository also contains a component registry and private workspace packages
+  - The project announces end-of-November 2026 deprecation and a move to shadcn/ui. Availability of the replacement is not established in the retained sources
 sources:
   - https://raw.githubusercontent.com/vercel/ai-elements/ca8be600bfd01b3131f9bf6134b51602a71f4374/README.md
   - https://raw.githubusercontent.com/vercel/ai-elements/ca8be600bfd01b3131f9bf6134b51602a71f4374/LICENSE

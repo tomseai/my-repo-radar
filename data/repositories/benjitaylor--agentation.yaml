@@ -7,25 +7,21 @@ analysis:
       - "typescript"
       - "react"
     topics:
-      - "ai-agents"
-      - "web"
+      - ai-agents
+      - web
     use_cases:
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the context-and-memory category: A React visual-feedback library that lets users annotate page elements and copy structured selectors, positions, and context for AI coding agents.","source_type":"repository-file","url":"https://raw.githubusercontent.com/benjitaylor/agentation/0e3236eb1a0f5577852ab7bb5121f5dd46d42f1d/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Agentation is a React visual-feedback tool that lets users annotate page
-        elements and copy selectors, positions, and context for AI coding
-        agents."
+    - { "claim": "Primary purpose for the context-and-memory category: A React visual-feedback library that lets users annotate page elements and copy structured selectors, positions, and context for AI coding agents.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/benjitaylor/agentation/0e3236eb1a0f5577852ab7bb5121f5dd46d42f1d/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Agentation is a React visual-feedback tool that lets users annotate page elements and copy selectors, positions, and context for AI coding agents."
       source_type: "repository-file"
       url: "https://github.com/benjitaylor/agentation/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "A React visual-feedback tool that gives AI coding agents precise
-      page-element context."
-    why_useful: "It converts visual annotations into structured references that
-      agents can use to locate the relevant interface code."
+    one_line: "A React visual-feedback tool that gives AI coding agents precise page-element context."
+    why_useful: "It converts visual annotations into structured references that agents can use to locate the relevant interface code."
 curation:
   confidence: null
   evidence: []

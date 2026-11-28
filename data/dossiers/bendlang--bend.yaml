@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:bendlang/bend
 research:
   state: complete
@@ -8,20 +8,24 @@ research:
   confidence: high
 classification:
   primary_category: "developer-tooling"
-  topics: [cli, performance, developer-productivity]
+  topics:
+    - performance
+    - developer-productivity
+  ecosystems: []
 project:
   name: bend
-  kind: other
+  kind: language
   summary: A dependent-type programming language and compiler for parallel computation and mechanically checked program laws.
-  best_for: [Developers exploring proof-backed programs and parallel computation]
+  best_for: [ Developers exploring proof-backed programs and parallel computation ]
 key_features:
   - Dependent types and mathematical proofs
   - Declared program laws checked against proofs
   - Parallel execution targeting CPU and GPU
   - C, Metal, CUDA and JavaScript targets
 usage:
-  interfaces: [CLI]
-  installation: [Official install script]
+  interfaces:
+    - cli
+  installation: [ Official install script ]
   setup: moderate
 technology:
   languages:
@@ -36,7 +40,7 @@ status:
   archived: false
   latest_release: v2.0.40
   latest_release_at: 2026-11-06
-strengths: [Combines proof checking with parallel execution targets]
+strengths: [ Combines proof checking with parallel execution targets ]
 caveats:
   - Bend 2 is young and incompatible with Bend 1 programs.
   - The checker and backends have documented limitations; proofs do not eliminate all implementation risks.

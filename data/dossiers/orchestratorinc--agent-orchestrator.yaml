@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:OrchestratorInc/agent-orchestrator
 research:
   state: complete
@@ -17,34 +17,24 @@ classification:
     - parallel-agents
     - worktrees
     - git
-    - desktop-app
+  ecosystems: []
 project:
   name: Orchestrator.inc
   kind: application
-  summary: A local desktop workspace for planning, running, and supervising
-    multiple coding agents in isolated worktrees with live task, terminal,
-    diff, browser, PR, CI, and review state.
+  summary: A local desktop workspace for planning, running, and supervising multiple coding agents in isolated worktrees with live task, terminal, diff, browser, PR, CI, and review state.
   best_for:
     - Developers coordinating parallel coding-agent work across one repository
-    - Teams that want project-level planning and worker-level implementation
-      visibility
+    - Teams that want project-level planning and worker-level implementation visibility
 key_features:
-  - Gives each worker a task, agent, branch, worktree, terminal, and feedback
-    loop
+  - Gives each worker a task, agent, branch, worktree, terminal, and feedback loop
   - Adds a persistent project orchestrator for planning and delegating work
-  - Displays worker, pull-request, CI, review, and merge status on a live
-    Kanban
-  - Supports structured chat, native agent TUIs, isolated browser previews,
-    and many agent adapters
-  - Returns CI failures, review comments, and merge conflicts to the worker
-    responsible for the branch
+  - Displays worker, pull-request, CI, review, and merge status on a live Kanban
+  - Supports structured chat, native agent TUIs, isolated browser previews, and many agent adapters
+  - Returns CI failures, review comments, and merge conflicts to the worker responsible for the branch
   - Offers optional hosted workspaces for running agents in the cloud
 usage:
   interfaces:
-    - desktop application
-    - embedded terminal
-    - structured chat
-    - local browser preview
+    - desktop
   installation:
     - official desktop download
     - Homebrew cask on macOS
@@ -69,19 +59,14 @@ status:
   latest_release: v0.15.3
   latest_release_at: 2026-11-16
 strengths:
-  - Keeps parallel agent work isolated while exposing live implementation and
-    review context
+  - Keeps parallel agent work isolated while exposing live implementation and review context
   - Connects high-level project planning to independently inspectable workers
 caveats:
-  - Users must install and authorize their chosen external coding-agent
-    harnesses
-  - The release feed mixes stable and nightly tags; v0.15.3 is the newest
-    stable release
-  - Agent autonomy still requires repository, credential, and execution
-    permissions to be configured safely
+  - Users must install and authorize their chosen external coding-agent harnesses
+  - The release feed mixes stable and nightly tags; v0.15.3 is the newest stable release
+  - Agent autonomy still requires repository, credential, and execution permissions to be configured safely
   - Worker, chat, and reviewer capabilities vary by agent adapter
-  - Optional hosted workspaces store the code and worktree in the cloud. Usage
-    analytics have a documented opt-out
+  - Optional hosted workspaces store the code and worktree in the cloud. Usage analytics have a documented opt-out
 sources:
   - https://raw.githubusercontent.com/OrchestratorInc/agent-orchestrator/69f6f7054406b8c1308929ff6a631714c4f517bf/README.md
   - https://raw.githubusercontent.com/OrchestratorInc/agent-orchestrator/69f6f7054406b8c1308929ff6a631714c4f517bf/LICENSE

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:tinyhumansai/openhuman
 research:
   state: complete
@@ -17,34 +17,29 @@ classification:
     - llms
     - mcp
     - local-first
-    - desktop-app
-    - web-ui
     - automation
+  ecosystems: []
 project:
   name: OpenHuman
   kind: application
-  summary: An early-beta agent harness for desktop, terminal, headless, and embedded
-    Rust use, with persistent memory, workflow graphs, tools, and integrations.
+  summary: An early-beta agent harness for desktop, terminal, headless, and embedded Rust use, with persistent memory, workflow graphs, tools, and integrations.
   best_for:
     - Individuals who want a local desktop agent with durable personal context
     - Users who want to review agent-proposed workflows and multi-agent runs
-    - Rust developers embedding agents or running multiple agents from a headless
-      service
+    - Rust developers embedding agents or running multiple agents from a headless service
 key_features:
-  - Recalls relevant context from files, repositories, feeds, and apps through a
-    configurable memory engine
+  - Recalls relevant context from files, repositories, feeds, and apps through a configurable memory engine
   - Runs checkpointed agent workflows and provides a Rust API for embedding agents
-  - Runs durable workflow graphs with cron, event, or manual triggers and approval
-    steps
+  - Runs durable workflow graphs with cron, event, or manual triggers and approval steps
   - Includes web search, scraping, browser, coding, voice, and media-generation tools
   - Supports OAuth integrations, MCP servers, skills, and messaging channels
   - Offers encrypted on-device data, OS-keyring secrets, and a local-only privacy mode
 usage:
   interfaces:
-    - desktop GUI
-    - terminal app
-    - headless server
-    - Rust library
+    - tui
+    - desktop
+    - sdk
+    - api
   installation:
     - official release installers
     - Homebrew
@@ -65,27 +60,21 @@ technology:
 license:
   spdx: GPL-3.0
   name: GNU General Public License v3.0
-  notes: "Strong copyleft: distributing modified or combined covered work requires
-    corresponding source and GPLv3 licensing; it is unsuitable for incorporating the
-    covered code into proprietary programs."
+  notes: "Strong copyleft: distributing modified or combined covered work requires corresponding source and GPLv3 licensing; it is unsuitable for incorporating the covered code into proprietary programs."
 status:
   lifecycle: experimental
   archived: false
   latest_release: v0.64.15
   latest_release_at: 2026-10-09
 strengths:
-  - Combines memory, orchestration, research, and workflow tools in one desktop
-    product
+  - Combines memory, orchestration, research, and workflow tools in one desktop product
   - Keeps its stated memory store and privacy mode on the user's device
   - Offers native installers across macOS, Windows, and major Linux paths
 caveats:
   - The project labels itself early beta and warns users to expect rough edges
-  - Source development requires Node.js, pnpm, Rust, CMake, Ninja, and desktop
-    prerequisites
-  - The feed includes CI validation tags alongside the separately versioned OpenHuman
-    product releases
-  - Many integrations and model-powered features require external accounts or
-    providers
+  - Source development requires Node.js, pnpm, Rust, CMake, Ninja, and desktop prerequisites
+  - The feed includes CI validation tags alongside the separately versioned OpenHuman product releases
+  - Many integrations and model-powered features require external accounts or providers
 sources:
   - https://raw.githubusercontent.com/tinyhumansai/openhuman/7c3ae314275337b9a9cd1c88f3e8ed16b0843e3b/README.md
   - https://raw.githubusercontent.com/tinyhumansai/openhuman/7c3ae314275337b9a9cd1c88f3e8ed16b0843e3b/INSTALL.md

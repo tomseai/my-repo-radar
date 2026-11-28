@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:DrCatHicks/informed-patient
 research:
   state: complete
@@ -8,13 +8,18 @@ research:
   confidence: high
 classification:
   primary_category: "productivity-and-content"
-  topics: [agent-skills, llms, web-search, document-processing]
+  topics:
+    - agent-skills
+    - llms
+    - web-search
+    - document-processing
+  ecosystems:
+    - claude-code
 project:
   name: Informed Patient
-  kind: plugin
+  kind: skill-or-plugin
   summary: >-
-    A Claude skill that structures research and an evidence review around a
-    person's health question for discussion with their healthcare team.
+    A Claude skill that structures research and an evidence review around a person's health question for discussion with their healthcare team.
   best_for:
     - Organizing health research questions before a healthcare appointment
 key_features:
@@ -22,12 +27,13 @@ key_features:
   - Structured or exploratory evidence search modes
   - Evidence review with sources, limitations, and questions for clinicians
 usage:
-  interfaces: [Claude Code plugin, Claude Desktop or Web skill]
-  installation: [Claude Code plugin marketplace, skill ZIP upload]
+  interfaces:
+    - agent-integration
+  installation: [ Claude Code plugin marketplace, skill ZIP upload ]
   setup: low
 technology:
   languages: []
-  notable_components: [Claude]
+  notable_components: [ Claude ]
 license:
   spdx: CC-BY-4.0
   name: Creative Commons Attribution 4.0 International

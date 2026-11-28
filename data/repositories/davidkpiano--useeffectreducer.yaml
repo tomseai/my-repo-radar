@@ -8,22 +8,18 @@ analysis:
       - react
     topics:
       - frontend-development
-      - libraries
     use_cases:
       - build-web-applications
   evidence:
-    - {"claim":"Primary purpose for the frontend-and-ui category: A React hook that lets reducers describe effects alongside state transitions and executes the queued effects after React commits the state.","source_type":"repository-file","url":"https://raw.githubusercontent.com/davidkpiano/useEffectReducer/baf1dad15fc64ec78842c710b66e620d6236cec9/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: A React hook that lets reducers describe effects alongside state
-        transitions and executes the queued effects after React commits the
-        state.
+    - { "claim": "Primary purpose for the frontend-and-ui category: A React hook that lets reducers describe effects alongside state transitions and executes the queued effects after React commits the state.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/davidkpiano/useEffectReducer/baf1dad15fc64ec78842c710b66e620d6236cec9/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: A React hook that lets reducers describe effects alongside state transitions and executes the queued effects after React commits the state.
       source_type: repository-file
       url: https://raw.githubusercontent.com/davidkpiano/useEffectReducer/baf1dad15fc64ec78842c710b66e620d6236cec9/README.md
       checked_at: 2026-11-22
       confidence: high
   state: complete
   summary:
-    one_line: A React hook that lets reducers describe effects alongside state
-      transitions and executes the queued effects after React commits the state.
+    one_line: A React hook that lets reducers describe effects alongside state transitions and executes the queued effects after React commits the state.
     why_useful: React developers coordinating asynchronous effects with reducer events
 curation:
   confidence: null

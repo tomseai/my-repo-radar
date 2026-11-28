@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:coderamp-labs/gitingest
 research:
   state: complete
@@ -10,16 +10,15 @@ classification:
   primary_category: "context-and-memory"
   topics:
     - llms
-    - cli
     - git
     - document-processing
     - self-hosted
+  ecosystems: []
 project:
   name: gitingest
-  kind: cli
+  kind: application
   summary: >-
-    A Python CLI and library that converts local or GitHub-hosted Git
-    repositories into prompt-friendly text digests for LLM workflows.
+    A Python CLI and library that converts local or GitHub-hosted Git repositories into prompt-friendly text digests for LLM workflows.
   best_for:
     - Preparing repository context for an LLM prompt
     - Generating a text digest from a local directory or GitHub URL
@@ -31,9 +30,9 @@ key_features:
   - Can write a digest file or send output to standard output
 usage:
   interfaces:
-    - command line
-    - Python API
-    - hosted web application
+    - cli
+    - web
+    - sdk
   installation:
     - pip or pipx
     - Docker or Docker Compose for self-hosting

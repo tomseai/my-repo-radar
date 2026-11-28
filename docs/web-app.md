@@ -36,11 +36,15 @@ TypeScript before building. After changes to canonical YAML, run
 - Topic links on a repository navigate directly to that repository in the
   topic view. Category and popular-topic navigation start a fresh view.
 - Search uses all words, case-insensitively, against the generated search text,
-  including aliases. Relevance sorting favors names and summaries. The first
+  including aliases, ecosystems and raw GitHub tags. Relevance sorting favors names and summaries. The first
   version deliberately does not add typo tolerance or a search service.
-- Filters intersect: category, topic, language, technology, SPDX license,
+- Filters intersect: category, topic, ecosystem, interface, language, technology, SPDX license,
   project kind, lifecycle, archive status, and research state. Facet counts
   describe the full catalog, not the currently narrowed result set.
+- Topic, ecosystem and project kind are the primary filters. Interface, language
+  and license are under More filters. Ecosystem links in details preserve repo focus.
+- Author-supplied GitHub tags appear separately in details, linking to GitHub.
+  They are searchable but do not populate the reviewed taxonomy filters.
 - Unknown SPDX values remain unknown; mixed-license projects are not treated
   as permissively licensed. Read the detail's license scope before choosing.
 - Sorting supports name, relevance, stars, last GitHub push, and last review.

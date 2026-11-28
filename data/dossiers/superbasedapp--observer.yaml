@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:superbasedapp/observer
 research:
   state: complete
@@ -17,32 +17,27 @@ classification:
     - cost-management
     - local-first
     - mcp
-    - cli
-    - web-ui
+  ecosystems: []
 project:
   name: SuperBased Observer
   kind: application
   summary: >-
-    A local-first observability and cost-attribution tool for AI coding
-    activity, with a CLI, dashboard, provider proxy, MCP server, terminals, and
-    optional team rollups.
+    A local-first observability and cost-attribution tool for AI coding activity, with a CLI, dashboard, provider proxy, MCP server, terminals, and optional team rollups.
   best_for:
     - Developers reconciling token use and cost across many AI coding tools
-    - Teams that want local capture before selectively enabling shared
-      observability
+    - Teams that want local capture before selectively enabling shared observability
 key_features:
   - Normalizes local session data from dozens of coding-agent tools
   - Captures provider-returned token counts and pricing through an optional proxy
-  - Offers local usage reports, dashboard, terminals, CLI, MCP, traces, and
-    guardrails
+  - Offers local usage reports, dashboard, terminals, CLI, MCP, traces, and guardrails
   - Shows estimated next-message costs and usage-limit gauges for proxied sessions
   - Stores data locally by default with opt-in team and OpenTelemetry paths
 usage:
   interfaces:
-    - command-line interface
-    - local web dashboard
-    - MCP server
-    - API proxy
+    - cli
+    - web
+    - agent-integration
+    - api
   installation:
     - npx one-shot report
     - VS Code extension
@@ -66,16 +61,12 @@ status:
   latest_release: v1.42.0
   latest_release_at: 2026-11-21
 strengths:
-  - Reconciles multiple local agent formats through one normalized cost and
-    activity view
-  - Keeps standard capture, storage, dashboard, CLI, and MCP paths local by
-    default
+  - Reconciles multiple local agent formats through one normalized cost and activity view
+  - Keeps standard capture, storage, dashboard, CLI, and MCP paths local by default
 caveats:
-  - Provider-grade token accuracy requires routing supported traffic through the
-    local proxy
+  - Provider-grade token accuracy requires routing supported traffic through the local proxy
   - Browser chat adapters need a separately installed browser-capture extension
-  - Team sharing, exports, and guardrails are optional paths requiring
-    deliberate configuration
+  - Team sharing, exports, and guardrails are optional paths requiring deliberate configuration
 sources:
   - https://raw.githubusercontent.com/superbasedapp/observer/234723c1ae32aba73ed541c2f9beb6c7392deb86/README.md
   - https://raw.githubusercontent.com/superbasedapp/observer/234723c1ae32aba73ed541c2f9beb6c7392deb86/LICENSE

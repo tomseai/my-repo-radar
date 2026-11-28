@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:best-of-ai/best-of-ai
 research:
   state: complete
@@ -9,36 +9,27 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - curated-lists
     - llms
     - ai-agents
     - reference
     - web
+  ecosystems: []
 project:
   name: Best of AI
   kind: curated-list
   summary: >-
-    A community-maintained directory and companion website that organizes AI
-    tools by category, professional role, and a maintainer-defined leaderboard.
+    A community-maintained directory and companion website that organizes AI tools by category, professional role, and a maintainer-defined leaderboard.
   best_for:
     - Browsing categorized AI-tool listings and linked tool reviews
-    - Suggesting a new listing or correcting a directory entry through an issue
-      or pull request
+    - Suggesting a new listing or correcting a directory entry through an issue or pull request
 key_features:
   - Generated Markdown indexes in multiple languages, with AI tools grouped by category
-  - A leaderboard and category listings that link to individual review pages on
-    the companion website
-  - Role-oriented tool collections for professionals such as developers,
-    designers, and marketers
-  - Contribution instructions for English tool records, translations, categories, corrections, and
-    issue-based submissions
-  - GitHub workflows for GitHub Pages deployment, README regeneration, and
-    issue-submission review
+  - A leaderboard and category listings that link to individual review pages on the companion website
+  - Role-oriented tool collections for professionals such as developers, designers, and marketers
+  - Contribution instructions for English tool records, translations, categories, corrections, and issue-based submissions
+  - GitHub workflows for GitHub Pages deployment, README regeneration, and issue-submission review
 usage:
-  interfaces:
-    - Markdown directory
-    - Website
-    - GitHub repository
+  interfaces: []
   installation:
     - Browse README.md or bestofai.io
     - Open an issue or submit a pull request to propose a listing
@@ -57,29 +48,21 @@ license:
   spdx: null
   name: Repository-wide license not established
   notes: >-
-    The README labels the project MIT, but the retained commit tree is truncated and does not
-    establish a root LICENSE file and the imported GitHub snapshot has no SPDX
-    value; repository-wide reuse terms cannot be independently confirmed.
+    The README labels the project MIT, but the retained commit tree is truncated and does not establish a root LICENSE file and the imported GitHub snapshot has no SPDX value; repository-wide reuse terms cannot be independently confirmed.
 status:
   lifecycle: active
   archived: false
   latest_release: null
   latest_release_at: null
 strengths:
-  - Combines broad category navigation, professional-role groupings, and linked
-    review pages
+  - Combines broad category navigation, professional-role groupings, and linked review pages
   - Documents concrete paths for submissions, corrections, and category changes
-  - Uses automation to regenerate its published Markdown index and deploy the
-    companion static site
+  - Uses automation to regenerate its published Markdown index and deploy the companion static site
 caveats:
-  - Curatorial statements and leaderboard positions are maintainer judgments,
-    not independently verified quality measures
-  - The repository links to third-party tools whose pricing, availability, and
-    claims can change independently
-  - README claims an MIT license, but the retained source bundle does not
-    establish the actual repository-wide license terms
-  - The cached releases feed has no entries, so no latest versioned release can
-    be established
+  - Curatorial statements and leaderboard positions are maintainer judgments, not independently verified quality measures
+  - The repository links to third-party tools whose pricing, availability, and claims can change independently
+  - README claims an MIT license, but the retained source bundle does not establish the actual repository-wide license terms
+  - The cached releases feed has no entries, so no latest versioned release can be established
 sources:
   - https://raw.githubusercontent.com/best-of-ai/best-of-ai/f227635a6d89ca2867c72f33b1a61dbdd105f193/README.md
   - https://raw.githubusercontent.com/best-of-ai/best-of-ai/f227635a6d89ca2867c72f33b1a61dbdd105f193/CONTRIBUTING.md

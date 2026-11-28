@@ -7,18 +7,16 @@ analysis:
       - "typescript"
       - "react"
     topics:
-      - "chat-ui"
-      - "llms"
-      - "web"
+      - chat-ui
+      - llms
+      - web
     use_cases:
       - "build-ai-products"
       - "build-web-applications"
       - "design-interfaces"
   evidence:
-    - {"claim":"Primary purpose for the frontend-and-ui category: A TypeScript and React library for composing production AI chat interfaces from UI primitives and runtime adapters.","source_type":"repository-file","url":"https://raw.githubusercontent.com/assistant-ui/assistant-ui/09540e57cab69ad754c4341c48fe1b85ea199dfe/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "assistant-ui is an open-source TypeScript and React library for
-        production AI chat experiences, with composable chat primitives and
-        integrations for several AI backends."
+    - { "claim": "Primary purpose for the frontend-and-ui category: A TypeScript and React library for composing production AI chat interfaces from UI primitives and runtime adapters.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/assistant-ui/assistant-ui/09540e57cab69ad754c4341c48fe1b85ea199dfe/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "assistant-ui is an open-source TypeScript and React library for production AI chat experiences, with composable chat primitives and integrations for several AI backends."
       source_type: "repository-file"
       url: "https://github.com/assistant-ui/assistant-ui/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -26,8 +24,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "A TypeScript and React library for building AI chat interfaces."
-    why_useful: "It provides composable UI primitives and runtime adapters for
-      production chat experiences."
+    why_useful: "It provides composable UI primitives and runtime adapters for production chat experiences."
 curation:
   confidence: null
   evidence: []

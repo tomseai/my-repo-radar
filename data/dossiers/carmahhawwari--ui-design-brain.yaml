@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:carmahhawwari/ui-design-brain
 research:
   state: complete
@@ -16,15 +16,14 @@ classification:
     - design-systems
     - accessibility
     - frontend-development
+  ecosystems:
+    - cursor
 
 project:
   name: UI Design Brain
-  kind: plugin
+  kind: skill-or-plugin
   summary: >-
-    A Cursor skill and Markdown knowledge pack for AI-assisted UI development,
-    supplying component-specific best practices, layout patterns, aliases,
-    accessibility guidance, design directions, and anti-patterns for more than
-    60 interface components.
+    A Cursor skill and Markdown knowledge pack for AI-assisted UI development, supplying component-specific best practices, layout patterns, aliases, accessibility guidance, design directions, and anti-patterns for more than 60 interface components.
   best_for:
     - Cursor users who want reusable UI design guidance applied while generating interfaces
     - Teams sharing component and layout conventions through a project-local Cursor skill
@@ -38,8 +37,7 @@ key_features:
 
 usage:
   interfaces:
-    - Cursor skill
-    - Markdown reference files
+    - agent-integration
   installation:
     - clone into a personal Cursor skills directory
     - clone into a project .cursor/skills directory

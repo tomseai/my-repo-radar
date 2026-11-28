@@ -6,25 +6,21 @@ analysis:
     technologies:
       - "python"
     topics:
-      - "ai-agents"
-      - "llms"
+      - ai-agents
+      - llms
     use_cases:
       - "build-ai-products"
   evidence:
-    - {"claim":"Primary purpose for the agent-frameworks category: A Python framework for building agents and LLM-powered applications with composable components and standardized interfaces for chat models, embeddings, vector stores, tools, retrievers, and provider integrations; the current package depends on LangGraph for agent orchestration.","source_type":"repository-file","url":"https://raw.githubusercontent.com/langchain-ai/langchain/8ff3cd30eebfe37712a91f11e3f4b61a545e7a37/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "LangChain is a Python framework for building agents and LLM-powered
-        applications with interoperable components and integrations for models,
-        embeddings, vector stores, tools, and retrievers."
+    - { "claim": "Primary purpose for the agent-frameworks category: A Python framework for building agents and LLM-powered applications with composable components and standardized interfaces for chat models, embeddings, vector stores, tools, retrievers, and provider integrations; the current package depends on LangGraph for agent orchestration.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/langchain-ai/langchain/8ff3cd30eebfe37712a91f11e3f4b61a545e7a37/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "LangChain is a Python framework for building agents and LLM-powered applications with interoperable components and integrations for models, embeddings, vector stores, tools, and retrievers."
       source_type: "repository-file"
       url: "https://github.com/langchain-ai/langchain/blob/master/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "complete"
   summary:
-    one_line: "A Python framework for building agents and LLM-powered applications
-      with composable integrations."
-    why_useful: "It provides common interfaces and components for connecting models
-      to data sources, tools, embeddings, and vector stores."
+    one_line: "A Python framework for building agents and LLM-powered applications with composable integrations."
+    why_useful: "It provides common interfaces and components for connecting models to data sources, tools, embeddings, and vector stores."
 curation:
   confidence: null
   evidence: []

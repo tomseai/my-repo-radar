@@ -7,27 +7,22 @@ analysis:
       - "typescript"
       - "nodejs"
     topics:
-      - "cli"
-      - "web"
-      - "open-source"
+      - web
+      - open-source
     use_cases:
       - "improve-developer-workflow"
       - "build-web-applications"
   evidence:
-    - {"claim":"Primary purpose for the developer-tooling category: A local-development CLI that replaces per-app port numbers with stable, named URLs by running a local reverse proxy around existing development commands, with configurable TLS, routing, aliases, and sharing modes.","source_type":"repository-file","url":"https://raw.githubusercontent.com/vercel-labs/portless/6784e585a786a23b557d1291dfc86647587c4ea6/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Portless replaces local development port numbers with stable named URLs,
-        providing CLI commands to proxy development scripts, register aliases,
-        inspect routes, manage HTTPS trust, and handle startup services."
+    - { "claim": "Primary purpose for the developer-tooling category: A local-development CLI that replaces per-app port numbers with stable, named URLs by running a local reverse proxy around existing development commands, with configurable TLS, routing, aliases, and sharing modes.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/vercel-labs/portless/6784e585a786a23b557d1291dfc86647587c4ea6/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Portless replaces local development port numbers with stable named URLs, providing CLI commands to proxy development scripts, register aliases, inspect routes, manage HTTPS trust, and handle startup services."
       source_type: "repository-file"
       url: "https://github.com/vercel-labs/portless/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "A developer tool for assigning stable named URLs to local development
-      services."
-    why_useful: "It proxies dev servers and manages local routes, HTTPS trust,
-      aliases, and service lifecycle from the command line."
+    one_line: "A developer tool for assigning stable named URLs to local development services."
+    why_useful: "It proxies dev servers and manages local routes, HTTPS trust, aliases, and service lifecycle from the command line."
 curation:
   confidence: null
   evidence: []

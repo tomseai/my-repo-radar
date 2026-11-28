@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:rtk-ai/rtk
 research:
   state: complete
@@ -10,43 +10,32 @@ classification:
   primary_category: "context-and-memory"
   topics:
     - coding-agents
-    - cli
     - context-engineering
     - token-usage
     - developer-productivity
     - git
     - testing
+  ecosystems:
+    - claude-code
+    - codex
 project:
   name: RTK
-  kind: cli
-  summary: A Rust command-line tool that compresses coding-agent command output
-    and tracks estimated token savings. Optional pipelines can extend
-    filtering or route selected work through other models.
+  kind: application
+  summary: A Rust command-line tool that compresses coding-agent command output and tracks estimated token savings. Optional pipelines can extend filtering or route selected work through other models.
   best_for:
-    - Coding-agent users who want more compact shell-command context without
-      changing their normal developer commands
-    - Teams that want local token-savings analytics and configurable
-      command-output filtering
+    - Coding-agent users who want more compact shell-command context without changing their normal developer commands
+    - Teams that want local token-savings analytics and configurable command-output filtering
 key_features:
-  - Filters, groups, truncates, and deduplicates output from more than 100
-    supported developer commands
-  - Provides compact wrappers for files, Git and GitHub CLI, tests, builds,
-    linters, containers, cloud, and data commands
-  - Installs hooks, plugins, or rules for supported coding assistants to
-    rewrite eligible shell commands automatically
-  - Stores token-savings history and exposes gain, session, and discovery
-    analytics commands
-  - Saves full command output on configured failures so an agent can inspect
-    it without rerunning the command
-  - Supports optional pipelines for agent-specific tool filtering, model
-    routing, and API traffic processing
+  - Filters, groups, truncates, and deduplicates output from more than 100 supported developer commands
+  - Provides compact wrappers for files, Git and GitHub CLI, tests, builds, linters, containers, cloud, and data commands
+  - Installs hooks, plugins, or rules for supported coding assistants to rewrite eligible shell commands automatically
+  - Stores token-savings history and exposes gain, session, and discovery analytics commands
+  - Saves full command output on configured failures so an agent can inspect it without rerunning the command
+  - Supports optional pipelines for agent-specific tool filtering, model routing, and API traffic processing
 usage:
   interfaces:
-    - CLI
-    - coding-agent hooks
-    - coding-agent plugins
-    - agent instruction and rule files
-    - local analytics commands
+    - cli
+    - agent-integration
   installation:
     - Homebrew
     - winget
@@ -66,39 +55,23 @@ technology:
 license:
   spdx: Apache-2.0
   name: Apache License 2.0
-  notes: The CLI is Apache-2.0. The linked engine is BUSL-1.1 with an additional
-    grant for production use within the CLI. The separately distributed proxy
-    is BUSL-1.1, and standalone engine reuse is restricted before its change
-    date.
+  notes: The CLI is Apache-2.0. The linked engine is BUSL-1.1 with an additional grant for production use within the CLI. The separately distributed proxy is BUSL-1.1, and standalone engine reuse is restricted before its change date.
 status:
   lifecycle: active
   archived: false
   latest_release: v1.2.1
   latest_release_at: 2026-11-19
 strengths:
-  - Reduces command-output noise at the command boundary while preserving an
-    explicit path to full failure output
-  - Covers a broad set of everyday development commands and several
-    coding-assistant integration styles
-  - Provides local tracking and configuration rather than requiring a hosted
-    optimization service
+  - Reduces command-output noise at the command boundary while preserving an explicit path to full failure output
+  - Covers a broad set of everyday development commands and several coding-assistant integration styles
+  - Provides local tracking and configuration rather than requiring a hosted optimization service
 caveats:
-  - GitHub identifies v1.2.1 as the latest stable release. The retained feed
-    also includes development prereleases and the default-branch manifest uses
-    a separate version number.
-  - Automatic rewriting applies only to the integration tier supported by each
-    agent; instruction-file integrations such as Codex depend on the model
-    following the generated instructions
-  - Hooks operate on shell commands, so built-in assistant tools such as
-    Claude Code Read, Grep, and Glob bypass the automatic rewrite path
-  - Another unrelated project uses the rtk crate name; the documentation
-    recommends an explicit Git-based Cargo installation to avoid installing
-    the wrong tool
-  - Telemetry is disabled by default and requires opt-in, but users who enable
-    it should review the documented aggregate usage fields and retention
-    behavior
-  - Pipeline capabilities vary by agent, and pipelines can transmit content to
-    configured model providers
+  - GitHub identifies v1.2.1 as the latest stable release. The retained feed also includes development prereleases and the default-branch manifest uses a separate version number.
+  - Automatic rewriting applies only to the integration tier supported by each agent; instruction-file integrations such as Codex depend on the model following the generated instructions
+  - Hooks operate on shell commands, so built-in assistant tools such as Claude Code Read, Grep, and Glob bypass the automatic rewrite path
+  - Another unrelated project uses the rtk crate name; the documentation recommends an explicit Git-based Cargo installation to avoid installing the wrong tool
+  - Telemetry is disabled by default and requires opt-in, but users who enable it should review the documented aggregate usage fields and retention behavior
+  - Pipeline capabilities vary by agent, and pipelines can transmit content to configured model providers
 sources:
   - https://raw.githubusercontent.com/rtk-ai/rtk/b8cb15167268b7a27519b84f79e53c4cb742bafe/README.md
   - https://raw.githubusercontent.com/rtk-ai/rtk/b8cb15167268b7a27519b84f79e53c4cb742bafe/Cargo.toml

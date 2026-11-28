@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:BoundaryML/baml
 research:
   state: complete
@@ -13,35 +13,27 @@ classification:
     - llms
     - code-generation
     - api-development
-    - cli
     - developer-productivity
-    - libraries
+  ecosystems: []
 project:
   name: BAML
-  kind: other
-  summary: A statically typed programming language and toolchain for defining
-    reliable agent and LLM programs, with runtime-preserved types, analyzed
-    errors, filesystem modules, standalone execution, and generated clients for
-    multiple host languages.
+  kind: language
+  summary: A statically typed programming language and toolchain for defining reliable agent and LLM programs, with runtime-preserved types, analyzed errors, filesystem modules, standalone execution, and generated clients for multiple host languages.
   best_for:
-    - Teams that want typed, versionable LLM and agent definitions outside
-      application code
-    - Polyglot projects that need one agent schema callable from Python,
-      TypeScript, Go, or other hosts
+    - Teams that want typed, versionable LLM and agent definitions outside application code
+    - Polyglot projects that need one agent schema callable from Python, TypeScript, Go, or other hosts
 key_features:
-  - Uses a TypeScript-like syntax with Rust-style static typing and no
-    unrestricted any type
+  - Uses a TypeScript-like syntax with Rust-style static typing and no unrestricted any type
   - Preserves types at runtime and statically analyzes typed errors
   - Organizes modules and namespaces through the filesystem
   - Runs programs standalone or generates bindings for multiple host languages
   - Includes a CLI, language server, IDE integration, compiler, and runtime
-  - Includes a standard library and built-in tests and evaluations for agent
-    programs
+  - Includes a standard library and built-in tests and evaluations for agent programs
 usage:
   interfaces:
-    - CLI
-    - generated language clients
-    - IDE extension
+    - cli
+    - ide
+    - sdk
   installation:
     - Homebrew package
     - generated SDK packages
@@ -60,27 +52,20 @@ technology:
 license:
   spdx: Apache-2.0
   name: Apache License 2.0
-  notes: Permits use, modification, and distribution subject to license and notice
-    requirements, with an express patent grant and trademark exclusions.
+  notes: Permits use, modification, and distribution subject to license and notice requirements, with an express patent grant and trademark exclusions.
 status:
   lifecycle: active
   archived: false
   latest_release: 0.226.3
   latest_release_at: 2026-10-28
 strengths:
-  - Makes LLM-facing contracts explicit and reusable across several application
-    languages
-  - Combines compiler checks, runtime validation, client generation, and editor
-    tooling
-  - The retained changelog provides a stable release independently of noisy
-    nightly feeds
+  - Makes LLM-facing contracts explicit and reusable across several application languages
+  - Combines compiler checks, runtime validation, client generation, and editor tooling
+  - The retained changelog provides a stable release independently of noisy nightly feeds
 caveats:
-  - Adopting BAML adds a dedicated language, compiler, generated artifacts, and
-    build step
-  - The retained changelog and engine workspace identify 0.226.3; the GitHub
-    feed is dominated by BAML Language nightly and source builds
-  - Host-language coverage and individual generated SDK behavior should be
-    checked for the target stack
+  - Adopting BAML adds a dedicated language, compiler, generated artifacts, and build step
+  - The retained changelog and engine workspace identify 0.226.3; the GitHub feed is dominated by BAML Language nightly and source builds
+  - Host-language coverage and individual generated SDK behavior should be checked for the target stack
 sources:
   - https://raw.githubusercontent.com/BoundaryML/baml/ae11385a781c2b61a13fde186962132bbf1835fc/README.md
   - https://raw.githubusercontent.com/BoundaryML/baml/ae11385a781c2b61a13fde186962132bbf1835fc/LICENSE

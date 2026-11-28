@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:vercel-labs/native
 research:
   state: complete
@@ -16,12 +16,12 @@ classification:
     - agent-skills
     - automation
     - developer-productivity
+  ecosystems: []
 project:
   name: Native SDK
   kind: framework
   summary: >-
-    A declarative toolkit for compiling TypeScript-authored desktop interfaces
-    to native executables, with optional embedded web content.
+    A declarative toolkit for compiling TypeScript-authored desktop interfaces to native executables, with optional embedded web content.
   best_for:
     - Developers building lightweight native desktop applications from TypeScript
     - Agent-driven UI workflows that benefit from deterministic record and replay
@@ -32,9 +32,9 @@ key_features:
   - Supports Zig cores and optional embedded web content
 usage:
   interfaces:
-    - command-line interface
-    - TypeScript SDK
-    - agent automation server
+    - cli
+    - sdk
+    - api
   installation:
     - npm install -g @native-sdk/cli
     - source checkout
@@ -56,14 +56,11 @@ status:
   latest_release: v0.11.1
   latest_release_at: 2026-11-09
 strengths:
-  - Targets genuinely native binaries while retaining a TypeScript authoring
-    experience
+  - Targets genuinely native binaries while retaining a TypeScript authoring experience
   - Includes testing and automation workflows
 caveats:
-  - macOS support is the deepest; Linux and Windows are less mature and mobile
-    support is experimental
-  - The project is pre-1.0 and its custom UI model differs from browser
-    frameworks
+  - macOS support is the deepest; Linux and Windows are less mature and mobile support is experimental
+  - The project is pre-1.0 and its custom UI model differs from browser frameworks
 sources:
   - https://raw.githubusercontent.com/vercel-labs/native/4d47c2cfcd256e7835a31342058cb321d5c75217/README.md
   - https://raw.githubusercontent.com/vercel-labs/native/4d47c2cfcd256e7835a31342058cb321d5c75217/LICENSE

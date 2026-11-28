@@ -17,6 +17,8 @@ An educational React recreation of a TunnelBear-inspired login form with a bear 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-addyosmani--tunnel-bear-login)
 - **Topics:** [Web](../topics/web.md#repo-addyosmani--tunnel-bear-login) | [Frontend Development](../topics/frontend-development.md#repo-addyosmani--tunnel-bear-login) | [Forms](../topics/forms.md#repo-addyosmani--tunnel-bear-login) | [UI Components](../topics/ui-components.md#repo-addyosmani--tunnel-bear-login)
 - **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** None established
 - **Best for:** Studying a compact, animated React form implementation; Prototyping playful input-state feedback in a Vite web application
 - **Languages:** TypeScript, JavaScript
 - **License:** No open-source license declared

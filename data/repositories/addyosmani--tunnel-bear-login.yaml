@@ -7,24 +7,20 @@ analysis:
       - "typescript"
       - "react"
     topics:
-      - "web"
+      - web
     use_cases:
       - "design-interfaces"
   evidence:
-    - {"claim":"Primary purpose for the frontend-and-ui category: An educational React recreation of a TunnelBear-inspired login form with a bear animation that responds to email and password-field interactions.","source_type":"repository-file","url":"https://raw.githubusercontent.com/addyosmani/tunnel-bear-login/20350e012bd7f0665962a460a07dff8bfc058494/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "Tunnel Bear Login Animation is an educational React, TypeScript,
-        Tailwind CSS, and Vite recreation of an animated login form, including
-        input-responsive bear animations."
+    - { "claim": "Primary purpose for the frontend-and-ui category: An educational React recreation of a TunnelBear-inspired login form with a bear animation that responds to email and password-field interactions.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/addyosmani/tunnel-bear-login/20350e012bd7f0665962a460a07dff8bfc058494/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "Tunnel Bear Login Animation is an educational React, TypeScript, Tailwind CSS, and Vite recreation of an animated login form, including input-responsive bear animations."
       source_type: "repository-file"
       url: "https://github.com/addyosmani/tunnel-bear-login/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "An educational React recreation of an animated TunnelBear-inspired
-      login form."
-    why_useful: "It demonstrates component-based interactive form animation and
-      focused visual-state handling."
+    one_line: "An educational React recreation of an animated TunnelBear-inspired login form."
+    why_useful: "It demonstrates component-based interactive form animation and focused visual-state handling."
 curation:
   confidence: null
   evidence: []

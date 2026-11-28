@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:VoltAgent/voltagent
 research:
   state: complete
@@ -20,35 +20,27 @@ classification:
     - observability
     - evaluation
     - open-source
+  ecosystems: []
 project:
   name: voltagent
   kind: framework
   summary: >-
-    A TypeScript agent framework for building agents, multi-step workflows,
-    tools, memory, and provider integrations, accompanied by the VoltOps console
-    for observing, operating, and deploying agent workloads.
+    A TypeScript agent framework for building agents, multi-step workflows, tools, memory, and provider integrations, accompanied by the VoltOps console for observing, operating, and deploying agent workloads.
   best_for:
-    - TypeScript teams that want code-first agent and workflow primitives with
-      provider flexibility
-    - Teams that want to pair an agent runtime with optional tracing,
-      evaluation, and operations tooling
+    - TypeScript teams that want code-first agent and workflow primitives with provider flexibility
+    - Teams that want to pair an agent runtime with optional tracing, evaluation, and operations tooling
 key_features:
-  - Defines typed agents with roles, tools, memory, model providers, and server
-    integration through @voltagent/core
-  - Builds declarative multi-step workflows, including supervisor-managed teams
-    of specialized sub-agents
-  - Connects Zod-typed tools and Model Context Protocol servers with lifecycle
-    hooks and cancellation
-  - Supports durable memory, retrieval and RAG, resumable streaming, voice
-    providers, guardrails, and evaluation suites
-  - Scaffolds projects with create-voltagent-app and offers VoltOps features for
-    traces, logs, dashboards, prompts, deployment, and monitoring
+  - Defines typed agents with roles, tools, memory, model providers, and server integration through @voltagent/core
+  - Builds declarative multi-step workflows, including supervisor-managed teams of specialized sub-agents
+  - Connects Zod-typed tools and Model Context Protocol servers with lifecycle hooks and cancellation
+  - Supports durable memory, retrieval and RAG, resumable streaming, voice providers, guardrails, and evaluation suites
+  - Scaffolds projects with create-voltagent-app and offers VoltOps features for traces, logs, dashboards, prompts, deployment, and monitoring
 usage:
   interfaces:
-    - TypeScript library
-    - project-creation CLI
-    - local HTTP server
-    - web operations console
+    - cli
+    - web
+    - sdk
+    - api
   installation:
     - npm create voltagent-app
     - npm packages
@@ -64,28 +56,20 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive license; retain the copyright and permission notice in copies
-    or substantial portions.
+  notes: Permissive license; retain the copyright and permission notice in copies or substantial portions.
 status:
   lifecycle: active
   archived: false
   latest_release: '@voltagent/core@2.11.1'
   latest_release_at: 2026-11-04
 strengths:
-  - Combines code-first agent composition, workflows, tools, MCP, and provider
-    flexibility in one TypeScript ecosystem
-  - Includes explicit support for durable memory, streaming, RAG, guardrails,
-    and evaluation rather than treating them as external examples
-  - The optional VoltOps layer supplies a clear path from local development to
-    operational visibility
+  - Combines code-first agent composition, workflows, tools, MCP, and provider flexibility in one TypeScript ecosystem
+  - Includes explicit support for durable memory, streaming, RAG, guardrails, and evaluation rather than treating them as external examples
+  - The optional VoltOps layer supplies a clear path from local development to operational visibility
 caveats:
-  - VoltOps is a distinct platform layer; teams should assess its cloud or
-    self-hosted operational fit separately from the MIT-licensed framework
-  - The repository is a large pnpm, Lerna, and Nx monorepo, which adds
-    contributor and source-build complexity
-  - Releases are independently versioned packages; @voltagent/core@2.11.1 is the
-    newest primary framework release in the retained feed, not a single
-    repository-wide version
+  - VoltOps is a distinct platform layer; teams should assess its cloud or self-hosted operational fit separately from the MIT-licensed framework
+  - The repository is a large pnpm, Lerna, and Nx monorepo, which adds contributor and source-build complexity
+  - Releases are independently versioned packages; @voltagent/core@2.11.1 is the newest primary framework release in the retained feed, not a single repository-wide version
 sources:
   - https://raw.githubusercontent.com/VoltAgent/voltagent/e9fc599f6059afcd88b34f2bfc50d0d1d6a0877c/README.md
   - https://raw.githubusercontent.com/VoltAgent/voltagent/e9fc599f6059afcd88b34f2bfc50d0d1d6a0877c/SECURITY.md

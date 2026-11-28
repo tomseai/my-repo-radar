@@ -6,14 +6,13 @@ analysis:
     technologies:
       - "javascript"
     topics:
-      - "web"
+      - web
     use_cases:
       - "build-web-applications"
       - "design-interfaces"
   evidence:
-    - {"claim":"Primary purpose for the productivity-and-content category: An HTML presentation framework for authoring and presenting browser-based slide decks with a JavaScript API and optional plugins.","source_type":"repository-file","url":"https://raw.githubusercontent.com/hakimel/reveal.js/e240e175232fa2de660a02bc0d7bf5f655b159bb/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "reveal.js is an open-source HTML presentation framework with features
-        including Markdown support, PDF export, speaker notes, and an API."
+    - { "claim": "Primary purpose for the productivity-and-content category: An HTML presentation framework for authoring and presenting browser-based slide decks with a JavaScript API and optional plugins.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/hakimel/reveal.js/e240e175232fa2de660a02bc0d7bf5f655b159bb/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "reveal.js is an open-source HTML presentation framework with features including Markdown support, PDF export, speaker notes, and an API."
       source_type: "repository-file"
       url: "https://github.com/hakimel/reveal.js/blob/master/README.md"
       checked_at: "2026-07-19"
@@ -21,8 +20,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "HTML presentation framework for web-based slide decks."
-    why_useful: "It provides presentation authoring and rendering features for
-      browser-delivered slides."
+    why_useful: "It provides presentation authoring and rendering features for browser-delivered slides."
 curation:
   confidence: null
   evidence: []

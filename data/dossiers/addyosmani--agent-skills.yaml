@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:addyosmani/agent-skills
 research:
   state: complete
@@ -17,34 +17,27 @@ classification:
     - testing
     - code-review
     - developer-productivity
+  ecosystems:
+    - claude-code
+    - gemini-cli
 project:
   name: Agent Skills
-  kind: curated-list
+  kind: skill-or-plugin
   summary: >-
-    An MIT-licensed engineering workflow pack with 26 reusable agent skills,
-    specialist review personas, shared checklists, and host-specific lifecycle
-    commands.
+    An MIT-licensed engineering workflow pack with 26 reusable agent skills, specialist review personas, shared checklists, and host-specific lifecycle commands.
   best_for:
-    - Adding reusable, verification-oriented development workflows to compatible
-      coding agents
-    - Selecting focused skills for specification, planning, implementation,
-      testing, review, and shipping
+    - Adding reusable, verification-oriented development workflows to compatible coding agents
+    - Selecting focused skills for specification, planning, implementation, testing, review, and shipping
 key_features:
-  - 26 skills covering specification, planning, implementation, verification,
-    review, shipping, and skill selection
-  - Lifecycle commands through supported host adapters, including 10 command
-    wrappers for Claude Code and Gemini CLI
+  - 26 skills covering specification, planning, implementation, verification, review, shipping, and skill selection
+  - Lifecycle commands through supported host adapters, including 10 command wrappers for Claude Code and Gemini CLI
   - Five specialist personas and seven shared reference checklists
-  - Structured workflow files with verification gates and reusable process
-    guidance
-  - Repository evaluation tooling for checking skill structure, routing, and
-    behavior
+  - Structured workflow files with verification gates and reusable process guidance
+  - Repository evaluation tooling for checking skill structure, routing, and behavior
 usage:
   interfaces:
-    - Markdown skill files
-    - CLI installation
-    - Native agent plugins
-    - Slash commands
+    - cli
+    - agent-integration
   installation:
     - Skills CLI package
     - Native agent marketplace or plugin installation
@@ -61,26 +54,20 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive license; reuse, modification, distribution, and sublicensing
-    are permitted with the copyright notice.
+  notes: Permissive license; reuse, modification, distribution, and sublicensing are permitted with the copyright notice.
 status:
   lifecycle: active
   archived: false
   latest_release: 0.6.17
   latest_release_at: "2026-11-18"
 strengths:
-  - Covers the development lifecycle with explicit workflows and verification
-    gates rather than generic prompts
-  - Supports both broad installation through the Skills CLI and documented
-    integrations for several coding agents
-  - Combines skills with targeted review personas, shared checklists, and
-    evaluation tooling
+  - Covers the development lifecycle with explicit workflows and verification gates rather than generic prompts
+  - Supports both broad installation through the Skills CLI and documented integrations for several coding agents
+  - Combines skills with targeted review personas, shared checklists, and evaluation tooling
 caveats:
   - Workflow selection and enforcement depend on the host agent
-  - Installation and command support vary by host. Some Antigravity CLI versions
-    do not expose legacy command wrappers
-  - Selective installs may omit the shared review material carried by
-    whole-repository installs
+  - Installation and command support vary by host. Some Antigravity CLI versions do not expose legacy command wrappers
+  - Selective installs may omit the shared review material carried by whole-repository installs
 sources:
   - https://raw.githubusercontent.com/addyosmani/agent-skills/8c99fa36d90068c82d547f7c12a9d67a3e95f4ee/README.md
   - https://raw.githubusercontent.com/addyosmani/agent-skills/8c99fa36d90068c82d547f7c12a9d67a3e95f4ee/LICENSE

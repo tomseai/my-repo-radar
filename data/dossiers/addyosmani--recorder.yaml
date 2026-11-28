@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:addyosmani/recorder
 research:
   state: complete
@@ -11,12 +11,12 @@ classification:
   topics:
     - web
     - local-first
+  ecosystems: []
 project:
   name: Record
   kind: application
   summary: >-
-    A browser-hosted screen and camera recorder that captures a tab, window, or
-    screen locally and downloads recordings as WEBM or optionally converted MP4.
+    A browser-hosted screen and camera recorder that captures a tab, window, or screen locally and downloads recordings as WEBM or optionally converted MP4.
   best_for:
     - Creating screen-and-camera recordings in Chrome or Chromium
     - Recording scripted browser demonstrations without installing an application
@@ -29,7 +29,7 @@ key_features:
   - WEBM download or in-browser MP4 conversion with FFmpeg.wasm
 usage:
   interfaces:
-    - Web application
+    - web
   installation:
     - No installation for the hosted web application
     - Yarn dependencies for local development

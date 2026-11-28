@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:ParadevAI/Paradev
 research:
   state: complete
@@ -12,39 +12,33 @@ classification:
     - ai-agents
     - coding-agents
     - parallel-agents
-    - desktop-app
-    - cli
     - agent-development-environments
     - git
     - worktrees
     - mcp
     - code-review
+  ecosystems: []
 project:
   name: Paradev
   kind: application
   summary: >-
-    An open-source workspace for running coding agents in parallel with separate
-    Git worktrees, branches, and terminals, and for reviewing changes and
-    resuming work across devices.
+    An open-source workspace for running coding agents in parallel with separate Git worktrees, branches, and terminals, and for reviewing changes and resuming work across devices.
   best_for:
-    - Developers coordinating several CLI coding agents against the same
-      repository
-    - Teams that want worktree isolation, local review, and remote workspace
-      access
+    - Developers coordinating several CLI coding agents against the same repository
+    - Teams that want worktree isolation, local review, and remote workspace access
 key_features:
-  - Runs agents concurrently with a dedicated worktree, branch, and terminal per
-    task
+  - Runs agents concurrently with a dedicated worktree, branch, and terminal per task
   - Supports local, cloud, and remote-machine workspaces
   - Exposes workflow controls through a CLI, MCP server, and skills
   - Provides mobile and web access for checking agent progress
   - Includes diff, pull request, and merge handling in the app
 usage:
   interfaces:
-    - desktop application
-    - web application
-    - mobile application
-    - CLI
-    - MCP server
+    - cli
+    - web
+    - desktop
+    - mobile
+    - agent-integration
   installation:
     - official macOS download or experimental Linux AppImage
     - self-hosting from source
@@ -63,8 +57,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: The root MIT license requires retaining its copyright and permission
-    notice in copies or substantial portions.
+  notes: The root MIT license requires retaining its copyright and permission notice in copies or substantial portions.
 
 status:
   lifecycle: active
@@ -74,13 +67,11 @@ status:
 
 strengths:
   - Separates concurrent agent tasks with Git worktrees
-  - Combines progress monitoring, terminal access, and Git review in the same
-    workspace
+  - Combines progress monitoring, terminal access, and Git review in the same workspace
   - Supports both local and remote workflows with web and mobile access
 
 caveats:
-  - macOS is the primary desktop target; Linux is experimental and Windows is
-    not yet available. Remote execution depends on the selected environment.
+  - macOS is the primary desktop target; Linux is experimental and Windows is not yet available. Remote execution depends on the selected environment.
   - Worktrees separate files but do not sandbox agent processes.
   - The project was previously named Superset; its CLI retains that name.
   - Agents have separate authentication and installation requirements.

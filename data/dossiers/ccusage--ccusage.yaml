@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:ccusage/ccusage
 research:
   state: complete
@@ -9,22 +9,29 @@ research:
 classification:
   primary_category: "llm-observability"
   topics:
-    - cli
     - coding-agents
     - token-usage
     - cost-management
     - local-first
     - observability
+  ecosystems:
+    - claude-code
+    - codex
+    - opencode
+    - gemini-cli
+    - github-copilot
+    - cline
+    - pi
+    - openclaw
+    - hermes-agent
 project:
   name: ccusage
-  kind: cli
+  kind: application
   summary: >-
-    A local CLI that reads supported coding-agent usage logs and reports token
-    counts, estimated costs, models, and sessions across multiple agents.
+    A local CLI that reads supported coding-agent usage logs and reports token counts, estimated costs, models, and sessions across multiple agents.
   best_for:
     - Developers comparing local usage across supported coding-agent CLIs
-    - Exporting token and estimated-cost reports for personal analysis or
-      automation
+    - Exporting token and estimated-cost reports for personal analysis or automation
 key_features:
   - Unified reports across detected supported coding-agent data sources
   - Source-specific daily, weekly, monthly, and session reports
@@ -34,8 +41,7 @@ key_features:
   - Configurable paths, timezones, report defaults, and offline pricing mode
 usage:
   interfaces:
-    - CLI
-    - JSON output
+    - cli
   installation:
     - bunx, npx, or pnpm dlx
     - Nix run
@@ -52,8 +58,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: The root MIT license requires retaining its copyright and permission
-    notice in copies or substantial portions.
+  notes: The root MIT license requires retaining its copyright and permission notice in copies or substantial portions.
 status:
   lifecycle: active
   archived: false
@@ -64,11 +69,9 @@ strengths:
   - Provides both terminal-oriented reports and machine-readable JSON
   - Separates cache-token accounting and supports offline pricing data
 caveats:
-  - It reports only usage logs from supported coding CLIs that are installed and
-    have local data
+  - It reports only usage logs from supported coding CLIs that are installed and have local data
   - Cost figures are estimates based on token counts and model pricing
-  - Custom data locations require source-specific environment variables or
-    configuration
+  - Custom data locations require source-specific environment variables or configuration
 sources:
   - https://raw.githubusercontent.com/ccusage/ccusage/896c1f623965fd6efaba9f1226fa0c770e90989d/docs/index.md
   - https://raw.githubusercontent.com/ccusage/ccusage/896c1f623965fd6efaba9f1226fa0c770e90989d/docs/guide/getting-started.md

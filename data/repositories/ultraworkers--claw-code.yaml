@@ -8,29 +8,23 @@ analysis:
       - "python"
       - "docker"
     topics:
-      - "ai-agents"
-      - "llms"
-      - "cli"
-      - "open-source"
+      - ai-agents
+      - llms
+      - open-source
     use_cases:
       - "build-ai-products"
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the coding-agents category: A build-from-source Rust implementation of the claw CLI agent harness, explicitly maintained as an agent-managed public exhibit rather than a serious production project.","source_type":"repository-file","url":"https://raw.githubusercontent.com/ultraworkers/claw-code/508b4d862d42a5fa5bde8df5b2d3670f4d4ca324/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Claw Code is a public Rust implementation of the claw CLI agent harness,
-        with commands for prompts, interactive sessions, configuration, and
-        health checks; its maintainers describe the repository as an
-        agent-managed exhibit rather than a production project."
+    - { "claim": "Primary purpose for the coding-agents category: A build-from-source Rust implementation of the claw CLI agent harness, explicitly maintained as an agent-managed public exhibit rather than a serious production project.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/ultraworkers/claw-code/508b4d862d42a5fa5bde8df5b2d3670f4d4ca324/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Claw Code is a public Rust implementation of the claw CLI agent harness, with commands for prompts, interactive sessions, configuration, and health checks; its maintainers describe the repository as an agent-managed exhibit rather than a production project."
       source_type: "repository-file"
       url: "https://github.com/ultraworkers/claw-code/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "A Rust implementation of a CLI agent harness, maintained as an
-      agent-managed public exhibit."
-    why_useful: "It exposes a buildable agent CLI and documents its configuration,
-      session, provider, and parity-harness workflows."
+    one_line: "A Rust implementation of a CLI agent harness, maintained as an agent-managed public exhibit."
+    why_useful: "It exposes a buildable agent CLI and documents its configuration, session, provider, and parity-harness workflows."
 curation:
   confidence: null
   evidence: []
@@ -46,8 +40,7 @@ import:
     archived: false
     created_at: 2026-03-31T08:58:08Z
     default_branch: main
-    description: An agent-managed museum exhibit, built in Rust with Gajae-Code /
-      LazyCodex — developed and maintained with no human intervention.
+    description: An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

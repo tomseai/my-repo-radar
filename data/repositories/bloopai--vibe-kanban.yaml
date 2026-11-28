@@ -8,29 +8,33 @@ analysis:
       - "nodejs"
       - "docker"
     topics:
-      - "ai-agents"
-      - "automation"
-      - "git"
-      - "self-hosted"
+      - ai-agents
+      - automation
+      - git
+      - self-hosted
     use_cases:
       - "improve-developer-workflow"
       - "collaborate-on-work"
   evidence:
-    - {"claim":"Primary purpose for the agent-workspaces category: A sunsetting Kanban workspace for planning coding-agent work, running agents in isolated workspaces, reviewing changes, and creating pull requests.","source_type":"repository-file","url":"https://raw.githubusercontent.com/BloopAI/vibe-kanban/3f095f0186f6e68d67143d38b02da2238f6524d8/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Vibe Kanban is a sunsetting application for planning coding-agent work
-        on a kanban board, running agents in branch-based workspaces, reviewing
-        diffs, and opening pull requests; its README documents Docker
-        self-hosting."
-      source_type: "repository-file"
-      url: "https://github.com/BloopAI/vibe-kanban/blob/main/README.md"
-      checked_at: "2026-07-19"
-      confidence: "high"
+    - claim: "Primary purpose for the agent-workspaces category: A sunsetting Kanban workspace for planning coding-agent work, running agents in isolated workspaces, reviewing changes, and creating pull requests."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/BloopAI/vibe-kanban/3f095f0186f6e68d67143d38b02da2238f6524d8/README.md
+      checked_at: 2026-11-28
+      confidence: high
+    - claim: Vibe Kanban is a sunsetting application for planning coding-agent work on a kanban board, running agents in branch-based workspaces, reviewing diffs, and opening pull requests; its README documents Docker self-hosting.
+      source_type: repository-file
+      url: https://github.com/BloopAI/vibe-kanban/blob/main/README.md
+      checked_at: 2026-07-19
+      confidence: high
+    - claim: "Ecosystem backfill: claude-code, codex, gemini-cli, github-copilot, cursor, opencode. Product-specific support is documented in the pinned primary source."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/BloopAI/vibe-kanban/3f095f0186f6e68d67143d38b02da2238f6524d8/README.md
+      checked_at: 2026-11-28
+      confidence: high
   state: "researched"
   summary:
-    one_line: "A sunsetting kanban workspace for planning, running, and reviewing
-      coding-agent work."
-    why_useful: "It combines task planning, isolated agent workspaces, diff review,
-      previews, and pull-request creation."
+    one_line: "A sunsetting kanban workspace for planning, running, and reviewing coding-agent work."
+    why_useful: "It combines task planning, isolated agent workspaces, diff review, previews, and pull-request creation."
 curation:
   confidence: null
   evidence: []

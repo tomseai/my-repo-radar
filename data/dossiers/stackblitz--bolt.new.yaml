@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:stackblitz/bolt.new
 research:
   state: complete
@@ -12,15 +12,13 @@ classification:
     - coding-agents
     - agent-development-environments
     - code-generation
-    - web-ui
     - web
+  ecosystems: []
 project:
   name: Bolt.new
   kind: application
   summary: >-
-    An AI-powered browser development agent that prompts, runs, edits, and
-    deploys full-stack JavaScript applications in an in-browser WebContainers
-    environment without requiring a local development setup.
+    An AI-powered browser development agent that prompts, runs, edits, and deploys full-stack JavaScript applications in an in-browser WebContainers environment without requiring a local development setup.
   best_for:
     - Developers, product managers, and designers prototyping full-stack JavaScript applications in a browser
     - Teams building an AI-powered development experience on top of the open-source Bolt codebase
@@ -31,8 +29,7 @@ key_features:
   - Includes prompt-enhancement guidance and stack-specific prompting recommendations
 usage:
   interfaces:
-    - browser-based web application
-    - AI chat-driven development workspace
+    - web
   installation:
     - use the hosted Bolt.new browser application with no local setup
     - clone the open-source codebase and follow CONTRIBUTING.md to build a custom agent

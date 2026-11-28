@@ -5,19 +5,16 @@ analysis:
     state: "provisional"
     technologies: []
     topics:
-      - "learning"
-      - "ai-agents"
-      - "web"
-      - "open-source"
+      - learning
+      - ai-agents
+      - web
+      - open-source
     use_cases:
       - "learn-and-reference"
       - "design-interfaces"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: A conceptual guide and set of examples that compares controlled, declarative, and open-ended generative UI patterns for agentic apps. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/CopilotKit/generative-ui/12aa81e3deeb9c6c15c7863b67a3f8f63144e383/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "Generative UI is an open-source resource repository that explains how
-        AG-UI, A2UI, Open-JSON-UI, and MCP Apps enable controlled, declarative,
-        and open-ended generative user-interface patterns in agentic
-        applications."
+    - { "claim": "Primary purpose for the learning-and-reference category: A conceptual guide and set of examples that compares controlled, declarative, and open-ended generative UI patterns for agentic apps. The learning topic identifies its instructional, tutoring, or educational-reference purpose.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/CopilotKit/generative-ui/12aa81e3deeb9c6c15c7863b67a3f8f63144e383/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "Generative UI is an open-source resource repository that explains how AG-UI, A2UI, Open-JSON-UI, and MCP Apps enable controlled, declarative, and open-ended generative user-interface patterns in agentic applications."
       source_type: "repository-file"
       url: "https://github.com/CopilotKit/generative-ui/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -25,8 +22,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "A learning resource for generative UI patterns in agentic applications."
-    why_useful: "It explains protocol choices and implementation approaches for
-      interfaces that agents can control at runtime."
+    why_useful: "It explains protocol choices and implementation approaches for interfaces that agents can control at runtime."
 curation:
   confidence: null
   evidence: []

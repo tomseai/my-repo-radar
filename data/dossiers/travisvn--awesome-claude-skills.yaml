@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:travisvn/awesome-claude-skills
 research:
   state: complete
@@ -13,17 +13,16 @@ classification:
     - ai-agents
     - agent-skills
     - llms
-    - cli
     - mcp
     - documentation
-    - curated-lists
+  ecosystems:
+    - claude-code
 
 project:
   name: Awesome Claude Skills
   kind: curated-list
   summary: >-
-    A curated reference to official and community Claude Skills, skill-authoring
-    guidance, related tools, and documentation for customizing Claude workflows.
+    A curated reference to official and community Claude Skills, skill-authoring guidance, related tools, and documentation for customizing Claude workflows.
   best_for:
     - Discovering reusable skills for Claude Code or Claude.ai workflows
     - Learning the expected structure and distribution options for a custom skill
@@ -37,8 +36,7 @@ key_features:
   - Publishes contribution and quality guidelines for submitted entries
 
 usage:
-  interfaces:
-    - web-based Markdown reference
+  interfaces: []
   installation:
     - browse the repository
   setup: low
@@ -54,8 +52,7 @@ license:
   spdx: NOASSERTION
   name: No license identified
   notes: >-
-    No license file appears in the complete retained tree, and the retained GitHub
-    metadata does not identify a license.
+    No license file appears in the complete retained tree, and the retained GitHub metadata does not identify a license.
 
 status:
   lifecycle: active

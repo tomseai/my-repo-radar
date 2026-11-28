@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:MemPalace/mempalace
 research:
   state: complete
@@ -13,44 +13,33 @@ classification:
     - ai-agents
     - agent-memory
     - mcp
-    - cli
     - local-first
     - self-hosted
     - databases
+  ecosystems: []
 
 project:
   name: MemPalace
   kind: application
   summary: >-
-    A local-first, Python-based memory tool that mines project files and AI
-    conversations into verbatim searchable storage, exposes a CLI and MCP
-    server, and organizes scoped memories with pluggable retrieval backends.
+    A local-first, Python-based memory tool that mines project files and AI conversations into verbatim searchable storage, exposes a CLI and MCP server, and organizes scoped memories with pluggable retrieval backends.
   best_for:
-    - Retaining and retrieving local coding-agent or conversation context
-      without a required cloud API
-    - Developers who want searchable project and transcript memory with scoped
-      storage boundaries
+    - Retaining and retrieving local coding-agent or conversation context without a required cloud API
+    - Developers who want searchable project and transcript memory with scoped storage boundaries
 
 key_features:
-  - Verbatim conversation and file storage without summary or paraphrase during
-    core ingestion
-  - CLI commands to mine sources, search memories, and load context for a new
-    session
-  - MCP server with tools for memory, graph, navigation, drawer, and agent-diary
-    operations
-  - Structured wings, rooms, and drawers for scoped retrieval rather than a flat
-    corpus
-  - Pluggable storage backends including embedded ChromaDB and optional Milvus,
-    Qdrant, and pgvector
-  - Local SQLite-backed temporal entity-relationship graph and integrations for
-    editor hooks
+  - Verbatim conversation and file storage without summary or paraphrase during core ingestion
+  - CLI commands to mine sources, search memories, and load context for a new session
+  - MCP server with tools for memory, graph, navigation, drawer, and agent-diary operations
+  - Structured wings, rooms, and drawers for scoped retrieval rather than a flat corpus
+  - Pluggable storage backends including embedded ChromaDB and optional Milvus, Qdrant, and pgvector
+  - Local SQLite-backed temporal entity-relationship graph and integrations for editor hooks
 
 usage:
   interfaces:
-    - CLI
-    - MCP stdio server
-    - Python package
-    - Docker container
+    - cli
+    - agent-integration
+    - sdk
   installation:
     - uv tool install mempalace
     - pipx install mempalace
@@ -71,8 +60,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive license requiring preservation of the copyright and permission
-    notice; provided without warranty.
+  notes: Permissive license requiring preservation of the copyright and permission notice; provided without warranty.
 
 status:
   lifecycle: active
@@ -81,21 +69,15 @@ status:
   latest_release_at: 2026-11-12
 
 strengths:
-  - Core local semantic search and storage do not require an API key or external
-    model service
+  - Core local semantic search and storage do not require an API key or external model service
   - Supports both direct terminal use and reusable MCP-client integration
-  - Makes retrieval boundaries explicit through its palace, wing, room, and
-    drawer model
+  - Makes retrieval boundaries explicit through its palace, wing, room, and drawer model
 
 caveats:
-  - The embedding model is downloaded on first use; the README gives different
-    defaults and sizes in different sections, so verify the selected model
-  - Non-default backends and GPU acceleration add installation and operational
-    dependencies
-  - Optional full reranking requires a separately configured LLM; the baseline
-    retrieval path remains local
-  - Hook-based IDE integrations require separate configuration and depend on
-    each client's lifecycle support
+  - The embedding model is downloaded on first use; the README gives different defaults and sizes in different sections, so verify the selected model
+  - Non-default backends and GPU acceleration add installation and operational dependencies
+  - Optional full reranking requires a separately configured LLM; the baseline retrieval path remains local
+  - Hook-based IDE integrations require separate configuration and depend on each client's lifecycle support
 
 sources:
   - https://raw.githubusercontent.com/MemPalace/mempalace/b2ef8fed22f53b48acbda1ffebac040cb8a22f69/README.md

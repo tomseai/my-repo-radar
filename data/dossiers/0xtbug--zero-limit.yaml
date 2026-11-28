@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:0xtbug/zero-limit
 research:
   state: complete
@@ -9,16 +9,15 @@ research:
 classification:
   primary_category: "model-access"
   topics:
-    - desktop-app
     - multi-provider
     - token-usage
+  ecosystems:
+    - github-copilot
 project:
   name: ZeroLimit
   kind: application
   summary: >-
-    A cross-platform desktop application that uses CLIProxyAPI to monitor quota
-    usage for supported AI coding-assistant accounts and manage a local proxy
-    or connect to a remote HTTPS server.
+    A cross-platform desktop application that uses CLIProxyAPI to monitor quota usage for supported AI coding-assistant accounts and manage a local proxy or connect to a remote HTTPS server.
   best_for:
     - Developers who use multiple supported AI coding-assistant accounts
     - Users who want a GUI for a local or remote CLIProxyAPI server
@@ -30,8 +29,7 @@ key_features:
   - System-tray operation, themes, and seven interface languages
 usage:
   interfaces:
-    - desktop GUI
-    - system tray
+    - desktop
   installation:
     - release binaries for Windows, macOS, and Linux
     - build from source with pnpm and Tauri

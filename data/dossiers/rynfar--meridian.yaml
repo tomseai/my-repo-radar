@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:rynfar/meridian
 research:
   state: complete
@@ -12,37 +12,30 @@ classification:
     - llms
     - llm-gateways
     - api-development
-    - cli
     - local-first
     - observability
     - self-hosted
+  ecosystems: []
 project:
   name: Meridian
   kind: service
-  summary: A local API proxy and dashboard connecting coding clients to
-    Anthropic Claude through the Claude Agent SDK and, in preview, Google
-    Antigravity through the signed-in agy CLI.
+  summary: A local API proxy and dashboard connecting coding clients to Anthropic Claude through the Claude Agent SDK and, in preview, Google Antigravity through the signed-in agy CLI.
   best_for:
-    - Connecting compatible coding clients to a signed-in Claude environment
-      or trying the Antigravity preview
-    - Running local, concurrent Claude-backed coding-agent sessions through a
-      common endpoint
+    - Connecting compatible coding clients to a signed-in Claude environment or trying the Antigravity preview
+    - Running local, concurrent Claude-backed coding-agent sessions through a common endpoint
 key_features:
-  - Anthropic-compatible API plus OpenAI-compatible chat-completions and
-    models endpoints
-  - Streaming, session persistence and resume, concurrent sessions, and
-    subagent model selection
-  - Adapter instances and optional passthrough tool execution for connected
-    clients
+  - Anthropic-compatible API plus OpenAI-compatible chat-completions and models endpoints
+  - Streaming, session persistence and resume, concurrent sessions, and subagent model selection
+  - Adapter instances and optional passthrough tool execution for connected clients
   - Optional persisted telemetry with configurable retention
   - CLI configuration, a browser dashboard, and a macOS desktop preview
   - npm, Nix, Home Manager, and Docker deployment documentation
 usage:
   interfaces:
-    - CLI
-    - local HTTP API proxy
-    - optional web dashboard
-    - Apple Silicon macOS app preview
+    - cli
+    - web
+    - desktop
+    - api
   installation:
     - npm global package
     - Nix flake or Home Manager
@@ -60,26 +53,20 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: The root MIT license requires retaining its copyright and permission
-    notice in copies or substantial portions.
+  notes: The root MIT license requires retaining its copyright and permission notice in copies or substantial portions.
 status:
   lifecycle: active
   archived: false
   latest_release: meridian-v1.93.0
   latest_release_at: 2026-11-17
 strengths:
-  - Lets tools using either of two common API formats connect to one local
-    SDK-backed service
-  - Documents direct SDK use rather than credential interception or binary
-    patching
+  - Lets tools using either of two common API formats connect to one local SDK-backed service
+  - Documents direct SDK use rather than credential interception or binary patching
   - Provides deployment options beyond the standard global npm installation
 caveats:
-  - Provider permissions, model availability, and subscription limits apply.
-    Antigravity uses a signed-in Google agy CLI
-  - Docker deployment requires bringing authenticated Claude credentials or an
-    OAuth-token profile into the container
-  - The Antigravity preview has authenticated verification on macOS arm64.
-    Linux and Windows verification was unfinished in the retained README
+  - Provider permissions, model availability, and subscription limits apply. Antigravity uses a signed-in Google agy CLI
+  - Docker deployment requires bringing authenticated Claude credentials or an OAuth-token profile into the container
+  - The Antigravity preview has authenticated verification on macOS arm64. Linux and Windows verification was unfinished in the retained README
 sources:
   - https://raw.githubusercontent.com/rynfar/meridian/2025381a2bc5df9d2bf166d5764de2a475ad30b1/README.md
   - https://raw.githubusercontent.com/rynfar/meridian/2025381a2bc5df9d2bf166d5764de2a475ad30b1/package.json

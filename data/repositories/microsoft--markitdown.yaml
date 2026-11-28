@@ -7,17 +7,14 @@ analysis:
       - "python"
       - "docker"
     topics:
-      - "cli"
-      - "llms"
-      - "open-source"
+      - llms
+      - open-source
     use_cases:
       - "build-ai-products"
       - "manage-data"
   evidence:
-    - {"claim":"Primary purpose for the document-and-media category: A Python document-to-Markdown converter for text-analysis and LLM workflows, with a command-line tool, a Python API, optional format integrations, plugins, and a separately packaged MCP server.","source_type":"repository-file","url":"https://raw.githubusercontent.com/microsoft/markitdown/ed178952a6672abdfd35b5f9e76a80b6cefc086e/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "MarkItDown is a lightweight Python utility that converts a variety of
-        files to Markdown for LLM and text-analysis pipelines, with both CLI and
-        Python API usage."
+    - { "claim": "Primary purpose for the document-and-media category: A Python document-to-Markdown converter for text-analysis and LLM workflows, with a command-line tool, a Python API, optional format integrations, plugins, and a separately packaged MCP server.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/microsoft/markitdown/ed178952a6672abdfd35b5f9e76a80b6cefc086e/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "MarkItDown is a lightweight Python utility that converts a variety of files to Markdown for LLM and text-analysis pipelines, with both CLI and Python API usage."
       source_type: "repository-file"
       url: "https://github.com/microsoft/markitdown/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -25,8 +22,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "A Python converter that turns files and office documents into Markdown."
-    why_useful: "It prepares heterogeneous documents for LLM and text-analysis
-      workflows through a library or command-line interface."
+    why_useful: "It prepares heterogeneous documents for LLM and text-analysis workflows through a library or command-line interface."
 curation:
   confidence: null
   evidence: []

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: "github:andrewharmellaw/wardley-maps-book"
 research:
   state: "complete"
@@ -9,12 +9,13 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - "learning"
-    - "reference"
-    - "documentation"
+    - learning
+    - reference
+    - documentation
+  ecosystems: []
 project:
   name: "Wardley Maps Book"
-  kind: "documentation"
+  kind: "reference"
   summary: "An AsciiDoc compilation of Simon Wardley's Wardley Maps essays for continuous reading and ebook generation."
   best_for:
     - "Readers learning Wardley Mapping from the original essay series"
@@ -25,9 +26,7 @@ key_features:
   - "Documents HTML, PDF, and Kindle MOBI generation"
   - "Provides downloadable book builds through GitHub releases"
 usage:
-  interfaces:
-    - "Book sources"
-    - "HTML, PDF, and MOBI reading copies"
+  interfaces: []
   installation:
     - "Read or download a book release"
     - "Build sources with Asciidoctor and format-specific Ruby tools"

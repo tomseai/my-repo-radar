@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:sindresorhus/awesome
 research:
   state: complete
@@ -9,16 +9,15 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - curated-lists
     - reference
     - open-source
     - github
+  ecosystems: []
 project:
   name: awesome
   kind: curated-list
   summary: >-
-    A curated, categorized index of Awesome lists that links to resource
-    collections across software, platforms, learning, work, and other topics.
+    A curated, categorized index of Awesome lists that links to resource collections across software, platforms, learning, work, and other topics.
   best_for:
     - Finding a starting point for a topic-specific resource collection
     - Discovering Awesome lists to browse, follow, or contribute to
@@ -28,10 +27,7 @@ key_features:
   - Guidance for adding a list, creating a new list, and contributing through GitHub pull requests
   - Pull requests that change the index run an awesome-lint workflow
 usage:
-  interfaces:
-    - Markdown index
-    - GitHub repository
-    - Web redirect at awesome.re
+  interfaces: []
   installation:
     - Browse readme.md on GitHub
     - Visit awesome.re

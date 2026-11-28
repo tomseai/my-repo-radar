@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:morluto/rea
 research:
   state: complete
@@ -8,13 +8,18 @@ research:
   confidence: high
 classification:
   primary_category: "developer-tooling"
-  topics: [ ai-agents, mcp, cli, agent-skills, security, local-first ]
+  topics:
+    - ai-agents
+    - mcp
+    - agent-skills
+    - security
+    - local-first
+  ecosystems: []
 project:
   name: REA
   kind: application
   summary: >-
-    A local software analysis toolkit exposing application and binary analysis
-    to AI agents through MCP and to users through a CLI.
+    A local software analysis toolkit exposing application and binary analysis to AI agents through MCP and to users through a CLI.
   best_for:
     - Authorized software research and interoperability investigations
 key_features:
@@ -23,7 +28,9 @@ key_features:
   - Evidence and limitations accompany analysis results
   - Supports external native analysis providers
 usage:
-  interfaces: [ MCP server, CLI ]
+  interfaces:
+    - cli
+    - agent-integration
   installation: [ npm package, npx setup ]
   setup: moderate
 technology:
@@ -32,8 +39,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: REA-authored code is MIT; third-party material and external tools have
-    separate terms.
+  notes: REA-authored code is MIT; third-party material and external tools have separate terms.
 status:
   lifecycle: active
   archived: false
@@ -44,8 +50,7 @@ strengths:
   - Covers multiple target types and records supporting evidence
 caveats:
   - Native analysis may require a separately installed and licensed provider
-  - Local results sent to an agent are subject to its model provider's data
-    policy
+  - Local results sent to an agent are subject to its model provider's data policy
   - The selected release is for the rea-agents package.
   - Use only on software one is authorized to examine
 sources:

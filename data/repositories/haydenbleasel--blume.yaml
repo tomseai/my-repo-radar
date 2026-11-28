@@ -7,26 +7,21 @@ analysis:
       - "typescript"
       - "nodejs"
     topics:
-      - "cli"
-      - "web"
+      - web
     use_cases:
       - "improve-developer-workflow"
       - "build-web-applications"
   evidence:
-    - {"claim":"Primary purpose for the frontend-and-ui category: A zero-configuration Node.js CLI that turns a folder of Markdown or MDX files into a documentation site with an Astro runtime, static output, navigation, search, theming, and optional AI-oriented features.","source_type":"repository-file","url":"https://raw.githubusercontent.com/haydenbleasel/blume/6eadd23d1926449617731b47c4ba461f9915d51b/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Blume turns a folder of Markdown or MDX content into a documentation
-        site through a CLI, generating a hidden Astro project and static HTML
-        output."
+    - { "claim": "Primary purpose for the frontend-and-ui category: A zero-configuration Node.js CLI that turns a folder of Markdown or MDX files into a documentation site with an Astro runtime, static output, navigation, search, theming, and optional AI-oriented features.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/haydenbleasel/blume/6eadd23d1926449617731b47c4ba461f9915d51b/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Blume turns a folder of Markdown or MDX content into a documentation site through a CLI, generating a hidden Astro project and static HTML output."
       source_type: "repository-file"
       url: "https://github.com/haydenbleasel/blume/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "Zero-configuration CLI for building documentation sites from Markdown
-      or MDX."
-    why_useful: "It creates documentation sites with navigation, search, theming,
-      and static output without an application scaffold."
+    one_line: "Zero-configuration CLI for building documentation sites from Markdown or MDX."
+    why_useful: "It creates documentation sites with navigation, search, theming, and static output without an application scaffold."
 curation:
   confidence: null
   evidence: []

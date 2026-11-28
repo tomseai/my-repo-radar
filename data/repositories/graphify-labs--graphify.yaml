@@ -6,28 +6,22 @@ analysis:
     technologies:
       - "python"
     topics:
-      - "ai-agents"
-      - "cli"
-      - "search"
-      - "automation"
+      - ai-agents
+      - search
+      - automation
     use_cases:
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the context-and-memory category: A Python CLI and coding-assistant skill that maps code and selected project materials into a traversable knowledge graph, then supports focused query, path, explanation, report, and visual-graph workflows over that output.","source_type":"repository-file","url":"https://raw.githubusercontent.com/Graphify-Labs/graphify/3671f31124fdb1de4ec4e485b1bcd7059726a5f3/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Graphify is an AI coding assistant skill and CLI that maps code and
-        other project material into a queryable knowledge graph, with local
-        tree-sitter parsing for code and integrations for multiple coding
-        assistants."
+    - { "claim": "Primary purpose for the context-and-memory category: A Python CLI and coding-assistant skill that maps code and selected project materials into a traversable knowledge graph, then supports focused query, path, explanation, report, and visual-graph workflows over that output.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/Graphify-Labs/graphify/3671f31124fdb1de4ec4e485b1bcd7059726a5f3/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Graphify is an AI coding assistant skill and CLI that maps code and other project material into a queryable knowledge graph, with local tree-sitter parsing for code and integrations for multiple coding assistants."
       source_type: "repository-file"
       url: "https://github.com/Graphify-Labs/graphify/blob/v8/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "complete"
   summary:
-    one_line: "A coding-assistant skill and CLI that turns project files into a
-      queryable knowledge graph."
-    why_useful: "It helps developers explore code and related documentation through
-      graph queries, paths, and explanations instead of broad file searches."
+    one_line: "A coding-assistant skill and CLI that turns project files into a queryable knowledge graph."
+    why_useful: "It helps developers explore code and related documentation through graph queries, paths, and explanations instead of broad file searches."
 curation:
   confidence: null
   evidence: []
@@ -43,10 +37,7 @@ import:
     archived: false
     created_at: 2026-04-03T15:49:07Z
     default_branch: v8
-    description: "Turn any codebase, with its docs, SQL schemas, configs, and PDFs,
-      into a queryable knowledge graph. A /graphify skill for Claude Code,
-      Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge
-      explained, no vector store."
+    description: "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store."
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

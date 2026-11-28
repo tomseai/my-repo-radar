@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:sindresorhus/type-fest
 research:
   state: complete
@@ -9,14 +9,13 @@ research:
 classification:
   primary_category: "developer-tooling"
   topics:
-    - libraries
     - developer-productivity
+  ecosystems: []
 project:
   name: Type-Fest
   kind: library
   summary: >-
-    An ESM package of essential and utility TypeScript definitions for composing
-    stricter application types without adding a runtime implementation.
+    An ESM package of essential and utility TypeScript definitions for composing stricter application types without adding a runtime implementation.
   best_for:
     - TypeScript projects needing reusable utility and deep-object types
     - Teams that can adopt modern TypeScript with strict checking enabled
@@ -27,8 +26,7 @@ key_features:
   - Can be installed as a dependency or individual types can be copied
 usage:
   interfaces:
-    - TypeScript type imports
-    - TypeScript globals entry point
+    - sdk
   installation:
     - npm package
     - copy individual type definitions

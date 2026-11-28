@@ -5,28 +5,24 @@ analysis:
     state: "provisional"
     technologies: []
     topics:
-      - "ai-agents"
-      - "llms"
-      - "machine-learning"
-      - "open-source"
+      - ai-agents
+      - llms
+      - machine-learning
+      - open-source
     use_cases:
       - "build-ai-products"
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the learning-and-reference category: A large, community-contributed Markdown hub for finding, learning about, and building AI agents through categorized links to applications, repositories, courses, benchmarks, datasets, frameworks, models, tools, security resources, and workflows.","source_type":"repository-file","url":"https://raw.githubusercontent.com/jim-schwoebel/awesome_ai_agents/51b1a7ebc7ad9bfa91632ef77a315faca0bb8356/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "Awesome AI Agents is a curated resource hub of AI-agent tools,
-        frameworks, datasets, projects, LLM models, prompt-engineering material,
-        and courses."
+    - { "claim": "Primary purpose for the learning-and-reference category: A large, community-contributed Markdown hub for finding, learning about, and building AI agents through categorized links to applications, repositories, courses, benchmarks, datasets, frameworks, models, tools, security resources, and workflows.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/jim-schwoebel/awesome_ai_agents/51b1a7ebc7ad9bfa91632ef77a315faca0bb8356/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "Awesome AI Agents is a curated resource hub of AI-agent tools, frameworks, datasets, projects, LLM models, prompt-engineering material, and courses."
       source_type: "repository-file"
       url: "https://github.com/jim-schwoebel/awesome_ai_agents/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "A large curated hub of resources for researching, using, and building
-      AI agents."
-    why_useful: "It brings together agent tools, frameworks, datasets, models,
-      workflows, and learning material in one reference."
+    one_line: "A large curated hub of resources for researching, using, and building AI agents."
+    why_useful: "It brings together agent tools, frameworks, datasets, models, workflows, and learning material in one reference."
 curation:
   confidence: null
   evidence: []

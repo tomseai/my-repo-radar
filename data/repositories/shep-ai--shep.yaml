@@ -8,29 +8,24 @@ analysis:
       - "nodejs"
       - "sqlite"
     topics:
-      - "ai-agents"
-      - "automation"
-      - "cli"
-      - "git"
-      - "open-source"
+      - ai-agents
+      - automation
+      - git
+      - open-source
     use_cases:
       - "improve-developer-workflow"
       - "collaborate-on-work"
   evidence:
-    - {"claim":"Primary purpose for the agent-workspaces category: A local-first orchestrator that runs parallel coding agents in isolated Git worktrees and drives feature branches through implementation, optional specification gates, commits, CI retry fixes, and draft pull requests.","source_type":"repository-file","url":"https://raw.githubusercontent.com/shep-ai/shep/56301d59a0d5faa4cb98ab487ea8726353237ab9/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Shep orchestrates parallel AI coding agents in isolated Git worktrees
-        and can drive features through implementation, commits, pushes, CI
-        monitoring with retry fixes, and draft pull requests."
+    - { "claim": "Primary purpose for the agent-workspaces category: A local-first orchestrator that runs parallel coding agents in isolated Git worktrees and drives feature branches through implementation, optional specification gates, commits, CI retry fixes, and draft pull requests.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/shep-ai/shep/56301d59a0d5faa4cb98ab487ea8726353237ab9/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Shep orchestrates parallel AI coding agents in isolated Git worktrees and can drive features through implementation, commits, pushes, CI monitoring with retry fixes, and draft pull requests."
       source_type: "repository-file"
       url: "https://github.com/shep-ai/shep/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "A local-first orchestrator for parallel AI coding agents and
-      pull-request workflows."
-    why_useful: "It isolates feature work in Git worktrees and coordinates agents,
-      CI feedback, and reviewable draft pull requests."
+    one_line: "A local-first orchestrator for parallel AI coding agents and pull-request workflows."
+    why_useful: "It isolates feature work in Git worktrees and coordinates agents, CI feedback, and reviewable draft pull requests."
 curation:
   confidence: null
   evidence: []
@@ -46,8 +41,7 @@ import:
     archived: false
     created_at: 2026-02-01T22:23:54Z
     default_branch: main
-    description: "Ship features 10x faster. Built In Auto: Memory, K8S Agent &
-      Security (SDD+SDLC) . 😇"
+    description: "Ship features 10x faster. Built In Auto: Memory, K8S Agent & Security (SDD+SDLC) . 😇"
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

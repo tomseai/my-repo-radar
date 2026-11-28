@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:GetBindu/Bindu
 research:
   state: complete
@@ -18,35 +18,28 @@ classification:
     - deployment
     - observability
     - api-development
-    - libraries
+  ecosystems: []
 project:
   name: Bindu
   kind: framework
   summary: >-
-    A framework and multi-language SDK set for exposing AI agents through A2A
-    messaging with DID identity, mTLS and OAuth2 authorization, x402 payments,
-    deployment, and operational components.
+    A framework and multi-language SDK set for exposing AI agents through A2A messaging with DID identity, mTLS and OAuth2 authorization, x402 payments, deployment, and operational components.
   best_for:
     - Teams building authenticated and monetized agent-to-agent services
-    - Developers who need Python, TypeScript, or Kotlin access to a shared gRPC
-      core
+    - Developers who need Python, TypeScript, or Kotlin access to a shared gRPC core
 key_features:
-  - A2A JSON-RPC endpoints for sending messages, retrieving tasks, and streaming
-    task updates
+  - A2A JSON-RPC endpoints for sending messages, retrieving tasks, and streaming task updates
   - DID signing, mTLS transport, and OAuth2 authorization through Hydra
   - x402 USDC payment middleware with configured EVM networks
   - Python, TypeScript, and Kotlin SDKs sharing a gRPC core
-  - Postgres task and message storage plus Redis-backed retries, timeouts, and
-    recurring tasks
-  - Gateway orchestration, OpenTelemetry tracing, Sentry errors, and a health
-    endpoint
+  - Postgres task and message storage plus Redis-backed retries, timeouts, and recurring tasks
+  - Gateway orchestration, OpenTelemetry tracing, Sentry errors, and a health endpoint
 usage:
   interfaces:
-    - Python package and CLI
-    - TypeScript SDK
-    - Kotlin SDK
-    - A2A JSON-RPC API
-    - gRPC API
+    - cli
+    - agent-integration
+    - sdk
+    - api
   installation:
     - uv add bindu
     - Clone the repository and run uv sync --dev
@@ -67,8 +60,7 @@ license:
   spdx: Apache-2.0
   name: Apache License 2.0
   notes: >-
-    Permissive copyright and patent grants apply, subject to preserving required
-    notices when redistributing; the work is provided without warranties.
+    Permissive copyright and patent grants apply, subject to preserving required notices when redistributing; the work is provided without warranties.
 status:
   lifecycle: active
   archived: false
@@ -76,22 +68,15 @@ status:
   latest_release_at: 2026-05-28
 
 strengths:
-  - Combines communication, identity, authorization, payment, and operations
-    concerns in one documented stack
-  - Supports multiple implementation languages without changing the underlying
-    identity or protocol model
-  - Provides detailed deployment, security, authentication, gRPC, and runtime
-    documentation
+  - Combines communication, identity, authorization, payment, and operations concerns in one documented stack
+  - Supports multiple implementation languages without changing the underlying identity or protocol model
+  - Provides detailed deployment, security, authentication, gRPC, and runtime documentation
 
 caveats:
-  - Basic use requires Python 3.12+ and uv; examples also require an API key for
-    a supported LLM provider
-  - Production deployment can require security and infrastructure services such
-    as step-ca, Hydra, PostgreSQL, Redis, and payment infrastructure
-  - Default-on mTLS is documented specifically for the inbox personal agent, not
-    as a universal deployment guarantee
-  - The latest retained release documents payment-settlement edge cases that
-    require manual reconciliation and do not have automatic refunds
+  - Basic use requires Python 3.12+ and uv; examples also require an API key for a supported LLM provider
+  - Production deployment can require security and infrastructure services such as step-ca, Hydra, PostgreSQL, Redis, and payment infrastructure
+  - Default-on mTLS is documented specifically for the inbox personal agent, not as a universal deployment guarantee
+  - The latest retained release documents payment-settlement edge cases that require manual reconciliation and do not have automatic refunds
 
 sources:
   - https://raw.githubusercontent.com/GetBindu/Bindu/d4efe4816cbe48423e7e7fb707824a71344ca234/README.md

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:can1357/oh-my-pi
 research:
   state: complete
@@ -11,18 +11,16 @@ classification:
   topics:
     - ai-agents
     - coding-agents
-    - cli
-    - tui
     - multi-provider
     - tool-use
     - codebase-search
     - worktrees
+  ecosystems: []
 project:
   name: oh-my-pi
-  kind: cli
+  kind: application
   summary: >-
-    A cross-platform terminal coding agent that combines model-provider access,
-    code-editing tools, code intelligence, debugging, browser control, and isolated subagents.
+    A cross-platform terminal coding agent that combines model-provider access, code-editing tools, code intelligence, debugging, browser control, and isolated subagents.
   best_for:
     - Developers who want a feature-rich coding agent in a terminal interface
     - Workflows that need LSP or debugger access alongside agent-driven edits and commands
@@ -35,10 +33,11 @@ key_features:
   - Offers browser automation, web search, and a provider catalog for model access
 usage:
   interfaces:
-    - terminal user interface
-    - command-line interface
-    - editor integration through Agent Client Protocol
-    - browser-based collaboration viewer
+    - cli
+    - tui
+    - web
+    - ide
+    - agent-integration
   installation:
     - macOS or Linux install script
     - Windows PowerShell install script
@@ -59,10 +58,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    The retained root LICENSE grants broad permission to use, copy, modify,
-    distribute, sublicense, and sell copies, while requiring preservation of the
-    copyright and permission notice and disclaiming warranty. Bundled third-party
-    code retains its upstream licenses.
+    The retained root LICENSE grants broad permission to use, copy, modify, distribute, sublicense, and sell copies, while requiring preservation of the copyright and permission notice and disclaiming warranty. Bundled third-party code retains its upstream licenses.
 status:
   lifecycle: active
   archived: false

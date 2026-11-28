@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:tmux/tmux
 research:
   state: complete
@@ -9,18 +9,14 @@ research:
 classification:
   primary_category: "developer-tooling"
   topics:
-    - cli
-    - tui
-    - terminal
     - developer-productivity
     - open-source
+  ecosystems: []
 project:
   name: tmux
-  kind: cli
+  kind: application
   summary: >-
-    A terminal multiplexer that creates, accesses, and controls multiple
-    terminals from one screen, while allowing a session to detach, continue in
-    the background, and later be reattached.
+    A terminal multiplexer that creates, accesses, and controls multiple terminals from one screen, while allowing a session to detach, continue in the background, and later be reattached.
   best_for:
     - Developers who need persistent, organized terminal sessions
     - Remote or local shell workflows that must survive disconnection
@@ -32,8 +28,8 @@ key_features:
   - Runs on OpenBSD, FreeBSD, NetBSD, Linux, macOS, and Solaris
 usage:
   interfaces:
-    - terminal CLI
-    - terminal user interface
+    - cli
+    - tui
   installation:
     - configure, make, and install from a release tarball
     - clone the repository, run autogen.sh, then configure, make, and install
@@ -49,9 +45,7 @@ license:
   spdx: ISC
   name: ISC License
   notes: >-
-    The README explicitly scopes ISC to itself and the CHANGES files; it says
-    other files carry their own license and copyright notices, so consumers
-    should inspect the relevant source files rather than assume one uniform scope.
+    The README explicitly scopes ISC to itself and the CHANGES files; it says other files carry their own license and copyright notices, so consumers should inspect the relevant source files rather than assume one uniform scope.
 status:
   lifecycle: active
   archived: false

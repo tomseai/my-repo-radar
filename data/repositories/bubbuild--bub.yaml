@@ -6,28 +6,23 @@ analysis:
     technologies:
       - "python"
     topics:
-      - "ai-agents"
-      - "chat-ui"
-      - "cli"
-      - "automation"
+      - ai-agents
+      - chat-ui
+      - automation
     use_cases:
       - "build-ai-products"
       - "collaborate-on-work"
   evidence:
-    - {"claim":"Primary purpose for the agent-frameworks category: A Python agent kernel and customizable application with model and tool configuration, conversation storage, plugins, and channel integrations.","source_type":"repository-file","url":"https://raw.githubusercontent.com/bubbuild/bub/ccf467857afb261fabee7e46ec9620dc5b55ee5b/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Bub is a small Python, hook-first runtime for agents and people in
-        shared environments, using replaceable turn-pipeline hooks and
-        supporting CLI, Telegram, and custom channels."
+    - { "claim": "Primary purpose for the agent-frameworks category: A Python agent kernel and customizable application with model and tool configuration, conversation storage, plugins, and channel integrations.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/bubbuild/bub/ccf467857afb261fabee7e46ec9620dc5b55ee5b/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Bub is a small Python, hook-first runtime for agents and people in shared environments, using replaceable turn-pipeline hooks and supporting CLI, Telegram, and custom channels."
       source_type: "repository-file"
       url: "https://github.com/bubbuild/bub/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "A hook-first Python runtime for agents that share conversational
-      environments with people."
-    why_useful: "It offers inspectable, replaceable turn stages and one runtime
-      model across command-line, chat, and custom channels."
+    one_line: "A hook-first Python runtime for agents that share conversational environments with people."
+    why_useful: "It offers inspectable, replaceable turn stages and one runtime model across command-line, chat, and custom channels."
 curation:
   confidence: null
   evidence: []

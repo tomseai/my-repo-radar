@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:lfnovo/open-notebook
 research:
   state: complete
@@ -15,13 +15,13 @@ classification:
     - self-hosted
     - document-processing
     - multi-provider
+  ecosystems:
+    - ollama
 project:
   name: open-notebook
   kind: application
   summary: >-
-    A self-hosted research-notebook application for organizing multimodal
-    sources, searching them, and using configurable AI models for
-    source-grounded chat, notes, and podcast generation.
+    A self-hosted research-notebook application for organizing multimodal sources, searching them, and using configurable AI models for source-grounded chat, notes, and podcast generation.
   best_for:
     - Individuals or teams that want a private research workspace they can host
     - Research workflows that combine documents, media, web sources, and AI chat
@@ -34,8 +34,8 @@ key_features:
   - Support for hosted and local model providers, including Ollama and LM Studio
 usage:
   interfaces:
-    - web UI
-    - REST API
+    - web
+    - api
   installation:
     - Docker Compose
     - build from source
@@ -59,15 +59,13 @@ status:
   latest_release: v1.15.1
   latest_release_at: 2026-11-04
 strengths:
-  - Combines source management, search, chat, notes, and audio generation in one
-    self-hosted application
+  - Combines source management, search, chat, notes, and audio generation in one self-hosted application
   - Supports a broad mix of local and hosted AI providers
   - Provides both an interactive UI and programmatic REST API
 caveats:
   - Docker is required for the documented quick-start deployment
   - Hosted-model features require configuring the relevant provider credentials
-  - Advanced extraction engines are optional and can add first-start downloads
-    or runtime requirements
+  - Advanced extraction engines are optional and can add first-start downloads or runtime requirements
 sources:
   - https://raw.githubusercontent.com/lfnovo/open-notebook/0c1e7abbd77411057d8feef02fc4588ec9a556d6/README.md
   - https://raw.githubusercontent.com/lfnovo/open-notebook/0c1e7abbd77411057d8feef02fc4588ec9a556d6/LICENSE

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:microsoft/playwright-mcp
 research:
   state: complete
@@ -13,29 +13,24 @@ classification:
     - mcp
     - browser-automation
     - automation
+  ecosystems: []
 project:
   name: playwright-mcp
-  kind: service
+  kind: mcp-server
   summary: >-
-    A Model Context Protocol server that lets LLM clients automate web pages
-    through Playwright using structured accessibility snapshots instead of
-    screenshot-driven or vision-model interaction.
+    A Model Context Protocol server that lets LLM clients automate web pages through Playwright using structured accessibility snapshots instead of screenshot-driven or vision-model interaction.
   best_for:
     - MCP-enabled agents that need deterministic browser interaction
-    - Exploratory automation or long-running workflows that benefit from
-      persistent browser context
+    - Exploratory automation or long-running workflows that benefit from persistent browser context
 key_features:
   - Uses structured Playwright accessibility snapshots for browser interaction
   - Exposes browser automation through MCP to compatible clients
-  - Supports device emulation, persistent or isolated profiles, and remote CDP
-    connections
-  - Provides workspace-root file controls, configurable browser origins, and
-    optional redaction of selected URL parameters
+  - Supports device emulation, persistent or isolated profiles, and remote CDP connections
+  - Provides workspace-root file controls, configurable browser origins, and optional redaction of selected URL parameters
 usage:
   interfaces:
-    - MCP server
-    - stdio client configuration
-    - optional HTTP/SSE endpoint
+    - agent-integration
+    - api
   installation:
     - npx package launch as @playwright/mcp
     - npm package installation
@@ -53,29 +48,21 @@ license:
   spdx: Apache-2.0
   name: Apache License 2.0
   notes: >-
-    Permissive license with copyright, license-copy, and modified-file notice
-    obligations for redistributed derivative works; it also includes a patent
-    grant.
+    Permissive license with copyright, license-copy, and modified-file notice obligations for redistributed derivative works; it also includes a patent grant.
 status:
   lifecycle: active
   archived: false
   latest_release: v0.0.86
   latest_release_at: "2026-11-18"
 strengths:
-  - Gives clients structured, deterministic page interaction without requiring a
-    vision model
+  - Gives clients structured, deterministic page interaction without requiring a vision model
   - Documents direct configuration paths for a broad range of MCP-capable clients
-  - Supports local browsers, remote CDP connections, browser choice, and profile
-    isolation options
+  - Supports local browsers, remote CDP connections, browser choice, and profile isolation options
 caveats:
-  - The command-line package requires Node.js 20 or newer and an MCP-capable
-    client
-  - Persistent profiles retain logged-in browser state, while isolated contexts
-    discard it when the session ends
-  - Playwright’s documentation recommends CLI and skills for high-throughput
-    coding-agent workflows where token use matters
-  - Host, origin, and file options provide application controls without
-    replacing isolation or network access controls
+  - The command-line package requires Node.js 20 or newer and an MCP-capable client
+  - Persistent profiles retain logged-in browser state, while isolated contexts discard it when the session ends
+  - Playwright’s documentation recommends CLI and skills for high-throughput coding-agent workflows where token use matters
+  - Host, origin, and file options provide application controls without replacing isolation or network access controls
 sources:
   - https://raw.githubusercontent.com/microsoft/playwright-mcp/2337aff0213d28db41d3e3daf48cee19b3d0bd82/README.md
   - https://raw.githubusercontent.com/microsoft/playwright-mcp/2337aff0213d28db41d3e3daf48cee19b3d0bd82/LICENSE

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:openai/symphony
 research:
   state: complete
@@ -15,33 +15,26 @@ classification:
     - task-planning
     - automation
     - git
+  ecosystems: []
 
 project:
   name: Symphony
-  kind: infrastructure
+  kind: service
   summary: >-
-    An engineering-preview orchestration system and experimental Elixir
-    reference implementation for turning project work into isolated, autonomous
-    coding-agent runs.
+    An engineering-preview orchestration system and experimental Elixir reference implementation for turning project work into isolated, autonomous coding-agent runs.
   best_for:
-    - Teams experimenting with higher-level management of agent-executed project
-      work
-    - Trusted environments that can evaluate an early orchestration
-      implementation
+    - Teams experimenting with higher-level management of agent-executed project work
+    - Trusted environments that can evaluate an early orchestration implementation
 
 key_features:
   - Isolated autonomous implementation runs for project work
   - Linear-board monitoring and task dispatch in the documented demonstration
-  - Proof of work including CI status, review feedback, complexity analysis, and
-    videos
+  - Proof of work including CI status, review feedback, complexity analysis, and videos
   - Safe pull-request landing after acceptance in the documented workflow
-  - A published specification plus an experimental Elixir reference
-    implementation
+  - A published specification plus an experimental Elixir reference implementation
 
 usage:
-  interfaces:
-    - Work-board orchestration workflow
-    - Elixir reference implementation
+  interfaces: []
   installation:
     - Implementation from the published specification
     - Experimental Elixir reference implementation
@@ -56,8 +49,7 @@ license:
   spdx: Apache-2.0
   name: Apache License 2.0
   notes: >-
-    The root LICENSE licenses the distributed project under Apache-2.0; the
-    retained sources do not define license scope for external services.
+    The root LICENSE licenses the distributed project under Apache-2.0; the retained sources do not define license scope for external services.
 
 status:
   lifecycle: experimental
@@ -66,16 +58,14 @@ status:
   latest_release_at: 2026-09-15
 
 strengths:
-  - Focuses operators on managing work rather than supervising each coding-agent
-    turn
+  - Focuses operators on managing work rather than supervising each coding-agent turn
   - Makes review and CI evidence part of the documented completion workflow
   - Provides both a specification and a concrete reference implementation path
 
 caveats:
   - The release feed also includes a nightly build; v0.0.3 is the latest retained stable release
   - The README explicitly describes Symphony as a low-key engineering preview
-  - The retained bundle does not include the linked Elixir setup instructions,
-    so setup cost is unknown
+  - The retained bundle does not include the linked Elixir setup instructions, so setup cost is unknown
   - The documented demo depends on a Linear board and external coding agents
 
 sources:

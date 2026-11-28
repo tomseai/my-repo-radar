@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:ether/etherpad
 research:
   state: complete
@@ -12,18 +12,16 @@ classification:
     - realtime-collaboration
     - realtime
     - self-hosted
-    - web-ui
     - document-processing
     - open-source
+  ecosystems: []
 project:
   name: Etherpad
   kind: application
   summary: >-
-    A self-hosted realtime collaborative text editor with authorship tracking,
-    revision history, plugins, localization, and optional AI assistance.
+    A self-hosted realtime collaborative text editor with authorship tracking, revision history, plugins, localization, and optional AI assistance.
   best_for:
-    - Teams and communities that need a controllable collaborative document
-      editor
+    - Teams and communities that need a controllable collaborative document editor
     - Organizations that prefer self-hosting and no mandatory telemetry
 key_features:
   - Supports simultaneous editing with authorship colors and shared presence
@@ -32,9 +30,8 @@ key_features:
   - Offers optional AI features while allowing users to choose the model
 usage:
   interfaces:
-    - web application
-    - HTTP API
-    - plugin system
+    - web
+    - api
   installation:
     - Node.js source installation
     - Docker Compose
@@ -59,10 +56,8 @@ strengths:
   - Mature collaborative editing with self-hosting and extensive plugin support
   - Keeps full revision history and does not require telemetry
 caveats:
-  - The retained README says the small volunteer team is looking for additional
-    maintainers
-  - Source installation requires Node.js 24 or newer and a production database
-    needs separate setup
+  - The retained README says the small volunteer team is looking for additional maintainers
+  - Source installation requires Node.js 24 or newer and a production database needs separate setup
 sources:
   - https://raw.githubusercontent.com/ether/etherpad/63c417d4f93799bc22228f9028ed8835a9e1ad48/README.md
   - https://raw.githubusercontent.com/ether/etherpad/63c417d4f93799bc22228f9028ed8835a9e1ad48/LICENSE

@@ -5,35 +5,31 @@ analysis:
     state: "confirmed"
     technologies: []
     topics:
-      - "ai-agents"
-      - "agent-skills"
-      - "agent-orchestration"
-      - "multi-agent"
-      - "parallel-agents"
-      - "agent-governance"
-      - "task-planning"
-      - "spec-driven-development"
-      - "context-engineering"
-      - "prompt-engineering"
-      - "automation"
+      - ai-agents
+      - agent-skills
+      - agent-orchestration
+      - multi-agent
+      - parallel-agents
+      - agent-governance
+      - task-planning
+      - spec-driven-development
+      - context-engineering
+      - prompt-engineering
+      - automation
     use_cases:
       - "build-ai-products"
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the agent-workflows category: A portable Markdown skill and prompt library that compiles durable executor-supervisor graphs for long-running agent work, with file-backed progress, independent verification, and host-switchable continuation.","source_type":"repository-file","url":"https://raw.githubusercontent.com/levi-qiao/longgraph-skill/3e26e19b91e62dba63c0ab53ad5ba8a670403abb/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "longgraph compiles file-backed executor-supervisor workflows for
-        long-running agent work and portable continuation across hosts."
+    - { "claim": "Primary purpose for the agent-workflows category: A portable Markdown skill and prompt library that compiles durable executor-supervisor graphs for long-running agent work, with file-backed progress, independent verification, and host-switchable continuation.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/levi-qiao/longgraph-skill/3e26e19b91e62dba63c0ab53ad5ba8a670403abb/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "longgraph compiles file-backed executor-supervisor workflows for long-running agent work and portable continuation across hosts."
       source_type: "repository-file"
-      url: "https://raw.githubusercontent.com/levi-qiao/longgraph-skill/b27376fd44f30\
-        505cbc52c2520c42e725b028ea1/README.md"
+      url: "https://raw.githubusercontent.com/levi-qiao/longgraph-skill/b27376fd44f30505cbc52c2520c42e725b028ea1/README.md"
       checked_at: "2026-09-16"
       confidence: "high"
   state: "complete"
   summary:
-    one_line: "A portable agent skill for durable, independently verified
-      long-horizon task graphs."
-    why_useful: "It moves progress and supervision outside chat memory so long tasks
-      can survive context resets and host changes."
+    one_line: "A portable agent skill for durable, independently verified long-horizon task graphs."
+    why_useful: "It moves progress and supervision outside chat memory so long tasks can survive context resets and host changes."
 curation:
   confidence: null
   evidence: []
@@ -49,9 +45,7 @@ import:
     archived: false
     created_at: 2026-07-19T02:26:19Z
     default_branch: main
-    description: Long-horizon agent skill for Claude Code / Cursor / Codex / Grok
-      Build — multi-task ledger loop, host-portable, clean-context supervisor,
-      verified gates. Markdown library (loop-graph), not a framework.
+    description: Long-horizon agent skill for Claude Code / Cursor / Codex / Grok Build — multi-task ledger loop, host-portable, clean-context supervisor, verified gates. Markdown library (loop-graph), not a framework.
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

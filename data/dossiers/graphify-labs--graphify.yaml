@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:Graphify-Labs/graphify
 research:
   state: complete
@@ -12,23 +12,20 @@ classification:
   topics:
     - coding-agents
     - agent-skills
-    - cli
     - codebase-indexing
     - codebase-search
     - visualization
     - local-first
+  ecosystems: []
 
 project:
   name: graphify
-  kind: cli
+  kind: application
   summary: >-
-    A Python CLI and coding-assistant skill that maps code and selected project
-    materials into a traversable knowledge graph, then supports focused query,
-    path, explanation, report, and visual-graph workflows over that output.
+    A Python CLI and coding-assistant skill that maps code and selected project materials into a traversable knowledge graph, then supports focused query, path, explanation, report, and visual-graph workflows over that output.
   best_for:
     - Developers orienting coding agents in a medium or large codebase
-    - Teams that need code, schema, and supporting-document relationships in one
-      graph
+    - Teams that need code, schema, and supporting-document relationships in one graph
 
 key_features:
   - Parses code structure and cross-file relationships locally with tree-sitter
@@ -40,10 +37,9 @@ key_features:
 
 usage:
   interfaces:
-    - CLI
-    - coding-assistant skill
-    - MCP server
-    - interactive HTML graph
+    - cli
+    - web
+    - agent-integration
   installation:
     - uv tool install graphifyy
     - pipx install graphifyy
@@ -61,8 +57,7 @@ technology:
 license:
   spdx: Apache-2.0
   name: Apache License 2.0
-  notes: The root Apache-2.0 license requires retaining applicable notices and
-    includes a patent grant and termination condition.
+  notes: The root Apache-2.0 license requires retaining applicable notices and includes a patent grant and termination condition.
 
 status:
   lifecycle: active
@@ -71,19 +66,14 @@ status:
   latest_release_at: 2026-11-21
 
 strengths:
-  - Local AST extraction makes code-only graph construction possible without an
-    LLM backend
-  - The output combines machine-readable graph data, a report, and a
-    browser-based view
-  - Relationship provenance and confidence labels make inferred links
-    distinguishable
+  - Local AST extraction makes code-only graph construction possible without an LLM backend
+  - The output combines machine-readable graph data, a report, and a browser-based view
+  - Relationship provenance and confidence labels make inferred links distinguishable
 
 caveats:
-  - Documentation, papers, images, and transcripts use a semantic pass that can
-    require a configured backend and consume tokens
+  - Documentation, papers, images, and transcripts use a semantic pass that can require a configured backend and consume tokens
   - Language coverage and some content formats depend on optional extras
-  - The status and release are based on the locally cached release feed;
-    archival state is not asserted from commit-pinned source files
+  - The status and release are based on the locally cached release feed; archival state is not asserted from commit-pinned source files
 
 sources:
   - https://raw.githubusercontent.com/Graphify-Labs/graphify/3671f31124fdb1de4ec4e485b1bcd7059726a5f3/README.md

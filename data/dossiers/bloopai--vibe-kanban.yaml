@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:BloopAI/vibe-kanban
 
 research:
@@ -18,16 +18,20 @@ classification:
     - worktrees
     - git
     - code-review
-    - web-ui
-    - desktop-app
     - self-hosted
+  ecosystems:
+    - claude-code
+    - codex
+    - opencode
+    - gemini-cli
+    - github-copilot
+    - cursor
 
 project:
   name: Vibe Kanban
   kind: application
   summary: >-
-    A sunsetting Kanban workspace for planning coding-agent work, running agents
-    in isolated workspaces, reviewing changes, and creating pull requests.
+    A sunsetting Kanban workspace for planning coding-agent work, running agents in isolated workspaces, reviewing changes, and creating pull requests.
   best_for:
     - Evaluating an integrated planning and review workflow for coding agents
     - Users prepared to self-host or fork a project that is being sunset
@@ -42,10 +46,10 @@ key_features:
 
 usage:
   interfaces:
-    - web UI
-    - desktop app
-    - CLI
-    - MCP server
+    - cli
+    - web
+    - desktop
+    - agent-integration
   installation:
     - npx
     - pnpm source build
@@ -65,8 +69,7 @@ technology:
 license:
   spdx: Apache-2.0
   name: Apache License 2.0
-  notes: Permissive license with an express patent grant and notice-retention
-    requirements.
+  notes: Permissive license with an express patent grant and notice-retention requirements.
 
 status:
   lifecycle: deprecated
@@ -75,16 +78,13 @@ status:
   latest_release_at: 2026-11-15
 
 strengths:
-  - Combines task planning, isolated agent execution, review, preview, and pull
-    requests
-  - Supports a broad set of coding-agent command-line tools through one
-    workspace model
+  - Combines task planning, isolated agent execution, review, preview, and pull requests
+  - Supports a broad set of coding-agent command-line tools through one workspace model
 
 caveats:
   - The README explicitly says the project is sunsetting
   - Coding agents must be installed and authenticated separately
-  - Building from source requires Rust, Node.js, and pnpm; deployed access needs
-    suitable origin controls
+  - Building from source requires Rust, Node.js, and pnpm; deployed access needs suitable origin controls
 
 sources:
   - https://raw.githubusercontent.com/BloopAI/vibe-kanban/3f095f0186f6e68d67143d38b02da2238f6524d8/README.md

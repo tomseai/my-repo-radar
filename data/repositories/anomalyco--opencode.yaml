@@ -6,18 +6,14 @@ analysis:
     technologies:
       - "typescript"
     topics:
-      - "ai-agents"
-      - "llms"
-      - "cli"
-      - "desktop-app"
-      - "code-generation"
+      - ai-agents
+      - llms
+      - code-generation
     use_cases:
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the coding-agents category: An open-source AI coding agent delivered primarily as a command-line and terminal UI application, with built-in build and plan agents, a general subagent for complex tasks, and a separately labeled beta desktop app.","source_type":"repository-file","url":"https://raw.githubusercontent.com/anomalyco/opencode/ee5fe34e136488a1839ac73bcca8321c51a31b75/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "OpenCode describes itself as an open-source AI coding agent and
-        documents built-in development agents, command-line installation, and a
-        beta desktop application."
+    - { "claim": "Primary purpose for the coding-agents category: An open-source AI coding agent delivered primarily as a command-line and terminal UI application, with built-in build and plan agents, a general subagent for complex tasks, and a separately labeled beta desktop app.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/anomalyco/opencode/ee5fe34e136488a1839ac73bcca8321c51a31b75/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "OpenCode describes itself as an open-source AI coding agent and documents built-in development agents, command-line installation, and a beta desktop application."
       source_type: "repository-file"
       url: "https://github.com/anomalyco/opencode/blob/dev/README.md"
       checked_at: "2026-07-19"
@@ -25,8 +21,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "An open-source AI coding agent with command-line and desktop interfaces."
-    why_useful: "It provides built-in agents for development work and codebase
-      exploration."
+    why_useful: "It provides built-in agents for development work and codebase exploration."
 curation:
   confidence: null
   evidence: []

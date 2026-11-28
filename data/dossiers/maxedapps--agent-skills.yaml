@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:maxedapps/agent-skills
 research:
   state: complete
@@ -17,30 +17,23 @@ classification:
     - worktrees
     - testing
     - developer-productivity
+  ecosystems: []
 project:
   name: Maxed Apps Agent Skills
-  kind: curated-list
+  kind: skill-or-plugin
   summary: >-
-    A collection of nine focused agent skills for planning and implementing
-    changes, reviewing code and tests, using Git worktrees, and producing
-    slides, images, or technical wikis.
+    A collection of nine focused agent skills for planning and implementing changes, reviewing code and tests, using Git worktrees, and producing slides, images, or technical wikis.
   best_for:
-    - Coding-agent users assembling focused development and documentation
-      workflows
-    - Teams that want architecture decisions, implementation plans, and
-      verification recorded together
+    - Coding-agent users assembling focused development and documentation workflows
+    - Teams that want architecture decisions, implementation plans, and verification recorded together
 key_features:
-  - Plans changes with an architecture decision record and a companion
-    implementation plan
-  - Reviews changes for defects and unnecessary complexity and maintains
-    behavior-focused tests
-  - Implements plans with independent review and can delegate work into an
-    isolated Git worktree
-  - Includes separate skills for creating agent skills, knowledge bases, slides,
-    and images
+  - Plans changes with an architecture decision record and a companion implementation plan
+  - Reviews changes for defects and unnecessary complexity and maintains behavior-focused tests
+  - Implements plans with independent review and can delegate work into an isolated Git worktree
+  - Includes separate skills for creating agent skills, knowledge bases, slides, and images
 usage:
   interfaces:
-    - agent skill files
+    - agent-integration
   installation:
     - npx skills add maxedapps/agent-skills --list
     - install individual skills or all available skills
@@ -55,8 +48,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive license requiring preservation of the copyright and license
-    notice.
+  notes: Permissive license requiring preservation of the copyright and license notice.
 status:
   lifecycle: active
   archived: false
@@ -64,11 +56,9 @@ status:
   latest_release_at: null
 strengths:
   - Maintains small, independently installable skill packages
-  - Connects decisions, planning, implementation, and verification through
-    reusable workflows
+  - Connects decisions, planning, implementation, and verification through reusable workflows
 caveats:
-  - Some skills require separate tools or service credentials, including
-    agent-browser for UI verification and fal.ai for image generation
+  - Some skills require separate tools or service credentials, including agent-browser for UI verification and fal.ai for image generation
   - Agent harnesses vary in skill discovery and invocation support
   - The retained GitHub feed contains no versioned releases
 sources:

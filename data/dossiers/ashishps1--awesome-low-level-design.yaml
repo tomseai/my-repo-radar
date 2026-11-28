@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:ashishps1/awesome-low-level-design
 research:
   state: complete
@@ -9,37 +9,28 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - "learning"
+    - learning
     - documentation
     - tutorials
-    - courses
-    - curated-lists
     - reference
+  ecosystems: []
 project:
   name: Awesome Low Level Design
   kind: curated-list
   summary: >-
-    A learning-resource collection for low-level and object-oriented design,
-    combining fundamentals, principles, patterns, UML, concurrency material,
-    interview problems, diagrams, and selected source-code examples.
+    A learning-resource collection for low-level and object-oriented design, combining fundamentals, principles, patterns, UML, concurrency material, interview problems, diagrams, and selected source-code examples.
   best_for:
     - Learners studying object-oriented design and design patterns
     - Preparing for low-level-design or concurrency interview exercises
 key_features:
-  - Linked coverage of OOP fundamentals, class relationships, and DRY, YAGNI,
-    KISS, and SOLID principles
+  - Linked coverage of OOP fundamentals, class relationships, and DRY, YAGNI, KISS, and SOLID principles
   - Creational, structural, and behavioral design-pattern references
   - UML references plus class diagrams for many interview-style systems
   - Easy, medium, and hard low-level-design problem lists
-  - Concurrency concepts, synchronization primitives, patterns, and practice
-    problems
-  - Repository examples and solutions spanning JavaScript, Go, Rust, Java, and
-    TypeScript areas
+  - Concurrency concepts, synchronization primitives, patterns, and practice problems
+  - Repository examples and solutions spanning JavaScript, Go, Rust, Java, and TypeScript areas
 usage:
-  interfaces:
-    - GitHub Markdown guide
-    - Source-code examples
-    - Class-diagram images
+  interfaces: []
   installation:
     - No installation; read the repository and linked resources
     - Clone the repository to inspect or run individual language examples
@@ -59,28 +50,21 @@ license:
   spdx: GPL-3.0
   name: GNU General Public License v3.0
   notes: >-
-    Strong copyleft license; redistribution of modified covered repository
-    material requires GPLv3 terms and corresponding source.
+    Strong copyleft license; redistribution of modified covered repository material requires GPLv3 terms and corresponding source.
 status:
   lifecycle: active
   archived: false
   latest_release: null
   latest_release_at: null
 strengths:
-  - Brings foundational concepts, patterns, UML, concurrency, and interview
-    practice into one navigable outline
-  - Supplies class diagrams and language-specific examples in addition to
-    external reading links
+  - Brings foundational concepts, patterns, UML, concurrency, and interview practice into one navigable outline
+  - Supplies class diagrams and language-specific examples in addition to external reading links
   - Separates design interview exercises by difficulty for structured practice
 caveats:
-  - Much of the explanatory material is linked to AlgoMaster or other
-    third-party resources, whose availability and scope can change
-  - The language examples are separate learning artifacts rather than one
-    unified application or library
-  - GPL-3.0 obligations apply to reuse or redistribution of covered repository
-    material
-  - The retained GitHub releases feed has no entries, so no project release can
-    be established
+  - Much of the explanatory material is linked to AlgoMaster or other third-party resources, whose availability and scope can change
+  - The language examples are separate learning artifacts rather than one unified application or library
+  - GPL-3.0 obligations apply to reuse or redistribution of covered repository material
+  - The retained GitHub releases feed has no entries, so no project release can be established
 sources:
   - https://raw.githubusercontent.com/ashishps1/awesome-low-level-design/31595db8c21a8f7785b2ef45d90f16fd8053abad/README.md
   - https://raw.githubusercontent.com/ashishps1/awesome-low-level-design/31595db8c21a8f7785b2ef45d90f16fd8053abad/LICENSE

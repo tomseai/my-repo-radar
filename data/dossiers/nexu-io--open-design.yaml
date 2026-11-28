@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:nexu-io/open-design
 research:
   state: complete
@@ -9,25 +9,21 @@ research:
 classification:
   primary_category: "frontend-and-ui"
   topics:
-    - desktop-app
     - design-systems
     - code-generation
     - coding-agents
     - mcp
     - local-first
+  ecosystems: []
 project:
   name: Open Design
   kind: application
-  summary: A collaborative design workspace that uses installed coding agents or
-    OpenDesign Cloud to create prototypes, decks, and motion graphics from briefs and
-    shared design systems.
+  summary: A collaborative design workspace that uses installed coding agents or OpenDesign Cloud to create prototypes, decks, and motion graphics from briefs and shared design systems.
   best_for:
-    - Designers and developers prototyping interfaces with a local coding agent or
-      hosted model access
+    - Designers and developers prototyping interfaces with a local coding agent or hosted model access
     - Teams that want reusable DESIGN.md-based brand and design-system inputs
 key_features:
-  - Generates web, desktop, and mobile prototypes from briefs and local agent
-    workflows
+  - Generates web, desktop, and mobile prototypes from briefs and local agent workflows
   - Previews HTML artifacts in a sandboxed iframe and exports HTML, PDF, PPTX, or MP4
   - Supplies skills, design systems, plugins, a CLI, and an MCP server
   - Supports installed coding-agent CLIs and OpenAI-compatible BYOK endpoints
@@ -35,10 +31,10 @@ key_features:
   - Shares prototypes for team feedback and continued iteration
 usage:
   interfaces:
-    - desktop app
-    - CLI
-    - MCP server
-    - local web UI
+    - cli
+    - web
+    - desktop
+    - agent-integration
   installation:
     - official macOS or Windows desktop download
     - od MCP install command
@@ -57,8 +53,7 @@ technology:
 license:
   spdx: Apache-2.0
   name: Apache License 2.0
-  notes: Permissive license with patent grant, notice retention requirements, and no
-    trademark grant.
+  notes: Permissive license with patent grant, notice retention requirements, and no trademark grant.
 status:
   lifecycle: active
   archived: false
@@ -66,13 +61,10 @@ status:
   latest_release_at: 2026-11-19
 strengths:
   - Turns agent-produced design artifacts into runnable HTML and common deliverables
-  - Supports both an interactive desktop workflow and native MCP access from coding
-    agents
-  - Keeps skills, templates, plugins, and design-system files available for local
-    reuse
+  - Supports both an interactive desktop workflow and native MCP access from coding agents
+  - Keeps skills, templates, plugins, and design-system files available for local reuse
 caveats:
-  - Generating through a CLI depends on an installed supported coding agent or a
-    configured compatible endpoint
+  - Generating through a CLI depends on an installed supported coding agent or a configured compatible endpoint
   - Source development requires Node approximately version 24 and pnpm 10.33.x
   - Some output types and providers can require external model credentials or services
 sources:

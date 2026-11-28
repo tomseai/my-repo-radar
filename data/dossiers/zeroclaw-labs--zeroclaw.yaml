@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:zeroclaw-labs/zeroclaw
 research:
   state: complete
@@ -12,37 +12,32 @@ classification:
     - ai-agents
     - agent-harnesses
     - automation
-    - cli
-    - web-ui
     - multi-provider
     - tool-use
     - security
     - self-hosted
+  ecosystems:
+    - ollama
 project:
   name: ZeroClaw
   kind: application
-  summary: A self-hosted Rust agent runtime for operating a personal AI assistant
-    through chat channels, a CLI, a gateway, and an optional web dashboard.
+  summary: A self-hosted Rust agent runtime for operating a personal AI assistant through chat channels, a CLI, a gateway, and an optional web dashboard.
   best_for:
     - Running a configurable personal agent on your own machine and workspace
     - Connecting one agent to multiple messaging channels, tools, and model providers
 key_features:
-  - Pluggable LLM providers, including Anthropic, OpenAI, Ollama, and compatible
-    endpoints
-  - More than 30 configurable channel adapters, including CLI, email, webhooks, and
-    chat platforms
+  - Pluggable LLM providers, including Anthropic, OpenAI, Ollama, and compatible endpoints
+  - More than 30 configurable channel adapters, including CLI, email, webhooks, and chat platforms
   - Shell, browser, HTTP, hardware, and custom MCP-server tool integrations
-  - HTTP and WebSocket gateway plus a dashboard for chat, memory, configuration, cron
-    jobs, and tools
+  - HTTP and WebSocket gateway plus a dashboard for chat, memory, configuration, cron jobs, and tools
   - Event-triggered SOP workflows with approval gates and resumable runs
-  - Supervised autonomy defaults with workspace controls, command policy, sandboxes,
-    and tool receipts
+  - Supervised autonomy defaults with workspace controls, command policy, sandboxes, and tool receipts
 usage:
   interfaces:
-    - CLI
-    - web dashboard
-    - HTTP and WebSocket gateway
-    - Agent Client Protocol server
+    - cli
+    - web
+    - agent-integration
+    - api
   installation:
     - guided Unix installer or prebuilt Windows PowerShell setup
     - source build
@@ -59,8 +54,7 @@ technology:
 license:
   spdx: MIT OR Apache-2.0
   name: MIT License or Apache License 2.0
-  notes: The README and workspace manifest declare a dual license; the ZeroClaw name
-    and logo are trademarks.
+  notes: The README and workspace manifest declare a dual license; the ZeroClaw name and logo are trademarks.
 status:
   lifecycle: active
   archived: false
@@ -68,16 +62,12 @@ status:
   latest_release_at: 2026-11-12
 strengths:
   - Runs locally with provider choice and ownership of the runtime configuration
-  - Combines channels, tool use, scheduled procedures, and a control-plane UI in one
-    project
+  - Combines channels, tool use, scheduled procedures, and a control-plane UI in one project
   - Documents explicit approvals and layered protections for agent actions
 caveats:
-  - Setup requires a model provider, credentials where applicable, and an agent risk
-    profile
-  - Broad channel and tool access increases the need to review autonomy, sandbox, and
-    command-policy settings
-  - Optional functionality and source builds use feature flags, so the installed
-    surface can differ by setup
+  - Setup requires a model provider, credentials where applicable, and an agent risk profile
+  - Broad channel and tool access increases the need to review autonomy, sandbox, and command-policy settings
+  - Optional functionality and source builds use feature flags, so the installed surface can differ by setup
 sources:
   - https://raw.githubusercontent.com/zeroclaw-labs/zeroclaw/e02b7fb6f61b2872e45e876b9f2de0faeb825f20/README.md
   - https://raw.githubusercontent.com/zeroclaw-labs/zeroclaw/e02b7fb6f61b2872e45e876b9f2de0faeb825f20/Cargo.toml

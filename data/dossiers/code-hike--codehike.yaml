@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:code-hike/codehike
 research:
   state: complete
@@ -11,14 +11,13 @@ classification:
   topics:
     - frontend-development
     - documentation
-    - libraries
     - web
+  ecosystems: []
 project:
   name: Code Hike
   kind: library
   summary: >-
-    A TypeScript library that combines Markdown and React for technical content
-    sites, with published code, MDX, block, and syntax-highlighting utilities.
+    A TypeScript library that combines Markdown and React for technical content sites, with published code, MDX, block, and syntax-highlighting utilities.
   best_for:
     - React teams building technical documentation, tutorials, or code-focused sites
     - Authors who want interactive code content from Markdown and MDX
@@ -29,9 +28,7 @@ key_features:
   - Offers a Next.js starter that can be opened online or created with create-next-app
 usage:
   interfaces:
-    - React library
-    - npm package
-    - Next.js starter
+    - sdk
   installation:
     - npx create-next-app -e https://github.com/code-hike/v1-starter
     - npm package

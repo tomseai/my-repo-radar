@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:liveloveapp/hashbrown
 research:
   state: complete
@@ -17,13 +17,13 @@ classification:
     - multi-provider
     - frontend-development
     - ui-components
+  ecosystems:
+    - ollama
 project:
   name: hashbrown
   kind: framework
   summary: >-
-    A TypeScript framework of core, React, Angular, and provider packages for
-    adding streaming LLM features, structured results, tool calls, generated
-    UI, and code execution to web applications.
+    A TypeScript framework of core, React, Angular, and provider packages for adding streaming LLM features, structured results, tool calls, generated UI, and code execution to web applications.
   best_for:
     - React or Angular teams building interactive, LLM-powered web interfaces
     - Applications that need consistent provider wrappers between a Node backend and UI state
@@ -36,9 +36,7 @@ key_features:
   - Includes examples for using the same rendering and tool patterns in Angular and React
 usage:
   interfaces:
-    - React components
-    - Angular components
-    - Node backend SDK wrappers
+    - sdk
   installation:
     - npm packages
     - build from source
@@ -55,8 +53,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Build artifacts can embed third-party MIT-licensed code; redistributed
-    artifacts containing those chunks must retain the included notices.
+    Build artifacts can embed third-party MIT-licensed code; redistributed artifacts containing those chunks must retain the included notices.
 status:
   lifecycle: active
   archived: false

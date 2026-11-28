@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:AutoMaker-Org/automaker
 
 research:
@@ -17,16 +17,14 @@ classification:
     - multi-agent
     - task-planning
     - worktrees
-    - desktop-app
-    - web-ui
     - git
+  ecosystems: []
 
 project:
   name: Automaker
   kind: application
   summary: >-
-    A desktop or web development studio that uses a Kanban workflow to plan,
-    run, review, and approve coding-agent work in isolated Git worktrees.
+    A desktop or web development studio that uses a Kanban workflow to plan, run, review, and approve coding-agent work in isolated Git worktrees.
   best_for:
     - Developers coordinating feature-sized coding-agent tasks visually
     - Teams that want plan approval and worktree isolation around agent execution
@@ -41,9 +39,9 @@ key_features:
 
 usage:
   interfaces:
-    - desktop GUI
-    - web UI
-    - TUI launcher
+    - tui
+    - web
+    - desktop
   installation:
     - npm development install
     - Electron builds

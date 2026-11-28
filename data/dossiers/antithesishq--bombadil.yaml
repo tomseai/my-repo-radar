@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:antithesishq/bombadil
 research:
   state: complete
@@ -8,19 +8,23 @@ research:
   confidence: medium
 classification:
   primary_category: testing-and-quality
-  topics: [testing, automation, cli]
+  topics:
+    - testing
+    - automation
+  ecosystems: []
 project:
   name: bombadil
-  kind: cli
+  kind: application
   summary: Property-based testing tool that autonomously explores web and terminal interfaces and checks correctness properties.
-  best_for: [Developers testing interactive applications for reliability]
+  best_for: [ Developers testing interactive applications for reliability ]
 key_features:
   - Automated exploration of web interfaces
   - Property-based testing of terminal interfaces
   - Runs locally, in CI, and inside Antithesis
 usage:
-  interfaces: [CLI]
-  installation: [build from source]
+  interfaces:
+    - cli
+  installation: [ build from source ]
   setup: moderate
 technology:
   languages:
@@ -35,8 +39,8 @@ status:
   archived: false
   latest_release: v0.8.0
   latest_release_at: 2026-11-19
-strengths: [Combines automated exploration with explicit correctness properties]
-caveats: [Retained README provides limited setup details; consult the manual before adoption, License text was not retained in the research bundle]
+strengths: [ Combines automated exploration with explicit correctness properties ]
+caveats: [ Retained README provides limited setup details; consult the manual before adoption, License text was not retained in the research bundle ]
 sources:
   - https://raw.githubusercontent.com/antithesishq/bombadil/c7bd61f3ec83761634804c50845cd96c521a45f0/README.md
   - https://raw.githubusercontent.com/antithesishq/bombadil/c7bd61f3ec83761634804c50845cd96c521a45f0/Cargo.toml

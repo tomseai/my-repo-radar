@@ -8,27 +8,23 @@ analysis:
       - "python"
       - "docker"
     topics:
-      - "ai-agents"
-      - "llms"
-      - "self-hosted"
-      - "open-source"
+      - ai-agents
+      - llms
+      - self-hosted
+      - open-source
     use_cases:
       - "build-ai-products"
   evidence:
-    - {"claim":"Primary purpose for the context-and-memory category: A Python memory framework and service for LLM applications and agents that provides unified memory management, configurable memory containers and backends, REST deployment, and local or cloud agent-plugin entry points.","source_type":"repository-file","url":"https://raw.githubusercontent.com/MemTensor/MemOS/3a16e5fe3048a209f722806f4123fa2e533588fd/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "MemOS provides persistent memory for AI agents through cloud and local
-        plugins, including hybrid retrieval, local-first SQLite storage, skill
-        evolution, and multi-agent collaboration."
+    - { "claim": "Primary purpose for the context-and-memory category: A Python memory framework and service for LLM applications and agents that provides unified memory management, configurable memory containers and backends, REST deployment, and local or cloud agent-plugin entry points.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/MemTensor/MemOS/3a16e5fe3048a209f722806f4123fa2e533588fd/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "MemOS provides persistent memory for AI agents through cloud and local plugins, including hybrid retrieval, local-first SQLite storage, skill evolution, and multi-agent collaboration."
       source_type: "repository-file"
       url: "https://github.com/MemTensor/MemOS/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "A persistent-memory system for AI agents with local and cloud
-      deployment options."
-    why_useful: "It equips supported agent runtimes with retrieval, memory storage,
-      and reusable skill context across runs."
+    one_line: "A persistent-memory system for AI agents with local and cloud deployment options."
+    why_useful: "It equips supported agent runtimes with retrieval, memory storage, and reusable skill context across runs."
 curation:
   confidence: null
   evidence: []
@@ -44,9 +40,7 @@ import:
     archived: false
     created_at: 2025-07-06T09:51:27Z
     default_branch: main
-    description: "Self-evolving memory OS for LLM & AI Agents: ultra-persistent
-      memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token
-      savings and DeepSeek Harness support."
+    description: "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support."
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

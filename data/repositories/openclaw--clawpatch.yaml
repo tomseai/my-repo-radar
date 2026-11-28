@@ -7,29 +7,24 @@ analysis:
       - "typescript"
       - "nodejs"
     topics:
-      - "ai-agents"
-      - "automation"
-      - "cli"
-      - "git"
-      - "open-source"
+      - ai-agents
+      - automation
+      - git
+      - open-source
     use_cases:
       - "improve-developer-workflow"
       - "test-software"
   evidence:
-    - {"claim":"Primary purpose for the testing-and-quality category: An early command-line tool that maps a codebase into feature slices, reviews them through a local coding-agent provider, records findings, and supports an explicit, validated patch attempt for one selected finding.","source_type":"repository-file","url":"https://raw.githubusercontent.com/openclaw/clawpatch/5b8c90e33fd667f6a93119a326d6729dfe1697cb/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Clawpatch is an automated code-review CLI that maps repositories into
-        semantic feature slices, reviews them with a configured provider,
-        persists findings, and can run an explicit, validated fix loop."
+    - { "claim": "Primary purpose for the testing-and-quality category: An early command-line tool that maps a codebase into feature slices, reviews them through a local coding-agent provider, records findings, and supports an explicit, validated patch attempt for one selected finding.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/openclaw/clawpatch/5b8c90e33fd667f6a93119a326d6729dfe1697cb/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Clawpatch is an automated code-review CLI that maps repositories into semantic feature slices, reviews them with a configured provider, persists findings, and can run an explicit, validated fix loop."
       source_type: "repository-file"
       url: "https://github.com/openclaw/clawpatch/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "An agent-assisted CLI for repository mapping, code review, and
-      explicit patch attempts."
-    why_useful: "It records review findings and runs validation before a
-      user-reviewed fix can be committed or turned into a pull request."
+    one_line: "An agent-assisted CLI for repository mapping, code review, and explicit patch attempts."
+    why_useful: "It records review findings and runs validation before a user-reviewed fix can be committed or turned into a pull request."
 curation:
   confidence: null
   evidence: []

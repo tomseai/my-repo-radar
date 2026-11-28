@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:dontriskit/awesome-ai-system-prompts
 
 research:
@@ -11,21 +11,19 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - "learning"
+    - learning
     - ai-agents
     - llms
     - prompt-engineering
     - documentation
-    - curated-lists
     - reference
+  ecosystems: []
 
 project:
   name: awesome-ai-system-prompts
-  kind: documentation
+  kind: reference
   summary: >-
-    A Markdown guide and repository collection that examines captured system
-    prompts from AI products to identify patterns for agent roles, tools,
-    planning, context, safety, and interaction style.
+    A Markdown guide and repository collection that examines captured system prompts from AI products to identify patterns for agent roles, tools, planning, context, safety, and interaction style.
   best_for:
     - Studying patterns in public or captured AI-system prompts before designing an agent
     - Comparing prompt structure, tool instructions, and workflow conventions across products
@@ -38,9 +36,7 @@ key_features:
   - Synthesis of common practices and architectural differences among the captured systems
 
 usage:
-  interfaces:
-    - Markdown guide
-    - GitHub repository browser
+  interfaces: []
   installation:
     - No installation; browse or clone the repository
   setup: low
@@ -56,9 +52,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    The repository license permits use, modification, distribution, sublicensing,
-    and sale of the licensed software and documentation when notices are retained;
-    it is provided without warranty.
+    The repository license permits use, modification, distribution, sublicensing, and sale of the licensed software and documentation when notices are retained; it is provided without warranty.
 
 status:
   lifecycle: active

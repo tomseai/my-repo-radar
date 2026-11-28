@@ -1,7 +1,8 @@
 # Compact Repository Dossier Model
 
-The dossier structure remains schema version 2. Taxonomy version 2 changes the
-controlled categories and adds the learning topic without changing that structure.
+The dossier structure is schema version 3, paired with taxonomy version 3.
+Classification includes ecosystems; project.kind and usage.interfaces use the
+controlled vocabulary. See classification-guide.md for definitions and examples.
 Bulk agents may populate dossier records but must not change the schema, controlled
 taxonomy, completion rules, or confidence rubric. Any newly discovered model
 gap is reported to the root coordinator for a later versioned change.
@@ -20,9 +21,9 @@ The separation is intentional:
 
 ## Completion standard
 
-A version 2 dossier is `complete` only when it contains:
+A version 3 dossier is `complete` only when it contains:
 
-- a primary category and useful controlled topics;
+- a primary category, useful controlled topics, and an ecosystem list (possibly empty);
 - a project kind, concise summary, and best-fit audience or workflow;
 - at least three concrete key features;
 - interfaces, installation methods, setup cost, and central technologies;

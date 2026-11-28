@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:intent-hq/intent
 research:
   state: complete
@@ -8,12 +8,24 @@ research:
   confidence: high
 classification:
   primary_category: "agent-workspaces"
-  topics: [coding-agents, agent-orchestration, multi-agent, parallel-agents, spec-driven-development, local-first, mcp, desktop-app, web-ui]
+  topics:
+    - coding-agents
+    - agent-orchestration
+    - multi-agent
+    - parallel-agents
+    - spec-driven-development
+    - local-first
+    - mcp
+  ecosystems:
+    - claude-code
+    - codex
+    - opencode
+    - cursor
 project:
   name: Intent
-  kind: monorepo
+  kind: application
   summary: A local-first workspace where specialist coding agents plan work in specifications and delegate tasks to agents running in parallel on local or cloud machines.
-  best_for: [Teams coordinating coding agents across a shared repository]
+  best_for: [ Teams coordinating coding agents across a shared repository ]
 key_features:
   - Specialist agents plan, delegate, and review work
   - Supports Claude Code, Codex, Cursor, OpenCode, and local models
@@ -21,12 +33,16 @@ key_features:
   - Desktop, web, and mobile clients connect to a Rust daemon
   - Runs agents on local machines, remote hosts, or cloud sandboxes
 usage:
-  interfaces: [desktop GUI, web app, mobile app, daemon API]
-  installation: [official desktop download, mobile app store, build from source]
+  interfaces:
+    - web
+    - desktop
+    - mobile
+    - api
+  installation: [ official desktop download, mobile app store, build from source ]
   setup: moderate
 technology:
-  languages: [Rust, JavaScript, Swift]
-  notable_components: [Electron, SvelteKit, SQLite, Model Context Protocol]
+  languages: [ Rust, JavaScript, Swift ]
+  notable_components: [ Electron, SvelteKit, SQLite, Model Context Protocol ]
 license:
   spdx: Apache-2.0
   name: Apache License 2.0

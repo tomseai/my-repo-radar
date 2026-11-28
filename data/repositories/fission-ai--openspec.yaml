@@ -7,30 +7,24 @@ analysis:
       - "typescript"
       - "nodejs"
     topics:
-      - "ai-agents"
-      - "automation"
-      - "cli"
-      - "code-generation"
-      - "git"
+      - ai-agents
+      - automation
+      - code-generation
+      - git
     use_cases:
       - "improve-developer-workflow"
       - "collaborate-on-work"
   evidence:
-    - {"claim":"Primary purpose for the agent-workflows category: A CLI and coding-agent workflow for keeping Markdown specifications and change artifacts alongside code before and during implementation.","source_type":"repository-file","url":"https://raw.githubusercontent.com/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "OpenSpec adds an artifact-guided, Markdown-based specification workflow
-        for AI coding assistants, covering exploration, proposals,
-        implementation tasks, archival, and shared stores for cross-repository
-        planning."
+    - { "claim": "Primary purpose for the agent-workflows category: A CLI and coding-agent workflow for keeping Markdown specifications and change artifacts alongside code before and during implementation.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "OpenSpec adds an artifact-guided, Markdown-based specification workflow for AI coding assistants, covering exploration, proposals, implementation tasks, archival, and shared stores for cross-repository planning."
       source_type: "repository-file"
       url: "https://github.com/Fission-AI/OpenSpec/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "A specification workflow for planning AI-assisted software changes
-      before implementation."
-    why_useful: "It gives teams and coding agents shared Markdown artifacts for
-      requirements, designs, tasks, and implementation review."
+    one_line: "A specification workflow for planning AI-assisted software changes before implementation."
+    why_useful: "It gives teams and coding agents shared Markdown artifacts for requirements, designs, tasks, and implementation review."
 curation:
   confidence: null
   evidence: []

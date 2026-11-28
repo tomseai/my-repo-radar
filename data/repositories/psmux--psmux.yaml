@@ -6,28 +6,21 @@ analysis:
     technologies:
       - "rust"
     topics:
-      - "cli"
-      - "tui"
-      - "terminal"
-      - "automation"
+      - automation
     use_cases:
       - "improve-developer-workflow"
       - "collaborate-on-work"
   evidence:
-    - {"claim":"Primary purpose for the developer-tooling category: A native Rust terminal multiplexer for Windows that uses ConPTY directly, implements the tmux command language and configuration format, persists sessions, and supports panes, themes, mouse control, scripting, plugins, and agent-team panes.","source_type":"repository-file","url":"https://raw.githubusercontent.com/psmux/psmux/e443b183d3c556b56c8732c6c2bf1da8dd398f6d/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "psmux is a native Rust terminal multiplexer for Windows with tmux
-        commands and configuration, persistent sessions, scripting, and Claude
-        Code agent-team pane support."
+    - { "claim": "Primary purpose for the developer-tooling category: A native Rust terminal multiplexer for Windows that uses ConPTY directly, implements the tmux command language and configuration format, persists sessions, and supports panes, themes, mouse control, scripting, plugins, and agent-team panes.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/psmux/psmux/e443b183d3c556b56c8732c6c2bf1da8dd398f6d/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "psmux is a native Rust terminal multiplexer for Windows with tmux commands and configuration, persistent sessions, scripting, and Claude Code agent-team pane support."
       source_type: "repository-file"
       url: "https://github.com/psmux/psmux/blob/master/README.md"
       checked_at: "2026-07-20"
       confidence: "high"
   state: "complete"
   summary:
-    one_line: "A native Windows terminal multiplexer implementing tmux workflows,
-      configuration, persistence, and scripting."
-    why_useful: "It brings tmux-style sessions and visible agent-team panes to
-      Windows without requiring WSL or Cygwin."
+    one_line: "A native Windows terminal multiplexer implementing tmux workflows, configuration, persistence, and scripting."
+    why_useful: "It brings tmux-style sessions and visible agent-team panes to Windows without requiring WSL or Cygwin."
 curation:
   confidence: null
   evidence: []
@@ -43,9 +36,7 @@ import:
     archived: false
     created_at: 2025-11-30T18:09:19Z
     default_branch: master
-    description: Tmux on Windows Powershell - tmux for PowerShell, Windows Terminal,
-      cmd.exe. Includes psmux, pmux, and tmux commands. This is native
-      High-Performance Tmux designed for Windows in Rust 🦀
+    description: Tmux on Windows Powershell - tmux for PowerShell, Windows Terminal, cmd.exe. Includes psmux, pmux, and tmux commands. This is native High-Performance Tmux designed for Windows in Rust 🦀
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false

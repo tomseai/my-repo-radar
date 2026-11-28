@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:davis7dotsh/my-pi-setup
 research:
   state: complete
@@ -13,24 +13,20 @@ classification:
     - coding-agents
     - agent-skills
     - multi-agent
-    - terminal
     - web-search
     - web-scraping
     - developer-productivity
+  ecosystems:
+    - pi
 
 project:
   name: my pi setup
-  kind: starter-template
+  kind: skill-or-plugin
   summary: >-
-    An opinionated TypeScript configuration and extension collection for the Pi
-    coding agent, adding search and scraping, background terminals, subagents,
-    workflows, interactive questions, file search, and terminal UI
-    customization.
+    An opinionated TypeScript configuration and extension collection for the Pi coding agent, adding search and scraping, background terminals, subagents, workflows, interactive questions, file search, and terminal UI customization.
   best_for:
-    - Pi users seeking concrete examples of extending a personal coding-agent
-      environment
-    - Exploring a bundled set of search, terminal-management, and subagent
-      extensions before selecting pieces to adapt
+    - Pi users seeking concrete examples of extending a personal coding-agent environment
+    - Exploring a bundled set of search, terminal-management, and subagent extensions before selecting pieces to adapt
 
 key_features:
   - Firecrawl-powered tools for web search and scraping
@@ -42,14 +38,12 @@ key_features:
 
 usage:
   interfaces:
-    - Pi terminal UI extensions
-    - Agent tools
-    - Background-terminal management UI
+    - tui
+    - agent-integration
   installation:
     - Install the root Node.js dependencies with npm
     - Adapt selected extensions and configuration to an existing Pi setup
-    - Run the included TypeScript checks and extension tests when modifying the
-      setup
+    - Run the included TypeScript checks and extension tests when modifying the setup
   setup: moderate
 
 technology:
@@ -66,8 +60,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: The root MIT license requires retaining its copyright and permission
-    notice in copies or substantial portions.
+  notes: The root MIT license requires retaining its copyright and permission notice in copies or substantial portions.
 
 status:
   lifecycle: active
@@ -75,20 +68,14 @@ status:
   latest_release: null
   latest_release_at: null
 strengths:
-  - Demonstrates several concrete Pi extension patterns in one coherent personal
-    setup
-  - Includes test or type-check scripts for the root project and several
-    extensions
-  - Makes high-value terminal, search, and user-interaction customizations easy
-    to identify
+  - Demonstrates several concrete Pi extension patterns in one coherent personal setup
+  - Includes test or type-check scripts for the root project and several extensions
+  - Makes high-value terminal, search, and user-interaction customizations easy to identify
 
 caveats:
-  - The author describes the setup as opinionated and advises against copying it
-    wholesale
-  - The retained README refers to SETUP.md, but that setup guide was not
-    retained in this research bundle
-  - Firecrawl and the Pi packages are external dependencies whose configuration
-    and service requirements are outside this repository
+  - The author describes the setup as opinionated and advises against copying it wholesale
+  - The retained README refers to SETUP.md, but that setup guide was not retained in this research bundle
+  - Firecrawl and the Pi packages are external dependencies whose configuration and service requirements are outside this repository
   - The release feed contains no entries.
 
 sources:

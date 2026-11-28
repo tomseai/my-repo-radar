@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:liquidslr/system-design-notes
 research:
   state: complete
@@ -9,20 +9,19 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - "learning"
+    - learning
     - documentation
     - tutorials
     - reference
     - backend-development
     - databases
     - performance
+  ecosystems: []
 project:
   name: System Design Interview Notes
-  kind: documentation
+  kind: reference
   summary: >-
-    Work-in-progress chapter notes and architecture diagrams based on both
-    volumes of System Design Interview – An Insider's Guide, covering system
-    design fundamentals and 25 concrete distributed-system design exercises.
+    Work-in-progress chapter notes and architecture diagrams based on both volumes of System Design Interview – An Insider's Guide, covering system design fundamentals and 25 concrete distributed-system design exercises.
   best_for:
     - Readers reviewing system-design interview concepts alongside the source books
     - Engineers seeking a visual index of common scalability patterns and system-design case studies
@@ -33,10 +32,7 @@ key_features:
   - Hundreds of locally stored diagrams illustrating architectures, data flows, algorithms, storage models, and failure handling
   - Curated links to papers, engineering posts, talks, and reference implementations for selected topics
 usage:
-  interfaces:
-    - GitHub Markdown chapters
-    - Hosted Pagefy reading site
-    - Local image-rich documentation tree
+  interfaces: []
   installation:
     - Browse the root index and linked chapter directories on GitHub
     - Use the hosted Pagefy site
@@ -53,8 +49,7 @@ license:
   spdx: null
   name: No repository license grant
   notes: >-
-    No license file or reuse grant appears in the reviewed source tree; the
-    notes are based on separately published books, so reuse rights are not established.
+    No license file or reuse grant appears in the reviewed source tree; the notes are based on separately published books, so reuse rights are not established.
 status:
   lifecycle: active
   archived: false

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:github/copilot-cli-for-beginners
 research:
   state: complete
@@ -9,11 +9,9 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - "learning"
+    - learning
     - ai-agents
     - coding-agents
-    - cli
-    - terminal
     - code-generation
     - code-review
     - testing
@@ -23,29 +21,25 @@ classification:
     - mcp
     - tutorials
     - developer-productivity
+  ecosystems:
+    - github-copilot
 project:
   name: GitHub Copilot CLI for Beginners
-  kind: course
+  kind: guide
   summary: >-
-    A hands-on beginner course for GitHub Copilot CLI that uses a Python book
-    collection application to teach terminal-based AI assistance, code review,
-    test generation, debugging, custom agents, skills, and MCP servers.
+    A hands-on beginner course for GitHub Copilot CLI that uses a Python book collection application to teach terminal-based AI assistance, code review, test generation, debugging, custom agents, skills, and MCP servers.
   best_for:
     - Developers and students who are new to AI-assisted terminal workflows
     - Teams standardizing GitHub Copilot CLI development and review practices
 key_features:
-  - Eight progressive chapters from installation through complete feature
-    workflows
+  - Eight progressive chapters from installation through complete feature workflows
   - Runnable terminal examples and assignments in every chapter
   - A single Python book collection application used throughout the learning path
   - Lessons for code review, debugging, and test generation
   - Chapters for specialized agents, automatically loaded skills, and MCP servers
   - GitHub Codespaces launch option and a web-based Learning Hub version
 usage:
-  interfaces:
-    - GitHub Markdown course
-    - documentation website
-    - terminal exercises
+  interfaces: []
   installation:
     - GitHub Codespaces
     - clone or fork the repository
@@ -63,8 +57,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Requires preservation of the copyright and permission notice; provided
-    without warranty.
+  notes: Requires preservation of the copyright and permission notice; provided without warranty.
 status:
   lifecycle: active
   archived: false
@@ -73,15 +66,11 @@ status:
 strengths:
   - Provides a clear progressive path from installation to integrated workflows
   - Pairs concepts with runnable terminal examples and assignments
-  - Covers practical custom-agent, skill, and MCP extensions beyond basic
-    prompting
+  - Covers practical custom-agent, skill, and MCP extensions beyond basic prompting
 caveats:
-  - Requires a GitHub account, Copilot access, and familiarity with basic
-    terminal commands
-  - The repository's sample code is designed for specific instructional output,
-    and changes to that code are not accepted
-  - It teaches GitHub Copilot CLI rather than providing a standalone local AI
-    agent
+  - Requires a GitHub account, Copilot access, and familiarity with basic terminal commands
+  - The repository's sample code is designed for specific instructional output, and changes to that code are not accepted
+  - It teaches GitHub Copilot CLI rather than providing a standalone local AI agent
   - The retained release feed has no published release entries
 sources:
   - https://raw.githubusercontent.com/github/copilot-cli-for-beginners/fe3123f930b6318d1859c9636f94f5929877b076/README.md

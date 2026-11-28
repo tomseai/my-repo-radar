@@ -1,4 +1,47 @@
-version: 2
+version: 3
+
+kinds:
+  - application
+  - service
+  - library
+  - framework
+  - language
+  - skill-or-plugin
+  - mcp-server
+  - template
+  - model
+  - dataset
+  - specification
+  - curated-list
+  - guide
+  - reference
+
+interfaces:
+  - cli
+  - tui
+  - web
+  - desktop
+  - mobile
+  - ide
+  - agent-integration
+  - sdk
+  - api
+
+ecosystems:
+  - claude-code
+  - codex
+  - opencode
+  - gemini-cli
+  - github-copilot
+  - cursor
+  - cline
+  - pi
+  - openclaw
+  - hermes-agent
+  - ollama
+  - langchain
+  - langgraph
+  - vercel-ai-sdk
 
 primary_categories:
   - coding-agents
@@ -45,13 +88,7 @@ topics:
   - worktrees
   - sandboxing
 
-  # Interfaces
-  - cli
-  - tui
-  - terminal
-  - web-ui
-  - desktop-app
-  - mobile-app
+  # Interaction capabilities (delivery interfaces are a separate axis)
   - chat-ui
   - generative-ui
   - remote-control
@@ -131,12 +168,7 @@ topics:
 
   # Libraries and learning
   - learning
-  - frameworks
-  - libraries
-  - starter-templates
-  - curated-lists
   - tutorials
-  - courses
   - reference
 
   # Broader AI and project attributes

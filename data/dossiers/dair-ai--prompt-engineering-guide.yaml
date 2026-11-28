@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:dair-ai/Prompt-Engineering-Guide
 
 research:
@@ -11,20 +11,19 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - "learning"
+    - learning
     - prompt-engineering
     - llms
     - ai-agents
     - tutorials
     - reference
+  ecosystems: []
 
 project:
   name: Prompt Engineering Guide
-  kind: documentation
+  kind: guide
   summary: >-
-    A web-first guide and resource collection for learning prompt engineering
-    with language models, including techniques, applications, model references,
-    risks, papers, tools, notebooks, and related agent material.
+    A web-first guide and resource collection for learning prompt engineering with language models, including techniques, applications, model references, risks, papers, tools, notebooks, and related agent material.
   best_for:
     - Learning and comparing prompt-engineering techniques for LLM work
     - Finding introductory guides, papers, tools, and examples before building an LLM feature
@@ -37,10 +36,7 @@ key_features:
   - Locally runnable documentation site with translation-contribution guidance
 
 usage:
-  interfaces:
-    - Documentation website
-    - Markdown and MDX repository content
-    - Local Next.js documentation site
+  interfaces: []
   installation:
     - Browse the Prompt Engineering Guide website or README
     - For local development, install Node.js 18 or later and pnpm
@@ -60,9 +56,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    The repository's guide and associated documentation are MIT-licensed:
-    reuse, modification, distribution, sublicensing, and sale are permitted
-    when the copyright and permission notice are retained; it is provided without warranty.
+    The repository's guide and associated documentation are MIT-licensed: reuse, modification, distribution, sublicensing, and sale are permitted when the copyright and permission notice are retained; it is provided without warranty.
 
 status:
   lifecycle: active

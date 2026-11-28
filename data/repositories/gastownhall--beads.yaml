@@ -6,28 +6,22 @@ analysis:
     technologies:
       - "go"
     topics:
-      - "ai-agents"
-      - "automation"
-      - "cli"
+      - ai-agents
+      - automation
     use_cases:
       - "improve-developer-workflow"
       - "collaborate-on-work"
   evidence:
-    - {"claim":"Primary purpose for the agent-workspaces category: A distributed, dependency-aware issue tracker and persistent memory system for coding agents, backed by the version-controlled SQL database Dolt.","source_type":"repository-file","url":"https://raw.githubusercontent.com/gastownhall/beads/78624109904655d7a4609f27d34eb0982cd8963f/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Beads is a Go-based distributed graph issue tracker and persistent
-        memory system for coding agents, offering a dependency-aware task graph,
-        agent integrations, JSON output, conflict-resistant IDs, and Dolt-backed
-        synchronization."
+    - { "claim": "Primary purpose for the agent-workspaces category: A distributed, dependency-aware issue tracker and persistent memory system for coding agents, backed by the version-controlled SQL database Dolt.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/gastownhall/beads/78624109904655d7a4609f27d34eb0982cd8963f/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Beads is a Go-based distributed graph issue tracker and persistent memory system for coding agents, offering a dependency-aware task graph, agent integrations, JSON output, conflict-resistant IDs, and Dolt-backed synchronization."
       source_type: "repository-file"
       url: "https://github.com/gastownhall/beads/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "A distributed graph issue tracker and persistent task-memory system
-      for coding agents."
-    why_useful: "It replaces ad hoc plans with dependency-aware work tracking that
-      agents can claim, update, synchronize, and resume."
+    one_line: "A distributed graph issue tracker and persistent task-memory system for coding agents."
+    why_useful: "It replaces ad hoc plans with dependency-aware work tracking that agents can claim, update, synchronize, and resume."
 curation:
   confidence: null
   evidence: []

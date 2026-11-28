@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:pmndrs/zustand
 research:
   state: complete
@@ -11,13 +11,12 @@ classification:
   topics:
     - web
     - frontend-development
-    - libraries
+  ecosystems: []
 project:
   name: Zustand
   kind: library
   summary: >-
-    A small, hook-based state-management library for React that creates stores
-    without requiring context providers and also exposes a vanilla store API.
+    A small, hook-based state-management library for React that creates stores without requiring context providers and also exposes a vanilla store API.
   best_for:
     - React applications that need concise, provider-free application state
     - JavaScript applications that need a standalone observable store
@@ -25,12 +24,10 @@ key_features:
   - Creates stores as hooks that expose state and actions to React components
   - Re-renders consuming components when their selected state changes
   - Supports vanilla stores outside React through createStore and useStore
-  - Includes middleware for persistence, Immer integration, subscriptions, and
-    Redux DevTools
+  - Includes middleware for persistence, Immer integration, subscriptions, and Redux DevTools
 usage:
   interfaces:
-    - React hooks
-    - Vanilla JavaScript store API
+    - sdk
   installation:
     - npm install zustand
   setup: low
@@ -51,18 +48,14 @@ status:
   latest_release: v5.1.0
   latest_release_at: "2026-11-06"
 strengths:
-  - Keeps the common React store pattern concise without mandatory context
-    providers
+  - Keeps the common React store pattern concise without mandatory context providers
   - Supports use outside React through a separate vanilla store entry point
   - Documents persistence, selector subscriptions, Immer, and DevTools middleware
 caveats:
-  - State updates must be immutable; the library only shallowly merges state at
-    the top level
+  - State updates must be immutable; the library only shallowly merges state at the top level
   - Replacing state with the set function can also remove store actions
-  - Persisted stores using asynchronous storage can finish hydration after
-    the first render. Code that relies on restored state should wait for hydration.
-  - The README cautions against adding state through the store API in React
-    Server Components because of unexpected bugs and privacy issues
+  - Persisted stores using asynchronous storage can finish hydration after the first render. Code that relies on restored state should wait for hydration.
+  - The README cautions against adding state through the store API in React Server Components because of unexpected bugs and privacy issues
 sources:
   - https://raw.githubusercontent.com/pmndrs/zustand/9fed2eb2f3af672da9f7bf694b996df3831fc207/README.md
   - https://raw.githubusercontent.com/pmndrs/zustand/9fed2eb2f3af672da9f7bf694b996df3831fc207/LICENSE

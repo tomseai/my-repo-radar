@@ -7,30 +7,25 @@ analysis:
       - "typescript"
       - "nodejs"
       - "react"
-    topics:
-      - "desktop-app"
+    topics: []
     use_cases:
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the developer-tooling category: An archived VS Code notebook extension and companion Node.js package for TypeScript projects, providing dependency-aware cells, Node-based execution, rich outputs, and Vite-powered React component rendering.","source_type":"repository-file","url":"https://raw.githubusercontent.com/githubnext/vitale/0cf880aba368f5dd1a471fef4734d5ff822bf132/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Vitale is a VS Code notebook implementation for Node.js and TypeScript
-        with dependency-aware cell re-execution and React component rendering."
+    - { "claim": "Primary purpose for the developer-tooling category: An archived VS Code notebook extension and companion Node.js package for TypeScript projects, providing dependency-aware cells, Node-based execution, rich outputs, and Vite-powered React component rendering.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/githubnext/vitale/0cf880aba368f5dd1a471fef4734d5ff822bf132/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Vitale is a VS Code notebook implementation for Node.js and TypeScript with dependency-aware cell re-execution and React component rendering."
       source_type: "repository-file"
       url: "https://github.com/githubnext/vitale/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
-    - claim: "The repository was archived by its owner on 2026-06-03 and is
-        read-only."
+    - claim: "The repository was archived by its owner on 2026-06-03 and is read-only."
       source_type: "github-metadata"
       url: "https://github.com/githubnext/vitale"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "An archived VS Code notebook implementation for Node.js and
-      TypeScript projects."
-    why_useful: "It provides dependency-aware notebook cells and React component
-      rendering inside VS Code; the repository is archived and read-only."
+    one_line: "An archived VS Code notebook implementation for Node.js and TypeScript projects."
+    why_useful: "It provides dependency-aware notebook cells and React component rendering inside VS Code; the repository is archived and read-only."
 curation:
   confidence: null
   evidence: []

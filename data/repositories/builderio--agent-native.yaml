@@ -6,30 +6,24 @@ analysis:
     technologies:
       - "typescript"
     topics:
-      - "ai-agents"
-      - "automation"
-      - "observability"
-      - "cli"
+      - ai-agents
+      - automation
+      - observability
     use_cases:
       - "build-ai-products"
       - "build-web-applications"
       - "build-backend-services"
   evidence:
-    - {"claim":"Primary purpose for the agent-frameworks category: A TypeScript framework for building agent-centric applications whose actions can be exposed through UI, agent, HTTP, MCP, A2A, and CLI surfaces.","source_type":"repository-file","url":"https://raw.githubusercontent.com/BuilderIO/agent-native/6d92e0a879d1bda55e2325e4f6fb6577bbb9b623/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "Agent-Native is an open-source TypeScript framework for agentic
-        applications, with reusable actions exposed to UI, agents, HTTP, MCP,
-        A2A, and CLI, plus an agent runtime for tools, skills, memory, jobs,
-        observability, and handoffs."
+    - { "claim": "Primary purpose for the agent-frameworks category: A TypeScript framework for building agent-centric applications whose actions can be exposed through UI, agent, HTTP, MCP, A2A, and CLI surfaces.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/BuilderIO/agent-native/6d92e0a879d1bda55e2325e4f6fb6577bbb9b623/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "Agent-Native is an open-source TypeScript framework for agentic applications, with reusable actions exposed to UI, agents, HTTP, MCP, A2A, and CLI, plus an agent runtime for tools, skills, memory, jobs, observability, and handoffs."
       source_type: "repository-file"
       url: "https://github.com/BuilderIO/agent-native/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "A TypeScript framework for building applications with agents at their
-      core."
-    why_useful: "It lets teams define actions once and expose them across user
-      interfaces, agent runtimes, APIs, protocols, and command lines."
+    one_line: "A TypeScript framework for building applications with agents at their core."
+    why_useful: "It lets teams define actions once and expose them across user interfaces, agent runtimes, APIs, protocols, and command lines."
 curation:
   confidence: null
   evidence: []

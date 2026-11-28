@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:Portkey-AI/gateway
 research:
   state: complete
@@ -17,14 +17,13 @@ classification:
     - policy-enforcement
     - self-hosted
     - mcp
+  ecosystems: []
 
 project:
   name: Portkey AI Gateway
   kind: service
   summary: >-
-    An MIT-licensed AI gateway that presents one API for routing language and
-    multimodal-model requests, with configurable reliability, security, and
-    operational controls for applications that use multiple providers.
+    An MIT-licensed AI gateway that presents one API for routing language and multimodal-model requests, with configurable reliability, security, and operational controls for applications that use multiple providers.
   best_for:
     - Teams centralizing model-provider routing and reliability policies
     - AI applications that need a self-hosted gateway and local request logs
@@ -38,9 +37,9 @@ key_features:
 
 usage:
   interfaces:
-    - HTTP API
-    - local web console
-    - CLI
+    - cli
+    - web
+    - api
   installation:
     - npm or npx package
     - Docker image or Docker Compose
@@ -61,8 +60,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Permissive reuse is allowed when the copyright and permission notice are
-    retained; the software is provided without warranty.
+    Permissive reuse is allowed when the copyright and permission notice are retained; the software is provided without warranty.
 
 status:
   lifecycle: active

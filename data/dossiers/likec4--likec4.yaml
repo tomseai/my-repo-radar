@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:likec4/likec4
 research:
   state: complete
@@ -8,10 +8,14 @@ research:
   confidence: high
 classification:
   primary_category: "developer-tooling"
-  topics: [visualization, documentation, cli, developer-productivity]
+  topics:
+    - visualization
+    - documentation
+    - developer-productivity
+  ecosystems: []
 project:
   name: LikeC4
-  kind: application
+  kind: language
   summary: A modeling language and toolchain for generating software architecture diagrams from a textual model.
   best_for:
     - Teams documenting and evolving software architecture as code
@@ -21,12 +25,15 @@ key_features:
   - Arbitrary nesting levels in architecture models
   - CLI preview and editor extension
 usage:
-  interfaces: [CLI, editor extension, web playground]
-  installation: [npm package, VS Code extension]
+  interfaces:
+    - cli
+    - web
+    - ide
+  installation: [ npm package, VS Code extension ]
   setup: moderate
 technology:
-  languages: [TypeScript]
-  notable_components: [Node.js]
+  languages: [ TypeScript ]
+  notable_components: [ Node.js ]
 license:
   spdx: MIT
   name: MIT License

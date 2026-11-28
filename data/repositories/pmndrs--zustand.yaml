@@ -8,13 +8,12 @@ analysis:
       - "react"
       - "typescript"
     topics:
-      - "web"
+      - web
     use_cases:
       - "build-web-applications"
   evidence:
-    - {"claim":"Primary purpose for the frontend-and-ui category: A small, hook-based state-management library for React that creates stores without requiring context providers and also exposes a vanilla store API.","source_type":"repository-file","url":"https://raw.githubusercontent.com/pmndrs/zustand/9fed2eb2f3af672da9f7bf694b996df3831fc207/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Zustand is a small state-management solution with a hook-based API for
-        React applications and optional TypeScript support."
+    - { "claim": "Primary purpose for the frontend-and-ui category: A small, hook-based state-management library for React that creates stores without requiring context providers and also exposes a vanilla store API.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/pmndrs/zustand/9fed2eb2f3af672da9f7bf694b996df3831fc207/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Zustand is a small state-management solution with a hook-based API for React applications and optional TypeScript support."
       confidence: "high"
       source_type: "repository-file"
       url: "https://github.com/pmndrs/zustand/blob/main/README.md"

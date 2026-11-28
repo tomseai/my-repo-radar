@@ -10,17 +10,15 @@ analysis:
     use_cases:
       - improve-developer-workflow
   evidence:
-    - {"claim":"Primary purpose for the productivity-and-content category: An agent skill for revising formulaic AI-written prose while preserving its claims and adapting to a writer's voice.","source_type":"repository-file","url":"https://raw.githubusercontent.com/blader/humanizer/a32f24407364c74c812b43c15926d638bee1e072/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: An agent skill for revising formulaic AI-written prose while preserving
-        its claims and adapting to a writer's voice.
+    - { "claim": "Primary purpose for the productivity-and-content category: An agent skill for revising formulaic AI-written prose while preserving its claims and adapting to a writer's voice.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/blader/humanizer/a32f24407364c74c812b43c15926d638bee1e072/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: An agent skill for revising formulaic AI-written prose while preserving its claims and adapting to a writer's voice.
       source_type: repository-file
       url: https://raw.githubusercontent.com/blader/humanizer/a32f24407364c74c812b43c15926d638bee1e072/README.md
       checked_at: 2026-11-22
       confidence: high
   state: complete
   summary:
-    one_line: An agent skill for revising formulaic AI-written prose while
-      preserving its claims and adapting to a writer's voice.
+    one_line: An agent skill for revising formulaic AI-written prose while preserving its claims and adapting to a writer's voice.
     why_useful: Writers editing AI-assisted drafts in compatible agents
 curation:
   confidence: null

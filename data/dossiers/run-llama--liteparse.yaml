@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:run-llama/liteparse
 research:
   state: complete
@@ -9,15 +9,14 @@ research:
 classification:
   primary_category: "document-and-media"
   topics:
-    - cli
     - document-processing
     - local-first
     - open-source
+  ecosystems: []
 project:
   name: LiteParse
   kind: library
-  summary: A local PDF and document parsing library and CLI that performs spatial text
-    extraction, optional OCR, screenshots, and Markdown, JSON, or text output.
+  summary: A local PDF and document parsing library and CLI that performs spatial text extraction, optional OCR, screenshots, and Markdown, JSON, or text output.
   best_for:
     - Developers building local document-ingestion or extraction pipelines
     - Applications needing Rust, Python, Node.js, or browser parsing interfaces
@@ -30,11 +29,8 @@ key_features:
   - Python and Node.js worker pools for parallel parsing and per-document timeouts
 usage:
   interfaces:
-    - CLI
-    - Rust library
-    - Node.js/TypeScript package
-    - Python package
-    - browser WASM package
+    - cli
+    - sdk
   installation:
     - Cargo
     - npm
@@ -54,8 +50,7 @@ technology:
 license:
   spdx: Apache-2.0
   name: Apache License 2.0
-  notes: The retained license is Apache-2.0; it includes notice and license-text
-    obligations and warranty and liability disclaimers.
+  notes: The retained license is Apache-2.0; it includes notice and license-text obligations and warranty and liability disclaimers.
 status:
   lifecycle: active
   archived: false
@@ -67,10 +62,8 @@ strengths:
   - OCR can be used immediately or delegated to a compatible server
 caveats:
   - Markdown reconstruction is heuristic and may not render complex layouts perfectly
-  - Office-document conversion requires LibreOffice; common image formats are
-    converted locally without ImageMagick
-  - The release feed publishes separate WASM, Python, Node.js, Docker, and Crates &
-    CLI releases; the selected release is the CLI-bearing component
+  - Office-document conversion requires LibreOffice; common image formats are converted locally without ImageMagick
+  - The release feed publishes separate WASM, Python, Node.js, Docker, and Crates & CLI releases; the selected release is the CLI-bearing component
 sources:
   - https://raw.githubusercontent.com/run-llama/liteparse/f0fff8f95fadbdee3ca9d797ff62a23a4ceaa32e/README.md
   - https://raw.githubusercontent.com/run-llama/liteparse/f0fff8f95fadbdee3ca9d797ff62a23a4ceaa32e/LICENSE

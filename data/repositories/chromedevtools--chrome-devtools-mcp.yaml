@@ -7,18 +7,15 @@ analysis:
       - "typescript"
       - "nodejs"
     topics:
-      - "ai-agents"
-      - "automation"
-      - "cli"
-      - "web"
+      - ai-agents
+      - automation
+      - web
     use_cases:
       - "improve-developer-workflow"
       - "test-software"
   evidence:
-    - {"claim":"Primary purpose for the automation-and-tools category: An MCP server and command-line tool that lets coding agents control and inspect a live Chrome browser for automation, debugging, and performance analysis.","source_type":"repository-file","url":"https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/ab911a6dd71ed4960c1c679f831c7b5607bc5505/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "chrome-devtools-mcp is an MCP server that lets coding agents control and
-        inspect Chrome for automation, browser debugging, and performance
-        analysis; it also provides a CLI."
+    - { "claim": "Primary purpose for the automation-and-tools category: An MCP server and command-line tool that lets coding agents control and inspect a live Chrome browser for automation, debugging, and performance analysis.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/ab911a6dd71ed4960c1c679f831c7b5607bc5505/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "chrome-devtools-mcp is an MCP server that lets coding agents control and inspect Chrome for automation, browser debugging, and performance analysis; it also provides a CLI."
       source_type: "repository-file"
       url: "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -26,8 +23,7 @@ analysis:
   state: "researched"
   summary:
     one_line: "An MCP server that gives coding agents access to Chrome DevTools."
-    why_useful: "It enables browser automation, debugging, and performance analysis
-      from an agent workflow."
+    why_useful: "It enables browser automation, debugging, and performance analysis from an agent workflow."
 curation:
   confidence: null
   evidence: []

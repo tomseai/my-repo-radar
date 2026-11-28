@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:githubnext/vitale
 research:
   state: complete
@@ -10,18 +10,15 @@ research:
 classification:
   primary_category: "developer-tooling"
   topics:
-    - desktop-app
     - developer-productivity
     - frontend-development
-    - libraries
+  ecosystems: []
 
 project:
   name: Vitale
-  kind: plugin
+  kind: skill-or-plugin
   summary: >-
-    An archived VS Code notebook extension and companion Node.js package for
-    TypeScript projects, providing dependency-aware cells, Node-based execution,
-    rich outputs, and Vite-powered React component rendering.
+    An archived VS Code notebook extension and companion Node.js package for TypeScript projects, providing dependency-aware cells, Node-based execution, rich outputs, and Vite-powered React component rendering.
   best_for:
     - Developers exploring TypeScript code and project modules in VS Code notebooks
     - Existing users who need to inspect or maintain a matching historical Vitale setup
@@ -36,8 +33,8 @@ key_features:
 
 usage:
   interfaces:
-    - VS Code notebook extension
-    - Node.js project package
+    - ide
+    - sdk
   installation:
     - VSIX release file
     - npm-compatible package manager
@@ -56,9 +53,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    The repository license permits use, modification, distribution, sublicensing,
-    and sale when the copyright and permission notice are retained; it is provided
-    without warranty.
+    The repository license permits use, modification, distribution, sublicensing, and sale when the copyright and permission notice are retained; it is provided without warranty.
 
 status:
   lifecycle: archived

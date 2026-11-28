@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:typescript-cheatsheets/react
 research:
   state: complete
@@ -9,19 +9,18 @@ research:
 classification:
   primary_category: "learning-and-reference"
   topics:
-    - "learning"
+    - learning
     - frontend-development
     - documentation
     - reference
     - tutorials
     - open-source
+  ecosystems: []
 project:
   name: React TypeScript Cheatsheet
-  kind: documentation
+  kind: reference
   summary: >-
-    A documentation resource for using React with TypeScript effectively,
-    combining opinionated best practices, copy-and-paste examples, setup
-    guidance, and advanced generic-type material for reusable utilities and libraries.
+    A documentation resource for using React with TypeScript effectively, combining opinionated best practices, copy-and-paste examples, setup guidance, and advanced generic-type material for reusable utilities and libraries.
   best_for:
     - React developers who are adopting TypeScript or need type-pattern references
     - Library authors who need advanced React and TypeScript generic-type examples
@@ -32,9 +31,7 @@ key_features:
   - Provides starter-kit commands for Next.js, Remix, Gatsby, Expo, and Vite TypeScript projects
   - Maintains reference pages for ComponentProps, CSSProperties, ReactNode, and refs
 usage:
-  interfaces:
-    - GitHub Markdown documentation
-    - documentation website
+  interfaces: []
   installation:
     - read the published cheatsheet directly
     - clone the repository and run yarn for local documentation-site development
@@ -52,9 +49,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    The repository LICENSE grants the MIT License. The root package manifest
-    separately declares ISC for maintenance tooling, so this dossier follows
-    the explicit repository license file for the documentation project.
+    The repository LICENSE grants the MIT License. The root package manifest separately declares ISC for maintenance tooling, so this dossier follows the explicit repository license file for the documentation project.
 status:
   lifecycle: active
   archived: false

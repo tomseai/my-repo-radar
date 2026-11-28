@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:siteboon/claudecodeui
 research:
   state: complete
@@ -12,25 +12,22 @@ classification:
   topics:
     - ai-agents
     - coding-agents
-    - web-ui
-    - desktop-app
-    - terminal
     - self-hosted
     - sandboxing
     - multi-provider
+  ecosystems:
+    - claude-code
+    - codex
+    - cursor
 
 project:
   name: CloudCLI UI
   kind: application
   summary: >-
-    A self-hostable web, desktop, and mobile interface for viewing projects and
-    sessions and working with Claude Code, Cursor CLI, Codex, and related
-    agents.
+    A self-hostable web, desktop, and mobile interface for viewing projects and sessions and working with Claude Code, Cursor CLI, Codex, and related agents.
   best_for:
-    - Developers who want a visual, remote-friendly workspace around supported
-      agent CLIs
-    - Teams evaluating local self-hosting or the separate managed CloudCLI
-      service
+    - Developers who want a visual, remote-friendly workspace around supported agent CLIs
+    - Teams evaluating local self-hosting or the separate managed CloudCLI service
 
 key_features:
   - Responsive chat and session-management interface
@@ -41,10 +38,9 @@ key_features:
 
 usage:
   interfaces:
-    - web UI
-    - desktop companion app
-    - mobile browser UI
-    - REST API
+    - web
+    - desktop
+    - api
   installation:
     - npx
     - global npm package
@@ -64,12 +60,9 @@ technology:
 
 license:
   spdx: AGPL-3.0-or-later
-  name: GNU Affero General Public License v3.0 or later with Section 7 additional
-    terms
+  name: GNU Affero General Public License v3.0 or later with Section 7 additional terms
   notes: >-
-    Network users of modified versions must be offered corresponding source; the
-    additional terms require attribution and modification marking and limit
-    promotional and trademark use of CloudCLI and Siteboon names.
+    Network users of modified versions must be offered corresponding source; the additional terms require attribution and modification marking and limit promotional and trademark use of CloudCLI and Siteboon names.
 
 status:
   lifecycle: active
@@ -82,13 +75,10 @@ strengths:
   - Supports both self-hosted use and an optional native desktop companion
 
 caveats:
-  - Self-hosted operation requires Node.js v22 or later and a machine running
-    the local service
-  - The UI is an environment around agent subscriptions; users still supply the
-    applicable AI subscriptions
+  - Self-hosted operation requires Node.js v22 or later and a machine running the local service
+  - The UI is an environment around agent subscriptions; users still supply the applicable AI subscriptions
   - Agent tools are disabled by default and must be enabled deliberately
-  - The feed also contains local-server-runtime prereleases; the selected
-    v1.37.9 entry is the CloudCLI UI product release
+  - The feed also contains local-server-runtime prereleases; the selected v1.37.9 entry is the CloudCLI UI product release
 
 sources:
   - https://raw.githubusercontent.com/siteboon/claudecodeui/b6959148ec006f258d737e72bb630ff2e5e84672/README.md

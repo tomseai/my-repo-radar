@@ -7,27 +7,23 @@ analysis:
       - "python"
       - "nodejs"
     topics:
-      - "ai-agents"
-      - "llms"
-      - "automation"
+      - ai-agents
+      - llms
+      - automation
     use_cases:
       - "improve-developer-workflow"
       - "learn-and-reference"
   evidence:
-    - {"claim":"Primary purpose for the developer-tooling category: A codebase-analysis tool that combines static analysis and LLM reasoning to produce architecture diagrams, component documentation, and incremental updates in a repository's .codeboarding directory.","source_type":"repository-file","url":"https://raw.githubusercontent.com/CodeBoarding/CodeBoarding/b5341f2e2af2dd951a5bbe87cccee4c48eaf8bf8/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "CodeBoarding combines static analysis and LLM reasoning to generate
-        codebase architecture diagrams, component documentation, and navigable
-        outputs for IDEs, CI, and documentation."
+    - { "claim": "Primary purpose for the developer-tooling category: A codebase-analysis tool that combines static analysis and LLM reasoning to produce architecture diagrams, component documentation, and incremental updates in a repository's .codeboarding directory.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/CodeBoarding/CodeBoarding/b5341f2e2af2dd951a5bbe87cccee4c48eaf8bf8/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "CodeBoarding combines static analysis and LLM reasoning to generate codebase architecture diagrams, component documentation, and navigable outputs for IDEs, CI, and documentation."
       source_type: "repository-file"
       url: "https://github.com/CodeBoarding/CodeBoarding/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "A codebase-analysis tool that generates architecture diagrams and
-      component documentation."
-    why_useful: "It helps developers and coding agents understand and review
-      repositories through visual, incrementally updated outputs."
+    one_line: "A codebase-analysis tool that generates architecture diagrams and component documentation."
+    why_useful: "It helps developers and coding agents understand and review repositories through visual, incrementally updated outputs."
 curation:
   confidence: null
   evidence: []

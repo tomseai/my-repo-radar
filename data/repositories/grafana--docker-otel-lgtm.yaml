@@ -7,28 +7,22 @@ analysis:
       - "docker"
       - "kubernetes"
     topics:
-      - "observability"
-      - "self-hosted"
+      - observability
+      - self-hosted
     use_cases:
       - "ship-and-operate-software"
       - "test-software"
   evidence:
-    - {"claim":"Primary purpose for the infrastructure-and-ops category: A single Docker image that runs an OpenTelemetry backend for local metrics, traces, logs, and profiles by bundling the OpenTelemetry Collector, Prometheus, Tempo, Loki, Pyroscope, and Grafana.","source_type":"repository-file","url":"https://raw.githubusercontent.com/grafana/docker-otel-lgtm/9b30c772d3bc0a2d1d6fcf1892c7eb4f0274a88c/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "docker-otel-lgtm is a Docker-packaged OpenTelemetry backend that bundles
-        the OpenTelemetry Collector, Prometheus, Tempo, Loki, Pyroscope, and
-        Grafana for development, demo, and testing environments, with Kubernetes
-        deployment instructions."
+    - { "claim": "Primary purpose for the infrastructure-and-ops category: A single Docker image that runs an OpenTelemetry backend for local metrics, traces, logs, and profiles by bundling the OpenTelemetry Collector, Prometheus, Tempo, Loki, Pyroscope, and Grafana.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/grafana/docker-otel-lgtm/9b30c772d3bc0a2d1d6fcf1892c7eb4f0274a88c/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "docker-otel-lgtm is a Docker-packaged OpenTelemetry backend that bundles the OpenTelemetry Collector, Prometheus, Tempo, Loki, Pyroscope, and Grafana for development, demo, and testing environments, with Kubernetes deployment instructions."
       source_type: "repository-file"
       url: "https://github.com/grafana/docker-otel-lgtm/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "complete"
   summary:
-    one_line: "A single Docker image that bundles an OpenTelemetry backend with
-      metrics, traces, logs, profiles, and Grafana."
-    why_useful: "It provides a local observability stack for development,
-      demonstrations, and testing without configuring each component
-      separately."
+    one_line: "A single Docker image that bundles an OpenTelemetry backend with metrics, traces, logs, profiles, and Grafana."
+    why_useful: "It provides a local observability stack for development, demonstrations, and testing without configuring each component separately."
 curation:
   confidence: null
   evidence: []

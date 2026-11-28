@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:kyrolabs/awesome-agents
 research:
   state: complete
@@ -12,20 +12,16 @@ classification:
   topics:
     - ai-agents
     - llms
-    - curated-lists
-    - frameworks
     - evaluation
     - automation
     - open-source
+  ecosystems: []
 
 project:
   name: Awesome Agents
   kind: curated-list
   summary: >-
-    A curated Markdown directory of open-source AI-agent tools and products,
-    grouped by agent-building frameworks, evaluation, software development,
-    research, conversational agents, simulation, knowledge management, and
-    automation.
+    A curated Markdown directory of open-source AI-agent tools and products, grouped by agent-building frameworks, evaluation, software development, research, conversational agents, simulation, knowledge management, and automation.
   best_for:
     - Developers comparing open-source AI-agent projects
     - Researchers seeking a broad entry point into agent tooling
@@ -38,9 +34,7 @@ key_features:
   - Automation links, including browser-oriented projects
 
 usage:
-  interfaces:
-    - GitHub repository
-    - Markdown reference list
+  interfaces: []
   installation:
     - browse on GitHub
   setup: low
@@ -53,8 +47,7 @@ license:
   spdx: unknown
   name: Unknown
   notes: >-
-    No license file or license declaration was retained in the complete,
-    two-file research bundle; reuse terms are therefore unknown.
+    No license file or license declaration was retained in the complete, two-file research bundle; reuse terms are therefore unknown.
 
 status:
   lifecycle: active
@@ -69,8 +62,7 @@ strengths:
 
 caveats:
   - It is a directory, not an agent framework or runnable application
-  - Individual linked projects have independent quality, maintenance, and
-    licenses
+  - Individual linked projects have independent quality, maintenance, and licenses
   - The retained release feed contains no releases
   - No project license was retained, so reuse rights are unclear
 

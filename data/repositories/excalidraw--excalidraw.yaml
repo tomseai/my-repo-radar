@@ -6,26 +6,22 @@ analysis:
     technologies:
       - "typescript"
     topics:
-      - "web"
-      - "open-source"
+      - web
+      - open-source
     use_cases:
       - "collaborate-on-work"
       - "design-interfaces"
   evidence:
-    - {"claim":"Primary purpose for the productivity-and-content category: An open-source, hand-drawn-style virtual whiteboard for diagrams and wireframes, with a hosted collaborative editor and a React component package for embedding the editor in another application.","source_type":"repository-file","url":"https://raw.githubusercontent.com/excalidraw/excalidraw/9c2e462ec23e54c4cf0493328840d6a27191c674/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Excalidraw is an open-source, collaborative, end-to-end-encrypted
-        virtual whiteboard for creating hand-drawn-style diagrams and
-        wireframes."
+    - { "claim": "Primary purpose for the productivity-and-content category: An open-source, hand-drawn-style virtual whiteboard for diagrams and wireframes, with a hosted collaborative editor and a React component package for embedding the editor in another application.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/excalidraw/excalidraw/9c2e462ec23e54c4cf0493328840d6a27191c674/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Excalidraw is an open-source, collaborative, end-to-end-encrypted virtual whiteboard for creating hand-drawn-style diagrams and wireframes."
       source_type: "repository-file"
       url: "https://github.com/excalidraw/excalidraw/blob/master/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "An open-source collaborative whiteboard for hand-drawn-style diagrams
-      and wireframes."
-    why_useful: "It provides a shared, end-to-end-encrypted space for visual
-      ideation and diagramming."
+    one_line: "An open-source collaborative whiteboard for hand-drawn-style diagrams and wireframes."
+    why_useful: "It provides a shared, end-to-end-encrypted space for visual ideation and diagramming."
 curation:
   confidence: null
   evidence: []

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:earendil-works/pi
 research:
   state: complete
@@ -14,40 +14,34 @@ classification:
     - agent-harnesses
     - tool-use
     - multi-provider
-    - cli
-    - tui
-    - terminal
     - sandboxing
+  ecosystems:
+    - pi
 
 project:
   name: Pi
-  kind: monorepo
+  kind: application
   summary: >-
-    A TypeScript monorepo for a multi-provider LLM API, tool-calling agent
-    runtime, terminal UI library, and interactive coding-agent CLI.
+    A TypeScript monorepo for a multi-provider LLM API, tool-calling agent runtime, terminal UI library, and interactive coding-agent CLI.
   best_for:
     - Developers who want a self-extensible terminal coding agent
-    - TypeScript projects that need reusable multi-provider LLM and
-      agent-runtime packages
+    - TypeScript projects that need reusable multi-provider LLM and agent-runtime packages
 
 key_features:
-  - Interactive coding-agent CLI with read, bash, edit, write, and
-    session-management tools
-  - General-purpose agent runtime with tool calling, state management, transport
-    abstraction, and attachments
+  - Interactive coding-agent CLI with read, bash, edit, write, and session-management tools
+  - General-purpose agent runtime with tool calling, state management, transport abstraction, and attachments
   - Unified API for OpenAI, Anthropic, Google, and other LLM providers
   - Terminal UI library with differential rendering
   - Print and JSON modes, an RPC entry point, and a TypeScript SDK
   - Extensions, skills, prompt templates, and themes can be shared via npm or Git
-  - Containerization guidance for a micro-VM extension, Docker, and
-    policy-controlled sandbox
+  - Containerization guidance for a micro-VM extension, Docker, and policy-controlled sandbox
 
 usage:
   interfaces:
-    - interactive CLI
-    - terminal UI
-    - TypeScript packages
-    - RPC entry point
+    - cli
+    - tui
+    - sdk
+    - api
   installation:
     - Installer script or npm package for the coding-agent CLI
     - npm workspace source checkout
@@ -67,8 +61,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive license; copyright and license notices must be retained, and
-    the software is provided without warranty.
+  notes: Permissive license; copyright and license notices must be retained, and the software is provided without warranty.
 
 status:
   lifecycle: active
@@ -77,21 +70,15 @@ status:
   latest_release_at: 2026-11-20
 
 strengths:
-  - Separates reusable LLM, agent-runtime, TUI, and coding-agent components in
-    one maintained project
-  - Supports several major model providers without tying the runtime to one
-    provider
-  - Documents concrete containment options for deployments needing stronger
-    isolation
+  - Separates reusable LLM, agent-runtime, TUI, and coding-agent components in one maintained project
+  - Supports several major model providers without tying the runtime to one provider
+  - Documents concrete containment options for deployments needing stronger isolation
 
 caveats:
-  - Pi has no built-in permission system for filesystem, process, network, or
-    credential access
-  - Safe deployment boundaries require an external container or sandbox, which
-    adds operational setup
+  - Pi has no built-in permission system for filesystem, process, network, or credential access
+  - Safe deployment boundaries require an external container or sandbox, which adds operational setup
   - The coding-agent package requires Node.js 22.19 or newer
-  - v1.6.0 is the matching coding-agent package and project release. The private
-    root package has its own version, 0.0.3.
+  - v1.6.0 is the matching coding-agent package and project release. The private root package has its own version, 0.0.3.
 
 sources:
   - https://raw.githubusercontent.com/earendil-works/pi/9c4652688590abb836b40ebd1e4725ecf9a7c7d1/README.md

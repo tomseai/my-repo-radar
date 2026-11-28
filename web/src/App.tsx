@@ -46,6 +46,8 @@ const join = (values: string[]) =>
 const filterLabels: Record<FilterKey, string> = {
   category: "Category",
   topic: "Topic",
+  ecosystem: "Ecosystem",
+  interface: "Interface",
   language: "Language",
   technology: "Technology",
   license: "License (SPDX)",
@@ -430,7 +432,7 @@ export function App({
                   <kbd aria-hidden="true">/</kbd>
                 </label>
                 <div className="filter-row">
-                  {(["topic", "language", "license"] as FilterKey[]).map(
+                  {(["topic", "ecosystem", "kind"] as FilterKey[]).map(
                     (key) => (
                       <Filter
                         key={key}
@@ -446,7 +448,7 @@ export function App({
                       More filters
                       {activeFilters.some(
                         (key) =>
-                          !["topic", "language", "license"].includes(key),
+                          !["topic", "ecosystem", "kind"].includes(key),
                       )
                         ? " •"
                         : ""}
@@ -455,8 +457,10 @@ export function App({
                       {(
                         [
                           "category",
+                          "interface",
+                          "language",
+                          "license",
                           "technology",
-                          "kind",
                           "lifecycle",
                           "archived",
                           "state",
@@ -681,6 +685,12 @@ function RepositoryDetail({
       </div>
       <dl className="facts">
         <div>
+          <dt>Ecosystems</dt>
+          <dd>{repo.classification.ecosystems.length ? repo.classification.ecosystems.map((ecosystem, i) => (
+            <span key={ecosystem}>{i > 0 ? ", " : ""}<a href={browseHref({ ecosystem, focus: repo.id })}>{label(ecosystem)}</a></span>
+          )) : "None established"}</dd>
+        </div>
+        <div>
           <dt>Kind</dt>
           <dd>{label(repo.project.kind)}</dd>
         </div>
@@ -729,7 +739,7 @@ function RepositoryDetail({
           <h2>Getting started</h2>
           <dl className="stacked-facts">
             <dt>Interfaces</dt>
-            <dd>{join(repo.usage.interfaces)}</dd>
+            <dd>{join(repo.usage.interfaces.map(label))}</dd>
             <dt>Installation</dt>
             <dd>
               <List values={repo.usage.installation} />
@@ -751,6 +761,15 @@ function RepositoryDetail({
                 "Not specified. Review the upstream license before use."}
             </dd>
           </dl>
+        </section>
+        <section>
+          <h2>GitHub tags</h2>
+          <p>Author-supplied tags from the GitHub snapshot. Searchable, but separate from reviewed topics and ecosystems.</p>
+          <div className="tags">
+            {repo.github.topics.length ? repo.github.topics.map(tag => (
+              <External key={tag} href={`https://github.com/topics/${encodeURIComponent(tag)}`}>{tag}</External>
+            )) : "No tags supplied"}
+          </div>
         </section>
       </div>
       <section className="evidence">
@@ -822,9 +841,10 @@ function Comparison({
       ["Best for", (repo) => repo.project.best_for],
       ["Category", (repo) => label(repo.classification.primary_category)],
       ["Topics", (repo) => repo.classification.topics.map(label)],
+      ["Ecosystems", (repo) => repo.classification.ecosystems.map(label)],
       ["Kind", (repo) => label(repo.project.kind)],
       ["Key features", (repo) => repo.key_features],
-      ["Interfaces", (repo) => repo.usage.interfaces],
+      ["Interfaces", (repo) => repo.usage.interfaces.map(label)],
       ["Installation", (repo) => repo.usage.installation],
       ["Setup effort", (repo) => label(repo.usage.setup)],
       ["Languages", (repo) => repo.technology.languages],

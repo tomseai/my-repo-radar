@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:Leonxlnx/taste-skill
 research:
   state: complete
@@ -14,12 +14,14 @@ classification:
     - frontend-development
     - code-generation
     - design-systems
+  ecosystems:
+    - claude-code
+    - codex
 project:
   name: Taste Skill
-  kind: library
+  kind: skill-or-plugin
   summary: >-
-    A frontend-design skill for coding agents that guides visual direction,
-    website implementation, and browser-based quality checks.
+    A frontend-design skill for coding agents that guides visual direction, website implementation, and browser-based quality checks.
   best_for:
     - Developers directing coding agents to build or redesign web interfaces
     - Teams that want design guidance and repeatable checks for finished websites
@@ -30,9 +32,8 @@ key_features:
   - Provides a quality gate for iterating on failures before delivery
 usage:
   interfaces:
-    - Agent skill files
-    - npx command-line installer
-    - ChatGPT, Codex, Cursor, or Claude Code conversations
+    - cli
+    - agent-integration
   installation:
     - Run npx skills add against the repository
     - Install one named skill with the --skill option
@@ -50,8 +51,7 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Permissive license; copyright and license notices must be retained, and the
-    software is provided without warranty.
+    Permissive license; copyright and license notices must be retained, and the software is provided without warranty.
 status:
   lifecycle: active
   archived: false
@@ -61,11 +61,9 @@ strengths:
   - Pairs design guidance with scripts for checking generated pages
   - Documents both skill CLI and linked installations
 caveats:
-  - Original versions and several specialized skills moved to the separate
-    taste-skill-classics repository
+  - Original versions and several specialized skills moved to the separate taste-skill-classics repository
   - Browser-based checks require serving the built page over HTTP and running Chrome
-  - The guidance is framework-agnostic, so it does not provide
-    framework-specific integration guarantees
+  - The guidance is framework-agnostic, so it does not provide framework-specific integration guarantees
 sources:
   - https://raw.githubusercontent.com/Leonxlnx/taste-skill/f6b76575f949707b4e3c37cd86cb44b0b98643e8/README.md
   - https://raw.githubusercontent.com/Leonxlnx/taste-skill/f6b76575f949707b4e3c37cd86cb44b0b98643e8/CHANGELOG.md

@@ -6,8 +6,8 @@
   "additionalProperties": false,
   "required": ["schema_version", "catalog_schema_version", "count", "entries"],
   "properties": {
-    "schema_version": { "const": 1 },
-    "catalog_schema_version": { "const": 1 },
+    "schema_version": { "const": 2 },
+    "catalog_schema_version": { "const": 2 },
     "count": { "type": "integer", "minimum": 0 },
     "entries": {
       "type": "array",
@@ -17,7 +17,7 @@
         "required": [
           "id", "name", "owner", "url", "category", "topics", "kind",
           "languages", "technologies", "license", "lifecycle", "archived",
-          "confidence", "stars", "text"
+          "confidence", "stars", "text", "ecosystems", "interfaces"
         ],
         "properties": {
           "id": { "type": "string", "pattern": "^github:[^/]+/[^/]+$" },
@@ -26,6 +26,8 @@
           "url": { "type": "string", "format": "uri" },
           "category": { "type": ["string", "null"] },
           "topics": { "$ref": "#/$defs/strings" },
+          "ecosystems": { "$ref": "#/$defs/strings" },
+          "interfaces": { "$ref": "#/$defs/strings" },
           "kind": { "type": ["string", "null"] },
           "languages": { "$ref": "#/$defs/strings" },
           "technologies": { "$ref": "#/$defs/strings" },

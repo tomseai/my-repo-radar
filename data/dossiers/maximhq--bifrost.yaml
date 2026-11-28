@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:maximhq/bifrost
 research:
   state: complete
@@ -17,34 +17,27 @@ classification:
     - cost-management
     - mcp
     - authentication
+  ecosystems: []
 project:
   name: Bifrost
   kind: service
   summary: >-
-    A high-performance AI gateway that exposes a single OpenAI-compatible API
-    across many model providers, with routing, fallback, load balancing,
-    caching, governance, and observability features.
+    A high-performance AI gateway that exposes a single OpenAI-compatible API across many model providers, with routing, fallback, load balancing, caching, governance, and observability features.
   best_for:
-    - Backend teams centralizing access to multiple AI providers behind a
-      compatible API
-    - Production AI services that need routing reliability, usage governance,
-      and request observability
+    - Backend teams centralizing access to multiple AI providers behind a compatible API
+    - Production AI services that need routing reliability, usage governance, and request observability
 key_features:
   - Unifies more than 23 providers through an OpenAI-compatible HTTP API
-  - Provides automatic fallback and load balancing across providers, models, and
-    API keys
-  - Adds semantic caching, multimodal and streaming support, plus a plugin
-    architecture
-  - Supports MCP tool use, configurable governance, rate limiting, budgets, and
-    access control
-  - Includes a web UI, API-driven or file-based configuration, and Prometheus
-    metrics, tracing, and logging
+  - Provides automatic fallback and load balancing across providers, models, and API keys
+  - Adds semantic caching, multimodal and streaming support, plus a plugin architecture
+  - Supports MCP tool use, configurable governance, rate limiting, budgets, and access control
+  - Includes a web UI, API-driven or file-based configuration, and Prometheus metrics, tracing, and logging
 usage:
   interfaces:
-    - OpenAI-compatible HTTP API
-    - web UI
-    - Go SDK
-    - command-line launcher
+    - cli
+    - web
+    - sdk
+    - api
   installation:
     - npx @maximhq/bifrost
     - Docker image
@@ -71,15 +64,11 @@ status:
   latest_release_at: 2026-11-19
 strengths:
   - Presents one compatible gateway boundary for multi-provider AI backends
-  - Combines reliability controls, semantic caching, governance, and
-    observability in a modular service
-  - Supports low-friction local startup as well as Docker deployment and direct
-    Go integration
+  - Combines reliability controls, semantic caching, governance, and observability in a modular service
+  - Supports low-friction local startup as well as Docker deployment and direct Go integration
 caveats:
-  - Release tags are component-scoped. The retained feed lists Bifrost HTTP
-    transports/v2.6.0 and a separately versioned Helm chart.
-  - Advanced persistent or semantic-cache deployments can require separately
-    configured stores and infrastructure
+  - Release tags are component-scoped. The retained feed lists Bifrost HTTP transports/v2.6.0 and a separately versioned Helm chart.
+  - Advanced persistent or semantic-cache deployments can require separately configured stores and infrastructure
 sources:
   - https://raw.githubusercontent.com/maximhq/bifrost/cae639c53141785bf0f21c32c135941c86e1026a/README.md
   - https://raw.githubusercontent.com/maximhq/bifrost/cae639c53141785bf0f21c32c135941c86e1026a/LICENSE

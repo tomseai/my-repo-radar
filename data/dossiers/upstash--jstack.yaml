@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:upstash/jstack
 research:
   state: complete
@@ -11,9 +11,9 @@ classification:
   topics:
     - web
     - open-source
-    - frameworks
     - frontend-development
     - backend-development
+  ecosystems: []
 project:
   name: jstack
   kind: framework
@@ -27,9 +27,8 @@ key_features:
   - Provides a create-jstack-app command-line scaffolder in this source tree.
 usage:
   interfaces:
-    - Next.js application stack
-    - Hono server integration
-    - create-jstack-app CLI
+    - cli
+    - sdk
   installation:
     - create-jstack-app package and CLI from npm
     - clone the monorepo for source development

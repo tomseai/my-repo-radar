@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:agentscope-ai/agentscope
 research:
   state: complete
@@ -16,12 +16,11 @@ classification:
     - tool-use
     - mcp
     - sandboxing
+  ecosystems: []
 project:
   name: AgentScope
   kind: framework
-  summary: A Python framework for building and operating LLM agents with event
-    streaming, permission checks, tool execution, isolated workspaces, and
-    multi-tenant agent services.
+  summary: A Python framework for building and operating LLM agents with event streaming, permission checks, tool execution, isolated workspaces, and multi-tenant agent services.
   best_for:
     - Teams building Python LLM agents with tools and human-in-the-loop interactions
     - Teams that need multi-session agent services with workspace isolation
@@ -29,16 +28,12 @@ key_features:
   - An event system for frontend streaming and human-in-the-loop interactions
   - Configurable permissions for agent tools and resources
   - Multi-tenant, multi-session agent serving with a FastAPI service example
-  - Workspace backends for local, Docker, E2B, OpenSandbox, Daytona, and Kubernetes
-    environments
+  - Workspace backends for local, Docker, E2B, OpenSandbox, Daytona, and Kubernetes environments
   - MCP support, agent-team tools, task planning, and middleware extension points
-  - Provides middleware for model routing and a team pipeline for leader-to-member
-    delegation
+  - Provides middleware for model routing and a team pipeline for leader-to-member delegation
 usage:
   interfaces:
-    - Python library
-    - FastAPI agent-service example
-    - Web UI example
+    - sdk
   installation:
     - PyPI package via uv or pip
     - Editable install from source
@@ -55,9 +50,7 @@ technology:
 license:
   spdx: Apache-2.0
   name: Apache License 2.0
-  notes: Permissive, with license and notice retention obligations and a patent grant
-    that terminates for specified patent litigation; bundled adapted assets also
-    carry MIT and SIL Open Font License notices.
+  notes: Permissive, with license and notice retention obligations and a patent grant that terminates for specified patent litigation; bundled adapted assets also carry MIT and SIL Open Font License notices.
 status:
   lifecycle: active
   archived: false
@@ -68,14 +61,10 @@ strengths:
   - Combines streaming events, permissions, tools, and workspace isolation
   - Provides optional integrations for models, storage, RAG, memory, and observability
 caveats:
-  - Requires Python 3.11 or newer and an external model provider with suitable
-    credentials
-  - The agent-service example adds Redis and Node.js requirements for its companion
-    web UI
-  - Optional capabilities depend on external backends and warrant deployment-specific
-    security review
-  - Realtime voice over WebRTC and standard operating procedures are documented as
-    experimental
+  - Requires Python 3.11 or newer and an external model provider with suitable credentials
+  - The agent-service example adds Redis and Node.js requirements for its companion web UI
+  - Optional capabilities depend on external backends and warrant deployment-specific security review
+  - Realtime voice over WebRTC and standard operating procedures are documented as experimental
 sources:
   - https://raw.githubusercontent.com/agentscope-ai/agentscope/ba9e9d04eb3788b3dc8d8148d27c0948a3b7f43e/README.md
   - https://raw.githubusercontent.com/agentscope-ai/agentscope/ba9e9d04eb3788b3dc8d8148d27c0948a3b7f43e/LICENSE

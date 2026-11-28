@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:steipete/oracle
 research:
   state: complete
@@ -10,36 +10,32 @@ classification:
   primary_category: "context-and-memory"
   topics:
     - ai-agents
-    - cli
     - llms
     - multi-provider
     - mcp
     - browser-automation
     - code-review
     - developer-productivity
+  ecosystems: []
 project:
   name: Oracle
-  kind: cli
-  summary: A command-line tool that bundles a prompt and selected files for a
-    contextual AI consultation through provider APIs, browser automation, or a manual
-    copy-and-paste fallback.
+  kind: application
+  summary: A command-line tool that bundles a prompt and selected files for a contextual AI consultation through provider APIs, browser automation, or a manual copy-and-paste fallback.
   best_for:
-    - Developers seeking a second opinion on code, bugs, or architecture with
-      selected file context
+    - Developers seeking a second opinion on code, bugs, or architecture with selected file context
     - Coding-agent workflows that need a local MCP consultation tool
 key_features:
   - Sends prompts and glob-selected files to one or multiple configured models
-  - Supports OpenAI, Azure OpenAI, Anthropic, Gemini, xAI, OpenRouter, and compatible
-    API endpoints
+  - Supports OpenAI, Azure OpenAI, Anthropic, Gemini, xAI, OpenRouter, and compatible API endpoints
   - Offers Chrome-based ChatGPT and Gemini workflows and a credential-free render mode
   - Stores sessions for status inspection, replay, and follow-up consultations
   - Provides a stdio MCP server with consultation, session, and project-source tools
   - Can trace performance and preview resolved requests with dry runs
 usage:
   interfaces:
-    - CLI
-    - terminal UI
-    - stdio MCP server
+    - cli
+    - tui
+    - agent-integration
   installation:
     - npm global package
     - npx package execution
@@ -56,8 +52,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive reuse is allowed provided the copyright and permission notice are
-    retained; the software is supplied without warranty.
+  notes: Permissive reuse is allowed provided the copyright and permission notice are retained; the software is supplied without warranty.
 status:
   lifecycle: active
   archived: false
@@ -70,10 +65,8 @@ strengths:
 caveats:
   - Node.js 24 or later is required by the pinned package metadata
   - API use requires the appropriate provider credentials and can incur provider costs
-  - Browser automation requires Chrome and a signed-in ChatGPT or Gemini session. API
-    mode sends the selected prompt and files to the configured provider.
-  - Browser support is most established on macOS; Linux and Windows can need explicit
-    browser configuration
+  - Browser automation requires Chrome and a signed-in ChatGPT or Gemini session. API mode sends the selected prompt and files to the configured provider.
+  - Browser support is most established on macOS; Linux and Windows can need explicit browser configuration
 sources:
   - https://raw.githubusercontent.com/steipete/oracle/370a0a93da640ad08fc1b9f63dc3d74e1979915b/README.md
   - https://raw.githubusercontent.com/steipete/oracle/370a0a93da640ad08fc1b9f63dc3d74e1979915b/LICENSE

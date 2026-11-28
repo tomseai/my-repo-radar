@@ -9,29 +9,23 @@ analysis:
       - "nodejs"
       - "docker"
     topics:
-      - "ai-agents"
-      - "automation"
-      - "desktop-app"
-      - "git"
+      - ai-agents
+      - automation
+      - git
     use_cases:
       - "improve-developer-workflow"
       - "build-ai-products"
   evidence:
-    - {"claim":"Primary purpose for the agent-workspaces category: A desktop or web development studio that uses a Kanban workflow to plan, run, review, and approve coding-agent work in isolated Git worktrees.","source_type":"repository-file","url":"https://raw.githubusercontent.com/AutoMaker-Org/automaker/5888d2e6f3618e06762803687ea7b181c10edcbd/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: "Automaker is an autonomous AI development studio where features on a
-        Kanban board are implemented by Claude Agent SDK agents, with desktop or
-        browser access, Git worktree isolation, plan approval, and multi-agent
-        execution."
+    - { "claim": "Primary purpose for the agent-workspaces category: A desktop or web development studio that uses a Kanban workflow to plan, run, review, and approve coding-agent work in isolated Git worktrees.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/AutoMaker-Org/automaker/5888d2e6f3618e06762803687ea7b181c10edcbd/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: "Automaker is an autonomous AI development studio where features on a Kanban board are implemented by Claude Agent SDK agents, with desktop or browser access, Git worktree isolation, plan approval, and multi-agent execution."
       source_type: "repository-file"
       url: "https://github.com/AutoMaker-Org/automaker/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "An autonomous AI development studio for directing coding agents from
-      a Kanban workflow."
-    why_useful: "It combines agent execution, planning approval, worktree isolation,
-      and progress review in one application."
+    one_line: "An autonomous AI development studio for directing coding agents from a Kanban workflow."
+    why_useful: "It combines agent execution, planning approval, worktree isolation, and progress review in one application."
 curation:
   confidence: null
   evidence: []

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: "github:HKUDS/nanobot"
 research:
   state: "complete"
@@ -9,16 +9,14 @@ research:
 classification:
   primary_category: "ai-assistants"
   topics:
-    - "ai-agents"
-    - "agent-memory"
-    - "mcp"
-    - "automation"
-    - "web-ui"
-    - "tui"
-    - "cli"
-    - "multi-provider"
-    - "local-models"
-    - "self-hosted"
+    - ai-agents
+    - agent-memory
+    - mcp
+    - automation
+    - multi-provider
+    - local-models
+    - self-hosted
+  ecosystems: []
 project:
   name: "nanobot"
   kind: "application"
@@ -34,10 +32,10 @@ key_features:
   - "Cloud model providers and compatible local model servers"
 usage:
   interfaces:
-    - "Web UI"
-    - "TUI and CLI"
-    - "Chat-app channels"
-    - "Python SDK"
+    - cli
+    - tui
+    - web
+    - sdk
   installation:
     - "PyPI nanobot-ai or uv tool"
     - "Project installer"

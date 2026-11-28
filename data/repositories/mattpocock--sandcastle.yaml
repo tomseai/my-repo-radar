@@ -7,34 +7,28 @@ analysis:
       - "typescript"
       - "docker"
     topics:
-      - "ai-agents"
-      - "automation"
-      - "git"
-      - "cli"
+      - ai-agents
+      - automation
+      - git
     use_cases:
       - "improve-developer-workflow"
       - "secure-software"
   evidence:
-    - {"claim":"Primary purpose for the security-and-safety category: A TypeScript library and CLI for running coding agents in configurable sandboxed Git workflows, then collecting or merging their commits.","source_type":"repository-file","url":"https://raw.githubusercontent.com/mattpocock/sandcastle/1b380ca5e7a9fbece96c49d9edba264c1f512c4e/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Sandcastle is a TypeScript library for orchestrating AI coding agents in
-        isolated sandboxes, with configurable branch strategies and support for
-        merging agent commits."
+    - { "claim": "Primary purpose for the security-and-safety category: A TypeScript library and CLI for running coding agents in configurable sandboxed Git workflows, then collecting or merging their commits.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/mattpocock/sandcastle/1b380ca5e7a9fbece96c49d9edba264c1f512c4e/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Sandcastle is a TypeScript library for orchestrating AI coding agents in isolated sandboxes, with configurable branch strategies and support for merging agent commits."
       source_type: "repository-file"
       url: "https://github.com/mattpocock/sandcastle/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
-    - claim: "The library provides built-in Docker, Podman, and Vercel sandbox
-        providers, and its setup uses a CLI initializer."
+    - claim: "The library provides built-in Docker, Podman, and Vercel sandbox providers, and its setup uses a CLI initializer."
       source_type: "repository-file"
       url: "https://github.com/mattpocock/sandcastle/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "TypeScript library for running AI coding agents in sandboxed Git
-      workflows."
-    why_useful: "It orchestrates isolated coding-agent runs and can merge their
-      resulting commits back into a repository."
+    one_line: "TypeScript library for running AI coding agents in sandboxed Git workflows."
+    why_useful: "It orchestrates isolated coding-agent runs and can merge their resulting commits back into a repository."
 curation:
   confidence: null
   evidence: []

@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:getpaseo/paseo
 research:
   state: complete
@@ -16,23 +16,22 @@ classification:
     - self-hosted
     - cross-device
     - voice-control
-    - cli
-    - desktop-app
-    - mobile-app
+  ecosystems:
+    - claude-code
+    - codex
+    - opencode
+    - github-copilot
+    - pi
 project:
   name: Paseo
   kind: application
   summary: >-
-    A self-hosted, cross-device control surface for running, monitoring, and
-    coordinating coding agents on a machine that you operate.
+    A self-hosted, cross-device control surface for running, monitoring, and coordinating coding agents on a machine that you operate.
   best_for:
-    - Developers coordinating several coding-agent tasks from desktop, mobile,
-      or terminal
-    - Running supported agent CLIs on a workstation or remote machine under
-      local control
+    - Developers coordinating several coding-agent tasks from desktop, mobile, or terminal
+    - Running supported agent CLIs on a workstation or remote machine under local control
 key_features:
-  - One interface for Claude Code, Codex, Copilot, OpenCode, Pi, Antigravity,
-    and Muse Code
+  - One interface for Claude Code, Codex, Copilot, OpenCode, Pi, Antigravity, and Muse Code
   - Parallel agent execution with live terminal attachment and follow-up prompts
   - Desktop, mobile, web, and CLI clients connected to a local daemon
   - Voice task control and device pairing through a QR code
@@ -41,11 +40,10 @@ key_features:
 
 usage:
   interfaces:
-    - desktop app
-    - mobile app
-    - web UI
-    - CLI
-    - local daemon
+    - cli
+    - web
+    - desktop
+    - mobile
   installation:
     - official desktop download
     - npm global CLI package
@@ -77,17 +75,13 @@ status:
 strengths:
   - Provides a consistent surface across multiple established coding-agent CLIs
   - Keeps agent execution in the operator's development environment
-  - Supports both local desktop use and headless Docker or remote-machine
-    workflows
+  - Supports both local desktop use and headless Docker or remote-machine workflows
 
 caveats:
-  - At least one supported agent CLI and its credentials must be installed
-    separately
+  - At least one supported agent CLI and its credentials must be installed separately
   - Connected clients can control agents running with the daemon user's authority
-  - Direct network exposure requires access restrictions; the documentation
-    recommends a password
-  - Legacy relay clients lack replay protection; protected mode can be required
-    once all clients have upgraded
+  - Direct network exposure requires access restrictions; the documentation recommends a password
+  - Legacy relay clients lack replay protection; protected mode can be required once all clients have upgraded
   - Plugins run with access to the daemon machine and connected clients
 
 sources:

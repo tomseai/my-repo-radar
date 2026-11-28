@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:blueedgetechno/win11React
 research:
   state: complete
@@ -10,19 +10,15 @@ research:
 classification:
   primary_category: "frontend-and-ui"
   topics:
-    - web-ui
-    - desktop-app
     - frontend-development
     - open-source
+  ecosystems: []
 
 project:
   name: Win11React
   kind: application
   summary: >-
-    An archived React web application that recreates a Windows 11-like desktop
-    experience in the browser, with desktop controls, windowed sample apps,
-    themes, and an optional packaged desktop build; it is not a Microsoft
-    operating system or cloud PC.
+    An archived React web application that recreates a Windows 11-like desktop experience in the browser, with desktop controls, windowed sample apps, themes, and an optional packaged desktop build; it is not a Microsoft operating system or cloud PC.
   best_for:
     - Inspecting a desktop-style web UI implemented with React and Redux
     - Exploring interaction patterns such as movable, resizable, and snapped windows
@@ -36,8 +32,8 @@ key_features:
 
 usage:
   interfaces:
-    - browser-based desktop UI
-    - packaged desktop application
+    - web
+    - desktop
   installation:
     - live web experience
     - Docker image

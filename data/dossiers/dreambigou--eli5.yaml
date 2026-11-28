@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:DreambigOu/ELI5
 research:
   state: complete
@@ -8,13 +8,19 @@ research:
   confidence: high
 classification:
   primary_category: "learning-and-reference"
-  topics: ["learning","agent-skills","llms","prompt-engineering","evaluation"]
+  topics:
+    - learning
+    - agent-skills
+    - llms
+    - prompt-engineering
+    - evaluation
+  ecosystems:
+    - claude-code
 project:
   name: ELI5
-  kind: plugin
+  kind: skill-or-plugin
   summary: >-
-    A Claude Code skill that adapts explanations to an audience's age,
-    education, role, or relationship to the user.
+    A Claude Code skill that adapts explanations to an audience's age, education, role, or relationship to the user.
   best_for:
     - Claude Code users explaining concepts to varied audiences
 key_features:
@@ -22,12 +28,13 @@ key_features:
   - Adjusts vocabulary, analogies, tone, depth, and framing
   - Includes an evaluation workflow comparing skill and baseline outputs
 usage:
-  interfaces: [Claude Code skill]
-  installation: [copy skill directory into Claude Code]
+  interfaces:
+    - agent-integration
+  installation: [ copy skill directory into Claude Code ]
   setup: low
 technology:
-  languages: [Python]
-  notable_components: [Claude Code]
+  languages: [ Python ]
+  notable_components: [ Claude Code ]
 license:
   spdx: MIT
   name: MIT License

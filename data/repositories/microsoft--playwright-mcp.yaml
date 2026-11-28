@@ -7,28 +7,24 @@ analysis:
       - "typescript"
       - "nodejs"
     topics:
-      - "ai-agents"
-      - "automation"
-      - "web"
-      - "open-source"
+      - ai-agents
+      - automation
+      - web
+      - open-source
     use_cases:
       - "build-ai-products"
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the automation-and-tools category: A Model Context Protocol server that lets LLM clients automate web pages through Playwright using structured accessibility snapshots instead of screenshot-driven or vision-model interaction.","source_type":"repository-file","url":"https://raw.githubusercontent.com/microsoft/playwright-mcp/2337aff0213d28db41d3e3daf48cee19b3d0bd82/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "Playwright MCP is a Model Context Protocol server that exposes
-        Playwright browser automation to LLMs through structured accessibility
-        snapshots rather than screenshots or visually tuned models."
+    - { "claim": "Primary purpose for the automation-and-tools category: A Model Context Protocol server that lets LLM clients automate web pages through Playwright using structured accessibility snapshots instead of screenshot-driven or vision-model interaction.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/microsoft/playwright-mcp/2337aff0213d28db41d3e3daf48cee19b3d0bd82/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "Playwright MCP is a Model Context Protocol server that exposes Playwright browser automation to LLMs through structured accessibility snapshots rather than screenshots or visually tuned models."
       source_type: "repository-file"
       url: "https://github.com/microsoft/playwright-mcp/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "An MCP server that gives LLMs structured browser-automation
-      capabilities through Playwright."
-    why_useful: "It connects coding and AI-agent clients to web-page interaction
-      through accessibility-tree snapshots."
+    one_line: "An MCP server that gives LLMs structured browser-automation capabilities through Playwright."
+    why_useful: "It connects coding and AI-agent clients to web-page interaction through accessibility-tree snapshots."
 curation:
   confidence: null
   evidence: []

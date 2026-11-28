@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:heygen-com/hyperframes
 research:
   state: complete
@@ -11,21 +11,18 @@ classification:
   topics:
     - multimodal
     - agent-skills
-    - cli
     - web
     - automation
     - generative-ui
+  ecosystems: []
 project:
   name: Hyperframes
   kind: framework
   summary: >-
-    A deterministic HTML and CSS video framework with a local CLI, preview and
-    rendering workflow, SDK, hosted execution options, and reusable skills for
-    AI agents.
+    A deterministic HTML and CSS video framework with a local CLI, preview and rendering workflow, SDK, hosted execution options, and reusable skills for AI agents.
   best_for:
     - Developers generating videos from familiar web technologies
-    - Agents automating repeatable product, explainer, caption, and
-      motion-graphics videos
+    - Agents automating repeatable product, explainer, caption, and motion-graphics videos
 key_features:
   - Renders HTML, CSS, media, and seekable animations to MP4 deterministically
   - Provides init, preview, and render commands plus SDK and studio workflows
@@ -33,10 +30,10 @@ key_features:
   - Supports local rendering and optional cloud or Lambda execution
 usage:
   interfaces:
-    - command-line interface
-    - JavaScript SDK
-    - web studio
-    - agent skills
+    - cli
+    - web
+    - agent-integration
+    - sdk
   installation:
     - npx hyperframes init
     - npm package
@@ -62,8 +59,7 @@ strengths:
   - Gives both humans and agents reusable local and hosted rendering paths
 caveats:
   - Local workflows require Node.js 22 or newer and FFmpeg
-  - Cloud rendering and some hosted workflows introduce separate service
-    dependencies and costs
+  - Cloud rendering and some hosted workflows introduce separate service dependencies and costs
 sources:
   - https://raw.githubusercontent.com/heygen-com/hyperframes/679a5a7e0b8d6ecc75ac79c3780d814b0d2bb40d/README.md
   - https://raw.githubusercontent.com/heygen-com/hyperframes/679a5a7e0b8d6ecc75ac79c3780d814b0d2bb40d/LICENSE

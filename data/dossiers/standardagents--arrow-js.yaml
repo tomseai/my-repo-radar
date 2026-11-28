@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:standardagents/arrow-js
 research:
   state: complete
@@ -11,17 +11,15 @@ classification:
   topics:
     - coding-agents
     - agent-skills
-    - frameworks
     - frontend-development
     - sandboxing
     - web
+  ecosystems: []
 project:
   name: ArrowJS
   kind: framework
   summary: >-
-    A TypeScript reactive UI framework centered on JavaScript modules, tagged
-    templates, and direct DOM updates, with optional asynchronous components,
-    server-side rendering, hydration, Vite integration, and a QuickJS/WASM sandbox.
+    A TypeScript reactive UI framework centered on JavaScript modules, tagged templates, and direct DOM updates, with optional asynchronous components, server-side rendering, hydration, Vite integration, and a QuickJS/WASM sandbox.
   best_for:
     - Developers who want a small reactive DOM runtime with a minimal core API
     - Projects that need to add async components, SSR, and hydration without changing component models
@@ -34,10 +32,7 @@ key_features:
   - Optional QuickJS/WASM runtime for executing Arrow templates outside the host window realm
 usage:
   interfaces:
-    - TypeScript/JavaScript package
-    - browser ES-module import
-    - Vite project scaffold
-    - Vite plugin
+    - sdk
   installation:
     - npm core package
     - pnpm framework packages

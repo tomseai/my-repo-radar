@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: github:triggerdotdev/trigger.dev
 research:
   state: complete
@@ -18,29 +18,27 @@ classification:
     - tracing
     - realtime
     - api-development
+  ecosystems:
+    - vercel-ai-sdk
 project:
   name: Trigger.dev
   kind: service
-  summary: An open-source durable execution platform for TypeScript AI agents and
-    workflows, available as a managed cloud service or a self-hosted deployment.
+  summary: An open-source durable execution platform for TypeScript AI agents and workflows, available as a managed cloud service or a self-hosted deployment.
   best_for:
     - Teams building long-running TypeScript jobs, agents, and background workflows
-    - Applications that need retries, queues, waits, streaming, schedules, and
-      operational visibility
+    - Applications that need retries, queues, waits, streaming, schedules, and operational visibility
 key_features:
-  - Runs long-lived tasks with durability, retries, queues, concurrency, and
-    idempotency
+  - Runs long-lived tasks with durability, retries, queues, concurrency, and idempotency
   - Supports human-in-the-loop waits, schedules, realtime updates, and streaming
   - Provides logs, tracing, observability, environments, and deployment tooling
   - Offers managed hosting plus Docker and Kubernetes self-hosting paths
-  - Runs durable AI chat conversations, versions prompt templates, and traces Vercel
-    AI SDK model usage and costs
+  - Runs durable AI chat conversations, versions prompt templates, and traces Vercel AI SDK model usage and costs
 usage:
   interfaces:
-    - TypeScript SDK
-    - web dashboard
-    - command-line interface
-    - MCP server
+    - cli
+    - web
+    - agent-integration
+    - sdk
   installation:
     - npm packages and project CLI
     - Trigger.dev Cloud
@@ -66,10 +64,8 @@ strengths:
   - Packages durable execution and agent operations behind a TypeScript-native API
   - Supports both hosted convenience and self-managed infrastructure
 caveats:
-  - Self-hosting introduces database, worker, scaling, and operational
-    responsibilities
-  - The release feed mixes application, Docker, Helm, documentation, and test tags;
-    v4.8.8 is the newest primary product release
+  - Self-hosting introduces database, worker, scaling, and operational responsibilities
+  - The release feed mixes application, Docker, Helm, documentation, and test tags; v4.8.8 is the newest primary product release
   - Hosted webhook routing is in public beta
 sources:
   - https://raw.githubusercontent.com/triggerdotdev/trigger.dev/1483d021ebeb9152ae68f69bf7366290e42e609f/README.md

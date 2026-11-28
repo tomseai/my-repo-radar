@@ -8,39 +8,44 @@ analysis:
       - "typescript"
       - "nodejs"
     topics:
-      - "coding-agents"
-      - "agent-frameworks"
-      - "agent-orchestration"
-      - "multi-agent"
-      - "parallel-agents"
-      - "agent-skills"
-      - "spec-driven-development"
-      - "context-engineering"
-      - "task-planning"
-      - "code-review"
-      - "testing"
-      - "mcp"
-      - "pull-requests"
-      - "developer-productivity"
+      - coding-agents
+      - agent-frameworks
+      - agent-orchestration
+      - multi-agent
+      - parallel-agents
+      - agent-skills
+      - spec-driven-development
+      - context-engineering
+      - task-planning
+      - code-review
+      - testing
+      - mcp
+      - pull-requests
+      - developer-productivity
     use_cases:
       - "build-ai-products"
       - "improve-developer-workflow"
       - "test-software"
   evidence:
-    - {"claim":"Primary purpose for the agent-workflows category: A multi-runtime context-engineering and spec-driven development framework that guides coding agents through discuss, plan, parallel execution, verification, and shipping phases while moving heavy work into fresh subagent contexts.","source_type":"repository-file","url":"https://raw.githubusercontent.com/open-gsd/gsd-core/5dce95efcb17691462991526930269675b960e43/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "GSD Core guides coding agents through discuss, plan, parallel execution,
-        verification, and shipping phases using fresh subagent contexts."
-      source_type: "repository-file"
-      url: "https://raw.githubusercontent.com/open-gsd/gsd-core/a4a02a7a01fb52ad6414d\
-        dda0055b06c0e103a81/README.md"
-      checked_at: "2026-08-16"
-      confidence: "high"
+    - claim: "Primary purpose for the agent-workflows category: A multi-runtime context-engineering and spec-driven development framework that guides coding agents through discuss, plan, parallel execution, verification, and shipping phases while moving heavy work into fresh subagent contexts."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/open-gsd/gsd-core/5dce95efcb17691462991526930269675b960e43/README.md
+      checked_at: 2026-11-28
+      confidence: high
+    - claim: GSD Core guides coding agents through discuss, plan, parallel execution, verification, and shipping phases using fresh subagent contexts.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/open-gsd/gsd-core/a4a02a7a01fb52ad6414ddda0055b06c0e103a81/README.md
+      checked_at: 2026-08-16
+      confidence: high
+    - claim: "Ecosystem backfill: claude-code, opencode, codex, github-copilot, cursor. Product-specific support is documented in the pinned primary source."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/open-gsd/gsd-core/5dce95efcb17691462991526930269675b960e43/README.md
+      checked_at: 2026-11-28
+      confidence: high
   state: "complete"
   summary:
-    one_line: "A multi-runtime framework for context-engineered, spec-driven
-      coding-agent projects."
-    why_useful: "It keeps project state durable while separating heavy planning and
-      execution into fresh, verifiable agent contexts."
+    one_line: "A multi-runtime framework for context-engineered, spec-driven coding-agent projects."
+    why_useful: "It keeps project state durable while separating heavy planning and execution into fresh, verifiable agent contexts."
 curation:
   confidence: null
   evidence: []

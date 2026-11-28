@@ -7,28 +7,24 @@ analysis:
       - typescript
     topics:
       - testing
-      - libraries
       - reference
     use_cases:
       - test-software
   evidence:
-    - {"claim":"Primary purpose for the testing-and-quality category: The former home of Hegel for TypeScript, a property-based testing library now maintained in the Hegel monorepo.","source_type":"repository-file","url":"https://raw.githubusercontent.com/hegeldev/hegel-typescript/a246ed19c7155944f0c2bd170c55ae368525250b/README.md","checked_at":"2026-11-28","confidence":"medium"}
-    - claim: The TypeScript frontend and its releases moved to the Hegel monorepo
-        while retaining the npm package name.
+    - { "claim": "Primary purpose for the testing-and-quality category: The former home of Hegel for TypeScript, a property-based testing library now maintained in the Hegel monorepo.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/hegeldev/hegel-typescript/a246ed19c7155944f0c2bd170c55ae368525250b/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
+    - claim: The TypeScript frontend and its releases moved to the Hegel monorepo while retaining the npm package name.
       source_type: repository-file
       url: https://raw.githubusercontent.com/hegeldev/hegel-typescript/a246ed19c7155944f0c2bd170c55ae368525250b/README.md
       checked_at: 2026-11-22
       confidence: medium
-    - claim: Hegel for TypeScript provides property-based testing with composable
-        generators and counterexample shrinking and replay.
+    - claim: Hegel for TypeScript provides property-based testing with composable generators and counterexample shrinking and replay.
       source_type: official-documentation
       url: https://hegel.dev/typescript
       checked_at: 2026-11-22
       confidence: high
   state: complete
   summary:
-    one_line: The former home of Hegel for TypeScript, a property-based testing
-      library now maintained in the Hegel monorepo.
+    one_line: The former home of Hegel for TypeScript, a property-based testing library now maintained in the Hegel monorepo.
     why_useful: Finding the TypeScript library for testing properties with generated inputs
 curation:
   confidence: null

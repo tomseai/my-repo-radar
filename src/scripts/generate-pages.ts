@@ -3,6 +3,7 @@ import { dirname, join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
 import { parse } from "yaml";
+import { label } from "../web-model.js";
 
 import type { CatalogArtifact, CatalogRepository } from "./generate-catalog.js";
 
@@ -81,6 +82,8 @@ function repositoryDetails(repository: CatalogRepository): string {
     `- **Category:** ${categoryLink(repository.classification.primary_category, false, repository)}`,
     `- **Topics:** ${topicLinks(repository.classification.topics, false, repository) || "None"}`,
     `- **Kind:** ${repository.project.kind ? displayName(repository.project.kind) : "Unknown"}`,
+    `- **Interfaces:** ${inlineList(repository.usage.interfaces.map(label), "None established")}`,
+    `- **Ecosystems:** ${inlineList(repository.classification.ecosystems.map(label), "None established")}`,
     `- **Best for:** ${bestFor || "Not specified"}`,
     `- **Languages:** ${inlineList(repository.technology.languages)}`,
     `- **License:** ${license}`,

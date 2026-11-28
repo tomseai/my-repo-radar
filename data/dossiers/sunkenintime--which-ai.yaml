@@ -1,4 +1,4 @@
-schema_version: 2
+schema_version: 3
 repository_id: "github:SunkenInTime/which-ai"
 research:
   state: "complete"
@@ -9,12 +9,12 @@ research:
 classification:
   primary_category: "llm-observability"
   topics:
-    - "evaluation"
-    - "llms"
-    - "code-generation"
-    - "frontend-development"
-    - "web-ui"
-    - "agent-skills"
+    - evaluation
+    - llms
+    - code-generation
+    - frontend-development
+    - agent-skills
+  ecosystems: []
 project:
   name: "WhichAI.dev"
   kind: "application"
@@ -29,8 +29,7 @@ key_features:
   - "Lab Guess asks readers to identify the model from its output"
 usage:
   interfaces:
-    - "Hosted web gallery"
-    - "Self-hosted Next.js application"
+    - web
   installation:
     - "Browse whichai.dev"
     - "Install source dependencies and use the package's Next.js development or build scripts"

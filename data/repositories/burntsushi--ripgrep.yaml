@@ -6,16 +6,13 @@ analysis:
     technologies:
       - "rust"
     topics:
-      - "cli"
-      - "git"
-      - "search"
+      - git
+      - search
     use_cases:
       - "improve-developer-workflow"
   evidence:
-    - {"claim":"Primary purpose for the developer-tooling category: A Rust command-line search tool that recursively searches files with regular expressions, observes ignore rules by default, and ships precompiled binaries for Windows, macOS, and Linux.","source_type":"repository-file","url":"https://raw.githubusercontent.com/BurntSushi/ripgrep/d095d52d8850cf0ee2afd5ad8fcf23c0e139518c/README.md","checked_at":"2026-11-28","confidence":"high"}
-    - claim: "ripgrep is a Rust command-line tool for recursive regular-expression
-        search that respects gitignore rules and skips hidden and binary files
-        by default."
+    - { "claim": "Primary purpose for the developer-tooling category: A Rust command-line search tool that recursively searches files with regular expressions, observes ignore rules by default, and ships precompiled binaries for Windows, macOS, and Linux.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/BurntSushi/ripgrep/d095d52d8850cf0ee2afd5ad8fcf23c0e139518c/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - claim: "ripgrep is a Rust command-line tool for recursive regular-expression search that respects gitignore rules and skips hidden and binary files by default."
       source_type: "repository-file"
       url: "https://github.com/BurntSushi/ripgrep/blob/master/README.md"
       checked_at: "2026-07-19"
@@ -23,8 +20,7 @@ analysis:
   state: "complete"
   summary:
     one_line: "A Rust command-line tool for fast recursive regular-expression search."
-    why_useful: "It provides code-oriented search with gitignore-aware filtering,
-      file-type controls, and cross-platform binaries."
+    why_useful: "It provides code-oriented search with gitignore-aware filtering, file-type controls, and cross-platform binaries."
 curation:
   confidence: null
   evidence: []
@@ -40,8 +36,7 @@ import:
     archived: false
     created_at: 2016-03-11T02:02:33Z
     default_branch: master
-    description: ripgrep recursively searches directories for a regex pattern while
-      respecting your gitignore
+    description: ripgrep recursively searches directories for a regex pattern while respecting your gitignore
     disabled: false
     fetched_at: 2026-11-22T12:07:00.148Z
     fork: false
