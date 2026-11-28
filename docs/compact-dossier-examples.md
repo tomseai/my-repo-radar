@@ -18,7 +18,7 @@ research:
   confidence: high
 
 classification:
-  primary_category: developer-tools
+  primary_category: developer-tooling
   topics:
     - git
     - cli
@@ -104,7 +104,7 @@ research:
   confidence: high
 
 classification:
-  primary_category: ai-and-automation
+  primary_category: context-and-memory
   topics:
     - ai-agents
     - llms

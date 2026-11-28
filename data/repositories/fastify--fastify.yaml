@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:29:26.248Z"
   classification:
-    primary_category: "application-frameworks"
+    primary_category: "backend-and-services"
     state: "provisional"
     technologies:
       - "javascript"
@@ -12,6 +12,7 @@ analysis:
       - "build-backend-services"
       - "build-web-applications"
   evidence:
+    - {"claim":"Primary purpose for the backend-and-services category: A Node.js web framework for building HTTP servers and APIs with route schemas, structured logging, and an extensible architecture based on hooks, decorators, and encapsulated plugins.","source_type":"repository-file","url":"https://raw.githubusercontent.com/fastify/fastify/6de5abedb24424f0e8fa3612035d212d580f8d90/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Fastify is a Node.js web framework focused on low overhead, developer
         experience, and a plugin architecture, with routing, schema support, and
         logging."

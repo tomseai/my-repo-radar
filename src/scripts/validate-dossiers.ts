@@ -53,9 +53,14 @@ async function main(): Promise<void> {
   const taxonomy = parse(await readFile(join(root, "data", "taxonomy.yaml"), "utf8")) as Taxonomy;
   const inventoryFiles = (await readdir(join(root, "data", "repositories"))).filter((file) => file.endsWith(".yaml"));
   const inventoryIds = new Set<string>();
+  const inventoryCategories = new Map<string, string | null>();
   for (const file of inventoryFiles) {
-    const record = parse(await readFile(join(root, "data", "repositories", file), "utf8")) as { id: string };
+    const record = parse(await readFile(join(root, "data", "repositories", file), "utf8")) as {
+      id: string;
+      analysis: { classification: { primary_category: string | null } };
+    };
     inventoryIds.add(record.id);
+    inventoryCategories.set(record.id, record.analysis.classification.primary_category);
   }
 
   const ajv = new Ajv2020({ allErrors: true, strict: true });
@@ -70,6 +75,8 @@ async function main(): Promise<void> {
     }
     if (!inventoryIds.has(dossier.repository_id)) {
       errors.push(`${filename}: repository_id does not exist in data/repositories`);
+    } else if (inventoryCategories.get(dossier.repository_id) !== dossier.classification.primary_category) {
+      errors.push(`${filename}: primary category differs from inventory analysis`);
     }
     const expectedFilename = `${dossier.repository_id.slice("github:".length).replace("/", "--").toLowerCase()}.yaml`;
     if (filename !== expectedFilename) {

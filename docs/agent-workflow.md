@@ -2,8 +2,8 @@
 
 This workflow processes the complete public GitHub repository collection starred
 by [`tomseai`](https://github.com/tomseai?tab=stars). It does not filter the
-collection to AI-related repositories. AI and automation are one classification
-area among many.
+collection to AI-related repositories. Purpose-based categories cover AI,
+automation, general software, productivity, and learning.
 
 ## Record ownership
 

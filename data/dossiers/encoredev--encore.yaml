@@ -7,7 +7,7 @@ research:
   researched_at: 2026-11-22T12:00:00Z
   confidence: high
 classification:
-  primary_category: application-frameworks
+  primary_category: "backend-and-services"
   topics: [backend-development, api-development, cloud, deployment, observability, frameworks, cli]
 project:
   name: Encore

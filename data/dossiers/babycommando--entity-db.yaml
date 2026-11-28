@@ -8,7 +8,7 @@ research:
   confidence: medium
 
 classification:
-  primary_category: data-and-databases
+  primary_category: "data-and-processing"
   topics:
     - databases
     - local-first

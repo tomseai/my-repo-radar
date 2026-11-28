@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:54:59.070Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "context-and-memory"
     state: "confirmed"
     technologies:
       - "nodejs"
@@ -13,6 +13,7 @@ analysis:
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the context-and-memory category: A command-line tool that packages a local or remote repository into a single AI-friendly context file for use with LLMs and other tools.","source_type":"repository-file","url":"https://raw.githubusercontent.com/yamadashy/repomix/f0bcc08ab07d2dff2415fa40fb26d07eaf55b4ff/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Repomix is a CLI tool that packs a repository into an AI-friendly file
         for LLM context, with token counting, include and exclude configuration,
         Git-ignore awareness, code compression, and secret checks."

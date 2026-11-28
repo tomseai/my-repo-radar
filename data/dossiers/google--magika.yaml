@@ -9,7 +9,7 @@ research:
   confidence: high
 
 classification:
-  primary_category: security-and-privacy
+  primary_category: "developer-tooling"
   topics:
     - machine-learning
     - cli

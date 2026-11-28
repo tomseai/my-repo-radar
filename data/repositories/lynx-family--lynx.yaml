@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:38:35.087Z"
   classification:
-    primary_category: "application-frameworks"
+    primary_category: "frontend-and-ui"
     state: "provisional"
     technologies: []
     topics:
@@ -11,6 +11,7 @@ analysis:
       - "build-web-applications"
       - "design-interfaces"
   evidence:
+    - {"claim":"Primary purpose for the frontend-and-ui category: The core engine of an open-source family for creating native mobile and web user interfaces from one codebase using web-oriented CSS and React knowledge.","source_type":"repository-file","url":"https://raw.githubusercontent.com/lynx-family/lynx/5955097ebf225243cd8efbd8e5df7d11445bc4cd/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Lynx is an open-source family of technologies for creating native mobile
         and web UIs from one codebase, and this repository contains its core
         engine."

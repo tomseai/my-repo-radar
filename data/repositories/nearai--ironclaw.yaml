@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:42:52.223Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "ai-assistants"
     state: "confirmed"
     technologies:
       - "rust"
@@ -15,6 +15,7 @@ analysis:
       - "build-ai-products"
       - "run-personal-or-team-tools"
   evidence:
+    - {"claim":"Primary purpose for the ai-assistants category: A Rust-based personal AI-assistant runtime that offers command-line, web, and messaging-channel operation with configurable model providers.","source_type":"repository-file","url":"https://raw.githubusercontent.com/nearai/ironclaw/b0b999d96781516ee05e6ba961d6f3ead900da96/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "IronClaw is a secure personal AI assistant runtime with a Rust CLI,
         configurable LLM providers, environment-based credential handling, and
         optional PostgreSQL storage for hosted multi-tenant deployments."

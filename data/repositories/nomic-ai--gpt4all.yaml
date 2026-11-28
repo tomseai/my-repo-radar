@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:42:45.408Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "ai-assistants"
     state: "provisional"
     technologies:
       - "python"
@@ -15,6 +15,7 @@ analysis:
       - "run-personal-or-team-tools"
       - "build-ai-products"
   evidence:
+    - {"claim":"Primary purpose for the ai-assistants category: A desktop application and Python client for downloading and running local large language models on personal computers without hosted API calls.","source_type":"repository-file","url":"https://raw.githubusercontent.com/nomic-ai/gpt4all/b666d16db5aeab8b91aaf7963adcee9c643734d7/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "GPT4All runs large language models privately on everyday desktops and
         laptops without requiring API calls or GPUs."
       source_type: "repository-file"

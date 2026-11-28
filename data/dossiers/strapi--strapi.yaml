@@ -7,7 +7,7 @@ research:
   researched_at: 2026-11-22T12:22:35Z
   confidence: high
 classification:
-  primary_category: platforms-and-applications
+  primary_category: "backend-and-services"
   topics:
     - cms
     - api-development

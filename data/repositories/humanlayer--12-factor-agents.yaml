@@ -1,16 +1,18 @@
 analysis:
   analyzed_at: "2026-07-19T19:34:18.967Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "learning-and-reference"
     state: "provisional"
     technologies: []
     topics:
+      - "learning"
       - "ai-agents"
       - "llms"
     use_cases:
       - "build-ai-products"
       - "learn-and-reference"
   evidence:
+    - {"claim":"Primary purpose for the learning-and-reference category: A public principles guide for building production-oriented LLM applications from modular software and focused agent techniques, with twelve factors covering prompts, context, tools, state, control flow, and deployment. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/humanlayer/12-factor-agents/d20c728368bf9c189d6d7aab704744decb6ec0cc/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "12-Factor Agents is a public guide to principles for building reliable
         LLM applications, covering prompts, context windows, tool calls,
         execution state, control flow, and focused agents."

@@ -1,16 +1,18 @@
 analysis:
   analyzed_at: "2026-07-19T19:20:28.937Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "learning-and-reference"
     state: "provisional"
     technologies: []
     topics:
+      - "learning"
       - "ai-agents"
       - "llms"
     use_cases:
       - "learn-and-reference"
       - "build-ai-products"
   evidence:
+    - {"claim":"Primary purpose for the learning-and-reference category: A practical, beginner-oriented course that teaches AI-agent fundamentals, then introduces building and shipping agents with Google Cloud AI, Vertex AI, and the Agent Development Kit (ADK). The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/addyosmani/agent-engineer/57522790c1c3d8120d376791f1610ffe7682e027/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Agent Engineer is a course for software engineers covering AI-agent
         fundamentals, development with Google Cloud AI, Vertex AI, and ADK, plus
         advanced agent-development topics."

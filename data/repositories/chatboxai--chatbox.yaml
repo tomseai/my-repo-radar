@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:25:34.538Z"
   classification:
-    primary_category: "platforms-and-applications"
+    primary_category: "ai-assistants"
     state: "confirmed"
     technologies:
       - "typescript"
@@ -16,6 +16,7 @@ analysis:
     use_cases:
       - "run-personal-or-team-tools"
   evidence:
+    - {"claim":"Primary purpose for the ai-assistants category: A GPL-3.0 desktop-first AI chat client for Windows, macOS, and Linux that also provides web and mobile clients for conversations with hosted and locally served language-model providers.","source_type":"repository-file","url":"https://raw.githubusercontent.com/chatboxai/chatbox/446bcf43e7a89a0411218821de54d87d7f3cfe11/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Chatbox Community Edition is a TypeScript and React desktop AI client
         for multiple LLM providers, with local data storage and Windows, macOS,
         Linux, web, iOS, and Android availability."

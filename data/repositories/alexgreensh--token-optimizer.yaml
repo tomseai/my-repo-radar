@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:18:32.604Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "context-and-memory"
     state: "confirmed"
     technologies:
       - "python"
@@ -11,6 +11,7 @@ analysis:
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the context-and-memory category: A plugin suite for supported AI coding assistants that audits context and token use, installs hooks for compression and continuity, and records session-level token, cost, and context-quality information in a dashboard.","source_type":"repository-file","url":"https://raw.githubusercontent.com/alexgreensh/token-optimizer/e3f1a2dcad8d8999096b8a881c4d98cdba4ef1a5/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Token Optimizer is a Python-based plugin and hook system for AI coding
         assistants that compresses context, checkpoints sessions through
         compaction, and records local token and quality measurements."

@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: 2026-08-15T13:30:00.000Z
   classification:
-    primary_category: ai-and-automation
+    primary_category: "coding-agents"
     state: confirmed
     technologies:
       - typescript
@@ -21,6 +21,7 @@ analysis:
       - build-ai-products
       - improve-developer-workflow
   evidence:
+    - {"claim":"Primary purpose for the coding-agents category: A coding and research agent for long-running work that combines recursive subagents, a persistent Python environment, durable memory and skills, and background autonomy.","source_type":"repository-file","url":"https://raw.githubusercontent.com/PrimeIntellect-ai/prime-agent/783acb5d72a9b23f97fa4a793a67d421b3ec402d/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: A long-running coding and research agent with recursive subagents,
         memory, skills, and background autonomy.
       source_type: repository-file

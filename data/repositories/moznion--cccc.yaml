@@ -12,6 +12,7 @@ analysis:
     use_cases:
       - improve-developer-workflow
   evidence:
+    - {"claim":"Primary purpose for the testing-and-quality category: A Rust CLI and library for measuring cognitive and cyclomatic complexity across mixed-language source trees.","source_type":"repository-file","url":"https://raw.githubusercontent.com/moznion/cccc/118d362372f53c2c391b2b41a7a0f16c1e29dda7/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: A Rust CLI and library for measuring cognitive and cyclomatic complexity
         across mixed-language source trees.
       source_type: repository-file

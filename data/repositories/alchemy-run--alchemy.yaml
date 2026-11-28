@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: 2026-08-15T13:30:00.000Z
   classification:
-    primary_category: devops-and-cloud
+    primary_category: "infrastructure-and-ops"
     state: confirmed
     technologies:
       - typescript
@@ -15,6 +15,7 @@ analysis:
       - ship-and-operate-software
       - improve-developer-workflow
   evidence:
+    - {"claim":"Primary purpose for the infrastructure-and-ops category: A TypeScript infrastructure-as-code framework built on Effect that combines cloud resources and application logic in one type-safe executable program.","source_type":"repository-file","url":"https://raw.githubusercontent.com/alchemy-run/alchemy/8555cbce637eccd2c792ee54c141d82341275c1c/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: An Effect-based TypeScript framework unifying cloud infrastructure and
         application code.
       source_type: repository-file

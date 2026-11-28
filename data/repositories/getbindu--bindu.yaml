@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:33:03.516Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-frameworks"
     state: "provisional"
     technologies:
       - "python"
@@ -19,6 +19,7 @@ analysis:
       - "secure-software"
       - "ship-and-operate-software"
   evidence:
+    - {"claim":"Primary purpose for the agent-frameworks category: A framework and multi-language SDK set for exposing AI agents through A2A messaging with DID identity, mTLS and OAuth2 authorization, x402 payments, deployment, and operational components.","source_type":"repository-file","url":"https://raw.githubusercontent.com/GetBindu/Bindu/d4efe4816cbe48423e7e7fb707824a71344ca234/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Bindu provides identity, A2A communication, payments, and deployment
         plumbing for AI agents, with Python, TypeScript, and Kotlin SDKs, DID
         signatures, mTLS, OAuth2 authorization, x402 payments, Postgres storage,

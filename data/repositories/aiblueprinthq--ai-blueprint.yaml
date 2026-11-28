@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-11-22T12:25:03.789Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-workflows"
     state: "confirmed"
     technologies:
       - "javascript"
@@ -22,6 +22,7 @@ analysis:
       - "improve-developer-workflow"
       - "test-software"
   evidence:
+    - {"claim":"Primary purpose for the agent-workflows category: A file-backed, spec-driven workflow overlay for building existing software projects with coding agents through reviewed specs, small implementation steps, explicit verification, durable findings, and controlled completion.","source_type":"repository-file","url":"https://raw.githubusercontent.com/aiblueprinthq/ai-blueprint/2ac6d59a4c57a9d69ce652adca1976d8ef8f182c/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: A file-backed software development workflow for coding agents. It keeps
         plans, specifications, findings, and verification evidence in the
         project and supports multiple agent adapters.

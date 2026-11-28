@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:33:03.516Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "agent-workspaces"
     state: "provisional"
     technologies:
       - "go"
@@ -13,6 +13,7 @@ analysis:
       - "improve-developer-workflow"
       - "collaborate-on-work"
   evidence:
+    - {"claim":"Primary purpose for the agent-workspaces category: A distributed, dependency-aware issue tracker and persistent memory system for coding agents, backed by the version-controlled SQL database Dolt.","source_type":"repository-file","url":"https://raw.githubusercontent.com/gastownhall/beads/78624109904655d7a4609f27d34eb0982cd8963f/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Beads is a Go-based distributed graph issue tracker and persistent
         memory system for coding agents, offering a dependency-aware task graph,
         agent integrations, JSON output, conflict-resistant IDs, and Dolt-backed

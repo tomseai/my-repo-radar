@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:39:08.176Z"
   classification:
-    primary_category: "platforms-and-applications"
+    primary_category: "ai-assistants"
     state: "provisional"
     technologies:
       - "python"
@@ -18,6 +18,7 @@ analysis:
       - "build-ai-products"
       - "run-personal-or-team-tools"
   evidence:
+    - {"claim":"Primary purpose for the ai-assistants category: A self-hostable personal AI application that combines LLM chat, semantic search over personal knowledge, web answers, configurable agents, research automation, and clients for the web, desktop, mobile, Obsidian, and Emacs.","source_type":"repository-file","url":"https://raw.githubusercontent.com/khoj-ai/khoj/ae229ca894c0b80ad84664afcfdde523b5e87057/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Khoj is a personal AI application that supports chat with local or
         online LLMs, answers from internet and document sources, custom agents,
         research automation, semantic search, and open-source self-hosting."

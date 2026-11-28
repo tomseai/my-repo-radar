@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:20:28.937Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-workflows"
     state: "provisional"
     technologies: []
     topics:
@@ -11,6 +11,7 @@ analysis:
       - "improve-developer-workflow"
       - "secure-software"
   evidence:
+    - {"claim":"Primary purpose for the agent-workflows category: A reusable workflow layer of skills, rules, hooks, MCP configuration, and installers for AI-agent development harnesses.","source_type":"repository-file","url":"https://raw.githubusercontent.com/affaan-m/ECC/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "ECC is a cross-harness operator system for agentic work that supplies
         skills, memory optimization, continuous learning, security scanning,
         research-first development, hooks, rules, and MCP configurations."

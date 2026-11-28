@@ -7,8 +7,9 @@ research:
   researched_at: 2026-11-22T12:22:02Z
   confidence: high
 classification:
-  primary_category: documentation-and-learning
+  primary_category: "learning-and-reference"
   topics:
+    - "learning"
     - llms
     - machine-learning
     - document-processing

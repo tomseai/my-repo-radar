@@ -1,13 +1,13 @@
 schema_version: 2
 repository_id: github:neondatabase/electric
 research:
-  state: complete
+  state: "needs-review"
   source_commit: 3f9809fb0bd894cb74470d434749673492ad7acf
   bundle_collected_at: 2026-11-22T12:10:03.452Z
   researched_at: 2026-11-22T12:25:34.751Z
   confidence: medium
 classification:
-  primary_category: ai-and-automation
+  primary_category: "data-and-processing"
   topics:
     - ai-agents
     - agent-frameworks
@@ -77,6 +77,7 @@ strengths:
   - Provides multiple examples plus explicit security-reporting and
     supported-version guidance
 caveats:
+  - "Primary category remains provisional: the sync-engine README and agent-platform description still differ at the source commit checked on 2026-11-28."
   - The retained GitHub metadata describes an agent platform, while the root
     README still primarily describes a Postgres sync engine; detailed agent
     package documentation was not retained

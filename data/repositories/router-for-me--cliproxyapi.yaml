@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:47:51.088Z"
   classification:
-    primary_category: "backend-and-apis"
+    primary_category: "model-access"
     state: "provisional"
     technologies:
       - "go"
@@ -13,6 +13,7 @@ analysis:
       - "build-ai-products"
       - "build-backend-services"
   evidence:
+    - {"claim":"Primary purpose for the model-access category: A Go proxy service that presents OpenAI-, Gemini-, Claude-, Codex-, and Grok-compatible APIs for supported CLI-backed model accounts, enabling compatible clients and SDKs to call those providers through one configurable local service.","source_type":"repository-file","url":"https://raw.githubusercontent.com/router-for-me/CLIProxyAPI/6960763455c4ac3d4828fb1736aa5de2183ccecf/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "CLIProxyAPI is a proxy server exposing OpenAI-, Gemini-, Claude-,
         Codex-, and Grok-compatible API interfaces for CLI-backed accounts, with
         OAuth login, streaming, tool calling, multimodal input, and

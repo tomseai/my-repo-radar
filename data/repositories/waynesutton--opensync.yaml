@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:54:59.070Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "llm-observability"
     state: "confirmed"
     technologies:
       - "react"
@@ -14,6 +14,7 @@ analysis:
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the llm-observability category: A hosted or self-hosted dashboard and API for collecting AI coding-session data from supported sync plugins, then searching, analysing, exporting, and reusing that activity for evaluation and context workflows.","source_type":"repository-file","url":"https://raw.githubusercontent.com/waynesutton/opensync/030d4a55f8475b412ee8a9b072bcf55e721116f8/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "OpenSync provides cloud-synced dashboards for AI coding sessions,
         including session and token tracking, search, analytics, evaluation
         dataset export, and self-hosting instructions."

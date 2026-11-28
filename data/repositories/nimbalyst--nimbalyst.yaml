@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:42:52.223Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "agent-workspaces"
     state: "confirmed"
     technologies:
       - "typescript"
@@ -14,6 +14,7 @@ analysis:
       - "improve-developer-workflow"
       - "collaborate-on-work"
   evidence:
+    - {"claim":"Primary purpose for the agent-workspaces category: An open-source visual desktop workspace for working with coding agents, files, sessions, tasks, and Git worktrees, with a companion mobile app.","source_type":"repository-file","url":"https://raw.githubusercontent.com/nimbalyst/nimbalyst/813acfb4ce14e3432c263e2173c23c4a130f7441/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Nimbalyst is a local visual workspace and session manager for running
         coding agents in parallel, visually reviewing and editing files,
         tracking tasks, and managing Git worktrees across desktop and mobile

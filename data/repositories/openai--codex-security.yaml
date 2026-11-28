@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-08-15T13:05:00.000Z"
   classification:
-    primary_category: "security-and-privacy"
+    primary_category: "security-and-safety"
     state: "confirmed"
     technologies:
       - "typescript"
@@ -23,6 +23,7 @@ analysis:
       - "test-software"
       - "ship-and-operate-software"
   evidence:
+    - {"claim":"Primary purpose for the security-and-safety category: OpenAI’s defensive code-security tooling for scanning repositories, reviewing and tracking findings, and planning or verifying fixes through Codex, a CLI, and a TypeScript SDK.","source_type":"repository-file","url":"https://raw.githubusercontent.com/openai/codex-security/dcb270ceb2eebb85285609ee5f5107c638d7191a/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Codex Security provides a public CLI and TypeScript SDK for finding,
         validating, tracking, and fixing software vulnerabilities."
       source_type: "repository-file"

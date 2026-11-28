@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:38:35.547Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-frameworks"
     state: "confirmed"
     technologies:
       - "python"
@@ -13,6 +13,7 @@ analysis:
       - "build-ai-products"
       - "ship-and-operate-software"
   evidence:
+    - {"claim":"Primary purpose for the agent-frameworks category: A low-level Python framework for building, managing, and deploying long-running stateful agents and multi-actor workflows, with durable execution, checkpoint-backed state, human oversight, and memory-oriented infrastructure.","source_type":"repository-file","url":"https://raw.githubusercontent.com/langchain-ai/langgraph/c6335a4255dc1d8abc25a7677f9c072c7ab27b9c/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "LangGraph is a low-level Python orchestration framework for building,
         managing, and deploying long-running stateful agents, with durable
         execution, human oversight, memory, and production deployment support."

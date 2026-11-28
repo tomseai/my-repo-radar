@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: 2026-09-16T15:45:00.000Z
   classification:
-    primary_category: ai-and-automation
+    primary_category: "agent-workflows"
     state: confirmed
     technologies:
       - python
@@ -19,6 +19,7 @@ analysis:
       - build-ai-products
       - improve-developer-workflow
   evidence:
+    - {"claim":"Primary purpose for the agent-workflows category: A portable collection of coding-agent skills and optional Claude Code hooks for a prime-plan-implement-validate-review delivery loop, parallel worktrees, project guidance, and building a reusable AI workflow layer.","source_type":"repository-file","url":"https://raw.githubusercontent.com/coleam00/skills/8c30da9d042935248293eaab22439754f494c006/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: A portable collection of coding-agent skills for planning,
         implementation, validation, review, worktrees, and workflow design.
       source_type: repository-file

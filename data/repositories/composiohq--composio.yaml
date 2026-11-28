@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:29:23.939Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "automation-and-tools"
     state: "provisional"
     technologies:
       - "typescript"
@@ -14,6 +14,7 @@ analysis:
     use_cases:
       - "build-ai-products"
   evidence:
+    - {"claim":"Primary purpose for the automation-and-tools category: A TypeScript and Python SDK monorepo for giving AI agents authenticated, session-scoped tools, triggers, and sandbox capabilities across external apps.","source_type":"repository-file","url":"https://raw.githubusercontent.com/ComposioHQ/composio/f44ef8e7e3b94e7667768f7b3874f4dc37ef6d0f/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "Composio provides AI agents with pre-authenticated toolkits, per-user
         sessions, authentication, triggers, and a sandbox; its monorepo includes
         TypeScript and Python SDKs, a CLI, and agent-framework adapters."

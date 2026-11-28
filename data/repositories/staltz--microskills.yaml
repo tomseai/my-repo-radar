@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: 2026-08-15T13:30:00.000Z
   classification:
-    primary_category: ai-and-automation
+    primary_category: "agent-workflows"
     state: confirmed
     technologies: []
     topics:
@@ -13,6 +13,7 @@ analysis:
       - build-ai-products
       - improve-developer-workflow
   evidence:
+    - {"claim":"Primary purpose for the agent-workflows category: A compact collection of reusable SKILL.md prompts for everyday agent work, including concise prose inspection, session debriefing, and locating code.","source_type":"repository-file","url":"https://raw.githubusercontent.com/staltz/microskills/1cb4f79cf14f1f0e18f13f1a6ad008b53f9e24ac/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: A small collection of portable, composable prompts for recurring agent
         work.
       source_type: repository-file

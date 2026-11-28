@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-11-22T12:25:03.789Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "agent-workspaces"
     state: "confirmed"
     technologies:
       - "typescript"
@@ -13,6 +13,7 @@ analysis:
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the agent-workspaces category: An open-source workspace for running coding agents in parallel with separate Git worktrees, branches, and terminals, and for reviewing changes and resuming work across devices.","source_type":"repository-file","url":"https://raw.githubusercontent.com/ParadevAI/Paradev/fb2a331fc858a8bf98c4c60c43a330d4a821f6c2/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: An open-source workspace for running parallel coding agents across local
         and remote environments. It combines isolated Git worktrees with
         terminal, review, and cross-device access.

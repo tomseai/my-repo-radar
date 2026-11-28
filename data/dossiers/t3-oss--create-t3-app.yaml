@@ -7,7 +7,7 @@ research:
   researched_at: 2026-07-19T21:46:44.168Z
   confidence: medium
 classification:
-  primary_category: developer-tools
+  primary_category: "developer-tooling"
   topics:
     - cli
     - web

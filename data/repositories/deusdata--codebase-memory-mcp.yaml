@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:29:18.627Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "context-and-memory"
     state: "confirmed"
     technologies:
       - "sqlite"
@@ -13,6 +13,7 @@ analysis:
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the context-and-memory category: A local MCP code-intelligence server and CLI that indexes repositories into persistent SQLite knowledge graphs for structural codebase queries.","source_type":"repository-file","url":"https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/1111d9a9e1380a0429ef2250f63223706af6289a/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "codebase-memory-mcp is a local code-intelligence MCP server that builds
         a persistent SQLite-backed knowledge graph from tree-sitter and
         hybrid-LSP analysis, then exposes structural search, call-graph, impact,

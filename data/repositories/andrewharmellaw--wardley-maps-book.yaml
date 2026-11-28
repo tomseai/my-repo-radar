@@ -6,8 +6,9 @@ analysis:
     why_useful: "Collects a long essay series into a portable reading format Editable sources support alternative output formats"
   classification:
     state: "confirmed"
-    primary_category: "documentation-and-learning"
+    primary_category: "learning-and-reference"
     topics:
+      - "learning"
       - "reference"
       - "documentation"
     use_cases:
@@ -15,6 +16,7 @@ analysis:
     technologies:
       - "ruby"
   evidence:
+    - {"claim":"Primary purpose for the learning-and-reference category: An AsciiDoc compilation of Simon Wardley's Wardley Maps essays for continuous reading and ebook generation. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/andrewharmellaw/wardley-maps-book/5d216e75776840a7b34f57f953ec4a0e4164d396/README.md","checked_at":"2026-11-28","confidence":"high"}
     - {"claim":"An AsciiDoc compilation of Simon Wardley's Wardley Maps essays for continuous reading and ebook generation. Collects the original Medium essays into a single book structure; Documents HTML, PDF, and Kindle MOBI generation; Provides downloadable book builds through GitHub releases","source_type":"repository-file","url":"https://raw.githubusercontent.com/andrewharmellaw/wardley-maps-book/5d216e75776840a7b34f57f953ec4a0e4164d396/README.md","checked_at":"2026-11-28","confidence":"high"}
     - {"claim":"Editable AsciiDoc chapters with accompanying illustrations","source_type":"repository-file","url":"https://raw.githubusercontent.com/andrewharmellaw/wardley-maps-book/5d216e75776840a7b34f57f953ec4a0e4164d396/CONTRIBUTING.md","checked_at":"2026-11-28","confidence":"high"}
 curation:

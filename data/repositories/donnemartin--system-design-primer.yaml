@@ -1,13 +1,14 @@
 analysis:
   analyzed_at: "2026-07-19T19:29:18.627Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "learning-and-reference"
     state: "confirmed"
     technologies: []
-    topics: []
+    topics: ["learning"]
     use_cases:
       - "learn-and-reference"
   evidence:
+    - {"claim":"Primary purpose for the learning-and-reference category: An open learning reference for scalable-system design and interview preparation, with a study guide, concept summaries, design exercises, linked solutions, diagrams, Python examples, and Anki decks. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/donnemartin/system-design-primer/ae9bbd7b02d90b9866215de185217d33f39ab733/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "The System Design Primer is an open-source learning collection for
         designing large-scale systems and preparing for system-design
         interviews, including topic summaries, study guidance, practice

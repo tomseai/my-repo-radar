@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:34:18.967Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "learning-and-reference"
     state: "provisional"
     technologies: []
     topics:
@@ -12,6 +12,7 @@ analysis:
       - "learn-and-reference"
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the learning-and-reference category: A maintained Markdown directory of Claude Code learning resources, extensions, and adjacent tools, with editorial descriptions grouped by workflow areas such as skills, security, orchestration, and observability.","source_type":"repository-file","url":"https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/22528392312ddcb0f4c2e5f9408304515ad2f8ad/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "The list curates Claude Code resources including skills, agents,
         plugins, status lines, developer tools, documentation, security, and
         multi-agent orchestration."

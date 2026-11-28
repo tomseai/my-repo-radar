@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:38:35.547Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "context-and-memory"
     state: "confirmed"
     technologies:
       - "typescript"
@@ -15,6 +15,7 @@ analysis:
       - "build-ai-products"
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the context-and-memory category: A local-first, SQLite-backed memory system for AI agents that stores project and global memories, retrieves context through a CLI, MCP, HTTP, and integrations, and applies decay, retrieval strengthening, and sleep consolidation to its memory layers.","source_type":"repository-file","url":"https://raw.githubusercontent.com/kitfunso/hippo-memory/cd5c89a3c4221049d1d9e603a77a65e16c3e9d4d/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Hippo is a TypeScript and Node.js memory layer for AI agents, using
         SQLite storage and a CLI to add, recall, consolidate, and share memories
         across supported agent tools."

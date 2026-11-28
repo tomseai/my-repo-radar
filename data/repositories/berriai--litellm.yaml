@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:25:35.208Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "model-access"
     state: "provisional"
     technologies:
       - "python"
@@ -17,6 +17,7 @@ analysis:
       - "build-ai-products"
       - "ship-and-operate-software"
   evidence:
+    - {"claim":"Primary purpose for the model-access category: A Python SDK and deployable AI gateway that presents a unified API for many LLM providers and adds centralized production controls.","source_type":"repository-file","url":"https://raw.githubusercontent.com/BerriAI/litellm/90dce4b93bd2b090621a6b9083311294d3358bc6/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "LiteLLM is a self-hosted AI gateway and Python SDK that unifies access
         to more than 100 LLM providers through the OpenAI format, with
         authentication, spend tracking, guardrails, load balancing, and

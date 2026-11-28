@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:47:16.144Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "learning-and-reference"
     state: "confirmed"
     technologies: []
     topics:
@@ -11,6 +11,7 @@ analysis:
       - "improve-developer-workflow"
       - "learn-and-reference"
   evidence:
+    - {"claim":"Primary purpose for the learning-and-reference category: A versioned, Markdown-based reference that extracts and tracks Claude Code system prompts, tool descriptions, agent prompts, and their token counts from the current Claude Code npm release.","source_type":"repository-file","url":"https://raw.githubusercontent.com/Piebald-AI/claude-code-system-prompts/659d9f4cff186a44099048926a695647c0ba1814/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "The repository extracts and tracks Claude Code system prompts, tool
         descriptions, subagent prompts, and utility prompts by Claude Code
         version."

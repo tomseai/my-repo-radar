@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:54:59.070Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "agent-workflows"
     state: "confirmed"
     technologies:
       - "nodejs"
@@ -13,6 +13,7 @@ analysis:
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the agent-workflows category: A workflow and orchestration layer around OpenAI Codex CLI that adds reusable skills and roles, durable project state, planning flows, and optional multi-agent team execution.","source_type":"repository-file","url":"https://raw.githubusercontent.com/Yeachan-Heo/oh-my-codex/40eeea2166b9f528a77b4722fe4f710455dda35e/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "oh-my-codex is a workflow layer for OpenAI Codex CLI that adds prompts,
         reusable skills, role-based workflows, team execution, project guidance,
         and durable runtime state."

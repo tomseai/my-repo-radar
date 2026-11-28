@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:25:34.538Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-frameworks"
     state: "confirmed"
     technologies:
       - "python"
@@ -14,6 +14,7 @@ analysis:
     use_cases:
       - "build-ai-products"
   evidence:
+    - {"claim":"Primary purpose for the agent-frameworks category: A Python framework, built on CAMEL-AI, for composing collaborating agents that automate real-world tasks using configurable models and a broad set of search, browser, document, code-execution, multimodal, and MCP toolkits.","source_type":"repository-file","url":"https://raw.githubusercontent.com/camel-ai/owl/563a7c405744868679d0b5619aa451afdc7c9205/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "OWL is a Python framework built on CAMEL-AI for multi-agent
         collaboration and task automation, with tools for search, browser
         automation, document parsing, code execution, and MCP integration."

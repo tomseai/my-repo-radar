@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:54:52.987Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "coding-agents"
     state: "provisional"
     technologies:
       - "typescript"
@@ -16,6 +16,7 @@ analysis:
       - "build-ai-products"
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the coding-agents category: A Vercel-deployable reference application for background coding agents, combining a web interface, durable agent workflows, isolated sandbox VMs, and GitHub-based code-change workflows.","source_type":"repository-file","url":"https://raw.githubusercontent.com/vercel-labs/open-agents/cf865e94de7729751c747171785b6ce57e7b178c/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Open Agents is an open-source reference application for building and
         running background coding agents on Vercel, including a web UI, durable
         agent workflow, sandbox orchestration, and GitHub integration for

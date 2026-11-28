@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:47:51.088Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "learning-and-reference"
     state: "provisional"
     technologies: []
     topics:
@@ -11,6 +11,7 @@ analysis:
       - "learn-and-reference"
       - "build-ai-products"
   evidence:
+    - {"claim":"Primary purpose for the learning-and-reference category: A curated Markdown directory of applications, extensions, command-line tools, chatbots, and development resources built around the ChatGPT API.","source_type":"repository-file","url":"https://raw.githubusercontent.com/reorx/awesome-chatgpt-api/11ebae2f71af13571d2fa0953af0b2f99240075a/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "The repository is a curated list of applications and tools that use the
         ChatGPT API and let users configure their own API keys, with sections
         for web, desktop, mobile, CLI, chatbots, and development projects."

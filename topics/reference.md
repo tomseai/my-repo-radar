@@ -6,8 +6,8 @@
 
 ## Primary categories represented
 
-- [Documentation and Learning](../categories/documentation-and-learning.md) (42)
-- [Frontend and Design](../categories/frontend-and-design.md) (1)
+- [Agent Workflows](../categories/agent-workflows.md) (1)
+- [Learning and Reference](../categories/learning-and-reference.md) (42)
 - [Testing and Quality](../categories/testing-and-quality.md) (1)
 
 <a id="repo-ai-collection--ai-collection"></a>
@@ -16,7 +16,7 @@
 
 A large, hand-picked Markdown directory of generative-AI applications, organized into categories ranging from agents, coding, and chatbots to creative, business, research, and productivity tools.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-ai-collection--ai-collection)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-ai-collection--ai-collection)
 - **Topics:** [Curated Lists](../topics/curated-lists.md#repo-ai-collection--ai-collection) | [LLMs](../topics/llms.md#repo-ai-collection--ai-collection) | [AI Agents](../topics/ai-agents.md#repo-ai-collection--ai-collection) | [Code Generation](../topics/code-generation.md#repo-ai-collection--ai-collection) | [Automation](../topics/automation.md#repo-ai-collection--ai-collection) | [Reference](../topics/reference.md#repo-ai-collection--ai-collection)
 - **Kind:** Curated List
 - **Best for:** Discovering AI products by application category; Browsing a broad reference list before evaluating individual tools
@@ -37,8 +37,8 @@ A large, hand-picked Markdown directory of generative-AI applications, organized
 
 A curated, hands-on knowledge base for learning how to design and build production-oriented AI agents and multi-agent systems, with foundations, framework tutorials, system-design material, examples, and reference links.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-alirezadir--agentic-ai-systems)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-alirezadir--agentic-ai-systems) | [Multi Agent](../topics/multi-agent.md#repo-alirezadir--agentic-ai-systems) | [LLMs](../topics/llms.md#repo-alirezadir--agentic-ai-systems) | [Agent Frameworks](../topics/agent-frameworks.md#repo-alirezadir--agentic-ai-systems) | [Tutorials](../topics/tutorials.md#repo-alirezadir--agentic-ai-systems) | [Reference](../topics/reference.md#repo-alirezadir--agentic-ai-systems)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-alirezadir--agentic-ai-systems)
+- **Topics:** [Learning](../topics/learning.md#repo-alirezadir--agentic-ai-systems) | [AI Agents](../topics/ai-agents.md#repo-alirezadir--agentic-ai-systems) | [Multi Agent](../topics/multi-agent.md#repo-alirezadir--agentic-ai-systems) | [LLMs](../topics/llms.md#repo-alirezadir--agentic-ai-systems) | [Agent Frameworks](../topics/agent-frameworks.md#repo-alirezadir--agentic-ai-systems) | [Tutorials](../topics/tutorials.md#repo-alirezadir--agentic-ai-systems) | [Reference](../topics/reference.md#repo-alirezadir--agentic-ai-systems)
 - **Kind:** Documentation
 - **Best for:** Learners mapping the concepts and design choices behind agentic systems; Developers comparing example workflows across several agent frameworks
 - **Languages:** Python
@@ -58,8 +58,8 @@ A curated, hands-on knowledge base for learning how to design and build producti
 
 An AsciiDoc compilation of Simon Wardley's Wardley Maps essays for continuous reading and ebook generation.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-andrewharmellaw--wardley-maps-book)
-- **Topics:** [Reference](../topics/reference.md#repo-andrewharmellaw--wardley-maps-book) | [Documentation](../topics/documentation.md#repo-andrewharmellaw--wardley-maps-book)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-andrewharmellaw--wardley-maps-book)
+- **Topics:** [Learning](../topics/learning.md#repo-andrewharmellaw--wardley-maps-book) | [Reference](../topics/reference.md#repo-andrewharmellaw--wardley-maps-book) | [Documentation](../topics/documentation.md#repo-andrewharmellaw--wardley-maps-book)
 - **Kind:** Documentation
 - **Best for:** Readers learning Wardley Mapping from the original essay series; Maintaining portable reading copies of the collected chapters
 - **Languages:** AsciiDoc
@@ -79,8 +79,8 @@ An AsciiDoc compilation of Simon Wardley's Wardley Maps essays for continuous re
 
 A collection of copyable code snippets, notebooks, and guides for building with Claude, covering common LLM capabilities, tool integrations, multimodal work, evaluation, and selected agent-oriented examples.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-anthropics--claude-cookbooks)
-- **Topics:** [LLMs](../topics/llms.md#repo-anthropics--claude-cookbooks) | [AI Agents](../topics/ai-agents.md#repo-anthropics--claude-cookbooks) | [Tool Use](../topics/tool-use.md#repo-anthropics--claude-cookbooks) | [Multimodal](../topics/multimodal.md#repo-anthropics--claude-cookbooks) | [Tutorials](../topics/tutorials.md#repo-anthropics--claude-cookbooks) | [Reference](../topics/reference.md#repo-anthropics--claude-cookbooks)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-anthropics--claude-cookbooks)
+- **Topics:** [Learning](../topics/learning.md#repo-anthropics--claude-cookbooks) | [LLMs](../topics/llms.md#repo-anthropics--claude-cookbooks) | [AI Agents](../topics/ai-agents.md#repo-anthropics--claude-cookbooks) | [Tool Use](../topics/tool-use.md#repo-anthropics--claude-cookbooks) | [Multimodal](../topics/multimodal.md#repo-anthropics--claude-cookbooks) | [Tutorials](../topics/tutorials.md#repo-anthropics--claude-cookbooks) | [Reference](../topics/reference.md#repo-anthropics--claude-cookbooks)
 - **Kind:** Documentation
 - **Best for:** Developers adapting focused Claude API examples into their own projects; Teams learning documented patterns for retrieval, tools, vision, and evaluations
 - **Languages:** Python, Jupyter Notebook
@@ -100,7 +100,7 @@ A collection of copyable code snippets, notebooks, and guides for building with 
 
 A repository-organized reference collection of extracted and published system prompts, injected reminders, skills, and commands for AI chatbots and developer tools.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-asgeirtj--system_prompts_leaks)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-asgeirtj--system_prompts_leaks)
 - **Topics:** [LLMs](../topics/llms.md#repo-asgeirtj--system_prompts_leaks) | [Prompt Engineering](../topics/prompt-engineering.md#repo-asgeirtj--system_prompts_leaks) | [Documentation](../topics/documentation.md#repo-asgeirtj--system_prompts_leaks) | [Curated Lists](../topics/curated-lists.md#repo-asgeirtj--system_prompts_leaks) | [Reference](../topics/reference.md#repo-asgeirtj--system_prompts_leaks)
 - **Kind:** Curated List
 - **Best for:** Comparing documented or captured instructions across AI products; Studying historical prompt variants, agent roles, and tool guidance
@@ -121,8 +121,8 @@ A repository-organized reference collection of extracted and published system pr
 
 A learning-resource collection for low-level and object-oriented design, combining fundamentals, principles, patterns, UML, concurrency material, interview problems, diagrams, and selected source-code examples.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-ashishps1--awesome-low-level-design)
-- **Topics:** [Documentation](../topics/documentation.md#repo-ashishps1--awesome-low-level-design) | [Tutorials](../topics/tutorials.md#repo-ashishps1--awesome-low-level-design) | [Courses](../topics/courses.md#repo-ashishps1--awesome-low-level-design) | [Curated Lists](../topics/curated-lists.md#repo-ashishps1--awesome-low-level-design) | [Reference](../topics/reference.md#repo-ashishps1--awesome-low-level-design)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-ashishps1--awesome-low-level-design)
+- **Topics:** [Learning](../topics/learning.md#repo-ashishps1--awesome-low-level-design) | [Documentation](../topics/documentation.md#repo-ashishps1--awesome-low-level-design) | [Tutorials](../topics/tutorials.md#repo-ashishps1--awesome-low-level-design) | [Courses](../topics/courses.md#repo-ashishps1--awesome-low-level-design) | [Curated Lists](../topics/curated-lists.md#repo-ashishps1--awesome-low-level-design) | [Reference](../topics/reference.md#repo-ashishps1--awesome-low-level-design)
 - **Kind:** Curated List
 - **Best for:** Learners studying object-oriented design and design patterns; Preparing for low-level-design or concurrency interview exercises
 - **Languages:** Java, JavaScript, Go, Rust, TypeScript
@@ -142,7 +142,7 @@ A learning-resource collection for low-level and object-oriented design, combini
 
 A hand-picked directory of tools and references for AI-assisted software development, spanning builders, editors, agents, plugins, CLI tools, and reading.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-awesome-vibe-coding--awesome-vibe-coding)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-awesome-vibe-coding--awesome-vibe-coding)
 - **Topics:** [Curated Lists](../topics/curated-lists.md#repo-awesome-vibe-coding--awesome-vibe-coding) | [Coding Agents](../topics/coding-agents.md#repo-awesome-vibe-coding--awesome-vibe-coding) | [Code Generation](../topics/code-generation.md#repo-awesome-vibe-coding--awesome-vibe-coding) | [Prompt Engineering](../topics/prompt-engineering.md#repo-awesome-vibe-coding--awesome-vibe-coding) | [Developer Productivity](../topics/developer-productivity.md#repo-awesome-vibe-coding--awesome-vibe-coding) | [Reference](../topics/reference.md#repo-awesome-vibe-coding--awesome-vibe-coding)
 - **Kind:** Curated List
 - **Best for:** Comparing categories of AI-assisted development tools before choosing one; Finding references and supporting tools for prompt-driven development workflows
@@ -163,7 +163,7 @@ A hand-picked directory of tools and references for AI-assisted software develop
 
 A Markdown directory of third-party AI-product directories, intended to help AI product teams find places to discover tools or submit a listing.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-best-of-ai--ai-directories)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-best-of-ai--ai-directories)
 - **Topics:** [Curated Lists](../topics/curated-lists.md#repo-best-of-ai--ai-directories) | [Reference](../topics/reference.md#repo-best-of-ai--ai-directories) | [Web](../topics/web.md#repo-best-of-ai--ai-directories)
 - **Kind:** Curated List
 - **Best for:** Finding potential directories through which to publish or discover an AI product; Browsing an alphabetically organized reference list rather than a hosted submission service
@@ -184,7 +184,7 @@ A Markdown directory of third-party AI-product directories, intended to help AI 
 
 A community-maintained directory and companion website that organizes AI tools by category, professional role, and a maintainer-defined leaderboard.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-best-of-ai--best-of-ai)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-best-of-ai--best-of-ai)
 - **Topics:** [Curated Lists](../topics/curated-lists.md#repo-best-of-ai--best-of-ai) | [LLMs](../topics/llms.md#repo-best-of-ai--best-of-ai) | [AI Agents](../topics/ai-agents.md#repo-best-of-ai--best-of-ai) | [Reference](../topics/reference.md#repo-best-of-ai--best-of-ai) | [Web](../topics/web.md#repo-best-of-ai--best-of-ai)
 - **Kind:** Curated List
 - **Best for:** Browsing categorized AI-tool listings and linked tool reviews; Suggesting a new listing or correcting a directory entry through an issue or pull request
@@ -205,8 +205,8 @@ A community-maintained directory and companion website that organizes AI tools b
 
 An opinionated collection of books, articles, talks, and practical references for improving software engineering practice.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-charlax--professional-programming)
-- **Topics:** [Curated Lists](../topics/curated-lists.md#repo-charlax--professional-programming) | [Reference](../topics/reference.md#repo-charlax--professional-programming) | [Developer Productivity](../topics/developer-productivity.md#repo-charlax--professional-programming) | [Code Review](../topics/code-review.md#repo-charlax--professional-programming) | [Testing](../topics/testing.md#repo-charlax--professional-programming)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-charlax--professional-programming)
+- **Topics:** [Learning](../topics/learning.md#repo-charlax--professional-programming) | [Curated Lists](../topics/curated-lists.md#repo-charlax--professional-programming) | [Reference](../topics/reference.md#repo-charlax--professional-programming) | [Developer Productivity](../topics/developer-productivity.md#repo-charlax--professional-programming) | [Code Review](../topics/code-review.md#repo-charlax--professional-programming) | [Testing](../topics/testing.md#repo-charlax--professional-programming)
 - **Kind:** Curated List
 - **Best for:** Developers building a self-directed professional reading list; Finding references across architecture, delivery, and engineering careers
 - **Languages:** Markdown
@@ -226,8 +226,8 @@ An opinionated collection of books, articles, talks, and practical references fo
 
 A compact interview-preparation guide that combines a suggested design discussion approach with categorized links to system-design articles, real-system references, questions, books, and object-oriented-design material.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-checkcheckzz--system-design-interview)
-- **Topics:** [Curated Lists](../topics/curated-lists.md#repo-checkcheckzz--system-design-interview) | [Tutorials](../topics/tutorials.md#repo-checkcheckzz--system-design-interview) | [Reference](../topics/reference.md#repo-checkcheckzz--system-design-interview) | [Documentation](../topics/documentation.md#repo-checkcheckzz--system-design-interview)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-checkcheckzz--system-design-interview)
+- **Topics:** [Learning](../topics/learning.md#repo-checkcheckzz--system-design-interview) | [Curated Lists](../topics/curated-lists.md#repo-checkcheckzz--system-design-interview) | [Tutorials](../topics/tutorials.md#repo-checkcheckzz--system-design-interview) | [Reference](../topics/reference.md#repo-checkcheckzz--system-design-interview) | [Documentation](../topics/documentation.md#repo-checkcheckzz--system-design-interview)
 - **Kind:** Curated List
 - **Best for:** Preparing a structured response to a system-design interview question; Finding further reading and real-system references by topic
 - **Languages:** Markdown
@@ -247,7 +247,7 @@ A compact interview-preparation guide that combines a suggested design discussio
 
 An unofficial research reference that reconstructs TypeScript source files from the public @anthropic-ai/claude-code 2.1.88 package source map, while explicitly disclaiming that it reflects Anthropic's original internal repository.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-chinasiro--claude-code-sourcemap)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-chinasiro--claude-code-sourcemap)
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-chinasiro--claude-code-sourcemap) | [CLI](../topics/cli.md#repo-chinasiro--claude-code-sourcemap) | [Reference](../topics/reference.md#repo-chinasiro--claude-code-sourcemap)
 - **Kind:** Documentation
 - **Best for:** Studying the publicly shipped 2.1.88 source-map contents and their reconstructed layout; Research and learning that can respect the repository's stated copyright and non-commercial warning
@@ -268,8 +268,8 @@ An unofficial research reference that reconstructs TypeScript source files from 
 
 A Markdown index of external, step-by-step guides for recreating software technologies from scratch, organized by the kind of system to build.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-codecrafters-io--build-your-own-x)
-- **Topics:** [Curated Lists](../topics/curated-lists.md#repo-codecrafters-io--build-your-own-x) | [Tutorials](../topics/tutorials.md#repo-codecrafters-io--build-your-own-x) | [Reference](../topics/reference.md#repo-codecrafters-io--build-your-own-x) | [Documentation](../topics/documentation.md#repo-codecrafters-io--build-your-own-x)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-codecrafters-io--build-your-own-x)
+- **Topics:** [Learning](../topics/learning.md#repo-codecrafters-io--build-your-own-x) | [Curated Lists](../topics/curated-lists.md#repo-codecrafters-io--build-your-own-x) | [Tutorials](../topics/tutorials.md#repo-codecrafters-io--build-your-own-x) | [Reference](../topics/reference.md#repo-codecrafters-io--build-your-own-x) | [Documentation](../topics/documentation.md#repo-codecrafters-io--build-your-own-x)
 - **Kind:** Curated List
 - **Best for:** Selecting an implementation-oriented tutorial for a familiar technology; Exploring systems-programming topics through reconstruction exercises
 - **Languages:** Markdown
@@ -289,7 +289,7 @@ A Markdown index of external, step-by-step guides for recreating software techno
 
 A curated collection of in-repository and external Codex skill references, with installation guidance for adding selected skills to a local Codex setup.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-composio-community--awesome-codex-skills)
+- **Category:** [Agent Workflows](../categories/agent-workflows.md#repo-composio-community--awesome-codex-skills)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-composio-community--awesome-codex-skills) | [Coding Agents](../topics/coding-agents.md#repo-composio-community--awesome-codex-skills) | [Agent Skills](../topics/agent-skills.md#repo-composio-community--awesome-codex-skills) | [Automation](../topics/automation.md#repo-composio-community--awesome-codex-skills) | [Curated Lists](../topics/curated-lists.md#repo-composio-community--awesome-codex-skills) | [Reference](../topics/reference.md#repo-composio-community--awesome-codex-skills)
 - **Kind:** Curated List
 - **Best for:** Discovering reusable Codex skills across development, collaboration, writing, data, and utility tasks; Installing a selected in-repository skill through the documented installer or a manual folder copy
@@ -310,8 +310,8 @@ A curated collection of in-repository and external Codex skill references, with 
 
 A conceptual guide and set of examples that compares controlled, declarative, and open-ended generative UI patterns for agentic apps.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-copilotkit--generative-ui)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-copilotkit--generative-ui) | [Generative UI](../topics/generative-ui.md#repo-copilotkit--generative-ui) | [Agent Protocols](../topics/agent-protocols.md#repo-copilotkit--generative-ui) | [MCP](../topics/mcp.md#repo-copilotkit--generative-ui) | [Documentation](../topics/documentation.md#repo-copilotkit--generative-ui) | [Reference](../topics/reference.md#repo-copilotkit--generative-ui) | [Web](../topics/web.md#repo-copilotkit--generative-ui)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-copilotkit--generative-ui)
+- **Topics:** [Learning](../topics/learning.md#repo-copilotkit--generative-ui) | [AI Agents](../topics/ai-agents.md#repo-copilotkit--generative-ui) | [Generative UI](../topics/generative-ui.md#repo-copilotkit--generative-ui) | [Agent Protocols](../topics/agent-protocols.md#repo-copilotkit--generative-ui) | [MCP](../topics/mcp.md#repo-copilotkit--generative-ui) | [Documentation](../topics/documentation.md#repo-copilotkit--generative-ui) | [Reference](../topics/reference.md#repo-copilotkit--generative-ui) | [Web](../topics/web.md#repo-copilotkit--generative-ui)
 - **Kind:** Documentation
 - **Best for:** Developers choosing a generative UI pattern or agent-to-application protocol; Learners who want implementation-oriented examples for CopilotKit-based generative UI
 - **Languages:** Unknown
@@ -331,8 +331,8 @@ A conceptual guide and set of examples that compares controlled, declarative, an
 
 A web-first guide and resource collection for learning prompt engineering with language models, including techniques, applications, model references, risks, papers, tools, notebooks, and related agent material.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-dair-ai--prompt-engineering-guide)
-- **Topics:** [Prompt Engineering](../topics/prompt-engineering.md#repo-dair-ai--prompt-engineering-guide) | [LLMs](../topics/llms.md#repo-dair-ai--prompt-engineering-guide) | [AI Agents](../topics/ai-agents.md#repo-dair-ai--prompt-engineering-guide) | [Tutorials](../topics/tutorials.md#repo-dair-ai--prompt-engineering-guide) | [Reference](../topics/reference.md#repo-dair-ai--prompt-engineering-guide)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-dair-ai--prompt-engineering-guide)
+- **Topics:** [Learning](../topics/learning.md#repo-dair-ai--prompt-engineering-guide) | [Prompt Engineering](../topics/prompt-engineering.md#repo-dair-ai--prompt-engineering-guide) | [LLMs](../topics/llms.md#repo-dair-ai--prompt-engineering-guide) | [AI Agents](../topics/ai-agents.md#repo-dair-ai--prompt-engineering-guide) | [Tutorials](../topics/tutorials.md#repo-dair-ai--prompt-engineering-guide) | [Reference](../topics/reference.md#repo-dair-ai--prompt-engineering-guide)
 - **Kind:** Documentation
 - **Best for:** Learning and comparing prompt-engineering techniques for LLM work; Finding introductory guides, papers, tools, and examples before building an LLM feature
 - **Languages:** MDX, JavaScript
@@ -352,8 +352,8 @@ A web-first guide and resource collection for learning prompt engineering with l
 
 An example public-library application illustrating domain-driven design from discovery through implementation and tests.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-ddd-by-examples--library)
-- **Topics:** [Tutorials](../topics/tutorials.md#repo-ddd-by-examples--library) | [Reference](../topics/reference.md#repo-ddd-by-examples--library) | [Backend Development](../topics/backend-development.md#repo-ddd-by-examples--library) | [Testing](../topics/testing.md#repo-ddd-by-examples--library)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-ddd-by-examples--library)
+- **Topics:** [Learning](../topics/learning.md#repo-ddd-by-examples--library) | [Tutorials](../topics/tutorials.md#repo-ddd-by-examples--library) | [Reference](../topics/reference.md#repo-ddd-by-examples--library) | [Backend Development](../topics/backend-development.md#repo-ddd-by-examples--library) | [Testing](../topics/testing.md#repo-ddd-by-examples--library)
 - **Kind:** Application
 - **Best for:** Developers studying domain modeling and architecture in a concrete Java application
 - **Languages:** Java, Groovy
@@ -373,8 +373,8 @@ An example public-library application illustrating domain-driven design from dis
 
 A beginner-oriented, iterative guide to applying domain-driven design from understanding a business and domain through defining contexts and coding.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-ddd-crew--ddd-starter-modelling-process)
-- **Topics:** [Documentation](../topics/documentation.md#repo-ddd-crew--ddd-starter-modelling-process) | [Reference](../topics/reference.md#repo-ddd-crew--ddd-starter-modelling-process) | [Tutorials](../topics/tutorials.md#repo-ddd-crew--ddd-starter-modelling-process) | [Task Planning](../topics/task-planning.md#repo-ddd-crew--ddd-starter-modelling-process)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-ddd-crew--ddd-starter-modelling-process)
+- **Topics:** [Learning](../topics/learning.md#repo-ddd-crew--ddd-starter-modelling-process) | [Documentation](../topics/documentation.md#repo-ddd-crew--ddd-starter-modelling-process) | [Reference](../topics/reference.md#repo-ddd-crew--ddd-starter-modelling-process) | [Tutorials](../topics/tutorials.md#repo-ddd-crew--ddd-starter-modelling-process) | [Task Planning](../topics/task-planning.md#repo-ddd-crew--ddd-starter-modelling-process)
 - **Kind:** Documentation
 - **Best for:** Teams beginning a domain-driven design initiative or migration; Facilitators teaching a practical starting process for domain modelling
 - **Languages:** Unknown
@@ -394,8 +394,8 @@ A beginner-oriented, iterative guide to applying domain-driven design from under
 
 An open learning reference for scalable-system design and interview preparation, with a study guide, concept summaries, design exercises, linked solutions, diagrams, Python examples, and Anki decks.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-donnemartin--system-design-primer)
-- **Topics:** [Tutorials](../topics/tutorials.md#repo-donnemartin--system-design-primer) | [Documentation](../topics/documentation.md#repo-donnemartin--system-design-primer) | [Reference](../topics/reference.md#repo-donnemartin--system-design-primer) | [Courses](../topics/courses.md#repo-donnemartin--system-design-primer)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-donnemartin--system-design-primer)
+- **Topics:** [Learning](../topics/learning.md#repo-donnemartin--system-design-primer) | [Tutorials](../topics/tutorials.md#repo-donnemartin--system-design-primer) | [Documentation](../topics/documentation.md#repo-donnemartin--system-design-primer) | [Reference](../topics/reference.md#repo-donnemartin--system-design-primer) | [Courses](../topics/courses.md#repo-donnemartin--system-design-primer)
 - **Kind:** Documentation
 - **Best for:** Building a system-design interview study plan around a chosen timeline; Reviewing scalability concepts and comparing solutions to common design prompts
 - **Languages:** Markdown, Python
@@ -415,8 +415,8 @@ An open learning reference for scalable-system design and interview preparation,
 
 A Markdown guide and repository collection that examines captured system prompts from AI products to identify patterns for agent roles, tools, planning, context, safety, and interaction style.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-dontriskit--awesome-ai-system-prompts)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-dontriskit--awesome-ai-system-prompts) | [LLMs](../topics/llms.md#repo-dontriskit--awesome-ai-system-prompts) | [Prompt Engineering](../topics/prompt-engineering.md#repo-dontriskit--awesome-ai-system-prompts) | [Documentation](../topics/documentation.md#repo-dontriskit--awesome-ai-system-prompts) | [Curated Lists](../topics/curated-lists.md#repo-dontriskit--awesome-ai-system-prompts) | [Reference](../topics/reference.md#repo-dontriskit--awesome-ai-system-prompts)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-dontriskit--awesome-ai-system-prompts)
+- **Topics:** [Learning](../topics/learning.md#repo-dontriskit--awesome-ai-system-prompts) | [AI Agents](../topics/ai-agents.md#repo-dontriskit--awesome-ai-system-prompts) | [LLMs](../topics/llms.md#repo-dontriskit--awesome-ai-system-prompts) | [Prompt Engineering](../topics/prompt-engineering.md#repo-dontriskit--awesome-ai-system-prompts) | [Documentation](../topics/documentation.md#repo-dontriskit--awesome-ai-system-prompts) | [Curated Lists](../topics/curated-lists.md#repo-dontriskit--awesome-ai-system-prompts) | [Reference](../topics/reference.md#repo-dontriskit--awesome-ai-system-prompts)
 - **Kind:** Documentation
 - **Best for:** Studying patterns in public or captured AI-system prompts before designing an agent; Comparing prompt structure, tool instructions, and workflow conventions across products
 - **Languages:** Markdown
@@ -436,7 +436,7 @@ A Markdown guide and repository collection that examines captured system prompts
 
 A curated, topic-organized reading list of accessible papers for software engineering students and practitioners, spanning programming, design, systems, data, networking, security, operations, and related fields.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-facundoolano--software-papers)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-facundoolano--software-papers)
 - **Topics:** [Curated Lists](../topics/curated-lists.md#repo-facundoolano--software-papers) | [Reference](../topics/reference.md#repo-facundoolano--software-papers) | [Developer Productivity](../topics/developer-productivity.md#repo-facundoolano--software-papers) | [Documentation](../topics/documentation.md#repo-facundoolano--software-papers) | [Databases](../topics/databases.md#repo-facundoolano--software-papers) | [Security](../topics/security.md#repo-facundoolano--software-papers)
 - **Kind:** Curated List
 - **Best for:** Building a guided reading path through influential software-engineering and computer-science papers; Finding concise primary and follow-up reading for a software practice topic
@@ -457,7 +457,7 @@ A curated, topic-organized reading list of accessible papers for software engine
 
 A curated directory of research, code, tools, courses, data sources, and trading-system resources for applying AI and machine learning in finance.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-georgezouq--awesome-ai-in-finance)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-georgezouq--awesome-ai-in-finance)
 - **Topics:** [Curated Lists](../topics/curated-lists.md#repo-georgezouq--awesome-ai-in-finance) | [Reference](../topics/reference.md#repo-georgezouq--awesome-ai-in-finance) | [Machine Learning](../topics/machine-learning.md#repo-georgezouq--awesome-ai-in-finance) | [LLMs](../topics/llms.md#repo-georgezouq--awesome-ai-in-finance) | [AI Agents](../topics/ai-agents.md#repo-georgezouq--awesome-ai-in-finance)
 - **Kind:** Curated List
 - **Best for:** Surveying AI, LLM, and machine-learning resources for financial-market work; Finding starting points for quantitative research, data, and trading infrastructure
@@ -499,8 +499,8 @@ The former home of Hegel for TypeScript, a property-based testing library now ma
 
 A public principles guide for building production-oriented LLM applications from modular software and focused agent techniques, with twelve factors covering prompts, context, tools, state, control flow, and deployment.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-humanlayer--12-factor-agents)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-humanlayer--12-factor-agents) | [LLMs](../topics/llms.md#repo-humanlayer--12-factor-agents) | [Prompt Engineering](../topics/prompt-engineering.md#repo-humanlayer--12-factor-agents) | [Context Engineering](../topics/context-engineering.md#repo-humanlayer--12-factor-agents) | [Tool Use](../topics/tool-use.md#repo-humanlayer--12-factor-agents) | [Agent Orchestration](../topics/agent-orchestration.md#repo-humanlayer--12-factor-agents) | [Documentation](../topics/documentation.md#repo-humanlayer--12-factor-agents) | [Reference](../topics/reference.md#repo-humanlayer--12-factor-agents)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-humanlayer--12-factor-agents)
+- **Topics:** [Learning](../topics/learning.md#repo-humanlayer--12-factor-agents) | [AI Agents](../topics/ai-agents.md#repo-humanlayer--12-factor-agents) | [LLMs](../topics/llms.md#repo-humanlayer--12-factor-agents) | [Prompt Engineering](../topics/prompt-engineering.md#repo-humanlayer--12-factor-agents) | [Context Engineering](../topics/context-engineering.md#repo-humanlayer--12-factor-agents) | [Tool Use](../topics/tool-use.md#repo-humanlayer--12-factor-agents) | [Agent Orchestration](../topics/agent-orchestration.md#repo-humanlayer--12-factor-agents) | [Documentation](../topics/documentation.md#repo-humanlayer--12-factor-agents) | [Reference](../topics/reference.md#repo-humanlayer--12-factor-agents)
 - **Kind:** Documentation
 - **Best for:** Product and engineering teams designing customer-facing LLM features; Developers seeking framework-independent guidance before choosing an agent architecture
 - **Languages:** TypeScript, Python
@@ -520,8 +520,8 @@ A public principles guide for building production-oriented LLM applications from
 
 A free online guide that teaches TLA+ specifications and model checking so readers can explore the behavior of a software design before implementation.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-hwayne--learntla-v2)
-- **Topics:** [Tutorials](../topics/tutorials.md#repo-hwayne--learntla-v2) | [Documentation](../topics/documentation.md#repo-hwayne--learntla-v2) | [Reference](../topics/reference.md#repo-hwayne--learntla-v2) | [Testing](../topics/testing.md#repo-hwayne--learntla-v2)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-hwayne--learntla-v2)
+- **Topics:** [Learning](../topics/learning.md#repo-hwayne--learntla-v2) | [Tutorials](../topics/tutorials.md#repo-hwayne--learntla-v2) | [Documentation](../topics/documentation.md#repo-hwayne--learntla-v2) | [Reference](../topics/reference.md#repo-hwayne--learntla-v2) | [Testing](../topics/testing.md#repo-hwayne--learntla-v2)
 - **Kind:** Documentation
 - **Best for:** Developers learning to model and check system designs
 - **Languages:** TLA+
@@ -541,7 +541,7 @@ A free online guide that teaches TLA+ specifications and model checking so reade
 
 A bilingual Markdown directory of AI tools and resources, organized across chatbots, models, agents, coding, media, research, and other AI topics.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-ikaijua--awesome-aitools)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-ikaijua--awesome-aitools)
 - **Topics:** [Curated Lists](../topics/curated-lists.md#repo-ikaijua--awesome-aitools) | [Reference](../topics/reference.md#repo-ikaijua--awesome-aitools) | [AI Agents](../topics/ai-agents.md#repo-ikaijua--awesome-aitools) | [LLMs](../topics/llms.md#repo-ikaijua--awesome-aitools) | [Code Generation](../topics/code-generation.md#repo-ikaijua--awesome-aitools)
 - **Kind:** Curated List
 - **Best for:** Finding a broad starting set of AI products, projects, and resources; Browsing AI-agent and AI-coding entries alongside topic-specific guides
@@ -562,8 +562,8 @@ A bilingual Markdown directory of AI tools and resources, organized across chatb
 
 A practitioner-oriented Markdown collection of reusable generative-AI system patterns, explaining when to use a pattern, how to apply it, and relevant tradeoffs or failure cases.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-innowhyte--gen-ai-patterns)
-- **Topics:** [Reference](../topics/reference.md#repo-innowhyte--gen-ai-patterns) | [Documentation](../topics/documentation.md#repo-innowhyte--gen-ai-patterns) | [LLMs](../topics/llms.md#repo-innowhyte--gen-ai-patterns) | [Evaluation](../topics/evaluation.md#repo-innowhyte--gen-ai-patterns) | [Agent Orchestration](../topics/agent-orchestration.md#repo-innowhyte--gen-ai-patterns)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-innowhyte--gen-ai-patterns)
+- **Topics:** [Learning](../topics/learning.md#repo-innowhyte--gen-ai-patterns) | [Reference](../topics/reference.md#repo-innowhyte--gen-ai-patterns) | [Documentation](../topics/documentation.md#repo-innowhyte--gen-ai-patterns) | [LLMs](../topics/llms.md#repo-innowhyte--gen-ai-patterns) | [Evaluation](../topics/evaluation.md#repo-innowhyte--gen-ai-patterns) | [Agent Orchestration](../topics/agent-orchestration.md#repo-innowhyte--gen-ai-patterns)
 - **Kind:** Documentation
 - **Best for:** Teams designing retrieval, context, evaluation, extraction, or orchestration parts of a GenAI system; Contributors who want a lightweight structure for documenting practical GenAI patterns
 - **Languages:** Python
@@ -583,8 +583,8 @@ A practitioner-oriented Markdown collection of reusable generative-AI system pat
 
 A Markdown record of discussions between John Ousterhout and Robert C. Martin, held from September 2024 to February 2025, comparing their software-design views on method length, comments, example rewrites, and test-driven development.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-johnousterhout--aposd-vs-clean-code)
-- **Topics:** [Documentation](../topics/documentation.md#repo-johnousterhout--aposd-vs-clean-code) | [Developer Productivity](../topics/developer-productivity.md#repo-johnousterhout--aposd-vs-clean-code) | [Reference](../topics/reference.md#repo-johnousterhout--aposd-vs-clean-code)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-johnousterhout--aposd-vs-clean-code)
+- **Topics:** [Learning](../topics/learning.md#repo-johnousterhout--aposd-vs-clean-code) | [Documentation](../topics/documentation.md#repo-johnousterhout--aposd-vs-clean-code) | [Developer Productivity](../topics/developer-productivity.md#repo-johnousterhout--aposd-vs-clean-code) | [Reference](../topics/reference.md#repo-johnousterhout--aposd-vs-clean-code)
 - **Kind:** Documentation
 - **Best for:** Developers studying competing software-design arguments rather than a single prescriptive guide; Readers who want detailed primary-author discussion of method length, comments, and TDD
 - **Languages:** Markdown
@@ -604,7 +604,7 @@ A Markdown record of discussions between John Ousterhout and Robert C. Martin, h
 
 A curated reference directory for the LangChain ecosystem, covering the core framework, language ports, tools, agents, templates, platforms, open-source projects, and learning material.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-kyrolabs--awesome-langchain)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-kyrolabs--awesome-langchain)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-kyrolabs--awesome-langchain) | [LLMs](../topics/llms.md#repo-kyrolabs--awesome-langchain) | [Curated Lists](../topics/curated-lists.md#repo-kyrolabs--awesome-langchain) | [Frameworks](../topics/frameworks.md#repo-kyrolabs--awesome-langchain) | [Libraries](../topics/libraries.md#repo-kyrolabs--awesome-langchain) | [Tutorials](../topics/tutorials.md#repo-kyrolabs--awesome-langchain) | [Reference](../topics/reference.md#repo-kyrolabs--awesome-langchain) | [Open Source](../topics/open-source.md#repo-kyrolabs--awesome-langchain)
 - **Kind:** Curated List
 - **Best for:** Developers looking for LangChain-related projects or integrations; Learners seeking examples, notebooks, and videos for the ecosystem
@@ -625,7 +625,7 @@ A curated reference directory for the LangChain ecosystem, covering the core fra
 
 The Hugo source repository for staffeng.com, a collection of stories about reaching Staff-plus roles in technology.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-lethain--staff-eng)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-lethain--staff-eng)
 - **Topics:** [Documentation](../topics/documentation.md#repo-lethain--staff-eng) | [Reference](../topics/reference.md#repo-lethain--staff-eng)
 - **Kind:** Documentation
 - **Best for:** Engineers exploring Staff-plus career paths through collected stories; Contributors who want to submit a story or maintain the staffeng.com site
@@ -646,8 +646,8 @@ The Hugo source repository for staffeng.com, a collection of stories about reach
 
 Work-in-progress chapter notes and architecture diagrams based on both volumes of System Design Interview – An Insider's Guide, covering system design fundamentals and 25 concrete distributed-system design exercises.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-liquidslr--system-design-notes)
-- **Topics:** [Documentation](../topics/documentation.md#repo-liquidslr--system-design-notes) | [Tutorials](../topics/tutorials.md#repo-liquidslr--system-design-notes) | [Reference](../topics/reference.md#repo-liquidslr--system-design-notes) | [Backend Development](../topics/backend-development.md#repo-liquidslr--system-design-notes) | [Databases](../topics/databases.md#repo-liquidslr--system-design-notes) | [Performance](../topics/performance.md#repo-liquidslr--system-design-notes)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-liquidslr--system-design-notes)
+- **Topics:** [Learning](../topics/learning.md#repo-liquidslr--system-design-notes) | [Documentation](../topics/documentation.md#repo-liquidslr--system-design-notes) | [Tutorials](../topics/tutorials.md#repo-liquidslr--system-design-notes) | [Reference](../topics/reference.md#repo-liquidslr--system-design-notes) | [Backend Development](../topics/backend-development.md#repo-liquidslr--system-design-notes) | [Databases](../topics/databases.md#repo-liquidslr--system-design-notes) | [Performance](../topics/performance.md#repo-liquidslr--system-design-notes)
 - **Kind:** Documentation
 - **Best for:** Readers reviewing system-design interview concepts alongside the source books; Engineers seeking a visual index of common scalability patterns and system-design case studies
 - **Languages:** Markdown
@@ -667,7 +667,7 @@ Work-in-progress chapter notes and architecture diagrams based on both volumes o
 
 A Markdown directory of AI products and learning resources, grouped around text, code, image, video, audio, marketing, phone, and general-purpose tools.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-mahseema--awesome-ai-tools)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-mahseema--awesome-ai-tools)
 - **Topics:** [Curated Lists](../topics/curated-lists.md#repo-mahseema--awesome-ai-tools) | [Reference](../topics/reference.md#repo-mahseema--awesome-ai-tools) | [LLMs](../topics/llms.md#repo-mahseema--awesome-ai-tools) | [Machine Learning](../topics/machine-learning.md#repo-mahseema--awesome-ai-tools) | [Code Generation](../topics/code-generation.md#repo-mahseema--awesome-ai-tools)
 - **Kind:** Curated List
 - **Best for:** Browsing categorized references to discover AI tools and models; Finding AI-focused developer and learning-resource lists
@@ -688,8 +688,8 @@ A Markdown directory of AI products and learning resources, grouped around text,
 
 A concise guide to designing agent skills with discoverable metadata, progressive disclosure, deterministic helpers, and LLM-assisted validation.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-mgechev--skills-best-practices)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-mgechev--skills-best-practices) | [Agent Skills](../topics/agent-skills.md#repo-mgechev--skills-best-practices) | [Context Engineering](../topics/context-engineering.md#repo-mgechev--skills-best-practices) | [Prompt Engineering](../topics/prompt-engineering.md#repo-mgechev--skills-best-practices) | [Evaluation](../topics/evaluation.md#repo-mgechev--skills-best-practices) | [Reference](../topics/reference.md#repo-mgechev--skills-best-practices)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-mgechev--skills-best-practices)
+- **Topics:** [Learning](../topics/learning.md#repo-mgechev--skills-best-practices) | [AI Agents](../topics/ai-agents.md#repo-mgechev--skills-best-practices) | [Agent Skills](../topics/agent-skills.md#repo-mgechev--skills-best-practices) | [Context Engineering](../topics/context-engineering.md#repo-mgechev--skills-best-practices) | [Prompt Engineering](../topics/prompt-engineering.md#repo-mgechev--skills-best-practices) | [Evaluation](../topics/evaluation.md#repo-mgechev--skills-best-practices) | [Reference](../topics/reference.md#repo-mgechev--skills-best-practices)
 - **Kind:** Documentation
 - **Best for:** Authors creating or revising agent skills; Teams that want to reduce skill-context cost and prevent prompt-routing regressions
 - **Languages:** Python, Markdown
@@ -709,8 +709,8 @@ A concise guide to designing agent skills with discoverable metadata, progressiv
 
 A curated, traceable catalogue of reusable patterns for designing and operating autonomous or semi-autonomous AI agents, paired with a searchable documentation website.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-nibzard--awesome-agentic-patterns)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-nibzard--awesome-agentic-patterns) | [Agent Memory](../topics/agent-memory.md#repo-nibzard--awesome-agentic-patterns) | [Agent Orchestration](../topics/agent-orchestration.md#repo-nibzard--awesome-agentic-patterns) | [Multi Agent](../topics/multi-agent.md#repo-nibzard--awesome-agentic-patterns) | [Evaluation](../topics/evaluation.md#repo-nibzard--awesome-agentic-patterns) | [Security](../topics/security.md#repo-nibzard--awesome-agentic-patterns) | [Tool Use](../topics/tool-use.md#repo-nibzard--awesome-agentic-patterns) | [Curated Lists](../topics/curated-lists.md#repo-nibzard--awesome-agentic-patterns) | [Reference](../topics/reference.md#repo-nibzard--awesome-agentic-patterns)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-nibzard--awesome-agentic-patterns)
+- **Topics:** [Learning](../topics/learning.md#repo-nibzard--awesome-agentic-patterns) | [AI Agents](../topics/ai-agents.md#repo-nibzard--awesome-agentic-patterns) | [Agent Memory](../topics/agent-memory.md#repo-nibzard--awesome-agentic-patterns) | [Agent Orchestration](../topics/agent-orchestration.md#repo-nibzard--awesome-agentic-patterns) | [Multi Agent](../topics/multi-agent.md#repo-nibzard--awesome-agentic-patterns) | [Evaluation](../topics/evaluation.md#repo-nibzard--awesome-agentic-patterns) | [Security](../topics/security.md#repo-nibzard--awesome-agentic-patterns) | [Tool Use](../topics/tool-use.md#repo-nibzard--awesome-agentic-patterns) | [Curated Lists](../topics/curated-lists.md#repo-nibzard--awesome-agentic-patterns) | [Reference](../topics/reference.md#repo-nibzard--awesome-agentic-patterns)
 - **Kind:** Curated List
 - **Best for:** Developers selecting proven patterns for an agent system or workflow; Teams seeking references before designing agent memory, orchestration, evaluation, or safety controls
 - **Languages:** TypeScript, Markdown
@@ -730,8 +730,8 @@ A curated, traceable catalogue of reusable patterns for designing and operating 
 
 An OpenAI-maintained collection of example code and guides for common OpenAI API tasks, published as a browsable Cookbook and repository, with most examples written in Python.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-openai--openai-cookbook)
-- **Topics:** [Documentation](../topics/documentation.md#repo-openai--openai-cookbook) | [Tutorials](../topics/tutorials.md#repo-openai--openai-cookbook) | [Reference](../topics/reference.md#repo-openai--openai-cookbook) | [LLMs](../topics/llms.md#repo-openai--openai-cookbook) | [API Development](../topics/api-development.md#repo-openai--openai-cookbook)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-openai--openai-cookbook)
+- **Topics:** [Learning](../topics/learning.md#repo-openai--openai-cookbook) | [Documentation](../topics/documentation.md#repo-openai--openai-cookbook) | [Tutorials](../topics/tutorials.md#repo-openai--openai-cookbook) | [Reference](../topics/reference.md#repo-openai--openai-cookbook) | [LLMs](../topics/llms.md#repo-openai--openai-cookbook) | [API Development](../topics/api-development.md#repo-openai--openai-cookbook)
 - **Kind:** Documentation
 - **Best for:** Developers looking for concrete OpenAI API implementation patterns; Learners who want runnable examples before adapting concepts to another language
 - **Languages:** Python, Jupyter Notebook
@@ -751,8 +751,8 @@ An OpenAI-maintained collection of example code and guides for common OpenAI API
 
 An AsciiDoc compilation of Tudor Girba and Simon Wardley's Rewilding Software Engineering essays with editable chapters and book-generation instructions.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-pberry--rewilding-software-engineering-book)
-- **Topics:** [Reference](../topics/reference.md#repo-pberry--rewilding-software-engineering-book) | [Documentation](../topics/documentation.md#repo-pberry--rewilding-software-engineering-book) | [Developer Productivity](../topics/developer-productivity.md#repo-pberry--rewilding-software-engineering-book)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-pberry--rewilding-software-engineering-book)
+- **Topics:** [Learning](../topics/learning.md#repo-pberry--rewilding-software-engineering-book) | [Reference](../topics/reference.md#repo-pberry--rewilding-software-engineering-book) | [Documentation](../topics/documentation.md#repo-pberry--rewilding-software-engineering-book) | [Developer Productivity](../topics/developer-productivity.md#repo-pberry--rewilding-software-engineering-book)
 - **Kind:** Documentation
 - **Best for:** Reading the essay series as a collected book; Maintaining or adapting an offline reading edition
 - **Languages:** AsciiDoc
@@ -772,7 +772,7 @@ An AsciiDoc compilation of Tudor Girba and Simon Wardley's Rewilding Software En
 
 A versioned, Markdown-based reference that extracts and tracks Claude Code system prompts, tool descriptions, agent prompts, and their token counts from the current Claude Code npm release.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-piebald-ai--claude-code-system-prompts)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-piebald-ai--claude-code-system-prompts)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-piebald-ai--claude-code-system-prompts) | [Coding Agents](../topics/coding-agents.md#repo-piebald-ai--claude-code-system-prompts) | [Prompt Engineering](../topics/prompt-engineering.md#repo-piebald-ai--claude-code-system-prompts) | [Documentation](../topics/documentation.md#repo-piebald-ai--claude-code-system-prompts) | [Reference](../topics/reference.md#repo-piebald-ai--claude-code-system-prompts)
 - **Kind:** Documentation
 - **Best for:** Inspecting the documented prompt material and built-in instructions used by Claude Code; Comparing prompt changes across Claude Code releases for research or tooling work
@@ -793,7 +793,7 @@ A versioned, Markdown-based reference that extracts and tracks Claude Code syste
 
 A curated, categorized index of Awesome lists that links to resource collections across software, platforms, learning, work, and other topics.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-sindresorhus--awesome)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-sindresorhus--awesome)
 - **Topics:** [Curated Lists](../topics/curated-lists.md#repo-sindresorhus--awesome) | [Reference](../topics/reference.md#repo-sindresorhus--awesome) | [Open Source](../topics/open-source.md#repo-sindresorhus--awesome) | [GitHub](../topics/github.md#repo-sindresorhus--awesome)
 - **Kind:** Curated List
 - **Best for:** Finding a starting point for a topic-specific resource collection; Discovering Awesome lists to browse, follow, or contribute to
@@ -814,7 +814,7 @@ A curated, categorized index of Awesome lists that links to resource collections
 
 A large, hand-curated README index of resources for adding visual flair, usability, and whimsy to product interfaces, spanning web design, CSS, typography, graphics, interaction, and design inspiration.
 
-- **Category:** [Frontend and Design](../categories/frontend-and-design.md#repo-swyxio--spark-joy)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-swyxio--spark-joy)
 - **Topics:** [Curated Lists](../topics/curated-lists.md#repo-swyxio--spark-joy) | [Frontend Development](../topics/frontend-development.md#repo-swyxio--spark-joy) | [Web](../topics/web.md#repo-swyxio--spark-joy) | [UI Components](../topics/ui-components.md#repo-swyxio--spark-joy) | [Design Systems](../topics/design-systems.md#repo-swyxio--spark-joy) | [Accessibility](../topics/accessibility.md#repo-swyxio--spark-joy) | [Visualization](../topics/visualization.md#repo-swyxio--spark-joy) | [Reference](../topics/reference.md#repo-swyxio--spark-joy)
 - **Kind:** Curated List
 - **Best for:** Designers and frontend developers collecting interface and visual-design references; Product teams looking for inspiration or a starting point for specific UI details
@@ -835,7 +835,7 @@ A large, hand-curated README index of resources for adding visual flair, usabili
 
 A broad technical reference of tools, manuals, cheatsheets, links, and shell examples for operations, development, networking, and security work.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-trimstray--the-book-of-secret-knowledge)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-trimstray--the-book-of-secret-knowledge)
 - **Topics:** [CLI](../topics/cli.md#repo-trimstray--the-book-of-secret-knowledge) | [Web](../topics/web.md#repo-trimstray--the-book-of-secret-knowledge) | [DevOps](../topics/devops.md#repo-trimstray--the-book-of-secret-knowledge) | [Containers](../topics/containers.md#repo-trimstray--the-book-of-secret-knowledge) | [Security](../topics/security.md#repo-trimstray--the-book-of-secret-knowledge) | [Documentation](../topics/documentation.md#repo-trimstray--the-book-of-secret-knowledge) | [Curated Lists](../topics/curated-lists.md#repo-trimstray--the-book-of-secret-knowledge) | [Reference](../topics/reference.md#repo-trimstray--the-book-of-secret-knowledge)
 - **Kind:** Curated List
 - **Best for:** System, network, and DevOps practitioners seeking a broad reference list; Security researchers and developers looking up tools, resources, or shell patterns
@@ -856,8 +856,8 @@ A broad technical reference of tools, manuals, cheatsheets, links, and shell exa
 
 A documentation resource for using React with TypeScript effectively, combining opinionated best practices, copy-and-paste examples, setup guidance, and advanced generic-type material for reusable utilities and libraries.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-typescript-cheatsheets--react)
-- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-typescript-cheatsheets--react) | [Documentation](../topics/documentation.md#repo-typescript-cheatsheets--react) | [Reference](../topics/reference.md#repo-typescript-cheatsheets--react) | [Tutorials](../topics/tutorials.md#repo-typescript-cheatsheets--react) | [Open Source](../topics/open-source.md#repo-typescript-cheatsheets--react)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-typescript-cheatsheets--react)
+- **Topics:** [Learning](../topics/learning.md#repo-typescript-cheatsheets--react) | [Frontend Development](../topics/frontend-development.md#repo-typescript-cheatsheets--react) | [Documentation](../topics/documentation.md#repo-typescript-cheatsheets--react) | [Reference](../topics/reference.md#repo-typescript-cheatsheets--react) | [Tutorials](../topics/tutorials.md#repo-typescript-cheatsheets--react) | [Open Source](../topics/open-source.md#repo-typescript-cheatsheets--react)
 - **Kind:** Documentation
 - **Best for:** React developers who are adopting TypeScript or need type-pattern references; Library authors who need advanced React and TypeScript generic-type examples
 - **Languages:** TypeScript, Markdown
@@ -877,7 +877,7 @@ A documentation resource for using React with TypeScript effectively, combining 
 
 A file collection of system prompts, tool descriptions, and model-related artifacts from a range of AI assistants and coding tools.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-x1xhlol--system-prompts-and-models-of-ai-tools)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-x1xhlol--system-prompts-and-models-of-ai-tools)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-x1xhlol--system-prompts-and-models-of-ai-tools) | [Coding Agents](../topics/coding-agents.md#repo-x1xhlol--system-prompts-and-models-of-ai-tools) | [LLMs](../topics/llms.md#repo-x1xhlol--system-prompts-and-models-of-ai-tools) | [Prompt Engineering](../topics/prompt-engineering.md#repo-x1xhlol--system-prompts-and-models-of-ai-tools) | [Tool Use](../topics/tool-use.md#repo-x1xhlol--system-prompts-and-models-of-ai-tools) | [Code Generation](../topics/code-generation.md#repo-x1xhlol--system-prompts-and-models-of-ai-tools) | [Curated Lists](../topics/curated-lists.md#repo-x1xhlol--system-prompts-and-models-of-ai-tools) | [Reference](../topics/reference.md#repo-x1xhlol--system-prompts-and-models-of-ai-tools)
 - **Kind:** Curated List
 - **Best for:** Studying prompt and tool-design patterns used by AI assistants and coding agents; Comparing published prompt or tool artifacts across multiple AI products
@@ -898,8 +898,8 @@ A file collection of system prompts, tool descriptions, and model-related artifa
 
 A living software-design guide that argues for reducing extraneous cognitive load through concrete examples of code structure, abstraction, dependencies, services, and interfaces.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-zakirullin--cognitive-load)
-- **Topics:** [Documentation](../topics/documentation.md#repo-zakirullin--cognitive-load) | [Reference](../topics/reference.md#repo-zakirullin--cognitive-load) | [Developer Productivity](../topics/developer-productivity.md#repo-zakirullin--cognitive-load)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-zakirullin--cognitive-load)
+- **Topics:** [Learning](../topics/learning.md#repo-zakirullin--cognitive-load) | [Documentation](../topics/documentation.md#repo-zakirullin--cognitive-load) | [Reference](../topics/reference.md#repo-zakirullin--cognitive-load) | [Developer Productivity](../topics/developer-productivity.md#repo-zakirullin--cognitive-load)
 - **Kind:** Documentation
 - **Best for:** Developers and teams reviewing design choices for maintainability; Readers looking for practical examples of simpler, easier-to-change code
 - **Languages:** Unknown
@@ -919,7 +919,7 @@ A living software-design guide that argues for reducing extraneous cognitive loa
 
 A curated README-based collection of AI reading links, books, papers, research organizations, training environments, and selected notebooks.
 
-- **Category:** [Documentation and Learning](../categories/documentation-and-learning.md#repo-zslucky--awesome-ai-books)
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-zslucky--awesome-ai-books)
 - **Topics:** [Curated Lists](../topics/curated-lists.md#repo-zslucky--awesome-ai-books) | [Documentation](../topics/documentation.md#repo-zslucky--awesome-ai-books) | [Reference](../topics/reference.md#repo-zslucky--awesome-ai-books) | [Tutorials](../topics/tutorials.md#repo-zslucky--awesome-ai-books) | [Machine Learning](../topics/machine-learning.md#repo-zslucky--awesome-ai-books) | [LLMs](../topics/llms.md#repo-zslucky--awesome-ai-books)
 - **Kind:** Curated List
 - **Best for:** Finding introductory and reference material across AI and machine learning subjects; Browsing learning links for reinforcement learning, deep learning, quantum AI, and related areas

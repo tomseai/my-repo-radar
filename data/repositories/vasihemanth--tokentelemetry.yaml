@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:54:52.987Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "llm-observability"
     state: "provisional"
     technologies:
       - "python"
@@ -14,6 +14,7 @@ analysis:
       - "improve-developer-workflow"
       - "ship-and-operate-software"
   evidence:
+    - {"claim":"Primary purpose for the llm-observability category: A local dashboard that reads supported AI-agent session logs to show token use, costs, tool calls, reasoning traces, budgets, and project analytics.","source_type":"repository-file","url":"https://raw.githubusercontent.com/VasiHemanth/tokentelemetry/29ede94212765e77127b1b89fcada7e76279d70b/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "TokenTelemetry is a local dashboard for observing AI-agent token usage,
         sessions, tool calls, reasoning traces, token and cost analytics, and
         budget alerts; it stores lightweight state locally."

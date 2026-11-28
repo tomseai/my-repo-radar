@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:42:42.415Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "automation-and-tools"
     state: "provisional"
     technologies:
       - "python"
@@ -14,6 +14,7 @@ analysis:
       - "build-ai-products"
       - "run-personal-or-team-tools"
   evidence:
+    - {"claim":"Primary purpose for the automation-and-tools category: A Python-based screen-parsing project that turns UI screenshots into structured, understandable elements for vision-based GUI agents, with demos, model checkpoints, and OmniTool support for controlling a Windows 11 virtual machine.","source_type":"repository-file","url":"https://raw.githubusercontent.com/microsoft/OmniParser/354021201345a96178360b28733573e27269f2de/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "OmniParser parses user-interface screenshots into structured elements to
         improve vision-model grounding for GUI actions, and includes OmniTool
         for controlling a Windows 11 virtual machine with supported vision

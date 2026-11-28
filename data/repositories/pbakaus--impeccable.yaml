@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:47:16.144Z"
   classification:
-    primary_category: "frontend-and-design"
+    primary_category: "frontend-and-ui"
     state: "confirmed"
     technologies: []
     topics:
@@ -11,6 +11,7 @@ analysis:
     use_cases:
       - "design-interfaces"
   evidence:
+    - {"claim":"Primary purpose for the frontend-and-ui category: A design skill and command suite for AI coding tools, paired with browser iteration and a standalone CLI that detects deterministic frontend anti-patterns in source files, directories, and URLs.","source_type":"repository-file","url":"https://raw.githubusercontent.com/pbakaus/impeccable/b49177d32788f2dc585c42831d845dacf1ebed2c/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Impeccable provides design guidance, commands, browser iteration, and
         deterministic detector rules for AI coding agents creating frontend
         interfaces."

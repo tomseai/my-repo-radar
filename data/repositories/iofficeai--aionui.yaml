@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:39:08.176Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-workspaces"
     state: "provisional"
     technologies:
       - "typescript"
@@ -18,6 +18,7 @@ analysis:
       - "improve-developer-workflow"
       - "run-personal-or-team-tools"
   evidence:
+    - {"claim":"Primary purpose for the agent-workspaces category: An open-source, cross-platform cowork application that supplies a built-in AI agent and a unified interface for compatible CLI agents, with local workspace access, multi-agent teams, model-provider configuration, MCP tools, remote WebUI access, and scheduled automation.","source_type":"repository-file","url":"https://raw.githubusercontent.com/iOfficeAI/AionUi/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "AionUi is a free, open-source cowork platform in which AI agents can
         read files, write code, browse the web, and automate tasks; it includes
         a built-in agent and integrates multiple CLI agents through one

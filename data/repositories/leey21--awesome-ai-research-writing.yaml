@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:38:35.547Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "productivity-and-content"
     state: "confirmed"
     technologies: []
     topics:
@@ -10,6 +10,7 @@ analysis:
     use_cases:
       - "learn-and-reference"
   evidence:
+    - {"claim":"Primary purpose for the productivity-and-content category: A Chinese-language collection of copy-ready prompts and linked agent-skill workflows for AI-assisted academic research writing.","source_type":"repository-file","url":"https://raw.githubusercontent.com/Leey21/awesome-ai-research-writing/df0af726a79109b8760c1b80d5dfc36ed44a6f1f/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "Awesome AI Research Writing provides reusable prompts for academic
         writing tasks such as translation, polishing, analysis, reviewing, and
         paper figures, along with tutorials and agent skills for writing

@@ -1,15 +1,17 @@
 analysis:
   analyzed_at: "2026-07-19T19:18:32.604Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "learning-and-reference"
     state: "confirmed"
     technologies: []
     topics:
+      - "learning"
       - "ai-agents"
       - "llms"
     use_cases:
       - "learn-and-reference"
   evidence:
+    - {"claim":"Primary purpose for the learning-and-reference category: A weekly live-coding and Q&A series with a repository of episode notes and selected code, focused on taking AI applications from demos toward production through practical engineering topics. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/ai-that-works/ai-that-works/71ca519a534bfbd8e6bf274bd697e097982e1489/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "AI That Works publishes a weekly live-coding and Q&A series on
         production-oriented AI engineering, with episode notes and links to
         supporting code."

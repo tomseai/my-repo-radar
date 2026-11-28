@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: 2026-11-22T12:00:00Z
   classification:
-    primary_category: developer-tools
+    primary_category: "developer-tooling"
     state: confirmed
     technologies: []
     topics:
@@ -13,6 +13,7 @@ analysis:
       - improve-developer-workflow
       - learn-and-reference
   evidence:
+    - {"claim":"Primary purpose for the developer-tooling category: A moldable development environment for understanding systems by creating contextual, interactive tools around a specific problem.","source_type":"repository-file","url":"https://raw.githubusercontent.com/feenkcom/gtoolkit/3b3ef41731f2a0a9c7379f1655a146ccbaa867e1/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: A moldable development environment for understanding systems by creating
         contextual, interactive tools around a specific problem.
       source_type: repository-file

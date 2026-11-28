@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:29:23.939Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "developer-tooling"
     state: "provisional"
     technologies: []
     topics:
@@ -10,6 +10,7 @@ analysis:
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the developer-tooling category: A browser-based, VS Code-style interface for browsing GitHub repositories by replacing github.com with github1s.com in a repository URL.","source_type":"repository-file","url":"https://raw.githubusercontent.com/conwnet/github1s/98ddf0fbd549c398ffbd2bb6f62051d156d50394/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "github1s provides a VS Code-style web interface for reading GitHub
         repositories by replacing github.com with github1s.com in a repository
         URL, and supports browser-stored OAuth tokens for private repositories."

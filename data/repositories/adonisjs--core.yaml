@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:20:28.937Z"
   classification:
-    primary_category: "application-frameworks"
+    primary_category: "backend-and-services"
     state: "provisional"
     technologies:
       - "typescript"
@@ -12,6 +12,7 @@ analysis:
       - "build-web-applications"
       - "build-backend-services"
   evidence:
+    - {"claim":"Primary purpose for the backend-and-services category: The TypeScript-first, full-stack MVC framework core for Node.js web applications, API servers, and microservices.","source_type":"repository-file","url":"https://raw.githubusercontent.com/adonisjs/core/0e9e88fea0fc93f20ee6a65a27a795a666be43e8/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "AdonisJS core is a TypeScript-first, full-stack MVC framework for
         Node.js used to build web applications, API servers, and microservices."
       source_type: "repository-file"

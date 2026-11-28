@@ -12,6 +12,7 @@ analysis:
       - "test-software"
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the testing-and-quality category: A stack-agnostic collection of six agent skills for reviewing and improving web performance, Core Web Vitals, accessibility, SEO, and best practices.","source_type":"repository-file","url":"https://raw.githubusercontent.com/addyosmani/web-quality-skills/afa8da942115f2961fdbfa80807ea0b232ff6c00/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Web Quality Skills provides stack-agnostic agent skills for auditing and
         improving web performance, Core Web Vitals, accessibility, SEO, and best
         practices."

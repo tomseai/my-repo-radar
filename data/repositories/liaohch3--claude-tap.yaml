@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:38:35.087Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "llm-observability"
     state: "provisional"
     technologies:
       - "python"
@@ -14,6 +14,7 @@ analysis:
       - "improve-developer-workflow"
       - "build-ai-products"
   evidence:
+    - {"claim":"Primary purpose for the llm-observability category: A local proxy and trace viewer for inspecting coding-agent API traffic, including agent context, tool calls, streaming responses, token use, and request differences.","source_type":"repository-file","url":"https://raw.githubusercontent.com/liaohch3/claude-tap/b21d17157b674a0562e0ed08f4c4c607e8e5a56f/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "claude-tap is a local proxy and trace viewer for AI coding agents that
         records API traffic and context including prompts, tool calls, streaming
         responses, token usage, and request differences."

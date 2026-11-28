@@ -15,6 +15,7 @@ analysis:
     use_cases:
       - test-software
   evidence:
+    - {"claim":"Primary purpose for the testing-and-quality category: An end-to-end testing framework for web and mobile apps combining natural-language agent actions with conventional locators and assertions.","source_type":"repository-file","url":"https://raw.githubusercontent.com/e2e-inc/e2e/77c5e537db338eeff3c8e819045c23acdeed698e/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: An end-to-end testing framework for web and mobile apps combining
         natural-language agent actions with conventional locators and
         assertions.

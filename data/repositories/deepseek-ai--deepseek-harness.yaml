@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: 2026-09-16T15:45:00.000Z
   classification:
-    primary_category: ai-and-automation
+    primary_category: "agent-frameworks"
     state: confirmed
     technologies:
       - typescript
@@ -24,6 +24,7 @@ analysis:
       - build-ai-products
       - improve-developer-workflow
   evidence:
+    - {"claim":"Primary purpose for the agent-frameworks category: A developer-preview agent harness built around an everything-is-a-plugin Cordis architecture, with a local Web UI, command-line and headless flows, extensible tools, skills, sessions, and experimental browser and computer use.","source_type":"repository-file","url":"https://raw.githubusercontent.com/deepseek-ai/deepseek-harness/4b399c39a6d1479cd84ca591b4d7c88e24d38a96/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: A developer-preview, plugin-oriented agent harness with web, CLI,
         headless, skills, tools, MCP, and computer-use surfaces.
       source_type: repository-file

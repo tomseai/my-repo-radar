@@ -1,13 +1,14 @@
 analysis:
   analyzed_at: "2026-07-19T19:39:08.176Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "learning-and-reference"
     state: "provisional"
     technologies: []
-    topics: []
+    topics: ["learning"]
     use_cases:
       - "learn-and-reference"
   evidence:
+    - {"claim":"Primary purpose for the learning-and-reference category: A Markdown record of discussions between John Ousterhout and Robert C. Martin, held from September 2024 to February 2025, comparing their software-design views on method length, comments, example rewrites, and test-driven development. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/johnousterhout/aposd-vs-clean-code/2ce0742228fbf850e15101f83308de2cd72144b2/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "This repository records a series of discussions between Robert Martin
         and John Ousterhout about the differing design philosophies in A
         Philosophy of Software Design and Clean Code, including method length,

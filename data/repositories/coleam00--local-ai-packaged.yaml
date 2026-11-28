@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:26:06.560Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "infrastructure-and-ops"
     state: "provisional"
     technologies:
       - "python"
@@ -17,6 +17,7 @@ analysis:
       - "manage-data"
       - "run-personal-or-team-tools"
   evidence:
+    - {"claim":"Primary purpose for the infrastructure-and-ops category: A Docker Compose starter template for assembling a self-hosted local-AI and low-code environment around Ollama, n8n, Open WebUI, Supabase, and related data, search, graph, proxy, and observability services.","source_type":"repository-file","url":"https://raw.githubusercontent.com/coleam00/local-ai-packaged/2c541913c0f97d7e2e4de3ee7e3f790fc63ce613/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Local AI Packaged is a Docker Compose template for a self-hosted AI and
         low-code environment that includes Ollama, Open WebUI, n8n, Supabase,
         and other supporting services, plus starter RAG-agent workflows."

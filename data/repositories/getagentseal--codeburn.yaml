@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:33:03.516Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "llm-observability"
     state: "provisional"
     technologies:
       - "nodejs"
@@ -15,6 +15,7 @@ analysis:
       - "improve-developer-workflow"
       - "ship-and-operate-software"
   evidence:
+    - {"claim":"Primary purpose for the llm-observability category: A local-first CLI and set of dashboards that reads AI coding-tool session data from disk to report token use and estimated cost by task, model, tool, and project.","source_type":"repository-file","url":"https://raw.githubusercontent.com/getagentseal/codeburn/c08d761087afe8aaf132777f58326a6e7fecc7ef/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "CodeBurn is a free, open-source, local-first tool for tracking token use
         and cost across AI coding tools from session files on disk, with
         terminal, web, desktop, and macOS menu-bar interfaces."

@@ -6,8 +6,8 @@
 
 ## Primary categories represented
 
-- [Application Frameworks](../categories/application-frameworks.md) (1)
-- [Platforms and Applications](../categories/platforms-and-applications.md) (1)
+- [Frontend and UI](../categories/frontend-and-ui.md) (1)
+- [Productivity and Content](../categories/productivity-and-content.md) (1)
 - [Testing and Quality](../categories/testing-and-quality.md) (1)
 
 <a id="repo-shanselman--sandbox-mcp"></a>
@@ -37,7 +37,7 @@ A Windows CLI and optional MCP server for deploying, driving, and inspecting app
 
 A cross-platform graphical application for downloading YouTube videos, playlists, and channels from URLs or search queries, with selectable media formats, languages, subtitles, tags, and account access for private content.
 
-- **Category:** [Platforms and Applications](../categories/platforms-and-applications.md#repo-tyrrrz--youtubedownloader)
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-tyrrrz--youtubedownloader)
 - **Topics:** [Desktop App](../topics/desktop-app.md#repo-tyrrrz--youtubedownloader) | [Desktop Development](../topics/desktop-development.md#repo-tyrrrz--youtubedownloader) | [Open Source](../topics/open-source.md#repo-tyrrrz--youtubedownloader)
 - **Kind:** Application
 - **Best for:** Downloading YouTube media, playlists, or channels through a desktop graphical interface; Selecting video formats and preserving alternate audio, subtitles, and media tags
@@ -58,7 +58,7 @@ A cross-platform graphical application for downloading YouTube videos, playlists
 
 A declarative toolkit for compiling TypeScript-authored desktop interfaces to native executables, with optional embedded web content.
 
-- **Category:** [Application Frameworks](../categories/application-frameworks.md#repo-vercel-labs--native)
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-vercel-labs--native)
 - **Topics:** [Desktop Development](../topics/desktop-development.md#repo-vercel-labs--native) | [UI Components](../topics/ui-components.md#repo-vercel-labs--native) | [Design Systems](../topics/design-systems.md#repo-vercel-labs--native) | [Testing](../topics/testing.md#repo-vercel-labs--native) | [Agent Skills](../topics/agent-skills.md#repo-vercel-labs--native) | [Automation](../topics/automation.md#repo-vercel-labs--native) | [Developer Productivity](../topics/developer-productivity.md#repo-vercel-labs--native)
 - **Kind:** Framework
 - **Best for:** Developers building lightweight native desktop applications from TypeScript; Agent-driven UI workflows that benefit from deterministic record and replay

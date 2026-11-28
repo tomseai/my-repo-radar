@@ -7,7 +7,7 @@ research:
   researched_at: 2026-09-16T15:13:59.527Z
   confidence: high
 classification:
-  primary_category: ai-and-automation
+  primary_category: "coding-agents"
   topics:
     - coding-agents
     - agent-orchestration

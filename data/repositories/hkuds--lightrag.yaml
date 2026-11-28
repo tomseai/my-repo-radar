@@ -6,7 +6,7 @@ analysis:
     why_useful: "One project exposes SDK, API, and interactive retrieval workflows Storage and model choices can be adapted to deployment needs"
   classification:
     state: "confirmed"
-    primary_category: "ai-and-automation"
+    primary_category: "context-and-memory"
     topics:
       - "llms"
       - "document-processing"
@@ -26,6 +26,7 @@ analysis:
       - "postgres"
       - "docker"
   evidence:
+    - {"claim":"Primary purpose for the context-and-memory category: A retrieval-augmented generation framework combining knowledge graphs and vector search, with document ingestion, a Python SDK, REST API, and web interface.","source_type":"repository-file","url":"https://raw.githubusercontent.com/HKUDS/LightRAG/640b3b045a1411647fea3a951a9c7850d84cdcf5/README.md","checked_at":"2026-11-28","confidence":"high"}
     - {"claim":"A retrieval-augmented generation framework combining knowledge graphs and vector search, with document ingestion, a Python SDK, REST API, and web interface. Combines entity relationships and vector embeddings for retrieval; Incremental document ingestion and selective deletion with graph updates; Supports multiple parsers and chunking strategies for text and multimodal documents; Configurable graph, vector, and key-value storage backends; Web UI for ingestion, querying, and knowledge visualization","source_type":"repository-file","url":"https://raw.githubusercontent.com/HKUDS/LightRAG/640b3b045a1411647fea3a951a9c7850d84cdcf5/README.md","checked_at":"2026-11-28","confidence":"high"}
     - {"claim":"The web interface uses React and TypeScript.","source_type":"repository-file","url":"https://raw.githubusercontent.com/HKUDS/LightRAG/640b3b045a1411647fea3a951a9c7850d84cdcf5/lightrag_webui/package.json","checked_at":"2026-11-28","confidence":"high"}
 curation:

@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:25:35.208Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "automation-and-tools"
     state: "provisional"
     technologies:
       - "python"
@@ -14,6 +14,7 @@ analysis:
       - "build-ai-products"
       - "test-software"
   evidence:
+    - {"claim":"Primary purpose for the automation-and-tools category: A Python library and CLI for language-model-driven browser tasks, built around a persistent Python execution context and Chrome DevTools Protocol, with local or hosted browser options.","source_type":"repository-file","url":"https://raw.githubusercontent.com/browser-use/browser-use/753d629d76eb2b670f4cf467f3355bbe750f6845/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Browser Use is a Python library that enables AI agents to operate web
         browsers for tasks such as filling forms, extracting data, and QA
         automation, with support for using an LLM in the agent runtime."

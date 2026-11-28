@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:25:34.538Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "coding-agents"
     state: "confirmed"
     technologies:
       - "typescript"
@@ -15,6 +15,7 @@ analysis:
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the coding-agents category: A cross-platform terminal coding agent that combines model-provider access, code-editing tools, code intelligence, debugging, browser control, and isolated subagents.","source_type":"repository-file","url":"https://raw.githubusercontent.com/can1357/oh-my-pi/69e007c45651ebde0f73e441ac815f58c4720d1a/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "oh-my-pi is a cross-platform coding agent with TypeScript and Rust
         components that provides model providers, code-editing tools,
         language-server operations, debugger operations, worktree-based

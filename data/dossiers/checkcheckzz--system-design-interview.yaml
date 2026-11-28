@@ -7,8 +7,9 @@ research:
   researched_at: 2026-07-20T01:20:00+02:00
   confidence: medium
 classification:
-  primary_category: documentation-and-learning
+  primary_category: "learning-and-reference"
   topics:
+    - "learning"
     - curated-lists
     - tutorials
     - reference

@@ -1,20 +1,25 @@
-version: 1
+version: 2
 
 primary_categories:
-  - ai-and-automation
-  - application-frameworks
-  - frontend-and-design
-  - backend-and-apis
-  - data-and-databases
-  - devops-and-cloud
-  - developer-tools
-  - security-and-privacy
+  - coding-agents
+  - agent-workspaces
+  - agent-workflows
+  - context-and-memory
+  - automation-and-tools
+  - document-and-media
+  - agent-frameworks
+  - model-access
+  - llm-observability
+  - security-and-safety
+  - ai-assistants
+  - frontend-and-ui
+  - backend-and-services
+  - data-and-processing
+  - developer-tooling
   - testing-and-quality
-  - collaboration-and-productivity
-  - documentation-and-learning
-  - platforms-and-applications
-  - systems-and-infrastructure
-  - other
+  - infrastructure-and-ops
+  - productivity-and-content
+  - learning-and-reference
 
 topics:
   # Agent systems
@@ -125,6 +130,7 @@ topics:
   - cms
 
   # Libraries and learning
+  - learning
   - frameworks
   - libraries
   - starter-templates

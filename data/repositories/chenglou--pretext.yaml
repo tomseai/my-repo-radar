@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:25:34.538Z"
   classification:
-    primary_category: "frontend-and-design"
+    primary_category: "frontend-and-ui"
     state: "confirmed"
     technologies:
       - "typescript"
@@ -12,6 +12,7 @@ analysis:
       - "build-web-applications"
       - "design-interfaces"
   evidence:
+    - {"claim":"Primary purpose for the frontend-and-ui category: A JavaScript and TypeScript library for calculating multiline text layout without DOM measurement or reflow, using cached canvas-based measurement and Unicode-aware line breaking for height prediction and manual rendering in DOM, Canvas, SVG, or future server-side targets.","source_type":"repository-file","url":"https://raw.githubusercontent.com/chenglou/pretext/6ed1edd294698374ab2fb0d3eb36276527084879/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Pretext is a JavaScript and TypeScript library for multiline text
         measurement and layout that avoids DOM measurement and supports DOM,
         Canvas, SVG, and future server-side rendering targets."

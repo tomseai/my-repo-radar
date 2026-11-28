@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:51:31.129Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "ai-assistants"
     state: "provisional"
     technologies:
       - "go"
@@ -17,6 +17,7 @@ analysis:
       - "run-personal-or-team-tools"
       - "ship-and-operate-software"
   evidence:
+    - {"claim":"Primary purpose for the ai-assistants category: A Go-based AI-agent application distributed as a small cross-architecture binary, with a command-line interface, browser-based launcher, chat gateway, MCP tools, skills, schedules, and configurable LLM providers.","source_type":"repository-file","url":"https://raw.githubusercontent.com/sipeed/picoclaw/bbf6893ca7afad27f1d00a0f5a45982a549c6ed6/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "PicoClaw is a lightweight Go agent with native MCP support, multimodal
         input, model routing, scheduled jobs, skills, and gateway commands; it
         can be deployed on low-footprint Linux devices or through Docker."

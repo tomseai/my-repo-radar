@@ -8,7 +8,7 @@ research:
   confidence: medium
 
 classification:
-  primary_category: documentation-and-learning
+  primary_category: "learning-and-reference"
   topics:
     - coding-agents
     - cli

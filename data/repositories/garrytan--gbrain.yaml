@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:33:03.516Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "context-and-memory"
     state: "provisional"
     technologies: []
     topics:
@@ -15,6 +15,7 @@ analysis:
       - "improve-developer-workflow"
       - "manage-data"
   evidence:
+    - {"claim":"Primary purpose for the context-and-memory category: A self-hostable knowledge layer for agents that syncs Markdown brain repositories into local or Postgres-backed retrieval, graph, and cited synthesis capabilities.","source_type":"repository-file","url":"https://raw.githubusercontent.com/garrytan/gbrain/2f9406ac38459e2f17df76c1b240e837b36c4e0a/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "GBrain is a personal and company knowledge layer for AI agents that
         combines synthesis with citations, knowledge-graph traversal, gap
         analysis, ingestion, hybrid retrieval, an MCP interface, and scoped

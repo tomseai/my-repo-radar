@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:34:27.249Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "agent-workflows"
     state: "confirmed"
     technologies: []
     topics:
@@ -11,6 +11,7 @@ analysis:
       - "learn-and-reference"
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the agent-workflows category: A community-created collection of GitHub Copilot agents, instructions, skills, hooks, workflows, plugins, API recipes, and learning resources for adapting Copilot to development workflows.","source_type":"repository-file","url":"https://raw.githubusercontent.com/github/awesome-copilot/f10fdb8b2660ce85c98f220b2f1ca24653768a5c/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Awesome GitHub Copilot is a community collection of custom agents,
         instructions, skills, hooks, workflows, plugins, recipes, and learning
         material for GitHub Copilot."

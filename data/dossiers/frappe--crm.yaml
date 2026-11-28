@@ -8,7 +8,7 @@ research:
   confidence: medium
 
 classification:
-  primary_category: platforms-and-applications
+  primary_category: "productivity-and-content"
   topics:
     - web-ui
     - self-hosted

@@ -7,7 +7,7 @@ research:
   researched_at: 2026-11-22T12:23:16.625066+00:00
   confidence: high
 classification:
-  primary_category: ai-and-automation
+  primary_category: "infrastructure-and-ops"
   topics:
     - ai-agents
     - llms

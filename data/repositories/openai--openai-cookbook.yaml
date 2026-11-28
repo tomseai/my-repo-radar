@@ -1,17 +1,19 @@
 analysis:
   analyzed_at: "2026-07-19T19:42:45.408Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "learning-and-reference"
     state: "provisional"
     technologies:
       - "python"
     topics:
+      - "learning"
       - "llms"
       - "chat-ui"
     use_cases:
       - "build-ai-products"
       - "learn-and-reference"
   evidence:
+    - {"claim":"Primary purpose for the learning-and-reference category: An OpenAI-maintained collection of example code and guides for common OpenAI API tasks, published as a browsable Cookbook and repository, with most examples written in Python. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/openai/openai-cookbook/dfd760b4de0bd175b51ad05b9b5260c36dfea09c/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "The OpenAI Cookbook provides example code and guides for accomplishing
         common tasks with the OpenAI API."
       source_type: "repository-file"

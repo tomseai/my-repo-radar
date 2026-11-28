@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:42:45.408Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "ai-assistants"
     state: "provisional"
     technologies:
       - "python"
@@ -16,6 +16,7 @@ analysis:
       - "run-personal-or-team-tools"
       - "build-ai-products"
   evidence:
+    - {"claim":"Primary purpose for the ai-assistants category: A self-improving, multi-provider AI agent with a terminal UI, messaging gateway, persistent skills and memory, automations, and remote execution backends.","source_type":"repository-file","url":"https://raw.githubusercontent.com/NousResearch/hermes-agent/0f602c5f6f18615632535251d62a2db74ce93b69/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Hermes Agent is a self-improving AI agent with skills, persistent
         memory, messaging gateways, scheduled automations, subagents, and
         configurable model providers."

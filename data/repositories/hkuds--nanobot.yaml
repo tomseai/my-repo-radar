@@ -6,7 +6,7 @@ analysis:
     why_useful: "Multiple interfaces share a self-hosted personal-agent runtime Provider choice and optional local models avoid a single mandatory model vendor"
   classification:
     state: "confirmed"
-    primary_category: "ai-and-automation"
+    primary_category: "ai-assistants"
     topics:
       - "ai-agents"
       - "agent-memory"
@@ -26,6 +26,7 @@ analysis:
       - "typescript"
       - "docker"
   evidence:
+    - {"claim":"Primary purpose for the ai-assistants category: A self-hosted personal AI agent with browser, terminal, and chat-app interfaces, tool access, persistent memory, and scheduled automations.","source_type":"repository-file","url":"https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/README.md","checked_at":"2026-11-28","confidence":"high"}
     - {"claim":"A self-hosted personal AI agent with browser, terminal, and chat-app interfaces, tool access, persistent memory, and scheduled automations. Bundled browser workbench and terminal UI; Messaging integrations including Telegram, Discord, Slack, and others; File and document tools, MCP servers, and plugins; Persistent memory plus scheduled tasks and local triggers; Cloud model providers and compatible local model servers","source_type":"repository-file","url":"https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/README.md","checked_at":"2026-11-28","confidence":"high"}
     - {"claim":"The terminal UI is implemented in TypeScript and runs with Bun.","source_type":"repository-file","url":"https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/tui/package.json","checked_at":"2026-11-28","confidence":"high"}
 curation:

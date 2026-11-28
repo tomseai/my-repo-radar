@@ -7,7 +7,7 @@ research:
   researched_at: 2026-11-22T12:23:53.767Z
   confidence: high
 classification:
-  primary_category: documentation-and-learning
+  primary_category: "agent-workflows"
   topics:
     - ai-agents
     - coding-agents

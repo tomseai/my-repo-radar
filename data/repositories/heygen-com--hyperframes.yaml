@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: 2026-08-15T13:30:00.000Z
   classification:
-    primary_category: frontend-and-design
+    primary_category: "document-and-media"
     state: confirmed
     technologies:
       - typescript
@@ -17,6 +17,7 @@ analysis:
       - design-interfaces
       - build-ai-products
   evidence:
+    - {"claim":"Primary purpose for the document-and-media category: A deterministic HTML and CSS video framework with a local CLI, preview and rendering workflow, SDK, hosted execution options, and reusable skills for AI agents.","source_type":"repository-file","url":"https://raw.githubusercontent.com/heygen-com/hyperframes/679a5a7e0b8d6ecc75ac79c3780d814b0d2bb40d/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: A deterministic HTML and CSS video framework with CLI, SDK, studio, and
         agent skills.
       source_type: repository-file

@@ -12,7 +12,12 @@ Do not restrict collection or classification to AI-related projects.
 - Use one source record per repository unless the schema documentation says
   otherwise.
 - Preserve unknown values as `null` or an explicit `unknown` state. Never guess.
-- Support multiple categories, but require one primary category after review.
+- Require exactly one purpose-based primary category after review; use multiple
+  topics for cross-cutting capabilities, not additional primary categories.
+- Use the category definitions in docs/classification-guide.md. A specific
+  purpose takes precedence over project format or a general AI label.
+- New categories require approval and a targeted review of affected existing
+  records. New topics require a synonym check and a targeted backfill review.
 - Treat GitHub stars as popularity context, not as a quality score.
 - Attach a primary-source URL and verification date to non-obvious claims.
 - Do not describe generic command-line compatibility as a native integration.

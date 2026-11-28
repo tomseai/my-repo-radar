@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:54:52.987Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-frameworks"
     state: "provisional"
     technologies:
       - "typescript"
@@ -16,6 +16,7 @@ analysis:
       - "build-ai-products"
       - "ship-and-operate-software"
   evidence:
+    - {"claim":"Primary purpose for the agent-frameworks category: A TypeScript agent framework for building agents, multi-step workflows, tools, memory, and provider integrations, accompanied by the VoltOps console for observing, operating, and deploying agent workloads.","source_type":"repository-file","url":"https://raw.githubusercontent.com/VoltAgent/voltagent/e9fc599f6059afcd88b34f2bfc50d0d1d6a0877c/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "VoltAgent is a TypeScript AI-agent framework and engineering platform
         with a project-creation CLI, agent and workflow registration, memory
         adapters, server integrations, logging, and an MCP documentation

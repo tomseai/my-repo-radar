@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:42:42.415Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "context-and-memory"
     state: "provisional"
     technologies:
       - "python"
@@ -14,6 +14,7 @@ analysis:
     use_cases:
       - "build-ai-products"
   evidence:
+    - {"claim":"Primary purpose for the context-and-memory category: A local-first, Python-based memory tool that mines project files and AI conversations into verbatim searchable storage, exposes a CLI and MCP server, and organizes scoped memories with pluggable retrieval backends.","source_type":"repository-file","url":"https://raw.githubusercontent.com/MemPalace/mempalace/b2ef8fed22f53b48acbda1ffebac040cb8a22f69/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "MemPalace is a local-first AI-memory system with verbatim storage,
         pluggable backends, and no required API calls; the repository includes
         agent plugins, integrations, and Docker deployment files."

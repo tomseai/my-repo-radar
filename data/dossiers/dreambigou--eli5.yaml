@@ -7,8 +7,8 @@ research:
   researched_at: 2026-11-22T11:28:28Z
   confidence: high
 classification:
-  primary_category: ai-and-automation
-  topics: [agent-skills, llms, prompt-engineering, evaluation]
+  primary_category: "learning-and-reference"
+  topics: ["learning","agent-skills","llms","prompt-engineering","evaluation"]
 project:
   name: ELI5
   kind: plugin

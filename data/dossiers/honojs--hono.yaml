@@ -7,7 +7,7 @@ research:
   researched_at: 2026-11-22T12:24:40.183Z
   confidence: high
 classification:
-  primary_category: application-frameworks
+  primary_category: "backend-and-services"
   topics:
     - web
     - frameworks

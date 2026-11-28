@@ -7,8 +7,9 @@ research:
   researched_at: "2026-11-28T16:33:54Z"
   confidence: "high"
 classification:
-  primary_category: "ai-and-automation"
+  primary_category: "learning-and-reference"
   topics:
+    - "learning"
     - "ai-agents"
     - "document-processing"
     - "agent-memory"

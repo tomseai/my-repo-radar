@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:34:18.967Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "context-and-memory"
     state: "provisional"
     technologies:
       - "python"
@@ -15,6 +15,7 @@ analysis:
       - "build-ai-products"
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the context-and-memory category: A local-first context-compression system for LLM applications and coding agents, offering Python and TypeScript libraries, a local proxy, agent wrappers, MCP tools, and reversible retrieval of compressed originals.","source_type":"repository-file","url":"https://raw.githubusercontent.com/headroomlabs-ai/headroom/ce0460cfa8598dc939243dbc7aec4b2d35f4e44a/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Headroom compresses agent context such as tool outputs, logs, files, RAG
         chunks, and history, and is available as a Python or TypeScript library,
         proxy, CLI wrapper, and MCP server."

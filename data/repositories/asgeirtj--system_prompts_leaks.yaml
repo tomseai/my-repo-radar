@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T20:06:00.237Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "learning-and-reference"
     state: "confirmed"
     technologies: []
     topics:
@@ -9,6 +9,7 @@ analysis:
     use_cases:
       - "learn-and-reference"
   evidence:
+    - {"claim":"Primary purpose for the learning-and-reference category: A repository-organized reference collection of extracted and published system prompts, injected reminders, skills, and commands for AI chatbots and developer tools.","source_type":"repository-file","url":"https://raw.githubusercontent.com/asgeirtj/system_prompts_leaks/0aa4be305d75f23db32977ee255dbd430c27e2e6/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "The repository collects system prompts for AI chatbots and developer
         tools including Claude, ChatGPT, Gemini, Codex, and Cursor."
       source_type: "repository-file"

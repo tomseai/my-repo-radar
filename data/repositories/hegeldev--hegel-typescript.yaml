@@ -12,6 +12,7 @@ analysis:
     use_cases:
       - test-software
   evidence:
+    - {"claim":"Primary purpose for the testing-and-quality category: The former home of Hegel for TypeScript, a property-based testing library now maintained in the Hegel monorepo.","source_type":"repository-file","url":"https://raw.githubusercontent.com/hegeldev/hegel-typescript/a246ed19c7155944f0c2bd170c55ae368525250b/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: The TypeScript frontend and its releases moved to the Hegel monorepo
         while retaining the npm package name.
       source_type: repository-file

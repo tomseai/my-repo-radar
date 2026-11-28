@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:34:18.967Z"
   classification:
-    primary_category: "security-and-privacy"
+    primary_category: "security-and-safety"
     state: "provisional"
     technologies:
       - "go"
@@ -13,6 +13,7 @@ analysis:
       - "secure-software"
       - "build-ai-products"
   evidence:
+    - {"claim":"Primary purpose for the security-and-safety category: A self-hostable HTTP credential proxy and vault that lets AI agents call external APIs through a MITM proxy, injecting stored credentials without exposing the real values to the agent process.","source_type":"repository-file","url":"https://raw.githubusercontent.com/Infisical/agent-vault/16ec8d5a5db38be9d2c77fe9c19c7fd7125246ba/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Agent Vault is an HTTP credential proxy and vault that brokers agent
         access to APIs by storing credentials, injecting them into outbound
         requests, and supporting egress filtering and request logging."

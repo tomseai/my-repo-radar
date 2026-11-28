@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-20T19:33:02.164Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "developer-tooling"
     state: "confirmed"
     technologies:
       - "rust"
@@ -15,6 +15,7 @@ analysis:
       - "build-ai-products"
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the developer-tooling category: A statically typed programming language and toolchain for defining reliable agent and LLM programs, with runtime-preserved types, analyzed errors, filesystem modules, standalone execution, and generated clients for multiple host languages.","source_type":"repository-file","url":"https://raw.githubusercontent.com/BoundaryML/baml/ae11385a781c2b61a13fde186962132bbf1835fc/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "BAML is a statically typed programming language and toolchain for agent
         programs that can run standalone or generate clients for multiple host
         languages."

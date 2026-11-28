@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:18:32.604Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "developer-tooling"
     state: "confirmed"
     technologies:
       - "typescript"
@@ -14,6 +14,7 @@ analysis:
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the developer-tooling category: A web application that turns public or authorized private GitHub repositories into validated, interactive system-level architecture diagrams and Mermaid exports.","source_type":"repository-file","url":"https://raw.githubusercontent.com/ahmedkhaleel2004/gitdiagram/39847f550220c5b547696277fdea89b9ba9eaff5/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "GitDiagram turns GitHub repositories into interactive architecture
         diagrams by ingesting repository data, generating and validating a
         graph, and rendering it as Mermaid; the application uses Next.js, React,

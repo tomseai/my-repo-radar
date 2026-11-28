@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:39:08.176Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "learning-and-reference"
     state: "provisional"
     technologies: []
     topics:
@@ -13,6 +13,7 @@ analysis:
       - "build-ai-products"
       - "learn-and-reference"
   evidence:
+    - {"claim":"Primary purpose for the learning-and-reference category: A large, community-contributed Markdown hub for finding, learning about, and building AI agents through categorized links to applications, repositories, courses, benchmarks, datasets, frameworks, models, tools, security resources, and workflows.","source_type":"repository-file","url":"https://raw.githubusercontent.com/jim-schwoebel/awesome_ai_agents/51b1a7ebc7ad9bfa91632ef77a315faca0bb8356/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "Awesome AI Agents is a curated resource hub of AI-agent tools,
         frameworks, datasets, projects, LLM models, prompt-engineering material,
         and courses."

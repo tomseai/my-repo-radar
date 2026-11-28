@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:46:10.149Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-workspaces"
     state: "provisional"
     technologies:
       - "python"
@@ -15,6 +15,7 @@ analysis:
       - "improve-developer-workflow"
       - "collaborate-on-work"
   evidence:
+    - {"claim":"Primary purpose for the agent-workspaces category: A self-hosted developer control center for starting coding-agent conversations and automations across local, remote, and cloud agent backends.","source_type":"repository-file","url":"https://raw.githubusercontent.com/OpenHands/OpenHands/76e0e3eb6ac62245fa1981364a292ccb085f7f7b/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "OpenHands is a self-hosted developer control center for running coding
         agents and automations across local, remote, and cloud backends,
         including OpenHands, Claude Code, Codex, Gemini, and ACP-compatible

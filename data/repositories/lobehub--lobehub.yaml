@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:38:35.087Z"
   classification:
-    primary_category: "platforms-and-applications"
+    primary_category: "agent-workspaces"
     state: "provisional"
     technologies:
       - "typescript"
@@ -17,6 +17,7 @@ analysis:
       - "collaborate-on-work"
       - "build-ai-products"
   evidence:
+    - {"claim":"Primary purpose for the agent-workspaces category: A workspace for building, scheduling, and collaborating with AI agent teams, with shared projects, skills, editable memory, and self-hosting options.","source_type":"repository-file","url":"https://raw.githubusercontent.com/lobehub/lobehub/ed5f42c00b49ad820ddd863ba595f85a4a30e9d7/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "LobeHub organizes AI agents into ongoing operations, including hiring,
         scheduling, reporting, agent groups, shared workspaces, and configurable
         agent teams."

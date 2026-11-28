@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:34:18.967Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "learning-and-reference"
     state: "provisional"
     technologies: []
     topics:
@@ -13,6 +13,7 @@ analysis:
       - "learn-and-reference"
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the learning-and-reference category: A bilingual Markdown directory of AI tools and resources, organized across chatbots, models, agents, coding, media, research, and other AI topics.","source_type":"repository-file","url":"https://raw.githubusercontent.com/ikaijua/Awesome-AITools/fbc357c8999efb785e873f523e41273550637df6/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "Awesome AI Tools collects AI tools in categories including chatbots, AI
         agents, open-source LLMs, AI coding, agent skills, image creation, and
         research."

@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:47:16.144Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "model-access"
     state: "confirmed"
     technologies:
       - "docker"
@@ -18,6 +18,7 @@ analysis:
       - "secure-software"
       - "ship-and-operate-software"
   evidence:
+    - {"claim":"Primary purpose for the model-access category: An MIT-licensed AI gateway that presents one API for routing language and multimodal-model requests, with configurable reliability, security, and operational controls for applications that use multiple providers.","source_type":"repository-file","url":"https://raw.githubusercontent.com/Portkey-AI/gateway/669825cbe89ee51569918b8f78a9db486fd69dd4/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Portkey AI Gateway routes requests to language and multimodal models and
         provides retries, fallbacks, load balancing, guardrails, authentication,
         observability, and self-hosting options."

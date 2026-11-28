@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:38:35.087Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-frameworks"
     state: "provisional"
     technologies:
       - "typescript"
@@ -17,6 +17,7 @@ analysis:
       - "build-ai-products"
       - "build-backend-services"
   evidence:
+    - {"claim":"Primary purpose for the agent-frameworks category: A TypeScript framework for building AI-powered applications and agents, with model routing, agents, graph-based workflows, context and memory, MCP servers, evaluations, and observability.","source_type":"repository-file","url":"https://raw.githubusercontent.com/mastra-ai/mastra/3b6d29c8ae20172a0d2be883686f3e9aec86ce25/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "Mastra is a TypeScript framework for AI applications and agents, with
         model routing, agents, graph-based workflows, context management, MCP
         servers, evaluations, and observability."

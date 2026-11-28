@@ -1,7 +1,8 @@
 # Compact Repository Dossier Model
 
-Schema version 2 is frozen for the bulk dossier pass as of 2026-07-20. Bulk
-agents may populate dossier records but must not change the schema, controlled
+The dossier structure remains schema version 2. Taxonomy version 2 changes the
+controlled categories and adds the learning topic without changing that structure.
+Bulk agents may populate dossier records but must not change the schema, controlled
 taxonomy, completion rules, or confidence rubric. Any newly discovered model
 gap is reported to the root coordinator for a later versioned change.
 

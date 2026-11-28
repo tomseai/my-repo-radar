@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:47:16.144Z"
   classification:
-    primary_category: "application-frameworks"
+    primary_category: "frontend-and-ui"
     state: "confirmed"
     technologies:
       - "javascript"
@@ -11,6 +11,7 @@ analysis:
     use_cases:
       - "build-web-applications"
   evidence:
+    - {"claim":"Primary purpose for the frontend-and-ui category: An open-source browser platform for building Python applications with Pyodide or MicroPython, WebAssembly, and modern web technologies.","source_type":"repository-file","url":"https://raw.githubusercontent.com/pyscript/pyscript/d798c04910b21e5018813b7975ef3e9999e994c5/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "PyScript is an open-source platform for running Python in the browser
         and building browser applications with Pyodide, MicroPython,
         WebAssembly, and web technologies."

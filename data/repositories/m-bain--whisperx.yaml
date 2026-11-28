@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:42:42.415Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "document-and-media"
     state: "provisional"
     technologies:
       - "python"
@@ -12,6 +12,7 @@ analysis:
     use_cases:
       - "build-ai-products"
   evidence:
+    - {"claim":"Primary purpose for the document-and-media category: A Python automatic speech-recognition tool that adds batched Whisper transcription, word-level alignment, voice-activity detection, and optional speaker diarization.","source_type":"repository-file","url":"https://raw.githubusercontent.com/m-bain/whisperX/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "WhisperX provides automatic speech recognition with batched
         transcription, word-level timestamps, voice-activity detection
         preprocessing, and speaker diarization."

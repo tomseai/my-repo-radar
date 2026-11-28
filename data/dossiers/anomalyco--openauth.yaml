@@ -8,7 +8,7 @@ research:
   confidence: high
 
 classification:
-  primary_category: security-and-privacy
+  primary_category: "backend-and-services"
   topics:
     - authentication
     - self-hosted

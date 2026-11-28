@@ -2,44 +2,39 @@
 
 # Testing and Quality
 
-[Back to the main catalog](../README.md) | **12 repositories**
+[Back to the main catalog](../README.md) | **11 repositories**
 
 ## Topics in this category
 
 - [Accessibility](../topics/accessibility.md) (2)
 - [Agent Protocols](../topics/agent-protocols.md) (1)
-- [Agent Skills](../topics/agent-skills.md) (4)
-- [AI Agents](../topics/ai-agents.md) (5)
+- [Agent Skills](../topics/agent-skills.md) (3)
+- [AI Agents](../topics/ai-agents.md) (4)
 - [Automation](../topics/automation.md) (7)
 - [Browser Automation](../topics/browser-automation.md) (1)
 - [CLI](../topics/cli.md) (5)
-- [Code Review](../topics/code-review.md) (1)
-- [Coding Agents](../topics/coding-agents.md) (1)
+- [Code Review](../topics/code-review.md) (2)
+- [Coding Agents](../topics/coding-agents.md) (2)
 - [Computer Use](../topics/computer-use.md) (1)
 - [Desktop Development](../topics/desktop-development.md) (1)
 - [Developer Productivity](../topics/developer-productivity.md) (3)
 - [Documentation](../topics/documentation.md) (2)
-- [Evaluation](../topics/evaluation.md) (3)
+- [Evaluation](../topics/evaluation.md) (1)
 - [Frontend Development](../topics/frontend-development.md) (1)
+- [Git](../topics/git.md) (1)
 - [Libraries](../topics/libraries.md) (2)
-- [LLMs](../topics/llms.md) (2)
+- [LLMs](../topics/llms.md) (1)
 - [MCP](../topics/mcp.md) (4)
 - [Mobile Development](../topics/mobile-development.md) (1)
-- [Multi Provider](../topics/multi-provider.md) (1)
-- [Observability](../topics/observability.md) (1)
 - [Open Source](../topics/open-source.md) (1)
 - [Performance](../topics/performance.md) (2)
 - [Policy Enforcement](../topics/policy-enforcement.md) (1)
 - [Reference](../topics/reference.md) (1)
 - [Sandboxing](../topics/sandboxing.md) (1)
 - [Security](../topics/security.md) (1)
-- [Self Hosted](../topics/self-hosted.md) (1)
 - [Testing](../topics/testing.md) (9)
-- [Token Usage](../topics/token-usage.md) (1)
-- [Tracing](../topics/tracing.md) (1)
 - [Visualization](../topics/visualization.md) (1)
 - [Web](../topics/web.md) (2)
-- [Web UI](../topics/web-ui.md) (1)
 
 <a id="repo-addyosmani--web-quality-skills"></a>
 
@@ -82,27 +77,6 @@ Property-based testing tool that autonomously explores web and terminal interfac
   - Automated exploration of web interfaces
   - Property-based testing of terminal interfaces
   - Runs locally, in CI, and inside Antithesis
-
-<a id="repo-comet-ml--opik"></a>
-
-## [opik](https://github.com/comet-ml/opik)
-
-An open-source platform for tracing, evaluating, testing, monitoring, and optimizing LLM applications and AI agents across development and production.
-
-- **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-comet-ml--opik)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-comet-ml--opik) | [LLMs](../topics/llms.md#repo-comet-ml--opik) | [Observability](../topics/observability.md#repo-comet-ml--opik) | [Tracing](../topics/tracing.md#repo-comet-ml--opik) | [Evaluation](../topics/evaluation.md#repo-comet-ml--opik) | [Token Usage](../topics/token-usage.md#repo-comet-ml--opik) | [Self Hosted](../topics/self-hosted.md#repo-comet-ml--opik) | [Open Source](../topics/open-source.md#repo-comet-ml--opik)
-- **Kind:** Service
-- **Best for:** ML and engineering teams operating LLM applications or agentic workflows; Self-hosted teams that need trace-level observability and evaluation
-- **Languages:** Python, TypeScript, Java
-- **License:** Apache-2.0
-- **Lifecycle:** Active
-- **GitHub stars:** 23,485
-
-**Key features**
-
-  - Trace LLM calls, conversations, agent steps, and tool calls in tree form
-  - Build datasets and experiments with LLM-as-a-judge metrics
-  - Annotate traces and spans with feedback scores through the SDK or web UI
 
 <a id="repo-copilotkit--aimock"></a>
 
@@ -209,27 +183,6 @@ A portable agent-skill and Claude Code plugin for reviewing production code, arc
   - Covers production-code decay, test-suite decay, architecture, debt, health, and sweep modes
   - Generates Mermaid dependency graphs, health scores, SARIF output, and CI gates
 
-<a id="repo-mgechev--skillgrade"></a>
-
-## [skillgrade](https://github.com/mgechev/skillgrade)
-
-A test and evaluation runner for agent skills that checks whether different agents discover and use SKILL.md instructions with deterministic or model-based graders.
-
-- **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-mgechev--skillgrade)
-- **Topics:** [Agent Skills](../topics/agent-skills.md#repo-mgechev--skillgrade) | [Evaluation](../topics/evaluation.md#repo-mgechev--skillgrade) | [Testing](../topics/testing.md#repo-mgechev--skillgrade) | [Multi Provider](../topics/multi-provider.md#repo-mgechev--skillgrade) | [CLI](../topics/cli.md#repo-mgechev--skillgrade) | [Web UI](../topics/web-ui.md#repo-mgechev--skillgrade) | [Automation](../topics/automation.md#repo-mgechev--skillgrade)
-- **Kind:** CLI
-- **Best for:** Skill authors validating behavior across several agent harnesses and models; Teams adding repeatable skill regression checks to continuous integration
-- **Languages:** TypeScript
-- **License:** MIT
-- **Lifecycle:** Active
-- **GitHub stars:** 737
-
-**Key features**
-
-  - Runs skill scenarios against Gemini, Claude, Codex, ACP, OpenCode, or custom commands
-  - Supports deterministic checks and LLM rubric graders
-  - Repeats trials for smoke, reliability, and regression testing
-
 <a id="repo-moznion--cccc"></a>
 
 ## [cccc](https://github.com/moznion/cccc)
@@ -250,6 +203,27 @@ A Rust CLI and library for measuring cognitive and cyclomatic complexity across 
   - Calculates cognitive and cyclomatic complexity for many programming languages
   - Routes source files by extension to language-specific parsers
   - Outputs JSON, tables, or simple per-function lines
+
+<a id="repo-openclaw--clawpatch"></a>
+
+## [Clawpatch](https://github.com/openclaw/clawpatch)
+
+An early command-line tool that maps a codebase into feature slices, reviews them through a local coding-agent provider, records findings, and supports an explicit, validated patch attempt for one selected finding.
+
+- **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-openclaw--clawpatch)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-openclaw--clawpatch) | [Code Review](../topics/code-review.md#repo-openclaw--clawpatch) | [CLI](../topics/cli.md#repo-openclaw--clawpatch) | [Git](../topics/git.md#repo-openclaw--clawpatch) | [Automation](../topics/automation.md#repo-openclaw--clawpatch) | [Testing](../topics/testing.md#repo-openclaw--clawpatch) | [Open Source](../topics/open-source.md#repo-openclaw--clawpatch)
+- **Kind:** CLI
+- **Best for:** Teams wanting an agent-assisted review workflow with persisted, inspectable findings; Developers who want to review and manually approve generated fixes in Git repositories
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Experimental
+- **GitHub stars:** 820
+
+**Key features**
+
+  - Maps repository structure and language-specific features before review
+  - Runs provider-backed reviews in parallel and persists findings under .clawpatch/
+  - Produces Markdown or JSON reports and supports triage and revalidation of findings
 
 <a id="repo-shanselman--sandbox-mcp"></a>
 

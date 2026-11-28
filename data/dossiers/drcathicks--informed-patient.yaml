@@ -7,7 +7,7 @@ research:
   researched_at: 2026-11-22T11:28:28Z
   confidence: high
 classification:
-  primary_category: ai-and-automation
+  primary_category: "productivity-and-content"
   topics: [agent-skills, llms, web-search, document-processing]
 project:
   name: Informed Patient

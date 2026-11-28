@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:51:31.129Z"
   classification:
-    primary_category: "platforms-and-applications"
+    primary_category: "agent-workspaces"
     state: "provisional"
     technologies:
       - "typescript"
@@ -16,6 +16,7 @@ analysis:
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the agent-workspaces category: A multi-model coding workspace with desktop and agent runtime companion repositories, native mobile session access, and a CLI wrapper for existing Claude Code and Codex users.","source_type":"repository-file","url":"https://raw.githubusercontent.com/slopus/happy/42d90b4c786b3bcff6111b363ff8fe3fbc42b4f2/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "Happy is an end-to-end-encrypted mobile and web client for Claude Code
         and Codex that wraps local sessions, supports remote device handoff,
         notifications, a remote-agent control CLI, and encrypted sync."

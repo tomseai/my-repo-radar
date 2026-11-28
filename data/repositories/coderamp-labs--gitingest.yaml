@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:26:06.560Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "context-and-memory"
     state: "provisional"
     technologies:
       - "python"
@@ -14,6 +14,7 @@ analysis:
       - "build-ai-products"
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the context-and-memory category: A Python CLI and library that converts local or GitHub-hosted Git repositories into prompt-friendly text digests for LLM workflows.","source_type":"repository-file","url":"https://raw.githubusercontent.com/coderamp-labs/gitingest/4e259a02fe72115bee538271622f1234a81c8e1a/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Gitingest turns Git repositories into prompt-friendly text digests for
         LLMs and provides a CLI, a Python package, and optional server
         dependencies for self-hosting."

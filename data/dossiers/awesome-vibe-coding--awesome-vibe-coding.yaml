@@ -7,7 +7,7 @@ research:
   researched_at: 2026-08-15T15:30:00+02:00
   confidence: high
 classification:
-  primary_category: documentation-and-learning
+  primary_category: "learning-and-reference"
   topics:
     - curated-lists
     - coding-agents

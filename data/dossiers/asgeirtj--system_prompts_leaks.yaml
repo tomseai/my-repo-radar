@@ -7,7 +7,7 @@ research:
   researched_at: 2026-11-22T12:22:52.166Z
   confidence: medium
 classification:
-  primary_category: documentation-and-learning
+  primary_category: "learning-and-reference"
   topics:
     - llms
     - prompt-engineering

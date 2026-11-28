@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:38:35.547Z"
   classification:
-    primary_category: "frontend-and-design"
+    primary_category: "frontend-and-ui"
     state: "confirmed"
     technologies: []
     topics:
@@ -11,6 +11,7 @@ analysis:
     use_cases:
       - "design-interfaces"
   evidence:
+    - {"claim":"Primary purpose for the frontend-and-ui category: A frontend-design skill for coding agents that guides visual direction, website implementation, and browser-based quality checks.","source_type":"repository-file","url":"https://raw.githubusercontent.com/Leonxlnx/taste-skill/f6b76575f949707b4e3c37cd86cb44b0b98643e8/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Taste Skill provides portable agent skills for improving AI-built
         frontend layouts, typography, motion, and spacing, plus image-generation
         skills for reference boards and implementation-oriented frontend

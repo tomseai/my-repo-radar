@@ -1,12 +1,13 @@
 analysis:
   analyzed_at: "2026-07-19T19:55:29.679Z"
   classification:
-    primary_category: "other"
+    primary_category: "agent-workspaces"
     state: "provisional"
     technologies: []
     topics: []
     use_cases: []
   evidence:
+    - {"claim":"Primary purpose for the agent-workspaces category: A workspace for teams to run coding agents on their own machines and coordinate tasks, sessions, plans, and reviews across a web app, desktop app, and host daemon.","source_type":"repository-file","url":"https://raw.githubusercontent.com/humanlayer/humanlayer/2f5b58d3dfd18b13f4456b67ab0787df44233231/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "The repository README identifies it as the public issues repository for
         HumanLayer, says that nearly all code is deprecated, and directs users
         to a rebuild at humanlayer.com."

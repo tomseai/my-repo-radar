@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:47:51.088Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-workspaces"
     state: "provisional"
     technologies:
       - "typescript"
@@ -15,6 +15,7 @@ analysis:
       - "improve-developer-workflow"
       - "collaborate-on-work"
   evidence:
+    - {"claim":"Primary purpose for the agent-workspaces category: An agent meta-harness for Claude Code and Codex that layers specialized agents, swarm coordination, persistent memory, MCP tools, hooks, and optional federation around coding-agent workflows.","source_type":"repository-file","url":"https://raw.githubusercontent.com/ruvnet/ruflo/87f612cef121b50c2e31e2d3f88e46d88963a377/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Ruflo is an agent meta-harness for Claude Code and Codex that adds
         specialized agents, coordinated swarms, persistent learning memory,
         federation, security guardrails, and CLI, hook, MCP, and daemon

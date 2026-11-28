@@ -1,10 +1,11 @@
 analysis:
   analyzed_at: "2026-07-19T19:42:42.415Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "learning-and-reference"
     state: "provisional"
     technologies: []
     topics:
+      - "learning"
       - "ai-agents"
       - "llms"
       - "open-source"
@@ -12,6 +13,7 @@ analysis:
       - "build-ai-products"
       - "learn-and-reference"
   evidence:
+    - {"claim":"Primary purpose for the learning-and-reference category: A hands-on, multilingual curriculum for learning the Model Context Protocol, progressing from fundamentals and security through server and client examples, testing, deployment, advanced integrations, and case studies. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/microsoft/mcp-for-beginners/c7efcc2ac5839100dd2cd961e8cc44dfefc1e7bf/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Model Context Protocol Curriculum for Beginners teaches MCP through
         hands-on examples in C#, Java, JavaScript, Rust, Python, and TypeScript,
         covering how AI applications communicate with tools and services."

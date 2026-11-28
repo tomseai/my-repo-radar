@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:29:23.939Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "agent-workflows"
     state: "provisional"
     technologies: []
     topics:
@@ -11,6 +11,7 @@ analysis:
       - "learn-and-reference"
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the agent-workflows category: A curated collection of in-repository and external Codex skill references, with installation guidance for adding selected skills to a local Codex setup.","source_type":"repository-file","url":"https://raw.githubusercontent.com/composio-community/awesome-codex-skills/0930e1373789d2eda449039f7ac154b33031de89/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "Awesome Codex Skills is a curated list of practical Codex skill bundles
         for workflow automation across the Codex CLI and API, with installation
         instructions and skills organized by development, productivity,

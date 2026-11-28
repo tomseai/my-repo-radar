@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:25:35.208Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "context-and-memory"
     state: "provisional"
     technologies:
       - "typescript"
@@ -12,6 +12,7 @@ analysis:
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the context-and-memory category: A React visual-feedback library that lets users annotate page elements and copy structured selectors, positions, and context for AI coding agents.","source_type":"repository-file","url":"https://raw.githubusercontent.com/benjitaylor/agentation/0e3236eb1a0f5577852ab7bb5121f5dd46d42f1d/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Agentation is a React visual-feedback tool that lets users annotate page
         elements and copy selectors, positions, and context for AI coding
         agents."

@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:26:06.560Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-workspaces"
     state: "provisional"
     technologies:
       - "typescript"
@@ -16,6 +16,7 @@ analysis:
       - "improve-developer-workflow"
       - "collaborate-on-work"
   evidence:
+    - {"claim":"Primary purpose for the agent-workspaces category: A self-hosted workflow engine for running YAML-defined processes with AI agents, scripts, and approval gates. Its bundled software-development pack coordinates work from issue intake to merged pull request.","source_type":"repository-file","url":"https://raw.githubusercontent.com/coleam00/Archon/54655d1146911243dba1b42ab8f67e7b5183e521/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Archon is a YAML workflow engine for AI coding agents that combines
         deterministic and AI steps, validation gates, Git worktree isolation,
         and interfaces through a CLI and web dashboard."

@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:29:26.248Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-workflows"
     state: "provisional"
     technologies:
       - "typescript"
@@ -16,6 +16,7 @@ analysis:
       - "improve-developer-workflow"
       - "collaborate-on-work"
   evidence:
+    - {"claim":"Primary purpose for the agent-workflows category: A CLI and coding-agent workflow for keeping Markdown specifications and change artifacts alongside code before and during implementation.","source_type":"repository-file","url":"https://raw.githubusercontent.com/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "OpenSpec adds an artifact-guided, Markdown-based specification workflow
         for AI coding assistants, covering exploration, proposals,
         implementation tasks, archival, and shared stores for cross-repository

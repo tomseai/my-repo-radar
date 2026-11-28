@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:42:42.415Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "context-and-memory"
     state: "provisional"
     technologies:
       - "typescript"
@@ -15,6 +15,7 @@ analysis:
     use_cases:
       - "build-ai-products"
   evidence:
+    - {"claim":"Primary purpose for the context-and-memory category: A Python memory framework and service for LLM applications and agents that provides unified memory management, configurable memory containers and backends, REST deployment, and local or cloud agent-plugin entry points.","source_type":"repository-file","url":"https://raw.githubusercontent.com/MemTensor/MemOS/3a16e5fe3048a209f722806f4123fa2e533588fd/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "MemOS provides persistent memory for AI agents through cloud and local
         plugins, including hybrid retrieval, local-first SQLite storage, skill
         evolution, and multi-agent collaboration."

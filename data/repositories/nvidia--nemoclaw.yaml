@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:55:29.679Z"
   classification:
-    primary_category: "security-and-privacy"
+    primary_category: "security-and-safety"
     state: "provisional"
     technologies:
       - "typescript"
@@ -13,6 +13,7 @@ analysis:
       - "secure-software"
       - "build-ai-products"
   evidence:
+    - {"claim":"Primary purpose for the security-and-safety category: An alpha reference stack and CLI for running supported AI agents in NVIDIA OpenShell sandboxes, with guided onboarding, managed inference and network policy, and sandbox lifecycle tools.","source_type":"repository-file","url":"https://raw.githubusercontent.com/NVIDIA/NemoClaw/860c09d3c810ef926d49f0dd4e33ad2fab426f62/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "NemoClaw is an open-source reference stack for running always-on AI
         agents in OpenShell sandboxes with routed inference, network policy,
         lifecycle management, and sandbox hardening."

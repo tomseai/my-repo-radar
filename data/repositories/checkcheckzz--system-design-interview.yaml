@@ -1,13 +1,14 @@
 analysis:
   analyzed_at: "2026-07-19T19:25:34.538Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "learning-and-reference"
     state: "confirmed"
     technologies: []
-    topics: []
+    topics: ["learning"]
     use_cases:
       - "learn-and-reference"
   evidence:
+    - {"claim":"Primary purpose for the learning-and-reference category: A compact interview-preparation guide that combines a suggested design discussion approach with categorized links to system-design articles, real-system references, questions, books, and object-oriented-design material. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/checkcheckzz/system-design-interview/7c1d5d6debd51b0095d80d521bf23e929cab4117/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "System Design Interview is a reference repository that presents a
         systematic approach to system-design interviews, plus reading lists,
         engineering blogs, design questions, and architecture references."

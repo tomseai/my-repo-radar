@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T20:06:00.237Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "frontend-and-ui"
     state: "confirmed"
     technologies:
       - "typescript"
@@ -10,6 +10,7 @@ analysis:
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the frontend-and-ui category: A TypeScript monorepo for public packages that render code diffs and file trees, with React, server-rendered, worker, and web-component entry points.","source_type":"repository-file","url":"https://raw.githubusercontent.com/pierrecomputer/pierre/4100176d8a3fe58f7c8e5fddf27dde64dc688ea1/README","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "The repository contains Pierre's open-source TypeScript projects for
         rendering code diffs and repository trees."
       confidence: "high"

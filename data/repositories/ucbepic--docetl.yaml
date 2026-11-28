@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-20T19:33:02.164Z"
   classification:
-    primary_category: "data-and-databases"
+    primary_category: "data-and-processing"
     state: "confirmed"
     technologies:
       - "python"
@@ -15,6 +15,7 @@ analysis:
       - "manage-data"
       - "build-ai-products"
   evidence:
+    - {"claim":"Primary purpose for the data-and-processing category: A Python framework for declarative LLM-powered processing of structured and unstructured datasets, offering map-reduce-style operators, Python and YAML pipelines, automatic cost-quality optimization, parsing extras, and a visual playground.","source_type":"repository-file","url":"https://raw.githubusercontent.com/ucbepic/docetl/63c49b96f22290c4333d54e7caa6a02fb2607e66/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "DocETL provides Python and YAML LLM data pipelines with map-reduce-style
         operators, parallel execution, automatic optimization, parsing tools,
         and a visual playground."

@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:39:08.176Z"
   classification:
-    primary_category: "devops-and-cloud"
+    primary_category: "infrastructure-and-ops"
     state: "provisional"
     technologies:
       - "java"
@@ -16,6 +16,7 @@ analysis:
       - "manage-data"
       - "ship-and-operate-software"
   evidence:
+    - {"claim":"Primary purpose for the infrastructure-and-ops category: An open-source, event-driven orchestration platform for declarative YAML workflows across data, AI, infrastructure, and process automation, with a web UI, APIs, scheduling, event triggers, and a plugin ecosystem.","source_type":"repository-file","url":"https://raw.githubusercontent.com/kestra-io/kestra/ad57636df342f0a211db4e5da88c3f7af95c404c/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Kestra is an open-source, event-driven orchestration platform for data,
         AI, and infrastructure workflows, with scheduled and event-driven
         automation, declarative YAML workflows, plugin integrations, and Docker

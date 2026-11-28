@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:42:42.415Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "developer-tooling"
     state: "provisional"
     technologies:
       - "typescript"
@@ -11,6 +11,7 @@ analysis:
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the developer-tooling category: The MIT-licensed Code - OSS source repository used to develop Visual Studio Code, with code editing, navigation, debugging, extensibility, and tool integration features.","source_type":"repository-file","url":"https://raw.githubusercontent.com/microsoft/vscode/aeda48593263735daaaf7b85b5f77c3d7ff4a48a/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "The Code - OSS repository is the open-source codebase for Visual Studio
         Code; the editor provides code editing, navigation, debugging,
         extensibility, and integration with existing development tools."

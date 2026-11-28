@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:20:28.937Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-frameworks"
     state: "provisional"
     technologies:
       - "python"
@@ -14,6 +14,7 @@ analysis:
     use_cases:
       - "build-ai-products"
   evidence:
+    - {"claim":"Primary purpose for the agent-frameworks category: A Python framework for building and operating LLM agents with event streaming, permission checks, tool execution, isolated workspaces, and multi-tenant agent services.","source_type":"repository-file","url":"https://raw.githubusercontent.com/agentscope-ai/agentscope/ba9e9d04eb3788b3dc8d8148d27c0948a3b7f43e/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "AgentScope 2.0 is a Python agent framework with an event system,
         permission controls, multi-tenant and multi-session serving, isolated
         workspaces with Docker support, middleware, and a FastAPI-based agent

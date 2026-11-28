@@ -7,7 +7,7 @@ research:
   researched_at: 2026-07-19T22:40:18Z
   confidence: high
 classification:
-  primary_category: developer-tools
+  primary_category: "context-and-memory"
   topics:
     - llms
     - cli

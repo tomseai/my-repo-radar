@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:55:29.679Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "context-and-memory"
     state: "provisional"
     technologies: []
     topics:
@@ -11,6 +11,7 @@ analysis:
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the context-and-memory category: An evolving coding-agent context tool whose current documented local form is a skill that clones and searches library and framework source code; the repository also contains CLI, server, web, sandbox, and documentation packages.","source_type":"repository-file","url":"https://raw.githubusercontent.com/davis7dotsh/better-context/864e5ba452566c318d60f75229882233b2a5c120/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "Better Context currently distributes a coding-agent skill that searches
         cloned library and framework source code for up-to-date answers; its
         README says the project is being rewritten and the new version will

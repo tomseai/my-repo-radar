@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:26:06.560Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "automation-and-tools"
     state: "provisional"
     technologies:
       - "typescript"
@@ -15,6 +15,7 @@ analysis:
       - "improve-developer-workflow"
       - "test-software"
   evidence:
+    - {"claim":"Primary purpose for the automation-and-tools category: An MCP server and command-line tool that lets coding agents control and inspect a live Chrome browser for automation, debugging, and performance analysis.","source_type":"repository-file","url":"https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/ab911a6dd71ed4960c1c679f831c7b5607bc5505/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "chrome-devtools-mcp is an MCP server that lets coding agents control and
         inspect Chrome for automation, browser debugging, and performance
         analysis; it also provides a CLI."

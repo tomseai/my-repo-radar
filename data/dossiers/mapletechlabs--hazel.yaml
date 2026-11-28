@@ -7,7 +7,7 @@ research:
   researched_at: 2026-11-22T12:26:11Z
   confidence: high
 classification:
-  primary_category: collaboration-and-productivity
+  primary_category: "productivity-and-content"
   topics:
     - chat-ui
     - realtime-collaboration

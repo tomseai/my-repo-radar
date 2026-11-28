@@ -7,8 +7,8 @@ research:
   researched_at: 2026-11-22T12:00:00Z
   confidence: high
 classification:
-  primary_category: documentation-and-learning
-  topics: [agent-skills, coding-agents, tutorials, developer-productivity]
+  primary_category: "learning-and-reference"
+  topics: ["learning","agent-skills","coding-agents","tutorials","developer-productivity"]
 project:
   name: Learning Opportunities
   kind: plugin

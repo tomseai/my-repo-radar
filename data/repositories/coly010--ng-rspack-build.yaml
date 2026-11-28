@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:55:29.679Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "developer-tooling"
     state: "provisional"
     technologies:
       - "typescript"
@@ -12,6 +12,7 @@ analysis:
       - "build-web-applications"
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the developer-tooling category: A moved monorepo of Angular build packages that integrate Rsbuild and Rspack, including an Rsbuild plugin, Rspack builders, and Nx plugins.","source_type":"repository-file","url":"https://raw.githubusercontent.com/Coly010/ng-rspack-build/0d68b48d6b8f5b529cc54860145cb140b66f4b20/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "The repository provides Rspack and Rsbuild tooling for Angular
         applications, but its README states that it has moved to
         NRWL/angular-rspack and directs users there for future updates."

@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:19:10.494Z"
   classification:
-    primary_category: "data-and-databases"
+    primary_category: "data-and-processing"
     state: "provisional"
     technologies:
       - "javascript"
@@ -12,6 +12,7 @@ analysis:
       - "manage-data"
       - "build-ai-products"
   evidence:
+    - {"claim":"Primary purpose for the data-and-processing category: A JavaScript browser library for persisting vector embeddings in IndexedDB and searching them locally, with optional text embedding through Transformers.js and experimental binary-vector query paths.","source_type":"repository-file","url":"https://raw.githubusercontent.com/babycommando/entity-db/b9e024c557a8065b5cc65a11974f86ec827b1a3c/README.MD","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "EntityDB is an in-browser vector database that uses IndexedDB for
         persistent vector storage and Transformers.js for text embeddings,
         supporting similarity queries without a server-side component."

@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:34:27.249Z"
   classification:
-    primary_category: "backend-and-apis"
+    primary_category: "backend-and-services"
     state: "confirmed"
     technologies:
       - "typescript"
@@ -10,6 +10,7 @@ analysis:
     use_cases:
       - "build-backend-services"
   evidence:
+    - {"claim":"Primary purpose for the backend-and-services category: An embedded Stripe billing framework for TypeScript that keeps billing state in an application's database while managing products, subscriptions, entitlements, usage billing, and Stripe webhooks.","source_type":"repository-file","url":"https://raw.githubusercontent.com/getpaykit/paykit/c7572ff7e0116428a43a2f98ad25dc2c26c8927e/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "PayKit is an embedded billing framework for TypeScript applications that
         manages products, subscriptions, entitlements, usage billing, and Stripe
         lifecycle handling."

@@ -1,13 +1,14 @@
 analysis:
   analyzed_at: "2026-07-19T19:19:10.494Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "learning-and-reference"
     state: "provisional"
     technologies: []
-    topics: []
+    topics: ["learning"]
     use_cases:
       - "learn-and-reference"
   evidence:
+    - {"claim":"Primary purpose for the learning-and-reference category: A learning-resource collection for low-level and object-oriented design, combining fundamentals, principles, patterns, UML, concurrency material, interview problems, diagrams, and selected source-code examples. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/ashishps1/awesome-low-level-design/31595db8c21a8f7785b2ef45d90f16fd8053abad/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Awesome Low Level Design provides learning resources for low-level and
         object-oriented design, including fundamental concepts, design patterns,
         UML material, and interview design problems."

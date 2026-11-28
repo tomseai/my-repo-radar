@@ -7,7 +7,7 @@ research:
   researched_at: 2026-07-20T16:13:10.340Z
   confidence: high
 classification:
-  primary_category: ai-and-automation
+  primary_category: "coding-agents"
   topics:
     - coding-agents
     - agent-harnesses

@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:29:18.627Z"
   classification:
-    primary_category: "security-and-privacy"
+    primary_category: "security-and-safety"
     state: "confirmed"
     technologies:
       - "rust"
@@ -14,6 +14,7 @@ analysis:
       - "secure-software"
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the security-and-safety category: A Rust command-line guard and pre-execution hook for AI coding agents that detects and blocks configured destructive Git, shell, filesystem, database, cloud, and container commands before they run.","source_type":"repository-file","url":"https://raw.githubusercontent.com/Dicklesworthstone/destructive_command_guard/3459216e9f8893be0909933756619e677289a167/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Destructive Command Guard is a Rust hook for AI coding agents that
         intercepts destructive shell and Git commands before execution, with
         configurable rule packs and native support for several agent hook

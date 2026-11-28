@@ -7,7 +7,7 @@
   "additionalProperties": false,
   "required": ["version", "primary_categories", "topics", "use_cases", "technologies"],
   "properties": {
-    "version": { "const": 1 },
+    "version": { "const": 2 },
     "primary_categories": { "$ref": "#/$defs/vocabulary" },
     "topics": { "$ref": "#/$defs/vocabulary" },
     "use_cases": { "$ref": "#/$defs/vocabulary" },

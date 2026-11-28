@@ -7,7 +7,7 @@ research:
   researched_at: 2026-11-22T12:25:34.834Z
   confidence: medium
 classification:
-  primary_category: developer-tools
+  primary_category: "coding-agents"
   topics:
     - coding-agents
     - cli

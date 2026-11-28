@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: 2026-09-16T15:45:00.000Z
   classification:
-    primary_category: ai-and-automation
+    primary_category: "agent-workflows"
     state: confirmed
     technologies: []
     topics:
@@ -22,6 +22,7 @@ analysis:
       - improve-developer-workflow
       - test-software
   evidence:
+    - {"claim":"Primary purpose for the agent-workflows category: A reference software-factory template and installer that adds a repository-owned, human-governed delivery loop for Claude Code and Codex, using GitHub issues and pull requests as the queue, deterministic gates, independent verification, and human merge authority.","source_type":"repository-file","url":"https://raw.githubusercontent.com/addyosmani/factory/8af116567166a0a16588b7ab1b9934ece0b775bc/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: A human-governed software-factory template for Claude Code and Codex with
         durable GitHub queues and deterministic gates.
       source_type: repository-file

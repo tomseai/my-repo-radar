@@ -1,10 +1,11 @@
 analysis:
   analyzed_at: 2026-11-22T12:00:00Z
   classification:
-    primary_category: documentation-and-learning
+    primary_category: "learning-and-reference"
     state: confirmed
     technologies: []
     topics:
+      - "learning"
       - tutorials
       - documentation
       - reference
@@ -12,6 +13,7 @@ analysis:
     use_cases:
       - learn-and-reference
   evidence:
+    - {"claim":"Primary purpose for the learning-and-reference category: A free online guide that teaches TLA+ specifications and model checking so readers can explore the behavior of a software design before implementation. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/hwayne/learntla-v2/09840bfc2ee9a88cdbedb672be77a6c73942fe16/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: A free online guide that teaches TLA+ specifications and model checking
         so readers can explore the behavior of a software design before
         implementation.

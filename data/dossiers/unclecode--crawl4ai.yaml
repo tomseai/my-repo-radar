@@ -8,7 +8,7 @@ research:
   confidence: high
 
 classification:
-  primary_category: ai-and-automation
+  primary_category: "automation-and-tools"
   topics:
     - web-scraping
     - llms

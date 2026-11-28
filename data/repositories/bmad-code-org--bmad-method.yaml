@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:25:35.208Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-workflows"
     state: "provisional"
     technologies:
       - "nodejs"
@@ -15,6 +15,7 @@ analysis:
       - "improve-developer-workflow"
       - "build-ai-products"
   evidence:
+    - {"claim":"Primary purpose for the agent-workflows category: An AI-assisted software development method with agent skills and workflows for planning, architecture, implementation, and change delivery.","source_type":"repository-file","url":"https://raw.githubusercontent.com/bmad-code-org/BMAD-METHOD/e435a22574fe55722841086e5566420178b98df3/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "BMAD Method is an open-source AI-driven agile-development framework with
         structured workflows, specialized agent roles, collaboration mode, and a
         lifecycle from brainstorming through deployment."

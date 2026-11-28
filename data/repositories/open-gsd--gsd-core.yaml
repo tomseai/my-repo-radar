@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-08-16T09:35:00.000Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-workflows"
     state: "confirmed"
     technologies:
       - "javascript"
@@ -27,6 +27,7 @@ analysis:
       - "improve-developer-workflow"
       - "test-software"
   evidence:
+    - {"claim":"Primary purpose for the agent-workflows category: A multi-runtime context-engineering and spec-driven development framework that guides coding agents through discuss, plan, parallel execution, verification, and shipping phases while moving heavy work into fresh subagent contexts.","source_type":"repository-file","url":"https://raw.githubusercontent.com/open-gsd/gsd-core/5dce95efcb17691462991526930269675b960e43/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "GSD Core guides coding agents through discuss, plan, parallel execution,
         verification, and shipping phases using fresh subagent contexts."
       source_type: "repository-file"

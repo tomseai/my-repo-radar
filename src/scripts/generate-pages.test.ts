@@ -8,7 +8,7 @@ const repository = {
   id: "github:example/tool",
   identity: { aliases: [], name: "tool", owner: "example", url: "https://github.com/example/tool" },
   project: { best_for: ["Developers"], kind: "cli", name: "Tool", summary: "A useful command-line tool." },
-  classification: { primary_category: "developer-tools", technologies: ["typescript"], topics: ["cli", "testing"], use_cases: [] },
+  classification: { primary_category: "developer-tooling", technologies: ["typescript"], topics: ["cli", "testing"], use_cases: [] },
   key_features: ["Fast", "Small", "Portable"],
   usage: { installation: ["npm"], interfaces: ["CLI"], setup: "low" },
   technology: { languages: ["TypeScript"], notable_components: ["Node.js"] },
@@ -26,14 +26,14 @@ const repository = {
 
 const catalog: CatalogArtifact = {
   schema_version: 1,
-  source_versions: { dossier: 2, inventory: 1, taxonomy: 1 },
+  source_versions: { dossier: 2, inventory: 1, taxonomy: 2 },
   counts: { repositories: 1, research_states: { complete: 1 }, confidence: { high: 1 } },
   repositories: [repository],
 };
 
 test("displayName preserves common technical acronyms", () => {
-  assert.equal(displayName("ai-and-automation"), "AI and Automation");
-  assert.equal(displayName("devops-and-cloud"), "DevOps and Cloud");
+  assert.equal(displayName("ai-assistants"), "AI Assistants");
+  assert.equal(displayName("llm-observability"), "LLM Observability");
 });
 
 test("repositoryAnchor is stable and unique to the GitHub identity", () => {
@@ -42,12 +42,12 @@ test("repositoryAnchor is stable and unique to the GitHub identity", () => {
 
 test("buildMarkdownPages creates the root, category, and used topic pages", () => {
   const pages = buildMarkdownPages(catalog, {
-    primary_categories: ["developer-tools", "other"],
+    primary_categories: ["developer-tooling", "other"],
     topics: ["cli", "testing", "unused"],
   });
   assert.deepEqual(pages.map((page) => page.path), [
     "README.md",
-    "categories/developer-tools.md",
+    "categories/developer-tooling.md",
     "topics/cli.md",
     "topics/testing.md",
   ]);

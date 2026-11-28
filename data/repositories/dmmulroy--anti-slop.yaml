@@ -16,6 +16,7 @@ analysis:
       - test-software
       - improve-developer-workflow
   evidence:
+    - {"claim":"Primary purpose for the testing-and-quality category: An opinionated, source-vendored Oxlint plugin and agent skill that enforces evidence-preserving TypeScript and JavaScript patterns, with an optional Effect-specific rule set.","source_type":"repository-file","url":"https://raw.githubusercontent.com/dmmulroy/anti-slop/63dbb09f73438e550a6991dc6d778f979ffbf183/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: Opinionated vendored Oxlint rules and an agent skill for rejecting
         low-evidence JavaScript and TypeScript patterns.
       source_type: repository-file

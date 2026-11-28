@@ -7,7 +7,7 @@ research:
   researched_at: 2026-11-22T12:23:50.110Z
   confidence: high
 classification:
-  primary_category: ai-and-automation
+  primary_category: "llm-observability"
   topics:
     - llms
     - observability

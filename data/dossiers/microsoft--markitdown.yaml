@@ -8,7 +8,7 @@ research:
   confidence: high
 
 classification:
-  primary_category: developer-tools
+  primary_category: "document-and-media"
   topics:
     - cli
     - document-processing

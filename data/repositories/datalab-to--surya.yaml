@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:29:23.939Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "document-and-media"
     state: "provisional"
     technologies: []
     topics:
@@ -9,6 +9,7 @@ analysis:
     use_cases:
       - "manage-data"
   evidence:
+    - {"claim":"Primary purpose for the document-and-media category: A Python-distributed multilingual document-understanding model suite for OCR, layout analysis and reading order, table recognition, text-line detection, and OCR-error detection on images and PDFs.","source_type":"repository-file","url":"https://raw.githubusercontent.com/datalab-to/surya/253888005c21865f0ded5d50872727f2a3b307f1/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "Surya is a multilingual OCR model with document layout analysis,
         reading-order detection, table recognition, text-line detection, and
         OCR-error detection models."

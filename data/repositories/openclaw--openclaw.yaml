@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:46:10.149Z"
   classification:
-    primary_category: "platforms-and-applications"
+    primary_category: "ai-assistants"
     state: "provisional"
     technologies:
       - "typescript"
@@ -16,6 +16,7 @@ analysis:
     use_cases:
       - "run-personal-or-team-tools"
   evidence:
+    - {"claim":"Primary purpose for the ai-assistants category: A self-hosted, personal AI assistant with a local-first gateway that connects to existing messaging channels and companion apps across desktop and mobile devices.","source_type":"repository-file","url":"https://raw.githubusercontent.com/openclaw/openclaw/450441b904031b886c5fff3238f25b424907dcfe/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "OpenClaw is a personal AI assistant that runs on a user's own devices,
         communicates through existing channels, supports speaking and listening
         on macOS, iOS, and Android, and provides a controllable live canvas."

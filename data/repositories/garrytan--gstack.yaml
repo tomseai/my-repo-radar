@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:33:03.516Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-workflows"
     state: "provisional"
     technologies: []
     topics:
@@ -14,6 +14,7 @@ analysis:
       - "test-software"
       - "secure-software"
   evidence:
+    - {"claim":"Primary purpose for the agent-workflows category: An MIT-licensed collection of skills and command-line tools that adds structured planning, review, QA, browser, security, and release workflows to supported AI coding agents.","source_type":"repository-file","url":"https://raw.githubusercontent.com/garrytan/gstack/113deeaf9c99847c719cc9d1dd826ea2ef7ce4e5/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "gstack is an MIT-licensed set of slash-command specialists and tools
         that turns Claude Code into a virtual engineering team for product
         review, architecture, design review, QA, security audits, release work,

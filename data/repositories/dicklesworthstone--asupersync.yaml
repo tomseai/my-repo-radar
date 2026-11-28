@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:29:18.627Z"
   classification:
-    primary_category: "systems-and-infrastructure"
+    primary_category: "backend-and-services"
     state: "confirmed"
     technologies:
       - "rust"
@@ -10,6 +10,7 @@ analysis:
       - "build-backend-services"
       - "test-software"
   evidence:
+    - {"claim":"Primary purpose for the backend-and-services category: An experimental Rust async runtime that uses region-owned tasks, explicit cancellation protocols, capability-gated effects, and deterministic replay testing.","source_type":"repository-file","url":"https://raw.githubusercontent.com/Dicklesworthstone/asupersync/3ef3cedd1c1fd52f93047721e97ce48878766c12/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "Asupersync is a Rust async runtime that uses region-owned tasks,
         explicit capability contexts, bounded cancellation protocols, and a
         deterministic replayable lab runtime for concurrency testing."

@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:33:03.516Z"
   classification:
-    primary_category: "platforms-and-applications"
+    primary_category: "productivity-and-content"
     state: "provisional"
     technologies:
       - "vue"
@@ -14,6 +14,7 @@ analysis:
       - "run-personal-or-team-tools"
       - "collaborate-on-work"
   evidence:
+    - {"claim":"Primary purpose for the productivity-and-content category: An open-source CRM application for sales teams, built on the Frappe Framework, with lead and deal workflows, activity management, customizable views, and hosted or self-managed deployment paths.","source_type":"repository-file","url":"https://raw.githubusercontent.com/frappe/crm/678ed0d5c99097674ce45dbbc502d8d2afee927d/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "Frappe CRM is an open-source CRM for sales teams with customizable lead
         and deal workflows, activities, tasks, Kanban views, and a Vue-based UI;
         it supports self-hosted deployment with Docker."

@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:20:28.937Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-workspaces"
     state: "provisional"
     technologies:
       - "typescript"
@@ -16,6 +16,7 @@ analysis:
       - "improve-developer-workflow"
       - "collaborate-on-work"
   evidence:
+    - {"claim":"Primary purpose for the agent-workspaces category: An Electron desktop application for creating and supervising autonomous multi-agent teams that coordinate coding and broader project tasks across supported local runtimes and provider-backed coding agents.","source_type":"repository-file","url":"https://raw.githubusercontent.com/777genius/agent-teams-ai/ba1b357c466a6373b9cdd99467b16bea8c5e8467/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Agent Teams AI is an Electron and React desktop orchestration layer that
         coordinates autonomous agent teams, tasks, reviews, and multiple
         supported coding-agent runtimes."

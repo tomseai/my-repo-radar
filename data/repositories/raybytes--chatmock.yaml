@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:47:51.088Z"
   classification:
-    primary_category: "backend-and-apis"
+    primary_category: "model-access"
     state: "provisional"
     technologies:
       - "python"
@@ -13,6 +13,7 @@ analysis:
       - "build-ai-products"
       - "build-backend-services"
   evidence:
+    - {"claim":"Primary purpose for the model-access category: An MIT-licensed local compatibility server that signs in with a ChatGPT account and exposes supported Codex models through OpenAI-compatible responses and Ollama-compatible endpoints for other chat and coding tools.","source_type":"repository-file","url":"https://raw.githubusercontent.com/RayBytes/ChatMock/a26ef0a115db4d5822fbeab4fde36715b76bce41/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "ChatMock runs a local server that exposes Codex through
         OpenAI-compatible responses endpoints and Ollama-compatible endpoints,
         with tool calling, image input, and web-search support."

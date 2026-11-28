@@ -7,8 +7,9 @@ research:
   researched_at: 2026-07-20T17:12:27.0008310+02:00
   confidence: medium
 classification:
-  primary_category: documentation-and-learning
+  primary_category: "learning-and-reference"
   topics:
+    - "learning"
     - ai-agents
     - generative-ui
     - agent-protocols

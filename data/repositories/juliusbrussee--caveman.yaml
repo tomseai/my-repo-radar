@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:39:08.176Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "context-and-memory"
     state: "provisional"
     technologies: []
     topics:
@@ -11,6 +11,7 @@ analysis:
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the context-and-memory category: An agent tooling collection combining terse response skills with optional proxy-based tool-output compression, memory-file compression, hooks, and utilities for supported coding agents.","source_type":"repository-file","url":"https://raw.githubusercontent.com/JuliusBrussee/caveman/70f4f34e834893ea9af9f4fc6022266bd56d18b1/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Caveman is a skill or plugin for Claude Code, Codex, Gemini, and other
         agents that directs responses toward compact wording while preserving
         code, commands, and errors exactly; it also includes memory-file and

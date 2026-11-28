@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:34:27.249Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "developer-tooling"
     state: "confirmed"
     technologies:
       - "python"
@@ -15,6 +15,7 @@ analysis:
     use_cases:
       - "secure-software"
   evidence:
+    - {"claim":"Primary purpose for the developer-tooling category: A deep-learning file-content detector available as a Rust command-line tool and Python, Rust, JavaScript/TypeScript, and work-in-progress Go bindings, designed to classify files even when names or extensions mislead.","source_type":"repository-file","url":"https://raw.githubusercontent.com/google/magika/9f2f5281a215f71ebfab72f90637df541e4a7113/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Magika is a deep-learning-powered file type detection tool available as
         a Rust CLI, Python API, and Rust, JavaScript/TypeScript, and Go
         bindings; it is used to route files to security and content-policy

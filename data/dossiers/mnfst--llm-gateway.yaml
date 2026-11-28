@@ -7,7 +7,7 @@ research:
   researched_at: 2026-11-22T12:23:30.536Z
   confidence: high
 classification:
-  primary_category: ai-and-automation
+  primary_category: "model-access"
   topics:
     - ai-agents
     - llms

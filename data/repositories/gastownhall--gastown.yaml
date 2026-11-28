@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:33:03.516Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-workspaces"
     state: "provisional"
     technologies: []
     topics:
@@ -12,6 +12,7 @@ analysis:
       - "improve-developer-workflow"
       - "collaborate-on-work"
   evidence:
+    - {"claim":"Primary purpose for the agent-workspaces category: A multi-agent workspace manager that uses git worktree-backed state and Beads to coordinate persistent coding-agent tasks, handoffs, monitoring, and merge workflows.","source_type":"repository-file","url":"https://raw.githubusercontent.com/gastownhall/gastown/94cc82289d2ead275a62e1db4ef1d4ada4a1f98e/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Gas Town is a multi-agent workspace manager for coding agents that
         persists task state in git-backed hooks and a Beads ledger, and provides
         coordination through workspaces, identities, handoffs, worktrees,

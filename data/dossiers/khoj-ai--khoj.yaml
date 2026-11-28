@@ -8,7 +8,7 @@ research:
   confidence: high
 
 classification:
-  primary_category: platforms-and-applications
+  primary_category: "ai-assistants"
   topics:
     - ai-agents
     - llms

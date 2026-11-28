@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: 2026-08-15T13:30:00.000Z
   classification:
-    primary_category: testing-and-quality
+    primary_category: "llm-observability"
     state: confirmed
     technologies:
       - typescript
@@ -19,6 +19,7 @@ analysis:
       - test-software
       - build-ai-products
   evidence:
+    - {"claim":"Primary purpose for the llm-observability category: A test and evaluation runner for agent skills that checks whether different agents discover and use SKILL.md instructions with deterministic or model-based graders.","source_type":"repository-file","url":"https://raw.githubusercontent.com/mgechev/skillgrade/ab2afd7c13e56c4bf9db173d68752a931cc8a400/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: A multi-harness evaluation runner for testing whether agents discover and
         use skills correctly.
       source_type: repository-file

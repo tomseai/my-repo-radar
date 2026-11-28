@@ -7,7 +7,7 @@ research:
   researched_at: 2026-11-22T11:28:03Z
   confidence: medium
 classification:
-  primary_category: ai-and-automation
+  primary_category: "productivity-and-content"
   topics: [coding-agents, agent-skills, visualization, developer-productivity]
 project:
   name: Excalidraw Diagram Skill

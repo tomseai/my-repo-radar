@@ -21,6 +21,7 @@ analysis:
       - "improve-developer-workflow"
       - "learn-and-reference"
   evidence:
+    - {"claim":"Primary purpose for the testing-and-quality category: A portable agent-skill and Claude Code plugin for reviewing production code, architecture, technical debt, and tests against risk dimensions synthesized from twelve software-engineering books.","source_type":"repository-file","url":"https://raw.githubusercontent.com/hyhmrright/brooks-lint/5e2d4b92e8e11a0af7e0da6fc074a13b3cf9288c/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "brooks-lint packages six AI-assisted code, architecture, debt, test,
         health, and sweep review modes as portable agent skills."
       source_type: "repository-file"

@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:46:10.149Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "developer-tooling"
     state: "provisional"
     technologies:
       - "rust"
@@ -14,6 +14,7 @@ analysis:
       - "build-web-applications"
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the developer-tooling category: A Rust workspace for high-performance JavaScript and TypeScript tooling. It provides parser, transformer, minifier, resolver, semantic-analysis, and linting components, alongside the Oxlint linter and Oxfmt formatter command-line applications.","source_type":"repository-file","url":"https://raw.githubusercontent.com/oxc-project/oxc/a96e2bdf600481ef009bd8297bc4da0b419bb130/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "The Oxidation Compiler is a collection of high-performance JavaScript
         and TypeScript tools written in Rust, and contributes to VoidZero's
         unified JavaScript toolchain."

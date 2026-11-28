@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:54:59.070Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-frameworks"
     state: "confirmed"
     technologies:
       - "nodejs"
@@ -15,6 +15,7 @@ analysis:
     use_cases:
       - "build-ai-products"
   evidence:
+    - {"claim":"Primary purpose for the agent-frameworks category: A TypeScript agent-harness framework for building agents with persistent sessions, typed tools, reusable skills, and local, virtual, or remote sandbox execution.","source_type":"repository-file","url":"https://raw.githubusercontent.com/withastro/flue/129c6796fca8ea9b64fcfc86211b0dff5cfe05df/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "Flue is a TypeScript agent harness framework for building autonomous
         agents and AI workflows with sessions, tools, skills, secure sandboxes,
         durable execution, subagents, and observability."

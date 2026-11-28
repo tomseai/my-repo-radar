@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:25:34.538Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "developer-tooling"
     state: "confirmed"
     technologies:
       - "rust"
@@ -12,6 +12,7 @@ analysis:
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the developer-tooling category: A Rust command-line search tool that recursively searches files with regular expressions, observes ignore rules by default, and ships precompiled binaries for Windows, macOS, and Linux.","source_type":"repository-file","url":"https://raw.githubusercontent.com/BurntSushi/ripgrep/d095d52d8850cf0ee2afd5ad8fcf23c0e139518c/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "ripgrep is a Rust command-line tool for recursive regular-expression
         search that respects gitignore rules and skips hidden and binary files
         by default."

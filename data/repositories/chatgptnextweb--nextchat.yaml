@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:25:34.538Z"
   classification:
-    primary_category: "platforms-and-applications"
+    primary_category: "ai-assistants"
     state: "confirmed"
     technologies:
       - "typescript"
@@ -17,6 +17,7 @@ analysis:
     use_cases:
       - "run-personal-or-team-tools"
   evidence:
+    - {"claim":"Primary purpose for the ai-assistants category: An MIT-licensed AI chat application available as a deployable web/PWA client and Tauri desktop application, with local browser storage, hosted and self-hosted model endpoints, and optional MCP support.","source_type":"repository-file","url":"https://raw.githubusercontent.com/ChatGPTNextWeb/NextChat/1d3dc331512929a4b1d3e82354e72acce33b5c7a/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "NextChat is a lightweight AI assistant for Claude, DeepSeek, GPT-4,
         Gemini, and self-hosted models, available as a web app, PWA, desktop
         app, and iOS app, with local browser data storage."

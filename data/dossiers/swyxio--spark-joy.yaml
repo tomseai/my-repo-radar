@@ -9,7 +9,7 @@ research:
   confidence: high
 
 classification:
-  primary_category: frontend-and-design
+  primary_category: "learning-and-reference"
   topics:
     - curated-lists
     - frontend-development

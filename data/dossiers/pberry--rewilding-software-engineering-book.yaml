@@ -7,8 +7,9 @@ research:
   researched_at: "2026-11-28T16:33:54Z"
   confidence: "medium"
 classification:
-  primary_category: "documentation-and-learning"
+  primary_category: "learning-and-reference"
   topics:
+    - "learning"
     - "reference"
     - "documentation"
     - "developer-productivity"

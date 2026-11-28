@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-11-22T12:25:03.789Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "model-access"
     state: "confirmed"
     technologies: []
     topics:
@@ -13,6 +13,7 @@ analysis:
       - "improve-developer-workflow"
       - "run-personal-or-team-tools"
   evidence:
+    - {"claim":"Primary purpose for the model-access category: A self-hosted AI gateway, dashboard, and command-line tool that routes compatible coding clients across configured providers and model combinations through OpenAI-compatible APIs.","source_type":"repository-file","url":"https://raw.githubusercontent.com/cheaper-inference/OmniRoute/5ffa68e835442a12ed1204a2eebf4076c298aecb/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: A self-hosted AI gateway for routing coding tools across configured model
         providers. It provides an OpenAI-compatible endpoint, a provider
         dashboard, and configurable fallback combinations.

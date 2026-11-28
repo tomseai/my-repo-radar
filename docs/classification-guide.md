@@ -1,96 +1,108 @@
 # Classification Guide
 
-The catalog classifies every repository starred by
-[`tomseai`](https://github.com/tomseai?tab=stars). Classification describes
-what a project is and how it can be used; it is not a quality score, popularity
-ranking, or AI-only filter.
+The catalog covers all public repositories starred by tomseai, not just AI.
+Classification describes purpose and capabilities, not quality or popularity.
+Controlled values live in [data/taxonomy.yaml](../data/taxonomy.yaml), version 2.
+The dossier structure remains version 2.
 
-Controlled values are defined in [`data/taxonomy.yaml`](../data/taxonomy.yaml).
-Use those values exactly. If none fits, choose `other` as the primary category
-and request taxonomy review rather than inventing a new label.
+## Classification fields
 
-## The four classification fields
+| Field | Question | Cardinality |
+|---|---|---|
+| primary_category | What does the project primarily help someone accomplish? | Exactly one after review |
+| topics | Which capabilities or properties help users find it? | Multiple, without an arbitrary limit |
+| use_cases | What practical outcomes does it support? | Multiple |
+| technologies | Which implementation ecosystems are central? | Multiple |
 
-| Field | Question answered | Cardinality | Example |
-| --- | --- | --- | --- |
-| `primary_category` | What kind of project is this primarily? | Exactly one after classification | `developer-tools` |
-| `topics` | What concepts or cross-cutting capabilities does it concern? | Zero or more | `coding-agents`, `git`, `cli` |
-| `use_cases` | What outcome can a developer use it to achieve? | Zero or more | `improve-developer-workflow` |
-| `technologies` | Which implementation ecosystems are central to it? | Zero or more | `rust`, `typescript` |
+Project kind describes form, not purpose. A skill can teach, write prose, audit
+security or guide engineering and belongs in the corresponding purpose category.
+A runnable course is still learning. A specific purpose takes precedence over
+a general AI, framework or implementation label.
 
-The fields are deliberately separate. A Git client implemented in Rust is not
-classified as `rust`; it may be a `developer-tools` project with the `git`
-topic, the `improve-developer-workflow` use case, and `rust` technology. A web
-framework is not classified as `web`; it may be an `application-frameworks`
-project with `web` as a topic and `build-web-applications` as a use case.
+## Primary categories
 
-## Primary category
+| Category | Includes | Boundary |
+|---|---|---|
+| coding-agents | Agents creating/editing code and prompt-to-code/app builders | Supervising other agents belongs in agent-workspaces |
+| agent-workspaces | Running, supervising, remotely controlling and coordinating agents, sessions and tasks | Instruction packs belong in agent-workflows; programmable construction in agent-frameworks |
+| agent-workflows | Agent methods, specs, planning, delivery loops and directly usable skills/hooks/instructions | Domain skills follow their purpose: writing, education, security, etc. |
+| context-and-memory | Packing, indexing, retrieving, compressing and retaining agent context | Usage measurement is llm-observability; general storage is data-and-processing |
+| automation-and-tools | Browser/computer/mobile automation, web search/scraping and external service tools | AI is not required; document/media transformation uses document-and-media |
+| document-and-media | Extraction, processing, transformation and creation of documents, audio, images and video | General writing, note-taking and collaboration apps use productivity-and-content |
+| agent-frameworks | Programmable frameworks, SDKs and extensible harnesses for agents and LLM apps | Dedicated language/compiler toolchains such as BAML use developer-tooling; specialized memory and UI use their own categories |
+| model-access | Model runtimes, gateways, proxies, routing and access management | Human-facing chat is ai-assistants; measuring calls is llm-observability |
+| llm-observability | Agent/LLM traces, evaluations, output comparisons, prompts, tokens and costs | Subjective output comparisons must not be presented as objective benchmarks |
+| security-and-safety | Sandboxes, action guards, secrets protection and security audits/scanners | Auth libraries use backend-and-services; using a sandbox alone does not make a QA tool a security product |
+| ai-assistants | General-purpose personal AI, chat and research applications | A specific purpose wins: coding, tutoring or agent supervision |
+| frontend-and-ui | UI components, rendering, editors, interaction, prototyping and web/native/terminal interface development | A specialized trace viewer can be observability; a general whiteboard is productivity |
+| backend-and-services | Backend/API frameworks, auth, commerce, general application runtimes and core application libraries | Includes cross-platform foundations such as Effect/asupersync, not just server-only code; compiler/build utilities use developer-tooling |
+| data-and-processing | Databases, storage, CRDT/sync, data pipelines and ETL | Agent memory uses context-and-memory; format-specific extraction uses document-and-media |
+| developer-tooling | Editors, terminals, Git, build/lint tools, search, code visualization, languages and compiler toolchains | Agent-focused context preparation uses context-and-memory |
+| testing-and-quality | Software correctness testing, mocks, code and interface quality checks | Agent/model behavior evaluation uses llm-observability; vulnerability audits use security-and-safety |
+| infrastructure-and-ops | Deployment, cloud/IaC, general workflow engines, durable execution and system monitoring | Dedicated coding-agent work orchestration uses agent-workspaces |
+| productivity-and-content | Writing, everyday research/preparation, notes, slides, diagrams, CRM, downloads and collaboration | Tutors and instructional exercises use learning-and-reference |
+| learning-and-reference | Tutoring, guided practice, courses, books, explanatory guides and reference directories for learning/discovery | Executable material is eligible; directly usable domain prompts and workflow packs follow their practical purpose |
 
-Choose the category that best expresses the project's principal purpose, based
-on its own documentation. Each analyzed record has one primary category.
-Cross-cutting roles do not justify a second category: record them as topics or
-use cases instead.
+Mixed collections require inspecting their use. Directly installable
+skill/hook/instruction collections can be agent-workflows; directories of links
+and independent examples for discovery/adaptation can be learning-and-reference.
+An awesome prefix or a legacy curated-list kind is not enough to decide.
 
-Use `ai-and-automation` for projects whose primary purpose is AI, agentic
-systems, machine learning, or automation. Do not use it merely because a
-project offers an AI feature. For example, a general editor with an optional
-assistant remains a developer tool unless the assistant is its central
-purpose.
-
-Use `other` only when the current taxonomy cannot accurately represent the
-project. Add a review note explaining the gap.
+Examples: BAML and Bend are developer-tooling. RTK is context-and-memory because
+it changes context; ccusage measures usage and is llm-observability. DeepTutor
+is learning-and-reference. A health-research/preparation skill is
+productivity-and-content, not automatically a course.
 
 ## Topics
 
-Topics identify concepts, domains, or capabilities that can span categories.
-They should make filtering easier without restating the primary category.
-Assign a topic only when a primary source clearly demonstrates it. In
-particular, do not assign `ai-agents`, `coding-agents`, `llms`, or
-`machine-learning` based on a repository name, a GitHub topic, or an incidental
-example.
+Preserve useful topics, including broad topics and those used by only one repo.
+There is no fixed per-repository count. Include a topic only if the project is
+a useful result for someone filtering by that capability or property. GitHub
+author tags and names alone do not establish capabilities.
 
-Choose the narrowest topic directly supported by the project. `coding-agents`
-is more informative than `ai-agents` for a coding-specific agent, while both
-may be used when users need the broader discovery path. Do not confuse an
-interface (`web-ui`, `desktop-app`) with a development domain
-(`frontend-development`, `desktop-development`). Broad `web` and `search`
-remain valid only when their narrower variants would misrepresent the project.
+The learning topic covers explicit teaching, tutoring, guided practice,
+instructional examples and educational reading. It does not mean machine
+learning. Do not assign it automatically to every learning-and-reference entry:
+raw directories, extracted-prompt archives and normal product installation docs
+do not necessarily have an instructional purpose.
 
-## Use cases
+Prefer specific topics when supported; ai-agents can coexist with coding-agents
+for discovery. MCP is a protocol topic, not evidence of native integration with
+every MCP client. Existing interface and resource-form topics remain valid;
+their normalization into separate axes is a later migration.
 
-Use cases describe the practical outcome for a developer or team. They are
-expressed as verbs or goals, such as `secure-software` or
-`run-personal-or-team-tools`. A project can support several outcomes; select
-only outcomes that are a normal and documented use of the repository, not a
-theoretical possibility.
+## Use cases and technologies
 
-## Technologies
+Use cases describe normal documented outcomes, not theoretical possibilities.
+Technologies identify central languages, frameworks, runtimes or explicit
+primary integration targets, not every dependency. A language's ability to
+call an LLM does not make it an agent framework.
 
-Technologies identify central languages, frameworks, runtimes, or platforms.
-They are not an exhaustive dependency list. Include a technology when it is a
-main implementation ecosystem, an explicit primary integration target, or
-necessary to understand how the project is used. Do not infer technology from
-an isolated file, transitive dependency, or generic ecosystem compatibility.
+## Evidence and review
 
-## Confidence and review
+Keep inventory analysis and dossier primary categories synchronized; validation
+rejects divergence. Preserve imported facts and curation. Every non-obvious
+classification claim needs a precise primary-source URL and verification date;
+repository-file evidence should be commit-pinned.
 
-Set classification state to `provisional` when evidence supports a reasonable
-classification but review is still warranted. Set it to `confirmed` only after
-review. Leave it `unclassified` when evidence is insufficient.
+If fit is unresolved, use the closest category provisionally, explain why in
+caveats, set dossier research.state and inventory analysis.state to needs-review,
+and set inventory classification to provisional. Leave the category null when
+purpose itself is unsupported. Never upgrade research confidence or refresh
+source timestamps merely because labels changed.
 
-Every non-obvious category, topic, use-case, or technology label needs a
-matching evidence entry with a direct primary-source URL and verification date.
-When sources conflict, preserve the conflict in the record and set
-`analysis.state` to `needs-review`. Never resolve ambiguity by adding more
-labels.
+## Evolving the vocabulary
 
-## Quick decision order
+Check existing meanings and synonyms before proposing a new value. Topics may
+be extended from evidence, with a targeted backfill review of related records;
+no minimum popularity or repository count is required. New primary categories
+need approval, inclusion/exclusion rules and targeted review of affected records.
+Workers must not invent independent categories. Do not re-research the whole
+collection when a focused consistency check is enough.
 
-1. Read the repository description and README to identify the principal
-   project purpose.
-2. Choose one primary category from that purpose.
-3. Add only documented cross-cutting topics.
-4. Add documented user outcomes as use cases.
-5. Add only central technologies.
-6. Attach evidence, validate controlled values, and request review when the
-   evidence or vocabulary is inadequate.
+## Migration scope
+
+Taxonomy v2 changes categories and adds learning. It does not normalize
+project.kind or usage.interfaces, or introduce ecosystems. In the later kind
+pass, application primarily serves a human, service primarily a program; a
+helper administration UI alone does not decide the distinction.

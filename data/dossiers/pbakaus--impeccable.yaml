@@ -8,7 +8,7 @@ research:
   confidence: high
 
 classification:
-  primary_category: frontend-and-design
+  primary_category: "frontend-and-ui"
   topics:
     - coding-agents
     - agent-skills

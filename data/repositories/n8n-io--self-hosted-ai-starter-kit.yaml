@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:42:52.223Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "infrastructure-and-ops"
     state: "confirmed"
     technologies:
       - "docker"
@@ -15,6 +15,7 @@ analysis:
       - "build-ai-products"
       - "run-personal-or-team-tools"
   evidence:
+    - {"claim":"Primary purpose for the infrastructure-and-ops category: Docker Compose template for a self-hosted n8n environment with Ollama, Qdrant, and PostgreSQL for AI and low-code workflows.","source_type":"repository-file","url":"https://raw.githubusercontent.com/n8n-io/self-hosted-ai-starter-kit/662bd8892476b41d9084417a569cc84013354674/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "The Self-hosted AI Starter Kit is an open-source Docker Compose template
         that combines self-hosted n8n, Ollama, Qdrant, and PostgreSQL to create
         local AI and low-code workflow environments."

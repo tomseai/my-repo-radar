@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-11-22T12:25:03.789Z"
   classification:
-    primary_category: "platforms-and-applications"
+    primary_category: "ai-assistants"
     state: "provisional"
     technologies:
       - "docker"
@@ -18,6 +18,7 @@ analysis:
       - "build-ai-products"
       - "collaborate-on-work"
   evidence:
+    - {"claim":"Primary purpose for the ai-assistants category: A self-hosted, multi-user AI chat platform that unifies hosted, custom, and local model endpoints with configurable agents, MCP tools, file workflows, web search, and Docker-based deployment.","source_type":"repository-file","url":"https://raw.githubusercontent.com/LibreChat-AI/LibreChat/4700c44eb77c142b4f9f8b87476924f22890eb39/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: A self-hosted multi-provider chat application with configurable agents
         and access controls. It combines model endpoints, search, artifacts, and
         agent tools in a single interface.

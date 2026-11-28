@@ -1,8 +1,8 @@
 analysis:
   analyzed_at: 2026-09-16T15:45:00.000Z
   classification:
-    primary_category: ai-and-automation
-    state: confirmed
+    primary_category: "data-and-processing"
+    state: "provisional"
     technologies:
       - typescript
       - react
@@ -20,13 +20,14 @@ analysis:
       - build-web-applications
       - manage-data
   evidence:
+    - {"claim":"Primary purpose for the data-and-processing category: A monorepo for an agent platform built on Electric's Postgres read-path sync engine, combining agent runtime and application packages with partial replication, HTTP data delivery, and client integrations.","source_type":"repository-file","url":"https://raw.githubusercontent.com/neondatabase/electric/3f9809fb0bd894cb74470d434749673492ad7acf/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: An agent-platform monorepo built around Electric's selective Postgres
         read-path synchronization engine.
       source_type: repository-file
       url: https://raw.githubusercontent.com/electric-sql/electric/bb397424db0e1c153dc356713fd3dfd40315470c/README.md
       checked_at: 2026-09-16
       confidence: medium
-  state: complete
+  state: "needs-review"
   summary:
     one_line: An agent-platform monorepo built around Electric's selective Postgres
       read-path synchronization engine.

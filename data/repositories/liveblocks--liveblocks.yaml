@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: 2026-08-15T13:30:00.000Z
   classification:
-    primary_category: collaboration-and-productivity
+    primary_category: "data-and-processing"
     state: confirmed
     technologies:
       - typescript
@@ -19,6 +19,7 @@ analysis:
       - build-web-applications
       - collaborate-on-work
   evidence:
+    - {"claim":"Primary purpose for the data-and-processing category: A collaboration SDK and hosted infrastructure for adding realtime synchronization, contextual comments, and notifications to web applications.","source_type":"repository-file","url":"https://raw.githubusercontent.com/liveblocks/liveblocks/d91fcd75028788bd3e8b93df174df378a5a4d005/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: SDKs, components, and hosted infrastructure for collaborative apps and AI
         agents.
       source_type: repository-file

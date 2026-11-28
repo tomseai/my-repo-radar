@@ -12,6 +12,7 @@ analysis:
       - "secure-software"
       - "test-software"
   evidence:
+    - {"claim":"Primary purpose for the testing-and-quality category: A front-end quality system containing 386 prioritized rules across eleven categories, delivered as a browsable website, a README checklist, reusable skills, and hosted or local MCP tooling for review and audit workflows.","source_type":"repository-file","url":"https://raw.githubusercontent.com/thedaviddias/Front-End-Checklist/e8d14d049010e2ce25afcd5e8609dfcbbe63e47e/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "Front-End Checklist is an open-source front-end quality system for
         humans and AI agents, with rules spanning accessibility, SEO, security,
         images, testing, privacy, and internationalization."

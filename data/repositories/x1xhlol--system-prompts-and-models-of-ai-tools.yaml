@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:54:59.070Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "learning-and-reference"
     state: "confirmed"
     technologies: []
     topics:
@@ -12,6 +12,7 @@ analysis:
       - "improve-developer-workflow"
       - "learn-and-reference"
   evidence:
+    - {"claim":"Primary purpose for the learning-and-reference category: A file collection of system prompts, tool descriptions, and model-related artifacts from a range of AI assistants and coding tools.","source_type":"repository-file","url":"https://raw.githubusercontent.com/x1xhlol/system-prompts-and-models-of-ai-tools/162db92f54d717d8ebd12292e155aeef32bb4b3c/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "The repository's maintained GitHub metadata describes a collection of
         AI-tool system prompts, internal tools, and model information covering
         multiple coding and assistant products."

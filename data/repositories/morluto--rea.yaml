@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: 2026-11-22T11:28:28Z
   classification:
-    primary_category: developer-tools
+    primary_category: "developer-tooling"
     state: confirmed
     technologies:
       - typescript
@@ -15,6 +15,7 @@ analysis:
     use_cases:
       - improve-developer-workflow
   evidence:
+    - {"claim":"Primary purpose for the developer-tooling category: A local software analysis toolkit exposing application and binary analysis to AI agents through MCP and to users through a CLI.","source_type":"repository-file","url":"https://raw.githubusercontent.com/morluto/rea/3d3e7db5b53329fa0a43c35cb26b9bfade0ee045/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: A local software analysis toolkit exposing application and binary
         analysis to AI agents through MCP and to users through a CLI.
       source_type: repository-file

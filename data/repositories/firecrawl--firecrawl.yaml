@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:29:26.248Z"
   classification:
-    primary_category: "backend-and-apis"
+    primary_category: "automation-and-tools"
     state: "provisional"
     technologies:
       - "typescript"
@@ -17,6 +17,7 @@ analysis:
       - "build-backend-services"
       - "manage-data"
   evidence:
+    - {"claim":"Primary purpose for the automation-and-tools category: A web-content toolkit with a local CLI and MCP server, a hosted API, and a separately deployable self-hosted server for extracting and using website content.","source_type":"repository-file","url":"https://raw.githubusercontent.com/firecrawl/firecrawl/3487d929360fa3544a18b2cdd92615f4d24ba1a3/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Firecrawl is an open-source web-context API for search, scraping,
         interaction, crawling, and agent-driven data gathering that produces
         Markdown and structured data for AI systems."

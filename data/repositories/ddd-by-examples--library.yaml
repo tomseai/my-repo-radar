@@ -1,11 +1,12 @@
 analysis:
   analyzed_at: 2026-11-22T11:28:03Z
   classification:
-    primary_category: documentation-and-learning
+    primary_category: "learning-and-reference"
     state: confirmed
     technologies:
       - java
     topics:
+      - "learning"
       - tutorials
       - reference
       - backend-development
@@ -13,6 +14,7 @@ analysis:
     use_cases:
       - learn-and-reference
   evidence:
+    - {"claim":"Primary purpose for the learning-and-reference category: An example public-library application illustrating domain-driven design from discovery through implementation and tests. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/ddd-by-examples/library/5225ff7a0f0c1e0751b91cdd64f925cd001d7555/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: An example public-library application illustrating domain-driven design
         from discovery through implementation and tests.
       source_type: repository-file

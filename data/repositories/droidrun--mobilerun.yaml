@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:29:18.627Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "automation-and-tools"
     state: "confirmed"
     technologies:
       - "python"
@@ -16,6 +16,7 @@ analysis:
       - "test-software"
       - "run-personal-or-team-tools"
   evidence:
+    - {"claim":"Primary purpose for the automation-and-tools category: A Python framework for LLM agents that control Android and iOS devices with mobile-native UI tools through a CLI, terminal UI, Docker, or Python API.","source_type":"repository-file","url":"https://raw.githubusercontent.com/droidrun/mobilerun/e34004270a9d7b68824b94a3a5ba6698cefea69d/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Mobilerun is a Python framework for LLM-agent control of Android and iOS
         devices through natural-language commands, with a CLI, extensible API,
         screenshot analysis, planning, and execution tracing."

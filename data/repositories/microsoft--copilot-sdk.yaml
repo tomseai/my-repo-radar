@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-11-22T12:25:03.789Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-frameworks"
     state: "confirmed"
     technologies:
       - "typescript"
@@ -19,6 +19,7 @@ analysis:
       - "build-ai-products"
       - "build-backend-services"
   evidence:
+    - {"claim":"Primary purpose for the agent-frameworks category: Multi-language SDKs for embedding the Microsoft Copilot agent runtime behind Copilot CLI into an application, with programmable sessions, tool invocation, and application-controlled workflows.","source_type":"repository-file","url":"https://raw.githubusercontent.com/microsoft/copilot-sdk/5378d2d47d357cf2d88791f283ec2a6b5b330f82/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: Multi-language SDKs for embedding the Microsoft Copilot agent runtime in
         applications. It exposes Copilot CLI's engine for programmatic planning,
         tool invocation, and file workflows.

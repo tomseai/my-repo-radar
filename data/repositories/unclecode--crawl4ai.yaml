@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:54:52.987Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "automation-and-tools"
     state: "provisional"
     technologies:
       - "python"
@@ -14,6 +14,7 @@ analysis:
       - "build-ai-products"
       - "manage-data"
   evidence:
+    - {"claim":"Primary purpose for the automation-and-tools category: A Python crawler and scraper that uses browser automation to turn web pages into LLM-ready Markdown or structured data for agents, RAG, and pipelines.","source_type":"repository-file","url":"https://raw.githubusercontent.com/unclecode/crawl4ai/67a717723f6413eeb5a5b14569aef8308f888adc/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Crawl4AI is an open-source, LLM-friendly web crawler and scraper for
         extracting and structuring web data, with asynchronous crawler APIs and
         content-filtering and Markdown-generation strategies."

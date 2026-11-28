@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:42:52.223Z"
   classification:
-    primary_category: "security-and-privacy"
+    primary_category: "security-and-safety"
     state: "confirmed"
     technologies:
       - "python"
@@ -13,6 +13,7 @@ analysis:
       - "secure-software"
       - "learn-and-reference"
   evidence:
+    - {"claim":"Primary purpose for the security-and-safety category: An independent, agentskills.io-format library of cybersecurity workflows for AI agents, spanning defensive, investigative, governance, and authorized offensive-security work.","source_type":"repository-file","url":"https://raw.githubusercontent.com/mukul975/Anthropic-Cybersecurity-Skills/54a798831d2266a3ca61ce68a7acb80b81160d57/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Anthropic Cybersecurity Skills is an open-source library of structured
         cybersecurity skills for AI agents, covering 29 security domains and
         mapping skills to MITRE ATT&CK, NIST CSF, MITRE ATLAS, D3FEND, NIST AI

@@ -7,7 +7,7 @@ research:
   researched_at: 2026-11-22T12:24:03.854Z
   confidence: high
 classification:
-  primary_category: data-and-databases
+  primary_category: "data-and-processing"
   topics:
     - databases
     - backend-development

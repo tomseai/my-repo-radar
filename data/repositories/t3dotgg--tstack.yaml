@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: 2026-11-22T12:00:00Z
   classification:
-    primary_category: ai-and-automation
+    primary_category: "agent-workflows"
     state: confirmed
     technologies:
       - python
@@ -15,6 +15,7 @@ analysis:
     use_cases:
       - improve-developer-workflow
   evidence:
+    - {"claim":"Primary purpose for the agent-workflows category: A collection of reusable coding-agent skills for reviewing changes and managing GitHub pull requests.","source_type":"repository-file","url":"https://raw.githubusercontent.com/t3dotgg/tstack/11e37a74d0a6868c121cd0910ab2b3bd9873b92a/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: A collection of reusable coding-agent skills for reviewing changes and
         managing GitHub pull requests.
       source_type: repository-file

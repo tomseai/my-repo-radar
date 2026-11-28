@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:42:45.408Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-workspaces"
     state: "provisional"
     technologies:
       - "python"
@@ -19,6 +19,7 @@ analysis:
       - "collaborate-on-work"
       - "secure-software"
   evidence:
+    - {"claim":"Primary purpose for the agent-workspaces category: An alpha open-source meta-harness and agent runtime that provides a common orchestration layer across coding-agent harnesses and custom agents, with collaborative sessions, sandbox targets, and configurable action and spend policies.","source_type":"repository-file","url":"https://raw.githubusercontent.com/omnigent-ai/omnigent/2f5296a8b63908538a18becea91e2fbfe6db801d/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "Omnigent is an open-source meta-harness that orchestrates multiple
         coding-agent harnesses and custom agents, with real-time collaboration,
         sandbox execution, and policies for agent actions and spend."

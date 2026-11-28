@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:42:42.415Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "context-and-memory"
     state: "provisional"
     technologies:
       - "python"
@@ -14,6 +14,7 @@ analysis:
     use_cases:
       - "build-ai-products"
   evidence:
+    - {"claim":"Primary purpose for the context-and-memory category: An AI-agent memory layer with Python and Node SDKs for extracting, storing, and retrieving persistent user, session, and agent context, plus optional self-hosted, CLI, and managed-platform deployment paths.","source_type":"repository-file","url":"https://raw.githubusercontent.com/mem0ai/mem0/fff8a6472512d1bc1a4bccab8c645b65a1df7fe5/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Mem0 is a memory layer for AI agents that includes SDKs, integrations, a
         CLI, and agent plugins; its README describes a memory algorithm for
         persistent retrieval in agent workflows."

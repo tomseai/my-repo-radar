@@ -8,7 +8,7 @@ research:
   confidence: high
 
 classification:
-  primary_category: devops-and-cloud
+  primary_category: "infrastructure-and-ops"
   topics:
     - frameworks
     - cli

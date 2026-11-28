@@ -7,7 +7,7 @@ research:
   researched_at: 2026-11-22T12:23:53.776Z
   confidence: high
 classification:
-  primary_category: application-frameworks
+  primary_category: "frontend-and-ui"
   topics:
     - terminal
     - tui

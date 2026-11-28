@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:46:10.149Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-workflows"
     state: "provisional"
     technologies:
       - "python"
@@ -13,6 +13,7 @@ analysis:
       - "improve-developer-workflow"
       - "collaborate-on-work"
   evidence:
+    - {"claim":"Primary purpose for the agent-workflows category: A persistent, file-based planning skill for AI coding agents that keeps plans, findings, and progress on disk to survive context loss, compaction, and interrupted sessions.","source_type":"repository-file","url":"https://raw.githubusercontent.com/OthmanAdi/planning-with-files/0d840dc9a48892a72d762a4295f7a59e56a112bd/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Planning with Files is a skill for persistent, file-based planning in
         long-running agent tasks, with markdown plans, a completion gate, and
         disk-based shared state; it supports the Agent Skills specification and

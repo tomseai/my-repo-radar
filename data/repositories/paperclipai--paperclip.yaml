@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:46:10.149Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-workspaces"
     state: "provisional"
     technologies:
       - "typescript"
@@ -16,6 +16,7 @@ analysis:
       - "collaborate-on-work"
       - "run-personal-or-team-tools"
   evidence:
+    - {"claim":"Primary purpose for the agent-workspaces category: A self-hosted Node.js server and React control plane for coordinating teams of AI agents around company goals, tasks, budgets, governance, and operational visibility.","source_type":"repository-file","url":"https://raw.githubusercontent.com/paperclipai/paperclip/7671e0cf0d718351f3b0c4d6a7d33df9867ffb8a/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Paperclip is an open-source Node.js server and React UI for
         orchestrating teams of AI agents, assigning goals, and tracking work and
         costs through a dashboard with organizational, budget, and coordination

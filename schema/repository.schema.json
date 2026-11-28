@@ -143,13 +143,8 @@
         "state": { "enum": ["unclassified", "provisional", "confirmed"] },
         "primary_category": {
           "type": ["string", "null"],
-          "enum": [
-            null, "ai-and-automation", "application-frameworks", "frontend-and-design",
-            "backend-and-apis", "data-and-databases", "devops-and-cloud",
-            "developer-tools", "security-and-privacy", "testing-and-quality",
-            "collaboration-and-productivity", "documentation-and-learning",
-            "platforms-and-applications", "systems-and-infrastructure", "other"
-          ]
+          "minLength": 1,
+          "description": "A value from data/taxonomy.yaml primary_categories, or null before classification; membership is checked by catalog validation."
         },
         "topics": { "$ref": "#/$defs/uniqueStrings" },
         "use_cases": { "$ref": "#/$defs/uniqueStrings" },

@@ -7,7 +7,7 @@ research:
   researched_at: 2026-07-20T00:19:58.981+02:00
   confidence: medium
 classification:
-  primary_category: frontend-and-design
+  primary_category: "frontend-and-ui"
   topics:
     - web
     - frontend-development

@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:54:52.987Z"
   classification:
-    primary_category: "security-and-privacy"
+    primary_category: "security-and-safety"
     state: "provisional"
     technologies:
       - "typescript"
@@ -16,6 +16,7 @@ analysis:
       - "secure-software"
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the security-and-safety category: An agent-powered vulnerability-scanning CLI that combines matcher-based candidate discovery with AI investigation, finding revalidation, and report export for application codebases.","source_type":"repository-file","url":"https://raw.githubusercontent.com/vercel-labs/deepsec/9444b896ca60eb399f9cebaea0bef61655781d42/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Deepsec is a coding-agent-powered security harness for scanning
         repositories, processing and revalidating potential findings, and
         exporting results; its documentation includes change-review and

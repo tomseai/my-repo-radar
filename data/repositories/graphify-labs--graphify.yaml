@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:34:27.249Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "context-and-memory"
     state: "confirmed"
     technologies:
       - "python"
@@ -13,6 +13,7 @@ analysis:
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the context-and-memory category: A Python CLI and coding-assistant skill that maps code and selected project materials into a traversable knowledge graph, then supports focused query, path, explanation, report, and visual-graph workflows over that output.","source_type":"repository-file","url":"https://raw.githubusercontent.com/Graphify-Labs/graphify/3671f31124fdb1de4ec4e485b1bcd7059726a5f3/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Graphify is an AI coding assistant skill and CLI that maps code and
         other project material into a queryable knowledge graph, with local
         tree-sitter parsing for code and integrations for multiple coding

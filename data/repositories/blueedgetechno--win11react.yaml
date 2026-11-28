@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:25:35.208Z"
   classification:
-    primary_category: "frontend-and-design"
+    primary_category: "frontend-and-ui"
     state: "provisional"
     technologies:
       - "javascript"
@@ -13,6 +13,7 @@ analysis:
     use_cases:
       - "design-interfaces"
   evidence:
+    - {"claim":"Primary purpose for the frontend-and-ui category: An archived React web application that recreates a Windows 11-like desktop experience in the browser, with desktop controls, windowed sample apps, themes, and an optional packaged desktop build; it is not a Microsoft operating system or cloud PC.","source_type":"repository-file","url":"https://raw.githubusercontent.com/blueedgetechno/win11React/afb02e797106c208314abbf837ec11bf50da9d62/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Win11React is an open-source web recreation of the Windows 11 desktop
         experience, built with React, CSS/SCSS, JavaScript, and Redux; its
         README states that it is not a Microsoft operating system or cloud PC."

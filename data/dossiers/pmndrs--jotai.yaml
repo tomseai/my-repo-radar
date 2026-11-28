@@ -7,7 +7,7 @@ research:
   researched_at: 2026-11-22T12:23:16.623661+00:00
   confidence: high
 classification:
-  primary_category: application-frameworks
+  primary_category: "frontend-and-ui"
   topics:
     - web
     - frontend-development

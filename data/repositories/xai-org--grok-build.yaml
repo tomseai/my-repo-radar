@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:54:59.070Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "coding-agents"
     state: "confirmed"
     technologies:
       - "rust"
@@ -13,6 +13,7 @@ analysis:
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the coding-agents category: A Rust terminal coding agent distributed as the grok CLI and full-screen TUI, with codebase-aware editing, shell execution, web search, long-running task management, and interactive, scripted, or ACP editor-integrated modes.","source_type":"repository-file","url":"https://raw.githubusercontent.com/xai-org/grok-build/2bdd1d6a6369de0e8c68132ea4539e9abd9e14a8/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "Grok Build is a terminal-based AI coding agent with a full-screen TUI
         that understands codebases, edits files, executes shell commands,
         searches the web, and supports interactive and headless operation."

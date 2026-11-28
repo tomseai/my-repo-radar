@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:51:54.008Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "agent-workspaces"
     state: "provisional"
     technologies:
       - "typescript"
@@ -14,6 +14,7 @@ analysis:
       - "improve-developer-workflow"
       - "run-personal-or-team-tools"
   evidence:
+    - {"claim":"Primary purpose for the agent-workspaces category: A local-first application that wraps supported coding-agent CLIs, persists their sessions through a hub, and lets users monitor, message, and approve work remotely from native mobile apps, a web PWA, or Telegram Mini App without restarting a session.","source_type":"repository-file","url":"https://raw.githubusercontent.com/tiann/hapi/201042a67a9086d75b2efd3bb9bcd6ee0758f633/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "HAPI runs supported coding-agent sessions locally while providing remote
         control through a web interface, PWA, or Telegram mini app, with session
         handoff, terminal access, and encrypted relay support."

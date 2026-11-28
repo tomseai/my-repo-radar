@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:47:51.088Z"
   classification:
-    primary_category: "backend-and-apis"
+    primary_category: "model-access"
     state: "provisional"
     technologies:
       - "typescript"
@@ -15,6 +15,7 @@ analysis:
       - "build-backend-services"
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the model-access category: A local API proxy and dashboard connecting coding clients to Anthropic Claude through the Claude Agent SDK and, in preview, Google Antigravity through the signed-in agy CLI.","source_type":"repository-file","url":"https://raw.githubusercontent.com/rynfar/meridian/2025381a2bc5df9d2bf166d5764de2a475ad30b1/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "Meridian bridges the Claude Agent SDK to standard Anthropic and
         OpenAI-compatible APIs through a local HTTP proxy, with sessions,
         streaming, concurrent use, profiles, multimodal input, and optional

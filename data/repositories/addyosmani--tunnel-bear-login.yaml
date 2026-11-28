@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:20:28.937Z"
   classification:
-    primary_category: "frontend-and-design"
+    primary_category: "frontend-and-ui"
     state: "provisional"
     technologies:
       - "typescript"
@@ -11,6 +11,7 @@ analysis:
     use_cases:
       - "design-interfaces"
   evidence:
+    - {"claim":"Primary purpose for the frontend-and-ui category: An educational React recreation of a TunnelBear-inspired login form with a bear animation that responds to email and password-field interactions.","source_type":"repository-file","url":"https://raw.githubusercontent.com/addyosmani/tunnel-bear-login/20350e012bd7f0665962a460a07dff8bfc058494/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "Tunnel Bear Login Animation is an educational React, TypeScript,
         Tailwind CSS, and Vite recreation of an animated login form, including
         input-responsive bear animations."

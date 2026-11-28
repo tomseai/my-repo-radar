@@ -6,7 +6,7 @@ analysis:
     why_useful: "Markdown remains the source for portable interactive maps. Multiple embedding and export options suit both readers and developers."
   classification:
     state: "confirmed"
-    primary_category: "collaboration-and-productivity"
+    primary_category: "productivity-and-content"
     topics:
       - "visualization"
       - "documentation"
@@ -20,6 +20,7 @@ analysis:
       - "typescript"
       - "nodejs"
   evidence:
+    - {"claim":"Primary purpose for the productivity-and-content category: A set of tools and libraries that turn Markdown headings and lists into interactive mind maps for the web, applications, and command line.","source_type":"repository-file","url":"https://raw.githubusercontent.com/markmap/markmap/9fc5493cf7939e7f266fd26ef4e5d234c2557a6d/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - {"claim":"A set of tools and libraries that turn Markdown headings and lists into interactive mind maps for the web, applications, and command line. Fold, pan, and zoom branches with notes in popovers; Themes, layouts, rich Markdown content, and document-level options; SVG and canvas renderers with SVG and PNG export; CLI produces offline HTML or image output; Web component and modular parsing, rendering, and viewing packages Includes a browser editor and VS Code integration.","source_type":"repository-file","url":"https://raw.githubusercontent.com/markmap/markmap/9fc5493cf7939e7f266fd26ef4e5d234c2557a6d/README.md","checked_at":"2026-11-28","confidence":"high"}
     - {"claim":"The tooling uses TypeScript and requires Node.js 22 or newer.","source_type":"repository-file","url":"https://raw.githubusercontent.com/markmap/markmap/9fc5493cf7939e7f266fd26ef4e5d234c2557a6d/package.json","checked_at":"2026-11-28","confidence":"high"}
     - {"claim":"The latest stable release API reports v1.1.0 published 2026-11-10; retained Atom and package sources instead name v1.1.1, requiring release recheck.","source_type":"release","url":"https://api.github.com/repos/markmap/markmap/releases/latest","checked_at":"2026-11-28","confidence":"medium"}

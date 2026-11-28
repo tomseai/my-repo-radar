@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: 2026-09-16T15:45:00.000Z
   classification:
-    primary_category: ai-and-automation
+    primary_category: "agent-workspaces"
     state: confirmed
     technologies:
       - typescript
@@ -28,6 +28,7 @@ analysis:
       - run-personal-or-team-tools
       - secure-software
   evidence:
+    - {"claim":"Primary purpose for the agent-workspaces category: A self-hostable workspace for AI coworkers that connects built-in or external AG-UI agents to governed browser, file, shell, and tool access, with desktop and Kubernetes deployment.","source_type":"repository-file","url":"https://raw.githubusercontent.com/CopilotKit/OpenBot/3aca90a6f0635f54d4d704a76c708e786587613a/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: A self-hosted template for governed AI coworkers with isolated computers,
         AG-UI agents, tools, and audit trails.
       source_type: repository-file

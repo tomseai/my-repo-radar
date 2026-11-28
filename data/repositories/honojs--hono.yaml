@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:34:18.967Z"
   classification:
-    primary_category: "application-frameworks"
+    primary_category: "backend-and-services"
     state: "provisional"
     technologies:
       - "typescript"
@@ -13,6 +13,7 @@ analysis:
       - "build-web-applications"
       - "build-backend-services"
   evidence:
+    - {"claim":"Primary purpose for the backend-and-services category: A small TypeScript web framework built on Web Standards for defining HTTP applications and middleware that can run across edge, serverless, and JavaScript server runtimes including Cloudflare Workers, Deno, Bun, AWS Lambda, and Node.js.","source_type":"repository-file","url":"https://raw.githubusercontent.com/honojs/hono/cd50668335738d170ecd03e783f2f2d5317b95d6/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Hono is a TypeScript web framework built on Web Standards that runs
         across JavaScript runtimes including Cloudflare Workers, Deno, Bun, AWS
         Lambda, and Node.js."

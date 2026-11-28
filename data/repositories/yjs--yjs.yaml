@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: 2026-08-15T13:30:00.000Z
   classification:
-    primary_category: collaboration-and-productivity
+    primary_category: "data-and-processing"
     state: confirmed
     technologies:
       - javascript
@@ -16,6 +16,7 @@ analysis:
       - build-web-applications
       - collaborate-on-work
   evidence:
+    - {"claim":"Primary purpose for the data-and-processing category: A high-performance CRDT framework with shared data types for building collaborative and local-first applications across arbitrary network providers.","source_type":"repository-file","url":"https://raw.githubusercontent.com/yjs/yjs/ee37f0a0e23a7c3e14531bae335d439e54c743e6/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: A network-independent CRDT library for collaborative and local-first
         applications.
       source_type: repository-file

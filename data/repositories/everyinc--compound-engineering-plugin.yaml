@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:29:26.248Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-workflows"
     state: "provisional"
     technologies: []
     topics:
@@ -14,6 +14,7 @@ analysis:
       - "improve-developer-workflow"
       - "collaborate-on-work"
   evidence:
+    - {"claim":"Primary purpose for the agent-workflows category: A cross-harness plugin of coding-agent skills that structures engineering work around requirements, implementation planning, execution, review, and reusable solution notes.","source_type":"repository-file","url":"https://raw.githubusercontent.com/EveryInc/compound-engineering-plugin/58d1a83d9207c96c9fb4934589b8b5967849dfdb/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Compound Engineering is a cross-harness plugin of AI skills for
         planning, implementation, review, worktrees, testing, pull requests, and
         documenting reusable engineering learnings."

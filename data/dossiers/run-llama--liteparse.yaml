@@ -7,7 +7,7 @@ research:
   researched_at: 2026-11-22T12:23:57.992Z
   confidence: high
 classification:
-  primary_category: data-and-databases
+  primary_category: "document-and-media"
   topics:
     - cli
     - document-processing

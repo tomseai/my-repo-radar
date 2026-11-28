@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:38:35.087Z"
   classification:
-    primary_category: "backend-and-apis"
+    primary_category: "model-access"
     state: "provisional"
     technologies:
       - "go"
@@ -15,6 +15,7 @@ analysis:
       - "build-backend-services"
       - "ship-and-operate-software"
   evidence:
+    - {"claim":"Primary purpose for the model-access category: A high-performance AI gateway that exposes a single OpenAI-compatible API across many model providers, with routing, fallback, load balancing, caching, governance, and observability features.","source_type":"repository-file","url":"https://raw.githubusercontent.com/maximhq/bifrost/cae639c53141785bf0f21c32c135941c86e1026a/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Bifrost is a high-performance AI gateway that exposes a single
         OpenAI-compatible API for more than 23 providers and includes fallback,
         load balancing, caching, governance, and observability features."

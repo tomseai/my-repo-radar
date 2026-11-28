@@ -7,8 +7,9 @@ research:
   researched_at: 2026-07-20T00:19:16.532+02:00
   confidence: high
 classification:
-  primary_category: documentation-and-learning
+  primary_category: "learning-and-reference"
   topics:
+    - "learning"
     - ai-agents
     - task-planning
     - agent-memory

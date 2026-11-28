@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:42:52.223Z"
   classification:
-    primary_category: "application-frameworks"
+    primary_category: "frontend-and-ui"
     state: "confirmed"
     technologies:
       - "typescript"
@@ -14,6 +14,7 @@ analysis:
       - "build-ai-products"
       - "build-web-applications"
   evidence:
+    - {"claim":"Primary purpose for the frontend-and-ui category: A specification and TypeScript SDK for delivering interactive HTML views from MCP tools so compliant chat clients can render forms, charts, dashboards, and other embedded interfaces inline in a conversation.","source_type":"repository-file","url":"https://raw.githubusercontent.com/modelcontextprotocol/ext-apps/ea3e9d0e624a20bc1c51310292f09d9b8ed17161/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "MCP Apps is a specification and TypeScript SDK for building interactive
         user interfaces for MCP tools that render inline in compliant chat
         clients, with packages for application, React, host, and MCP server

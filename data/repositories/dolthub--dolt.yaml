@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:29:18.627Z"
   classification:
-    primary_category: "data-and-databases"
+    primary_category: "data-and-processing"
     state: "confirmed"
     technologies:
       - "go"
@@ -14,6 +14,7 @@ analysis:
       - "manage-data"
       - "build-backend-services"
   evidence:
+    - {"claim":"Primary purpose for the data-and-processing category: A Go SQL database that versions tables and schema with Git-like cloning, branching, merging, diffing, commits, and remotes, exposed through both a command-line client and a MySQL-compatible server.","source_type":"repository-file","url":"https://raw.githubusercontent.com/dolthub/dolt/1dc4f710c87b75f8560d168e8df4fd2bd391834f/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Dolt is a Go SQL database with MySQL-compatible server and client
         interfaces that applies Git-like clone, branch, merge, diff, commit,
         push, and pull operations to tables and schema."

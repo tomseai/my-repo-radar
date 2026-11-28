@@ -9,7 +9,7 @@ research:
   confidence: high
 
 classification:
-  primary_category: developer-tools
+  primary_category: "agent-workspaces"
   topics:
     - ai-agents
     - coding-agents

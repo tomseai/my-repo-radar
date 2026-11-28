@@ -6,7 +6,7 @@ analysis:
     why_useful: "Explicit independent verification and machine-readable verdicts. Coverage tracking supports additive audits over repeated runs."
   classification:
     state: "confirmed"
-    primary_category: "security-and-privacy"
+    primary_category: "security-and-safety"
     topics:
       - "security"
       - "agent-skills"
@@ -18,6 +18,7 @@ analysis:
     technologies:
       - "nodejs"
   evidence:
+    - {"claim":"Primary purpose for the security-and-safety category: A coding-agent skill for multi-phase security audits, using isolated agents to investigate, verify, and report source-grounded findings.","source_type":"repository-file","url":"https://raw.githubusercontent.com/cloudflare/security-audit-skill/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/README.md","checked_at":"2026-11-28","confidence":"high"}
     - {"claim":"A coding-agent skill for multi-phase security audits, using isolated agents to investigate, verify, and report source-grounded findings. Reconnaissance and a coverage ledger guide isolated hunting agents; Fresh verifiers challenge candidates and independently check final records; Structured findings distinguish confirmed, unresolved, and rejected candidates; Validators check findings and coverage ledgers; Later runs reuse and revalidate prior evidence to target gaps Requires a coding agent with tool use and parallel subagents, plus Node.js validators.","source_type":"repository-file","url":"https://raw.githubusercontent.com/cloudflare/security-audit-skill/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/README.md","checked_at":"2026-11-28","confidence":"high"}
 curation:
   confidence: null

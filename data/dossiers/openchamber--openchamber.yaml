@@ -7,7 +7,7 @@ research:
   researched_at: 2026-11-22T12:21:33.593Z
   confidence: high
 classification:
-  primary_category: developer-tools
+  primary_category: "agent-workspaces"
   topics:
     - coding-agents
     - ai-agents

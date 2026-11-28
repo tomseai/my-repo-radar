@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:47:51.088Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "context-and-memory"
     state: "provisional"
     technologies:
       - "typescript"
@@ -16,6 +16,7 @@ analysis:
       - "build-ai-products"
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the context-and-memory category: A persistent memory service for coding agents that captures session activity, stores and consolidates it through a local engine, and returns selected context through hooks, MCP, and a local REST API for future sessions and compatible clients.","source_type":"repository-file","url":"https://raw.githubusercontent.com/rohitg00/agentmemory/5c9e2e698bda138dcb7de50ee4dd3260ee4fb8eb/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "AgentMemory captures coding-agent actions, compresses them into
         searchable persistent memory, and supplies relevant context in later
         sessions through hooks, MCP, or a REST API; it uses a local

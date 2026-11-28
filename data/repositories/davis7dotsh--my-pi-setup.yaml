@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:29:18.627Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "agent-workflows"
     state: "confirmed"
     technologies: []
     topics:
@@ -12,6 +12,7 @@ analysis:
       - "improve-developer-workflow"
       - "learn-and-reference"
   evidence:
+    - {"claim":"Primary purpose for the agent-workflows category: An opinionated TypeScript configuration and extension collection for the Pi coding agent, adding search and scraping, background terminals, subagents, workflows, interactive questions, file search, and terminal UI customization.","source_type":"repository-file","url":"https://raw.githubusercontent.com/davis7dotsh/my-pi-setup/5a0863f442402aa35cb0830805d67639957c7172/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "my-pi-setup is a personal Pi-agent configuration that adds Firecrawl
         search and scraping tools, subagents, workflows, a user-question tool, a
         custom status bar, and theme preferences."

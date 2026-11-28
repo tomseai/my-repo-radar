@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:25:34.538Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "agent-workflows"
     state: "confirmed"
     technologies: []
     topics:
@@ -12,6 +12,7 @@ analysis:
       - "improve-developer-workflow"
       - "learn-and-reference"
   evidence:
+    - {"claim":"Primary purpose for the agent-workflows category: A Claude Code starter-configuration repository that combines CLAUDE.md memory templates, hooks, subagents, slash commands, MCP guidance, and Git-worktree recipes for customizable AI-assisted project workflows.","source_type":"repository-file","url":"https://raw.githubusercontent.com/centminmod/my-claude-code-setup/c0e75920b4552e3e3d2c6878fe7b13b049910d6b/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "My Claude Code Setup provides starter settings, CLAUDE.md memory-bank
         templates, hooks, slash commands, plugin guidance, and Git-worktree
         workflow instructions for Claude Code projects."

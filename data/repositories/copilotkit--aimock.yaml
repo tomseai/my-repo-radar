@@ -12,6 +12,7 @@ analysis:
       - "test-software"
       - "build-ai-products"
   evidence:
+    - {"claim":"Primary purpose for the testing-and-quality category: A zero-dependency TypeScript mock server and library for exercising AI application integrations without calling their live dependencies.","source_type":"repository-file","url":"https://raw.githubusercontent.com/CopilotKit/aimock/53521a2dce814d27fc67818a63f557da4f64e64f/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "aimock is a zero-dependency TypeScript package for mocking AI
         application dependencies, including LLM APIs, MCP tools, A2A agents,
         AG-UI streams, vector databases, search, reranking, and moderation."

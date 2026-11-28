@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:42:45.408Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "agent-workspaces"
     state: "provisional"
     technologies:
       - "typescript"
@@ -18,6 +18,7 @@ analysis:
       - "improve-developer-workflow"
       - "collaborate-on-work"
   evidence:
+    - {"claim":"Primary purpose for the agent-workspaces category: A cross-device interface for OpenCode coding-agent sessions, with desktop, mobile-first web/PWA, CLI, and VS Code experiences plus Git-aware and multi-agent workflows.","source_type":"repository-file","url":"https://raw.githubusercontent.com/openchamber/openchamber/30c70496a5ca0105e04e60a783964576973edc8f/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "OpenChamber is a desktop, browser, and phone interface for OpenCode that
         supports diff review, agent management, development servers, Git
         workflows, remote access, and parallel agent runs."

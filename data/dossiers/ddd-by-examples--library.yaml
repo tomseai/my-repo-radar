@@ -7,8 +7,8 @@ research:
   researched_at: 2026-11-22T11:28:03Z
   confidence: high
 classification:
-  primary_category: documentation-and-learning
-  topics: [tutorials, reference, backend-development, testing]
+  primary_category: "learning-and-reference"
+  topics: ["learning","tutorials","reference","backend-development","testing"]
 project:
   name: DDD by Examples Library
   kind: application

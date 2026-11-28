@@ -8,7 +8,7 @@ research:
   confidence: medium
 
 classification:
-  primary_category: backend-and-apis
+  primary_category: "backend-and-services"
   topics:
     - payments
     - backend-development

@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: 2026-08-15T13:30:00.000Z
   classification:
-    primary_category: developer-tools
+    primary_category: "agent-workspaces"
     state: confirmed
     technologies:
       - rust
@@ -18,6 +18,7 @@ analysis:
       - improve-developer-workflow
       - run-personal-or-team-tools
   evidence:
+    - {"claim":"Primary purpose for the agent-workspaces category: A Rust terminal workspace and runtime for coding agents that preserves real processes, displays agent state, and exposes CLI and socket controls for coordination.","source_type":"repository-file","url":"https://raw.githubusercontent.com/herdrdev/herdr/e8d7d9705a7a2c89cef4dd42079379f05685af87/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: A persistent terminal runtime and multiplexer for supervising and
         coordinating coding agents.
       source_type: repository-file

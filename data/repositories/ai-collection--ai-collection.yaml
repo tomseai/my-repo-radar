@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:18:32.604Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "learning-and-reference"
     state: "confirmed"
     technologies: []
     topics:
@@ -9,6 +9,7 @@ analysis:
     use_cases:
       - "learn-and-reference"
   evidence:
+    - {"claim":"Primary purpose for the learning-and-reference category: A large, hand-picked Markdown directory of generative-AI applications, organized into categories ranging from agents, coding, and chatbots to creative, business, research, and productivity tools.","source_type":"repository-file","url":"https://raw.githubusercontent.com/ai-collection/ai-collection/70439056f2acf434766e69342dd3acef009e77e3/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "AI Collection is a hand-picked, categorized list of generative-AI
         applications covering areas such as agents, chatbots, coding assistants,
         and workflow automation."

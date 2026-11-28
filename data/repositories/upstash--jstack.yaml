@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:54:52.987Z"
   classification:
-    primary_category: "application-frameworks"
+    primary_category: "backend-and-services"
     state: "provisional"
     technologies:
       - "typescript"
@@ -13,6 +13,7 @@ analysis:
       - "build-web-applications"
       - "build-backend-services"
   evidence:
+    - {"claim":"Primary purpose for the backend-and-services category: A type-safe application stack for building lightweight end-to-end Next.js applications with a Hono server layer and React client support.","source_type":"repository-file","url":"https://raw.githubusercontent.com/upstash/jstack/4c241093d6beb4a9ffcb2863439af87355f70327/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "JStack is a stack for building fast, lightweight, end-to-end type-safe
         Next.js applications, built on Next.js, Hono, Tailwind, and Drizzle
         ORM."

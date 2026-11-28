@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: 2026-11-22T11:28:03Z
   classification:
-    primary_category: developer-tools
+    primary_category: "developer-tooling"
     state: confirmed
     technologies:
       - typescript
@@ -14,6 +14,7 @@ analysis:
       - design-interfaces
       - improve-developer-workflow
   evidence:
+    - {"claim":"Primary purpose for the developer-tooling category: A modeling language and toolchain for generating software architecture diagrams from a textual model.","source_type":"repository-file","url":"https://raw.githubusercontent.com/likec4/likec4/f3362dac2ba35f36a89df05d22a786fd9aa90706/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: A modeling language and toolchain for generating software architecture
         diagrams from a textual model.
       source_type: repository-file

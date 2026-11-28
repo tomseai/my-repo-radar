@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:25:34.538Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "ai-assistants"
     state: "confirmed"
     technologies:
       - "python"
@@ -16,6 +16,7 @@ analysis:
       - "build-ai-products"
       - "run-personal-or-team-tools"
   evidence:
+    - {"claim":"Primary purpose for the ai-assistants category: A self-hostable super-agent harness and application for long-running work, combining a lead agent with scoped sub-agents, persistent memory, configurable skills and tools, and sandbox-aware file and command work.","source_type":"repository-file","url":"https://raw.githubusercontent.com/bytedance/deer-flow/53e6042c290dd37759efc7535fa9fcef02ad64d3/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "DeerFlow 2.0 is an open-source super-agent harness that orchestrates
         sub-agents, memory, sandboxes, and extensible skills, with Python,
         Node.js, and Docker-based setup options."

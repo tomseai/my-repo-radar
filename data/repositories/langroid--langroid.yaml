@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:38:35.547Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-frameworks"
     state: "confirmed"
     technologies:
       - "python"
@@ -12,6 +12,7 @@ analysis:
     use_cases:
       - "build-ai-products"
   evidence:
+    - {"claim":"Primary purpose for the agent-frameworks category: A Python framework for building LLM applications through first-class agents and tasks that exchange messages, delegate sub-tasks, use typed tools and vector stores, and support multi-agent workflows with local or remote language models.","source_type":"repository-file","url":"https://raw.githubusercontent.com/langroid/langroid/7aa8490578aa2a6cfe5b07b2384f6dc09bc688fe/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Langroid is a Python framework for building LLM-powered applications
         with agents, tasks, optional models, vector stores, and tools that
         communicate to solve problems, including multi-agent workflows."

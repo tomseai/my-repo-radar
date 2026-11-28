@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: 2026-08-15T13:30:00.000Z
   classification:
-    primary_category: ai-and-automation
+    primary_category: "agent-workflows"
     state: confirmed
     technologies:
       - javascript
@@ -20,6 +20,7 @@ analysis:
       - improve-developer-workflow
       - test-software
   evidence:
+    - {"claim":"Primary purpose for the agent-workflows category: A collection of nine focused agent skills for planning and implementing changes, reviewing code and tests, using Git worktrees, and producing slides, images, or technical wikis.","source_type":"repository-file","url":"https://raw.githubusercontent.com/maxedapps/agent-skills/469637126b43f66a8b314251c6240bb78a0335b5/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: A portable catalog of seventeen skills covering the coding-agent
         development workflow.
       source_type: repository-file

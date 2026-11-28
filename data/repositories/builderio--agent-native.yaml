@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:25:35.208Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "agent-frameworks"
     state: "provisional"
     technologies:
       - "typescript"
@@ -15,6 +15,7 @@ analysis:
       - "build-web-applications"
       - "build-backend-services"
   evidence:
+    - {"claim":"Primary purpose for the agent-frameworks category: A TypeScript framework for building agent-centric applications whose actions can be exposed through UI, agent, HTTP, MCP, A2A, and CLI surfaces.","source_type":"repository-file","url":"https://raw.githubusercontent.com/BuilderIO/agent-native/6d92e0a879d1bda55e2325e4f6fb6577bbb9b623/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "Agent-Native is an open-source TypeScript framework for agentic
         applications, with reusable actions exposed to UI, agents, HTTP, MCP,
         A2A, and CLI, plus an agent runtime for tools, skills, memory, jobs,

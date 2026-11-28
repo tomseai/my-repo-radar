@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:18:32.604Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "frontend-and-ui"
     state: "confirmed"
     technologies:
       - "typescript"
@@ -14,6 +14,7 @@ analysis:
       - "build-ai-products"
       - "build-web-applications"
   evidence:
+    - {"claim":"Primary purpose for the frontend-and-ui category: An open event-based protocol and reference implementation for connecting AI-agent backends to interactive user-facing applications.","source_type":"repository-file","url":"https://raw.githubusercontent.com/ag-ui-protocol/ag-ui/c31e1e819e3a3c3b4af14add04f5b9a9a0208cae/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "AG-UI is an open event-based protocol and reference implementation for
         connecting AI-agent backends to user-facing applications, including
         streaming, state synchronization, and frontend tool integration."

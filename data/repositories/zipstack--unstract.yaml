@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:54:59.070Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "document-and-media"
     state: "confirmed"
     technologies:
       - "django"
@@ -19,6 +19,7 @@ analysis:
       - "build-ai-products"
       - "manage-data"
   evidence:
+    - {"claim":"Primary purpose for the document-and-media category: A self-hostable LLM document-processing platform that turns documents into structured JSON through natural-language extraction prompts, APIs, and ETL workflows.","source_type":"repository-file","url":"https://raw.githubusercontent.com/Zipstack/unstract/2bbe27eb4decff0d6e9fb3029efe3dd627ce4703/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Unstract uses LLMs to extract structured JSON from unstructured
         documents, offering natural-language extraction schemas, API
         deployments, ETL pipelines, an MCP server, and local Docker deployment."

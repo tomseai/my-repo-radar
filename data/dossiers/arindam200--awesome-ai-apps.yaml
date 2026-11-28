@@ -9,8 +9,9 @@ research:
   confidence: high
 
 classification:
-  primary_category: documentation-and-learning
+  primary_category: "learning-and-reference"
   topics:
+    - "learning"
     - ai-agents
     - llms
     - mcp

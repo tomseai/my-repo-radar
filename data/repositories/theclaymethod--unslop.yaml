@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: 2026-11-22T12:00:00Z
   classification:
-    primary_category: ai-and-automation
+    primary_category: "productivity-and-content"
     state: confirmed
     technologies: []
     topics:
@@ -11,6 +11,7 @@ analysis:
     use_cases:
       - improve-developer-workflow
   evidence:
+    - {"claim":"Primary purpose for the productivity-and-content category: An agent writing skill and standalone scanners for identifying formulaic prose, rewriting drafts, and learning a supplied voice.","source_type":"repository-file","url":"https://raw.githubusercontent.com/theclaymethod/unslop/0f4a07f5ca8bb400b4d4450b00d67c6e4a30b85a/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: An agent writing skill and standalone scanners for identifying formulaic
         prose, rewriting drafts, and learning a supplied voice.
       source_type: repository-file

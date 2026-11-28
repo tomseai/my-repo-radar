@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: 2026-11-22T12:00:00Z
   classification:
-    primary_category: ai-and-automation
+    primary_category: "agent-workflows"
     state: confirmed
     technologies: []
     topics:
@@ -13,6 +13,7 @@ analysis:
       - improve-developer-workflow
       - test-software
   evidence:
+    - {"claim":"Primary purpose for the agent-workflows category: An agent skill prescribing disciplined software engineering practices and companion quality gates for coding work.","source_type":"repository-file","url":"https://raw.githubusercontent.com/unclebob/ub-mode/3da62bf3fcfd2034de41f30d920d2739e566171f/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: An agent skill prescribing disciplined software engineering practices and
         companion quality gates for coding work.
       source_type: repository-file

@@ -7,7 +7,7 @@ research:
   researched_at: 2026-11-22T12:23:40.096Z
   confidence: medium
 classification:
-  primary_category: ai-and-automation
+  primary_category: "agent-workspaces"
   topics:
     - coding-agents
     - agent-orchestration

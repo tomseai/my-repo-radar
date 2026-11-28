@@ -7,7 +7,7 @@ research:
   researched_at: 2026-11-22T12:24:50.510Z
   confidence: high
 classification:
-  primary_category: systems-and-infrastructure
+  primary_category: "infrastructure-and-ops"
   topics:
     - tui
     - terminal

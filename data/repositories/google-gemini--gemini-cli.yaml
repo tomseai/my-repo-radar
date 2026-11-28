@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:34:27.249Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "coding-agents"
     state: "confirmed"
     technologies:
       - "typescript"
@@ -15,6 +15,7 @@ analysis:
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the coding-agents category: An open-source terminal AI agent that connects Gemini models to codebases, file operations, shell commands, web fetching, Google Search grounding, and Model Context Protocol tools for interactive or scripted developer work.","source_type":"repository-file","url":"https://raw.githubusercontent.com/google-gemini/gemini-cli/eecccfcd5aff25de5e78135ca20f7abe3f566955/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Gemini CLI is an open-source terminal AI agent for Gemini that provides
         code understanding and generation, file and shell tools, MCP
         extensibility, and scripted workflow automation."

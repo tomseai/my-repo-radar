@@ -7,8 +7,9 @@ research:
   researched_at: 2026-11-22T12:25:51.004Z
   confidence: high
 classification:
-  primary_category: documentation-and-learning
+  primary_category: "learning-and-reference"
   topics:
+    - "learning"
     - frontend-development
     - documentation
     - reference

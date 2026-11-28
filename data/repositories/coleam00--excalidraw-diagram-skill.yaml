@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: 2026-11-22T11:28:03Z
   classification:
-    primary_category: ai-and-automation
+    primary_category: "productivity-and-content"
     state: confirmed
     technologies:
       - python
@@ -14,6 +14,7 @@ analysis:
       - design-interfaces
       - improve-developer-workflow
   evidence:
+    - {"claim":"Primary purpose for the productivity-and-content category: A coding-agent skill for generating editable Excalidraw diagrams from natural-language descriptions.","source_type":"repository-file","url":"https://raw.githubusercontent.com/coleam00/excalidraw-diagram-skill/8646fcc9f74f38539c6cdb4c969723336a96ddcd/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: A coding-agent skill for generating editable Excalidraw diagrams from
         natural-language descriptions.
       source_type: repository-file

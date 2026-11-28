@@ -34,7 +34,7 @@ test("URL state round-trips filters, detail, focused repo and comparisons", () =
     ...emptyState,
     q: "memory & MCP",
     topic: "agent-memory",
-    category: "ai-and-automation",
+    category: "ai-assistants",
     repo: catalog.repositories[0]!.id,
     focus: catalog.repositories[1]!.id,
     compare: catalog.repositories.slice(0, 3).map((repo) => repo.id),
@@ -222,5 +222,5 @@ test("unknown license is not reclassified as permissive", () => {
   repo.license.spdx = null;
   repo.license.name = "Mixed licenses";
   assert.deepEqual(filterValues(repo, "license"), ["unknown"]);
-  assert.equal(label("ai-and-automation"), "AI and Automation");
+  assert.equal(label("ai-assistants"), "AI Assistants");
 });

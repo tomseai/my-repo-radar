@@ -3,13 +3,13 @@
   "source_versions": {
     "dossier": 2,
     "inventory": 1,
-    "taxonomy": 1
+    "taxonomy": 2
   },
   "counts": {
     "repositories": 380,
     "research_states": {
-      "complete": 379,
-      "needs-review": 1
+      "complete": 378,
+      "needs-review": 2
     },
     "confidence": {
       "high": 289,
@@ -35,7 +35,7 @@
         ]
       },
       "classification": {
-        "primary_category": "platforms-and-applications",
+        "primary_category": "model-access",
         "technologies": [
           "typescript",
           "rust",
@@ -166,7 +166,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "typescript",
           "react"
@@ -320,7 +320,7 @@
         ]
       },
       "classification": {
-        "primary_category": "platforms-and-applications",
+        "primary_category": "productivity-and-content",
         "technologies": [],
         "topics": [
           "desktop-app",
@@ -459,9 +459,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "ai-agents",
           "task-planning",
           "agent-memory",
@@ -586,7 +587,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -721,7 +722,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [],
         "topics": [
           "coding-agents",
@@ -857,7 +858,7 @@
         ]
       },
       "classification": {
-        "primary_category": "platforms-and-applications",
+        "primary_category": "productivity-and-content",
         "technologies": [],
         "topics": [
           "web",
@@ -971,7 +972,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "typescript",
           "react"
@@ -1216,7 +1217,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "developer-tooling",
         "technologies": [
           "typescript",
           "python",
@@ -1345,7 +1346,7 @@
         ]
       },
       "classification": {
-        "primary_category": "application-frameworks",
+        "primary_category": "backend-and-services",
         "technologies": [
           "typescript",
           "nodejs"
@@ -1479,7 +1480,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -1617,7 +1618,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "typescript"
         ],
@@ -1750,7 +1751,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "typescript",
           "nextjs",
@@ -1870,7 +1871,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-frameworks",
         "technologies": [
           "python",
           "fastapi",
@@ -2013,7 +2014,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "developer-tooling",
         "technologies": [
           "typescript",
           "nextjs",
@@ -2154,7 +2155,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "curated-lists",
@@ -2286,9 +2287,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "courses",
           "tutorials",
           "ai-agents",
@@ -2411,7 +2413,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [
           "javascript",
           "nodejs"
@@ -2543,7 +2545,7 @@
         ]
       },
       "classification": {
-        "primary_category": "devops-and-cloud",
+        "primary_category": "infrastructure-and-ops",
         "technologies": [
           "typescript"
         ],
@@ -2666,7 +2668,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "context-and-memory",
         "technologies": [
           "python"
         ],
@@ -2813,7 +2815,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "automation-and-tools",
         "technologies": [
           "typescript",
           "javascript"
@@ -2951,11 +2953,12 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [
           "python"
         ],
         "topics": [
+          "learning",
           "ai-agents",
           "multi-agent",
           "llms",
@@ -3086,11 +3089,12 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [
           "ruby"
         ],
         "topics": [
+          "learning",
           "reference",
           "documentation"
         ],
@@ -3197,7 +3201,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "typescript"
         ],
@@ -3326,7 +3330,7 @@
         ]
       },
       "classification": {
-        "primary_category": "security-and-privacy",
+        "primary_category": "backend-and-services",
         "technologies": [
           "typescript",
           "javascript"
@@ -3449,7 +3453,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "coding-agents",
         "technologies": [
           "typescript"
         ],
@@ -3580,7 +3584,7 @@
         ]
       },
       "classification": {
-        "primary_category": "application-frameworks",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "typescript"
         ],
@@ -3711,7 +3715,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "coding-agents",
         "technologies": [
           "nodejs"
         ],
@@ -3838,11 +3842,12 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [
           "python"
         ],
         "topics": [
+          "learning",
           "llms",
           "ai-agents",
           "tool-use",
@@ -4075,11 +4080,12 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [
           "python"
         ],
         "topics": [
+          "learning",
           "ai-agents",
           "llms",
           "mcp",
@@ -4204,7 +4210,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "llm-observability",
         "technologies": [
           "python",
           "typescript",
@@ -4355,7 +4361,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "coding-agents",
         "technologies": [
           "typescript"
         ],
@@ -4493,7 +4499,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "llms",
@@ -4625,9 +4631,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "documentation",
           "tutorials",
           "courses",
@@ -4759,7 +4766,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "typescript",
           "react"
@@ -4900,7 +4907,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "typescript",
           "react",
@@ -5035,7 +5042,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "curated-lists",
@@ -5161,7 +5168,7 @@
         ]
       },
       "classification": {
-        "primary_category": "data-and-databases",
+        "primary_category": "data-and-processing",
         "technologies": [
           "javascript"
         ],
@@ -5292,7 +5299,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "developer-tooling",
         "technologies": [
           "typescript"
         ],
@@ -5411,7 +5418,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "context-and-memory",
         "technologies": [
           "typescript",
           "react"
@@ -5541,7 +5548,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "model-access",
         "technologies": [
           "python",
           "docker",
@@ -5691,7 +5698,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "curated-lists",
@@ -5823,7 +5830,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "curated-lists",
@@ -5963,7 +5970,7 @@
         ]
       },
       "classification": {
-        "primary_category": "devops-and-cloud",
+        "primary_category": "infrastructure-and-ops",
         "technologies": [
           "typescript",
           "nodejs",
@@ -6103,7 +6110,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "productivity-and-content",
         "technologies": [],
         "topics": [
           "llms",
@@ -6225,7 +6232,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "rust",
           "nodejs",
@@ -6365,7 +6372,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "javascript",
           "react"
@@ -6501,7 +6508,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [
           "nodejs",
           "python"
@@ -6633,7 +6640,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "developer-tooling",
         "technologies": [
           "rust",
           "typescript",
@@ -6771,11 +6778,12 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [
           "python"
         ],
         "topics": [
+          "learning",
           "llms",
           "machine-learning",
           "document-processing",
@@ -6900,7 +6908,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "automation-and-tools",
         "technologies": [
           "python"
         ],
@@ -7048,7 +7056,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-frameworks",
         "technologies": [
           "python"
         ],
@@ -7189,7 +7197,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-frameworks",
         "technologies": [
           "typescript"
         ],
@@ -7329,7 +7337,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "developer-tooling",
         "technologies": [
           "rust"
         ],
@@ -7463,7 +7471,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "ai-assistants",
         "technologies": [
           "python",
           "nodejs",
@@ -7623,7 +7631,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-frameworks",
         "technologies": [
           "python",
           "docker"
@@ -7758,7 +7766,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "coding-agents",
         "technologies": [
           "typescript",
           "rust"
@@ -7907,7 +7915,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "frontend-and-ui",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -8021,7 +8029,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "llm-observability",
         "technologies": [
           "rust"
         ],
@@ -8146,7 +8154,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "agent-workflows",
         "technologies": [],
         "topics": [
           "coding-agents",
@@ -8273,9 +8281,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "curated-lists",
           "reference",
           "developer-productivity",
@@ -8392,7 +8401,7 @@
         ]
       },
       "classification": {
-        "primary_category": "platforms-and-applications",
+        "primary_category": "ai-assistants",
         "technologies": [
           "typescript",
           "react",
@@ -8533,7 +8542,7 @@
         ]
       },
       "classification": {
-        "primary_category": "platforms-and-applications",
+        "primary_category": "ai-assistants",
         "technologies": [
           "typescript",
           "nextjs",
@@ -8684,7 +8693,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "model-access",
         "technologies": [],
         "topics": [
           "llms",
@@ -8838,9 +8847,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "curated-lists",
           "tutorials",
           "reference",
@@ -8957,7 +8967,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "typescript",
           "javascript"
@@ -9093,7 +9103,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [
           "typescript"
         ],
@@ -9206,7 +9216,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "automation-and-tools",
         "technologies": [
           "typescript",
           "nodejs"
@@ -9347,7 +9357,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "coding-agents",
         "technologies": [
           "typescript",
           "nodejs"
@@ -9481,7 +9491,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "automation-and-tools",
         "technologies": [
           "python",
           "javascript",
@@ -9633,7 +9643,7 @@
         ]
       },
       "classification": {
-        "primary_category": "security-and-privacy",
+        "primary_category": "security-and-safety",
         "technologies": [
           "nodejs"
         ],
@@ -9743,7 +9753,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "typescript",
           "react"
@@ -9874,7 +9884,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "coding-agents",
         "technologies": [
           "typescript",
           "nodejs"
@@ -10017,7 +10027,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "developer-tooling",
         "technologies": [
           "python",
           "nodejs"
@@ -10169,9 +10179,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "curated-lists",
           "tutorials",
           "reference",
@@ -10287,7 +10298,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "context-and-memory",
         "technologies": [
           "python"
         ],
@@ -10418,7 +10429,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "context-and-memory",
         "technologies": [
           "typescript",
           "nodejs"
@@ -10544,7 +10555,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "typescript",
           "docker"
@@ -10686,7 +10697,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -10807,7 +10818,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "productivity-and-content",
         "technologies": [
           "python"
         ],
@@ -10916,7 +10927,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "infrastructure-and-ops",
         "technologies": [
           "python",
           "docker"
@@ -11042,7 +11053,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [
           "python"
         ],
@@ -11171,7 +11182,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "developer-tooling",
         "technologies": [
           "typescript",
           "angular"
@@ -11297,7 +11308,7 @@
         ]
       },
       "classification": {
-        "primary_category": "testing-and-quality",
+        "primary_category": "llm-observability",
         "technologies": [
           "python",
           "typescript",
@@ -11446,7 +11457,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "agent-workflows",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -11579,7 +11590,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "automation-and-tools",
         "technologies": [
           "typescript",
           "python"
@@ -11731,7 +11742,7 @@
         ]
       },
       "classification": {
-        "primary_category": "data-and-databases",
+        "primary_category": "data-and-processing",
         "technologies": [
           "typescript",
           "rust",
@@ -11869,7 +11880,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "developer-tooling",
         "technologies": [],
         "topics": [
           "github",
@@ -12131,7 +12142,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "react",
           "angular",
@@ -12285,9 +12296,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "ai-agents",
           "generative-ui",
           "agent-protocols",
@@ -12406,7 +12418,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "typescript",
           "python",
@@ -12564,7 +12576,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "nextjs",
           "python"
@@ -12705,9 +12717,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "prompt-engineering",
           "llms",
           "ai-agents",
@@ -12834,7 +12847,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "document-and-media",
         "technologies": [],
         "topics": [
           "document-processing",
@@ -12975,7 +12988,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "document-and-media",
         "technologies": [],
         "topics": [
           "document-processing",
@@ -13111,7 +13124,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "typescript",
           "react"
@@ -13226,7 +13239,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "context-and-memory",
         "technologies": [],
         "topics": [
           "coding-agents",
@@ -13352,7 +13365,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [],
         "topics": [
           "coding-agents",
@@ -13475,11 +13488,12 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [
           "java"
         ],
         "topics": [
+          "learning",
           "tutorials",
           "reference",
           "backend-development",
@@ -13606,9 +13620,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "documentation",
           "reference",
           "tutorials",
@@ -13719,7 +13734,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "model-access",
         "technologies": [
           "javascript",
           "docker"
@@ -13872,7 +13887,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-frameworks",
         "technologies": [
           "typescript",
           "python",
@@ -14011,7 +14026,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "context-and-memory",
         "technologies": [
           "sqlite"
         ],
@@ -14164,7 +14179,7 @@
         ]
       },
       "classification": {
-        "primary_category": "systems-and-infrastructure",
+        "primary_category": "backend-and-services",
         "technologies": [
           "rust"
         ],
@@ -14295,7 +14310,7 @@
         ]
       },
       "classification": {
-        "primary_category": "security-and-privacy",
+        "primary_category": "security-and-safety",
         "technologies": [
           "rust"
         ],
@@ -14553,7 +14568,7 @@
         ]
       },
       "classification": {
-        "primary_category": "data-and-databases",
+        "primary_category": "data-and-processing",
         "technologies": [
           "go",
           "docker"
@@ -14699,9 +14714,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "tutorials",
           "documentation",
           "reference",
@@ -14829,9 +14845,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "ai-agents",
           "llms",
           "prompt-engineering",
@@ -14941,7 +14958,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "productivity-and-content",
         "technologies": [],
         "topics": [
           "agent-skills",
@@ -15048,9 +15065,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "agent-skills",
           "coding-agents",
           "tutorials",
@@ -15156,9 +15174,10 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "agent-skills",
           "llms",
           "prompt-engineering",
@@ -15271,7 +15290,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "automation-and-tools",
         "technologies": [
           "python"
         ],
@@ -15412,7 +15431,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "ai-assistants",
         "technologies": [
           "typescript",
           "nodejs",
@@ -15680,7 +15699,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "coding-agents",
         "technologies": [
           "typescript",
           "nodejs"
@@ -15816,9 +15835,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "ai-agents",
           "llms",
           "mcp",
@@ -15934,7 +15954,7 @@
         ]
       },
       "classification": {
-        "primary_category": "application-frameworks",
+        "primary_category": "backend-and-services",
         "technologies": [
           "typescript"
         ],
@@ -16061,7 +16081,7 @@
         ]
       },
       "classification": {
-        "primary_category": "application-frameworks",
+        "primary_category": "backend-and-services",
         "technologies": [
           "go",
           "typescript"
@@ -16209,7 +16229,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "productivity-and-content",
         "technologies": [
           "typescript",
           "nodejs",
@@ -16331,7 +16351,7 @@
         ]
       },
       "classification": {
-        "primary_category": "collaboration-and-productivity",
+        "primary_category": "productivity-and-content",
         "technologies": [
           "typescript",
           "nodejs",
@@ -16468,7 +16488,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [],
         "topics": [
           "coding-agents",
@@ -16596,7 +16616,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "llm-observability",
         "technologies": [
           "typescript",
           "react"
@@ -16738,7 +16758,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "productivity-and-content",
         "technologies": [
           "typescript"
         ],
@@ -16868,7 +16888,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "curated-lists",
@@ -16991,7 +17011,7 @@
         ]
       },
       "classification": {
-        "primary_category": "application-frameworks",
+        "primary_category": "backend-and-services",
         "technologies": [
           "javascript",
           "nodejs"
@@ -17123,7 +17143,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "developer-tooling",
         "technologies": [],
         "topics": [
           "developer-productivity",
@@ -17242,7 +17262,7 @@
         ]
       },
       "classification": {
-        "primary_category": "backend-and-apis",
+        "primary_category": "automation-and-tools",
         "technologies": [
           "typescript"
         ],
@@ -17399,7 +17419,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [
           "typescript",
           "nodejs"
@@ -17543,7 +17563,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "typescript"
         ],
@@ -17663,7 +17683,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-frameworks",
         "technologies": [
           "python"
         ],
@@ -17792,7 +17812,7 @@
         ]
       },
       "classification": {
-        "primary_category": "platforms-and-applications",
+        "primary_category": "productivity-and-content",
         "technologies": [
           "vue",
           "docker"
@@ -17939,7 +17959,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "coding-agents",
         "technologies": [
           "python"
         ],
@@ -18071,7 +18091,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "context-and-memory",
         "technologies": [],
         "topics": [
           "agent-memory",
@@ -18200,7 +18220,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [],
         "topics": [
           "coding-agents",
@@ -18326,7 +18346,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "go"
         ],
@@ -18459,7 +18479,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [],
         "topics": [
           "coding-agents",
@@ -18587,7 +18607,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -18738,7 +18758,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "curated-lists",
@@ -18865,7 +18885,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "llm-observability",
         "technologies": [
           "nodejs"
         ],
@@ -19014,7 +19034,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-frameworks",
         "technologies": [
           "python",
           "typescript",
@@ -19163,7 +19183,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "nodejs",
           "docker"
@@ -19318,7 +19338,7 @@
         ]
       },
       "classification": {
-        "primary_category": "backend-and-apis",
+        "primary_category": "backend-and-services",
         "technologies": [
           "typescript"
         ],
@@ -19454,7 +19474,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "developer-tooling",
         "technologies": [
           "typescript",
           "rust",
@@ -19584,7 +19604,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "agent-workflows",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -19709,7 +19729,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "coding-agents",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -19834,9 +19854,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "ai-agents",
           "coding-agents",
           "cli",
@@ -19964,7 +19985,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [
           "python"
         ],
@@ -20098,7 +20119,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "developer-tooling",
         "technologies": [
           "typescript",
           "nodejs",
@@ -20221,7 +20242,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "coding-agents",
         "technologies": [
           "typescript",
           "nodejs"
@@ -20360,7 +20381,7 @@
         ]
       },
       "classification": {
-        "primary_category": "security-and-privacy",
+        "primary_category": "developer-tooling",
         "technologies": [
           "python",
           "rust",
@@ -20500,7 +20521,7 @@
         ]
       },
       "classification": {
-        "primary_category": "devops-and-cloud",
+        "primary_category": "infrastructure-and-ops",
         "technologies": [
           "docker",
           "kubernetes"
@@ -20643,7 +20664,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "context-and-memory",
         "technologies": [
           "python"
         ],
@@ -20792,7 +20813,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "typescript",
           "javascript"
@@ -20933,7 +20954,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "productivity-and-content",
         "technologies": [
           "javascript"
         ],
@@ -21066,7 +21087,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "typescript",
           "nodejs"
@@ -21203,7 +21224,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "context-and-memory",
         "technologies": [
           "python",
           "typescript"
@@ -21471,7 +21492,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "rust"
         ],
@@ -21612,7 +21633,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -21737,7 +21758,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -21880,7 +21901,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "document-and-media",
         "technologies": [
           "typescript",
           "nodejs"
@@ -22017,7 +22038,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "learning-and-reference",
         "technologies": [
           "python",
           "typescript",
@@ -22027,6 +22048,7 @@
           "docker"
         ],
         "topics": [
+          "learning",
           "ai-agents",
           "document-processing",
           "agent-memory",
@@ -22159,7 +22181,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "context-and-memory",
         "technologies": [
           "python",
           "typescript",
@@ -22299,7 +22321,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "ai-assistants",
         "technologies": [
           "python",
           "typescript",
@@ -22449,7 +22471,7 @@
         ]
       },
       "classification": {
-        "primary_category": "application-frameworks",
+        "primary_category": "backend-and-services",
         "technologies": [
           "typescript",
           "javascript",
@@ -22585,9 +22607,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "ai-agents",
           "llms",
           "prompt-engineering",
@@ -22718,7 +22741,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "agent-workspaces",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -22852,7 +22875,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "agent-workflows",
         "technologies": [],
         "topics": [
           "agent-skills",
@@ -22961,9 +22984,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "tutorials",
           "documentation",
           "reference",
@@ -23232,7 +23256,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "curated-lists",
@@ -23364,9 +23388,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "courses",
           "tutorials",
           "machine-learning"
@@ -23471,7 +23496,7 @@
         ]
       },
       "classification": {
-        "primary_category": "security-and-privacy",
+        "primary_category": "security-and-safety",
         "technologies": [
           "go",
           "typescript"
@@ -23611,9 +23636,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "reference",
           "documentation",
           "llms",
@@ -23723,7 +23749,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "javascript",
           "typescript"
@@ -23859,7 +23885,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "typescript",
           "sqlite"
@@ -24015,7 +24041,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "automation-and-tools",
         "technologies": [
           "javascript",
           "nodejs"
@@ -24161,7 +24187,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "coding-agents",
@@ -24273,7 +24299,7 @@
         ]
       },
       "classification": {
-        "primary_category": "platforms-and-applications",
+        "primary_category": "productivity-and-content",
         "technologies": [
           "rust",
           "vue"
@@ -24409,7 +24435,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -24547,9 +24573,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "documentation",
           "developer-productivity",
           "reference"
@@ -24653,7 +24680,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [],
         "topics": [
           "coding-agents",
@@ -24784,7 +24811,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "javascript"
         ],
@@ -24916,7 +24943,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "context-and-memory",
         "technologies": [],
         "topics": [
           "agent-skills",
@@ -25055,7 +25082,7 @@
         ]
       },
       "classification": {
-        "primary_category": "devops-and-cloud",
+        "primary_category": "infrastructure-and-ops",
         "technologies": [
           "java",
           "docker",
@@ -25210,7 +25237,7 @@
         ]
       },
       "classification": {
-        "primary_category": "platforms-and-applications",
+        "primary_category": "ai-assistants",
         "technologies": [
           "python"
         ],
@@ -25362,7 +25389,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "context-and-memory",
         "technologies": [
           "typescript",
           "nodejs",
@@ -25522,7 +25549,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -25631,7 +25658,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -25747,7 +25774,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "learning-and-reference",
         "technologies": [
           "python",
           "typescript",
@@ -25873,7 +25900,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-frameworks",
         "technologies": [
           "python"
         ],
@@ -26014,7 +26041,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-frameworks",
         "technologies": [
           "python"
         ],
@@ -26165,7 +26192,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-frameworks",
         "technologies": [
           "typescript",
           "javascript",
@@ -26293,7 +26320,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-frameworks",
         "technologies": [
           "python"
         ],
@@ -26438,7 +26465,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "llm-observability",
         "technologies": [
           "typescript",
           "python",
@@ -26590,7 +26617,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-frameworks",
         "technologies": [
           "python"
         ],
@@ -26741,7 +26768,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "productivity-and-content",
         "technologies": [],
         "topics": [
           "prompt-engineering",
@@ -26854,7 +26881,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "frontend-and-ui",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -26985,7 +27012,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "documentation",
@@ -27099,7 +27126,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -27251,7 +27278,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "ai-assistants",
         "technologies": [
           "python",
           "fastapi",
@@ -27387,7 +27414,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "llm-observability",
         "technologies": [
           "python"
         ],
@@ -27534,7 +27561,7 @@
         ]
       },
       "classification": {
-        "primary_category": "platforms-and-applications",
+        "primary_category": "ai-assistants",
         "technologies": [
           "docker"
         ],
@@ -27686,7 +27713,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "developer-tooling",
         "technologies": [
           "typescript"
         ],
@@ -27806,9 +27833,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "documentation",
           "tutorials",
           "reference",
@@ -27922,7 +27950,7 @@
         ]
       },
       "classification": {
-        "primary_category": "collaboration-and-productivity",
+        "primary_category": "data-and-processing",
         "technologies": [
           "typescript",
           "python",
@@ -28065,7 +28093,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "typescript",
           "angular",
@@ -28203,7 +28231,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "llm-observability",
         "technologies": [
           "rust",
           "typescript",
@@ -28359,7 +28387,7 @@
         ]
       },
       "classification": {
-        "primary_category": "platforms-and-applications",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "typescript",
           "nextjs",
@@ -28502,7 +28530,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "typescript",
           "docker"
@@ -28617,7 +28645,7 @@
         ]
       },
       "classification": {
-        "primary_category": "application-frameworks",
+        "primary_category": "frontend-and-ui",
         "technologies": [],
         "topics": [
           "mobile-development",
@@ -28746,7 +28774,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "document-and-media",
         "technologies": [
           "python"
         ],
@@ -28876,7 +28904,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "curated-lists",
@@ -29011,7 +29039,7 @@
         ]
       },
       "classification": {
-        "primary_category": "collaboration-and-productivity",
+        "primary_category": "productivity-and-content",
         "technologies": [
           "typescript",
           "sqlite",
@@ -29145,7 +29173,7 @@
         ]
       },
       "classification": {
-        "primary_category": "collaboration-and-productivity",
+        "primary_category": "productivity-and-content",
         "technologies": [
           "typescript",
           "nodejs"
@@ -29271,7 +29299,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-frameworks",
         "technologies": [
           "typescript",
           "react",
@@ -29418,7 +29446,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "security-and-safety",
         "technologies": [
           "typescript",
           "docker"
@@ -29545,7 +29573,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "agent-workflows",
         "technologies": [],
         "topics": [
           "agent-skills",
@@ -29669,7 +29697,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [
           "javascript"
         ],
@@ -29785,7 +29813,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "model-access",
         "technologies": [
           "go",
           "docker"
@@ -29937,7 +29965,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "context-and-memory",
         "technologies": [
           "python",
           "typescript"
@@ -30085,7 +30113,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "context-and-memory",
         "technologies": [
           "python",
           "docker"
@@ -30223,7 +30251,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "context-and-memory",
         "technologies": [
           "typescript",
           "python",
@@ -30378,7 +30406,7 @@
         ]
       },
       "classification": {
-        "primary_category": "testing-and-quality",
+        "primary_category": "llm-observability",
         "technologies": [
           "typescript",
           "nodejs",
@@ -30503,9 +30531,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "ai-agents",
           "agent-skills",
           "context-engineering",
@@ -30618,9 +30647,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "courses",
           "tutorials",
           "machine-learning",
@@ -30753,7 +30783,7 @@
         ]
       },
       "classification": {
-        "primary_category": "devops-and-cloud",
+        "primary_category": "infrastructure-and-ops",
         "technologies": [
           "csharp"
         ],
@@ -30894,7 +30924,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-frameworks",
         "technologies": [
           "typescript",
           "python",
@@ -31031,7 +31061,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "document-and-media",
         "technologies": [
           "python",
           "docker"
@@ -31170,9 +31200,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "mcp",
           "tutorials",
           "ai-agents",
@@ -31314,7 +31345,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "automation-and-tools",
         "technologies": [
           "python"
         ],
@@ -31445,7 +31476,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "automation-and-tools",
         "technologies": [
           "typescript",
           "nodejs"
@@ -31573,7 +31604,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "developer-tooling",
         "technologies": [
           "typescript"
         ],
@@ -31702,7 +31733,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "model-access",
         "technologies": [
           "typescript",
           "docker",
@@ -31850,7 +31881,7 @@
         ]
       },
       "classification": {
-        "primary_category": "application-frameworks",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "typescript",
           "react"
@@ -31983,7 +32014,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "typescript",
           "nodejs"
@@ -32107,7 +32138,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "developer-tooling",
         "technologies": [
           "typescript"
         ],
@@ -32360,7 +32391,7 @@
         ]
       },
       "classification": {
-        "primary_category": "security-and-privacy",
+        "primary_category": "security-and-safety",
         "technologies": [
           "python"
         ],
@@ -32508,7 +32539,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "productivity-and-content",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -32657,7 +32688,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "infrastructure-and-ops",
         "technologies": [
           "docker",
           "postgres"
@@ -32784,7 +32815,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "ai-assistants",
         "technologies": [
           "typescript",
           "nodejs",
@@ -32932,7 +32963,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "ai-assistants",
         "technologies": [
           "rust",
           "postgres"
@@ -33069,7 +33100,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "data-and-processing",
         "technologies": [
           "typescript",
           "react",
@@ -33174,7 +33205,7 @@
         "updated_at": "2026-11-21T15:10:07Z"
       },
       "research": {
-        "state": "complete",
+        "state": "needs-review",
         "source_commit": "3f9809fb0bd894cb74470d434749673492ad7acf",
         "bundle_collected_at": "2026-11-22T12:10:03.452Z",
         "researched_at": "2026-11-22T12:25:34.751Z",
@@ -33187,6 +33218,7 @@
         "Provides multiple examples plus explicit security-reporting and supported-version guidance"
       ],
       "caveats": [
+        "Primary category remains provisional: the sync-engine README and agent-platform description still differ at the source commit checked on 2026-11-28.",
         "The retained GitHub metadata describes an agent platform, while the root README still primarily describes a Postgres sync engine; detailed agent package documentation was not retained",
         "Electric is a read-path engine that syncs data out of Postgres and should not be assumed to provide general bidirectional write synchronization",
         "Self-hosting requires PostgreSQL logical replication and a separately running Electric service",
@@ -33224,7 +33256,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "python",
           "javascript",
@@ -33357,7 +33389,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "typescript"
         ],
@@ -33506,9 +33538,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "ai-agents",
           "agent-memory",
           "agent-orchestration",
@@ -33629,7 +33662,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "typescript",
           "javascript"
@@ -33780,7 +33813,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "ai-assistants",
         "technologies": [
           "python"
         ],
@@ -33908,7 +33941,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "ai-assistants",
         "technologies": [
           "python",
           "docker"
@@ -34054,7 +34087,7 @@
         ]
       },
       "classification": {
-        "primary_category": "security-and-privacy",
+        "primary_category": "security-and-safety",
         "technologies": [
           "typescript"
         ],
@@ -34185,7 +34218,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -34320,7 +34353,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "typescript"
         ],
@@ -34441,7 +34474,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "python",
           "nodejs",
@@ -34596,7 +34629,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [
           "javascript",
           "typescript",
@@ -34739,7 +34772,7 @@
         ]
       },
       "classification": {
-        "primary_category": "platforms-and-applications",
+        "primary_category": "ai-assistants",
         "technologies": [
           "python",
           "svelte",
@@ -34890,7 +34923,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "coding-agents",
         "technologies": [
           "rust"
         ],
@@ -35015,7 +35048,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "javascript",
           "nodejs"
@@ -35137,7 +35170,7 @@
         ]
       },
       "classification": {
-        "primary_category": "security-and-privacy",
+        "primary_category": "security-and-safety",
         "technologies": [
           "typescript",
           "python",
@@ -35289,11 +35322,12 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [
           "python"
         ],
         "topics": [
+          "learning",
           "documentation",
           "tutorials",
           "reference",
@@ -35413,7 +35447,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -35528,7 +35562,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "document-and-media",
         "technologies": [
           "python"
         ],
@@ -35649,7 +35683,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "typescript",
           "nodejs",
@@ -35788,7 +35822,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "testing-and-quality",
         "technologies": [
           "typescript",
           "nodejs"
@@ -35920,7 +35954,7 @@
         ]
       },
       "classification": {
-        "primary_category": "platforms-and-applications",
+        "primary_category": "ai-assistants",
         "technologies": [
           "typescript"
         ],
@@ -36060,7 +36094,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "python",
           "docker"
@@ -36202,7 +36236,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "coding-agents",
         "technologies": [
           "rust"
         ],
@@ -36337,7 +36371,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "context-and-memory",
         "technologies": [
           "python"
         ],
@@ -36484,7 +36518,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "go",
           "typescript",
@@ -36639,7 +36673,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "coding-agents",
         "technologies": [
           "typescript"
         ],
@@ -36757,7 +36791,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [
           "python"
         ],
@@ -36910,7 +36944,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "developer-tooling",
         "technologies": [
           "rust",
           "javascript",
@@ -37050,7 +37084,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "document-and-media",
         "technologies": [
           "python"
         ],
@@ -37195,7 +37229,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "typescript",
           "nodejs",
@@ -37354,7 +37388,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "typescript"
         ],
@@ -37508,7 +37542,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "llm-observability",
         "technologies": [
           "typescript"
         ],
@@ -37639,7 +37673,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "agent-workflows",
         "technologies": [],
         "topics": [
           "coding-agents",
@@ -37760,7 +37794,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "frontend-and-ui",
         "technologies": [],
         "topics": [
           "coding-agents",
@@ -37889,11 +37923,12 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [
           "ruby"
         ],
         "topics": [
+          "learning",
           "reference",
           "documentation",
           "developer-productivity"
@@ -37999,7 +38034,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -38122,7 +38157,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "typescript"
         ],
@@ -38251,7 +38286,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "typescript",
           "nodejs"
@@ -38388,7 +38423,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-frameworks",
         "technologies": [
           "python"
         ],
@@ -38525,7 +38560,7 @@
         ]
       },
       "classification": {
-        "primary_category": "backend-and-apis",
+        "primary_category": "infrastructure-and-ops",
         "technologies": [
           "go",
           "javascript",
@@ -38672,7 +38707,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "context-and-memory",
         "technologies": [
           "fastapi",
           "python",
@@ -38819,7 +38854,7 @@
         ]
       },
       "classification": {
-        "primary_category": "application-frameworks",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "react",
           "typescript"
@@ -38944,7 +38979,7 @@
         ]
       },
       "classification": {
-        "primary_category": "application-frameworks",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "javascript",
           "react",
@@ -39073,7 +39108,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "model-access",
         "technologies": [
           "docker",
           "nodejs",
@@ -39218,7 +39253,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "coding-agents",
         "technologies": [
           "typescript",
           "python",
@@ -39341,7 +39376,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "developer-tooling",
         "technologies": [
           "rust"
         ],
@@ -39485,7 +39520,7 @@
         ]
       },
       "classification": {
-        "primary_category": "systems-and-infrastructure",
+        "primary_category": "infrastructure-and-ops",
         "technologies": [
           "rust"
         ],
@@ -39612,7 +39647,7 @@
         ]
       },
       "classification": {
-        "primary_category": "application-frameworks",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "javascript",
           "python"
@@ -39740,7 +39775,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "model-access",
         "technologies": [
           "python"
         ],
@@ -39877,7 +39912,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "curated-lists",
@@ -39991,7 +40026,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "context-and-memory",
         "technologies": [
           "typescript",
           "nodejs",
@@ -40145,13 +40180,14 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [
           "python",
           "typescript",
           "rust"
         ],
         "topics": [
+          "learning",
           "courses",
           "tutorials",
           "machine-learning",
@@ -40300,7 +40336,7 @@
         ]
       },
       "classification": {
-        "primary_category": "backend-and-apis",
+        "primary_category": "model-access",
         "technologies": [
           "go"
         ],
@@ -40441,7 +40477,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "typescript",
           "javascript",
@@ -40580,7 +40616,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "context-and-memory",
         "technologies": [
           "rust"
         ],
@@ -40731,7 +40767,7 @@
         ]
       },
       "classification": {
-        "primary_category": "data-and-databases",
+        "primary_category": "document-and-media",
         "technologies": [
           "rust",
           "typescript",
@@ -40872,7 +40908,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "typescript",
           "rust"
@@ -41028,7 +41064,7 @@
         ]
       },
       "classification": {
-        "primary_category": "backend-and-apis",
+        "primary_category": "model-access",
         "technologies": [
           "typescript",
           "nodejs"
@@ -41182,7 +41218,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "coding-agents",
         "technologies": [
           "rust"
         ],
@@ -41439,7 +41475,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "typescript",
           "nodejs",
@@ -41594,7 +41630,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-frameworks",
         "technologies": [
           "ruby"
         ],
@@ -41709,11 +41745,12 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [
           "python"
         ],
         "topics": [
+          "learning",
           "curated-lists",
           "ai-agents",
           "agent-skills",
@@ -41841,7 +41878,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "python",
           "docker"
@@ -41986,7 +42023,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "model-access",
         "technologies": [
           "python"
         ],
@@ -42101,7 +42138,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "curated-lists",
@@ -42219,7 +42256,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "developer-tooling",
         "technologies": [
           "typescript"
         ],
@@ -42338,7 +42375,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "ai-assistants",
         "technologies": [
           "go",
           "docker"
@@ -42473,7 +42510,7 @@
         ]
       },
       "classification": {
-        "primary_category": "platforms-and-applications",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "typescript",
           "nodejs",
@@ -42618,7 +42655,7 @@
         ]
       },
       "classification": {
-        "primary_category": "platforms-and-applications",
+        "primary_category": "productivity-and-content",
         "technologies": [
           "typescript",
           "go",
@@ -42758,7 +42795,7 @@
         ]
       },
       "classification": {
-        "primary_category": "platforms-and-applications",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "typescript",
           "nodejs"
@@ -42903,7 +42940,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "document-and-media",
         "technologies": [
           "typescript",
           "nodejs"
@@ -43025,7 +43062,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "docker",
           "nextjs",
@@ -43187,7 +43224,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "typescript",
           "angular"
@@ -43319,7 +43356,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "typescript"
         ],
@@ -43470,7 +43507,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "coding-agents",
         "technologies": [
           "docker",
           "nodejs",
@@ -43604,7 +43641,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "coding-agents",
         "technologies": [
           "nodejs",
           "typescript"
@@ -43729,7 +43766,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [
           "go"
         ],
@@ -43851,7 +43888,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [],
         "topics": [
           "agent-skills",
@@ -43955,7 +43992,7 @@
         ]
       },
       "classification": {
-        "primary_category": "application-frameworks",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "javascript",
           "typescript"
@@ -44093,7 +44130,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-frameworks",
         "technologies": [
           "typescript",
           "nodejs"
@@ -44224,7 +44261,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "context-and-memory",
         "technologies": [
           "nodejs",
           "typescript"
@@ -44364,7 +44401,7 @@
         ]
       },
       "classification": {
-        "primary_category": "platforms-and-applications",
+        "primary_category": "backend-and-services",
         "technologies": [
           "javascript",
           "nodejs",
@@ -44514,7 +44551,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "llm-observability",
         "technologies": [
           "typescript",
           "nextjs",
@@ -44636,7 +44673,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "llm-observability",
         "technologies": [
           "go",
           "typescript",
@@ -44788,7 +44825,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "context-and-memory",
         "technologies": [
           "python",
           "typescript"
@@ -44931,7 +44968,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "curated-lists",
@@ -45055,7 +45092,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "developer-tooling",
         "technologies": [
           "nextjs",
           "typescript"
@@ -45198,7 +45235,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [
           "python"
         ],
@@ -45309,7 +45346,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "coding-agents",
         "technologies": [
           "rust"
         ],
@@ -45452,7 +45489,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "productivity-and-content",
         "technologies": [],
         "topics": [
           "agent-skills",
@@ -45701,7 +45738,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "context-and-memory",
         "technologies": [
           "typescript",
           "nodejs",
@@ -45857,7 +45894,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "developer-tooling",
         "technologies": [
           "javascript",
           "nodejs"
@@ -45979,7 +46016,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "agent-workspaces",
         "technologies": [
           "typescript"
         ],
@@ -46125,7 +46162,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "ai-assistants",
         "technologies": [
           "rust",
           "sqlite"
@@ -46277,7 +46314,7 @@
         ]
       },
       "classification": {
-        "primary_category": "devops-and-cloud",
+        "primary_category": "llm-observability",
         "technologies": [
           "go"
         ],
@@ -46427,7 +46464,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "developer-tooling",
         "technologies": [],
         "topics": [
           "cli",
@@ -46545,7 +46582,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "context-and-memory",
         "technologies": [
           "python",
           "docker"
@@ -46701,7 +46738,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -46825,7 +46862,7 @@
         ]
       },
       "classification": {
-        "primary_category": "devops-and-cloud",
+        "primary_category": "infrastructure-and-ops",
         "technologies": [
           "typescript",
           "nodejs",
@@ -46968,7 +47005,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "cli",
@@ -47100,7 +47137,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "automation-and-tools",
         "technologies": [
           "python"
         ],
@@ -47256,12 +47293,13 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [
           "typescript",
           "react"
         ],
         "topics": [
+          "learning",
           "frontend-development",
           "documentation",
           "reference",
@@ -47383,7 +47421,7 @@
         ]
       },
       "classification": {
-        "primary_category": "platforms-and-applications",
+        "primary_category": "productivity-and-content",
         "technologies": [
           "csharp"
         ],
@@ -47514,7 +47552,7 @@
         ]
       },
       "classification": {
-        "primary_category": "data-and-databases",
+        "primary_category": "data-and-processing",
         "technologies": [
           "python",
           "typescript"
@@ -47659,7 +47697,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "typescript",
           "react",
@@ -47790,7 +47828,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "coding-agents",
         "technologies": [
           "rust",
           "python",
@@ -47925,7 +47963,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workspaces",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -48045,7 +48083,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [],
         "topics": [
           "coding-agents",
@@ -48147,7 +48185,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "automation-and-tools",
         "technologies": [
           "python"
         ],
@@ -48295,7 +48333,7 @@
         ]
       },
       "classification": {
-        "primary_category": "application-frameworks",
+        "primary_category": "backend-and-services",
         "technologies": [
           "typescript",
           "nextjs"
@@ -48416,7 +48454,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "llm-observability",
         "technologies": [
           "python"
         ],
@@ -48560,7 +48598,7 @@
         ]
       },
       "classification": {
-        "primary_category": "backend-and-apis",
+        "primary_category": "backend-and-services",
         "technologies": [
           "typescript",
           "nodejs",
@@ -48707,7 +48745,7 @@
         ]
       },
       "classification": {
-        "primary_category": "security-and-privacy",
+        "primary_category": "security-and-safety",
         "technologies": [
           "typescript",
           "nodejs"
@@ -48828,7 +48866,7 @@
         ]
       },
       "classification": {
-        "primary_category": "application-frameworks",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "typescript"
         ],
@@ -48949,7 +48987,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "coding-agents",
         "technologies": [
           "typescript",
           "nextjs"
@@ -49079,7 +49117,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "developer-tooling",
         "technologies": [
           "typescript",
           "nodejs"
@@ -49200,7 +49238,7 @@
         ]
       },
       "classification": {
-        "primary_category": "frontend-and-design",
+        "primary_category": "frontend-and-ui",
         "technologies": [
           "typescript",
           "react",
@@ -49334,7 +49372,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "developer-tooling",
         "technologies": [
           "typescript",
           "nodejs"
@@ -49469,7 +49507,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-frameworks",
         "technologies": [
           "typescript",
           "nodejs"
@@ -49622,7 +49660,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "llm-observability",
         "technologies": [
           "react",
           "typescript"
@@ -49760,7 +49798,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-frameworks",
         "technologies": [
           "nodejs",
           "postgres",
@@ -49890,7 +49928,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "ai-agents",
@@ -50026,7 +50064,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "coding-agents",
         "technologies": [
           "rust"
         ],
@@ -50151,7 +50189,7 @@
         ]
       },
       "classification": {
-        "primary_category": "developer-tools",
+        "primary_category": "context-and-memory",
         "technologies": [
           "nodejs",
           "typescript"
@@ -50299,7 +50337,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "agent-workflows",
         "technologies": [
           "nodejs",
           "typescript"
@@ -50432,7 +50470,7 @@
         ]
       },
       "classification": {
-        "primary_category": "collaboration-and-productivity",
+        "primary_category": "data-and-processing",
         "technologies": [
           "javascript",
           "nodejs"
@@ -50560,9 +50598,10 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
+          "learning",
           "documentation",
           "reference",
           "developer-productivity"
@@ -50671,7 +50710,7 @@
         ]
       },
       "classification": {
-        "primary_category": "platforms-and-applications",
+        "primary_category": "ai-assistants",
         "technologies": [
           "docker",
           "rust"
@@ -50810,7 +50849,7 @@
         ]
       },
       "classification": {
-        "primary_category": "ai-and-automation",
+        "primary_category": "document-and-media",
         "technologies": [
           "django",
           "docker",
@@ -50962,7 +51001,7 @@
         ]
       },
       "classification": {
-        "primary_category": "documentation-and-learning",
+        "primary_category": "learning-and-reference",
         "technologies": [],
         "topics": [
           "curated-lists",

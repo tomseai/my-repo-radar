@@ -1,11 +1,12 @@
 analysis:
   analyzed_at: "2026-07-19T19:25:35.208Z"
   classification:
-    primary_category: "documentation-and-learning"
+    primary_category: "learning-and-reference"
     state: "provisional"
     technologies:
       - "python"
     topics:
+      - "learning"
       - "llms"
       - "machine-learning"
       - "search"
@@ -13,6 +14,7 @@ analysis:
       - "learn-and-reference"
       - "build-ai-products"
   evidence:
+    - {"claim":"Primary purpose for the learning-and-reference category: A hands-on notebook course for learning retrieval-augmented generation (RAG), progressing from a basic customizable chatbot to routing, advanced indexing and retrieval, reranking, and scalable RAG techniques. The learning topic identifies its instructional, tutoring, or educational-reference purpose.","source_type":"repository-file","url":"https://raw.githubusercontent.com/bragai/bRAG-langchain/f67435251fc63c6c86f96d15febecf747ea4b34a/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "bRAG-langchain is a notebook-based, hands-on guide to building RAG
         applications, covering setup, embeddings, vector stores, multi-querying,
         routing, indexing, retrieval, reranking, and a customizable RAG chatbot

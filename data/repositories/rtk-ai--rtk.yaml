@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:47:51.088Z"
   classification:
-    primary_category: "developer-tools"
+    primary_category: "context-and-memory"
     state: "provisional"
     technologies:
       - "rust"
@@ -13,6 +13,7 @@ analysis:
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"Primary purpose for the context-and-memory category: A Rust command-line tool that compresses coding-agent command output and tracks estimated token savings. Optional pipelines can extend filtering or route selected work through other models.","source_type":"repository-file","url":"https://raw.githubusercontent.com/rtk-ai/rtk/b8cb15167268b7a27519b84f79e53c4cb742bafe/README.md","checked_at":"2026-11-28","confidence":"medium"}
     - claim: "RTK is a Rust CLI proxy that filters and compresses command output
         before it enters an LLM context, with integration hooks for coding
         agents and support for more than 100 commands."

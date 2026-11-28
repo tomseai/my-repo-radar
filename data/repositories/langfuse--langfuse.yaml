@@ -1,7 +1,7 @@
 analysis:
   analyzed_at: "2026-07-19T19:38:35.547Z"
   classification:
-    primary_category: "ai-and-automation"
+    primary_category: "llm-observability"
     state: "confirmed"
     technologies:
       - "typescript"
@@ -17,6 +17,7 @@ analysis:
       - "ship-and-operate-software"
       - "test-software"
   evidence:
+    - {"claim":"Primary purpose for the llm-observability category: An LLM engineering platform for tracing, prompt management, evaluation, datasets, and debugging AI applications.","source_type":"repository-file","url":"https://raw.githubusercontent.com/langfuse/langfuse/a39972648160c6bb86f8e123d8e9981b023b06fc/README.md","checked_at":"2026-11-28","confidence":"high"}
     - claim: "Langfuse is an open-source LLM engineering platform for collaboratively
         developing, monitoring, evaluating, and debugging AI applications, with
         tracing, prompt management, datasets, Python and JavaScript/TypeScript

@@ -23,6 +23,7 @@ analysis:
       - "nodejs"
       - "csharp"
   evidence:
+    - {"claim":"Primary purpose for the testing-and-quality category: A Windows CLI and optional MCP server for deploying, driving, and inspecting applications in disposable Windows Sandbox machines.","source_type":"repository-file","url":"https://raw.githubusercontent.com/shanselman/sandbox-mcp/57db757610cc9bd937786c8db608868a92d09d68/README.md","checked_at":"2026-11-28","confidence":"high"}
     - {"claim":"A Windows CLI and optional MCP server for deploying, driving, and inspecting applications in disposable Windows Sandbox machines. Shared engine behind the sbx CLI and MCP tools; Native UI Automation, screenshots, recordings, and retained reports; Dependency diagnosis with explicit runtime provisioning; Installer/uninstaller snapshots and leftover detection; Selectable networking modes and heuristic file-behavior observations","source_type":"repository-file","url":"https://raw.githubusercontent.com/shanselman/sandbox-mcp/57db757610cc9bd937786c8db608868a92d09d68/README.md","checked_at":"2026-11-28","confidence":"high"}
 curation:
   confidence: null
