@@ -2,13 +2,13 @@
 
 # Context Engineering
 
-[Back to the main catalog](../README.md) | **17 repositories**
+[Back to the main catalog](../README.md) | **18 repositories**
 
 ## Primary categories represented
 
 - [Agent Workflows](../categories/agent-workflows.md) (8)
 - [Coding Agents](../categories/coding-agents.md) (1)
-- [Context and Memory](../categories/context-and-memory.md) (5)
+- [Context and Memory](../categories/context-and-memory.md) (6)
 - [Learning and Reference](../categories/learning-and-reference.md) (3)
 
 <a id="repo-ai-that-works--ai-that-works"></a>
@@ -263,6 +263,29 @@ A concise guide to designing agent skills with discoverable metadata, progressiv
   - Defines a conventional skill layout around SKILL.md, scripts, references, and assets
   - Gives frontmatter naming and description guidance for reliable skill discovery
   - Recommends keeping SKILL.md under 500 lines and loading referenced material just in time
+
+<a id="repo-nvidia--auto-ontology"></a>
+
+## [Auto Ontology](https://github.com/NVIDIA/auto-ontology)
+
+A semantic ontology system that builds and serves governed business context from database metadata to ground agent-driven analytics and text-to-SQL.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-nvidia--auto-ontology)
+- **Topics:** [Context Engineering](../topics/context-engineering.md#repo-nvidia--auto-ontology) | [Data Processing](../topics/data-processing.md#repo-nvidia--auto-ontology) | [Databases](../topics/databases.md#repo-nvidia--auto-ontology) | [Search](../topics/search.md#repo-nvidia--auto-ontology) | [LLMs](../topics/llms.md#repo-nvidia--auto-ontology) | [AI Agents](../topics/ai-agents.md#repo-nvidia--auto-ontology) | [MCP](../topics/mcp.md#repo-nvidia--auto-ontology) | [Self Hosted](../topics/self-hosted.md#repo-nvidia--auto-ontology)
+- **Kind:** Application
+- **Interfaces:** Web, API, CLI, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Teams grounding analytical agents in shared business definitions across data sources
+- **Languages:** Python, TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 17,605
+
+**Key features**
+
+  - Generate and refine semantic concepts, mappings, joins, and metrics
+  - Certify definitions and exchange models as Apache Ossie YAML
+  - Retrieve relevant context and validate generated SQL against the catalog
 
 <a id="repo-open-gsd--gsd-core"></a>
 

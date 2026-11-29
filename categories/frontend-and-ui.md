@@ -2,26 +2,26 @@
 
 # Frontend and UI
 
-[Back to the main catalog](../README.md) | **32 repositories**
+[Back to the main catalog](../README.md) | **33 repositories**
 
 ## Topics in this category
 
-- [Accessibility](../topics/accessibility.md) (3)
+- [Accessibility](../topics/accessibility.md) (4)
 - [Agent Frameworks](../topics/agent-frameworks.md) (1)
 - [Agent Protocols](../topics/agent-protocols.md) (2)
-- [Agent Skills](../topics/agent-skills.md) (6)
+- [Agent Skills](../topics/agent-skills.md) (7)
 - [AI Agents](../topics/ai-agents.md) (6)
 - [Automation](../topics/automation.md) (1)
 - [Chat UI](../topics/chat-ui.md) (4)
 - [Code Generation](../topics/code-generation.md) (4)
 - [Code Review](../topics/code-review.md) (1)
-- [Coding Agents](../topics/coding-agents.md) (3)
+- [Coding Agents](../topics/coding-agents.md) (4)
 - [Design Systems](../topics/design-systems.md) (7)
 - [Desktop Development](../topics/desktop-development.md) (1)
 - [Developer Productivity](../topics/developer-productivity.md) (2)
 - [Documentation](../topics/documentation.md) (2)
 - [Forms](../topics/forms.md) (1)
-- [Frontend Development](../topics/frontend-development.md) (23)
+- [Frontend Development](../topics/frontend-development.md) (24)
 - [Generative UI](../topics/generative-ui.md) (5)
 - [Git](../topics/git.md) (1)
 - [LLMs](../topics/llms.md) (3)
@@ -30,7 +30,7 @@
 - [Mobile Development](../topics/mobile-development.md) (1)
 - [Multi Provider](../topics/multi-provider.md) (1)
 - [Open Source](../topics/open-source.md) (3)
-- [Performance](../topics/performance.md) (2)
+- [Performance](../topics/performance.md) (3)
 - [Realtime](../topics/realtime.md) (1)
 - [Realtime Collaboration](../topics/realtime-collaboration.md) (1)
 - [Sandboxing](../topics/sandboxing.md) (1)
@@ -38,7 +38,7 @@
 - [Tool Use](../topics/tool-use.md) (3)
 - [UI Components](../topics/ui-components.md) (13)
 - [Visualization](../topics/visualization.md) (3)
-- [Web](../topics/web.md) (14)
+- [Web](../topics/web.md) (15)
 
 <a id="repo-addyosmani--tunnel-bear-login"></a>
 
@@ -315,6 +315,29 @@ A TypeScript frontend framework built on Effect and Elm-style architecture, with
   - Centralizes state in a model and pure update function without hooks or hidden mutation
   - Represents commands, subscriptions, routing, and managed resources as explicit effects
   - Includes accessible UI components, virtual DOM rendering, and React embedding
+
+<a id="repo-googlechrome--modern-web-guidance"></a>
+
+## [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance)
+
+A distribution of coding-agent skills and searchable guides for modern web APIs, browser compatibility, and frontend practices.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-googlechrome--modern-web-guidance)
+- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-googlechrome--modern-web-guidance) | [Web](../topics/web.md#repo-googlechrome--modern-web-guidance) | [Accessibility](../topics/accessibility.md#repo-googlechrome--modern-web-guidance) | [Performance](../topics/performance.md#repo-googlechrome--modern-web-guidance) | [Agent Skills](../topics/agent-skills.md#repo-googlechrome--modern-web-guidance) | [Coding Agents](../topics/coding-agents.md#repo-googlechrome--modern-web-guidance)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** CLI, Agent integration
+- **Ecosystems:** Claude Code, Codex, GitHub Copilot, Pi
+- **Best for:** Developers guiding coding agents toward modern web platform patterns
+- **Languages:** JavaScript
+- **License:** Apache License 2.0 and CC BY 4.0
+- **Lifecycle:** Active
+- **GitHub stars:** 27,561
+
+**Key features**
+
+  - Targeted guides on CSS, browser APIs, accessibility, and performance
+  - CLI search and guide retrieval
+  - Legacy-pattern scanning for existing codebases
 
 <a id="repo-gridstack--gridstack.js"></a>
 

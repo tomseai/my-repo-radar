@@ -2,12 +2,12 @@
 
 # Search
 
-[Back to the main catalog](../README.md) | **13 repositories**
+[Back to the main catalog](../README.md) | **14 repositories**
 
 ## Primary categories represented
 
 - [AI Assistants](../categories/ai-assistants.md) (2)
-- [Context and Memory](../categories/context-and-memory.md) (7)
+- [Context and Memory](../categories/context-and-memory.md) (8)
 - [Developer Tooling](../categories/developer-tooling.md) (1)
 - [Learning and Reference](../categories/learning-and-reference.md) (1)
 - [LLM Observability](../categories/llm-observability.md) (1)
@@ -150,6 +150,29 @@ A self-hosted research-notebook application for organizing multimodal sources, s
   - Multiple notebooks for separate research projects
   - Ingestion of PDFs, videos, audio, web pages, and office documents
   - Full-text and vector search across stored content
+
+<a id="repo-nvidia--auto-ontology"></a>
+
+## [Auto Ontology](https://github.com/NVIDIA/auto-ontology)
+
+A semantic ontology system that builds and serves governed business context from database metadata to ground agent-driven analytics and text-to-SQL.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-nvidia--auto-ontology)
+- **Topics:** [Context Engineering](../topics/context-engineering.md#repo-nvidia--auto-ontology) | [Data Processing](../topics/data-processing.md#repo-nvidia--auto-ontology) | [Databases](../topics/databases.md#repo-nvidia--auto-ontology) | [Search](../topics/search.md#repo-nvidia--auto-ontology) | [LLMs](../topics/llms.md#repo-nvidia--auto-ontology) | [AI Agents](../topics/ai-agents.md#repo-nvidia--auto-ontology) | [MCP](../topics/mcp.md#repo-nvidia--auto-ontology) | [Self Hosted](../topics/self-hosted.md#repo-nvidia--auto-ontology)
+- **Kind:** Application
+- **Interfaces:** Web, API, CLI, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Teams grounding analytical agents in shared business definitions across data sources
+- **Languages:** Python, TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 17,605
+
+**Key features**
+
+  - Generate and refine semantic concepts, mappings, joins, and metrics
+  - Certify definitions and exchange models as Apache Ossie YAML
+  - Retrieve relevant context and validate generated SQL against the catalog
 
 <a id="repo-plastic-labs--honcho"></a>
 

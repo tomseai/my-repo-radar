@@ -544,7 +544,7 @@ A public principles guide for building production-oriented LLM applications from
 A free online guide that teaches TLA+ specifications and model checking so readers can explore the behavior of a software design before implementation.
 
 - **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-hwayne--learntla-v2)
-- **Topics:** [Learning](../topics/learning.md#repo-hwayne--learntla-v2) | [Tutorials](../topics/tutorials.md#repo-hwayne--learntla-v2) | [Documentation](../topics/documentation.md#repo-hwayne--learntla-v2) | [Reference](../topics/reference.md#repo-hwayne--learntla-v2) | [Testing](../topics/testing.md#repo-hwayne--learntla-v2)
+- **Topics:** [Learning](../topics/learning.md#repo-hwayne--learntla-v2) | [Tutorials](../topics/tutorials.md#repo-hwayne--learntla-v2) | [Documentation](../topics/documentation.md#repo-hwayne--learntla-v2) | [Reference](../topics/reference.md#repo-hwayne--learntla-v2) | [Testing](../topics/testing.md#repo-hwayne--learntla-v2) | [Formal Verification](../topics/formal-verification.md#repo-hwayne--learntla-v2)
 - **Kind:** Guide
 - **Interfaces:** None established
 - **Ecosystems:** None established

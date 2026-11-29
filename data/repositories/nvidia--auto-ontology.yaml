@@ -1,0 +1,81 @@
+analysis:
+  analyzed_at: 2026-11-29T19:37:51Z
+  classification:
+    primary_category: context-and-memory
+    state: confirmed
+    technologies:
+      - python
+      - fastapi
+      - nextjs
+      - postgres
+      - docker
+    use_cases:
+      - manage-data
+      - build-ai-products
+    topics:
+      - context-engineering
+      - data-processing
+      - databases
+      - search
+      - llms
+      - ai-agents
+      - mcp
+      - self-hosted
+  evidence:
+    - claim: A semantic ontology system that builds and serves governed business context from database metadata to ground agent-driven analytics and text-to-SQL.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/NVIDIA/auto-ontology/672513177d4b1f77e0ab6c8da2f2a34f6ff07835/README.md
+      checked_at: 2026-11-29
+      confidence: high
+    - claim: "Primary purpose: context-and-memory. Supported capabilities: Generate and refine semantic concepts, mappings, joins, and metrics; Certify definitions and exchange models as Apache Ossie YAML; Retrieve relevant context and validate generated SQL against the catalog; Explore the ontology and ask questions in a web interface or through APIs and MCP."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/NVIDIA/auto-ontology/672513177d4b1f77e0ab6c8da2f2a34f6ff07835/README.md
+      checked_at: 2026-11-29
+      confidence: high
+  state: complete
+  summary:
+    one_line: A semantic ontology system that builds and serves governed business context from database metadata to ground agent-driven analytics and text-to-SQL.
+    why_useful: Teams grounding analytical agents in shared business definitions across data sources
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: "uncurated"
+  strengths: []
+  verdict: null
+id: "github:NVIDIA/auto-ontology"
+import:
+  github_snapshot:
+    archived: false
+    created_at: "2026-04-27T21:45:56Z"
+    default_branch: "main"
+    description: "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows."
+    disabled: false
+    fetched_at: "2026-11-29T19:36:36.213Z"
+    fork: false
+    forks: 1566
+    homepage: ""
+    latest_release: null
+    license_spdx: "Apache-2.0"
+    open_issues: 233
+    primary_language: "Python"
+    pushed_at: "2026-11-29T19:09:33Z"
+    stars: 17605
+    topics: []
+    updated_at: "2026-11-29T19:36:35Z"
+  sources:
+    - observed_at: "2026-11-29T10:42:48Z"
+      relation: "starred"
+      source_id: "github:user:tomseai:stars"
+      source_url: "https://github.com/tomseai?tab=stars"
+  state: "imported"
+repository:
+  aliases: []
+  github_node_id: "R_kgDOSOTJTw"
+  host: "github.com"
+  name: "auto-ontology"
+  owner: "NVIDIA"
+  url: "https://github.com/NVIDIA/auto-ontology"
+version: 1

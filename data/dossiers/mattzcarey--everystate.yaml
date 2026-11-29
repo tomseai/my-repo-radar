@@ -1,0 +1,65 @@
+schema_version: 3
+repository_id: github:mattzcarey/everystate
+research:
+  state: complete
+  source_commit: d331f768cd092fd387849bfcb33d3322f2291ed9
+  bundle_collected_at: 2026-11-29T19:37:01.538Z
+  researched_at: 2026-11-29T19:37:51Z
+  confidence: high
+classification:
+  primary_category: testing-and-quality
+  topics:
+    - formal-verification
+    - testing
+    - debugging
+    - developer-productivity
+  ecosystems: []
+project:
+  name: everystate
+  kind: application
+  summary: >-
+    A TLA+ model checker that explores specified system states and reports property violations with TLC-style output, without requiring Java.
+  best_for:
+    - Developers checking concurrent system designs and traces against TLA+ models
+key_features:
+  - Safety and liveness checks with counterexample traces
+  - Parallel state exploration and seeded random simulation
+  - Trace conformance checks against a specification
+  - PlusCal translation and a JavaScript WebAssembly API
+usage:
+  interfaces:
+    - cli
+    - sdk
+    - agent-integration
+  installation:
+    - npm global package
+    - Homebrew tap
+    - cargo install or build from source
+  setup: moderate
+technology:
+  languages:
+    - Rust
+  notable_components:
+    - TLA+
+    - WebAssembly
+license:
+  spdx: MIT
+  name: MIT License
+  notes: null
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v0.4.2
+  latest_release_at: "2026-11-29"
+strengths:
+  - Native and JavaScript interfaces support both command-line and embedded workflows
+  - Counterexamples and trace conformance help connect model failures to real behavior
+caveats:
+  - A successful check verifies the model, not the implementation; trace conformance covers only the supplied run.
+  - TLC compatibility is incomplete; the documented test suite does not fully match, and TLAPS proof checking and Java overrides are unsupported.
+  - State storage is in memory, while simulation samples behaviors rather than exhaustively checking them.
+sources:
+  - https://raw.githubusercontent.com/mattzcarey/everystate/d331f768cd092fd387849bfcb33d3322f2291ed9/README.md
+  - https://raw.githubusercontent.com/mattzcarey/everystate/d331f768cd092fd387849bfcb33d3322f2291ed9/LICENSE
+  - https://raw.githubusercontent.com/mattzcarey/everystate/d331f768cd092fd387849bfcb33d3322f2291ed9/ARCHITECTURE.md
+  - https://github.com/mattzcarey/everystate/releases/tag/v0.4.2

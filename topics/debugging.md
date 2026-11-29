@@ -2,7 +2,7 @@
 
 # Debugging
 
-[Back to the main catalog](../README.md) | **5 repositories**
+[Back to the main catalog](../README.md) | **6 repositories**
 
 ## Primary categories represented
 
@@ -11,6 +11,7 @@
 - [Coding Agents](../categories/coding-agents.md) (1)
 - [Developer Tooling](../categories/developer-tooling.md) (1)
 - [Learning and Reference](../categories/learning-and-reference.md) (1)
+- [Testing and Quality](../categories/testing-and-quality.md) (1)
 
 <a id="repo-chromedevtools--chrome-devtools-mcp"></a>
 
@@ -103,6 +104,29 @@ A composable collection of coding-agent skills and Markdown guidance for structu
   - Separates user-invoked orchestration skills from model-invoked reusable engineering disciplines
   - Includes workflows for grilling requirements, specifications, ticket decomposition, implementation, TDD, bug diagnosis, and code review
   - The setup skill records project-specific issue-tracker, triage-label, and documentation-location choices for other skills
+
+<a id="repo-mattzcarey--everystate"></a>
+
+## [everystate](https://github.com/mattzcarey/everystate)
+
+A TLA+ model checker that explores specified system states and reports property violations with TLC-style output, without requiring Java.
+
+- **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-mattzcarey--everystate)
+- **Topics:** [Formal Verification](../topics/formal-verification.md#repo-mattzcarey--everystate) | [Testing](../topics/testing.md#repo-mattzcarey--everystate) | [Debugging](../topics/debugging.md#repo-mattzcarey--everystate) | [Developer Productivity](../topics/developer-productivity.md#repo-mattzcarey--everystate)
+- **Kind:** Application
+- **Interfaces:** CLI, SDK, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Developers checking concurrent system designs and traces against TLA+ models
+- **Languages:** Rust
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 634
+
+**Key features**
+
+  - Safety and liveness checks with counterexample traces
+  - Parallel state exploration and seeded random simulation
+  - Trace conformance checks against a specification
 
 <a id="repo-microsoft--vscode"></a>
 

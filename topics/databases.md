@@ -2,11 +2,11 @@
 
 # Databases
 
-[Back to the main catalog](../README.md) | **9 repositories**
+[Back to the main catalog](../README.md) | **10 repositories**
 
 ## Primary categories represented
 
-- [Context and Memory](../categories/context-and-memory.md) (1)
+- [Context and Memory](../categories/context-and-memory.md) (2)
 - [Data and Processing](../categories/data-and-processing.md) (4)
 - [Developer Tooling](../categories/developer-tooling.md) (1)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (1)
@@ -195,6 +195,29 @@ A monorepo for an agent platform built on Electric's Postgres read-path sync eng
   - Agent runtime, server, desktop, mobile, and MCP-oriented packages in the commit-pinned monorepo
   - Read-path synchronization from Postgres with partial replication through Shapes
   - Low-level HTTP API designed to work with CDNs for scalable data delivery
+
+<a id="repo-nvidia--auto-ontology"></a>
+
+## [Auto Ontology](https://github.com/NVIDIA/auto-ontology)
+
+A semantic ontology system that builds and serves governed business context from database metadata to ground agent-driven analytics and text-to-SQL.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-nvidia--auto-ontology)
+- **Topics:** [Context Engineering](../topics/context-engineering.md#repo-nvidia--auto-ontology) | [Data Processing](../topics/data-processing.md#repo-nvidia--auto-ontology) | [Databases](../topics/databases.md#repo-nvidia--auto-ontology) | [Search](../topics/search.md#repo-nvidia--auto-ontology) | [LLMs](../topics/llms.md#repo-nvidia--auto-ontology) | [AI Agents](../topics/ai-agents.md#repo-nvidia--auto-ontology) | [MCP](../topics/mcp.md#repo-nvidia--auto-ontology) | [Self Hosted](../topics/self-hosted.md#repo-nvidia--auto-ontology)
+- **Kind:** Application
+- **Interfaces:** Web, API, CLI, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Teams grounding analytical agents in shared business definitions across data sources
+- **Languages:** Python, TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 17,605
+
+**Key features**
+
+  - Generate and refine semantic concepts, mappings, joins, and metrics
+  - Certify definitions and exchange models as Apache Ossie YAML
+  - Retrieve relevant context and validate generated SQL against the catalog
 
 <a id="repo-t3-oss--create-t3-app"></a>
 

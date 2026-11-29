@@ -2,7 +2,7 @@
 
 # Testing
 
-[Back to the main catalog](../README.md) | **37 repositories**
+[Back to the main catalog](../README.md) | **38 repositories**
 
 ## Primary categories represented
 
@@ -16,7 +16,7 @@
 - [Frontend and UI](../categories/frontend-and-ui.md) (2)
 - [Learning and Reference](../categories/learning-and-reference.md) (4)
 - [LLM Observability](../categories/llm-observability.md) (1)
-- [Testing and Quality](../categories/testing-and-quality.md) (9)
+- [Testing and Quality](../categories/testing-and-quality.md) (10)
 
 <a id="repo-addyosmani--agent-skills"></a>
 
@@ -531,7 +531,7 @@ The former home of Hegel for TypeScript, a property-based testing library now ma
 A free online guide that teaches TLA+ specifications and model checking so readers can explore the behavior of a software design before implementation.
 
 - **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-hwayne--learntla-v2)
-- **Topics:** [Learning](../topics/learning.md#repo-hwayne--learntla-v2) | [Tutorials](../topics/tutorials.md#repo-hwayne--learntla-v2) | [Documentation](../topics/documentation.md#repo-hwayne--learntla-v2) | [Reference](../topics/reference.md#repo-hwayne--learntla-v2) | [Testing](../topics/testing.md#repo-hwayne--learntla-v2)
+- **Topics:** [Learning](../topics/learning.md#repo-hwayne--learntla-v2) | [Tutorials](../topics/tutorials.md#repo-hwayne--learntla-v2) | [Documentation](../topics/documentation.md#repo-hwayne--learntla-v2) | [Reference](../topics/reference.md#repo-hwayne--learntla-v2) | [Testing](../topics/testing.md#repo-hwayne--learntla-v2) | [Formal Verification](../topics/formal-verification.md#repo-hwayne--learntla-v2)
 - **Kind:** Guide
 - **Interfaces:** None established
 - **Ecosystems:** None established
@@ -592,6 +592,29 @@ A composable collection of coding-agent skills and Markdown guidance for structu
   - Separates user-invoked orchestration skills from model-invoked reusable engineering disciplines
   - Includes workflows for grilling requirements, specifications, ticket decomposition, implementation, TDD, bug diagnosis, and code review
   - The setup skill records project-specific issue-tracker, triage-label, and documentation-location choices for other skills
+
+<a id="repo-mattzcarey--everystate"></a>
+
+## [everystate](https://github.com/mattzcarey/everystate)
+
+A TLA+ model checker that explores specified system states and reports property violations with TLC-style output, without requiring Java.
+
+- **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-mattzcarey--everystate)
+- **Topics:** [Formal Verification](../topics/formal-verification.md#repo-mattzcarey--everystate) | [Testing](../topics/testing.md#repo-mattzcarey--everystate) | [Debugging](../topics/debugging.md#repo-mattzcarey--everystate) | [Developer Productivity](../topics/developer-productivity.md#repo-mattzcarey--everystate)
+- **Kind:** Application
+- **Interfaces:** CLI, SDK, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Developers checking concurrent system designs and traces against TLA+ models
+- **Languages:** Rust
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 634
+
+**Key features**
+
+  - Safety and liveness checks with counterexample traces
+  - Parallel state exploration and seeded random simulation
+  - Trace conformance checks against a specification
 
 <a id="repo-maxedapps--agent-skills"></a>
 

@@ -1,0 +1,68 @@
+schema_version: 3
+repository_id: github:GoogleChrome/modern-web-guidance
+research:
+  state: complete
+  source_commit: 2b4aa13a72dd47cd135b06ce5abfccd92e19b24f
+  bundle_collected_at: 2026-11-29T19:36:59.486Z
+  researched_at: 2026-11-29T19:37:51Z
+  confidence: high
+classification:
+  primary_category: frontend-and-ui
+  topics:
+    - frontend-development
+    - web
+    - accessibility
+    - performance
+    - agent-skills
+    - coding-agents
+  ecosystems:
+    - claude-code
+    - codex
+    - github-copilot
+    - pi
+project:
+  name: Modern Web Guidance
+  kind: skill-or-plugin
+  summary: >-
+    A distribution of coding-agent skills and searchable guides for modern web APIs, browser compatibility, and frontend practices.
+  best_for:
+    - Developers guiding coding agents toward modern web platform patterns
+key_features:
+  - Targeted guides on CSS, browser APIs, accessibility, and performance
+  - CLI search and guide retrieval
+  - Legacy-pattern scanning for existing codebases
+  - Agent skill and plugin installation options
+usage:
+  interfaces:
+    - cli
+    - agent-integration
+  installation:
+    - npx interactive installer
+    - supported agent plugin marketplaces
+  setup: low
+technology:
+  languages:
+    - JavaScript
+  notable_components:
+    - Node.js 22 or later
+license:
+  spdx: null
+  name: Apache License 2.0 and CC BY 4.0
+  notes: Unless otherwise noted, software is Apache-2.0 and documentation and guides are CC BY 4.0; portions derive from external documentation and specifications.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v1.0.2
+  latest_release_at: "2026-11-23"
+strengths:
+  - Practical, focused web guidance is available directly in agent workflows
+  - Search, retrieval, and legacy scanning support different stages of development
+caveats:
+  - Node.js 22 or later is required for the CLI installer.
+  - Anonymous telemetry includes agent-generated CLI search queries; DISABLE_TELEMETRY=1 opts out.
+  - This is the distribution repository; source development and issue reporting use modern-web-guidance-src.
+sources:
+  - https://raw.githubusercontent.com/GoogleChrome/modern-web-guidance/2b4aa13a72dd47cd135b06ce5abfccd92e19b24f/README.md
+  - https://raw.githubusercontent.com/GoogleChrome/modern-web-guidance/2b4aa13a72dd47cd135b06ce5abfccd92e19b24f/package.json
+  - https://raw.githubusercontent.com/GoogleChrome/modern-web-guidance/2b4aa13a72dd47cd135b06ce5abfccd92e19b24f/LICENSE
+  - https://github.com/GoogleChrome/modern-web-guidance/releases/tag/v1.0.2

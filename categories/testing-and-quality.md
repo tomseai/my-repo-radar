@@ -2,7 +2,7 @@
 
 # Testing and Quality
 
-[Back to the main catalog](../README.md) | **11 repositories**
+[Back to the main catalog](../README.md) | **12 repositories**
 
 ## Topics in this category
 
@@ -15,10 +15,12 @@
 - [Code Review](../topics/code-review.md) (2)
 - [Coding Agents](../topics/coding-agents.md) (2)
 - [Computer Use](../topics/computer-use.md) (1)
+- [Debugging](../topics/debugging.md) (1)
 - [Desktop Development](../topics/desktop-development.md) (1)
-- [Developer Productivity](../topics/developer-productivity.md) (3)
+- [Developer Productivity](../topics/developer-productivity.md) (4)
 - [Documentation](../topics/documentation.md) (2)
 - [Evaluation](../topics/evaluation.md) (1)
+- [Formal Verification](../topics/formal-verification.md) (1)
 - [Frontend Development](../topics/frontend-development.md) (1)
 - [Git](../topics/git.md) (1)
 - [LLMs](../topics/llms.md) (1)
@@ -30,7 +32,7 @@
 - [Reference](../topics/reference.md) (1)
 - [Sandboxing](../topics/sandboxing.md) (1)
 - [Security](../topics/security.md) (1)
-- [Testing](../topics/testing.md) (9)
+- [Testing](../topics/testing.md) (10)
 - [Visualization](../topics/visualization.md) (1)
 - [Web](../topics/web.md) (2)
 
@@ -194,6 +196,29 @@ A portable agent-skill and Claude Code plugin for reviewing production code, arc
   - Produces symptom, source, consequence, and remedy chains with book citations and severity
   - Covers production-code decay, test-suite decay, architecture, debt, health, and sweep modes
   - Generates Mermaid dependency graphs, health scores, SARIF output, and CI gates
+
+<a id="repo-mattzcarey--everystate"></a>
+
+## [everystate](https://github.com/mattzcarey/everystate)
+
+A TLA+ model checker that explores specified system states and reports property violations with TLC-style output, without requiring Java.
+
+- **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-mattzcarey--everystate)
+- **Topics:** [Formal Verification](../topics/formal-verification.md#repo-mattzcarey--everystate) | [Testing](../topics/testing.md#repo-mattzcarey--everystate) | [Debugging](../topics/debugging.md#repo-mattzcarey--everystate) | [Developer Productivity](../topics/developer-productivity.md#repo-mattzcarey--everystate)
+- **Kind:** Application
+- **Interfaces:** CLI, SDK, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Developers checking concurrent system designs and traces against TLA+ models
+- **Languages:** Rust
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 634
+
+**Key features**
+
+  - Safety and liveness checks with counterexample traces
+  - Parallel state exploration and seeded random simulation
+  - Trace conformance checks against a specification
 
 <a id="repo-moznion--cccc"></a>
 

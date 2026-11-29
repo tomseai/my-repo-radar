@@ -14,6 +14,7 @@ classification:
     - documentation
     - reference
     - testing
+    - formal-verification
   ecosystems: []
 project:
   name: Learn TLA+

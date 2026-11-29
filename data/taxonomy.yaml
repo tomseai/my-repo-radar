@@ -134,6 +134,7 @@ topics:
   - pull-requests
   - automation
   - testing
+  - formal-verification
   - debugging
   - documentation
   - developer-productivity

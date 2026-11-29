@@ -4,14 +4,14 @@
 
 An evidence-backed catalog of the public GitHub repositories starred by [`tomseai`](https://github.com/tomseai?tab=stars). The collection covers all subjects, not only AI projects.
 
-The catalog currently contains **380 repositories**. Each repository appears once under its primary category and may also appear on several topic pages.
+The catalog currently contains **383 repositories**. Each repository appears once under its primary category and may also appear on several topic pages.
 
 ## Browse by primary category
 
 - [Coding Agents](categories/coding-agents.md) (21)
 - [Agent Workspaces](categories/agent-workspaces.md) (38)
 - [Agent Workflows](categories/agent-workflows.md) (29)
-- [Context and Memory](categories/context-and-memory.md) (24)
+- [Context and Memory](categories/context-and-memory.md) (25)
 - [Automation and Tools](categories/automation-and-tools.md) (12)
 - [Document and Media](categories/document-and-media.md) (10)
 - [Agent Frameworks](categories/agent-frameworks.md) (19)
@@ -19,11 +19,11 @@ The catalog currently contains **380 repositories**. Each repository appears onc
 - [LLM Observability](categories/llm-observability.md) (15)
 - [Security and Safety](categories/security-and-safety.md) (8)
 - [AI Assistants](categories/ai-assistants.md) (17)
-- [Frontend and UI](categories/frontend-and-ui.md) (32)
+- [Frontend and UI](categories/frontend-and-ui.md) (33)
 - [Backend and Services](categories/backend-and-services.md) (11)
 - [Data and Processing](categories/data-and-processing.md) (7)
 - [Developer Tooling](categories/developer-tooling.md) (23)
-- [Testing and Quality](categories/testing-and-quality.md) (11)
+- [Testing and Quality](categories/testing-and-quality.md) (12)
 - [Infrastructure and Ops](categories/infrastructure-and-ops.md) (10)
 - [Productivity and Content](categories/productivity-and-content.md) (18)
 - [Learning and Reference](categories/learning-and-reference.md) (64)
@@ -247,6 +247,8 @@ The catalog currently contains **380 repositories**. Each repository appears onc
   Topics: [AI Agents](topics/ai-agents.md#repo-mempalace--mempalace) | [Agent Memory](topics/agent-memory.md#repo-mempalace--mempalace) | [MCP](topics/mcp.md#repo-mempalace--mempalace) | [Local First](topics/local-first.md#repo-mempalace--mempalace) | [Self Hosted](topics/self-hosted.md#repo-mempalace--mempalace) | [Databases](topics/databases.md#repo-mempalace--mempalace)
 - **[MemOS](https://github.com/MemTensor/MemOS)** - A Python memory framework and service for LLM applications and agents that provides unified memory management, configurable memory containers and backends, REST deployment, and local or cloud agent-plugin entry points.
   Topics: [AI Agents](topics/ai-agents.md#repo-memtensor--memos) | [Agent Memory](topics/agent-memory.md#repo-memtensor--memos) | [LLMs](topics/llms.md#repo-memtensor--memos) | [Multi Agent](topics/multi-agent.md#repo-memtensor--memos) | [Self Hosted](topics/self-hosted.md#repo-memtensor--memos) | [Local First](topics/local-first.md#repo-memtensor--memos) | [MCP](topics/mcp.md#repo-memtensor--memos)
+- **[Auto Ontology](https://github.com/NVIDIA/auto-ontology)** - A semantic ontology system that builds and serves governed business context from database metadata to ground agent-driven analytics and text-to-SQL.
+  Topics: [Context Engineering](topics/context-engineering.md#repo-nvidia--auto-ontology) | [Data Processing](topics/data-processing.md#repo-nvidia--auto-ontology) | [Databases](topics/databases.md#repo-nvidia--auto-ontology) | [Search](topics/search.md#repo-nvidia--auto-ontology) | [LLMs](topics/llms.md#repo-nvidia--auto-ontology) | [AI Agents](topics/ai-agents.md#repo-nvidia--auto-ontology) | [MCP](topics/mcp.md#repo-nvidia--auto-ontology) | [Self Hosted](topics/self-hosted.md#repo-nvidia--auto-ontology)
 - **[Serena](https://github.com/oraios/serena)** - A local MCP coding toolkit that gives AI clients symbol-aware code search, navigation, editing, refactoring, and reusable project memory through language servers or an optional JetBrains backend.
   Topics: [AI Agents](topics/ai-agents.md#repo-oraios--serena) | [Coding Agents](topics/coding-agents.md#repo-oraios--serena) | [MCP](topics/mcp.md#repo-oraios--serena) | [Tool Use](topics/tool-use.md#repo-oraios--serena) | [Codebase Search](topics/codebase-search.md#repo-oraios--serena) | [Code Generation](topics/code-generation.md#repo-oraios--serena) | [Agent Memory](topics/agent-memory.md#repo-oraios--serena) | [Developer Productivity](topics/developer-productivity.md#repo-oraios--serena) | [Self Hosted](topics/self-hosted.md#repo-oraios--serena)
 - **[honcho](https://github.com/plastic-labs/honcho)** - A FastAPI-based memory service for stateful agents that stores interactions, processes them asynchronously into peer and session insights, and exposes context, search, representation, and chat capabilities through SDKs and APIs.
@@ -497,6 +499,8 @@ The catalog currently contains **380 repositories**. Each repository appears onc
   Topics: [Frontend Development](topics/frontend-development.md#repo-davidkpiano--useeffectreducer)
 - **[Foldkit](https://github.com/foldkit/foldkit)** - A TypeScript frontend framework built on Effect and Elm-style architecture, with explicit models, updates, effects, routing, UI components, and deterministic testing.
   Topics: [Frontend Development](topics/frontend-development.md#repo-foldkit--foldkit) | [UI Components](topics/ui-components.md#repo-foldkit--foldkit) | [Testing](topics/testing.md#repo-foldkit--foldkit) | [MCP](topics/mcp.md#repo-foldkit--foldkit) | [Developer Productivity](topics/developer-productivity.md#repo-foldkit--foldkit)
+- **[Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance)** - A distribution of coding-agent skills and searchable guides for modern web APIs, browser compatibility, and frontend practices.
+  Topics: [Frontend Development](topics/frontend-development.md#repo-googlechrome--modern-web-guidance) | [Web](topics/web.md#repo-googlechrome--modern-web-guidance) | [Accessibility](topics/accessibility.md#repo-googlechrome--modern-web-guidance) | [Performance](topics/performance.md#repo-googlechrome--modern-web-guidance) | [Agent Skills](topics/agent-skills.md#repo-googlechrome--modern-web-guidance) | [Coding Agents](topics/coding-agents.md#repo-googlechrome--modern-web-guidance)
 - **[gridstack.js](https://github.com/gridstack/gridstack.js)** - A TypeScript library for building responsive, draggable, resizable dashboard grids and managing their widget layouts.
   Topics: [Web](topics/web.md#repo-gridstack--gridstack.js) | [UI Components](topics/ui-components.md#repo-gridstack--gridstack.js) | [Frontend Development](topics/frontend-development.md#repo-gridstack--gridstack.js)
 - **[Blume](https://github.com/haydenbleasel/blume)** - A zero-configuration Node.js CLI that turns a folder of Markdown or MDX files into a documentation site with an Astro runtime, static output, navigation, search, theming, and optional AI-oriented features.
@@ -645,6 +649,8 @@ The catalog currently contains **380 repositories**. Each repository appears onc
   Topics: [Testing](topics/testing.md#repo-hegeldev--hegel-typescript) | [Reference](topics/reference.md#repo-hegeldev--hegel-typescript)
 - **[brooks-lint](https://github.com/hyhmrright/brooks-lint)** - A portable agent-skill and Claude Code plugin for reviewing production code, architecture, technical debt, and tests against risk dimensions synthesized from twelve software-engineering books.
   Topics: [Coding Agents](topics/coding-agents.md#repo-hyhmrright--brooks-lint) | [Agent Skills](topics/agent-skills.md#repo-hyhmrright--brooks-lint) | [Code Review](topics/code-review.md#repo-hyhmrright--brooks-lint) | [Testing](topics/testing.md#repo-hyhmrright--brooks-lint) | [Evaluation](topics/evaluation.md#repo-hyhmrright--brooks-lint) | [Visualization](topics/visualization.md#repo-hyhmrright--brooks-lint) | [Documentation](topics/documentation.md#repo-hyhmrright--brooks-lint) | [Automation](topics/automation.md#repo-hyhmrright--brooks-lint) | [Developer Productivity](topics/developer-productivity.md#repo-hyhmrright--brooks-lint)
+- **[everystate](https://github.com/mattzcarey/everystate)** - A TLA+ model checker that explores specified system states and reports property violations with TLC-style output, without requiring Java.
+  Topics: [Formal Verification](topics/formal-verification.md#repo-mattzcarey--everystate) | [Testing](topics/testing.md#repo-mattzcarey--everystate) | [Debugging](topics/debugging.md#repo-mattzcarey--everystate) | [Developer Productivity](topics/developer-productivity.md#repo-mattzcarey--everystate)
 - **[cccc](https://github.com/moznion/cccc)** - A Rust CLI and library for measuring cognitive and cyclomatic complexity across mixed-language source trees.
   Topics: [Developer Productivity](topics/developer-productivity.md#repo-moznion--cccc)
 - **[Clawpatch](https://github.com/openclaw/clawpatch)** - An early command-line tool that maps a codebase into feature slices, reviews them through a local coding-agent provider, records findings, and supports an explicit, validated patch attempt for one selected finding.
@@ -785,7 +791,7 @@ The catalog currently contains **380 repositories**. Each repository appears onc
 - **[12-Factor Agents](https://github.com/humanlayer/12-factor-agents)** - A public principles guide for building production-oriented LLM applications from modular software and focused agent techniques, with twelve factors covering prompts, context, tools, state, control flow, and deployment.
   Topics: [Learning](topics/learning.md#repo-humanlayer--12-factor-agents) | [AI Agents](topics/ai-agents.md#repo-humanlayer--12-factor-agents) | [LLMs](topics/llms.md#repo-humanlayer--12-factor-agents) | [Prompt Engineering](topics/prompt-engineering.md#repo-humanlayer--12-factor-agents) | [Context Engineering](topics/context-engineering.md#repo-humanlayer--12-factor-agents) | [Tool Use](topics/tool-use.md#repo-humanlayer--12-factor-agents) | [Agent Orchestration](topics/agent-orchestration.md#repo-humanlayer--12-factor-agents) | [Documentation](topics/documentation.md#repo-humanlayer--12-factor-agents) | [Reference](topics/reference.md#repo-humanlayer--12-factor-agents)
 - **[Learn TLA+](https://github.com/hwayne/learntla-v2)** - A free online guide that teaches TLA+ specifications and model checking so readers can explore the behavior of a software design before implementation.
-  Topics: [Learning](topics/learning.md#repo-hwayne--learntla-v2) | [Tutorials](topics/tutorials.md#repo-hwayne--learntla-v2) | [Documentation](topics/documentation.md#repo-hwayne--learntla-v2) | [Reference](topics/reference.md#repo-hwayne--learntla-v2) | [Testing](topics/testing.md#repo-hwayne--learntla-v2)
+  Topics: [Learning](topics/learning.md#repo-hwayne--learntla-v2) | [Tutorials](topics/tutorials.md#repo-hwayne--learntla-v2) | [Documentation](topics/documentation.md#repo-hwayne--learntla-v2) | [Reference](topics/reference.md#repo-hwayne--learntla-v2) | [Testing](topics/testing.md#repo-hwayne--learntla-v2) | [Formal Verification](topics/formal-verification.md#repo-hwayne--learntla-v2)
 - **[Awesome AI Tools](https://github.com/ikaijua/Awesome-AITools)** - A bilingual Markdown directory of AI tools and resources, organized across chatbots, models, agents, coding, media, research, and other AI topics.
   Topics: [Reference](topics/reference.md#repo-ikaijua--awesome-aitools) | [AI Agents](topics/ai-agents.md#repo-ikaijua--awesome-aitools) | [LLMs](topics/llms.md#repo-ikaijua--awesome-aitools) | [Code Generation](topics/code-generation.md#repo-ikaijua--awesome-aitools)
 - **[AI by Hand: Exercises in Excel](https://github.com/ImagineAILab/ai-by-hand-excel)** - A collection of Excel workbooks for manually working through machine-learning and neural-network concepts, from dot products and softmax to transformers, Mamba, and AlphaFold.

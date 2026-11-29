@@ -10,9 +10,15 @@ analysis:
       - documentation
       - reference
       - testing
+      - formal-verification
     use_cases:
       - learn-and-reference
   evidence:
+    - claim: The guide teaches specification properties, bounded model checking and counterexample traces, supporting the formal-verification topic.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/hwayne/learntla-v2/09840bfc2ee9a88cdbedb672be77a6c73942fe16/docs/intro/conceptual-overview.rst
+      checked_at: 2026-11-29
+      confidence: high
     - { "claim": "Primary purpose for the learning-and-reference category: A free online guide that teaches TLA+ specifications and model checking so readers can explore the behavior of a software design before implementation. The learning topic identifies its instructional, tutoring, or educational-reference purpose.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/hwayne/learntla-v2/09840bfc2ee9a88cdbedb672be77a6c73942fe16/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: A free online guide that teaches TLA+ specifications and model checking so readers can explore the behavior of a software design before implementation.
       source_type: repository-file

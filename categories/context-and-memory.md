@@ -2,13 +2,13 @@
 
 # Context and Memory
 
-[Back to the main catalog](../README.md) | **24 repositories**
+[Back to the main catalog](../README.md) | **25 repositories**
 
 ## Topics in this category
 
 - [Agent Memory](../topics/agent-memory.md) (13)
 - [Agent Skills](../topics/agent-skills.md) (6)
-- [AI Agents](../topics/ai-agents.md) (13)
+- [AI Agents](../topics/ai-agents.md) (14)
 - [API Development](../topics/api-development.md) (1)
 - [Authentication](../topics/authentication.md) (1)
 - [Browser Automation](../topics/browser-automation.md) (1)
@@ -17,24 +17,24 @@
 - [Codebase Indexing](../topics/codebase-indexing.md) (3)
 - [Codebase Search](../topics/codebase-search.md) (5)
 - [Coding Agents](../topics/coding-agents.md) (10)
-- [Context Engineering](../topics/context-engineering.md) (5)
-- [Data Processing](../topics/data-processing.md) (1)
-- [Databases](../topics/databases.md) (1)
+- [Context Engineering](../topics/context-engineering.md) (6)
+- [Data Processing](../topics/data-processing.md) (2)
+- [Databases](../topics/databases.md) (2)
 - [Developer Productivity](../topics/developer-productivity.md) (7)
 - [Document Processing](../topics/document-processing.md) (2)
 - [Frontend Development](../topics/frontend-development.md) (1)
 - [Git](../topics/git.md) (2)
-- [LLMs](../topics/llms.md) (12)
+- [LLMs](../topics/llms.md) (13)
 - [Local First](../topics/local-first.md) (9)
 - [Local Models](../topics/local-models.md) (1)
-- [MCP](../topics/mcp.md) (16)
+- [MCP](../topics/mcp.md) (17)
 - [Multi Agent](../topics/multi-agent.md) (3)
 - [Multi Provider](../topics/multi-provider.md) (4)
 - [Multimodal](../topics/multimodal.md) (1)
 - [Open Source](../topics/open-source.md) (4)
 - [Prompt Engineering](../topics/prompt-engineering.md) (1)
-- [Search](../topics/search.md) (7)
-- [Self Hosted](../topics/self-hosted.md) (12)
+- [Search](../topics/search.md) (8)
+- [Self Hosted](../topics/self-hosted.md) (13)
 - [Testing](../topics/testing.md) (1)
 - [Token Usage](../topics/token-usage.md) (4)
 - [Tool Use](../topics/tool-use.md) (1)
@@ -384,6 +384,29 @@ A Python memory framework and service for LLM applications and agents that provi
   - Unified API to add, retrieve, edit, delete, transfer, and roll back memories
   - MemCube containers for isolating and composing user, agent, project, or session memory
   - Plaintext vector and graph-oriented memory types alongside modular connectors and parsers
+
+<a id="repo-nvidia--auto-ontology"></a>
+
+## [Auto Ontology](https://github.com/NVIDIA/auto-ontology)
+
+A semantic ontology system that builds and serves governed business context from database metadata to ground agent-driven analytics and text-to-SQL.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-nvidia--auto-ontology)
+- **Topics:** [Context Engineering](../topics/context-engineering.md#repo-nvidia--auto-ontology) | [Data Processing](../topics/data-processing.md#repo-nvidia--auto-ontology) | [Databases](../topics/databases.md#repo-nvidia--auto-ontology) | [Search](../topics/search.md#repo-nvidia--auto-ontology) | [LLMs](../topics/llms.md#repo-nvidia--auto-ontology) | [AI Agents](../topics/ai-agents.md#repo-nvidia--auto-ontology) | [MCP](../topics/mcp.md#repo-nvidia--auto-ontology) | [Self Hosted](../topics/self-hosted.md#repo-nvidia--auto-ontology)
+- **Kind:** Application
+- **Interfaces:** Web, API, CLI, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Teams grounding analytical agents in shared business definitions across data sources
+- **Languages:** Python, TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 17,605
+
+**Key features**
+
+  - Generate and refine semantic concepts, mappings, joins, and metrics
+  - Certify definitions and exchange models as Apache Ossie YAML
+  - Retrieve relevant context and validate generated SQL against the catalog
 
 <a id="repo-oraios--serena"></a>
 

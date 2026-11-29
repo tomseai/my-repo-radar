@@ -2,7 +2,7 @@
 
 # Developer Productivity
 
-[Back to the main catalog](../README.md) | **86 repositories**
+[Back to the main catalog](../README.md) | **87 repositories**
 
 ## Primary categories represented
 
@@ -19,7 +19,7 @@
 - [LLM Observability](../categories/llm-observability.md) (3)
 - [Model Access](../categories/model-access.md) (1)
 - [Productivity and Content](../categories/productivity-and-content.md) (4)
-- [Testing and Quality](../categories/testing-and-quality.md) (3)
+- [Testing and Quality](../categories/testing-and-quality.md) (4)
 
 <a id="repo-addyosmani--agent-skills"></a>
 
@@ -1124,6 +1124,29 @@ A modeling language and toolchain for generating software architecture diagrams 
   - Architecture modeling inspired by C4 and Structurizr DSL
   - Custom element types and notation
   - Arbitrary nesting levels in architecture models
+
+<a id="repo-mattzcarey--everystate"></a>
+
+## [everystate](https://github.com/mattzcarey/everystate)
+
+A TLA+ model checker that explores specified system states and reports property violations with TLC-style output, without requiring Java.
+
+- **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-mattzcarey--everystate)
+- **Topics:** [Formal Verification](../topics/formal-verification.md#repo-mattzcarey--everystate) | [Testing](../topics/testing.md#repo-mattzcarey--everystate) | [Debugging](../topics/debugging.md#repo-mattzcarey--everystate) | [Developer Productivity](../topics/developer-productivity.md#repo-mattzcarey--everystate)
+- **Kind:** Application
+- **Interfaces:** CLI, SDK, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Developers checking concurrent system designs and traces against TLA+ models
+- **Languages:** Rust
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 634
+
+**Key features**
+
+  - Safety and liveness checks with counterexample traces
+  - Parallel state exploration and seeded random simulation
+  - Trace conformance checks against a specification
 
 <a id="repo-maxedapps--agent-skills"></a>
 

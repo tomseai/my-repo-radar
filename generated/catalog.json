@@ -6,13 +6,13 @@
     "taxonomy": 3
   },
   "counts": {
-    "repositories": 380,
+    "repositories": 383,
     "research_states": {
-      "complete": 378,
+      "complete": 381,
       "needs-review": 2
     },
     "confidence": {
-      "high": 289,
+      "high": 292,
       "medium": 91
     }
   },
@@ -20476,6 +20476,125 @@
       ]
     },
     {
+      "id": "github:GoogleChrome/modern-web-guidance",
+      "identity": {
+        "aliases": [],
+        "name": "modern-web-guidance",
+        "owner": "GoogleChrome",
+        "url": "https://github.com/GoogleChrome/modern-web-guidance"
+      },
+      "project": {
+        "name": "Modern Web Guidance",
+        "kind": "skill-or-plugin",
+        "summary": "A distribution of coding-agent skills and searchable guides for modern web APIs, browser compatibility, and frontend practices.",
+        "best_for": [
+          "Developers guiding coding agents toward modern web platform patterns"
+        ]
+      },
+      "classification": {
+        "ecosystems": [
+          "claude-code",
+          "codex",
+          "github-copilot",
+          "pi"
+        ],
+        "primary_category": "frontend-and-ui",
+        "technologies": [
+          "nodejs"
+        ],
+        "topics": [
+          "frontend-development",
+          "web",
+          "accessibility",
+          "performance",
+          "agent-skills",
+          "coding-agents"
+        ],
+        "use_cases": [
+          "build-web-applications",
+          "improve-developer-workflow",
+          "design-interfaces"
+        ]
+      },
+      "key_features": [
+        "Targeted guides on CSS, browser APIs, accessibility, and performance",
+        "CLI search and guide retrieval",
+        "Legacy-pattern scanning for existing codebases",
+        "Agent skill and plugin installation options"
+      ],
+      "usage": {
+        "interfaces": [
+          "cli",
+          "agent-integration"
+        ],
+        "installation": [
+          "npx interactive installer",
+          "supported agent plugin marketplaces"
+        ],
+        "setup": "low"
+      },
+      "technology": {
+        "languages": [
+          "JavaScript"
+        ],
+        "notable_components": [
+          "Node.js 22 or later"
+        ]
+      },
+      "license": {
+        "spdx": null,
+        "name": "Apache License 2.0 and CC BY 4.0",
+        "notes": "Unless otherwise noted, software is Apache-2.0 and documentation and guides are CC BY 4.0; portions derive from external documentation and specifications."
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v1.0.2",
+        "latest_release_at": "2026-11-23"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2026-03-23T17:49:14Z",
+        "default_branch": "main",
+        "description": "Keep your coding agent up to date with the latest web best practices",
+        "disabled": false,
+        "fetched_at": "2026-11-29T19:36:36.213Z",
+        "fork": false,
+        "forks": 1193,
+        "homepage": "https://goo.gle/modern-web-guidance",
+        "latest_release": null,
+        "license_spdx": "Apache-2.0",
+        "open_issues": 1,
+        "primary_language": null,
+        "pushed_at": "2026-11-23T14:54:26Z",
+        "stars": 27561,
+        "topics": [],
+        "updated_at": "2026-11-29T19:34:56Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "2b4aa13a72dd47cd135b06ce5abfccd92e19b24f",
+        "bundle_collected_at": "2026-11-29T19:36:59.486Z",
+        "researched_at": "2026-11-29T19:37:51Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Practical, focused web guidance is available directly in agent workflows",
+        "Search, retrieval, and legacy scanning support different stages of development"
+      ],
+      "caveats": [
+        "Node.js 22 or later is required for the CLI installer.",
+        "Anonymous telemetry includes agent-generated CLI search queries; DISABLE_TELEMETRY=1 opts out.",
+        "This is the distribution repository; source development and issue reporting use modern-web-guidance-src."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/GoogleChrome/modern-web-guidance/2b4aa13a72dd47cd135b06ce5abfccd92e19b24f/README.md",
+        "https://raw.githubusercontent.com/GoogleChrome/modern-web-guidance/2b4aa13a72dd47cd135b06ce5abfccd92e19b24f/package.json",
+        "https://raw.githubusercontent.com/GoogleChrome/modern-web-guidance/2b4aa13a72dd47cd135b06ce5abfccd92e19b24f/LICENSE",
+        "https://github.com/GoogleChrome/modern-web-guidance/releases/tag/v1.0.2"
+      ]
+    },
+    {
       "id": "github:grafana/docker-otel-lgtm",
       "identity": {
         "aliases": [],
@@ -22954,7 +23073,8 @@
           "tutorials",
           "documentation",
           "reference",
-          "testing"
+          "testing",
+          "formal-verification"
         ],
         "use_cases": [
           "learn-and-reference"
@@ -29637,6 +29757,121 @@
       ]
     },
     {
+      "id": "github:mattzcarey/everystate",
+      "identity": {
+        "aliases": [],
+        "name": "everystate",
+        "owner": "mattzcarey",
+        "url": "https://github.com/mattzcarey/everystate"
+      },
+      "project": {
+        "name": "everystate",
+        "kind": "application",
+        "summary": "A TLA+ model checker that explores specified system states and reports property violations with TLC-style output, without requiring Java.",
+        "best_for": [
+          "Developers checking concurrent system designs and traces against TLA+ models"
+        ]
+      },
+      "classification": {
+        "ecosystems": [],
+        "primary_category": "testing-and-quality",
+        "technologies": [
+          "rust",
+          "nodejs"
+        ],
+        "topics": [
+          "formal-verification",
+          "testing",
+          "debugging",
+          "developer-productivity"
+        ],
+        "use_cases": [
+          "test-software",
+          "improve-developer-workflow"
+        ]
+      },
+      "key_features": [
+        "Safety and liveness checks with counterexample traces",
+        "Parallel state exploration and seeded random simulation",
+        "Trace conformance checks against a specification",
+        "PlusCal translation and a JavaScript WebAssembly API"
+      ],
+      "usage": {
+        "interfaces": [
+          "cli",
+          "sdk",
+          "agent-integration"
+        ],
+        "installation": [
+          "npm global package",
+          "Homebrew tap",
+          "cargo install or build from source"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "Rust"
+        ],
+        "notable_components": [
+          "TLA+",
+          "WebAssembly"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": null
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v0.4.2",
+        "latest_release_at": "2026-11-29"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2026-11-12T22:07:42Z",
+        "default_branch": "main",
+        "description": "lightening fast, formal verification engine",
+        "disabled": false,
+        "fetched_at": "2026-11-29T19:36:36.213Z",
+        "fork": false,
+        "forks": 27,
+        "homepage": "",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 12,
+        "primary_language": "Rust",
+        "pushed_at": "2026-11-29T18:50:07Z",
+        "stars": 634,
+        "topics": [],
+        "updated_at": "2026-11-29T19:35:22Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "d331f768cd092fd387849bfcb33d3322f2291ed9",
+        "bundle_collected_at": "2026-11-29T19:37:01.538Z",
+        "researched_at": "2026-11-29T19:37:51Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Native and JavaScript interfaces support both command-line and embedded workflows",
+        "Counterexamples and trace conformance help connect model failures to real behavior"
+      ],
+      "caveats": [
+        "A successful check verifies the model, not the implementation; trace conformance covers only the supplied run.",
+        "TLC compatibility is incomplete; the documented test suite does not fully match, and TLAPS proof checking and Java overrides are unsupported.",
+        "State storage is in memory, while simulation samples behaviors rather than exhaustively checking them."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/mattzcarey/everystate/d331f768cd092fd387849bfcb33d3322f2291ed9/README.md",
+        "https://raw.githubusercontent.com/mattzcarey/everystate/d331f768cd092fd387849bfcb33d3322f2291ed9/LICENSE",
+        "https://raw.githubusercontent.com/mattzcarey/everystate/d331f768cd092fd387849bfcb33d3322f2291ed9/ARCHITECTURE.md",
+        "https://github.com/mattzcarey/everystate/releases/tag/v0.4.2"
+      ]
+    },
+    {
       "id": "github:maxedapps/agent-skills",
       "identity": {
         "aliases": [],
@@ -34025,6 +34260,132 @@
         "https://raw.githubusercontent.com/NousResearch/hermes-agent/0f602c5f6f18615632535251d62a2db74ce93b69/apps/desktop/package.json",
         "https://github.com/NousResearch/hermes-agent/releases.atom",
         "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.3"
+      ]
+    },
+    {
+      "id": "github:NVIDIA/auto-ontology",
+      "identity": {
+        "aliases": [],
+        "name": "auto-ontology",
+        "owner": "NVIDIA",
+        "url": "https://github.com/NVIDIA/auto-ontology"
+      },
+      "project": {
+        "name": "Auto Ontology",
+        "kind": "application",
+        "summary": "A semantic ontology system that builds and serves governed business context from database metadata to ground agent-driven analytics and text-to-SQL.",
+        "best_for": [
+          "Teams grounding analytical agents in shared business definitions across data sources"
+        ]
+      },
+      "classification": {
+        "ecosystems": [],
+        "primary_category": "context-and-memory",
+        "technologies": [
+          "python",
+          "fastapi",
+          "nextjs",
+          "postgres",
+          "docker"
+        ],
+        "topics": [
+          "context-engineering",
+          "data-processing",
+          "databases",
+          "search",
+          "llms",
+          "ai-agents",
+          "mcp",
+          "self-hosted"
+        ],
+        "use_cases": [
+          "manage-data",
+          "build-ai-products"
+        ]
+      },
+      "key_features": [
+        "Generate and refine semantic concepts, mappings, joins, and metrics",
+        "Certify definitions and exchange models as Apache Ossie YAML",
+        "Retrieve relevant context and validate generated SQL against the catalog",
+        "Explore the ontology and ask questions in a web interface or through APIs and MCP"
+      ],
+      "usage": {
+        "interfaces": [
+          "web",
+          "api",
+          "cli",
+          "agent-integration"
+        ],
+        "installation": [
+          "Docker Compose from source",
+          "Kubernetes Helm chart"
+        ],
+        "setup": "high"
+      },
+      "technology": {
+        "languages": [
+          "Python",
+          "TypeScript"
+        ],
+        "notable_components": [
+          "FastAPI",
+          "Next.js",
+          "PostgreSQL and pgvector",
+          "LangChain",
+          "Model Context Protocol"
+        ]
+      },
+      "license": {
+        "spdx": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "notes": "Third-party components and external models, databases, and services have separate terms."
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v1.3.0",
+        "latest_release_at": "2026-11-24"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2026-04-27T21:45:56Z",
+        "default_branch": "main",
+        "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+        "disabled": false,
+        "fetched_at": "2026-11-29T19:36:36.213Z",
+        "fork": false,
+        "forks": 1566,
+        "homepage": "",
+        "latest_release": null,
+        "license_spdx": "Apache-2.0",
+        "open_issues": 233,
+        "primary_language": "Python",
+        "pushed_at": "2026-11-29T19:09:33Z",
+        "stars": 17605,
+        "topics": [],
+        "updated_at": "2026-11-29T19:36:35Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "672513177d4b1f77e0ab6c8da2f2a34f6ff07835",
+        "bundle_collected_at": "2026-11-29T19:37:03.793Z",
+        "researched_at": "2026-11-29T19:37:51Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Connects reusable business definitions, database mappings, and query provenance",
+        "Supports human refinement and certification of generated ontology elements"
+      ],
+      "caveats": [
+        "Setup requires database and model endpoints, credentials, and multiple services; generated definitions need review.",
+        "Backend and ingestion ports must remain private because forwarded identity is trusted and ingestion endpoints lack their own authentication.",
+        "Optional KumoRFM predictions upload connected table data to an external service."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/NVIDIA/auto-ontology/672513177d4b1f77e0ab6c8da2f2a34f6ff07835/README.md",
+        "https://raw.githubusercontent.com/NVIDIA/auto-ontology/672513177d4b1f77e0ab6c8da2f2a34f6ff07835/docs/architecture.md",
+        "https://raw.githubusercontent.com/NVIDIA/auto-ontology/672513177d4b1f77e0ab6c8da2f2a34f6ff07835/LICENSE",
+        "https://github.com/NVIDIA/auto-ontology/releases/tag/v1.3.0"
       ]
     },
     {

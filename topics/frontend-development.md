@@ -2,7 +2,7 @@
 
 # Frontend Development
 
-[Back to the main catalog](../README.md) | **38 repositories**
+[Back to the main catalog](../README.md) | **39 repositories**
 
 ## Primary categories represented
 
@@ -11,7 +11,7 @@
 - [Context and Memory](../categories/context-and-memory.md) (1)
 - [Data and Processing](../categories/data-and-processing.md) (2)
 - [Developer Tooling](../categories/developer-tooling.md) (5)
-- [Frontend and UI](../categories/frontend-and-ui.md) (23)
+- [Frontend and UI](../categories/frontend-and-ui.md) (24)
 - [Learning and Reference](../categories/learning-and-reference.md) (2)
 - [LLM Observability](../categories/llm-observability.md) (1)
 - [Productivity and Content](../categories/productivity-and-content.md) (1)
@@ -246,6 +246,29 @@ An archived VS Code notebook extension and companion Node.js package for TypeScr
   - VS Code notebook support for .vnb files
   - Automatic re-execution of dependent cells and imported project files
   - Node.js server-side execution with asynchronous iterable and promise output handling
+
+<a id="repo-googlechrome--modern-web-guidance"></a>
+
+## [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance)
+
+A distribution of coding-agent skills and searchable guides for modern web APIs, browser compatibility, and frontend practices.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-googlechrome--modern-web-guidance)
+- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-googlechrome--modern-web-guidance) | [Web](../topics/web.md#repo-googlechrome--modern-web-guidance) | [Accessibility](../topics/accessibility.md#repo-googlechrome--modern-web-guidance) | [Performance](../topics/performance.md#repo-googlechrome--modern-web-guidance) | [Agent Skills](../topics/agent-skills.md#repo-googlechrome--modern-web-guidance) | [Coding Agents](../topics/coding-agents.md#repo-googlechrome--modern-web-guidance)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** CLI, Agent integration
+- **Ecosystems:** Claude Code, Codex, GitHub Copilot, Pi
+- **Best for:** Developers guiding coding agents toward modern web platform patterns
+- **Languages:** JavaScript
+- **License:** Apache License 2.0 and CC BY 4.0
+- **Lifecycle:** Active
+- **GitHub stars:** 27,561
+
+**Key features**
+
+  - Targeted guides on CSS, browser APIs, accessibility, and performance
+  - CLI search and guide retrieval
+  - Legacy-pattern scanning for existing codebases
 
 <a id="repo-gridstack--gridstack.js"></a>
 

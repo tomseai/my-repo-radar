@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "catalog_schema_version": 2,
-  "count": 380,
+  "count": 383,
   "entries": [
     {
       "id": "github:0xtbug/zero-limit",
@@ -5192,6 +5192,44 @@
       "text": "google magika magika application a deep-learning file-content detector available as a rust command-line tool and python, rust, javascript/typescript, and work-in-progress go bindings, designed to classify files even when names or extensions mislead. routing untrusted files to suitable security or content-policy scanners adding content-type detection to python, rust, javascript, or cli workflows developer-tooling machine-learning security data-processing secure-software python rust javascript typescript go the development branch targets over 1,000 content types using a model, native format resolvers, and custom yara rules scans individual files, standard input, batches, or directories recursively emits human-readable, mime-type, label, json, jsonl, score, or custom output provides per-content-type thresholds and high-confidence, medium-confidence, and best-guess modes exposes a python api and bindings beyond the rust cli uses a limited subset of file content for near-constant inference time by file size cli sdk pip or pipx homebrew cargo package npm package rust python typescript go tract rust inference runtime tensorflow.js apache-2.0 apache license 2.0 detects file content rather than trusting a filename or extension offers practical cli output formats alongside language-level integrations lets callers trade coverage for confidence through explicit prediction modes the new major version on main is under development; the feed includes v2 release candidates while the recorded cli v1.1.0 is stable releases are versioned independently by component; the feed also lists python v1.0.3, so cli/v1.1.0 is scoped to the primary cli the javascript and typescript package is described as experimental and the go binding as work in progress the repository disclaims official google-project status and support or fitness warranties fast and accurate ai powered file content types detection ai deep-learning filetype keras-classification-models keras-models mime-types onnx"
     },
     {
+      "id": "github:GoogleChrome/modern-web-guidance",
+      "name": "Modern Web Guidance",
+      "owner": "GoogleChrome",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance",
+      "category": "frontend-and-ui",
+      "topics": [
+        "frontend-development",
+        "web",
+        "accessibility",
+        "performance",
+        "agent-skills",
+        "coding-agents"
+      ],
+      "ecosystems": [
+        "claude-code",
+        "codex",
+        "github-copilot",
+        "pi"
+      ],
+      "interfaces": [
+        "cli",
+        "agent-integration"
+      ],
+      "kind": "skill-or-plugin",
+      "languages": [
+        "JavaScript"
+      ],
+      "technologies": [
+        "nodejs"
+      ],
+      "license": "Apache License 2.0 and CC BY 4.0",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 27561,
+      "text": "googlechrome modern-web-guidance modern web guidance skill-or-plugin a distribution of coding-agent skills and searchable guides for modern web apis, browser compatibility, and frontend practices. developers guiding coding agents toward modern web platform patterns frontend-and-ui frontend-development web accessibility performance agent-skills coding-agents claude-code codex github-copilot pi claude code codex github copilot pi build-web-applications improve-developer-workflow design-interfaces nodejs targeted guides on css, browser apis, accessibility, and performance cli search and guide retrieval legacy-pattern scanning for existing codebases agent skill and plugin installation options cli agent-integration npx interactive installer supported agent plugin marketplaces javascript node.js 22 or later apache license 2.0 and cc by 4.0 practical, focused web guidance is available directly in agent workflows search, retrieval, and legacy scanning support different stages of development node.js 22 or later is required for the cli installer. anonymous telemetry includes agent-generated cli search queries; disable_telemetry=1 opts out. this is the distribution repository; source development and issue reporting use modern-web-guidance-src. keep your coding agent up to date with the latest web best practices"
+    },
+    {
       "id": "github:grafana/docker-otel-lgtm",
       "name": "docker-otel-lgtm",
       "owner": "grafana",
@@ -5831,7 +5869,8 @@
         "tutorials",
         "documentation",
         "reference",
-        "testing"
+        "testing",
+        "formal-verification"
       ],
       "ecosystems": [],
       "interfaces": [],
@@ -5845,7 +5884,7 @@
       "archived": false,
       "confidence": "high",
       "stars": 281,
-      "text": "hwayne learntla-v2 learn tla+ guide a free online guide that teaches tla+ specifications and model checking so readers can explore the behavior of a software design before implementation. developers learning to model and check system designs learning-and-reference learning tutorials documentation reference testing learn-and-reference linear introduction from basic operators to advanced language concepts independent advanced topics and specification examples conceptual explanations of concurrency, invariants, and model checking glossary and standard-library reference read online build from source tla+ sphinx tlc cc-by-4.0 creative commons attribution 4.0 international free, structured learning path with examples and reference material explains design-level problems through concrete concurrency examples the guide describes itself as a work in progress model checking is bounded by the chosen model and does not establish correctness for all possible configurations no github release is present in the retained feed learn tla+ for free! no prior experience necessary! book formal-methods formal-specification formal-verification tla tlaplus"
+      "text": "hwayne learntla-v2 learn tla+ guide a free online guide that teaches tla+ specifications and model checking so readers can explore the behavior of a software design before implementation. developers learning to model and check system designs learning-and-reference learning tutorials documentation reference testing formal-verification learn-and-reference linear introduction from basic operators to advanced language concepts independent advanced topics and specification examples conceptual explanations of concurrency, invariants, and model checking glossary and standard-library reference read online build from source tla+ sphinx tlc cc-by-4.0 creative commons attribution 4.0 international free, structured learning path with examples and reference material explains design-level problems through concrete concurrency examples the guide describes itself as a work in progress model checking is bounded by the chosen model and does not establish correctness for all possible configurations no github release is present in the retained feed learn tla+ for free! no prior experience necessary! book formal-methods formal-specification formal-verification tla tlaplus"
     },
     {
       "id": "github:hyhmrright/brooks-lint",
@@ -7513,6 +7552,39 @@
       "text": "mattpocock skills skills for real engineers skill-or-plugin a composable collection of coding-agent skills and markdown guidance for structured engineering workflows, available through skills.sh and as a managed plugins for multiple coding agents. teams wanting reusable agent instructions for planning, implementation, testing, debugging, and review developers who want to adapt installed skill files to their own project workflow agent-workflows agent-skills coding-agents task-planning testing debugging code-review claude-code codex github-copilot claude code codex github copilot improve-developer-workflow learn-and-reference separates user-invoked orchestration skills from model-invoked reusable engineering disciplines includes workflows for grilling requirements, specifications, ticket decomposition, implementation, tdd, bug diagnosis, and code review the setup skill records project-specific issue-tracker, triage-label, and documentation-location choices for other skills skills.sh installation copies editable skills into a project, while managed plugins provide updates through compatible agent marketplaces includes productivity skills for handoffs, teaching, and authoring or refining agent skills cli agent-integration npx skills@latest add mattpocock/skills select /setup-matt-pocock-skills and run it once per repository alternatively install mattpocock-skills from the matt pocock claude code marketplace markdown shell agent skills standard skills.sh managed agent plugin mit mit license covers an end-to-end engineering flow while keeping individual skills composable offers both editable project-local installation and a managed plugin option captures repository-specific workflow choices instead of hard-coding tracker or documentation conventions these are agent instructions and workflow guidance, so results depend on the selected agent and its surrounding harness engineering skills require the one-time setup step before use so tracker, label, and documentation conventions are known pick one installation method per agent to avoid duplicate skills. managed plugin routes include claude code, codex, github copilot, and vs code. the repository has breaking changes between releases, including renamed or removed skills, so existing invocations should be checked when updating skills for real engineers. straight from my .agents directory."
     },
     {
+      "id": "github:mattzcarey/everystate",
+      "name": "everystate",
+      "owner": "mattzcarey",
+      "url": "https://github.com/mattzcarey/everystate",
+      "category": "testing-and-quality",
+      "topics": [
+        "formal-verification",
+        "testing",
+        "debugging",
+        "developer-productivity"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "cli",
+        "sdk",
+        "agent-integration"
+      ],
+      "kind": "application",
+      "languages": [
+        "Rust"
+      ],
+      "technologies": [
+        "rust",
+        "nodejs"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 634,
+      "text": "mattzcarey everystate everystate application a tla+ model checker that explores specified system states and reports property violations with tlc-style output, without requiring java. developers checking concurrent system designs and traces against tla+ models testing-and-quality formal-verification testing debugging developer-productivity test-software improve-developer-workflow rust nodejs safety and liveness checks with counterexample traces parallel state exploration and seeded random simulation trace conformance checks against a specification pluscal translation and a javascript webassembly api cli sdk agent-integration npm global package homebrew tap cargo install or build from source rust tla+ webassembly mit mit license native and javascript interfaces support both command-line and embedded workflows counterexamples and trace conformance help connect model failures to real behavior a successful check verifies the model, not the implementation; trace conformance covers only the supplied run. tlc compatibility is incomplete; the documented test suite does not fully match, and tlaps proof checking and java overrides are unsupported. state storage is in memory, while simulation samples behaviors rather than exhaustively checking them. lightening fast, formal verification engine"
+    },
+    {
       "id": "github:maxedapps/agent-skills",
       "name": "Maxed Apps Agent Skills",
       "owner": "maxedapps",
@@ -8641,6 +8713,48 @@
       "confidence": "high",
       "stars": 265303,
       "text": "nousresearch hermes-agent hermes agent application a self-improving, multi-provider ai agent with a terminal ui, messaging gateway, persistent skills and memory, automations, and remote execution backends. individuals who want a long-running personal agent across terminal and messaging interfaces developers who need skills, scheduled tasks, subagents, and configurable model or tool backends ai-assistants ai-agents agent-skills agent-memory agent-orchestration multi-provider mcp automation hermes-agent hermes agent run-personal-or-team-tools build-ai-products python docker provides a streaming terminal ui with conversation history and slash commands runs one messaging gateway for telegram, discord, slack, whatsapp, signal, email, and cli conversations creates and improves skills, retains memory, and searches past sessions with fts5-based recall schedules unattended cron tasks and can delegate isolated subagents for parallel work supports mcp servers and terminal backends for local, docker, ssh, modal, daytona, and vercel sandbox execution, plus plugin backends cli tui desktop official shell installer for linux, macos, and wsl2 official powershell installer for native windows source checkout with uv python typescript rust sqlite fts5 docker model context protocol electron desktop shell mit mit license pairs a full terminal interaction model with a single gateway for several messaging platforms integrates skills, persistent recall, automations, subagents, mcp, and multiple execution backends documents native windows support as well as unix-like and container or remote paths model providers and optional tool backends may require separate credentials, services, or subscriptions messaging use requires gateway setup and the relevant platform configuration remote execution backends such as docker, ssh, modal, and daytona add their own operational dependencies the desktop package has its own version, while v0.23.3 is the matching primary python-package and release-feed version the agent that grows with you ai ai-agent ai-agents anthropic chatgpt claude claude-code codex hermes hermes-agent llm nous-research openai"
+    },
+    {
+      "id": "github:NVIDIA/auto-ontology",
+      "name": "Auto Ontology",
+      "owner": "NVIDIA",
+      "url": "https://github.com/NVIDIA/auto-ontology",
+      "category": "context-and-memory",
+      "topics": [
+        "context-engineering",
+        "data-processing",
+        "databases",
+        "search",
+        "llms",
+        "ai-agents",
+        "mcp",
+        "self-hosted"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "web",
+        "api",
+        "cli",
+        "agent-integration"
+      ],
+      "kind": "application",
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "technologies": [
+        "python",
+        "fastapi",
+        "nextjs",
+        "postgres",
+        "docker"
+      ],
+      "license": "Apache-2.0",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 17605,
+      "text": "nvidia auto-ontology auto ontology application a semantic ontology system that builds and serves governed business context from database metadata to ground agent-driven analytics and text-to-sql. teams grounding analytical agents in shared business definitions across data sources context-and-memory context-engineering data-processing databases search llms ai-agents mcp self-hosted manage-data build-ai-products python fastapi nextjs postgres docker generate and refine semantic concepts, mappings, joins, and metrics certify definitions and exchange models as apache ossie yaml retrieve relevant context and validate generated sql against the catalog explore the ontology and ask questions in a web interface or through apis and mcp web api cli agent-integration docker compose from source kubernetes helm chart python typescript fastapi next.js postgresql and pgvector langchain model context protocol apache-2.0 apache license 2.0 connects reusable business definitions, database mappings, and query provenance supports human refinement and certification of generated ontology elements setup requires database and model endpoints, credentials, and multiple services; generated definitions need review. backend and ingestion ports must remain private because forwarded identity is trusted and ingestion endpoints lack their own authentication. optional kumorfm predictions upload connected table data to an external service. auto ontology is a python framework for building semantic, graph-based reasoning layers over data. it enables deterministic query generation, better context retrieval, and more explainable ai for llm and agent workflows."
     },
     {
       "id": "github:NVIDIA/NemoClaw",

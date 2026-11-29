@@ -1,0 +1,81 @@
+analysis:
+  analyzed_at: 2026-11-29T19:37:51Z
+  classification:
+    primary_category: frontend-and-ui
+    state: confirmed
+    technologies:
+      - nodejs
+    use_cases:
+      - build-web-applications
+      - improve-developer-workflow
+      - design-interfaces
+    topics:
+      - frontend-development
+      - web
+      - accessibility
+      - performance
+      - agent-skills
+      - coding-agents
+  evidence:
+    - claim: A distribution of coding-agent skills and searchable guides for modern web APIs, browser compatibility, and frontend practices.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/GoogleChrome/modern-web-guidance/2b4aa13a72dd47cd135b06ce5abfccd92e19b24f/README.md
+      checked_at: 2026-11-29
+      confidence: high
+    - claim: "Primary purpose: frontend-and-ui. Supported capabilities: Targeted guides on CSS, browser APIs, accessibility, and performance; CLI search and guide retrieval; Legacy-pattern scanning for existing codebases; Agent skill and plugin installation options."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/GoogleChrome/modern-web-guidance/2b4aa13a72dd47cd135b06ce5abfccd92e19b24f/README.md
+      checked_at: 2026-11-29
+      confidence: high
+    - claim: "Documented product-specific associations: claude-code, codex, github-copilot, pi."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/GoogleChrome/modern-web-guidance/2b4aa13a72dd47cd135b06ce5abfccd92e19b24f/README.md
+      checked_at: 2026-11-29
+      confidence: high
+  state: complete
+  summary:
+    one_line: A distribution of coding-agent skills and searchable guides for modern web APIs, browser compatibility, and frontend practices.
+    why_useful: Developers guiding coding agents toward modern web platform patterns
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: "uncurated"
+  strengths: []
+  verdict: null
+id: "github:GoogleChrome/modern-web-guidance"
+import:
+  github_snapshot:
+    archived: false
+    created_at: "2026-03-23T17:49:14Z"
+    default_branch: "main"
+    description: "Keep your coding agent up to date with the latest web best practices"
+    disabled: false
+    fetched_at: "2026-11-29T19:36:36.213Z"
+    fork: false
+    forks: 1193
+    homepage: "https://goo.gle/modern-web-guidance"
+    latest_release: null
+    license_spdx: "Apache-2.0"
+    open_issues: 1
+    primary_language: null
+    pushed_at: "2026-11-23T14:54:26Z"
+    stars: 27561
+    topics: []
+    updated_at: "2026-11-29T19:34:56Z"
+  sources:
+    - observed_at: "2026-11-29T10:44:24Z"
+      relation: "starred"
+      source_id: "github:user:tomseai:stars"
+      source_url: "https://github.com/tomseai?tab=stars"
+  state: "imported"
+repository:
+  aliases: []
+  github_node_id: "R_kgDORutKXA"
+  host: "github.com"
+  name: "modern-web-guidance"
+  owner: "GoogleChrome"
+  url: "https://github.com/GoogleChrome/modern-web-guidance"
+version: 1

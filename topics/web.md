@@ -2,7 +2,7 @@
 
 # Web
 
-[Back to the main catalog](../README.md) | **41 repositories**
+[Back to the main catalog](../README.md) | **42 repositories**
 
 ## Primary categories represented
 
@@ -12,7 +12,7 @@
 - [Data and Processing](../categories/data-and-processing.md) (1)
 - [Developer Tooling](../categories/developer-tooling.md) (4)
 - [Document and Media](../categories/document-and-media.md) (1)
-- [Frontend and UI](../categories/frontend-and-ui.md) (14)
+- [Frontend and UI](../categories/frontend-and-ui.md) (15)
 - [Learning and Reference](../categories/learning-and-reference.md) (5)
 - [Productivity and Content](../categories/productivity-and-content.md) (4)
 - [Testing and Quality](../categories/testing-and-quality.md) (2)
@@ -384,6 +384,29 @@ A Node.js web framework for building HTTP servers and APIs with route schemas, s
   - Route registration with synchronous or async handlers and a server listen API
   - Hooks, decorators, and encapsulated plugins for extending server behavior
   - JSON Schema-based route validation and response serialization
+
+<a id="repo-googlechrome--modern-web-guidance"></a>
+
+## [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance)
+
+A distribution of coding-agent skills and searchable guides for modern web APIs, browser compatibility, and frontend practices.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-googlechrome--modern-web-guidance)
+- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-googlechrome--modern-web-guidance) | [Web](../topics/web.md#repo-googlechrome--modern-web-guidance) | [Accessibility](../topics/accessibility.md#repo-googlechrome--modern-web-guidance) | [Performance](../topics/performance.md#repo-googlechrome--modern-web-guidance) | [Agent Skills](../topics/agent-skills.md#repo-googlechrome--modern-web-guidance) | [Coding Agents](../topics/coding-agents.md#repo-googlechrome--modern-web-guidance)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** CLI, Agent integration
+- **Ecosystems:** Claude Code, Codex, GitHub Copilot, Pi
+- **Best for:** Developers guiding coding agents toward modern web platform patterns
+- **Languages:** JavaScript
+- **License:** Apache License 2.0 and CC BY 4.0
+- **Lifecycle:** Active
+- **GitHub stars:** 27,561
+
+**Key features**
+
+  - Targeted guides on CSS, browser APIs, accessibility, and performance
+  - CLI search and guide retrieval
+  - Legacy-pattern scanning for existing codebases
 
 <a id="repo-gridstack--gridstack.js"></a>
 

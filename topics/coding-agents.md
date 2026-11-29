@@ -2,7 +2,7 @@
 
 # Coding Agents
 
-[Back to the main catalog](../README.md) | **113 repositories**
+[Back to the main catalog](../README.md) | **114 repositories**
 
 ## Primary categories represented
 
@@ -12,7 +12,7 @@
 - [Automation and Tools](../categories/automation-and-tools.md) (1)
 - [Coding Agents](../categories/coding-agents.md) (20)
 - [Context and Memory](../categories/context-and-memory.md) (10)
-- [Frontend and UI](../categories/frontend-and-ui.md) (3)
+- [Frontend and UI](../categories/frontend-and-ui.md) (4)
 - [Learning and Reference](../categories/learning-and-reference.md) (8)
 - [LLM Observability](../categories/llm-observability.md) (6)
 - [Productivity and Content](../categories/productivity-and-content.md) (1)
@@ -1145,6 +1145,29 @@ An open-source terminal AI agent that connects Gemini models to codebases, file 
   - Queries, edits, and helps debug codebases from a terminal session
   - Uses built-in file, shell, web-fetching, and Google Search grounding tools
   - Extends its tool surface through Model Context Protocol servers
+
+<a id="repo-googlechrome--modern-web-guidance"></a>
+
+## [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance)
+
+A distribution of coding-agent skills and searchable guides for modern web APIs, browser compatibility, and frontend practices.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-googlechrome--modern-web-guidance)
+- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-googlechrome--modern-web-guidance) | [Web](../topics/web.md#repo-googlechrome--modern-web-guidance) | [Accessibility](../topics/accessibility.md#repo-googlechrome--modern-web-guidance) | [Performance](../topics/performance.md#repo-googlechrome--modern-web-guidance) | [Agent Skills](../topics/agent-skills.md#repo-googlechrome--modern-web-guidance) | [Coding Agents](../topics/coding-agents.md#repo-googlechrome--modern-web-guidance)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** CLI, Agent integration
+- **Ecosystems:** Claude Code, Codex, GitHub Copilot, Pi
+- **Best for:** Developers guiding coding agents toward modern web platform patterns
+- **Languages:** JavaScript
+- **License:** Apache License 2.0 and CC BY 4.0
+- **Lifecycle:** Active
+- **GitHub stars:** 27,561
+
+**Key features**
+
+  - Targeted guides on CSS, browser APIs, accessibility, and performance
+  - CLI search and guide retrieval
+  - Legacy-pattern scanning for existing codebases
 
 <a id="repo-graphify-labs--graphify"></a>
 

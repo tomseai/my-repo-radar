@@ -1,0 +1,73 @@
+schema_version: 3
+repository_id: github:NVIDIA/auto-ontology
+research:
+  state: complete
+  source_commit: 672513177d4b1f77e0ab6c8da2f2a34f6ff07835
+  bundle_collected_at: 2026-11-29T19:37:03.793Z
+  researched_at: 2026-11-29T19:37:51Z
+  confidence: high
+classification:
+  primary_category: context-and-memory
+  topics:
+    - context-engineering
+    - data-processing
+    - databases
+    - search
+    - llms
+    - ai-agents
+    - mcp
+    - self-hosted
+  ecosystems: []
+project:
+  name: Auto Ontology
+  kind: application
+  summary: >-
+    A semantic ontology system that builds and serves governed business context from database metadata to ground agent-driven analytics and text-to-SQL.
+  best_for:
+    - Teams grounding analytical agents in shared business definitions across data sources
+key_features:
+  - Generate and refine semantic concepts, mappings, joins, and metrics
+  - Certify definitions and exchange models as Apache Ossie YAML
+  - Retrieve relevant context and validate generated SQL against the catalog
+  - Explore the ontology and ask questions in a web interface or through APIs and MCP
+usage:
+  interfaces:
+    - web
+    - api
+    - cli
+    - agent-integration
+  installation:
+    - Docker Compose from source
+    - Kubernetes Helm chart
+  setup: high
+technology:
+  languages:
+    - Python
+    - TypeScript
+  notable_components:
+    - FastAPI
+    - Next.js
+    - PostgreSQL and pgvector
+    - LangChain
+    - Model Context Protocol
+license:
+  spdx: Apache-2.0
+  name: Apache License 2.0
+  notes: Third-party components and external models, databases, and services have separate terms.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v1.3.0
+  latest_release_at: "2026-11-24"
+strengths:
+  - Connects reusable business definitions, database mappings, and query provenance
+  - Supports human refinement and certification of generated ontology elements
+caveats:
+  - Setup requires database and model endpoints, credentials, and multiple services; generated definitions need review.
+  - Backend and ingestion ports must remain private because forwarded identity is trusted and ingestion endpoints lack their own authentication.
+  - Optional KumoRFM predictions upload connected table data to an external service.
+sources:
+  - https://raw.githubusercontent.com/NVIDIA/auto-ontology/672513177d4b1f77e0ab6c8da2f2a34f6ff07835/README.md
+  - https://raw.githubusercontent.com/NVIDIA/auto-ontology/672513177d4b1f77e0ab6c8da2f2a34f6ff07835/docs/architecture.md
+  - https://raw.githubusercontent.com/NVIDIA/auto-ontology/672513177d4b1f77e0ab6c8da2f2a34f6ff07835/LICENSE
+  - https://github.com/NVIDIA/auto-ontology/releases/tag/v1.3.0
