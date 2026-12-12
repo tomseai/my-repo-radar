@@ -2,7 +2,7 @@
 
 # Testing and Quality
 
-[Back to the main catalog](../README.md) | **12 repositories**
+[Back to the main catalog](../README.md) | **13 repositories**
 
 ## Topics in this category
 
@@ -10,21 +10,22 @@
 - [Agent Protocols](../topics/agent-protocols.md) (1)
 - [Agent Skills](../topics/agent-skills.md) (3)
 - [AI Agents](../topics/ai-agents.md) (4)
+- [Authentication](../topics/authentication.md) (1)
 - [Automation](../topics/automation.md) (7)
 - [Browser Automation](../topics/browser-automation.md) (1)
 - [Code Review](../topics/code-review.md) (2)
 - [Coding Agents](../topics/coding-agents.md) (2)
 - [Computer Use](../topics/computer-use.md) (1)
-- [Debugging](../topics/debugging.md) (1)
+- [Debugging](../topics/debugging.md) (2)
 - [Desktop Development](../topics/desktop-development.md) (1)
 - [Developer Productivity](../topics/developer-productivity.md) (4)
 - [Documentation](../topics/documentation.md) (2)
-- [Evaluation](../topics/evaluation.md) (1)
+- [Evaluation](../topics/evaluation.md) (2)
 - [Formal Verification](../topics/formal-verification.md) (1)
 - [Frontend Development](../topics/frontend-development.md) (1)
 - [Git](../topics/git.md) (1)
 - [LLMs](../topics/llms.md) (1)
-- [MCP](../topics/mcp.md) (4)
+- [MCP](../topics/mcp.md) (5)
 - [Mobile Development](../topics/mobile-development.md) (1)
 - [Open Source](../topics/open-source.md) (1)
 - [Performance](../topics/performance.md) (2)
@@ -32,7 +33,7 @@
 - [Reference](../topics/reference.md) (1)
 - [Sandboxing](../topics/sandboxing.md) (1)
 - [Security](../topics/security.md) (1)
-- [Testing](../topics/testing.md) (10)
+- [Testing](../topics/testing.md) (11)
 - [Visualization](../topics/visualization.md) (1)
 - [Web](../topics/web.md) (2)
 
@@ -219,6 +220,29 @@ A TLA+ model checker that explores specified system states and reports property 
   - Safety and liveness checks with counterexample traces
   - Parallel state exploration and seeded random simulation
   - Trace conformance checks against a specification
+
+<a id="repo-mcpjam--inspector"></a>
+
+## [MCPJam Inspector](https://github.com/MCPJam/inspector)
+
+An interactive inspector and regression testing toolkit for MCP servers and applications across client configurations, including OAuth flows.
+
+- **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-mcpjam--inspector)
+- **Topics:** [MCP](../topics/mcp.md#repo-mcpjam--inspector) | [Testing](../topics/testing.md#repo-mcpjam--inspector) | [Debugging](../topics/debugging.md#repo-mcpjam--inspector) | [Evaluation](../topics/evaluation.md#repo-mcpjam--inspector) | [Authentication](../topics/authentication.md#repo-mcpjam--inspector)
+- **Kind:** Application
+- **Interfaces:** Web, CLI, SDK
+- **Ecosystems:** Cursor
+- **Best for:** MCP developers checking tool behavior across client configurations
+- **Languages:** TypeScript
+- **License:** Apache 2.0 with evaluation-service exclusions
+- **Lifecycle:** Active
+- **GitHub stars:** 2,377
+
+**Key features**
+
+  - Exercise tools and resources
+  - Debug OAuth flows
+  - Run repeatable evaluations in CI
 
 <a id="repo-moznion--cccc"></a>
 

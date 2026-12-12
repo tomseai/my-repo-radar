@@ -2,14 +2,14 @@
 
 # Browser Automation
 
-[Back to the main catalog](../README.md) | **15 repositories**
+[Back to the main catalog](../README.md) | **16 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (3)
 - [Agent Workflows](../categories/agent-workflows.md) (1)
 - [Agent Workspaces](../categories/agent-workspaces.md) (1)
-- [Automation and Tools](../categories/automation-and-tools.md) (8)
+- [Automation and Tools](../categories/automation-and-tools.md) (9)
 - [Context and Memory](../categories/context-and-memory.md) (1)
 - [Testing and Quality](../categories/testing-and-quality.md) (1)
 
@@ -311,6 +311,29 @@ A Model Context Protocol server that lets LLM clients automate web pages through
   - Uses structured Playwright accessibility snapshots for browser interaction
   - Exposes browser automation through MCP to compatible clients
   - Supports device emulation, persistent or isolated profiles, and remote CDP connections
+
+<a id="repo-nanobrowser--nanobrowser"></a>
+
+## [Nanobrowser](https://github.com/nanobrowser/nanobrowser)
+
+A browser extension that carries out natural-language tasks in the current signed-in browser session.
+
+- **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-nanobrowser--nanobrowser)
+- **Topics:** [Browser Automation](../topics/browser-automation.md#repo-nanobrowser--nanobrowser) | [AI Agents](../topics/ai-agents.md#repo-nanobrowser--nanobrowser) | [Local Models](../topics/local-models.md#repo-nanobrowser--nanobrowser) | [Multi Provider](../topics/multi-provider.md#repo-nanobrowser--nanobrowser)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Web
+- **Ecosystems:** Ollama
+- **Best for:** People automating multi-tab tasks in Chrome or Edge
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 14,534
+
+**Key features**
+
+  - Read and navigate pages from a side panel
+  - Request confirmation for consequential actions
+  - Save results as CSV or Markdown
 
 <a id="repo-steipete--oracle"></a>
 

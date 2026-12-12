@@ -2,7 +2,7 @@
 
 # Productivity and Content
 
-[Back to the main catalog](../README.md) | **18 repositories**
+[Back to the main catalog](../README.md) | **19 repositories**
 
 ## Topics in this category
 
@@ -19,14 +19,16 @@
 - [Documentation](../topics/documentation.md) (3)
 - [Frontend Development](../topics/frontend-development.md) (1)
 - [LLMs](../topics/llms.md) (5)
-- [Local First](../topics/local-first.md) (4)
-- [MCP](../topics/mcp.md) (1)
+- [Local First](../topics/local-first.md) (5)
+- [Local Models](../topics/local-models.md) (1)
+- [MCP](../topics/mcp.md) (2)
 - [Open Source](../topics/open-source.md) (7)
 - [Prompt Engineering](../topics/prompt-engineering.md) (1)
 - [Realtime](../topics/realtime.md) (2)
 - [Realtime Collaboration](../topics/realtime-collaboration.md) (3)
 - [Search](../topics/search.md) (1)
 - [Self Hosted](../topics/self-hosted.md) (3)
+- [Speech to Text](../topics/speech-to-text.md) (1)
 - [Visualization](../topics/visualization.md) (3)
 - [Web](../topics/web.md) (4)
 - [Web Scraping](../topics/web-scraping.md) (1)
@@ -77,6 +79,29 @@ A browser-hosted screen and camera recorder that captures a tab, window, or scre
   - Screen-only, screen-and-camera, and camera-only recording modes
   - Tab, window, and full-screen capture options
   - Picture-in-picture camera view with circular or square camera shapes
+
+<a id="repo-anomalyco--hex"></a>
+
+## [Hex](https://github.com/anomalyco/hex)
+
+A local dictation app that transcribes speech on the device and inserts text into the active application.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-anomalyco--hex)
+- **Topics:** [Speech to Text](../topics/speech-to-text.md#repo-anomalyco--hex) | [Local First](../topics/local-first.md#repo-anomalyco--hex) | [Local Models](../topics/local-models.md#repo-anomalyco--hex) | [MCP](../topics/mcp.md#repo-anomalyco--hex)
+- **Kind:** Application
+- **Interfaces:** Desktop, CLI, Agent integration
+- **Ecosystems:** None established
+- **Best for:** People dictating across desktop apps without a hosted transcription service
+- **Languages:** Rust
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 10,422
+
+**Key features**
+
+  - Hold or tap a shortcut to dictate
+  - Search past dictations and paste the last result again
+  - Record and transcribe meetings when enabled
 
 <a id="repo-blader--humanizer"></a>
 

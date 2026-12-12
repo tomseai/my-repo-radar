@@ -2,11 +2,11 @@
 
 # Agent Development Environments
 
-[Back to the main catalog](../README.md) | **9 repositories**
+[Back to the main catalog](../README.md) | **10 repositories**
 
 ## Primary categories represented
 
-- [Agent Workspaces](../categories/agent-workspaces.md) (7)
+- [Agent Workspaces](../categories/agent-workspaces.md) (8)
 - [Coding Agents](../categories/coding-agents.md) (2)
 
 <a id="repo-agegr--pi-web"></a>
@@ -54,6 +54,29 @@ A local-first desktop environment for running AI coding agents in parallel in is
   - Run several coding agents concurrently without manually managing terminals
   - Isolate each task in its own Git worktree and branch
   - Send tickets from issue trackers and project-management tools to an agent
+
+<a id="repo-jetbrains--thinkrail"></a>
+
+## [ThinkRail](https://github.com/JetBrains/thinkrail)
+
+An agentic IDE built around Pi that isolates parallel work in Git worktrees and retains project specifications.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-jetbrains--thinkrail)
+- **Topics:** [Agent Development Environments](../topics/agent-development-environments.md#repo-jetbrains--thinkrail) | [Worktrees](../topics/worktrees.md#repo-jetbrains--thinkrail) | [Parallel Agents](../topics/parallel-agents.md#repo-jetbrains--thinkrail) | [Spec Driven Development](../topics/spec-driven-development.md#repo-jetbrains--thinkrail) | [Agent Skills](../topics/agent-skills.md#repo-jetbrains--thinkrail)
+- **Kind:** Application
+- **Interfaces:** Desktop, CLI, IDE
+- **Ecosystems:** Pi
+- **Best for:** Developers running independent coding tasks against one repository
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 8,587
+
+**Key features**
+
+  - Create branch-specific workspaces
+  - Retain project knowledge in a spec graph
+  - Extend the environment with skills and extensions
 
 <a id="repo-lucasmeijer--agentsinthecloud"></a>
 

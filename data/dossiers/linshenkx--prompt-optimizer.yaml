@@ -1,0 +1,59 @@
+schema_version: 3
+repository_id: github:linshenkx/prompt-optimizer
+research:
+  state: complete
+  source_commit: 878f6fda44dc09fa094f89329fa2d55e5c818248
+  bundle_collected_at: 2026-12-12T09:06:15.423Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: llm-observability
+  topics:
+    - prompt-engineering
+    - evaluation
+    - multi-provider
+    - local-models
+    - self-hosted
+  ecosystems:
+    - ollama
+project:
+  name: Prompt Optimizer
+  kind: application
+  summary: A prompt editor for iterating on instructions and comparing model responses side by side across multiple providers and settings.
+  best_for:
+    - People testing different prompts or model settings on one task
+key_features:
+  - Refine prompts over multiple rounds
+  - Edit variable templates and message context
+  - Compare outputs in an arena
+usage:
+  interfaces:
+    - web
+    - desktop
+  installation:
+    - Hosted web app, desktop installer, Chrome extension or Docker
+  setup: low
+technology:
+  languages:
+    - TypeScript
+  notable_components:
+    - Ollama
+license:
+  spdx: AGPL-3.0-only
+  name: GNU Affero General Public License v3.0 only
+  notes: Includes network source obligations for modified versions.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v2.19.0
+  latest_release_at: 2026-12-08
+strengths:
+  - The desktop client supports local Ollama models as well as remote providers.
+caveats:
+  - Do not embed provider secrets in a public frontend build. Side-by-side comparisons still require human judgment.
+sources:
+  - https://raw.githubusercontent.com/linshenkx/prompt-optimizer/878f6fda44dc09fa094f89329fa2d55e5c818248/README.md
+  - https://raw.githubusercontent.com/linshenkx/prompt-optimizer/878f6fda44dc09fa094f89329fa2d55e5c818248/LICENSE
+  - https://raw.githubusercontent.com/linshenkx/prompt-optimizer/878f6fda44dc09fa094f89329fa2d55e5c818248/package.json
+  - https://github.com/linshenkx/prompt-optimizer/releases.atom
+  - https://github.com/linshenkx/prompt-optimizer/releases/tag/v2.19.0

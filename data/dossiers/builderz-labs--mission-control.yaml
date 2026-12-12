@@ -1,0 +1,61 @@
+schema_version: 3
+repository_id: github:builderz-labs/mission-control
+research:
+  state: complete
+  source_commit: 60e80e1e8efa55bf08dadf43504d1074dfae6b58
+  bundle_collected_at: 2026-12-12T09:06:02.648Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: agent-workspaces
+  topics:
+    - agent-orchestration
+    - multi-agent
+    - observability
+    - cost-management
+    - self-hosted
+  ecosystems:
+    - openclaw
+    - claude-code
+    - codex
+project:
+  name: Mission Control
+  kind: application
+  summary: A self-hosted operations dashboard for assigning tasks to agent runtimes and reviewing their runs and spend.
+  best_for:
+    - Operators coordinating several coding agents
+key_features:
+  - Dispatch tasks
+  - Inspect failed runs
+  - Track spending in a SQLite-backed dashboard
+usage:
+  interfaces:
+    - web
+  installation:
+    - Docker Compose or Node.js 22+ and pnpm
+  setup: moderate
+technology:
+  languages:
+    - TypeScript
+  notable_components:
+    - SQLite
+    - Node.js
+license:
+  spdx: MIT
+  name: MIT License
+  notes: null
+status:
+  lifecycle: experimental
+  archived: false
+  latest_release: v2.4.0
+  latest_release_at: 2026-12-05
+strengths:
+  - Different agent runtimes can share one operator view.
+caveats:
+  - The project labels itself alpha; configuration and database schemas may change between releases.
+sources:
+  - https://raw.githubusercontent.com/builderz-labs/mission-control/60e80e1e8efa55bf08dadf43504d1074dfae6b58/README.md
+  - https://raw.githubusercontent.com/builderz-labs/mission-control/60e80e1e8efa55bf08dadf43504d1074dfae6b58/LICENSE
+  - https://raw.githubusercontent.com/builderz-labs/mission-control/60e80e1e8efa55bf08dadf43504d1074dfae6b58/package.json
+  - https://github.com/builderz-labs/mission-control/releases.atom
+  - https://github.com/builderz-labs/mission-control/releases/tag/v2.4.0

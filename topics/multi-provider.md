@@ -2,20 +2,20 @@
 
 # Multi Provider
 
-[Back to the main catalog](../README.md) | **47 repositories**
+[Back to the main catalog](../README.md) | **51 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (4)
-- [Agent Workspaces](../categories/agent-workspaces.md) (11)
+- [Agent Workspaces](../categories/agent-workspaces.md) (12)
 - [AI Assistants](../categories/ai-assistants.md) (7)
-- [Automation and Tools](../categories/automation-and-tools.md) (2)
+- [Automation and Tools](../categories/automation-and-tools.md) (3)
 - [Coding Agents](../categories/coding-agents.md) (8)
 - [Context and Memory](../categories/context-and-memory.md) (4)
 - [Developer Tooling](../categories/developer-tooling.md) (1)
 - [Frontend and UI](../categories/frontend-and-ui.md) (1)
-- [LLM Observability](../categories/llm-observability.md) (1)
-- [Model Access](../categories/model-access.md) (7)
+- [LLM Observability](../categories/llm-observability.md) (2)
+- [Model Access](../categories/model-access.md) (8)
 - [Security and Safety](../categories/security-and-safety.md) (1)
 
 <a id="repo-0xtbug--zero-limit"></a>
@@ -86,6 +86,29 @@ A local web interface for the pi coding agent that reuses pi sessions and config
   - Resumes, branches, exports, and deletes existing pi sessions
   - Browses project files and renders Git diffs and file previews
   - Switches Git worktrees and configures providers, models, plugins, and skills
+
+<a id="repo-agenta-ai--agenta"></a>
+
+## [Agenta](https://github.com/Agenta-AI/agenta)
+
+A shared workspace for building specialized agents through conversation and running recurring team tasks.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-agenta-ai--agenta)
+- **Topics:** [Agent Orchestration](../topics/agent-orchestration.md#repo-agenta-ai--agenta) | [AI Agents](../topics/ai-agents.md#repo-agenta-ai--agenta) | [Automation](../topics/automation.md#repo-agenta-ai--agenta) | [Self Hosted](../topics/self-hosted.md#repo-agenta-ai--agenta) | [Multi Provider](../topics/multi-provider.md#repo-agenta-ai--agenta) | [Local Models](../topics/local-models.md#repo-agenta-ai--agenta)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** Ollama
+- **Best for:** Teams automating work across messaging and business apps
+- **Languages:** TypeScript, Python
+- **License:** MIT core with separate terms
+- **Lifecycle:** Active
+- **GitHub stars:** 4,992
+
+**Key features**
+
+  - Connect apps and refine instructions through feedback
+  - Trigger runs on schedules or app events
+  - Inspect run history and resume a session
 
 <a id="repo-anomalyco--opencode"></a>
 
@@ -386,6 +409,29 @@ A TypeScript monorepo for a multi-provider LLM API, tool-calling agent runtime, 
   - General-purpose agent runtime with tool calling, state management, transport abstraction, and attachments
   - Unified API for OpenAI, Anthropic, Google, and other LLM providers
 
+<a id="repo-farion1231--cc-switch"></a>
+
+## [CC Switch](https://github.com/farion1231/cc-switch)
+
+A desktop manager for switching model providers and coordinating coding-tool settings across clients such as Claude Code and Codex.
+
+- **Category:** [Model Access](../categories/model-access.md#repo-farion1231--cc-switch)
+- **Topics:** [Multi Provider](../topics/multi-provider.md#repo-farion1231--cc-switch) | [Model Routing](../topics/model-routing.md#repo-farion1231--cc-switch) | [MCP](../topics/mcp.md#repo-farion1231--cc-switch) | [Agent Skills](../topics/agent-skills.md#repo-farion1231--cc-switch) | [Prompt Engineering](../topics/prompt-engineering.md#repo-farion1231--cc-switch)
+- **Kind:** Application
+- **Interfaces:** Desktop
+- **Ecosystems:** Claude Code, Codex, Gemini CLI, OpenCode, OpenClaw, Hermes Agent, Pi
+- **Best for:** Developers maintaining several agent clients and provider profiles
+- **Languages:** Rust, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 160,634
+
+**Key features**
+
+  - Switch provider profiles
+  - Sync MCP servers and skills to selected tools
+  - Manage per-tool prompts
+
 <a id="repo-getpaseo--paseo"></a>
 
 ## [Paseo](https://github.com/getpaseo/paseo)
@@ -547,6 +593,29 @@ A self-hosted, multi-user AI chat platform that unifies hosted, custom, and loca
   - Supports custom agents with skills, subagents, MCP servers, tools, file search, and code execution
   - Exposes an Agent Management API for deployment-bound OIDC clients
 
+<a id="repo-linshenkx--prompt-optimizer"></a>
+
+## [Prompt Optimizer](https://github.com/linshenkx/prompt-optimizer)
+
+A prompt editor for iterating on instructions and comparing model responses side by side across multiple providers and settings.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-linshenkx--prompt-optimizer)
+- **Topics:** [Prompt Engineering](../topics/prompt-engineering.md#repo-linshenkx--prompt-optimizer) | [Evaluation](../topics/evaluation.md#repo-linshenkx--prompt-optimizer) | [Multi Provider](../topics/multi-provider.md#repo-linshenkx--prompt-optimizer) | [Local Models](../topics/local-models.md#repo-linshenkx--prompt-optimizer) | [Self Hosted](../topics/self-hosted.md#repo-linshenkx--prompt-optimizer)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop
+- **Ecosystems:** Ollama
+- **Best for:** People testing different prompts or model settings on one task
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 43,563
+
+**Key features**
+
+  - Refine prompts over multiple rounds
+  - Edit variable templates and message context
+  - Compare outputs in an arena
+
 <a id="repo-liveloveapp--hashbrown"></a>
 
 ## [hashbrown](https://github.com/liveloveapp/hashbrown)
@@ -684,6 +753,29 @@ An open-source service for routing AI-agent and application requests through one
   - Routes requests according to complexity, specificity, and custom HTTP headers
   - Mixes API-key providers, subscription flows, local models, and custom compatible endpoints
   - Provides fallback routing when a model query fails
+
+<a id="repo-nanobrowser--nanobrowser"></a>
+
+## [Nanobrowser](https://github.com/nanobrowser/nanobrowser)
+
+A browser extension that carries out natural-language tasks in the current signed-in browser session.
+
+- **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-nanobrowser--nanobrowser)
+- **Topics:** [Browser Automation](../topics/browser-automation.md#repo-nanobrowser--nanobrowser) | [AI Agents](../topics/ai-agents.md#repo-nanobrowser--nanobrowser) | [Local Models](../topics/local-models.md#repo-nanobrowser--nanobrowser) | [Multi Provider](../topics/multi-provider.md#repo-nanobrowser--nanobrowser)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Web
+- **Ecosystems:** Ollama
+- **Best for:** People automating multi-tab tasks in Chrome or Edge
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 14,534
+
+**Key features**
+
+  - Read and navigate pages from a side panel
+  - Request confirmation for consequential actions
+  - Save results as CSV or Markdown
 
 <a id="repo-nearai--ironclaw"></a>
 

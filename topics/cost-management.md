@@ -2,14 +2,37 @@
 
 # Cost Management
 
-[Back to the main catalog](../README.md) | **8 repositories**
+[Back to the main catalog](../README.md) | **10 repositories**
 
 ## Primary categories represented
 
-- [Agent Workspaces](../categories/agent-workspaces.md) (1)
+- [Agent Workspaces](../categories/agent-workspaces.md) (3)
 - [Data and Processing](../categories/data-and-processing.md) (1)
 - [LLM Observability](../categories/llm-observability.md) (5)
 - [Model Access](../categories/model-access.md) (1)
+
+<a id="repo-builderz-labs--mission-control"></a>
+
+## [Mission Control](https://github.com/builderz-labs/mission-control)
+
+A self-hosted operations dashboard for assigning tasks to agent runtimes and reviewing their runs and spend.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-builderz-labs--mission-control)
+- **Topics:** [Agent Orchestration](../topics/agent-orchestration.md#repo-builderz-labs--mission-control) | [Multi Agent](../topics/multi-agent.md#repo-builderz-labs--mission-control) | [Observability](../topics/observability.md#repo-builderz-labs--mission-control) | [Cost Management](../topics/cost-management.md#repo-builderz-labs--mission-control) | [Self Hosted](../topics/self-hosted.md#repo-builderz-labs--mission-control)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** OpenClaw, Claude Code, Codex
+- **Best for:** Operators coordinating several coding agents
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Experimental
+- **GitHub stars:** 6,569
+
+**Key features**
+
+  - Dispatch tasks
+  - Inspect failed runs
+  - Track spending in a SQLite-backed dashboard
 
 <a id="repo-ccusage--ccusage"></a>
 
@@ -56,6 +79,29 @@ A local-first CLI and set of dashboards that reads AI coding-tool session data f
   - Reads local session data for 42 supported AI tools and agents
   - Provides an interactive terminal dashboard, reports, JSON output, and a localhost web dashboard
   - Breaks down usage by task, model, tool, project, date range, and token category
+
+<a id="repo-heymrun--heym"></a>
+
+## [Heym](https://github.com/heymrun/heym)
+
+A self-hosted visual runtime for coordinating agents and deterministic business workflows with approvals and retries.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-heymrun--heym)
+- **Topics:** [Agent Orchestration](../topics/agent-orchestration.md#repo-heymrun--heym) | [Automation](../topics/automation.md#repo-heymrun--heym) | [Self Hosted](../topics/self-hosted.md#repo-heymrun--heym) | [Evaluation](../topics/evaluation.md#repo-heymrun--heym) | [MCP](../topics/mcp.md#repo-heymrun--heym) | [Cost Management](../topics/cost-management.md#repo-heymrun--heym)
+- **Kind:** Application
+- **Interfaces:** Web, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Teams operating multi-step automations on their own infrastructure
+- **Languages:** Python
+- **License:** MIT with Commons Clause
+- **Lifecycle:** Active
+- **GitHub stars:** 1,807
+
+**Key features**
+
+  - Compose agent and deterministic nodes
+  - Pause for approvals or retry steps
+  - Inspect run history and model costs
 
 <a id="repo-maximhq--bifrost"></a>
 

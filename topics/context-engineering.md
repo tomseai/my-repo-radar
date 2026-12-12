@@ -2,12 +2,12 @@
 
 # Context Engineering
 
-[Back to the main catalog](../README.md) | **18 repositories**
+[Back to the main catalog](../README.md) | **19 repositories**
 
 ## Primary categories represented
 
 - [Agent Workflows](../categories/agent-workflows.md) (8)
-- [Coding Agents](../categories/coding-agents.md) (1)
+- [Coding Agents](../categories/coding-agents.md) (2)
 - [Context and Memory](../categories/context-and-memory.md) (6)
 - [Learning and Reference](../categories/learning-and-reference.md) (3)
 
@@ -424,3 +424,26 @@ A persistent-memory plugin for coding agents that captures session activity, cre
   - Captures lifecycle-hook observations and session summaries
   - Stores sessions, observations, and summaries in a local SQLite database
   - Provides progressive-disclosure memory search through MCP tools and a skill
+
+<a id="repo-vercel-labs--fx"></a>
+
+## [fx](https://github.com/vercel-labs/fx)
+
+A terminal-oriented coding agent written in Zig with a reusable core for scripts, editors and JavaScript apps.
+
+- **Category:** [Coding Agents](../categories/coding-agents.md#repo-vercel-labs--fx)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-vercel-labs--fx) | [Agent Protocols](../topics/agent-protocols.md#repo-vercel-labs--fx) | [Context Engineering](../topics/context-engineering.md#repo-vercel-labs--fx) | [Automation](../topics/automation.md#repo-vercel-labs--fx)
+- **Kind:** Application
+- **Interfaces:** CLI, SDK, IDE
+- **Ecosystems:** None established
+- **Best for:** Developers embedding coding tasks into command-line and editor workflows
+- **Languages:** Zig
+- **License:** Apache-2.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 4,315
+
+**Key features**
+
+  - Run one-shot requests from scripts
+  - Resume sessions and compact older context
+  - Connect editors over ACP or embed libfx

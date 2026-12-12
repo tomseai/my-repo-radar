@@ -1,0 +1,55 @@
+schema_version: 3
+repository_id: github:openai/evals
+research:
+  state: complete
+  source_commit: 8eac7a7de5215c907fbddc30efdaf316913eccdd
+  bundle_collected_at: 2026-12-12T09:06:21.388Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: medium
+classification:
+  primary_category: llm-observability
+  topics:
+    - evaluation
+    - llms
+    - testing
+  ecosystems: []
+project:
+  name: OpenAI Evals
+  kind: framework
+  summary: A Python framework and benchmark registry for evaluating language models and applications built on them.
+  best_for:
+    - Developers turning representative tasks into repeatable model checks
+key_features:
+  - Run registry evaluations
+  - Define custom evaluation logic
+  - Use private datasets for workload-specific cases
+usage:
+  interfaces:
+    - cli
+    - sdk
+  installation:
+    - Install evals with pip or use an editable checkout and Git LFS
+  setup: moderate
+technology:
+  languages:
+    - Python
+  notable_components:
+    - Git LFS
+license:
+  spdx: MIT
+  name: MIT License
+  notes: Contributors must have rights to submit evaluation data.
+status:
+  lifecycle: unknown
+  archived: false
+  latest_release: null
+  latest_release_at: null
+strengths:
+  - A common runner supports both existing benchmarks and private examples.
+caveats:
+  - OpenAI model runs need credentials and may incur costs. The feed lists 3.0.1 but a stable GitHub release could not be confirmed.
+sources:
+  - https://raw.githubusercontent.com/openai/evals/8eac7a7de5215c907fbddc30efdaf316913eccdd/README.md
+  - https://raw.githubusercontent.com/openai/evals/8eac7a7de5215c907fbddc30efdaf316913eccdd/LICENSE.md
+  - https://raw.githubusercontent.com/openai/evals/8eac7a7de5215c907fbddc30efdaf316913eccdd/pyproject.toml
+  - https://github.com/openai/evals/releases.atom

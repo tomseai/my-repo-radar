@@ -2,23 +2,24 @@
 
 # AI Assistants
 
-[Back to the main catalog](../README.md) | **17 repositories**
+[Back to the main catalog](../README.md) | **18 repositories**
 
 ## Topics in this category
 
-- [Agent Harnesses](../topics/agent-harnesses.md) (3)
-- [Agent Memory](../topics/agent-memory.md) (6)
+- [Agent Harnesses](../topics/agent-harnesses.md) (4)
+- [Agent Memory](../topics/agent-memory.md) (7)
 - [Agent Orchestration](../topics/agent-orchestration.md) (4)
 - [Agent Skills](../topics/agent-skills.md) (6)
-- [AI Agents](../topics/ai-agents.md) (12)
+- [AI Agents](../topics/ai-agents.md) (13)
 - [Authentication](../topics/authentication.md) (1)
-- [Automation](../topics/automation.md) (7)
+- [Automation](../topics/automation.md) (8)
 - [Chat UI](../topics/chat-ui.md) (9)
 - [Containers](../topics/containers.md) (1)
 - [Document Processing](../topics/document-processing.md) (4)
 - [Documentation](../topics/documentation.md) (1)
+- [Evaluation](../topics/evaluation.md) (1)
 - [LLMs](../topics/llms.md) (8)
-- [Local First](../topics/local-first.md) (4)
+- [Local First](../topics/local-first.md) (5)
 - [Local Models](../topics/local-models.md) (4)
 - [MCP](../topics/mcp.md) (9)
 - [Model Routing](../topics/model-routing.md) (1)
@@ -355,6 +356,29 @@ A self-hosted, personal AI assistant with a local-first gateway that connects to
   - Connects a personal assistant to messaging channels including WhatsApp, Telegram, Slack, Discord, and Signal
   - Uses a local-first gateway as the control plane for sessions, channels, tools, and events
   - Provides onboarding that configures the gateway, workspace, channels, and skills
+
+<a id="repo-shenseanchen--waku-agent"></a>
+
+## [Waku Agent](https://github.com/ShenSeanChen/waku-agent)
+
+A local-first personal assistant with a Python agent loop, SQLite memory and event-driven background operation.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-shenseanchen--waku-agent)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-shenseanchen--waku-agent) | [Agent Harnesses](../topics/agent-harnesses.md#repo-shenseanchen--waku-agent) | [Agent Memory](../topics/agent-memory.md#repo-shenseanchen--waku-agent) | [Local First](../topics/local-first.md#repo-shenseanchen--waku-agent) | [Evaluation](../topics/evaluation.md#repo-shenseanchen--waku-agent) | [Automation](../topics/automation.md#repo-shenseanchen--waku-agent)
+- **Kind:** Application
+- **Interfaces:** CLI
+- **Ecosystems:** None established
+- **Best for:** Developers customizing a personal assistant and inspecting what it remembers
+- **Languages:** Python
+- **License:** MIT core with hosted and brand exceptions
+- **Lifecycle:** Active
+- **GitHub stars:** 2,435
+
+**Key features**
+
+  - Gate memory writes
+  - Run deterministic and model-judged evaluations
+  - Wake on messages or timers
 
 <a id="repo-sipeed--picoclaw"></a>
 

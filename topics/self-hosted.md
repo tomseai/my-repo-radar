@@ -2,11 +2,12 @@
 
 # Self Hosted
 
-[Back to the main catalog](../README.md) | **76 repositories**
+[Back to the main catalog](../README.md) | **81 repositories**
 
 ## Primary categories represented
 
-- [Agent Workspaces](../categories/agent-workspaces.md) (15)
+- [Agent Frameworks](../categories/agent-frameworks.md) (1)
+- [Agent Workspaces](../categories/agent-workspaces.md) (18)
 - [AI Assistants](../categories/ai-assistants.md) (13)
 - [Automation and Tools](../categories/automation-and-tools.md) (2)
 - [Backend and Services](../categories/backend-and-services.md) (2)
@@ -16,10 +17,33 @@
 - [Document and Media](../categories/document-and-media.md) (1)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (6)
 - [Learning and Reference](../categories/learning-and-reference.md) (1)
-- [LLM Observability](../categories/llm-observability.md) (7)
+- [LLM Observability](../categories/llm-observability.md) (8)
 - [Model Access](../categories/model-access.md) (8)
 - [Productivity and Content](../categories/productivity-and-content.md) (3)
 - [Security and Safety](../categories/security-and-safety.md) (2)
+
+<a id="repo-agenta-ai--agenta"></a>
+
+## [Agenta](https://github.com/Agenta-AI/agenta)
+
+A shared workspace for building specialized agents through conversation and running recurring team tasks.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-agenta-ai--agenta)
+- **Topics:** [Agent Orchestration](../topics/agent-orchestration.md#repo-agenta-ai--agenta) | [AI Agents](../topics/ai-agents.md#repo-agenta-ai--agenta) | [Automation](../topics/automation.md#repo-agenta-ai--agenta) | [Self Hosted](../topics/self-hosted.md#repo-agenta-ai--agenta) | [Multi Provider](../topics/multi-provider.md#repo-agenta-ai--agenta) | [Local Models](../topics/local-models.md#repo-agenta-ai--agenta)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** Ollama
+- **Best for:** Teams automating work across messaging and business apps
+- **Languages:** TypeScript, Python
+- **License:** MIT core with separate terms
+- **Lifecycle:** Active
+- **GitHub stars:** 4,992
+
+**Key features**
+
+  - Connect apps and refine instructions through feedback
+  - Trigger runs on schedules or app events
+  - Inspect run history and resume a session
 
 <a id="repo-anomalyco--openauth"></a>
 
@@ -135,6 +159,29 @@ A sunsetting Kanban workspace for planning coding-agent work, running agents in 
   - Kanban issues for planning, prioritizing, and assigning work
   - Agent workspaces with a branch, terminal, and development server
   - Diff review with inline feedback sent back to an agent
+
+<a id="repo-builderz-labs--mission-control"></a>
+
+## [Mission Control](https://github.com/builderz-labs/mission-control)
+
+A self-hosted operations dashboard for assigning tasks to agent runtimes and reviewing their runs and spend.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-builderz-labs--mission-control)
+- **Topics:** [Agent Orchestration](../topics/agent-orchestration.md#repo-builderz-labs--mission-control) | [Multi Agent](../topics/multi-agent.md#repo-builderz-labs--mission-control) | [Observability](../topics/observability.md#repo-builderz-labs--mission-control) | [Cost Management](../topics/cost-management.md#repo-builderz-labs--mission-control) | [Self Hosted](../topics/self-hosted.md#repo-builderz-labs--mission-control)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** OpenClaw, Claude Code, Codex
+- **Best for:** Operators coordinating several coding agents
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Experimental
+- **GitHub stars:** 6,569
+
+**Key features**
+
+  - Dispatch tasks
+  - Inspect failed runs
+  - Track spending in a SQLite-backed dashboard
 
 <a id="repo-bytedance--deer-flow"></a>
 
@@ -527,6 +574,29 @@ A single Docker image that runs an OpenTelemetry backend for local metrics, trac
   - Accepts OpenTelemetry data at the default OTLP HTTP and gRPC endpoints
   - Offers Grafana dashboards and a web UI for metrics, traces, logs, and profiles
 
+<a id="repo-heymrun--heym"></a>
+
+## [Heym](https://github.com/heymrun/heym)
+
+A self-hosted visual runtime for coordinating agents and deterministic business workflows with approvals and retries.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-heymrun--heym)
+- **Topics:** [Agent Orchestration](../topics/agent-orchestration.md#repo-heymrun--heym) | [Automation](../topics/automation.md#repo-heymrun--heym) | [Self Hosted](../topics/self-hosted.md#repo-heymrun--heym) | [Evaluation](../topics/evaluation.md#repo-heymrun--heym) | [MCP](../topics/mcp.md#repo-heymrun--heym) | [Cost Management](../topics/cost-management.md#repo-heymrun--heym)
+- **Kind:** Application
+- **Interfaces:** Web, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Teams operating multi-step automations on their own infrastructure
+- **Languages:** Python
+- **License:** MIT with Commons Clause
+- **Lifecycle:** Active
+- **GitHub stars:** 1,807
+
+**Key features**
+
+  - Compose agent and deterministic nodes
+  - Pause for approvals or retry steps
+  - Inspect run history and model costs
+
 <a id="repo-hkuds--deeptutor"></a>
 
 ## [DeepTutor](https://github.com/HKUDS/DeepTutor)
@@ -711,6 +781,29 @@ A local-first, SQLite-backed memory system for AI agents that stores project and
   - CLI commands for initialization, recall, capture, import, snapshots, and handoffs
   - Stdio MCP server plus HTTP API and an OpenClaw plugin
 
+<a id="repo-langflow-ai--langflow"></a>
+
+## [Langflow](https://github.com/langflow-ai/langflow)
+
+A visual builder for composing Python-based agent flows and publishing them as APIs or MCP tools after testing them in a playground.
+
+- **Category:** [Agent Frameworks](../categories/agent-frameworks.md#repo-langflow-ai--langflow)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-langflow-ai--langflow) | [Multi Agent](../topics/multi-agent.md#repo-langflow-ai--langflow) | [Agent Orchestration](../topics/agent-orchestration.md#repo-langflow-ai--langflow) | [MCP](../topics/mcp.md#repo-langflow-ai--langflow) | [Self Hosted](../topics/self-hosted.md#repo-langflow-ai--langflow) | [LLMs](../topics/llms.md#repo-langflow-ai--langflow)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop, API, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Teams prototyping workflows before exposing them to other applications
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 157,235
+
+**Key features**
+
+  - Customize components in Python
+  - Step through flows in a playground
+  - Export JSON or serve flows over an API
+
 <a id="repo-langfuse--langfuse"></a>
 
 ## [Langfuse](https://github.com/langfuse/langfuse)
@@ -779,6 +872,29 @@ A self-hosted, multi-user AI chat platform that unifies hosted, custom, and loca
   - Connects to major hosted providers, custom OpenAI-compatible endpoints, and local or remote model providers
   - Supports custom agents with skills, subagents, MCP servers, tools, file search, and code execution
   - Exposes an Agent Management API for deployment-bound OIDC clients
+
+<a id="repo-linshenkx--prompt-optimizer"></a>
+
+## [Prompt Optimizer](https://github.com/linshenkx/prompt-optimizer)
+
+A prompt editor for iterating on instructions and comparing model responses side by side across multiple providers and settings.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-linshenkx--prompt-optimizer)
+- **Topics:** [Prompt Engineering](../topics/prompt-engineering.md#repo-linshenkx--prompt-optimizer) | [Evaluation](../topics/evaluation.md#repo-linshenkx--prompt-optimizer) | [Multi Provider](../topics/multi-provider.md#repo-linshenkx--prompt-optimizer) | [Local Models](../topics/local-models.md#repo-linshenkx--prompt-optimizer) | [Self Hosted](../topics/self-hosted.md#repo-linshenkx--prompt-optimizer)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop
+- **Ecosystems:** Ollama
+- **Best for:** People testing different prompts or model settings on one task
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 43,563
+
+**Key features**
+
+  - Refine prompts over multiple rounds
+  - Edit variable templates and message context
+  - Compare outputs in an arena
 
 <a id="repo-lmnr-ai--lmnr"></a>
 

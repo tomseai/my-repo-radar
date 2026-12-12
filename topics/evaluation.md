@@ -2,16 +2,18 @@
 
 # Evaluation
 
-[Back to the main catalog](../README.md) | **19 repositories**
+[Back to the main catalog](../README.md) | **26 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (3)
+- [Agent Workspaces](../categories/agent-workspaces.md) (1)
+- [AI Assistants](../categories/ai-assistants.md) (1)
 - [Coding Agents](../categories/coding-agents.md) (1)
 - [Data and Processing](../categories/data-and-processing.md) (1)
-- [Learning and Reference](../categories/learning-and-reference.md) (7)
-- [LLM Observability](../categories/llm-observability.md) (6)
-- [Testing and Quality](../categories/testing-and-quality.md) (1)
+- [Learning and Reference](../categories/learning-and-reference.md) (8)
+- [LLM Observability](../categories/llm-observability.md) (9)
+- [Testing and Quality](../categories/testing-and-quality.md) (2)
 
 <a id="repo-addyosmani--agent-engineer"></a>
 
@@ -151,6 +153,52 @@ An agentic code-generation and architecture-recovery CLI that turns a declarativ
   - Uses a validated Squib architecture DSL between model tiers
   - Runs pattern-specialized implementation agents in parallel across 34 GoF and DDD/Clean patterns
 
+<a id="repo-github--evals"></a>
+
+## [GitHub Copilot Evals](https://github.com/github/evals)
+
+A Copilot plugin for repeatable tests of custom agents, skills and local MCP tools with saved traces for comparing runs.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-github--evals)
+- **Topics:** [Evaluation](../topics/evaluation.md#repo-github--evals) | [Agent Skills](../topics/agent-skills.md#repo-github--evals) | [Coding Agents](../topics/coding-agents.md#repo-github--evals) | [MCP](../topics/mcp.md#repo-github--evals) | [Tracing](../topics/tracing.md#repo-github--evals)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** IDE, Agent integration, CLI
+- **Ecosystems:** GitHub Copilot
+- **Best for:** Teams checking Copilot customizations for regressions
+- **Languages:** Unknown
+- **License:** GitHub Limited Use Source License 1.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 37
+
+**Key features**
+
+  - Create checks from tasks
+  - Run evaluations locally
+  - Compare saved traces and expected versus observed results
+
+<a id="repo-heymrun--heym"></a>
+
+## [Heym](https://github.com/heymrun/heym)
+
+A self-hosted visual runtime for coordinating agents and deterministic business workflows with approvals and retries.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-heymrun--heym)
+- **Topics:** [Agent Orchestration](../topics/agent-orchestration.md#repo-heymrun--heym) | [Automation](../topics/automation.md#repo-heymrun--heym) | [Self Hosted](../topics/self-hosted.md#repo-heymrun--heym) | [Evaluation](../topics/evaluation.md#repo-heymrun--heym) | [MCP](../topics/mcp.md#repo-heymrun--heym) | [Cost Management](../topics/cost-management.md#repo-heymrun--heym)
+- **Kind:** Application
+- **Interfaces:** Web, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Teams operating multi-step automations on their own infrastructure
+- **Languages:** Python
+- **License:** MIT with Commons Clause
+- **Lifecycle:** Active
+- **GitHub stars:** 1,807
+
+**Key features**
+
+  - Compose agent and deterministic nodes
+  - Pause for approvals or retry steps
+  - Inspect run history and model costs
+
 <a id="repo-hyhmrright--brooks-lint"></a>
 
 ## [brooks-lint](https://github.com/hyhmrright/brooks-lint)
@@ -220,6 +268,29 @@ A curated Markdown directory of open-source AI-agent tools and products, grouped
   - A testing and evaluation section for agent-oriented projects
   - Separate sections for research, general agents, and game or simulation work
 
+<a id="repo-linshenkx--prompt-optimizer"></a>
+
+## [Prompt Optimizer](https://github.com/linshenkx/prompt-optimizer)
+
+A prompt editor for iterating on instructions and comparing model responses side by side across multiple providers and settings.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-linshenkx--prompt-optimizer)
+- **Topics:** [Prompt Engineering](../topics/prompt-engineering.md#repo-linshenkx--prompt-optimizer) | [Evaluation](../topics/evaluation.md#repo-linshenkx--prompt-optimizer) | [Multi Provider](../topics/multi-provider.md#repo-linshenkx--prompt-optimizer) | [Local Models](../topics/local-models.md#repo-linshenkx--prompt-optimizer) | [Self Hosted](../topics/self-hosted.md#repo-linshenkx--prompt-optimizer)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop
+- **Ecosystems:** Ollama
+- **Best for:** People testing different prompts or model settings on one task
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 43,563
+
+**Key features**
+
+  - Refine prompts over multiple rounds
+  - Edit variable templates and message context
+  - Compare outputs in an arena
+
 <a id="repo-lmnr-ai--lmnr"></a>
 
 ## [Laminar](https://github.com/lmnr-ai/lmnr)
@@ -265,6 +336,29 @@ A TypeScript framework for building AI-powered applications and agents, with mod
   - Connects models from more than 40 providers through one standard interface
   - Builds tool-using agents that can iterate until a final answer or stopping condition
   - Orchestrates graph-based workflows with sequential, branch, and parallel control flow
+
+<a id="repo-mcpjam--inspector"></a>
+
+## [MCPJam Inspector](https://github.com/MCPJam/inspector)
+
+An interactive inspector and regression testing toolkit for MCP servers and applications across client configurations, including OAuth flows.
+
+- **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-mcpjam--inspector)
+- **Topics:** [MCP](../topics/mcp.md#repo-mcpjam--inspector) | [Testing](../topics/testing.md#repo-mcpjam--inspector) | [Debugging](../topics/debugging.md#repo-mcpjam--inspector) | [Evaluation](../topics/evaluation.md#repo-mcpjam--inspector) | [Authentication](../topics/authentication.md#repo-mcpjam--inspector)
+- **Kind:** Application
+- **Interfaces:** Web, CLI, SDK
+- **Ecosystems:** Cursor
+- **Best for:** MCP developers checking tool behavior across client configurations
+- **Languages:** TypeScript
+- **License:** Apache 2.0 with evaluation-service exclusions
+- **Lifecycle:** Active
+- **GitHub stars:** 2,377
+
+**Key features**
+
+  - Exercise tools and resources
+  - Debug OAuth flows
+  - Run repeatable evaluations in CI
 
 <a id="repo-mgechev--skillgrade"></a>
 
@@ -334,6 +428,75 @@ A curated, traceable catalogue of reusable patterns for designing and operating 
   - Organizes referenced patterns across context and memory, feedback loops, learning, orchestration, reliability, security, tool use, and collaboration
   - Requires contributed patterns to be repeatable, agent-centric, and backed by a public reference
   - Provides website filtering and search by category, status, complexity, and other pattern attributes
+
+<a id="repo-ombharatiya--ai-system-design-guide"></a>
+
+## [AI System Design Guide](https://github.com/ombharatiya/ai-system-design-guide)
+
+A study guide to production AI architecture, retrieval, model evaluation and system design interviews.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-ombharatiya--ai-system-design-guide)
+- **Topics:** [Learning](../topics/learning.md#repo-ombharatiya--ai-system-design-guide) | [Reference](../topics/reference.md#repo-ombharatiya--ai-system-design-guide) | [LLMs](../topics/llms.md#repo-ombharatiya--ai-system-design-guide) | [AI Agents](../topics/ai-agents.md#repo-ombharatiya--ai-system-design-guide) | [Evaluation](../topics/evaluation.md#repo-ombharatiya--ai-system-design-guide) | [MCP](../topics/mcp.md#repo-ombharatiya--ai-system-design-guide) | [Agent Protocols](../topics/agent-protocols.md#repo-ombharatiya--ai-system-design-guide)
+- **Kind:** Guide
+- **Interfaces:** None established
+- **Ecosystems:** None established
+- **Best for:** Engineers preparing for architecture interviews or comparing system designs
+- **Languages:** Unknown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 4,976
+
+**Key features**
+
+  - Browse a question bank
+  - Study retrieval and agent architectures
+  - Follow case studies on production trade-offs
+
+<a id="repo-openai--evals"></a>
+
+## [OpenAI Evals](https://github.com/openai/evals)
+
+A Python framework and benchmark registry for evaluating language models and applications built on them.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-openai--evals)
+- **Topics:** [Evaluation](../topics/evaluation.md#repo-openai--evals) | [LLMs](../topics/llms.md#repo-openai--evals) | [Testing](../topics/testing.md#repo-openai--evals)
+- **Kind:** Framework
+- **Interfaces:** CLI, SDK
+- **Ecosystems:** None established
+- **Best for:** Developers turning representative tasks into repeatable model checks
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Unknown
+- **GitHub stars:** 19,875
+
+**Key features**
+
+  - Run registry evaluations
+  - Define custom evaluation logic
+  - Use private datasets for workload-specific cases
+
+<a id="repo-shenseanchen--waku-agent"></a>
+
+## [Waku Agent](https://github.com/ShenSeanChen/waku-agent)
+
+A local-first personal assistant with a Python agent loop, SQLite memory and event-driven background operation.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-shenseanchen--waku-agent)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-shenseanchen--waku-agent) | [Agent Harnesses](../topics/agent-harnesses.md#repo-shenseanchen--waku-agent) | [Agent Memory](../topics/agent-memory.md#repo-shenseanchen--waku-agent) | [Local First](../topics/local-first.md#repo-shenseanchen--waku-agent) | [Evaluation](../topics/evaluation.md#repo-shenseanchen--waku-agent) | [Automation](../topics/automation.md#repo-shenseanchen--waku-agent)
+- **Kind:** Application
+- **Interfaces:** CLI
+- **Ecosystems:** None established
+- **Best for:** Developers customizing a personal assistant and inspecting what it remembers
+- **Languages:** Python
+- **License:** MIT core with hosted and brand exceptions
+- **Lifecycle:** Active
+- **GitHub stars:** 2,435
+
+**Key features**
+
+  - Gate memory writes
+  - Run deterministic and model-judged evaluations
+  - Wake on messages or timers
 
 <a id="repo-statelyai--agent"></a>
 

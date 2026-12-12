@@ -2,10 +2,11 @@
 
 # Model Access
 
-[Back to the main catalog](../README.md) | **11 repositories**
+[Back to the main catalog](../README.md) | **12 repositories**
 
 ## Topics in this category
 
+- [Agent Skills](../topics/agent-skills.md) (1)
 - [AI Agents](../topics/ai-agents.md) (1)
 - [API Development](../topics/api-development.md) (2)
 - [Authentication](../topics/authentication.md) (3)
@@ -14,12 +15,13 @@
 - [LLM Gateways](../topics/llm-gateways.md) (7)
 - [LLMs](../topics/llms.md) (10)
 - [Local First](../topics/local-first.md) (2)
-- [MCP](../topics/mcp.md) (3)
-- [Model Routing](../topics/model-routing.md) (6)
-- [Multi Provider](../topics/multi-provider.md) (7)
+- [MCP](../topics/mcp.md) (4)
+- [Model Routing](../topics/model-routing.md) (7)
+- [Multi Provider](../topics/multi-provider.md) (8)
 - [Observability](../topics/observability.md) (5)
 - [Open Source](../topics/open-source.md) (2)
 - [Policy Enforcement](../topics/policy-enforcement.md) (1)
+- [Prompt Engineering](../topics/prompt-engineering.md) (1)
 - [Self Hosted](../topics/self-hosted.md) (8)
 - [Token Usage](../topics/token-usage.md) (3)
 - [Tool Use](../topics/tool-use.md) (1)
@@ -116,6 +118,29 @@ A self-hosted AI gateway and dashboard that presents one OpenAI-compatible endpo
   - OpenAI-compatible API plus translation among OpenAI, Claude, Gemini, Cursor, Kiro, Vertex, and other formats
   - Configurable model combinations with account- and provider-level fallback
   - OAuth and API-key provider connections with token refresh and quota tracking
+
+<a id="repo-farion1231--cc-switch"></a>
+
+## [CC Switch](https://github.com/farion1231/cc-switch)
+
+A desktop manager for switching model providers and coordinating coding-tool settings across clients such as Claude Code and Codex.
+
+- **Category:** [Model Access](../categories/model-access.md#repo-farion1231--cc-switch)
+- **Topics:** [Multi Provider](../topics/multi-provider.md#repo-farion1231--cc-switch) | [Model Routing](../topics/model-routing.md#repo-farion1231--cc-switch) | [MCP](../topics/mcp.md#repo-farion1231--cc-switch) | [Agent Skills](../topics/agent-skills.md#repo-farion1231--cc-switch) | [Prompt Engineering](../topics/prompt-engineering.md#repo-farion1231--cc-switch)
+- **Kind:** Application
+- **Interfaces:** Desktop
+- **Ecosystems:** Claude Code, Codex, Gemini CLI, OpenCode, OpenClaw, Hermes Agent, Pi
+- **Best for:** Developers maintaining several agent clients and provider profiles
+- **Languages:** Rust, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 160,634
+
+**Key features**
+
+  - Switch provider profiles
+  - Sync MCP servers and skills to selected tools
+  - Manage per-tool prompts
 
 <a id="repo-maximhq--bifrost"></a>
 

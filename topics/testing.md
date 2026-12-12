@@ -2,7 +2,7 @@
 
 # Testing
 
-[Back to the main catalog](../README.md) | **38 repositories**
+[Back to the main catalog](../README.md) | **40 repositories**
 
 ## Primary categories represented
 
@@ -15,8 +15,8 @@
 - [Context and Memory](../categories/context-and-memory.md) (1)
 - [Frontend and UI](../categories/frontend-and-ui.md) (2)
 - [Learning and Reference](../categories/learning-and-reference.md) (4)
-- [LLM Observability](../categories/llm-observability.md) (1)
-- [Testing and Quality](../categories/testing-and-quality.md) (10)
+- [LLM Observability](../categories/llm-observability.md) (2)
+- [Testing and Quality](../categories/testing-and-quality.md) (11)
 
 <a id="repo-addyosmani--agent-skills"></a>
 
@@ -639,6 +639,29 @@ A collection of nine focused agent skills for planning and implementing changes,
   - Reviews changes for defects and unnecessary complexity and maintains behavior-focused tests
   - Implements plans with independent review and can delegate work into an isolated Git worktree
 
+<a id="repo-mcpjam--inspector"></a>
+
+## [MCPJam Inspector](https://github.com/MCPJam/inspector)
+
+An interactive inspector and regression testing toolkit for MCP servers and applications across client configurations, including OAuth flows.
+
+- **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-mcpjam--inspector)
+- **Topics:** [MCP](../topics/mcp.md#repo-mcpjam--inspector) | [Testing](../topics/testing.md#repo-mcpjam--inspector) | [Debugging](../topics/debugging.md#repo-mcpjam--inspector) | [Evaluation](../topics/evaluation.md#repo-mcpjam--inspector) | [Authentication](../topics/authentication.md#repo-mcpjam--inspector)
+- **Kind:** Application
+- **Interfaces:** Web, CLI, SDK
+- **Ecosystems:** Cursor
+- **Best for:** MCP developers checking tool behavior across client configurations
+- **Languages:** TypeScript
+- **License:** Apache 2.0 with evaluation-service exclusions
+- **Lifecycle:** Active
+- **GitHub stars:** 2,377
+
+**Key features**
+
+  - Exercise tools and resources
+  - Debug OAuth flows
+  - Run repeatable evaluations in CI
+
 <a id="repo-mgechev--skillgrade"></a>
 
 ## [skillgrade](https://github.com/mgechev/skillgrade)
@@ -707,6 +730,29 @@ A multi-runtime context-engineering and spec-driven development framework that g
   - Runs a repeatable discuss, plan, execute, verify, and ship loop for each milestone phase
   - Uses fresh-context subagents for research, planning, and parallel execution waves
   - Preserves cross-session state in structured project, context, and status artifacts
+
+<a id="repo-openai--evals"></a>
+
+## [OpenAI Evals](https://github.com/openai/evals)
+
+A Python framework and benchmark registry for evaluating language models and applications built on them.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-openai--evals)
+- **Topics:** [Evaluation](../topics/evaluation.md#repo-openai--evals) | [LLMs](../topics/llms.md#repo-openai--evals) | [Testing](../topics/testing.md#repo-openai--evals)
+- **Kind:** Framework
+- **Interfaces:** CLI, SDK
+- **Ecosystems:** None established
+- **Best for:** Developers turning representative tasks into repeatable model checks
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Unknown
+- **GitHub stars:** 19,875
+
+**Key features**
+
+  - Run registry evaluations
+  - Define custom evaluation logic
+  - Use private datasets for workload-specific cases
 
 <a id="repo-openclaw--clawpatch"></a>
 

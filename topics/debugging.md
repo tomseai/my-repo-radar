@@ -2,7 +2,7 @@
 
 # Debugging
 
-[Back to the main catalog](../README.md) | **6 repositories**
+[Back to the main catalog](../README.md) | **7 repositories**
 
 ## Primary categories represented
 
@@ -11,7 +11,7 @@
 - [Coding Agents](../categories/coding-agents.md) (1)
 - [Developer Tooling](../categories/developer-tooling.md) (1)
 - [Learning and Reference](../categories/learning-and-reference.md) (1)
-- [Testing and Quality](../categories/testing-and-quality.md) (1)
+- [Testing and Quality](../categories/testing-and-quality.md) (2)
 
 <a id="repo-chromedevtools--chrome-devtools-mcp"></a>
 
@@ -127,6 +127,29 @@ A TLA+ model checker that explores specified system states and reports property 
   - Safety and liveness checks with counterexample traces
   - Parallel state exploration and seeded random simulation
   - Trace conformance checks against a specification
+
+<a id="repo-mcpjam--inspector"></a>
+
+## [MCPJam Inspector](https://github.com/MCPJam/inspector)
+
+An interactive inspector and regression testing toolkit for MCP servers and applications across client configurations, including OAuth flows.
+
+- **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-mcpjam--inspector)
+- **Topics:** [MCP](../topics/mcp.md#repo-mcpjam--inspector) | [Testing](../topics/testing.md#repo-mcpjam--inspector) | [Debugging](../topics/debugging.md#repo-mcpjam--inspector) | [Evaluation](../topics/evaluation.md#repo-mcpjam--inspector) | [Authentication](../topics/authentication.md#repo-mcpjam--inspector)
+- **Kind:** Application
+- **Interfaces:** Web, CLI, SDK
+- **Ecosystems:** Cursor
+- **Best for:** MCP developers checking tool behavior across client configurations
+- **Languages:** TypeScript
+- **License:** Apache 2.0 with evaluation-service exclusions
+- **Lifecycle:** Active
+- **GitHub stars:** 2,377
+
+**Key features**
+
+  - Exercise tools and resources
+  - Debug OAuth flows
+  - Run repeatable evaluations in CI
 
 <a id="repo-microsoft--vscode"></a>
 

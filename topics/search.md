@@ -2,12 +2,13 @@
 
 # Search
 
-[Back to the main catalog](../README.md) | **14 repositories**
+[Back to the main catalog](../README.md) | **15 repositories**
 
 ## Primary categories represented
 
 - [AI Assistants](../categories/ai-assistants.md) (2)
 - [Context and Memory](../categories/context-and-memory.md) (8)
+- [Data and Processing](../categories/data-and-processing.md) (1)
 - [Developer Tooling](../categories/developer-tooling.md) (1)
 - [Learning and Reference](../categories/learning-and-reference.md) (1)
 - [LLM Observability](../categories/llm-observability.md) (1)
@@ -311,6 +312,29 @@ An open-source AI-memory platform that ingests data into a self-hosted knowledge
   - Ingests data and builds an evolving knowledge graph with vector embeddings
   - Provides remember, recall, forget, and improve operations for persistent and session memory
   - Routes retrieval across graph, vector, and session-memory search strategies
+
+<a id="repo-tursodatabase--turso"></a>
+
+## [Turso Database](https://github.com/tursodatabase/turso)
+
+An embedded Rust SQL database with a SQLite-compatible frontend and an experimental Postgres frontend.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-tursodatabase--turso)
+- **Topics:** [Databases](../topics/databases.md#repo-tursodatabase--turso) | [Local First](../topics/local-first.md#repo-tursodatabase--turso) | [Search](../topics/search.md#repo-tursodatabase--turso) | [Backend Development](../topics/backend-development.md#repo-tursodatabase--turso)
+- **Kind:** Library
+- **Interfaces:** SDK, CLI
+- **Ecosystems:** None established
+- **Best for:** Application developers embedding a SQL engine in their own process
+- **Languages:** Rust
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 25,536
+
+**Key features**
+
+  - Compile SQL to virtual-machine bytecode
+  - Work with SQLite files
+  - Run exact vector searches through the engine
 
 <a id="repo-waynesutton--opensync"></a>
 

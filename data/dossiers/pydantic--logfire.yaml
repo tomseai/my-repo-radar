@@ -1,0 +1,58 @@
+schema_version: 3
+repository_id: github:pydantic/logfire
+research:
+  state: complete
+  source_commit: d71a024fd0e97071cf52cec5252b62dee5a8c33f
+  bundle_collected_at: 2026-12-12T09:06:23.880Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: llm-observability
+  topics:
+    - observability
+    - tracing
+    - llms
+    - ai-agents
+    - performance
+  ecosystems: []
+project:
+  name: Pydantic Logfire
+  kind: library
+  summary: A Python instrumentation SDK built on OpenTelemetry for observing applications, including LLM and agent workloads.
+  best_for:
+    - Python teams tracing requests and investigating application performance
+key_features:
+  - Instrument common Python packages
+  - Inspect Python objects and event-loop telemetry
+  - Profile code and database queries
+usage:
+  interfaces:
+    - sdk
+    - cli
+  installation:
+    - Install logfire with pip and connect a project
+  setup: moderate
+technology:
+  languages:
+    - Python
+  notable_components:
+    - OpenTelemetry
+license:
+  spdx: MIT
+  name: MIT License
+  notes: Applies to this SDK repository, not the hosted Logfire platform.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v6.2.0
+  latest_release_at: 2026-12-05
+strengths:
+  - OpenTelemetry compatibility allows reuse of existing instrumentation.
+caveats:
+  - The repository contains the SDK and documentation, not the dashboard or backend. Self-hosting that platform requires an enterprise license.
+sources:
+  - https://raw.githubusercontent.com/pydantic/logfire/d71a024fd0e97071cf52cec5252b62dee5a8c33f/README.md
+  - https://raw.githubusercontent.com/pydantic/logfire/d71a024fd0e97071cf52cec5252b62dee5a8c33f/LICENSE
+  - https://raw.githubusercontent.com/pydantic/logfire/d71a024fd0e97071cf52cec5252b62dee5a8c33f/pyproject.toml
+  - https://github.com/pydantic/logfire/releases.atom
+  - https://github.com/pydantic/logfire/releases/tag/v6.2.0

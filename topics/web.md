@@ -2,7 +2,7 @@
 
 # Web
 
-[Back to the main catalog](../README.md) | **42 repositories**
+[Back to the main catalog](../README.md) | **43 repositories**
 
 ## Primary categories represented
 
@@ -12,7 +12,7 @@
 - [Data and Processing](../categories/data-and-processing.md) (1)
 - [Developer Tooling](../categories/developer-tooling.md) (4)
 - [Document and Media](../categories/document-and-media.md) (1)
-- [Frontend and UI](../categories/frontend-and-ui.md) (15)
+- [Frontend and UI](../categories/frontend-and-ui.md) (16)
 - [Learning and Reference](../categories/learning-and-reference.md) (5)
 - [Productivity and Content](../categories/productivity-and-content.md) (4)
 - [Testing and Quality](../categories/testing-and-quality.md) (2)
@@ -844,6 +844,29 @@ An interactive CLI that scaffolds modular, type-safe full-stack Next.js applicat
   - Published Node.js CLI package with a create-t3-app executable
   - Base template built on Next.js, React, TypeScript, Zod, and environment validation
   - Optional tRPC, Tailwind CSS, Prisma, Drizzle ORM, and database client integrations
+
+<a id="repo-tanstack--redact"></a>
+
+## [Redact](https://github.com/TanStack/redact)
+
+An alternative React runtime that keeps the component and hook model while using synchronous rendering.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-tanstack--redact)
+- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-tanstack--redact) | [Web](../topics/web.md#repo-tanstack--redact) | [Performance](../topics/performance.md#repo-tanstack--redact)
+- **Kind:** Library
+- **Interfaces:** SDK
+- **Ecosystems:** None established
+- **Best for:** React developers evaluating client bundle and rendering trade-offs
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 646
+
+**Key features**
+
+  - Reuse existing component imports
+  - Integrate with Vite or TanStack Start
+  - Compare client rendering with native React in Next.js examples
 
 <a id="repo-thedaviddias--front-end-checklist"></a>
 

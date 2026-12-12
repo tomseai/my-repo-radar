@@ -2,16 +2,17 @@
 
 # Agent Harnesses
 
-[Back to the main catalog](../README.md) | **19 repositories**
+[Back to the main catalog](../README.md) | **22 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (3)
 - [Agent Workflows](../categories/agent-workflows.md) (2)
 - [Agent Workspaces](../categories/agent-workspaces.md) (3)
-- [AI Assistants](../categories/ai-assistants.md) (3)
+- [AI Assistants](../categories/ai-assistants.md) (4)
 - [Coding Agents](../categories/coding-agents.md) (6)
-- [Security and Safety](../categories/security-and-safety.md) (2)
+- [Learning and Reference](../categories/learning-and-reference.md) (1)
+- [Security and Safety](../categories/security-and-safety.md) (3)
 
 <a id="repo-addyosmani--factory"></a>
 
@@ -150,6 +151,29 @@ A TypeScript monorepo for a multi-provider LLM API, tool-calling agent runtime, 
   - Interactive coding-agent CLI with read, bash, edit, write, and session-management tools
   - General-purpose agent runtime with tool calling, state management, transport abstraction, and attachments
   - Unified API for OpenAI, Anthropic, Google, and other LLM providers
+
+<a id="repo-failproofai--failproofai"></a>
+
+## [FailproofAI](https://github.com/FailproofAI/failproofai)
+
+A runtime policy and observability tool for finding agent failures and enforcing rules across harnesses.
+
+- **Category:** [Security and Safety](../categories/security-and-safety.md#repo-failproofai--failproofai)
+- **Topics:** [Policy Enforcement](../topics/policy-enforcement.md#repo-failproofai--failproofai) | [Agent Governance](../topics/agent-governance.md#repo-failproofai--failproofai) | [Agent Harnesses](../topics/agent-harnesses.md#repo-failproofai--failproofai) | [Observability](../topics/observability.md#repo-failproofai--failproofai) | [Tracing](../topics/tracing.md#repo-failproofai--failproofai)
+- **Kind:** Application
+- **Interfaces:** CLI, Agent integration, Web
+- **Ecosystems:** Claude Code, Codex, Cursor, OpenClaw, Hermes Agent
+- **Best for:** Teams applying common controls to unattended agents
+- **Languages:** TypeScript
+- **License:** MIT with Commons Clause
+- **Lifecycle:** Active
+- **GitHub stars:** 10,554
+
+**Key features**
+
+  - Capture execution history
+  - Inspect failures in a dashboard
+  - Apply shared rules through a policy API
 
 <a id="repo-langchain-ai--deepagents"></a>
 
@@ -311,6 +335,52 @@ An agent meta-harness for Claude Code and Codex that layers specialized agents, 
   - Specialized agents for coding, testing, security, and documentation
   - Swarm coordination with hierarchical, mesh, and adaptive topologies
   - Persistent HNSW-indexed AgentDB vector memory and self-learning components
+
+<a id="repo-ryanalberts--best-of-agent-harnesses"></a>
+
+## [Best of Agent Harnesses](https://github.com/RyanAlberts/best-of-Agent-Harnesses)
+
+A ranked directory of agent harnesses with selection guides, configuration templates and installable skills.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-ryanalberts--best-of-agent-harnesses)
+- **Topics:** [Agent Harnesses](../topics/agent-harnesses.md#repo-ryanalberts--best-of-agent-harnesses) | [Reference](../topics/reference.md#repo-ryanalberts--best-of-agent-harnesses) | [Agent Skills](../topics/agent-skills.md#repo-ryanalberts--best-of-agent-harnesses) | [MCP](../topics/mcp.md#repo-ryanalberts--best-of-agent-harnesses) | [Coding Agents](../topics/coding-agents.md#repo-ryanalberts--best-of-agent-harnesses)
+- **Kind:** Curated List
+- **Interfaces:** Agent integration
+- **Ecosystems:** None established
+- **Best for:** Developers shortlisting harnesses for a particular workflow
+- **Languages:** Python
+- **License:** CC BY-SA 4.0 collection and MIT skills
+- **Lifecycle:** Active
+- **GitHub stars:** 1,735
+
+**Key features**
+
+  - Compare tools by use case
+  - Adapt setup playbooks
+  - Query recommendations through MCP
+
+<a id="repo-shenseanchen--waku-agent"></a>
+
+## [Waku Agent](https://github.com/ShenSeanChen/waku-agent)
+
+A local-first personal assistant with a Python agent loop, SQLite memory and event-driven background operation.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-shenseanchen--waku-agent)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-shenseanchen--waku-agent) | [Agent Harnesses](../topics/agent-harnesses.md#repo-shenseanchen--waku-agent) | [Agent Memory](../topics/agent-memory.md#repo-shenseanchen--waku-agent) | [Local First](../topics/local-first.md#repo-shenseanchen--waku-agent) | [Evaluation](../topics/evaluation.md#repo-shenseanchen--waku-agent) | [Automation](../topics/automation.md#repo-shenseanchen--waku-agent)
+- **Kind:** Application
+- **Interfaces:** CLI
+- **Ecosystems:** None established
+- **Best for:** Developers customizing a personal assistant and inspecting what it remembers
+- **Languages:** Python
+- **License:** MIT core with hosted and brand exceptions
+- **Lifecycle:** Active
+- **GitHub stars:** 2,435
+
+**Key features**
+
+  - Gate memory writes
+  - Run deterministic and model-judged evaluations
+  - Wake on messages or timers
 
 <a id="repo-tinyhumansai--openhuman"></a>
 

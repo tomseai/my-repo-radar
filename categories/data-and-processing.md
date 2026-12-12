@@ -2,24 +2,24 @@
 
 # Data and Processing
 
-[Back to the main catalog](../README.md) | **7 repositories**
+[Back to the main catalog](../README.md) | **8 repositories**
 
 ## Topics in this category
 
 - [Agent Frameworks](../topics/agent-frameworks.md) (1)
 - [AI Agents](../topics/ai-agents.md) (2)
 - [Automation](../topics/automation.md) (1)
-- [Backend Development](../topics/backend-development.md) (2)
+- [Backend Development](../topics/backend-development.md) (3)
 - [Cost Management](../topics/cost-management.md) (1)
 - [Data Processing](../topics/data-processing.md) (1)
-- [Databases](../topics/databases.md) (4)
+- [Databases](../topics/databases.md) (5)
 - [Deployment](../topics/deployment.md) (1)
 - [Document Processing](../topics/document-processing.md) (1)
 - [Evaluation](../topics/evaluation.md) (1)
 - [Frontend Development](../topics/frontend-development.md) (2)
 - [Git](../topics/git.md) (1)
 - [LLMs](../topics/llms.md) (1)
-- [Local First](../topics/local-first.md) (2)
+- [Local First](../topics/local-first.md) (3)
 - [Machine Learning](../topics/machine-learning.md) (1)
 - [MCP](../topics/mcp.md) (1)
 - [Open Source](../topics/open-source.md) (1)
@@ -27,6 +27,7 @@
 - [Realtime](../topics/realtime.md) (4)
 - [Realtime Collaboration](../topics/realtime-collaboration.md) (2)
 - [Sandboxing](../topics/sandboxing.md) (1)
+- [Search](../topics/search.md) (1)
 - [Self Hosted](../topics/self-hosted.md) (2)
 - [UI Components](../topics/ui-components.md) (1)
 - [Web](../topics/web.md) (1)
@@ -145,6 +146,29 @@ A monorepo for an agent platform built on Electric's Postgres read-path sync eng
   - Agent runtime, server, desktop, mobile, and MCP-oriented packages in the commit-pinned monorepo
   - Read-path synchronization from Postgres with partial replication through Shapes
   - Low-level HTTP API designed to work with CDNs for scalable data delivery
+
+<a id="repo-tursodatabase--turso"></a>
+
+## [Turso Database](https://github.com/tursodatabase/turso)
+
+An embedded Rust SQL database with a SQLite-compatible frontend and an experimental Postgres frontend.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-tursodatabase--turso)
+- **Topics:** [Databases](../topics/databases.md#repo-tursodatabase--turso) | [Local First](../topics/local-first.md#repo-tursodatabase--turso) | [Search](../topics/search.md#repo-tursodatabase--turso) | [Backend Development](../topics/backend-development.md#repo-tursodatabase--turso)
+- **Kind:** Library
+- **Interfaces:** SDK, CLI
+- **Ecosystems:** None established
+- **Best for:** Application developers embedding a SQL engine in their own process
+- **Languages:** Rust
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 25,536
+
+**Key features**
+
+  - Compile SQL to virtual-machine bytecode
+  - Work with SQLite files
+  - Run exact vector searches through the engine
 
 <a id="repo-ucbepic--docetl"></a>
 

@@ -1,0 +1,60 @@
+schema_version: 3
+repository_id: github:Agenta-AI/agenta
+research:
+  state: complete
+  source_commit: d6b1b149b27b9146ded5497623cc9236a9473be9
+  bundle_collected_at: 2026-12-12T09:06:03.842Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: agent-workspaces
+  topics:
+    - agent-orchestration
+    - ai-agents
+    - automation
+    - self-hosted
+    - multi-provider
+    - local-models
+  ecosystems:
+    - ollama
+project:
+  name: Agenta
+  kind: application
+  summary: A shared workspace for building specialized agents through conversation and running recurring team tasks.
+  best_for:
+    - Teams automating work across messaging and business apps
+key_features:
+  - Connect apps and refine instructions through feedback
+  - Trigger runs on schedules or app events
+  - Inspect run history and resume a session
+usage:
+  interfaces:
+    - web
+  installation:
+    - Agenta Cloud or self-hosted deployment
+  setup: moderate
+technology:
+  languages:
+    - TypeScript
+    - Python
+  notable_components:
+    - Ollama
+    - Slack
+license:
+  spdx: null
+  name: MIT core with separate terms
+  notes: Enterprise directories and web/website are excluded from the general MIT grant. Third-party terms remain in effect.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v0.133.3
+  latest_release_at: 2026-12-07
+strengths:
+  - Teams can share an agent and use it from Slack, WhatsApp or Telegram.
+caveats:
+  - Connected apps need authorization; self-hosting also requires configuring model access.
+sources:
+  - https://raw.githubusercontent.com/Agenta-AI/agenta/d6b1b149b27b9146ded5497623cc9236a9473be9/README.md
+  - https://raw.githubusercontent.com/Agenta-AI/agenta/d6b1b149b27b9146ded5497623cc9236a9473be9/LICENSE
+  - https://github.com/Agenta-AI/agenta/releases.atom
+  - https://github.com/Agenta-AI/agenta/releases/tag/v0.133.3

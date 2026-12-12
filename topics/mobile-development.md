@@ -2,12 +2,12 @@
 
 # Mobile Development
 
-[Back to the main catalog](../README.md) | **3 repositories**
+[Back to the main catalog](../README.md) | **4 repositories**
 
 ## Primary categories represented
 
 - [Automation and Tools](../categories/automation-and-tools.md) (1)
-- [Frontend and UI](../categories/frontend-and-ui.md) (1)
+- [Frontend and UI](../categories/frontend-and-ui.md) (2)
 - [Testing and Quality](../categories/testing-and-quality.md) (1)
 
 <a id="repo-droidrun--mobilerun"></a>
@@ -78,3 +78,26 @@ The core engine of an open-source family for creating native mobile and web user
   - Native rendering for Android, iOS, and the web
   - Custom renderer for consistent mobile and desktop output
   - CSS- and React-oriented development model
+
+<a id="repo-thesysdev--openui"></a>
+
+## [OpenUI](https://github.com/thesysdev/openui)
+
+A generative UI framework that streams model-produced component descriptions into web and native renderers.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-thesysdev--openui)
+- **Topics:** [Generative UI](../topics/generative-ui.md#repo-thesysdev--openui) | [UI Components](../topics/ui-components.md#repo-thesysdev--openui) | [Frontend Development](../topics/frontend-development.md#repo-thesysdev--openui) | [Mobile Development](../topics/mobile-development.md#repo-thesysdev--openui) | [LLMs](../topics/llms.md#repo-thesysdev--openui)
+- **Kind:** Framework
+- **Interfaces:** SDK, CLI
+- **Ecosystems:** None established
+- **Best for:** Teams rendering structured model responses across several platforms
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 22,895
+
+**Key features**
+
+  - Define a component vocabulary
+  - Parse OpenUI Lang incrementally
+  - Render web, mobile or messaging interfaces

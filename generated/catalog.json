@@ -6,14 +6,14 @@
     "taxonomy": 3
   },
   "counts": {
-    "repositories": 383,
+    "repositories": 410,
     "research_states": {
-      "complete": 381,
-      "needs-review": 2
+      "complete": 407,
+      "needs-review": 3
     },
     "confidence": {
-      "high": 292,
-      "medium": 91
+      "high": 317,
+      "medium": 93
     }
   },
   "repositories": [
@@ -1870,6 +1870,138 @@
       ]
     },
     {
+      "id": "github:Agenta-AI/agenta",
+      "identity": {
+        "aliases": [],
+        "name": "agenta",
+        "owner": "Agenta-AI",
+        "url": "https://github.com/Agenta-AI/agenta"
+      },
+      "project": {
+        "name": "Agenta",
+        "kind": "application",
+        "summary": "A shared workspace for building specialized agents through conversation and running recurring team tasks.",
+        "best_for": [
+          "Teams automating work across messaging and business apps"
+        ]
+      },
+      "classification": {
+        "ecosystems": [
+          "ollama"
+        ],
+        "primary_category": "agent-workspaces",
+        "technologies": [
+          "typescript",
+          "python"
+        ],
+        "topics": [
+          "agent-orchestration",
+          "ai-agents",
+          "automation",
+          "self-hosted",
+          "multi-provider",
+          "local-models"
+        ],
+        "use_cases": [
+          "run-personal-or-team-tools"
+        ]
+      },
+      "key_features": [
+        "Connect apps and refine instructions through feedback",
+        "Trigger runs on schedules or app events",
+        "Inspect run history and resume a session"
+      ],
+      "usage": {
+        "interfaces": [
+          "web"
+        ],
+        "installation": [
+          "Agenta Cloud or self-hosted deployment"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "TypeScript",
+          "Python"
+        ],
+        "notable_components": [
+          "Ollama",
+          "Slack"
+        ]
+      },
+      "license": {
+        "spdx": null,
+        "name": "MIT core with separate terms",
+        "notes": "Enterprise directories and web/website are excluded from the general MIT grant. Third-party terms remain in effect."
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v0.133.3",
+        "latest_release_at": "2026-12-07"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2023-04-26T09:54:28Z",
+        "default_branch": "main",
+        "description": "Agenta is a workspace where you and your team build agents and automations.",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 740,
+        "homepage": "http://www.agenta.ai",
+        "latest_release": null,
+        "license_spdx": "NOASSERTION",
+        "open_issues": 326,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-11T20:10:22Z",
+        "stars": 4992,
+        "topics": [
+          "agent-builder",
+          "agent-observability",
+          "agent-orchestration",
+          "agent-workspace",
+          "agentic-ai",
+          "ai-agent",
+          "ai-agents",
+          "ai-automation",
+          "ai-company-os",
+          "ai-coworker",
+          "ai-skills-manager",
+          "ai-workflow-automation",
+          "ai-workflow-automation-agent",
+          "ai-workflow-builder",
+          "company-brain",
+          "company-os",
+          "harness",
+          "open-source",
+          "self-hosted",
+          "workflow-automation"
+        ],
+        "updated_at": "2026-12-12T04:52:16Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "d6b1b149b27b9146ded5497623cc9236a9473be9",
+        "bundle_collected_at": "2026-12-12T09:06:03.842Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Teams can share an agent and use it from Slack, WhatsApp or Telegram."
+      ],
+      "caveats": [
+        "Connected apps need authorization; self-hosting also requires configuring model access."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Agenta-AI/agenta/d6b1b149b27b9146ded5497623cc9236a9473be9/README.md",
+        "https://raw.githubusercontent.com/Agenta-AI/agenta/d6b1b149b27b9146ded5497623cc9236a9473be9/LICENSE",
+        "https://github.com/Agenta-AI/agenta/releases.atom",
+        "https://github.com/Agenta-AI/agenta/releases/tag/v0.133.3"
+      ]
+    },
+    {
       "id": "github:agentscope-ai/agentscope",
       "identity": {
         "aliases": [],
@@ -3327,6 +3459,130 @@
         "https://raw.githubusercontent.com/AndyMik90/Aperant/20250db069a849ab001ac6ab9e3e9779886ab9e2/LICENSE",
         "https://raw.githubusercontent.com/AndyMik90/Aperant/20250db069a849ab001ac6ab9e3e9779886ab9e2/CHANGELOG.md",
         "https://github.com/AndyMik90/Aperant/releases.atom"
+      ]
+    },
+    {
+      "id": "github:anomalyco/hex",
+      "identity": {
+        "aliases": [],
+        "name": "hex",
+        "owner": "anomalyco",
+        "url": "https://github.com/anomalyco/hex"
+      },
+      "project": {
+        "name": "Hex",
+        "kind": "application",
+        "summary": "A local dictation app that transcribes speech on the device and inserts text into the active application.",
+        "best_for": [
+          "People dictating across desktop apps without a hosted transcription service"
+        ]
+      },
+      "classification": {
+        "ecosystems": [],
+        "primary_category": "productivity-and-content",
+        "technologies": [
+          "rust"
+        ],
+        "topics": [
+          "speech-to-text",
+          "local-first",
+          "local-models",
+          "mcp"
+        ],
+        "use_cases": [
+          "run-personal-or-team-tools"
+        ]
+      },
+      "key_features": [
+        "Hold or tap a shortcut to dictate",
+        "Search past dictations and paste the last result again",
+        "Record and transcribe meetings when enabled"
+      ],
+      "usage": {
+        "interfaces": [
+          "desktop",
+          "cli",
+          "agent-integration"
+        ],
+        "installation": [
+          "Desktop download for macOS, Windows or Linux"
+        ],
+        "setup": "low"
+      },
+      "technology": {
+        "languages": [
+          "Rust"
+        ],
+        "notable_components": [
+          "Parakeet",
+          "MCP"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": null
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v3.8.1",
+        "latest_release_at": "2026-12-11"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2026-07-17T23:48:56Z",
+        "default_branch": "dev",
+        "description": "Local voice dictation for mac, windows and linux",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 783,
+        "homepage": "https://anoma.ly/hex",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 640,
+        "primary_language": "Rust",
+        "pushed_at": "2026-12-12T09:02:12Z",
+        "stars": 10422,
+        "topics": [
+          "dictation",
+          "linux",
+          "local-first",
+          "macos",
+          "mcp",
+          "meeting-transcription",
+          "offline",
+          "open-source",
+          "parakeet",
+          "rust",
+          "speech-recognition",
+          "speech-to-text",
+          "voice-control",
+          "voice-dictation",
+          "whisper"
+        ],
+        "updated_at": "2026-12-12T08:50:42Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "816a689b37531f85cf7c0958c5b8d5b67a69f763",
+        "bundle_collected_at": "2026-12-12T09:06:02.861Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "The downloaded model can keep transcribing without a network connection."
+      ],
+      "caveats": [
+        "Initial setup downloads a model. Meeting recording is off by default and Labs features are experimental."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/anomalyco/hex/816a689b37531f85cf7c0958c5b8d5b67a69f763/README.md",
+        "https://raw.githubusercontent.com/anomalyco/hex/816a689b37531f85cf7c0958c5b8d5b67a69f763/LICENSE",
+        "https://raw.githubusercontent.com/anomalyco/hex/816a689b37531f85cf7c0958c5b8d5b67a69f763/Cargo.toml",
+        "https://github.com/anomalyco/hex/releases.atom",
+        "https://github.com/anomalyco/hex/releases/tag/v3.8.1"
       ]
     },
     {
@@ -5529,6 +5785,137 @@
       ]
     },
     {
+      "id": "github:bergside/typeui",
+      "identity": {
+        "aliases": [],
+        "name": "typeui",
+        "owner": "bergside",
+        "url": "https://github.com/bergside/typeui"
+      },
+      "project": {
+        "name": "TypeUI",
+        "kind": "skill-or-plugin",
+        "summary": "A collection of design skills, prompts and MCP tooling for generating interfaces with coding agents.",
+        "best_for": [
+          "Developers supplying design constraints to an agent before generating layouts"
+        ]
+      },
+      "classification": {
+        "ecosystems": [
+          "codex",
+          "cline",
+          "opencode",
+          "openclaw",
+          "hermes-agent"
+        ],
+        "primary_category": "frontend-and-ui",
+        "technologies": [
+          "typescript"
+        ],
+        "topics": [
+          "design-systems",
+          "frontend-development",
+          "agent-skills",
+          "mcp",
+          "prompt-engineering"
+        ],
+        "use_cases": [
+          "design-interfaces",
+          "build-web-applications"
+        ]
+      },
+      "key_features": [
+        "Select design systems",
+        "Retrieve layout prompts via MCP",
+        "Install guidance on typography, spacing and contrast"
+      ],
+      "usage": {
+        "interfaces": [
+          "agent-integration",
+          "cli"
+        ],
+        "installation": [
+          "Agent plugin or TypeUI CLI"
+        ],
+        "setup": "low"
+      },
+      "technology": {
+        "languages": [
+          "TypeScript"
+        ],
+        "notable_components": [
+          "MCP"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": "CLI and public registry only; do not assume Pro access."
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v1.0.0",
+        "latest_release_at": "2026-06-01"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2026-03-03T07:46:57Z",
+        "default_branch": "main",
+        "description": "Build better UI with AI",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 162,
+        "homepage": "https://www.typeui.sh",
+        "latest_release": null,
+        "license_spdx": "NOASSERTION",
+        "open_issues": 1,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-10-22T22:20:37Z",
+        "stars": 2308,
+        "topics": [
+          "agent-skills",
+          "ai",
+          "ai-tools",
+          "claude-design",
+          "cli",
+          "codex",
+          "design",
+          "design-md",
+          "design-system",
+          "design-tools",
+          "gemini",
+          "gemini-cli-extension",
+          "google-stitch",
+          "skills",
+          "terminal",
+          "ui"
+        ],
+        "updated_at": "2026-12-12T08:46:34Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "efc5f21dff38692e4eaffc304fed465d7cb531e8",
+        "bundle_collected_at": "2026-12-12T09:05:58.811Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Reusable guidance can carry a consistent visual direction across prompts."
+      ],
+      "caveats": [
+        "The MIT grant covers the CLI and public registry; Pro content is a separate offering."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/bergside/typeui/efc5f21dff38692e4eaffc304fed465d7cb531e8/README.md",
+        "https://raw.githubusercontent.com/bergside/typeui/efc5f21dff38692e4eaffc304fed465d7cb531e8/LICENSE.md",
+        "https://raw.githubusercontent.com/bergside/typeui/efc5f21dff38692e4eaffc304fed465d7cb531e8/package.json",
+        "https://github.com/bergside/typeui/releases.atom",
+        "https://github.com/bergside/typeui/releases/tag/v1.0.0"
+      ]
+    },
+    {
       "id": "github:BerriAI/litellm",
       "identity": {
         "aliases": [],
@@ -7308,6 +7695,136 @@
         "https://raw.githubusercontent.com/BuilderIO/agent-native/6d92e0a879d1bda55e2325e4f6fb6577bbb9b623/packages/core/package.json",
         "https://github.com/BuilderIO/agent-native/releases.atom",
         "https://raw.githubusercontent.com/BuilderIO/agent-native/6d92e0a879d1bda55e2325e4f6fb6577bbb9b623/LICENSE"
+      ]
+    },
+    {
+      "id": "github:builderz-labs/mission-control",
+      "identity": {
+        "aliases": [],
+        "name": "mission-control",
+        "owner": "builderz-labs",
+        "url": "https://github.com/builderz-labs/mission-control"
+      },
+      "project": {
+        "name": "Mission Control",
+        "kind": "application",
+        "summary": "A self-hosted operations dashboard for assigning tasks to agent runtimes and reviewing their runs and spend.",
+        "best_for": [
+          "Operators coordinating several coding agents"
+        ]
+      },
+      "classification": {
+        "ecosystems": [
+          "openclaw",
+          "claude-code",
+          "codex"
+        ],
+        "primary_category": "agent-workspaces",
+        "technologies": [
+          "typescript",
+          "nodejs",
+          "sqlite",
+          "docker"
+        ],
+        "topics": [
+          "agent-orchestration",
+          "multi-agent",
+          "observability",
+          "cost-management",
+          "self-hosted"
+        ],
+        "use_cases": [
+          "run-personal-or-team-tools"
+        ]
+      },
+      "key_features": [
+        "Dispatch tasks",
+        "Inspect failed runs",
+        "Track spending in a SQLite-backed dashboard"
+      ],
+      "usage": {
+        "interfaces": [
+          "web"
+        ],
+        "installation": [
+          "Docker Compose or Node.js 22+ and pnpm"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "TypeScript"
+        ],
+        "notable_components": [
+          "SQLite",
+          "Node.js"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": null
+      },
+      "status": {
+        "lifecycle": "experimental",
+        "archived": false,
+        "latest_release": "v2.4.0",
+        "latest_release_at": "2026-12-05"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2026-02-13T04:06:19Z",
+        "default_branch": "main",
+        "description": "Self-hosted control plane for AI agents: dispatch tasks, review runs, track spend, and operate OpenClaw, Claude Code, Codex, and other runtimes.",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 157,
+        "homepage": "https://mc.builderz.dev",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 28,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-09T15:40:03Z",
+        "stars": 6569,
+        "topics": [
+          "agent-observability",
+          "agent-operations",
+          "agent-orchestration",
+          "ai-agents",
+          "claude-code",
+          "codex",
+          "developer-tools",
+          "mcp",
+          "nextjs",
+          "open-source",
+          "openclaw",
+          "self-hosted",
+          "sqlite",
+          "task-management",
+          "typescript"
+        ],
+        "updated_at": "2026-12-12T02:05:39Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "60e80e1e8efa55bf08dadf43504d1074dfae6b58",
+        "bundle_collected_at": "2026-12-12T09:06:02.648Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Different agent runtimes can share one operator view."
+      ],
+      "caveats": [
+        "The project labels itself alpha; configuration and database schemas may change between releases."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/builderz-labs/mission-control/60e80e1e8efa55bf08dadf43504d1074dfae6b58/README.md",
+        "https://raw.githubusercontent.com/builderz-labs/mission-control/60e80e1e8efa55bf08dadf43504d1074dfae6b58/LICENSE",
+        "https://raw.githubusercontent.com/builderz-labs/mission-control/60e80e1e8efa55bf08dadf43504d1074dfae6b58/package.json",
+        "https://github.com/builderz-labs/mission-control/releases.atom",
+        "https://github.com/builderz-labs/mission-control/releases/tag/v2.4.0"
       ]
     },
     {
@@ -12678,6 +13195,139 @@
       ]
     },
     {
+      "id": "github:Cygnux-Labs/Tracekit",
+      "identity": {
+        "aliases": [],
+        "name": "Tracekit",
+        "owner": "Cygnux-Labs",
+        "url": "https://github.com/Cygnux-Labs/Tracekit"
+      },
+      "project": {
+        "name": "Tracekit",
+        "kind": "application",
+        "summary": "An agent audit toolkit that checks tool calls against policy and records signed evidence of execution.",
+        "best_for": [
+          "Teams needing reviewable records of agent actions"
+        ]
+      },
+      "classification": {
+        "ecosystems": [
+          "claude-code",
+          "codex"
+        ],
+        "primary_category": "security-and-safety",
+        "technologies": [
+          "python"
+        ],
+        "topics": [
+          "agent-governance",
+          "policy-enforcement",
+          "tracing",
+          "security",
+          "ai-agents"
+        ],
+        "use_cases": [
+          "secure-software",
+          "improve-developer-workflow"
+        ]
+      },
+      "key_features": [
+        "Review coding-agent sessions",
+        "Request approval for flagged calls",
+        "Verify signed records offline"
+      ],
+      "usage": {
+        "interfaces": [
+          "cli",
+          "agent-integration",
+          "sdk"
+        ],
+        "installation": [
+          "Install tracekit-ai with pip or use uv"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "Python"
+        ],
+        "notable_components": [
+          "Signed audit log"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": null
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v1.8.2",
+        "latest_release_at": "2026-12-03"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2026-09-26T11:33:11Z",
+        "default_branch": "main",
+        "description": "Tracekit records what your AI agents do, decides each tool call before it runs, and gives you a signed record anyone can verify offline: tamper-evident tracing, policy gates and cross-checks for AI agents.",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 181,
+        "homepage": "https://cygnuxlabs.com/tracekit",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 104,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-11T19:45:05Z",
+        "stars": 1014,
+        "topics": [
+          "agent-observability",
+          "agent-security",
+          "ai-agents",
+          "ai-safety",
+          "audit-log",
+          "audit-trail",
+          "certificate-transparency",
+          "claude-code",
+          "claude-code-hooks",
+          "guardrails",
+          "langchain",
+          "langgraph",
+          "llm-security",
+          "mcp",
+          "model-context-protocol",
+          "observability",
+          "openai-agents",
+          "provenance",
+          "tamper-evident",
+          "transparency-log"
+        ],
+        "updated_at": "2026-12-12T05:27:15Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "6aee805b50ac01ecbfbf7ee959ad44cde5c55856",
+        "bundle_collected_at": "2026-12-12T09:06:02.644Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Independent witnesses can cosign the append-only record."
+      ],
+      "caveats": [
+        "Reviewing historical sessions is distinct from enforcing policy on live calls. Witness-backed checks require a witness."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/Cygnux-Labs/Tracekit/6aee805b50ac01ecbfbf7ee959ad44cde5c55856/README.md",
+        "https://raw.githubusercontent.com/Cygnux-Labs/Tracekit/6aee805b50ac01ecbfbf7ee959ad44cde5c55856/LICENSE",
+        "https://raw.githubusercontent.com/Cygnux-Labs/Tracekit/6aee805b50ac01ecbfbf7ee959ad44cde5c55856/pyproject.toml",
+        "https://github.com/Cygnux-Labs/Tracekit/releases.atom",
+        "https://github.com/Cygnux-Labs/Tracekit/releases/tag/v1.8.2"
+      ]
+    },
+    {
       "id": "github:dair-ai/Prompt-Engineering-Guide",
       "identity": {
         "aliases": [],
@@ -16705,6 +17355,109 @@
       ]
     },
     {
+      "id": "github:evoiz/Agentic-Design-Patterns",
+      "identity": {
+        "aliases": [],
+        "name": "Agentic-Design-Patterns",
+        "owner": "evoiz",
+        "url": "https://github.com/evoiz/Agentic-Design-Patterns"
+      },
+      "project": {
+        "name": "Agentic Design Patterns",
+        "kind": "guide",
+        "summary": "A reading and notebook collection accompanying Antonio Gulli’s guide to patterns for building agents.",
+        "best_for": [
+          "Readers exploring agent design through chapter exercises"
+        ]
+      },
+      "classification": {
+        "ecosystems": [],
+        "primary_category": "learning-and-reference",
+        "technologies": [
+          "python"
+        ],
+        "topics": [
+          "learning",
+          "tutorials",
+          "ai-agents",
+          "prompt-engineering",
+          "agent-orchestration"
+        ],
+        "use_cases": [
+          "learn-and-reference"
+        ]
+      },
+      "key_features": [
+        "Read the collected book",
+        "Try prompt chaining examples",
+        "Explore chapter and appendix notebooks"
+      ],
+      "usage": {
+        "interfaces": [],
+        "installation": [
+          "Read the PDF or open chapter notebooks in Jupyter"
+        ],
+        "setup": "low"
+      },
+      "technology": {
+        "languages": [
+          "Python",
+          "Jupyter Notebook"
+        ],
+        "notable_components": [
+          "Jupyter"
+        ]
+      },
+      "license": {
+        "spdx": null,
+        "name": "Book rights reserved; examples described as MIT",
+        "notes": "No matching LICENSE file is present in the pinned tree. Confirm reuse rights separately."
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": null,
+        "latest_release_at": null
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2025-09-21T07:22:50Z",
+        "default_branch": "main",
+        "description": null,
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 654,
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": 2,
+        "primary_language": "Jupyter Notebook",
+        "pushed_at": "2026-07-24T14:23:04Z",
+        "stars": 4243,
+        "topics": [],
+        "updated_at": "2026-12-11T14:20:03Z"
+      },
+      "research": {
+        "state": "needs-review",
+        "source_commit": "e11e6fbd9d3d1d747edbf1f151d32f58480b55fc",
+        "bundle_collected_at": "2026-12-12T09:06:00.602Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "medium"
+      },
+      "strengths": [
+        "Readers can move from a pattern description to a corresponding exercise."
+      ],
+      "caveats": [
+        "The README reserves book rights and describes examples as MIT, but the referenced license file is missing from the pinned tree."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/evoiz/Agentic-Design-Patterns/e11e6fbd9d3d1d747edbf1f151d32f58480b55fc/README.md",
+        "https://github.com/evoiz/Agentic-Design-Patterns/releases.atom",
+        "https://github.com/evoiz/Agentic-Design-Patterns/tree/e11e6fbd9d3d1d747edbf1f151d32f58480b55fc/chapter_notebooks"
+      ]
+    },
+    {
       "id": "github:excalidraw/excalidraw",
       "identity": {
         "aliases": [],
@@ -16951,6 +17704,281 @@
         "https://raw.githubusercontent.com/facundoolano/software-papers/f20516a495d19f1031941a2fcf0744059d36d72d/LICENSE",
         "https://raw.githubusercontent.com/facundoolano/software-papers/f20516a495d19f1031941a2fcf0744059d36d72d/.github/workflows/tests.yml",
         "https://github.com/facundoolano/software-papers/releases.atom"
+      ]
+    },
+    {
+      "id": "github:FailproofAI/failproofai",
+      "identity": {
+        "aliases": [],
+        "name": "failproofai",
+        "owner": "FailproofAI",
+        "url": "https://github.com/FailproofAI/failproofai"
+      },
+      "project": {
+        "name": "FailproofAI",
+        "kind": "application",
+        "summary": "A runtime policy and observability tool for finding agent failures and enforcing rules across harnesses.",
+        "best_for": [
+          "Teams applying common controls to unattended agents"
+        ]
+      },
+      "classification": {
+        "ecosystems": [
+          "claude-code",
+          "codex",
+          "cursor",
+          "openclaw",
+          "hermes-agent"
+        ],
+        "primary_category": "security-and-safety",
+        "technologies": [
+          "typescript",
+          "rust",
+          "nodejs"
+        ],
+        "topics": [
+          "policy-enforcement",
+          "agent-governance",
+          "agent-harnesses",
+          "observability",
+          "tracing"
+        ],
+        "use_cases": [
+          "secure-software",
+          "improve-developer-workflow"
+        ]
+      },
+      "key_features": [
+        "Capture execution history",
+        "Inspect failures in a dashboard",
+        "Apply shared rules through a policy API"
+      ],
+      "usage": {
+        "interfaces": [
+          "cli",
+          "agent-integration",
+          "web"
+        ],
+        "installation": [
+          "npm CLI and harness connection"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "TypeScript"
+        ],
+        "notable_components": [
+          "Rust policy daemon"
+        ]
+      },
+      "license": {
+        "spdx": null,
+        "name": "MIT with Commons Clause",
+        "notes": "The additional condition restricts selling the software; not plain MIT."
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v1.0.20",
+        "latest_release_at": "2026-12-03"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2026-04-06T01:56:39Z",
+        "default_branch": "main",
+        "description": "Observability and enforcement for AI agent harnesses. Capture every run and runtime reliability with policy enforcement.  ",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 594,
+        "homepage": "https://befailproof.ai",
+        "latest_release": null,
+        "license_spdx": "NOASSERTION",
+        "open_issues": 40,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-11T20:47:46Z",
+        "stars": 10554,
+        "topics": [
+          "agent-failure",
+          "agent-harness",
+          "agent-observability",
+          "agent-reliability",
+          "agent-tracing",
+          "ai-agent",
+          "claude-code",
+          "codex",
+          "enforcement",
+          "evals",
+          "guardrails",
+          "hermes",
+          "hooks",
+          "llm",
+          "llm-failures",
+          "llm-observability",
+          "npm-package",
+          "observability",
+          "openclaw",
+          "reliability"
+        ],
+        "updated_at": "2026-12-12T06:21:13Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "0bd37dea0aa377249c8b6f16d50210cb93ea66fd",
+        "bundle_collected_at": "2026-12-12T09:06:08.506Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "One policy model spans several coding-agent hosts."
+      ],
+      "caveats": [
+        "The documented onboarding connects to Failproof Cloud. Review the Commons Clause before offering it commercially."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/FailproofAI/failproofai/0bd37dea0aa377249c8b6f16d50210cb93ea66fd/README.md",
+        "https://raw.githubusercontent.com/FailproofAI/failproofai/0bd37dea0aa377249c8b6f16d50210cb93ea66fd/LICENSE",
+        "https://raw.githubusercontent.com/FailproofAI/failproofai/0bd37dea0aa377249c8b6f16d50210cb93ea66fd/Cargo.toml",
+        "https://raw.githubusercontent.com/FailproofAI/failproofai/0bd37dea0aa377249c8b6f16d50210cb93ea66fd/package.json",
+        "https://github.com/FailproofAI/failproofai/releases.atom",
+        "https://github.com/FailproofAI/failproofai/releases/tag/v1.0.20"
+      ]
+    },
+    {
+      "id": "github:farion1231/cc-switch",
+      "identity": {
+        "aliases": [],
+        "name": "cc-switch",
+        "owner": "farion1231",
+        "url": "https://github.com/farion1231/cc-switch"
+      },
+      "project": {
+        "name": "CC Switch",
+        "kind": "application",
+        "summary": "A desktop manager for switching model providers and coordinating coding-tool settings across clients such as Claude Code and Codex.",
+        "best_for": [
+          "Developers maintaining several agent clients and provider profiles"
+        ]
+      },
+      "classification": {
+        "ecosystems": [
+          "claude-code",
+          "codex",
+          "gemini-cli",
+          "opencode",
+          "openclaw",
+          "hermes-agent",
+          "pi"
+        ],
+        "primary_category": "model-access",
+        "technologies": [
+          "rust",
+          "typescript"
+        ],
+        "topics": [
+          "multi-provider",
+          "model-routing",
+          "mcp",
+          "agent-skills",
+          "prompt-engineering"
+        ],
+        "use_cases": [
+          "improve-developer-workflow"
+        ]
+      },
+      "key_features": [
+        "Switch provider profiles",
+        "Sync MCP servers and skills to selected tools",
+        "Manage per-tool prompts"
+      ],
+      "usage": {
+        "interfaces": [
+          "desktop"
+        ],
+        "installation": [
+          "Desktop release installer"
+        ],
+        "setup": "low"
+      },
+      "technology": {
+        "languages": [
+          "Rust",
+          "TypeScript"
+        ],
+        "notable_components": [
+          "MCP"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": null
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v4.0.52",
+        "latest_release_at": "2026-12-10"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2025-08-04T14:16:16Z",
+        "default_branch": "main",
+        "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 10452,
+        "homepage": "https://ccswitch.io",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 742,
+        "primary_language": "Rust",
+        "pushed_at": "2026-12-12T08:13:04Z",
+        "stars": 160634,
+        "topics": [
+          "ai-tools",
+          "claude-code",
+          "codex",
+          "deepseek-harness",
+          "desktop-app",
+          "grok",
+          "grokbuild",
+          "hermes",
+          "kimi-code",
+          "mcp",
+          "open-source",
+          "opencode",
+          "pi",
+          "provider-management",
+          "rust",
+          "skills",
+          "skills-management",
+          "tauri",
+          "wsl-support"
+        ],
+        "updated_at": "2026-12-12T09:04:31Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "75272b3ff85a58274d97219c3b77773b0db8963c",
+        "bundle_collected_at": "2026-12-12T09:06:10.232Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Shared provider settings reduce repeated edits across clients."
+      ],
+      "caveats": [
+        "Prompts remain tool-specific and configuration support varies by client."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/farion1231/cc-switch/75272b3ff85a58274d97219c3b77773b0db8963c/README.md",
+        "https://raw.githubusercontent.com/farion1231/cc-switch/75272b3ff85a58274d97219c3b77773b0db8963c/LICENSE",
+        "https://raw.githubusercontent.com/farion1231/cc-switch/75272b3ff85a58274d97219c3b77773b0db8963c/package.json",
+        "https://github.com/farion1231/cc-switch/releases.atom",
+        "https://github.com/farion1231/cc-switch/releases/tag/v4.0.52"
       ]
     },
     {
@@ -19937,6 +20965,117 @@
       ]
     },
     {
+      "id": "github:github/evals",
+      "identity": {
+        "aliases": [],
+        "name": "evals",
+        "owner": "github",
+        "url": "https://github.com/github/evals"
+      },
+      "project": {
+        "name": "GitHub Copilot Evals",
+        "kind": "skill-or-plugin",
+        "summary": "A Copilot plugin for repeatable tests of custom agents, skills and local MCP tools with saved traces for comparing runs.",
+        "best_for": [
+          "Teams checking Copilot customizations for regressions"
+        ]
+      },
+      "classification": {
+        "ecosystems": [
+          "github-copilot"
+        ],
+        "primary_category": "llm-observability",
+        "technologies": [],
+        "topics": [
+          "evaluation",
+          "agent-skills",
+          "coding-agents",
+          "mcp",
+          "tracing"
+        ],
+        "use_cases": [
+          "test-software",
+          "improve-developer-workflow"
+        ]
+      },
+      "key_features": [
+        "Create checks from tasks",
+        "Run evaluations locally",
+        "Compare saved traces and expected versus observed results"
+      ],
+      "usage": {
+        "interfaces": [
+          "ide",
+          "agent-integration",
+          "cli"
+        ],
+        "installation": [
+          "Install the eval plugin from the GitHub marketplace source"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [],
+        "notable_components": [
+          "GitHub Copilot"
+        ]
+      },
+      "license": {
+        "spdx": null,
+        "name": "GitHub Limited Use Source License 1.0",
+        "notes": "Use is limited to authorized tooling and commercial exploitation is restricted."
+      },
+      "status": {
+        "lifecycle": "experimental",
+        "archived": false,
+        "latest_release": null,
+        "latest_release_at": null
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2026-10-27T12:03:11Z",
+        "default_branch": "main",
+        "description": "Explore, evaluate, and improve GitHub Copilot customizations with repeatable evals and saved results.",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 2,
+        "homepage": "https://aka.ms/evals",
+        "latest_release": null,
+        "license_spdx": "NOASSERTION",
+        "open_issues": 6,
+        "primary_language": null,
+        "pushed_at": "2026-12-12T08:58:18Z",
+        "stars": 37,
+        "topics": [
+          "agent-plugins",
+          "ai",
+          "copilot-plugins",
+          "evals",
+          "github-copilot"
+        ],
+        "updated_at": "2026-12-11T17:36:12Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "4ebee5fa8dd042f5c4d643b97f75e8022a0a062f",
+        "bundle_collected_at": "2026-12-12T09:06:05.485Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Saved runs make changes in behavior easier to examine."
+      ],
+      "caveats": [
+        "Preview plugin 0.31.97 is marked prerelease, not a stable release. Runs may consume credits and standalone plugin telemetry defaults on."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/github/evals/4ebee5fa8dd042f5c4d643b97f75e8022a0a062f/README.md",
+        "https://raw.githubusercontent.com/github/evals/4ebee5fa8dd042f5c4d643b97f75e8022a0a062f/LICENSE",
+        "https://github.com/github/evals/releases.atom"
+      ]
+    },
+    {
       "id": "github:github/spec-kit",
       "identity": {
         "aliases": [],
@@ -22102,6 +23241,138 @@
         "https://raw.githubusercontent.com/heygen-com/hyperframes/679a5a7e0b8d6ecc75ac79c3780d814b0d2bb40d/LICENSE",
         "https://github.com/heygen-com/hyperframes/releases.atom",
         "https://github.com/heygen-com/hyperframes/releases/tag/v0.9.80"
+      ]
+    },
+    {
+      "id": "github:heymrun/heym",
+      "identity": {
+        "aliases": [],
+        "name": "heym",
+        "owner": "heymrun",
+        "url": "https://github.com/heymrun/heym"
+      },
+      "project": {
+        "name": "Heym",
+        "kind": "application",
+        "summary": "A self-hosted visual runtime for coordinating agents and deterministic business workflows with approvals and retries.",
+        "best_for": [
+          "Teams operating multi-step automations on their own infrastructure"
+        ]
+      },
+      "classification": {
+        "ecosystems": [],
+        "primary_category": "agent-workspaces",
+        "technologies": [
+          "python",
+          "postgres",
+          "docker"
+        ],
+        "topics": [
+          "agent-orchestration",
+          "automation",
+          "self-hosted",
+          "evaluation",
+          "mcp",
+          "cost-management"
+        ],
+        "use_cases": [
+          "run-personal-or-team-tools",
+          "build-ai-products"
+        ]
+      },
+      "key_features": [
+        "Compose agent and deterministic nodes",
+        "Pause for approvals or retry steps",
+        "Inspect run history and model costs"
+      ],
+      "usage": {
+        "interfaces": [
+          "web",
+          "agent-integration"
+        ],
+        "installation": [
+          "Docker Compose and Python 3"
+        ],
+        "setup": "high"
+      },
+      "technology": {
+        "languages": [
+          "Python"
+        ],
+        "notable_components": [
+          "PostgreSQL",
+          "Docker Compose"
+        ]
+      },
+      "license": {
+        "spdx": null,
+        "name": "MIT with Commons Clause",
+        "notes": "The additional restriction on selling the software applies alongside MIT."
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v0.0.182",
+        "latest_release_at": "2026-12-10"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2026-03-28T08:08:49Z",
+        "default_branch": "main",
+        "description": "Build agentic systems. Run them with confidence. Orchestrate agents, automate business processes, inspect every execution, and keep humans in control. Deploy Heym on your own infrastructure(k8s - docker)",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 136,
+        "homepage": "https://heym.run",
+        "latest_release": null,
+        "license_spdx": "NOASSERTION",
+        "open_issues": 9,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-11T13:03:11Z",
+        "stars": 1807,
+        "topics": [
+          "a2a",
+          "a2a-mcp",
+          "a2a-server",
+          "agentic-ai",
+          "ai-agents",
+          "ai-agents-framework",
+          "ai-assistant",
+          "automation",
+          "coding-agent",
+          "evals",
+          "human-in-the-loop",
+          "kubernetes",
+          "mcp",
+          "mcp-server",
+          "mcp-servers",
+          "mcp-tool",
+          "no-code",
+          "no-code-automation",
+          "rag",
+          "self-hosted"
+        ],
+        "updated_at": "2026-12-12T06:40:00Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "9683850896c60a98e2402c197ba5920d4d0a7d19",
+        "bundle_collected_at": "2026-12-12T09:06:10.668Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Operators can inspect saved state alongside live execution."
+      ],
+      "caveats": [
+        "Deployment involves PostgreSQL, backend and frontend services. Commercial redistribution is subject to the Commons Clause."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/heymrun/heym/9683850896c60a98e2402c197ba5920d4d0a7d19/README.md",
+        "https://raw.githubusercontent.com/heymrun/heym/9683850896c60a98e2402c197ba5920d4d0a7d19/LICENSE",
+        "https://github.com/heymrun/heym/releases.atom",
+        "https://github.com/heymrun/heym/releases/tag/v0.0.182"
       ]
     },
     {
@@ -24499,6 +25770,131 @@
       ]
     },
     {
+      "id": "github:JetBrains/thinkrail",
+      "identity": {
+        "aliases": [],
+        "name": "thinkrail",
+        "owner": "JetBrains",
+        "url": "https://github.com/JetBrains/thinkrail"
+      },
+      "project": {
+        "name": "ThinkRail",
+        "kind": "application",
+        "summary": "An agentic IDE built around Pi that isolates parallel work in Git worktrees and retains project specifications.",
+        "best_for": [
+          "Developers running independent coding tasks against one repository"
+        ]
+      },
+      "classification": {
+        "ecosystems": [
+          "pi"
+        ],
+        "primary_category": "agent-workspaces",
+        "technologies": [
+          "typescript"
+        ],
+        "topics": [
+          "agent-development-environments",
+          "worktrees",
+          "parallel-agents",
+          "spec-driven-development",
+          "agent-skills"
+        ],
+        "use_cases": [
+          "improve-developer-workflow"
+        ]
+      },
+      "key_features": [
+        "Create branch-specific workspaces",
+        "Retain project knowledge in a spec graph",
+        "Extend the environment with skills and extensions"
+      ],
+      "usage": {
+        "interfaces": [
+          "desktop",
+          "cli",
+          "ide"
+        ],
+        "installation": [
+          "Desktop installer or standalone CLI"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "TypeScript"
+        ],
+        "notable_components": [
+          "Pi",
+          "Git worktrees"
+        ]
+      },
+      "license": {
+        "spdx": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "notes": null
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v0.5.0",
+        "latest_release_at": "2026-11-27"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2026-07-08T07:40:43Z",
+        "default_branch": "main",
+        "description": "ThinkRail is the agentic IDE that gets better every time you use it",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 561,
+        "homepage": "https://thinkrail.ai/",
+        "latest_release": null,
+        "license_spdx": "Apache-2.0",
+        "open_issues": 214,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-12T07:56:46Z",
+        "stars": 8587,
+        "topics": [
+          "agent",
+          "agent-skills",
+          "agentic-ai",
+          "agentic-workflow",
+          "ai-coding",
+          "ai-tools",
+          "pi-agent",
+          "pi-agent-extension",
+          "spec-driven",
+          "spec-driven-coding",
+          "spec-driven-development",
+          "vibe-coding",
+          "vibecoding"
+        ],
+        "updated_at": "2026-12-12T08:03:51Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "4d39f639b4f6fc4383f73d64b67fe1d180aefea7",
+        "bundle_collected_at": "2026-12-12T09:06:11.337Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Worktree isolation separates parallel edits while project guidance can be reused."
+      ],
+      "caveats": [
+        "Basic usage analytics are linked to an installation ID. The feed also contains 0.6.0 nightlies, excluded here."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/JetBrains/thinkrail/4d39f639b4f6fc4383f73d64b67fe1d180aefea7/README.md",
+        "https://raw.githubusercontent.com/JetBrains/thinkrail/4d39f639b4f6fc4383f73d64b67fe1d180aefea7/LICENSE",
+        "https://raw.githubusercontent.com/JetBrains/thinkrail/4d39f639b4f6fc4383f73d64b67fe1d180aefea7/package.json",
+        "https://github.com/JetBrains/thinkrail/releases.atom",
+        "https://github.com/JetBrains/thinkrail/releases/tag/v0.5.0"
+      ]
+    },
+    {
       "id": "github:jim-schwoebel/awesome_ai_agents",
       "identity": {
         "aliases": [],
@@ -26528,6 +27924,126 @@
       ]
     },
     {
+      "id": "github:langflow-ai/langflow",
+      "identity": {
+        "aliases": [],
+        "name": "langflow",
+        "owner": "langflow-ai",
+        "url": "https://github.com/langflow-ai/langflow"
+      },
+      "project": {
+        "name": "Langflow",
+        "kind": "application",
+        "summary": "A visual builder for composing Python-based agent flows and publishing them as APIs or MCP tools after testing them in a playground.",
+        "best_for": [
+          "Teams prototyping workflows before exposing them to other applications"
+        ]
+      },
+      "classification": {
+        "ecosystems": [],
+        "primary_category": "agent-frameworks",
+        "technologies": [
+          "python",
+          "docker"
+        ],
+        "topics": [
+          "ai-agents",
+          "multi-agent",
+          "agent-orchestration",
+          "mcp",
+          "self-hosted",
+          "llms"
+        ],
+        "use_cases": [
+          "build-ai-products"
+        ]
+      },
+      "key_features": [
+        "Customize components in Python",
+        "Step through flows in a playground",
+        "Export JSON or serve flows over an API"
+      ],
+      "usage": {
+        "interfaces": [
+          "web",
+          "desktop",
+          "api",
+          "agent-integration"
+        ],
+        "installation": [
+          "Desktop app, Python package via uv or Docker"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "Python"
+        ],
+        "notable_components": [
+          "Python components",
+          "MCP"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": null
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v1.14.0",
+        "latest_release_at": "2026-12-08"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2023-02-08T22:28:03Z",
+        "default_branch": "main",
+        "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 10502,
+        "homepage": "http://www.langflow.org",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 1486,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-12T00:28:21Z",
+        "stars": 157235,
+        "topics": [
+          "agents",
+          "chatgpt",
+          "generative-ai",
+          "large-language-models",
+          "multiagent",
+          "react-flow"
+        ],
+        "updated_at": "2026-12-12T08:51:10Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "cd11f71272941a78ba40f7139026988d90a47eaf",
+        "bundle_collected_at": "2026-12-12T09:06:14.380Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Visual iteration and editable components share the same workflow."
+      ],
+      "caveats": [
+        "Configure authentication before sharing a deployment. Development builds in the 1.15 series are not the stable release."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/langflow-ai/langflow/cd11f71272941a78ba40f7139026988d90a47eaf/README.md",
+        "https://raw.githubusercontent.com/langflow-ai/langflow/cd11f71272941a78ba40f7139026988d90a47eaf/LICENSE",
+        "https://raw.githubusercontent.com/langflow-ai/langflow/cd11f71272941a78ba40f7139026988d90a47eaf/package.json",
+        "https://raw.githubusercontent.com/langflow-ai/langflow/cd11f71272941a78ba40f7139026988d90a47eaf/pyproject.toml",
+        "https://github.com/langflow-ai/langflow/releases.atom",
+        "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0"
+      ]
+    },
+    {
       "id": "github:langfuse/langfuse",
       "identity": {
         "aliases": [],
@@ -27902,6 +29418,128 @@
         "https://raw.githubusercontent.com/likec4/likec4/f3362dac2ba35f36a89df05d22a786fd9aa90706/LICENSE",
         "https://raw.githubusercontent.com/likec4/likec4/f3362dac2ba35f36a89df05d22a786fd9aa90706/packages/likec4/package.json",
         "https://github.com/likec4/likec4/releases.atom"
+      ]
+    },
+    {
+      "id": "github:linshenkx/prompt-optimizer",
+      "identity": {
+        "aliases": [],
+        "name": "prompt-optimizer",
+        "owner": "linshenkx",
+        "url": "https://github.com/linshenkx/prompt-optimizer"
+      },
+      "project": {
+        "name": "Prompt Optimizer",
+        "kind": "application",
+        "summary": "A prompt editor for iterating on instructions and comparing model responses side by side across multiple providers and settings.",
+        "best_for": [
+          "People testing different prompts or model settings on one task"
+        ]
+      },
+      "classification": {
+        "ecosystems": [
+          "ollama"
+        ],
+        "primary_category": "llm-observability",
+        "technologies": [
+          "typescript",
+          "docker"
+        ],
+        "topics": [
+          "prompt-engineering",
+          "evaluation",
+          "multi-provider",
+          "local-models",
+          "self-hosted"
+        ],
+        "use_cases": [
+          "build-ai-products",
+          "run-personal-or-team-tools"
+        ]
+      },
+      "key_features": [
+        "Refine prompts over multiple rounds",
+        "Edit variable templates and message context",
+        "Compare outputs in an arena"
+      ],
+      "usage": {
+        "interfaces": [
+          "web",
+          "desktop"
+        ],
+        "installation": [
+          "Hosted web app, desktop installer, Chrome extension or Docker"
+        ],
+        "setup": "low"
+      },
+      "technology": {
+        "languages": [
+          "TypeScript"
+        ],
+        "notable_components": [
+          "Ollama"
+        ]
+      },
+      "license": {
+        "spdx": "AGPL-3.0-only",
+        "name": "GNU Affero General Public License v3.0 only",
+        "notes": "Includes network source obligations for modified versions."
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v2.19.0",
+        "latest_release_at": "2026-12-08"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2025-02-12T06:06:49Z",
+        "default_branch": "develop",
+        "description": "An AI prompt optimizer for writing better prompts and getting better AI results.",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 4878,
+        "homepage": "https://prompt.always200.com",
+        "latest_release": null,
+        "license_spdx": "NOASSERTION",
+        "open_issues": 6,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-08T15:23:43Z",
+        "stars": 43563,
+        "topics": [
+          "ai-prompts",
+          "ai-tools",
+          "llm",
+          "prompt",
+          "prompt-engineering",
+          "prompt-optimization",
+          "prompt-optimizer",
+          "prompt-testing",
+          "prompt-toolkit",
+          "prompt-tuning"
+        ],
+        "updated_at": "2026-12-12T09:01:44Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "878f6fda44dc09fa094f89329fa2d55e5c818248",
+        "bundle_collected_at": "2026-12-12T09:06:15.423Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "The desktop client supports local Ollama models as well as remote providers."
+      ],
+      "caveats": [
+        "Do not embed provider secrets in a public frontend build. Side-by-side comparisons still require human judgment."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/linshenkx/prompt-optimizer/878f6fda44dc09fa094f89329fa2d55e5c818248/README.md",
+        "https://raw.githubusercontent.com/linshenkx/prompt-optimizer/878f6fda44dc09fa094f89329fa2d55e5c818248/LICENSE",
+        "https://raw.githubusercontent.com/linshenkx/prompt-optimizer/878f6fda44dc09fa094f89329fa2d55e5c818248/package.json",
+        "https://github.com/linshenkx/prompt-optimizer/releases.atom",
+        "https://github.com/linshenkx/prompt-optimizer/releases/tag/v2.19.0"
       ]
     },
     {
@@ -30139,6 +31777,264 @@
         "https://raw.githubusercontent.com/maximhq/bifrost/cae639c53141785bf0f21c32c135941c86e1026a/framework/docker-compose.yml",
         "https://github.com/maximhq/bifrost/releases.atom",
         "https://github.com/maximhq/bifrost/releases/tag/transports%2Fv2.6.0"
+      ]
+    },
+    {
+      "id": "github:MCPJam/inspector",
+      "identity": {
+        "aliases": [],
+        "name": "inspector",
+        "owner": "MCPJam",
+        "url": "https://github.com/MCPJam/inspector"
+      },
+      "project": {
+        "name": "MCPJam Inspector",
+        "kind": "application",
+        "summary": "An interactive inspector and regression testing toolkit for MCP servers and applications across client configurations, including OAuth flows.",
+        "best_for": [
+          "MCP developers checking tool behavior across client configurations"
+        ]
+      },
+      "classification": {
+        "ecosystems": [
+          "cursor"
+        ],
+        "primary_category": "testing-and-quality",
+        "technologies": [
+          "typescript",
+          "nodejs"
+        ],
+        "topics": [
+          "mcp",
+          "testing",
+          "debugging",
+          "evaluation",
+          "authentication"
+        ],
+        "use_cases": [
+          "test-software",
+          "build-ai-products"
+        ]
+      },
+      "key_features": [
+        "Exercise tools and resources",
+        "Debug OAuth flows",
+        "Run repeatable evaluations in CI"
+      ],
+      "usage": {
+        "interfaces": [
+          "web",
+          "cli",
+          "sdk"
+        ],
+        "installation": [
+          "Hosted app or local npx package"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "TypeScript"
+        ],
+        "notable_components": [
+          "MCP",
+          "OAuth"
+        ]
+      },
+      "license": {
+        "spdx": null,
+        "name": "Apache 2.0 with evaluation-service exclusions",
+        "notes": "The root license excludes server/services and server/routes/mcp/evals.ts under separate evaluation terms."
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v3.30.0",
+        "latest_release_at": "2026-12-09"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2025-05-23T15:56:00Z",
+        "default_branch": "main",
+        "description": "Testing and evaluation platform to chat, inspect, and debug MCP servers, MCP apps, and ChatGPT apps.",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 331,
+        "homepage": "https://www.mcpjam.com/",
+        "latest_release": null,
+        "license_spdx": "NOASSERTION",
+        "open_issues": 521,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-12T04:19:03Z",
+        "stars": 2377,
+        "topics": [
+          "anthropic",
+          "chatgpt",
+          "cicd",
+          "debugger",
+          "evals",
+          "evaluation",
+          "inspector",
+          "mcp",
+          "mcp-apps",
+          "mcp-clients",
+          "mcp-inspector",
+          "mcp-server",
+          "mcp-tools",
+          "modelcontextprotocol",
+          "oauth",
+          "oauth2",
+          "openai",
+          "openai-apps-sdk",
+          "opensource",
+          "tracing"
+        ],
+        "updated_at": "2026-12-11T05:47:42Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "7660ef0c38e7cef602a45a9a60eba864b35843c9",
+        "bundle_collected_at": "2026-12-12T09:06:18.407Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "The playground and automated checks cover both interactive debugging and regressions."
+      ],
+      "caveats": [
+        "Use a local instance for local standard-I/O servers. Some evaluation service code has separate license terms."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/MCPJam/inspector/7660ef0c38e7cef602a45a9a60eba864b35843c9/README.md",
+        "https://raw.githubusercontent.com/MCPJam/inspector/7660ef0c38e7cef602a45a9a60eba864b35843c9/LICENSE",
+        "https://raw.githubusercontent.com/MCPJam/inspector/7660ef0c38e7cef602a45a9a60eba864b35843c9/package.json",
+        "https://github.com/MCPJam/inspector/releases.atom",
+        "https://github.com/MCPJam/inspector/releases/tag/v3.30.0"
+      ]
+    },
+    {
+      "id": "github:medusajs/medusa",
+      "identity": {
+        "aliases": [],
+        "name": "medusa",
+        "owner": "medusajs",
+        "url": "https://github.com/medusajs/medusa"
+      },
+      "project": {
+        "name": "Medusa",
+        "kind": "framework",
+        "summary": "A modular commerce backend and framework for custom stores, marketplaces and order workflows with reusable cart and payment modules.",
+        "best_for": [
+          "Teams assembling commerce services without writing cart and order logic from scratch"
+        ]
+      },
+      "classification": {
+        "ecosystems": [],
+        "primary_category": "backend-and-services",
+        "technologies": [
+          "typescript",
+          "nodejs",
+          "postgres"
+        ],
+        "topics": [
+          "ecommerce",
+          "backend-development",
+          "payments",
+          "api-development"
+        ],
+        "use_cases": [
+          "build-backend-services",
+          "build-web-applications"
+        ]
+      },
+      "key_features": [
+        "Manage products and carts",
+        "Expose store and admin APIs",
+        "Extend commerce modules with workflows"
+      ],
+      "usage": {
+        "interfaces": [
+          "api",
+          "web",
+          "cli",
+          "sdk"
+        ],
+        "installation": [
+          "Create a project with create-medusa-app and PostgreSQL"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "TypeScript"
+        ],
+        "notable_components": [
+          "Node.js",
+          "PostgreSQL"
+        ]
+      },
+      "license": {
+        "spdx": null,
+        "name": "MIT core with Enterprise Edition exclusions",
+        "notes": "Enterprise materials are identified separately in ENTERPRISE-LICENSE.md."
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v2.23.2",
+        "latest_release_at": "2026-12-03"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2020-01-18T13:39:04Z",
+        "default_branch": "develop",
+        "description": "The world's most flexible commerce platform for agents and developers",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 5622,
+        "homepage": "https://medusajs.com",
+        "latest_release": null,
+        "license_spdx": "NOASSERTION",
+        "open_issues": 153,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-11T20:25:46Z",
+        "stars": 37685,
+        "topics": [
+          "ai-coding",
+          "ai-tools",
+          "commerce",
+          "e-commerce",
+          "ecommerce",
+          "framework",
+          "javascript",
+          "medusa",
+          "nodejs",
+          "react",
+          "typescript"
+        ],
+        "updated_at": "2026-12-12T08:54:28Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "8324aabec6ed9befe10203d327111e259c263533",
+        "bundle_collected_at": "2026-12-12T09:06:19.919Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "A generated server and admin dashboard provide a starting point for custom storefronts."
+      ],
+      "caveats": [
+        "Local scaffolding requires Node.js 22.22.0 or later and PostgreSQL. Enterprise packages have separate terms."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/medusajs/medusa/8324aabec6ed9befe10203d327111e259c263533/README.md",
+        "https://raw.githubusercontent.com/medusajs/medusa/8324aabec6ed9befe10203d327111e259c263533/LICENSE",
+        "https://raw.githubusercontent.com/medusajs/medusa/8324aabec6ed9befe10203d327111e259c263533/package.json",
+        "https://github.com/medusajs/medusa/releases.atom",
+        "https://github.com/medusajs/medusa/releases/tag/v2.23.2"
       ]
     },
     {
@@ -32983,6 +34879,134 @@
       ]
     },
     {
+      "id": "github:nanobrowser/nanobrowser",
+      "identity": {
+        "aliases": [],
+        "name": "nanobrowser",
+        "owner": "nanobrowser",
+        "url": "https://github.com/nanobrowser/nanobrowser"
+      },
+      "project": {
+        "name": "Nanobrowser",
+        "kind": "skill-or-plugin",
+        "summary": "A browser extension that carries out natural-language tasks in the current signed-in browser session.",
+        "best_for": [
+          "People automating multi-tab tasks in Chrome or Edge"
+        ]
+      },
+      "classification": {
+        "ecosystems": [
+          "ollama"
+        ],
+        "primary_category": "automation-and-tools",
+        "technologies": [
+          "typescript"
+        ],
+        "topics": [
+          "browser-automation",
+          "ai-agents",
+          "local-models",
+          "multi-provider"
+        ],
+        "use_cases": [
+          "run-personal-or-team-tools"
+        ]
+      },
+      "key_features": [
+        "Read and navigate pages from a side panel",
+        "Request confirmation for consequential actions",
+        "Save results as CSV or Markdown"
+      ],
+      "usage": {
+        "interfaces": [
+          "web"
+        ],
+        "installation": [
+          "Browser extension from the Chrome Web Store or source build"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "TypeScript"
+        ],
+        "notable_components": [
+          "Ollama"
+        ]
+      },
+      "license": {
+        "spdx": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "notes": null
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v0.3.0",
+        "latest_release_at": "2026-10-15"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2024-12-31T08:11:27Z",
+        "default_branch": "master",
+        "description": "Open-source AI agent for web automation. Use your real, logged-in browser to automate daily tasks.",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 1578,
+        "homepage": "https://nanobrowser.ai",
+        "latest_release": null,
+        "license_spdx": "Apache-2.0",
+        "open_issues": 73,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-04T13:37:49Z",
+        "stars": 14534,
+        "topics": [
+          "agent",
+          "ai-agents",
+          "ai-tools",
+          "automation",
+          "browser",
+          "browser-agent",
+          "browser-automation",
+          "browser-use",
+          "cdp",
+          "chrome-agent",
+          "chrome-extension",
+          "dia",
+          "manus",
+          "muse",
+          "n8n",
+          "playwright",
+          "puppeteer",
+          "web-agent",
+          "web-automation",
+          "web-scraping"
+        ],
+        "updated_at": "2026-12-12T06:43:08Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "09ffdf47e53b1f2b35ccc815fbc83c56f266965f",
+        "bundle_collected_at": "2026-12-12T09:06:14.777Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "The agent can use an existing session and a local model instead of a separate remote browser."
+      ],
+      "caveats": [
+        "Page content goes to the selected model. Other browsers are not officially supported."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/nanobrowser/nanobrowser/09ffdf47e53b1f2b35ccc815fbc83c56f266965f/README.md",
+        "https://raw.githubusercontent.com/nanobrowser/nanobrowser/09ffdf47e53b1f2b35ccc815fbc83c56f266965f/LICENSE",
+        "https://raw.githubusercontent.com/nanobrowser/nanobrowser/09ffdf47e53b1f2b35ccc815fbc83c56f266965f/package.json",
+        "https://github.com/nanobrowser/nanobrowser/releases.atom",
+        "https://github.com/nanobrowser/nanobrowser/releases/tag/v0.3.0"
+      ]
+    },
+    {
       "id": "github:nanocoai/nanoclaw",
       "identity": {
         "aliases": [],
@@ -34785,6 +36809,128 @@
       ]
     },
     {
+      "id": "github:ombharatiya/ai-system-design-guide",
+      "identity": {
+        "aliases": [],
+        "name": "ai-system-design-guide",
+        "owner": "ombharatiya",
+        "url": "https://github.com/ombharatiya/ai-system-design-guide"
+      },
+      "project": {
+        "name": "AI System Design Guide",
+        "kind": "guide",
+        "summary": "A study guide to production AI architecture, retrieval, model evaluation and system design interviews.",
+        "best_for": [
+          "Engineers preparing for architecture interviews or comparing system designs"
+        ]
+      },
+      "classification": {
+        "ecosystems": [],
+        "primary_category": "learning-and-reference",
+        "technologies": [],
+        "topics": [
+          "learning",
+          "reference",
+          "llms",
+          "ai-agents",
+          "evaluation",
+          "mcp",
+          "agent-protocols"
+        ],
+        "use_cases": [
+          "learn-and-reference"
+        ]
+      },
+      "key_features": [
+        "Browse a question bank",
+        "Study retrieval and agent architectures",
+        "Follow case studies on production trade-offs"
+      ],
+      "usage": {
+        "interfaces": [],
+        "installation": [
+          "Read the Markdown chapters and question bank"
+        ],
+        "setup": "low"
+      },
+      "technology": {
+        "languages": [],
+        "notable_components": [
+          "MCP",
+          "A2A"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": null
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": null,
+        "latest_release_at": null
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2025-12-16T11:05:49Z",
+        "default_branch": "main",
+        "description": "AI system design guide for engineers building production AI systems and evals.",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 993,
+        "homepage": "https://www.aidaddy.tech",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 12,
+        "primary_language": null,
+        "pushed_at": "2026-11-10T14:40:19Z",
+        "stars": 4976,
+        "topics": [
+          "agentic-ai",
+          "agentic-workflow",
+          "ai",
+          "ai-jobs",
+          "artificial-intelligence",
+          "aws",
+          "azure",
+          "claude",
+          "evals",
+          "forward-deployed-engineer",
+          "gemini",
+          "gen-ai",
+          "interview",
+          "interview-questions",
+          "llm",
+          "machine-learning",
+          "natural-language-processing",
+          "open-ai",
+          "rag",
+          "system-design-interview"
+        ],
+        "updated_at": "2026-12-12T08:55:04Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "10bdeb25e7e461247d25634f2cc4a0800ae368f6",
+        "bundle_collected_at": "2026-12-12T09:06:16.522Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Cross-links connect interview questions to design discussions and examples."
+      ],
+      "caveats": [
+        "This is reading material rather than a deployable system. The release feed contains no entries."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/ombharatiya/ai-system-design-guide/10bdeb25e7e461247d25634f2cc4a0800ae368f6/README.md",
+        "https://raw.githubusercontent.com/ombharatiya/ai-system-design-guide/10bdeb25e7e461247d25634f2cc4a0800ae368f6/LICENSE",
+        "https://github.com/ombharatiya/ai-system-design-guide/releases.atom"
+      ]
+    },
+    {
       "id": "github:omnigent-ai/omnigent",
       "identity": {
         "aliases": [],
@@ -35645,6 +37791,111 @@
         "https://raw.githubusercontent.com/openai/codex-security/dcb270ceb2eebb85285609ee5f5107c638d7191a/LICENSE",
         "https://github.com/openai/codex-security/releases.atom",
         "https://github.com/openai/codex-security/releases/tag/npm-v0.10.1"
+      ]
+    },
+    {
+      "id": "github:openai/evals",
+      "identity": {
+        "aliases": [],
+        "name": "evals",
+        "owner": "openai",
+        "url": "https://github.com/openai/evals"
+      },
+      "project": {
+        "name": "OpenAI Evals",
+        "kind": "framework",
+        "summary": "A Python framework and benchmark registry for evaluating language models and applications built on them.",
+        "best_for": [
+          "Developers turning representative tasks into repeatable model checks"
+        ]
+      },
+      "classification": {
+        "ecosystems": [],
+        "primary_category": "llm-observability",
+        "technologies": [
+          "python"
+        ],
+        "topics": [
+          "evaluation",
+          "llms",
+          "testing"
+        ],
+        "use_cases": [
+          "test-software",
+          "build-ai-products"
+        ]
+      },
+      "key_features": [
+        "Run registry evaluations",
+        "Define custom evaluation logic",
+        "Use private datasets for workload-specific cases"
+      ],
+      "usage": {
+        "interfaces": [
+          "cli",
+          "sdk"
+        ],
+        "installation": [
+          "Install evals with pip or use an editable checkout and Git LFS"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "Python"
+        ],
+        "notable_components": [
+          "Git LFS"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": "Contributors must have rights to submit evaluation data."
+      },
+      "status": {
+        "lifecycle": "unknown",
+        "archived": false,
+        "latest_release": null,
+        "latest_release_at": null
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2023-01-23T20:51:04Z",
+        "default_branch": "main",
+        "description": "Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 3142,
+        "homepage": "",
+        "latest_release": null,
+        "license_spdx": "NOASSERTION",
+        "open_issues": 359,
+        "primary_language": "Python",
+        "pushed_at": "2026-04-14T15:29:57Z",
+        "stars": 19875,
+        "topics": [],
+        "updated_at": "2026-12-12T08:33:29Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "8eac7a7de5215c907fbddc30efdaf316913eccdd",
+        "bundle_collected_at": "2026-12-12T09:06:21.388Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "medium"
+      },
+      "strengths": [
+        "A common runner supports both existing benchmarks and private examples."
+      ],
+      "caveats": [
+        "OpenAI model runs need credentials and may incur costs. The feed lists 3.0.1 but a stable GitHub release could not be confirmed."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/openai/evals/8eac7a7de5215c907fbddc30efdaf316913eccdd/README.md",
+        "https://raw.githubusercontent.com/openai/evals/8eac7a7de5215c907fbddc30efdaf316913eccdd/LICENSE.md",
+        "https://raw.githubusercontent.com/openai/evals/8eac7a7de5215c907fbddc30efdaf316913eccdd/pyproject.toml",
+        "https://github.com/openai/evals/releases.atom"
       ]
     },
     {
@@ -37868,6 +40119,122 @@
       ]
     },
     {
+      "id": "github:patchy631/ai-engineering-hub",
+      "identity": {
+        "aliases": [],
+        "name": "ai-engineering-hub",
+        "owner": "patchy631",
+        "url": "https://github.com/patchy631/ai-engineering-hub"
+      },
+      "project": {
+        "name": "AI Engineering Hub",
+        "kind": "guide",
+        "summary": "A collection of practical AI tutorials and example projects covering retrieval, fine-tuning and agent applications.",
+        "best_for": [
+          "Developers learning by adapting runnable examples"
+        ]
+      },
+      "classification": {
+        "ecosystems": [
+          "ollama"
+        ],
+        "primary_category": "learning-and-reference",
+        "technologies": [
+          "python"
+        ],
+        "topics": [
+          "learning",
+          "tutorials",
+          "llms",
+          "ai-agents",
+          "mcp",
+          "local-models",
+          "machine-learning"
+        ],
+        "use_cases": [
+          "learn-and-reference",
+          "build-ai-products"
+        ]
+      },
+      "key_features": [
+        "Browse projects by difficulty",
+        "Study retrieval with LlamaIndex and Ollama",
+        "Explore fine-tuning and MCP examples"
+      ],
+      "usage": {
+        "interfaces": [],
+        "installation": [
+          "Select a project and follow its notebook or project setup"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "Python",
+          "Jupyter Notebook"
+        ],
+        "notable_components": [
+          "Jupyter",
+          "Ollama"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": null
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": null,
+        "latest_release_at": null
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2024-10-21T10:43:24Z",
+        "default_branch": "main",
+        "description": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 6767,
+        "homepage": "https://join.dailydoseofds.com",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 148,
+        "primary_language": "Jupyter Notebook",
+        "pushed_at": "2026-11-01T04:39:16Z",
+        "stars": 42366,
+        "topics": [
+          "agents",
+          "ai",
+          "llms",
+          "machine-learning",
+          "mcp",
+          "rag"
+        ],
+        "updated_at": "2026-12-12T08:36:02Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "042aeb5067384981eeba6a07fa882f436bb1660d",
+        "bundle_collected_at": "2026-12-12T09:06:22.008Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Readers can start with one small project rather than setting up the entire collection."
+      ],
+      "caveats": [
+        "Dependencies and provider requirements vary by example. No release appears in the retained feed."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/patchy631/ai-engineering-hub/042aeb5067384981eeba6a07fa882f436bb1660d/README.md",
+        "https://raw.githubusercontent.com/patchy631/ai-engineering-hub/042aeb5067384981eeba6a07fa882f436bb1660d/LICENSE",
+        "https://github.com/patchy631/ai-engineering-hub/releases.atom"
+      ]
+    },
+    {
       "id": "github:patoles/agent-flow",
       "identity": {
         "aliases": [],
@@ -39979,6 +42346,131 @@
       ]
     },
     {
+      "id": "github:pydantic/logfire",
+      "identity": {
+        "aliases": [],
+        "name": "logfire",
+        "owner": "pydantic",
+        "url": "https://github.com/pydantic/logfire"
+      },
+      "project": {
+        "name": "Pydantic Logfire",
+        "kind": "library",
+        "summary": "A Python instrumentation SDK built on OpenTelemetry for observing applications, including LLM and agent workloads.",
+        "best_for": [
+          "Python teams tracing requests and investigating application performance"
+        ]
+      },
+      "classification": {
+        "ecosystems": [],
+        "primary_category": "llm-observability",
+        "technologies": [
+          "python"
+        ],
+        "topics": [
+          "observability",
+          "tracing",
+          "llms",
+          "ai-agents",
+          "performance"
+        ],
+        "use_cases": [
+          "ship-and-operate-software",
+          "build-ai-products"
+        ]
+      },
+      "key_features": [
+        "Instrument common Python packages",
+        "Inspect Python objects and event-loop telemetry",
+        "Profile code and database queries"
+      ],
+      "usage": {
+        "interfaces": [
+          "sdk",
+          "cli"
+        ],
+        "installation": [
+          "Install logfire with pip and connect a project"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "Python"
+        ],
+        "notable_components": [
+          "OpenTelemetry"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": "Applies to this SDK repository, not the hosted Logfire platform."
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v6.2.0",
+        "latest_release_at": "2026-12-05"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2024-04-23T11:50:23Z",
+        "default_branch": "main",
+        "description": "AI observability platform for production LLM and agent systems.",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 402,
+        "homepage": "https://pydantic.dev/logfire/",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 252,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-11T00:10:31Z",
+        "stars": 4584,
+        "topics": [
+          "agent-observability",
+          "ai",
+          "ai-observability",
+          "ai-tools",
+          "evals",
+          "fastapi",
+          "llm-observability",
+          "logging",
+          "metrics",
+          "observability",
+          "openai",
+          "opentelemetry",
+          "pydantic",
+          "pydantic-ai",
+          "python",
+          "trace"
+        ],
+        "updated_at": "2026-12-12T04:20:22Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "d71a024fd0e97071cf52cec5252b62dee5a8c33f",
+        "bundle_collected_at": "2026-12-12T09:06:23.880Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "OpenTelemetry compatibility allows reuse of existing instrumentation."
+      ],
+      "caveats": [
+        "The repository contains the SDK and documentation, not the dashboard or backend. Self-hosting that platform requires an enterprise license."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/pydantic/logfire/d71a024fd0e97071cf52cec5252b62dee5a8c33f/README.md",
+        "https://raw.githubusercontent.com/pydantic/logfire/d71a024fd0e97071cf52cec5252b62dee5a8c33f/LICENSE",
+        "https://raw.githubusercontent.com/pydantic/logfire/d71a024fd0e97071cf52cec5252b62dee5a8c33f/pyproject.toml",
+        "https://github.com/pydantic/logfire/releases.atom",
+        "https://github.com/pydantic/logfire/releases/tag/v6.2.0"
+      ]
+    },
+    {
       "id": "github:pyscript/pyscript",
       "identity": {
         "aliases": [],
@@ -41396,6 +43888,132 @@
       ]
     },
     {
+      "id": "github:RyanAlberts/best-of-Agent-Harnesses",
+      "identity": {
+        "aliases": [],
+        "name": "best-of-Agent-Harnesses",
+        "owner": "RyanAlberts",
+        "url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses"
+      },
+      "project": {
+        "name": "Best of Agent Harnesses",
+        "kind": "curated-list",
+        "summary": "A ranked directory of agent harnesses with selection guides, configuration templates and installable skills.",
+        "best_for": [
+          "Developers shortlisting harnesses for a particular workflow"
+        ]
+      },
+      "classification": {
+        "ecosystems": [],
+        "primary_category": "learning-and-reference",
+        "technologies": [
+          "python"
+        ],
+        "topics": [
+          "agent-harnesses",
+          "reference",
+          "agent-skills",
+          "mcp",
+          "coding-agents"
+        ],
+        "use_cases": [
+          "learn-and-reference",
+          "improve-developer-workflow"
+        ]
+      },
+      "key_features": [
+        "Compare tools by use case",
+        "Adapt setup playbooks",
+        "Query recommendations through MCP"
+      ],
+      "usage": {
+        "interfaces": [
+          "agent-integration"
+        ],
+        "installation": [
+          "Read the directory or connect its MCP server"
+        ],
+        "setup": "low"
+      },
+      "technology": {
+        "languages": [
+          "Python"
+        ],
+        "notable_components": [
+          "MCP"
+        ]
+      },
+      "license": {
+        "spdx": null,
+        "name": "CC BY-SA 4.0 collection and MIT skills",
+        "notes": "The collection requires attribution and share-alike; skills are separately MIT-licensed."
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": null,
+        "latest_release_at": null
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2026-03-07T22:55:23Z",
+        "default_branch": "main",
+        "description": "🏆 Ranked list of 187 AI agent harnesses, plus templates, playbooks, MCP, and learning resources. Rescored weekly.",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 115,
+        "homepage": "https://ryanalberts.github.io/best-of-Agent-Harnesses/",
+        "latest_release": null,
+        "license_spdx": "CC-BY-SA-4.0",
+        "open_issues": 50,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-09T21:16:07Z",
+        "stars": 1735,
+        "topics": [
+          "agent-framework",
+          "agent-harness",
+          "agentic-ai",
+          "agents",
+          "ai-agent",
+          "ai-agent-framework",
+          "ai-agents",
+          "ai-tools",
+          "awesome-list",
+          "best-of-list",
+          "claude-code",
+          "coding-agents",
+          "harness",
+          "harness-engineering",
+          "llm",
+          "llm-agents",
+          "llm-framework",
+          "llm-tools",
+          "mcp",
+          "model-context-protocol"
+        ],
+        "updated_at": "2026-12-12T02:30:18Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "09714c687427e6c9a7325db2faae2245071a6f17",
+        "bundle_collected_at": "2026-12-12T09:06:21.952Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Readers and agents can consult the same collection."
+      ],
+      "caveats": [
+        "Rankings are selection aids, not quality guarantees. Weekly digest releases describe list changes, not software versions."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/RyanAlberts/best-of-Agent-Harnesses/09714c687427e6c9a7325db2faae2245071a6f17/README.md",
+        "https://raw.githubusercontent.com/RyanAlberts/best-of-Agent-Harnesses/09714c687427e6c9a7325db2faae2245071a6f17/LICENSE",
+        "https://github.com/RyanAlberts/best-of-Agent-Harnesses/releases.atom"
+      ]
+    },
+    {
       "id": "github:rynfar/meridian",
       "identity": {
         "aliases": [],
@@ -41804,6 +44422,131 @@
         "https://raw.githubusercontent.com/shanselman/sandbox-mcp/57db757610cc9bd937786c8db608868a92d09d68/package.json",
         "https://raw.githubusercontent.com/shanselman/sandbox-mcp/57db757610cc9bd937786c8db608868a92d09d68/docs/compatibility.md",
         "https://github.com/shanselman/sandbox-mcp/releases/tag/v1.2.0"
+      ]
+    },
+    {
+      "id": "github:ShenSeanChen/waku-agent",
+      "identity": {
+        "aliases": [],
+        "name": "waku-agent",
+        "owner": "ShenSeanChen",
+        "url": "https://github.com/ShenSeanChen/waku-agent"
+      },
+      "project": {
+        "name": "Waku Agent",
+        "kind": "application",
+        "summary": "A local-first personal assistant with a Python agent loop, SQLite memory and event-driven background operation.",
+        "best_for": [
+          "Developers customizing a personal assistant and inspecting what it remembers"
+        ]
+      },
+      "classification": {
+        "ecosystems": [],
+        "primary_category": "ai-assistants",
+        "technologies": [
+          "python",
+          "sqlite"
+        ],
+        "topics": [
+          "ai-agents",
+          "agent-harnesses",
+          "agent-memory",
+          "local-first",
+          "evaluation",
+          "automation"
+        ],
+        "use_cases": [
+          "run-personal-or-team-tools",
+          "build-ai-products"
+        ]
+      },
+      "key_features": [
+        "Gate memory writes",
+        "Run deterministic and model-judged evaluations",
+        "Wake on messages or timers"
+      ],
+      "usage": {
+        "interfaces": [
+          "cli"
+        ],
+        "installation": [
+          "Install waku-agent with pip and configure a model provider"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "Python"
+        ],
+        "notable_components": [
+          "SQLite"
+        ]
+      },
+      "license": {
+        "spdx": null,
+        "name": "MIT core with hosted and brand exceptions",
+        "notes": "Hosted code is under Elastic License 2.0 and brand assets are separately controlled."
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v0.1.19",
+        "latest_release_at": "2026-11-30"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2026-07-10T12:20:50Z",
+        "default_branch": "main",
+        "description": "Waku Agent is an open-source AI agent harness you own: loop, memory, evals, and an always-on layer (event inbox, timers, approvals, outbox), in code that stays readable.",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 488,
+        "homepage": "https://waku.one/gh",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 45,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-11T02:04:04Z",
+        "stars": 2435,
+        "topics": [
+          "agent-framework",
+          "agent-harness",
+          "ai-agent",
+          "ai-assistant",
+          "always-on-agent",
+          "claude",
+          "evals",
+          "llm",
+          "llmops",
+          "local-first",
+          "openai",
+          "personal-assistant",
+          "python",
+          "slack-bot",
+          "sqlite"
+        ],
+        "updated_at": "2026-12-12T08:10:36Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "a59bbc4d350715a6acf6363352ef7215fa047acb",
+        "bundle_collected_at": "2026-12-12T09:06:27.126Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "The local memory database and agent loop can be inspected together."
+      ],
+      "caveats": [
+        "Local memory does not imply local inference. Provider credentials and rate limits still apply."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/ShenSeanChen/waku-agent/a59bbc4d350715a6acf6363352ef7215fa047acb/README.md",
+        "https://raw.githubusercontent.com/ShenSeanChen/waku-agent/a59bbc4d350715a6acf6363352ef7215fa047acb/LICENSE",
+        "https://raw.githubusercontent.com/ShenSeanChen/waku-agent/a59bbc4d350715a6acf6363352ef7215fa047acb/pyproject.toml",
+        "https://github.com/ShenSeanChen/waku-agent/releases.atom",
+        "https://github.com/ShenSeanChen/waku-agent/releases/tag/v0.1.19"
       ]
     },
     {
@@ -45838,6 +48581,113 @@
       ]
     },
     {
+      "id": "github:TanStack/redact",
+      "identity": {
+        "aliases": [],
+        "name": "redact",
+        "owner": "TanStack",
+        "url": "https://github.com/TanStack/redact"
+      },
+      "project": {
+        "name": "Redact",
+        "kind": "library",
+        "summary": "An alternative React runtime that keeps the component and hook model while using synchronous rendering.",
+        "best_for": [
+          "React developers evaluating client bundle and rendering trade-offs"
+        ]
+      },
+      "classification": {
+        "ecosystems": [],
+        "primary_category": "frontend-and-ui",
+        "technologies": [
+          "typescript",
+          "react",
+          "nextjs"
+        ],
+        "topics": [
+          "frontend-development",
+          "web",
+          "performance"
+        ],
+        "use_cases": [
+          "build-web-applications"
+        ]
+      },
+      "key_features": [
+        "Reuse existing component imports",
+        "Integrate with Vite or TanStack Start",
+        "Compare client rendering with native React in Next.js examples"
+      ],
+      "usage": {
+        "interfaces": [
+          "sdk"
+        ],
+        "installation": [
+          "Add @tanstack/redact and configure the framework integration"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "TypeScript"
+        ],
+        "notable_components": [
+          "Vite",
+          "React"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": null
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "@tanstack/redact@0.3.1",
+        "latest_release_at": "2026-11-04"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2026-04-20T02:36:25Z",
+        "default_branch": "main",
+        "description": "An alternative logical projection of React with 100% API compliancy but simpler implementation resulting in smaller bundle size and better performance.",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 32,
+        "homepage": "tanstack.com/redact",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 77,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-05T14:00:21Z",
+        "stars": 646,
+        "topics": [],
+        "updated_at": "2026-12-11T23:36:56Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "61ad375ce3458979308861d2af70262a78da2b0b",
+        "bundle_collected_at": "2026-12-12T09:06:28.181Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "The runtime can be evaluated without adopting a new component syntax."
+      ],
+      "caveats": [
+        "API coverage does not guarantee identical React behavior, especially for concurrent rendering. Benchmark gains depend on the workload."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/TanStack/redact/61ad375ce3458979308861d2af70262a78da2b0b/README.md",
+        "https://raw.githubusercontent.com/TanStack/redact/61ad375ce3458979308861d2af70262a78da2b0b/LICENSE",
+        "https://raw.githubusercontent.com/TanStack/redact/61ad375ce3458979308861d2af70262a78da2b0b/package.json",
+        "https://github.com/TanStack/redact/releases.atom",
+        "https://github.com/TanStack/redact/releases/tag/@tanstack/redact@0.3.1"
+      ]
+    },
+    {
       "id": "github:theclaymethod/unslop",
       "identity": {
         "aliases": [],
@@ -46242,6 +49092,128 @@
         "https://raw.githubusercontent.com/thedotmack/claude-mem/79d33254e5570b43175c639c2a2ce58bd1e221b9/package.json",
         "https://github.com/thedotmack/claude-mem/releases.atom",
         "https://github.com/thedotmack/claude-mem/releases/tag/v16.0.3"
+      ]
+    },
+    {
+      "id": "github:thesysdev/openui",
+      "identity": {
+        "aliases": [],
+        "name": "openui",
+        "owner": "thesysdev",
+        "url": "https://github.com/thesysdev/openui"
+      },
+      "project": {
+        "name": "OpenUI",
+        "kind": "framework",
+        "summary": "A generative UI framework that streams model-produced component descriptions into web and native renderers.",
+        "best_for": [
+          "Teams rendering structured model responses across several platforms"
+        ]
+      },
+      "classification": {
+        "ecosystems": [],
+        "primary_category": "frontend-and-ui",
+        "technologies": [
+          "typescript",
+          "react",
+          "vue",
+          "svelte",
+          "angular"
+        ],
+        "topics": [
+          "generative-ui",
+          "ui-components",
+          "frontend-development",
+          "mobile-development",
+          "llms"
+        ],
+        "use_cases": [
+          "design-interfaces",
+          "build-ai-products"
+        ]
+      },
+      "key_features": [
+        "Define a component vocabulary",
+        "Parse OpenUI Lang incrementally",
+        "Render web, mobile or messaging interfaces"
+      ],
+      "usage": {
+        "interfaces": [
+          "sdk",
+          "cli"
+        ],
+        "installation": [
+          "Scaffold with the OpenUI CLI or install runtime packages"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "TypeScript"
+        ],
+        "notable_components": [
+          "OpenUI Lang"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": null
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": null,
+        "latest_release_at": null
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2024-12-02T10:40:06Z",
+        "default_branch": "main",
+        "description": "The Open Standard for Generative UI",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 1772,
+        "homepage": "https://www.openui.com",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 248,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-11T11:42:51Z",
+        "stars": 22895,
+        "topics": [
+          "ag-ui",
+          "agent",
+          "agents",
+          "ai",
+          "generative-ui",
+          "javascript",
+          "langchain",
+          "llm",
+          "mastra",
+          "react"
+        ],
+        "updated_at": "2026-12-12T09:04:54Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "d347e541969ff2757e9f699977e5177bbfa3eb97",
+        "bundle_collected_at": "2026-12-12T09:06:29.043Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Shared output conventions separate generation from platform rendering."
+      ],
+      "caveats": [
+        "Packages ship independently. The 1.3.0 tag covers Swift and dashboard-library 1.2.0 is a component, not a framework-wide version."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/thesysdev/openui/d347e541969ff2757e9f699977e5177bbfa3eb97/README.md",
+        "https://raw.githubusercontent.com/thesysdev/openui/d347e541969ff2757e9f699977e5177bbfa3eb97/LICENSE",
+        "https://raw.githubusercontent.com/thesysdev/openui/d347e541969ff2757e9f699977e5177bbfa3eb97/package.json",
+        "https://github.com/thesysdev/openui/releases.atom"
       ]
     },
     {
@@ -47640,6 +50612,121 @@
         "https://github.com/trycua/cua/releases.atom",
         "https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.3",
         "https://raw.githubusercontent.com/trycua/cua/cee1e4e7b6382e59dc8bd7622863ba9e1099df78/libs/cua-spacesd/Cargo.toml"
+      ]
+    },
+    {
+      "id": "github:tursodatabase/turso",
+      "identity": {
+        "aliases": [],
+        "name": "turso",
+        "owner": "tursodatabase",
+        "url": "https://github.com/tursodatabase/turso"
+      },
+      "project": {
+        "name": "Turso Database",
+        "kind": "library",
+        "summary": "An embedded Rust SQL database with a SQLite-compatible frontend and an experimental Postgres frontend.",
+        "best_for": [
+          "Application developers embedding a SQL engine in their own process"
+        ]
+      },
+      "classification": {
+        "ecosystems": [],
+        "primary_category": "data-and-processing",
+        "technologies": [
+          "rust",
+          "sqlite"
+        ],
+        "topics": [
+          "databases",
+          "local-first",
+          "search",
+          "backend-development"
+        ],
+        "use_cases": [
+          "manage-data",
+          "build-backend-services"
+        ]
+      },
+      "key_features": [
+        "Compile SQL to virtual-machine bytecode",
+        "Work with SQLite files",
+        "Run exact vector searches through the engine"
+      ],
+      "usage": {
+        "interfaces": [
+          "sdk",
+          "cli"
+        ],
+        "installation": [
+          "Install the Turso CLI or use a language binding"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "Rust"
+        ],
+        "notable_components": [
+          "SQLite file format"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": null
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v0.8.4",
+        "latest_release_at": "2026-11-20"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2023-08-26T09:21:36Z",
+        "default_branch": "main",
+        "description": "A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of databases.",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 1605,
+        "homepage": "",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 2149,
+        "primary_language": "Rust",
+        "pushed_at": "2026-12-12T05:49:54Z",
+        "stars": 25536,
+        "topics": [
+          "database",
+          "embedded-database",
+          "sql",
+          "sqlite3",
+          "webassembly"
+        ],
+        "updated_at": "2026-12-12T08:44:12Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "66a4f01b610c95259c269d14b873bbb9e3aae221",
+        "bundle_collected_at": "2026-12-12T09:06:28.973Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Bindings expose the embedded engine to several languages."
+      ],
+      "caveats": [
+        "Postgres dialect and wire support are experimental. The 0.9 prereleases and Go binding tags are not stable engine releases."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/tursodatabase/turso/66a4f01b610c95259c269d14b873bbb9e3aae221/README.md",
+        "https://raw.githubusercontent.com/tursodatabase/turso/66a4f01b610c95259c269d14b873bbb9e3aae221/LICENSE.md",
+        "https://raw.githubusercontent.com/tursodatabase/turso/66a4f01b610c95259c269d14b873bbb9e3aae221/Cargo.toml",
+        "https://raw.githubusercontent.com/tursodatabase/turso/66a4f01b610c95259c269d14b873bbb9e3aae221/pyproject.toml",
+        "https://github.com/tursodatabase/turso/releases.atom",
+        "https://github.com/tursodatabase/turso/releases/tag/v0.8.4"
       ]
     },
     {
@@ -49213,6 +52300,111 @@
       ]
     },
     {
+      "id": "github:vercel-labs/fx",
+      "identity": {
+        "aliases": [],
+        "name": "fx",
+        "owner": "vercel-labs",
+        "url": "https://github.com/vercel-labs/fx"
+      },
+      "project": {
+        "name": "fx",
+        "kind": "application",
+        "summary": "A terminal-oriented coding agent written in Zig with a reusable core for scripts, editors and JavaScript apps.",
+        "best_for": [
+          "Developers embedding coding tasks into command-line and editor workflows"
+        ]
+      },
+      "classification": {
+        "ecosystems": [],
+        "primary_category": "coding-agents",
+        "technologies": [],
+        "topics": [
+          "coding-agents",
+          "agent-protocols",
+          "context-engineering",
+          "automation"
+        ],
+        "use_cases": [
+          "improve-developer-workflow"
+        ]
+      },
+      "key_features": [
+        "Run one-shot requests from scripts",
+        "Resume sessions and compact older context",
+        "Connect editors over ACP or embed libfx"
+      ],
+      "usage": {
+        "interfaces": [
+          "cli",
+          "sdk",
+          "ide"
+        ],
+        "installation": [
+          "Native installer for macOS or Linux"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "Zig"
+        ],
+        "notable_components": [
+          "ACP",
+          "libfx"
+        ]
+      },
+      "license": {
+        "spdx": "Apache-2.0",
+        "name": "Apache License 2.0",
+        "notes": null
+      },
+      "status": {
+        "lifecycle": "experimental",
+        "archived": false,
+        "latest_release": "v0.0.20",
+        "latest_release_at": "2026-12-09"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2026-08-11T08:57:04Z",
+        "default_branch": "main",
+        "description": "Unix like coding agent",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 505,
+        "homepage": "https://fx.sh",
+        "latest_release": null,
+        "license_spdx": "Apache-2.0",
+        "open_issues": 563,
+        "primary_language": "Zig",
+        "pushed_at": "2026-12-12T09:03:48Z",
+        "stars": 4315,
+        "topics": [],
+        "updated_at": "2026-12-12T08:58:43Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "eb5c907290e89eb0cde3a203da6301bd7c9c5283",
+        "bundle_collected_at": "2026-12-12T09:06:31.095Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "A native binary supports interactive and scripted use without a separate language runtime."
+      ],
+      "caveats": [
+        "The project is experimental. The documented native installer targets macOS and Linux on x86_64 or arm64."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/vercel-labs/fx/eb5c907290e89eb0cde3a203da6301bd7c9c5283/README.md",
+        "https://raw.githubusercontent.com/vercel-labs/fx/eb5c907290e89eb0cde3a203da6301bd7c9c5283/LICENSE",
+        "https://github.com/vercel-labs/fx/releases.atom",
+        "https://github.com/vercel-labs/fx/releases/tag/v0.0.20"
+      ]
+    },
+    {
       "id": "github:vercel-labs/native",
       "identity": {
         "aliases": [],
@@ -49845,6 +53037,117 @@
         "https://raw.githubusercontent.com/vitejs/vite/3567471998e3da315675086f44368e266c9c0e33/packages/vite/package.json",
         "https://raw.githubusercontent.com/vitejs/vite/3567471998e3da315675086f44368e266c9c0e33/packages/create-vite/package.json",
         "https://github.com/vitejs/vite/releases.atom"
+      ]
+    },
+    {
+      "id": "github:voidzero-dev/void",
+      "identity": {
+        "aliases": [],
+        "name": "void",
+        "owner": "voidzero-dev",
+        "url": "https://github.com/voidzero-dev/void"
+      },
+      "project": {
+        "name": "Void",
+        "kind": "framework",
+        "summary": "A Vite-based SDK and deployment toolkit for building full-stack applications on Cloudflare Workers with resource provisioning and rollback support.",
+        "best_for": [
+          "Teams deploying typed web applications and managing shared Cloudflare environments"
+        ]
+      },
+      "classification": {
+        "ecosystems": [],
+        "primary_category": "infrastructure-and-ops",
+        "technologies": [
+          "typescript",
+          "nodejs"
+        ],
+        "topics": [
+          "deployment",
+          "cloud",
+          "backend-development",
+          "frontend-development",
+          "devops"
+        ],
+        "use_cases": [
+          "build-web-applications",
+          "ship-and-operate-software"
+        ]
+      },
+      "key_features": [
+        "Define file-based API routes",
+        "Provision resources and apply migrations",
+        "Inspect logs and roll back deployments"
+      ],
+      "usage": {
+        "interfaces": [
+          "cli",
+          "sdk",
+          "web"
+        ],
+        "installation": [
+          "Install void as a development dependency and initialize the project"
+        ],
+        "setup": "moderate"
+      },
+      "technology": {
+        "languages": [
+          "TypeScript"
+        ],
+        "notable_components": [
+          "Vite",
+          "Cloudflare Workers"
+        ]
+      },
+      "license": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "notes": null
+      },
+      "status": {
+        "lifecycle": "active",
+        "archived": false,
+        "latest_release": "v1.14.0",
+        "latest_release_at": "2026-12-09"
+      },
+      "github": {
+        "archived": false,
+        "created_at": "2026-02-23T04:37:21Z",
+        "default_branch": "main",
+        "description": "Build with Vite. Deploy with Void.",
+        "disabled": false,
+        "fetched_at": "2026-12-12T09:05:32.297Z",
+        "fork": false,
+        "forks": 92,
+        "homepage": "https://void.cloud",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 59,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-12T08:48:39Z",
+        "stars": 770,
+        "topics": [],
+        "updated_at": "2026-12-12T05:20:28Z"
+      },
+      "research": {
+        "state": "complete",
+        "source_commit": "b4314e2a3748263403af8c4731a922a73aa301de",
+        "bundle_collected_at": "2026-12-12T09:06:34.302Z",
+        "researched_at": "2026-12-12T09:10:37.493Z",
+        "confidence": "high"
+      },
+      "strengths": [
+        "Typed application APIs and resource deployment share a toolchain."
+      ],
+      "caveats": [
+        "Deployment targets Cloudflare Workers and requires access to the relevant account. The shared platform is a separate setup."
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/voidzero-dev/void/b4314e2a3748263403af8c4731a922a73aa301de/README.md",
+        "https://raw.githubusercontent.com/voidzero-dev/void/b4314e2a3748263403af8c4731a922a73aa301de/LICENSE",
+        "https://raw.githubusercontent.com/voidzero-dev/void/b4314e2a3748263403af8c4731a922a73aa301de/package.json",
+        "https://github.com/voidzero-dev/void/releases.atom",
+        "https://github.com/voidzero-dev/void/releases/tag/v1.14.0"
       ]
     },
     {

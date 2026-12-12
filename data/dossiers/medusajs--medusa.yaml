@@ -1,0 +1,60 @@
+schema_version: 3
+repository_id: github:medusajs/medusa
+research:
+  state: complete
+  source_commit: 8324aabec6ed9befe10203d327111e259c263533
+  bundle_collected_at: 2026-12-12T09:06:19.919Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: backend-and-services
+  topics:
+    - ecommerce
+    - backend-development
+    - payments
+    - api-development
+  ecosystems: []
+project:
+  name: Medusa
+  kind: framework
+  summary: A modular commerce backend and framework for custom stores, marketplaces and order workflows with reusable cart and payment modules.
+  best_for:
+    - Teams assembling commerce services without writing cart and order logic from scratch
+key_features:
+  - Manage products and carts
+  - Expose store and admin APIs
+  - Extend commerce modules with workflows
+usage:
+  interfaces:
+    - api
+    - web
+    - cli
+    - sdk
+  installation:
+    - Create a project with create-medusa-app and PostgreSQL
+  setup: moderate
+technology:
+  languages:
+    - TypeScript
+  notable_components:
+    - Node.js
+    - PostgreSQL
+license:
+  spdx: null
+  name: MIT core with Enterprise Edition exclusions
+  notes: Enterprise materials are identified separately in ENTERPRISE-LICENSE.md.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v2.23.2
+  latest_release_at: 2026-12-03
+strengths:
+  - A generated server and admin dashboard provide a starting point for custom storefronts.
+caveats:
+  - Local scaffolding requires Node.js 22.22.0 or later and PostgreSQL. Enterprise packages have separate terms.
+sources:
+  - https://raw.githubusercontent.com/medusajs/medusa/8324aabec6ed9befe10203d327111e259c263533/README.md
+  - https://raw.githubusercontent.com/medusajs/medusa/8324aabec6ed9befe10203d327111e259c263533/LICENSE
+  - https://raw.githubusercontent.com/medusajs/medusa/8324aabec6ed9befe10203d327111e259c263533/package.json
+  - https://github.com/medusajs/medusa/releases.atom
+  - https://github.com/medusajs/medusa/releases/tag/v2.23.2

@@ -2,14 +2,14 @@
 
 # Automation and Tools
 
-[Back to the main catalog](../README.md) | **12 repositories**
+[Back to the main catalog](../README.md) | **13 repositories**
 
 ## Topics in this category
 
-- [AI Agents](../topics/ai-agents.md) (9)
+- [AI Agents](../topics/ai-agents.md) (10)
 - [Authentication](../topics/authentication.md) (1)
 - [Automation](../topics/automation.md) (4)
-- [Browser Automation](../topics/browser-automation.md) (8)
+- [Browser Automation](../topics/browser-automation.md) (9)
 - [Coding Agents](../topics/coding-agents.md) (1)
 - [Computer Use](../topics/computer-use.md) (5)
 - [Containers](../topics/containers.md) (2)
@@ -17,10 +17,11 @@
 - [Developer Productivity](../topics/developer-productivity.md) (1)
 - [Document Processing](../topics/document-processing.md) (2)
 - [LLMs](../topics/llms.md) (2)
+- [Local Models](../topics/local-models.md) (1)
 - [Machine Learning](../topics/machine-learning.md) (1)
 - [MCP](../topics/mcp.md) (6)
 - [Mobile Development](../topics/mobile-development.md) (1)
-- [Multi Provider](../topics/multi-provider.md) (2)
+- [Multi Provider](../topics/multi-provider.md) (3)
 - [Multimodal](../topics/multimodal.md) (1)
 - [Observability](../topics/observability.md) (1)
 - [Open Source](../topics/open-source.md) (5)
@@ -264,6 +265,29 @@ A Model Context Protocol server that lets LLM clients automate web pages through
   - Uses structured Playwright accessibility snapshots for browser interaction
   - Exposes browser automation through MCP to compatible clients
   - Supports device emulation, persistent or isolated profiles, and remote CDP connections
+
+<a id="repo-nanobrowser--nanobrowser"></a>
+
+## [Nanobrowser](https://github.com/nanobrowser/nanobrowser)
+
+A browser extension that carries out natural-language tasks in the current signed-in browser session.
+
+- **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-nanobrowser--nanobrowser)
+- **Topics:** [Browser Automation](../topics/browser-automation.md#repo-nanobrowser--nanobrowser) | [AI Agents](../topics/ai-agents.md#repo-nanobrowser--nanobrowser) | [Local Models](../topics/local-models.md#repo-nanobrowser--nanobrowser) | [Multi Provider](../topics/multi-provider.md#repo-nanobrowser--nanobrowser)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Web
+- **Ecosystems:** Ollama
+- **Best for:** People automating multi-tab tasks in Chrome or Edge
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 14,534
+
+**Key features**
+
+  - Read and navigate pages from a side panel
+  - Request confirmation for consequential actions
+  - Save results as CSV or Markdown
 
 <a id="repo-trycua--cua"></a>
 

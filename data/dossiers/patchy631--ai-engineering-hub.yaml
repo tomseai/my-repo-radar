@@ -1,0 +1,59 @@
+schema_version: 3
+repository_id: github:patchy631/ai-engineering-hub
+research:
+  state: complete
+  source_commit: 042aeb5067384981eeba6a07fa882f436bb1660d
+  bundle_collected_at: 2026-12-12T09:06:22.008Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: learning-and-reference
+  topics:
+    - learning
+    - tutorials
+    - llms
+    - ai-agents
+    - mcp
+    - local-models
+    - machine-learning
+  ecosystems:
+    - ollama
+project:
+  name: AI Engineering Hub
+  kind: guide
+  summary: A collection of practical AI tutorials and example projects covering retrieval, fine-tuning and agent applications.
+  best_for:
+    - Developers learning by adapting runnable examples
+key_features:
+  - Browse projects by difficulty
+  - Study retrieval with LlamaIndex and Ollama
+  - Explore fine-tuning and MCP examples
+usage:
+  interfaces: []
+  installation:
+    - Select a project and follow its notebook or project setup
+  setup: moderate
+technology:
+  languages:
+    - Python
+    - Jupyter Notebook
+  notable_components:
+    - Jupyter
+    - Ollama
+license:
+  spdx: MIT
+  name: MIT License
+  notes: null
+status:
+  lifecycle: active
+  archived: false
+  latest_release: null
+  latest_release_at: null
+strengths:
+  - Readers can start with one small project rather than setting up the entire collection.
+caveats:
+  - Dependencies and provider requirements vary by example. No release appears in the retained feed.
+sources:
+  - https://raw.githubusercontent.com/patchy631/ai-engineering-hub/042aeb5067384981eeba6a07fa882f436bb1660d/README.md
+  - https://raw.githubusercontent.com/patchy631/ai-engineering-hub/042aeb5067384981eeba6a07fa882f436bb1660d/LICENSE
+  - https://github.com/patchy631/ai-engineering-hub/releases.atom

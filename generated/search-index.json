@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "catalog_schema_version": 2,
-  "count": 383,
+  "count": 410,
   "entries": [
     {
       "id": "github:0xtbug/zero-limit",
@@ -489,6 +489,42 @@
       "text": "agegr pi-web pi-web application a local web interface for the pi coding agent that reuses pi sessions and configuration while adding project browsing, git diffs, worktrees, and model setup. pi users who prefer a browser workspace over a terminal-only interface developers managing pi sessions, files, diffs, and worktrees from one local ui agent-workspaces coding-agents agent-development-environments git worktrees local-first multi-provider pi pi build-ai-products improve-developer-workflow typescript nextjs nodejs resumes, branches, exports, and deletes existing pi sessions browses project files and renders git diffs and file previews switches git worktrees and configures providers, models, plugins, and skills shares pi configuration and session files instead of creating a separate store web npx @agegr/pi-web@latest global npm package typescript next.js pi coding agent git worktrees mit mit license adds visual session and repository controls without replacing pi's local state binds to loopback by default for a simple local workflow requires node.js 22.19 or newer and an existing pi-compatible environment remote exposure should use a password plus https or a private network because the agent can execute privileged actions web ui for the pi coding agent"
     },
     {
+      "id": "github:Agenta-AI/agenta",
+      "name": "Agenta",
+      "owner": "Agenta-AI",
+      "url": "https://github.com/Agenta-AI/agenta",
+      "category": "agent-workspaces",
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "automation",
+        "self-hosted",
+        "multi-provider",
+        "local-models"
+      ],
+      "ecosystems": [
+        "ollama"
+      ],
+      "interfaces": [
+        "web"
+      ],
+      "kind": "application",
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "technologies": [
+        "typescript",
+        "python"
+      ],
+      "license": "MIT core with separate terms",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 4992,
+      "text": "agenta-ai agenta agenta application a shared workspace for building specialized agents through conversation and running recurring team tasks. teams automating work across messaging and business apps agent-workspaces agent-orchestration ai-agents automation self-hosted multi-provider local-models ollama ollama run-personal-or-team-tools typescript python connect apps and refine instructions through feedback trigger runs on schedules or app events inspect run history and resume a session web agenta cloud or self-hosted deployment typescript python ollama slack mit core with separate terms teams can share an agent and use it from slack, whatsapp or telegram. connected apps need authorization; self-hosting also requires configuring model access. agenta is a workspace where you and your team build agents and automations. agent-builder agent-observability agent-orchestration agent-workspace agentic-ai ai-agent ai-agents ai-automation ai-company-os ai-coworker ai-skills-manager ai-workflow-automation ai-workflow-automation-agent ai-workflow-builder company-brain company-os harness open-source self-hosted workflow-automation"
+    },
+    {
       "id": "github:agentscope-ai/agentscope",
       "name": "AgentScope",
       "owner": "agentscope-ai",
@@ -863,6 +899,38 @@
       "confidence": "high",
       "stars": 14623,
       "text": "andymik90 aperant aperant application an electron desktop application for planning, executing, and validating parallel ai coding tasks in isolated git worktrees, with a visual task board, agent terminals, review loops, and project-management integrations. claude code users running parallel implementation tasks in git repositories developers who prefer a visual desktop workflow for autonomous coding sessions agent-workspaces ai-agents coding-agents multi-agent parallel-agents worktrees git task-planning testing improve-developer-workflow typescript autonomous task planning, implementation, and validation workflows up to twelve parallel agent terminals and git-worktree isolation built-in quality assurance and ai-assisted merge-conflict resolution kanban task board and real-time agent-progress monitoring codebase insights, ideation, roadmap, and changelog features github, gitlab, and linear integrations desktop official windows, macos, or linux download build from source typescript react electron electron vite model context protocol sdk git worktrees agpl-3.0 gnu affero general public license v3.0 brings planning, parallel execution, validation, and git worktree isolation into one desktop workflow provides native desktop builds for windows, macos, and linux documents an explicit stable release alongside beta maintenance builds the stable 2.x desktop app is in maintenance mode while the planned 3.0 rebuild occurs in a separate repository code pull requests against the current repository are paused during the 3.0 rebuild the documented workflow requires a claude pro or max subscription, the claude code cli, and a git repository the newest feed entry is v2.8.0-beta.6; v2.7.6 is retained as the readme-designated stable release autonomous multi-session ai coding"
+    },
+    {
+      "id": "github:anomalyco/hex",
+      "name": "Hex",
+      "owner": "anomalyco",
+      "url": "https://github.com/anomalyco/hex",
+      "category": "productivity-and-content",
+      "topics": [
+        "speech-to-text",
+        "local-first",
+        "local-models",
+        "mcp"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "desktop",
+        "cli",
+        "agent-integration"
+      ],
+      "kind": "application",
+      "languages": [
+        "Rust"
+      ],
+      "technologies": [
+        "rust"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 10422,
+      "text": "anomalyco hex hex application a local dictation app that transcribes speech on the device and inserts text into the active application. people dictating across desktop apps without a hosted transcription service productivity-and-content speech-to-text local-first local-models mcp run-personal-or-team-tools rust hold or tap a shortcut to dictate search past dictations and paste the last result again record and transcribe meetings when enabled desktop cli agent-integration desktop download for macos, windows or linux rust parakeet mcp mit mit license the downloaded model can keep transcribing without a network connection. initial setup downloads a model. meeting recording is off by default and labs features are experimental. local voice dictation for mac, windows and linux dictation linux local-first macos mcp meeting-transcription offline open-source parakeet rust speech-recognition speech-to-text voice-control voice-dictation whisper"
     },
     {
       "id": "github:anomalyco/openauth",
@@ -1416,6 +1484,44 @@
       "text": "benjitaylor agentation agentation library a react visual-feedback library that lets users annotate page elements and copy structured selectors, positions, and context for ai coding agents. react teams giving precise visual feedback to an ai coding agent turning ui review notes into references that can be located in source code context-and-memory coding-agents frontend-development mcp improve-developer-workflow typescript react click-to-annotate elements with automatic selector identification text, multi-element, and area annotations, including open shadow roots and same-origin iframes pauses supported css animations, web animations, and videos to capture interface states markdown output containing selectors, positions, and context dark and light toolbar themes supports direct annotation sync through the separately versioned mcp package and a local http endpoint cli agent-integration sdk npm development dependency build from source with pnpm separate agentation-mcp package for live sync typescript react model context protocol sqlite polyform shield license 1.0.0 gives coding agents concrete selectors and page context instead of ambiguous prose supports element, text, multi-element, and area-level feedback keeps the shipped react component free of runtime dependencies the library is react-only and requires react 18 or later the readme states that mobile browsers are not supported the polyform shield license prohibits competing uses and is not a permissive open-source license the widget and mcp package are independently versioned. widget v3.1.2 appears as a git tag, while v3.1.0 is the latest published github release. the visual feedback tool for agents. ai design tools ui"
     },
     {
+      "id": "github:bergside/typeui",
+      "name": "TypeUI",
+      "owner": "bergside",
+      "url": "https://github.com/bergside/typeui",
+      "category": "frontend-and-ui",
+      "topics": [
+        "design-systems",
+        "frontend-development",
+        "agent-skills",
+        "mcp",
+        "prompt-engineering"
+      ],
+      "ecosystems": [
+        "codex",
+        "cline",
+        "opencode",
+        "openclaw",
+        "hermes-agent"
+      ],
+      "interfaces": [
+        "agent-integration",
+        "cli"
+      ],
+      "kind": "skill-or-plugin",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 2308,
+      "text": "bergside typeui typeui skill-or-plugin a collection of design skills, prompts and mcp tooling for generating interfaces with coding agents. developers supplying design constraints to an agent before generating layouts frontend-and-ui design-systems frontend-development agent-skills mcp prompt-engineering codex cline opencode openclaw hermes-agent codex cline opencode openclaw hermes agent design-interfaces build-web-applications typescript select design systems retrieve layout prompts via mcp install guidance on typography, spacing and contrast agent-integration cli agent plugin or typeui cli typescript mcp mit mit license reusable guidance can carry a consistent visual direction across prompts. the mit grant covers the cli and public registry; pro content is a separate offering. build better ui with ai agent-skills ai ai-tools claude-design cli codex design design-md design-system design-tools gemini gemini-cli-extension google-stitch skills terminal ui"
+    },
+    {
       "id": "github:BerriAI/litellm",
       "name": "LiteLLM",
       "owner": "BerriAI",
@@ -1848,6 +1954,44 @@
       "confidence": "medium",
       "stars": 7738,
       "text": "builderio agent-native agent-native framework a typescript framework for building agent-centric applications whose actions can be exposed through ui, agent, http, mcp, a2a, and cli surfaces. teams building a customizable agent application rather than a standalone coding agent projects that want one action definition shared by application and agent interfaces agent-frameworks ai-agents agent-frameworks mcp agent-protocols build-ai-products build-web-applications build-backend-services typescript defines reusable actions with a schema and run function for multiple application surfaces includes an agent runtime with chat, tools, skills, memory, jobs, observability, and handoffs supports drizzle-compatible sql databases and nitro-compatible hosting provides reusable toolkit building blocks for collaboration, sharing, settings, teams, and observability includes templates and a create command for starting a local application cli web agent-integration api npx @agent-native/core@latest create my-app pnpm install and pnpm dev in the generated application typescript @agent-native/core drizzle-supported sql databases nitro-compatible hosts pnpm workspaces mit mit license shares one action model across human-facing and agent-facing application surfaces combines agent-runtime facilities with scaffolding and reusable application toolkits documents a direct local starter workflow rather than requiring manual framework assembly this is a framework and template collection, so teams still own the application's model, authentication, data, and deployment choices the retained release feed contains desktop and clips nightlies, including agent-native nightly v0.1.150-nightly.458; the core package manifest reports 0.231.0, but this does not establish a published stable framework release the retained root package requires node.js 22.22 or newer and pnpm, while project setup needs additional application-specific configuration a framework for building agentic apps agent-framework agent-native agentic-ai agents ai ai-agents framework generative-ui mcp open-source react typescript"
+    },
+    {
+      "id": "github:builderz-labs/mission-control",
+      "name": "Mission Control",
+      "owner": "builderz-labs",
+      "url": "https://github.com/builderz-labs/mission-control",
+      "category": "agent-workspaces",
+      "topics": [
+        "agent-orchestration",
+        "multi-agent",
+        "observability",
+        "cost-management",
+        "self-hosted"
+      ],
+      "ecosystems": [
+        "openclaw",
+        "claude-code",
+        "codex"
+      ],
+      "interfaces": [
+        "web"
+      ],
+      "kind": "application",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "nodejs",
+        "sqlite",
+        "docker"
+      ],
+      "license": "MIT",
+      "lifecycle": "experimental",
+      "archived": false,
+      "confidence": "high",
+      "stars": 6569,
+      "text": "builderz-labs mission-control mission control application a self-hosted operations dashboard for assigning tasks to agent runtimes and reviewing their runs and spend. operators coordinating several coding agents agent-workspaces agent-orchestration multi-agent observability cost-management self-hosted openclaw claude-code codex openclaw claude code codex run-personal-or-team-tools typescript nodejs sqlite docker dispatch tasks inspect failed runs track spending in a sqlite-backed dashboard web docker compose or node.js 22+ and pnpm typescript sqlite node.js mit mit license different agent runtimes can share one operator view. the project labels itself alpha; configuration and database schemas may change between releases. self-hosted control plane for ai agents: dispatch tasks, review runs, track spend, and operate openclaw, claude code, codex, and other runtimes. agent-observability agent-operations agent-orchestration ai-agents claude-code codex developer-tools mcp nextjs open-source openclaw self-hosted sqlite task-management typescript"
     },
     {
       "id": "github:BurntSushi/ripgrep",
@@ -3221,6 +3365,42 @@
       "text": "copilotkit openintelligentui github:copilotkit/opengenerativeui open intelligent ui template an open-source copilotkit and ag-ui chat application that can answer with text, native components, or generated interactive tools and visualizations for the current conversation. developers exploring agent-generated interactive interfaces in a next.js application teams adapting copilotkit and langgraph patterns for stateful generative ui frontend-and-ui ai-agents generative-ui mcp tool-use visualization langgraph langgraph design-interfaces build-ai-products nextjs python streams free-form html and svg widgets into a sandboxed iframe registers agent-rendered react components, browser-side tools, tool renderers, and human-in-the-loop ui runs a next.js frontend with a python fastapi/langgraph agent service includes an optional mcp server exposing skills, prompts, and a document-assembly tool web agent-integration git clone make setup render blueprint deployment typescript python next.js copilotkit langgraph fastapi model context protocol mit mit license demonstrates both constrained react components and free-form sandboxed generative ui in one codebase documents local development, deployment, architecture, state synchronization, and mcp integration includes explicit human-in-the-loop and browser-side tool patterns for interactive agents running the full example requires node.js, pnpm, python, and uv it is a showcase/template rather than a standalone reusable framework package the default agent requires an openai api key and the jev router requires a typesafe api key; both can be supplied for a browser session the github release feed contains no entries, so no project release can be established example visualizations are illustrative; launch verification requires a real provider smoke test open-source generative ui framework agent-native agentic-ai agentic-visualization agents ai-agents ai-copilot ai-visualization assistant-chat-bots copilot generative-ui javascript llm open-source typescript visualization"
     },
     {
+      "id": "github:Cygnux-Labs/Tracekit",
+      "name": "Tracekit",
+      "owner": "Cygnux-Labs",
+      "url": "https://github.com/Cygnux-Labs/Tracekit",
+      "category": "security-and-safety",
+      "topics": [
+        "agent-governance",
+        "policy-enforcement",
+        "tracing",
+        "security",
+        "ai-agents"
+      ],
+      "ecosystems": [
+        "claude-code",
+        "codex"
+      ],
+      "interfaces": [
+        "cli",
+        "agent-integration",
+        "sdk"
+      ],
+      "kind": "application",
+      "languages": [
+        "Python"
+      ],
+      "technologies": [
+        "python"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 1014,
+      "text": "cygnux-labs tracekit tracekit application an agent audit toolkit that checks tool calls against policy and records signed evidence of execution. teams needing reviewable records of agent actions security-and-safety agent-governance policy-enforcement tracing security ai-agents claude-code codex claude code codex secure-software improve-developer-workflow python review coding-agent sessions request approval for flagged calls verify signed records offline cli agent-integration sdk install tracekit-ai with pip or use uv python signed audit log mit mit license independent witnesses can cosign the append-only record. reviewing historical sessions is distinct from enforcing policy on live calls. witness-backed checks require a witness. tracekit records what your ai agents do, decides each tool call before it runs, and gives you a signed record anyone can verify offline: tamper-evident tracing, policy gates and cross-checks for ai agents. agent-observability agent-security ai-agents ai-safety audit-log audit-trail certificate-transparency claude-code claude-code-hooks guardrails langchain langgraph llm-security mcp model-context-protocol observability openai-agents provenance tamper-evident transparency-log"
+    },
+    {
       "id": "github:dair-ai/Prompt-Engineering-Guide",
       "name": "Prompt Engineering Guide",
       "owner": "dair-ai",
@@ -4223,6 +4403,36 @@
       "text": "evilmartians agent-prism agentprism library an alpha react component library for exploring ai-agent traces as hierarchical timelines, using adapters that normalize opentelemetry and langfuse data. react teams building custom trace viewers for ai-agent debugging developers who need to inspect llm calls, tool executions, and workflow spans llm-observability ai-agents observability ui-components llms build-ai-products design-interfaces test-software typescript react supplies a full traceviewer with trace list, span tree, search, detail panel, and responsive layouts provides composable tracelist, treeview, and detailsview components for custom layouts normalizes opentelemetry and langfuse data through adapters and shared trace types recognizes opentelemetry genai, openinference, standard opentelemetry, and custom attributes web sdk npx degit evilmartians/agent-prism/packages/ui/src/components src/components/agent-prism npm install @evilmartians/agent-prism-data @evilmartians/agent-prism-types typescript react tailwind css opentelemetry langfuse storybook mit mit license gives a complete viewer for fast adoption while allowing individual components to be composed into a custom ui handles two common trace formats and documents its normalized input shape includes semantic theme tokens and responsive desktop and mobile viewer layouts the readme explicitly labels the library alpha and warns that apis may change ui source is copied into the consuming project, and the readme requires react 19+, tailwind css 3, and typescript the github release feed contains no entries, so no primary-project release can be established react components for visualizing traces from ai agents ai-agents ai-monitoring component-library developer-tools distributed-tracing generative-ai langchain llm llm-observability monitoring observability open-source opentelemetry react react-components tailwindcss trace-visualization tracing typescript ui-components"
     },
     {
+      "id": "github:evoiz/Agentic-Design-Patterns",
+      "name": "Agentic Design Patterns",
+      "owner": "evoiz",
+      "url": "https://github.com/evoiz/Agentic-Design-Patterns",
+      "category": "learning-and-reference",
+      "topics": [
+        "learning",
+        "tutorials",
+        "ai-agents",
+        "prompt-engineering",
+        "agent-orchestration"
+      ],
+      "ecosystems": [],
+      "interfaces": [],
+      "kind": "guide",
+      "languages": [
+        "Python",
+        "Jupyter Notebook"
+      ],
+      "technologies": [
+        "python"
+      ],
+      "license": "Book rights reserved; examples described as MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "medium",
+      "stars": 4243,
+      "text": "evoiz agentic-design-patterns agentic design patterns guide a reading and notebook collection accompanying antonio gulli’s guide to patterns for building agents. readers exploring agent design through chapter exercises learning-and-reference learning tutorials ai-agents prompt-engineering agent-orchestration learn-and-reference python read the collected book try prompt chaining examples explore chapter and appendix notebooks read the pdf or open chapter notebooks in jupyter python jupyter notebook jupyter book rights reserved; examples described as mit readers can move from a pattern description to a corresponding exercise. the readme reserves book rights and describes examples as mit, but the referenced license file is missing from the pinned tree."
+    },
+    {
       "id": "github:excalidraw/excalidraw",
       "name": "Excalidraw",
       "owner": "excalidraw",
@@ -4280,6 +4490,88 @@
       "confidence": "high",
       "stars": 6636,
       "text": "facundoolano software-papers papers for software engineers curated-list a curated, topic-organized reading list of accessible papers for software engineering students and practitioners, spanning programming, design, systems, data, networking, security, operations, and related fields. building a guided reading path through influential software-engineering and computer-science papers finding concise primary and follow-up reading for a software practice topic learning-and-reference reference developer-productivity documentation databases security learn-and-reference topic-organized reading list covering programming, algorithms, software design, compilers, and project management systems sections for concurrency, operating systems, databases, networking, distributed systems, and operations additional coverage of cryptography, human-computer interaction, search, machine learning, and decentralized systems sources and meta-reading links for finding and reading technical papers explicit selection criteria favoring a short, approachable, freely available list with practical relevance browse readme.md on github open the linked papers and external reading resources markdown python topic-organized paper index readme generation check scheduled link-check workflow mit mit license curates a broad software-engineering reading path instead of an unbounded bibliography provides topical groupings with principal papers and related follow-up items publishes transparent selection criteria and automated readme/link checks this is a reference list, not a course, searchable paper database, or implementation library the list intentionally favors accessible and practical papers, so it is not comprehensive for any topic individual paper links and reuse rights are controlled by their external hosts or publishers the retained release feed has no entries, so no latest versioned project release can be established 📚 a curated list of papers for software engineers awesome-list computer-science papers research software-engineering"
+    },
+    {
+      "id": "github:FailproofAI/failproofai",
+      "name": "FailproofAI",
+      "owner": "FailproofAI",
+      "url": "https://github.com/FailproofAI/failproofai",
+      "category": "security-and-safety",
+      "topics": [
+        "policy-enforcement",
+        "agent-governance",
+        "agent-harnesses",
+        "observability",
+        "tracing"
+      ],
+      "ecosystems": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "hermes-agent"
+      ],
+      "interfaces": [
+        "cli",
+        "agent-integration",
+        "web"
+      ],
+      "kind": "application",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "rust",
+        "nodejs"
+      ],
+      "license": "MIT with Commons Clause",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 10554,
+      "text": "failproofai failproofai failproofai application a runtime policy and observability tool for finding agent failures and enforcing rules across harnesses. teams applying common controls to unattended agents security-and-safety policy-enforcement agent-governance agent-harnesses observability tracing claude-code codex cursor openclaw hermes-agent claude code codex cursor openclaw hermes agent secure-software improve-developer-workflow typescript rust nodejs capture execution history inspect failures in a dashboard apply shared rules through a policy api cli agent-integration web npm cli and harness connection typescript rust policy daemon mit with commons clause one policy model spans several coding-agent hosts. the documented onboarding connects to failproof cloud. review the commons clause before offering it commercially. observability and enforcement for ai agent harnesses. capture every run and runtime reliability with policy enforcement. agent-failure agent-harness agent-observability agent-reliability agent-tracing ai-agent claude-code codex enforcement evals guardrails hermes hooks llm llm-failures llm-observability npm-package observability openclaw reliability"
+    },
+    {
+      "id": "github:farion1231/cc-switch",
+      "name": "CC Switch",
+      "owner": "farion1231",
+      "url": "https://github.com/farion1231/cc-switch",
+      "category": "model-access",
+      "topics": [
+        "multi-provider",
+        "model-routing",
+        "mcp",
+        "agent-skills",
+        "prompt-engineering"
+      ],
+      "ecosystems": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "opencode",
+        "openclaw",
+        "hermes-agent",
+        "pi"
+      ],
+      "interfaces": [
+        "desktop"
+      ],
+      "kind": "application",
+      "languages": [
+        "Rust",
+        "TypeScript"
+      ],
+      "technologies": [
+        "rust",
+        "typescript"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 160634,
+      "text": "farion1231 cc-switch cc switch application a desktop manager for switching model providers and coordinating coding-tool settings across clients such as claude code and codex. developers maintaining several agent clients and provider profiles model-access multi-provider model-routing mcp agent-skills prompt-engineering claude-code codex gemini-cli opencode openclaw hermes-agent pi claude code codex gemini cli opencode openclaw hermes agent pi improve-developer-workflow rust typescript switch provider profiles sync mcp servers and skills to selected tools manage per-tool prompts desktop desktop release installer rust typescript mcp mit mit license shared provider settings reduce repeated edits across clients. prompts remain tool-specific and configuration support varies by client. a cross-platform desktop all-in-one assistant for claude code, codex, opencode,deepseek harness and more. only official website: ccswitch.io ai-tools claude-code codex deepseek-harness desktop-app grok grokbuild hermes kimi-code mcp open-source opencode pi provider-management rust skills skills-management tauri wsl-support"
     },
     {
       "id": "github:fastify/fastify",
@@ -5050,6 +5342,37 @@
       "text": "github copilot-cli-for-beginners github copilot cli for beginners guide a hands-on beginner course for github copilot cli that uses a python book collection application to teach terminal-based ai assistance, code review, test generation, debugging, custom agents, skills, and mcp servers. developers and students who are new to ai-assisted terminal workflows teams standardizing github copilot cli development and review practices learning-and-reference learning ai-agents coding-agents code-generation code-review testing debugging automation agent-skills mcp tutorials developer-productivity github-copilot github copilot learn-and-reference improve-developer-workflow eight progressive chapters from installation through complete feature workflows runnable terminal examples and assignments in every chapter a single python book collection application used throughout the learning path lessons for code review, debugging, and test generation chapters for specialized agents, automatically loaded skills, and mcp servers github codespaces launch option and a web-based learning hub version github codespaces clone or fork the repository web-based learning hub python javascript c# github copilot cli model context protocol github codespaces mit mit license provides a clear progressive path from installation to integrated workflows pairs concepts with runnable terminal examples and assignments covers practical custom-agent, skill, and mcp extensions beyond basic prompting requires a github account, copilot access, and familiarity with basic terminal commands the repository's sample code is designed for specific instructional output, and changes to that code are not accepted it teaches github copilot cli rather than providing a standalone local ai agent the retained release feed has no published release entries learn how to get started using the github copilot cli! ai-ready"
     },
     {
+      "id": "github:github/evals",
+      "name": "GitHub Copilot Evals",
+      "owner": "github",
+      "url": "https://github.com/github/evals",
+      "category": "llm-observability",
+      "topics": [
+        "evaluation",
+        "agent-skills",
+        "coding-agents",
+        "mcp",
+        "tracing"
+      ],
+      "ecosystems": [
+        "github-copilot"
+      ],
+      "interfaces": [
+        "ide",
+        "agent-integration",
+        "cli"
+      ],
+      "kind": "skill-or-plugin",
+      "languages": [],
+      "technologies": [],
+      "license": "GitHub Limited Use Source License 1.0",
+      "lifecycle": "experimental",
+      "archived": false,
+      "confidence": "high",
+      "stars": 37,
+      "text": "github evals github copilot evals skill-or-plugin a copilot plugin for repeatable tests of custom agents, skills and local mcp tools with saved traces for comparing runs. teams checking copilot customizations for regressions llm-observability evaluation agent-skills coding-agents mcp tracing github-copilot github copilot test-software improve-developer-workflow create checks from tasks run evaluations locally compare saved traces and expected versus observed results ide agent-integration cli install the eval plugin from the github marketplace source github copilot github limited use source license 1.0 saved runs make changes in behavior easier to examine. preview plugin 0.31.97 is marked prerelease, not a stable release. runs may consume credits and standalone plugin telemetry defaults on. explore, evaluate, and improve github copilot customizations with repeatable evals and saved results. agent-plugins ai copilot-plugins evals github-copilot"
+    },
+    {
       "id": "github:github/spec-kit",
       "name": "Spec Kit",
       "owner": "github",
@@ -5599,6 +5922,41 @@
       "confidence": "high",
       "stars": 88021,
       "text": "heygen-com hyperframes hyperframes framework a deterministic html and css video framework with a local cli, preview and rendering workflow, sdk, hosted execution options, and reusable skills for ai agents. developers generating videos from familiar web technologies agents automating repeatable product, explainer, caption, and motion-graphics videos document-and-media multimodal agent-skills web automation generative-ui design-interfaces build-ai-products typescript nodejs renders html, css, media, and seekable animations to mp4 deterministically provides init, preview, and render commands plus sdk and studio workflows bundles reusable agent skills for common video-production tasks supports local rendering and optional cloud or lambda execution cli web agent-integration sdk npx hyperframes init npm package typescript html and css renderer ffmpeg agent skill registry apache-2.0 apache license 2.0 uses standard web primitives while keeping frame output deterministic gives both humans and agents reusable local and hosted rendering paths local workflows require node.js 22 or newer and ffmpeg cloud rendering and some hosted workflows introduce separate service dependencies and costs ai video you can actually edit. hyperframes is a free, open-source ai video editor. describe any video and get a real project you can change down to the frame. ai ai-agents animation claude-code ffmpeg framework gsap html html-to-video mcp motion-graphics puppeteer rendering typescript video-editor"
+    },
+    {
+      "id": "github:heymrun/heym",
+      "name": "Heym",
+      "owner": "heymrun",
+      "url": "https://github.com/heymrun/heym",
+      "category": "agent-workspaces",
+      "topics": [
+        "agent-orchestration",
+        "automation",
+        "self-hosted",
+        "evaluation",
+        "mcp",
+        "cost-management"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "web",
+        "agent-integration"
+      ],
+      "kind": "application",
+      "languages": [
+        "Python"
+      ],
+      "technologies": [
+        "python",
+        "postgres",
+        "docker"
+      ],
+      "license": "MIT with Commons Clause",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 1807,
+      "text": "heymrun heym heym application a self-hosted visual runtime for coordinating agents and deterministic business workflows with approvals and retries. teams operating multi-step automations on their own infrastructure agent-workspaces agent-orchestration automation self-hosted evaluation mcp cost-management run-personal-or-team-tools build-ai-products python postgres docker compose agent and deterministic nodes pause for approvals or retry steps inspect run history and model costs web agent-integration docker compose and python 3 python postgresql docker compose mit with commons clause operators can inspect saved state alongside live execution. deployment involves postgresql, backend and frontend services. commercial redistribution is subject to the commons clause. build agentic systems. run them with confidence. orchestrate agents, automate business processes, inspect every execution, and keep humans in control. deploy heym on your own infrastructure(k8s - docker) a2a a2a-mcp a2a-server agentic-ai ai-agents ai-agents-framework ai-assistant automation coding-agent evals human-in-the-loop kubernetes mcp mcp-server mcp-servers mcp-tool no-code no-code-automation rag self-hosted"
     },
     {
       "id": "github:HKUDS/DeepTutor",
@@ -6229,6 +6587,41 @@
       "text": "jely2002 youtube-dl-gui open video downloader application a cross-platform desktop gui, also known as youtube-dl-gui, that uses yt-dlp to download video, audio, subtitles, and metadata from supported sites, offering format controls, playlists, queues, output templates, progress feedback, and desktop installers for windows, macos, and linux. people who prefer a desktop interface to yt-dlp's command line downloading selected media, playlists, captions, or metadata from supported sites productivity-and-content automation web open-source run-personal-or-team-tools rust vue video downloads or audio-only extraction through yt-dlp captions and metadata download when available from the selected source resolution, frame-rate, and mp4 or mkv output controls playlist downloads, custom filenames, and output-location templates queue balancing, progress feedback, notifications, and keyboard shortcuts app and yt-dlp automatic-update support for the normal release builds desktop github release installers and archives homebrew cask on macos winget on windows microsoft store build from source rust typescript tauri vue 3 yt-dlp agpl-3.0-or-later gnu affero general public license v3.0 or later makes common yt-dlp media and playlist workflows available without a command line provides native installers for windows, macos, and several linux package formats the current tauri, rust, and vue architecture includes update, notification, shortcut, and queue features site support, available formats, and download results depend on yt-dlp and the chosen source site users remain responsible for respecting copyright, access rules, and other applicable terms when downloading media the microsoft store build has slower update delivery and does not support automatic yt-dlp updates building from source requires both node.js and rust open video downloader - a cross-platform gui for youtube-dl made in rust with tauri and vue + typescript. cross-platform-gui downloader tailwind tauri vue youtube youtube-dl youtube-dl-gui ytdl"
     },
     {
+      "id": "github:JetBrains/thinkrail",
+      "name": "ThinkRail",
+      "owner": "JetBrains",
+      "url": "https://github.com/JetBrains/thinkrail",
+      "category": "agent-workspaces",
+      "topics": [
+        "agent-development-environments",
+        "worktrees",
+        "parallel-agents",
+        "spec-driven-development",
+        "agent-skills"
+      ],
+      "ecosystems": [
+        "pi"
+      ],
+      "interfaces": [
+        "desktop",
+        "cli",
+        "ide"
+      ],
+      "kind": "application",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript"
+      ],
+      "license": "Apache-2.0",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 8587,
+      "text": "jetbrains thinkrail thinkrail application an agentic ide built around pi that isolates parallel work in git worktrees and retains project specifications. developers running independent coding tasks against one repository agent-workspaces agent-development-environments worktrees parallel-agents spec-driven-development agent-skills pi pi improve-developer-workflow typescript create branch-specific workspaces retain project knowledge in a spec graph extend the environment with skills and extensions desktop cli ide desktop installer or standalone cli typescript pi git worktrees apache-2.0 apache license 2.0 worktree isolation separates parallel edits while project guidance can be reused. basic usage analytics are linked to an installation id. the feed also contains 0.6.0 nightlies, excluded here. thinkrail is the agentic ide that gets better every time you use it agent agent-skills agentic-ai agentic-workflow ai-coding ai-tools pi-agent pi-agent-extension spec-driven spec-driven-coding spec-driven-development vibe-coding vibecoding"
+    },
+    {
       "id": "github:jim-schwoebel/awesome_ai_agents",
       "name": "Awesome AI Agents",
       "owner": "jim-schwoebel",
@@ -6734,6 +7127,42 @@
       "text": "langchain-ai langgraph langgraph framework a low-level python framework for building, managing, and deploying long-running stateful agents and multi-actor workflows, with durable execution, checkpoint-backed state, human oversight, and memory-oriented infrastructure. python teams that need explicit control of resilient, stateful agent workflows agent systems that must persist state, resume after interruptions, or allow human intervention agent-frameworks ai-agents llms agent-frameworks agent-orchestration agent-memory multi-agent langchain langgraph langchain langgraph build-ai-products ship-and-operate-software python durable execution that persists work and resumes from the last completed state after failures human-in-the-loop interrupts for inspecting and modifying agent state during execution short-term working memory and long-term persistent memory patterns checkpoint packages with sqlite and postgresql implementations python library, prebuilt components, sdk, and optional deployment cli in one repository cli sdk python package via pip source checkout python pydantic langgraph checkpoint packages postgresql sqlite mit mit license explicit primitives for state persistence, resumption, and intervention suit long-lived workflows can be used without langchain despite integrating with the broader langchain ecosystem dedicated checkpoint packages make sqlite and postgresql persistence visible deployment choices it is deliberately low-level; upstream directs developers seeking a faster agent start to a higher-level package durable execution and long-term memory require application-specific state and storage decisions repository releases include separately versioned cli and support packages; 1.2.24 is the primary langgraph library release build resilient agents. agents ai ai-agents chatgpt deepagents enterprise framework gemini generative-ai langchain langgraph llm multiagent open-source openai pydantic python rag"
     },
     {
+      "id": "github:langflow-ai/langflow",
+      "name": "Langflow",
+      "owner": "langflow-ai",
+      "url": "https://github.com/langflow-ai/langflow",
+      "category": "agent-frameworks",
+      "topics": [
+        "ai-agents",
+        "multi-agent",
+        "agent-orchestration",
+        "mcp",
+        "self-hosted",
+        "llms"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "web",
+        "desktop",
+        "api",
+        "agent-integration"
+      ],
+      "kind": "application",
+      "languages": [
+        "Python"
+      ],
+      "technologies": [
+        "python",
+        "docker"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 157235,
+      "text": "langflow-ai langflow langflow application a visual builder for composing python-based agent flows and publishing them as apis or mcp tools after testing them in a playground. teams prototyping workflows before exposing them to other applications agent-frameworks ai-agents multi-agent agent-orchestration mcp self-hosted llms build-ai-products python docker customize components in python step through flows in a playground export json or serve flows over an api web desktop api agent-integration desktop app, python package via uv or docker python python components mcp mit mit license visual iteration and editable components share the same workflow. configure authentication before sharing a deployment. development builds in the 1.15 series are not the stable release. langflow is a powerful tool for building and deploying ai-powered agents and workflows. agents chatgpt generative-ai large-language-models multiagent react-flow"
+    },
+    {
       "id": "github:langfuse/langfuse",
       "name": "Langfuse",
       "owner": "langfuse",
@@ -7075,6 +7504,41 @@
       "confidence": "high",
       "stars": 6136,
       "text": "likec4 likec4 likec4 language a modeling language and toolchain for generating software architecture diagrams from a textual model. teams documenting and evolving software architecture as code developer-tooling visualization documentation developer-productivity design-interfaces improve-developer-workflow typescript architecture modeling inspired by c4 and structurizr dsl custom element types and notation arbitrary nesting levels in architecture models cli preview and editor extension cli web ide npm package vs code extension typescript node.js mit mit license architecture models and diagrams can be maintained alongside code custom notation and nesting support varied architecture models teams must learn and maintain a separate modeling language. the repository is a monorepo; the release shown matches the primary likec4 package. visualize, collaborate, and evolve the software architecture with always actual and live diagrams from your code architecture architecture-as-code c4 diagrams"
+    },
+    {
+      "id": "github:linshenkx/prompt-optimizer",
+      "name": "Prompt Optimizer",
+      "owner": "linshenkx",
+      "url": "https://github.com/linshenkx/prompt-optimizer",
+      "category": "llm-observability",
+      "topics": [
+        "prompt-engineering",
+        "evaluation",
+        "multi-provider",
+        "local-models",
+        "self-hosted"
+      ],
+      "ecosystems": [
+        "ollama"
+      ],
+      "interfaces": [
+        "web",
+        "desktop"
+      ],
+      "kind": "application",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "docker"
+      ],
+      "license": "AGPL-3.0-only",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 43563,
+      "text": "linshenkx prompt-optimizer prompt optimizer application a prompt editor for iterating on instructions and comparing model responses side by side across multiple providers and settings. people testing different prompts or model settings on one task llm-observability prompt-engineering evaluation multi-provider local-models self-hosted ollama ollama build-ai-products run-personal-or-team-tools typescript docker refine prompts over multiple rounds edit variable templates and message context compare outputs in an arena web desktop hosted web app, desktop installer, chrome extension or docker typescript ollama agpl-3.0-only gnu affero general public license v3.0 only the desktop client supports local ollama models as well as remote providers. do not embed provider secrets in a public frontend build. side-by-side comparisons still require human judgment. an ai prompt optimizer for writing better prompts and getting better ai results. ai-prompts ai-tools llm prompt prompt-engineering prompt-optimization prompt-optimizer prompt-testing prompt-toolkit prompt-tuning"
     },
     {
       "id": "github:liquidslr/system-design-notes",
@@ -7657,6 +8121,77 @@
       "confidence": "high",
       "stars": 9945,
       "text": "maximhq bifrost bifrost service a high-performance ai gateway that exposes a single openai-compatible api across many model providers, with routing, fallback, load balancing, caching, governance, and observability features. backend teams centralizing access to multiple ai providers behind a compatible api production ai services that need routing reliability, usage governance, and request observability model-access llms llm-gateways multi-provider model-routing observability cost-management mcp authentication build-ai-products build-backend-services ship-and-operate-software go docker unifies more than 23 providers through an openai-compatible http api provides automatic fallback and load balancing across providers, models, and api keys adds semantic caching, multimodal and streaming support, plus a plugin architecture supports mcp tool use, configurable governance, rate limiting, budgets, and access control includes a web ui, api-driven or file-based configuration, and prometheus metrics, tracing, and logging cli web sdk api npx @maximhq/bifrost docker image go module go typescript http transport go core and framework modules web ui plugin system docker apache-2.0 apache license 2.0 presents one compatible gateway boundary for multi-provider ai backends combines reliability controls, semantic caching, governance, and observability in a modular service supports low-friction local startup as well as docker deployment and direct go integration release tags are component-scoped. the retained feed lists bifrost http transports/v2.6.0 and a separately versioned helm chart. advanced persistent or semantic-cache deployments can require separately configured stores and infrastructure open-source, high-performance ai gateway that works as your llm gateway, mcp gateway and agent gateway. one openai-compatible api for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and mcp code mode. works with any sdk or agent and adds under 200µs of overhead at 5k rps. agent-gateway ai-gateway ai-governance api-gateway claude-code coding-agents failover gateway guardrails llm-cost llm-gateway llm-observability llm-proxy llm-router load-balancing mcp-gateway model-context-protocol model-router openai-compatible semantic-cache"
+    },
+    {
+      "id": "github:MCPJam/inspector",
+      "name": "MCPJam Inspector",
+      "owner": "MCPJam",
+      "url": "https://github.com/MCPJam/inspector",
+      "category": "testing-and-quality",
+      "topics": [
+        "mcp",
+        "testing",
+        "debugging",
+        "evaluation",
+        "authentication"
+      ],
+      "ecosystems": [
+        "cursor"
+      ],
+      "interfaces": [
+        "web",
+        "cli",
+        "sdk"
+      ],
+      "kind": "application",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "nodejs"
+      ],
+      "license": "Apache 2.0 with evaluation-service exclusions",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 2377,
+      "text": "mcpjam inspector mcpjam inspector application an interactive inspector and regression testing toolkit for mcp servers and applications across client configurations, including oauth flows. mcp developers checking tool behavior across client configurations testing-and-quality mcp testing debugging evaluation authentication cursor cursor test-software build-ai-products typescript nodejs exercise tools and resources debug oauth flows run repeatable evaluations in ci web cli sdk hosted app or local npx package typescript mcp oauth apache 2.0 with evaluation-service exclusions the playground and automated checks cover both interactive debugging and regressions. use a local instance for local standard-i/o servers. some evaluation service code has separate license terms. testing and evaluation platform to chat, inspect, and debug mcp servers, mcp apps, and chatgpt apps. anthropic chatgpt cicd debugger evals evaluation inspector mcp mcp-apps mcp-clients mcp-inspector mcp-server mcp-tools modelcontextprotocol oauth oauth2 openai openai-apps-sdk opensource tracing"
+    },
+    {
+      "id": "github:medusajs/medusa",
+      "name": "Medusa",
+      "owner": "medusajs",
+      "url": "https://github.com/medusajs/medusa",
+      "category": "backend-and-services",
+      "topics": [
+        "ecommerce",
+        "backend-development",
+        "payments",
+        "api-development"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "api",
+        "web",
+        "cli",
+        "sdk"
+      ],
+      "kind": "framework",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "nodejs",
+        "postgres"
+      ],
+      "license": "MIT core with Enterprise Edition exclusions",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 37685,
+      "text": "medusajs medusa medusa framework a modular commerce backend and framework for custom stores, marketplaces and order workflows with reusable cart and payment modules. teams assembling commerce services without writing cart and order logic from scratch backend-and-services ecommerce backend-development payments api-development build-backend-services build-web-applications typescript nodejs postgres manage products and carts expose store and admin apis extend commerce modules with workflows api web cli sdk create a project with create-medusa-app and postgresql typescript node.js postgresql mit core with enterprise edition exclusions a generated server and admin dashboard provide a starting point for custom storefronts. local scaffolding requires node.js 22.22.0 or later and postgresql. enterprise packages have separate terms. the world's most flexible commerce platform for agents and developers ai-coding ai-tools commerce e-commerce ecommerce framework javascript medusa nodejs react typescript"
     },
     {
       "id": "github:mem0ai/mem0",
@@ -8380,6 +8915,38 @@
       "text": "n8n-io self-hosted-ai-starter-kit self-hosted ai starter kit template docker compose template for a self-hosted n8n environment with ollama, qdrant, and postgresql for ai and low-code workflows. developers prototyping self-hosted n8n ai workflows with local models and vector search. teams wanting a working compose baseline rather than a production-ready platform deployment. infrastructure-and-ops ai-agents llms self-hosted local-models containers automation ollama ollama build-ai-products run-personal-or-team-tools docker postgres runs n8n with postgresql-backed persistence and an imported example workflow. includes ollama and an initialization service that pulls the llama 3.2 model. includes qdrant as a persistent vector store exposed on its api port. offers cpu, nvidia gpu, and linux amd gpu docker compose profiles. mounts a shared host directory into n8n for local-file workflow nodes. web clone the repository, copy .env.example to .env, configure secrets and passwords, then run docker compose. docker compose cpu, nvidia gpu, or amd gpu profile. yaml docker compose n8n ollama qdrant postgresql 16 apache-2.0 apache license 2.0 provides a compact, runnable bundle of the workflow, local-model, vector-store, and relational-database components. documents platform-specific cpu and gpu startup paths, including apple silicon guidance. disables n8n diagnostics and personalization in the supplied compose environment. the maintained release feed retained with this bundle has no entries, so no project release version or date can be established. the readme explicitly positions the kit for proof-of-concept work and says it is not fully optimized for production environments. users must populate .env secrets and passwords before startup; compose image references use mutable latest tags for n8n and ollama. the self-hosted ai starter kit is an open-source template that quickly sets up a local ai environment. curated by n8n, it provides essential tools for creating secure, self-hosted ai workflows. ai ai-agents low-code self-hosted starter-kit"
     },
     {
+      "id": "github:nanobrowser/nanobrowser",
+      "name": "Nanobrowser",
+      "owner": "nanobrowser",
+      "url": "https://github.com/nanobrowser/nanobrowser",
+      "category": "automation-and-tools",
+      "topics": [
+        "browser-automation",
+        "ai-agents",
+        "local-models",
+        "multi-provider"
+      ],
+      "ecosystems": [
+        "ollama"
+      ],
+      "interfaces": [
+        "web"
+      ],
+      "kind": "skill-or-plugin",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript"
+      ],
+      "license": "Apache-2.0",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 14534,
+      "text": "nanobrowser nanobrowser nanobrowser skill-or-plugin a browser extension that carries out natural-language tasks in the current signed-in browser session. people automating multi-tab tasks in chrome or edge automation-and-tools browser-automation ai-agents local-models multi-provider ollama ollama run-personal-or-team-tools typescript read and navigate pages from a side panel request confirmation for consequential actions save results as csv or markdown web browser extension from the chrome web store or source build typescript ollama apache-2.0 apache license 2.0 the agent can use an existing session and a local model instead of a separate remote browser. page content goes to the selected model. other browsers are not officially supported. open-source ai agent for web automation. use your real, logged-in browser to automate daily tasks. agent ai-agents ai-tools automation browser browser-agent browser-automation browser-use cdp chrome-agent chrome-extension dia manus muse n8n playwright puppeteer web-agent web-automation web-scraping"
+    },
+    {
       "id": "github:nanocoai/nanoclaw",
       "name": "NanoClaw",
       "owner": "nanocoai",
@@ -8865,6 +9432,33 @@
       "text": "obsidianmd pele pele library a synchronous renderer that turns supported mermaid diagrams into svg and exposes color and font styling through css variables. applications rendering mermaid diagrams with customizable styling frontend-and-ui visualization frontend-development build-web-applications design-interfaces typescript supports the diagram types built into mermaid 12.1.0 renders svg synchronously or mounts responsive diagrams in the browser uses css variables for colors and fonts supports individual diagram registration and lazy loading sdk npm package cdn typescript mermaid syntax svg mit mit license no runtime dependencies and selective loading options css-based themes adapt without rerendering uses its own layout and visual style rather than reproducing mermaid output exactly applications handling untrusted diagrams should follow the project's security guidance renders mermaid diagrams faster than you'd run from a volcano! 🌋 charts diagramming diagrams mermaid mermaid-diagrams mermaidjs"
     },
     {
+      "id": "github:ombharatiya/ai-system-design-guide",
+      "name": "AI System Design Guide",
+      "owner": "ombharatiya",
+      "url": "https://github.com/ombharatiya/ai-system-design-guide",
+      "category": "learning-and-reference",
+      "topics": [
+        "learning",
+        "reference",
+        "llms",
+        "ai-agents",
+        "evaluation",
+        "mcp",
+        "agent-protocols"
+      ],
+      "ecosystems": [],
+      "interfaces": [],
+      "kind": "guide",
+      "languages": [],
+      "technologies": [],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 4976,
+      "text": "ombharatiya ai-system-design-guide ai system design guide guide a study guide to production ai architecture, retrieval, model evaluation and system design interviews. engineers preparing for architecture interviews or comparing system designs learning-and-reference learning reference llms ai-agents evaluation mcp agent-protocols learn-and-reference browse a question bank study retrieval and agent architectures follow case studies on production trade-offs read the markdown chapters and question bank mcp a2a mit mit license cross-links connect interview questions to design discussions and examples. this is reading material rather than a deployable system. the release feed contains no entries. ai system design guide for engineers building production ai systems and evals. agentic-ai agentic-workflow ai ai-jobs artificial-intelligence aws azure claude evals forward-deployed-engineer gemini gen-ai interview interview-questions llm machine-learning natural-language-processing open-ai rag system-design-interview"
+    },
+    {
       "id": "github:omnigent-ai/omnigent",
       "name": "Omnigent",
       "owner": "omnigent-ai",
@@ -9113,6 +9707,36 @@
       "confidence": "high",
       "stars": 14266,
       "text": "openai codex-security codex security application openai’s defensive code-security tooling for scanning repositories, reviewing and tracking findings, and planning or verifying fixes through codex, a cli, and a typescript sdk. security and engineering teams scanning repositories they own or may assess ci and bulk workflows that need resumable findings, coverage, and scan comparison security-and-safety security code-review codebase-search automation multi-provider parallel-agents containers github codex codex secure-software test-software ship-and-operate-software typescript python nodejs docker scans repositories, selected paths, or git changes and consolidates duplicate findings reviews findings, verifies fixes, and drafts repository security policies and reusable threat models compares saved scans and exports findings as sarif, json, or csv supports review workflows for third-party scanner reports and tracking in linear, jira, or github provides a typescript sdk and github action for integrating review into development workflows cli agent-integration sdk npm install @openai/codex-security npx @openai/codex-security docker compose for bulk scans typescript python codex sdk docker github actions apache-2.0 apache license 2.0 combines vulnerability discovery, validation, history, comparison, and remediation workflows supports interactive use, automation, parallel deep scans, and reproducible bulk scanning publishes both the cli and sdk source under a permissive license running openai-backed scans requires codex security access, and certain requests require trusted access for cyber assessment is scoped to repositories the user owns or is permitted to assess the cli requires node.js 22.13 or later in the 22.x line, node.js 24.x or 26.x, and python 3.10 or later the release feed publishes the github action separately from the primary npm package openai's codex security cli and typescript sdk for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security ai-security application-security cli code-scanning codex codex-security cybersecurity devsecops nodejs npm openai sdk security typescript vulnerability-scanning"
+    },
+    {
+      "id": "github:openai/evals",
+      "name": "OpenAI Evals",
+      "owner": "openai",
+      "url": "https://github.com/openai/evals",
+      "category": "llm-observability",
+      "topics": [
+        "evaluation",
+        "llms",
+        "testing"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "cli",
+        "sdk"
+      ],
+      "kind": "framework",
+      "languages": [
+        "Python"
+      ],
+      "technologies": [
+        "python"
+      ],
+      "license": "MIT",
+      "lifecycle": "unknown",
+      "archived": false,
+      "confidence": "medium",
+      "stars": 19875,
+      "text": "openai evals openai evals framework a python framework and benchmark registry for evaluating language models and applications built on them. developers turning representative tasks into repeatable model checks llm-observability evaluation llms testing test-software build-ai-products python run registry evaluations define custom evaluation logic use private datasets for workload-specific cases cli sdk install evals with pip or use an editable checkout and git lfs python git lfs mit mit license a common runner supports both existing benchmarks and private examples. openai model runs need credentials and may incur costs. the feed lists 3.0.1 but a stable github release could not be confirmed. evals is a framework for evaluating llms and llm systems, and an open-source registry of benchmarks."
     },
     {
       "id": "github:openai/openai-cookbook",
@@ -9687,6 +10311,40 @@
       "text": "paradevai paradev github:superset-sh/superset paradev application an open-source workspace for running coding agents in parallel with separate git worktrees, branches, and terminals, and for reviewing changes and resuming work across devices. developers coordinating several cli coding agents against the same repository teams that want worktree isolation, local review, and remote workspace access agent-workspaces ai-agents coding-agents parallel-agents agent-development-environments git worktrees mcp code-review improve-developer-workflow typescript runs agents concurrently with a dedicated worktree, branch, and terminal per task supports local, cloud, and remote-machine workspaces exposes workflow controls through a cli, mcp server, and skills provides mobile and web access for checking agent progress includes diff, pull request, and merge handling in the app cli web desktop mobile agent-integration official macos download or experimental linux appimage self-hosting from source typescript electron react bun workspaces git worktrees model context protocol mit mit license separates concurrent agent tasks with git worktrees combines progress monitoring, terminal access, and git review in the same workspace supports both local and remote workflows with web and mobile access macos is the primary desktop target; linux is experimental and windows is not yet available. remote execution depends on the selected environment. worktrees separate files but do not sandbox agent processes. the project was previously named superset; its cli retains that name. agents have separate authentication and installation requirements. the desktop, cli, and canary builds follow separate release streams. paradev is an open-source codex app and conductor alternative. orchestrate an army coding agents in parallel with your own subscriptions. ade agent agent-orchestration ai-agents ai-coding claude-code cli codex coding-agents conductor cursor-agent developer-tools devtools ide macos opencode orchestration parallel-agents terminal worktrees"
     },
     {
+      "id": "github:patchy631/ai-engineering-hub",
+      "name": "AI Engineering Hub",
+      "owner": "patchy631",
+      "url": "https://github.com/patchy631/ai-engineering-hub",
+      "category": "learning-and-reference",
+      "topics": [
+        "learning",
+        "tutorials",
+        "llms",
+        "ai-agents",
+        "mcp",
+        "local-models",
+        "machine-learning"
+      ],
+      "ecosystems": [
+        "ollama"
+      ],
+      "interfaces": [],
+      "kind": "guide",
+      "languages": [
+        "Python",
+        "Jupyter Notebook"
+      ],
+      "technologies": [
+        "python"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 42366,
+      "text": "patchy631 ai-engineering-hub ai engineering hub guide a collection of practical ai tutorials and example projects covering retrieval, fine-tuning and agent applications. developers learning by adapting runnable examples learning-and-reference learning tutorials llms ai-agents mcp local-models machine-learning ollama ollama learn-and-reference build-ai-products python browse projects by difficulty study retrieval with llamaindex and ollama explore fine-tuning and mcp examples select a project and follow its notebook or project setup python jupyter notebook jupyter ollama mit mit license readers can start with one small project rather than setting up the entire collection. dependencies and provider requirements vary by example. no release appears in the retained feed. in-depth tutorials on llms, rags and real-world ai agent applications. agents ai llms machine-learning mcp rag"
+    },
+    {
       "id": "github:patoles/agent-flow",
       "name": "Agent Flow",
       "owner": "patoles",
@@ -10235,6 +10893,38 @@
       "text": "psmux psnet psnet application a native rust tui network monitor for windows that combines connection and bandwidth views, listening-port inspection, packet details, geoip maps, lan discovery, topology, alerts, and firewall controls in a standalone binary. windows users wanting a terminal-first overview of connections, services, devices, and traffic developers diagnosing local ports, adapters, process traffic, or network exposure without a full gui suite infrastructure-and-ops observability security visualization local-first performance ship-and-operate-software secure-software rust presents nine tabs for dashboards, connections, servers, packets, topology, alerts, firewall, devices, and networks resolves dns names and fingerprints listening services and web technologies embeds geoip, server fingerprints, web signatures, and oui vendor data discovers lan devices and visualizes network topology and adapters supports per-application firewall actions and optional raw packet preview cli tui cargo package chocolatey package winget package psmux.psnet release binary or source checkout rust ratatui windows ip helper api winsock embedded geoip and oui databases mit mit license consolidates many windows network diagnostics into one terminal interface ships embedded enrichment databases and needs no npcap or winpcap installation tagged windows builds are signed by the release workflow multiple package channels and a small standalone binary simplify local adoption windows 10 or 11 is required because collection and control use native windows apis administrator rights are needed for raw packet preview and some active controls a beautiful real-time tui network monitor for windows powershell — built in rust"
     },
     {
+      "id": "github:pydantic/logfire",
+      "name": "Pydantic Logfire",
+      "owner": "pydantic",
+      "url": "https://github.com/pydantic/logfire",
+      "category": "llm-observability",
+      "topics": [
+        "observability",
+        "tracing",
+        "llms",
+        "ai-agents",
+        "performance"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "sdk",
+        "cli"
+      ],
+      "kind": "library",
+      "languages": [
+        "Python"
+      ],
+      "technologies": [
+        "python"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 4584,
+      "text": "pydantic logfire pydantic logfire library a python instrumentation sdk built on opentelemetry for observing applications, including llm and agent workloads. python teams tracing requests and investigating application performance llm-observability observability tracing llms ai-agents performance ship-and-operate-software build-ai-products python instrument common python packages inspect python objects and event-loop telemetry profile code and database queries sdk cli install logfire with pip and connect a project python opentelemetry mit mit license opentelemetry compatibility allows reuse of existing instrumentation. the repository contains the sdk and documentation, not the dashboard or backend. self-hosting that platform requires an enterprise license. ai observability platform for production llm and agent systems. agent-observability ai ai-observability ai-tools evals fastapi llm-observability logging metrics observability openai opentelemetry pydantic pydantic-ai python trace"
+    },
+    {
       "id": "github:pyscript/pyscript",
       "name": "PyScript",
       "owner": "pyscript",
@@ -10593,6 +11283,37 @@
       "text": "ruvnet ruflo ruflo framework an agent meta-harness for claude code and codex that layers specialized agents, swarm coordination, persistent memory, mcp tools, hooks, and optional federation around coding-agent workflows. teams extending claude code or codex with coordinated multi-agent workflows developers who need an mcp-accessible orchestration and memory layer agent-workspaces ai-agents agent-harnesses agent-orchestration multi-agent agent-memory mcp multi-provider security claude-code codex ollama claude code codex ollama build-ai-products improve-developer-workflow collaborate-on-work typescript rust specialized agents for coding, testing, security, and documentation swarm coordination with hierarchical, mesh, and adaptive topologies persistent hnsw-indexed agentdb vector memory and self-learning components cli, mcp server, hooks, daemon, and claude code plugin installation paths multiple model providers including claude, gpt, gemini, cohere, and ollama optional cross-installation agent federation with identity and pii controls cli web agent-integration npx initializer npm global package claude code plugin marketplace docker for selected web components typescript rust model context protocol agentdb hnsw vector search docker mit mit license broad integration surface, from lightweight claude code plugins to a full cli and mcp installation combines agent roles, coordination, memory, and model routing in one project supports both local workflows and self-hostable web components plugin capabilities vary; ruflo-core registers an mcp server, while most plugins do not supply the full cli hooks and daemon the included web ui is explicitly labeled beta the repository packages several products and plugins, so capabilities and setup vary by installation path federation and multi-provider features introduce credentials and operational configuration beyond a basic cli install 🌊 the original agent harness. deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational ai systems. features adaptive memory, self-learning intelligence, federation, vector rag integration, and native claude code / codex / hermes and many more integrated agent-memory agent-orchestration agentic-ai agentic-workflow ai-agents autonomous-agents claude claude-code codex hnsw mcp mcp-server multi-agent multi-agent-systems plugins rvf swarm swarm-intelligence typescript vector-search"
     },
     {
+      "id": "github:RyanAlberts/best-of-Agent-Harnesses",
+      "name": "Best of Agent Harnesses",
+      "owner": "RyanAlberts",
+      "url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses",
+      "category": "learning-and-reference",
+      "topics": [
+        "agent-harnesses",
+        "reference",
+        "agent-skills",
+        "mcp",
+        "coding-agents"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "agent-integration"
+      ],
+      "kind": "curated-list",
+      "languages": [
+        "Python"
+      ],
+      "technologies": [
+        "python"
+      ],
+      "license": "CC BY-SA 4.0 collection and MIT skills",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 1735,
+      "text": "ryanalberts best-of-agent-harnesses best of agent harnesses curated-list a ranked directory of agent harnesses with selection guides, configuration templates and installable skills. developers shortlisting harnesses for a particular workflow learning-and-reference agent-harnesses reference agent-skills mcp coding-agents learn-and-reference improve-developer-workflow python compare tools by use case adapt setup playbooks query recommendations through mcp agent-integration read the directory or connect its mcp server python mcp cc by-sa 4.0 collection and mit skills readers and agents can consult the same collection. rankings are selection aids, not quality guarantees. weekly digest releases describe list changes, not software versions. 🏆 ranked list of 187 ai agent harnesses, plus templates, playbooks, mcp, and learning resources. rescored weekly. agent-framework agent-harness agentic-ai agents ai-agent ai-agent-framework ai-agents ai-tools awesome-list best-of-list claude-code coding-agents harness harness-engineering llm llm-agents llm-framework llm-tools mcp model-context-protocol"
+    },
+    {
       "id": "github:rynfar/meridian",
       "name": "Meridian",
       "owner": "rynfar",
@@ -10695,6 +11416,39 @@
       "confidence": "high",
       "stars": 498,
       "text": "shanselman sandbox-mcp sandbox-mcp application a windows cli and optional mcp server for deploying, driving, and inspecting applications in disposable windows sandbox machines. testing windows applications on a clean machine without development-machine prerequisites giving coding agents an isolated windows desktop for gui checks testing-and-quality testing sandboxing computer-use mcp desktop-development automation test-software improve-developer-workflow javascript nodejs csharp shared engine behind the sbx cli and mcp tools native ui automation, screenshots, recordings, and retained reports dependency diagnosis with explicit runtime provisioning installer/uninstaller snapshots and leftover detection selectable networking modes and heuristic file-behavior observations cli agent-integration portable windows release zip with bundled runtime source installation with node.js 20 or newer javascript powershell c# windows sandbox hyper-v isolation windows ui automation node.js mit mit license fresh-machine testing separates application prerequisites from the developer's installed environment evidence survives guest teardown and is available through both cli and mcp requires windows 11 24h2 or newer pro, enterprise, or education and a logged-in desktop session only one windows sandbox can run at a time; hardware and store-app workloads have limits general networking defaults to on; detonation defaults to off, and observed behavior is not a malware-safety verdict fresh, throwaway windows machines for testing your apps: an mcp server and cli that automate windows sandbox ai-agents mcp mcp-server testing ui-automation windows windows-sandbox"
+    },
+    {
+      "id": "github:ShenSeanChen/waku-agent",
+      "name": "Waku Agent",
+      "owner": "ShenSeanChen",
+      "url": "https://github.com/ShenSeanChen/waku-agent",
+      "category": "ai-assistants",
+      "topics": [
+        "ai-agents",
+        "agent-harnesses",
+        "agent-memory",
+        "local-first",
+        "evaluation",
+        "automation"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "cli"
+      ],
+      "kind": "application",
+      "languages": [
+        "Python"
+      ],
+      "technologies": [
+        "python",
+        "sqlite"
+      ],
+      "license": "MIT core with hosted and brand exceptions",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 2435,
+      "text": "shenseanchen waku-agent waku agent application a local-first personal assistant with a python agent loop, sqlite memory and event-driven background operation. developers customizing a personal assistant and inspecting what it remembers ai-assistants ai-agents agent-harnesses agent-memory local-first evaluation automation run-personal-or-team-tools build-ai-products python sqlite gate memory writes run deterministic and model-judged evaluations wake on messages or timers cli install waku-agent with pip and configure a model provider python sqlite mit core with hosted and brand exceptions the local memory database and agent loop can be inspected together. local memory does not imply local inference. provider credentials and rate limits still apply. waku agent is an open-source ai agent harness you own: loop, memory, evals, and an always-on layer (event inbox, timers, approvals, outbox), in code that stays readable. agent-framework agent-harness ai-agent ai-assistant always-on-agent claude evals llm llmops local-first openai personal-assistant python slack-bot sqlite"
     },
     {
       "id": "github:shep-ai/shep",
@@ -11775,6 +12529,37 @@
       "text": "tailcallhq forgecode forge application a rust terminal coding agent that combines an interactive tui, one-shot commands, and a zsh prompt plugin with provider login, workspace search, git worktrees, mcp server configuration, and persistent conversations. developers who want a coding agent embedded in a terminal workflow scripted or isolated coding tasks that benefit from git worktrees coding-agents ai-agents coding-agents worktrees codebase-search multi-provider mcp developer-productivity improve-developer-workflow rust interactive terminal sessions that can read files, write patches, and run commands one-shot prompts for scripts, piped input, commit messages, and command suggestions zsh plugin with colon-prefixed agent, conversation, commit, and suggestion commands workspace indexing and semantic search queries isolated git worktree and branch creation through the sandbox option configurable model providers and mcp servers cli tui official shell installer build from source with rust rust tokio clap rustls apache-2.0 apache license 2.0 supports both persistent interactive work and automation-friendly one-shot commands brings worktree isolation, semantic search, provider selection, and mcp configuration into one terminal tool it needs credentials for a selected ai provider before it can assist with coding tasks the zsh prompt integration is optional and specifically targets zsh users semantic indexing sends file content to api.forgecode.dev by default unless a self-hosted workspace server is configured ai enabled pair programmer for claude, gpt, o series, grok, deepseek, gemini and 300+ models ai-pair-programming ai-workflows artifical-intelligense claude-3-7-sonnet claude-4 claude-4-sonnet cli-assistant command-line grok llm multi-agent-reinforcement-learning open-router open-source-claude-code openai qwen shell"
     },
     {
+      "id": "github:TanStack/redact",
+      "name": "Redact",
+      "owner": "TanStack",
+      "url": "https://github.com/TanStack/redact",
+      "category": "frontend-and-ui",
+      "topics": [
+        "frontend-development",
+        "web",
+        "performance"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "sdk"
+      ],
+      "kind": "library",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "react",
+        "nextjs"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 646,
+      "text": "tanstack redact redact library an alternative react runtime that keeps the component and hook model while using synchronous rendering. react developers evaluating client bundle and rendering trade-offs frontend-and-ui frontend-development web performance build-web-applications typescript react nextjs reuse existing component imports integrate with vite or tanstack start compare client rendering with native react in next.js examples sdk add @tanstack/redact and configure the framework integration typescript vite react mit mit license the runtime can be evaluated without adopting a new component syntax. api coverage does not guarantee identical react behavior, especially for concurrent rendering. benchmark gains depend on the workload. an alternative logical projection of react with 100% api compliancy but simpler implementation resulting in smaller bundle size and better performance."
+    },
+    {
       "id": "github:theclaymethod/unslop",
       "name": "unslop",
       "owner": "theclaymethod",
@@ -11879,6 +12664,42 @@
       "confidence": "high",
       "stars": 118943,
       "text": "thedotmack claude-mem claude-mem skill-or-plugin a persistent-memory plugin for coding agents that captures session activity, creates ai summaries, and retrieves relevant project context in later sessions. coding-agent users who want searchable continuity across sessions with a supported host supported coding-agent users who need local project-memory retrieval context-and-memory ai-agents agent-memory coding-agents context-engineering mcp local-first search developer-productivity claude-code openclaw claude code openclaw build-ai-products improve-developer-workflow typescript nodejs sqlite captures lifecycle-hook observations and session summaries stores sessions, observations, and summaries in a local sqlite database provides progressive-disclosure memory search through mcp tools and a skill runs a local worker http api with a real-time web viewer uses hybrid keyword and vector search through sqlite fts5 and chroma lets users exclude marked sensitive content from storage with private tags cli web agent-integration api npx installer claude code plugin marketplace openclaw installer typescript javascript bun sqlite chroma model context protocol apache-2.0 apache license 2.0 carries compressed, searchable context between otherwise separate sessions supports automatic hook-based capture as well as agent-initiated retrieval provides local storage, local viewing, and configurable context injection full setup requires a supported coding agent plus node.js 20.19 or later on the 20.x line, or node.js 22.12 or later, and the installer manages other runtime dependencies the npm global package alone does not register hooks or start the worker optional cloud sync sends memories to cmem.ai when configured cloud sign-in can be skipped. anonymous usage analytics are on by default, with a documented opt-out tool screenshots are kept locally by default, with separate controls for storage, cloud sync, and model image inference persistent context across sessions for every agent – captures everything your agent does during sessions, compresses it with ai, and injects relevant context back into future sessions. works with claude code, openclaw, codex, gemini, hermes, copilot, opencode + more ai ai-agents ai-memory anthropic artificial-intelligence chromadb claude claude-agent-sdk claude-agents claude-code claude-code-plugin claude-skills embeddings long-term-memory mem0 memory-engine openmemory rag sqlite supermemory"
+    },
+    {
+      "id": "github:thesysdev/openui",
+      "name": "OpenUI",
+      "owner": "thesysdev",
+      "url": "https://github.com/thesysdev/openui",
+      "category": "frontend-and-ui",
+      "topics": [
+        "generative-ui",
+        "ui-components",
+        "frontend-development",
+        "mobile-development",
+        "llms"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "sdk",
+        "cli"
+      ],
+      "kind": "framework",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "react",
+        "vue",
+        "svelte",
+        "angular"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 22895,
+      "text": "thesysdev openui openui framework a generative ui framework that streams model-produced component descriptions into web and native renderers. teams rendering structured model responses across several platforms frontend-and-ui generative-ui ui-components frontend-development mobile-development llms design-interfaces build-ai-products typescript react vue svelte angular define a component vocabulary parse openui lang incrementally render web, mobile or messaging interfaces sdk cli scaffold with the openui cli or install runtime packages typescript openui lang mit mit license shared output conventions separate generation from platform rendering. packages ship independently. the 1.3.0 tag covers swift and dashboard-library 1.2.0 is a component, not a framework-wide version. the open standard for generative ui ag-ui agent agents ai generative-ui javascript langchain llm mastra react"
     },
     {
       "id": "github:thlorenz/doctoc",
@@ -12240,6 +13061,38 @@
       "confidence": "high",
       "stars": 32769,
       "text": "trycua cua cua framework a computer-use monorepo for building and evaluating agents through cua spaces for shared desktops, cross-platform desktop drivers, virtual machines, and benchmarks for computer-use agents. building agents that operate desktop, mobile, container, or vm interfaces evaluating or training computer-use agents in reproducible environments automation-and-tools ai-agents computer-use sandboxing remote-control automation mcp containers testing open-source build-ai-products test-software run-personal-or-team-tools python provides cua spaces for shared desktop environments across owned computers drives native desktop applications in the background on macos, windows, and linux provides one sandbox api for linux, macos, windows, android, and local or cloud runtimes supplies cua-bench environments and trajectory export for evaluation and training includes lume virtualization for macos and linux vms on apple silicon exposes driver access through a cli and mcp server for agent clients supports shell, screenshot, mouse, keyboard, and mobile-gesture actions cli agent-integration sdk python package via pip platform-specific driver installer build from source with uv python rust go typescript model context protocol docker qemu apple virtualization.framework mixed mit and fsl-1.1-mit covers drivers, environments, virtualization, and benchmarks in one repository supports multiple operating systems through a consistent sandbox api offers both agent-building and evaluation or training workflows host capabilities and installation paths differ substantially by operating system and runtime the monorepo publishes independent component releases; the listed release is for cua spaces, the product currently foregrounded in the readme optional dependencies and bundled third-party components carry licenses beyond the repository mit license scale computer-use 2.0 with open-source drivers, cross-os sandboxes, and benchmarks for training, evaluation, and data generation. agent ai-agent apple computer-use computer-use-agent containerization cua desktop-automation hacktoberfest lume macos manus operator swift virtualization virtualization-framework windows windows-sandbox"
+    },
+    {
+      "id": "github:tursodatabase/turso",
+      "name": "Turso Database",
+      "owner": "tursodatabase",
+      "url": "https://github.com/tursodatabase/turso",
+      "category": "data-and-processing",
+      "topics": [
+        "databases",
+        "local-first",
+        "search",
+        "backend-development"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "sdk",
+        "cli"
+      ],
+      "kind": "library",
+      "languages": [
+        "Rust"
+      ],
+      "technologies": [
+        "rust",
+        "sqlite"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 25536,
+      "text": "tursodatabase turso turso database library an embedded rust sql database with a sqlite-compatible frontend and an experimental postgres frontend. application developers embedding a sql engine in their own process data-and-processing databases local-first search backend-development manage-data build-backend-services rust sqlite compile sql to virtual-machine bytecode work with sqlite files run exact vector searches through the engine sdk cli install the turso cli or use a language binding rust sqlite file format mit mit license bindings expose the embedded engine to several languages. postgres dialect and wire support are experimental. the 0.9 prereleases and go binding tags are not stable engine releases. a sql database in rust: sqlite-compatible, now also speaking postgres (experimental). the llvm of databases. database embedded-database sql sqlite3 webassembly"
     },
     {
       "id": "github:typescript-cheatsheets/react",
@@ -12647,6 +13500,36 @@
       "text": "vercel-labs deepsec deepsec application an agent-powered vulnerability-scanning cli that combines matcher-based candidate discovery with ai investigation, finding revalidation, and report export for application codebases. security teams reviewing established or large codebases for application-specific vulnerabilities teams that can budget model usage and want repeatable pull-request or ci security review security-and-safety coding-agents agent-harnesses security code-review sandboxing codex pi codex pi secure-software improve-developer-workflow typescript nodejs fast regex matcher scans to find candidate code locations before ai investigation ai-powered process and revalidate stages with codex, claude, or pi backends resumable, append-only runs that preserve findings and analysis history diff-only processing for pull-request review and ci gating markdown-directory or json finding exports, with optional distributed vercel sandbox execution cli npx deepsec init pnpm package installation in the generated .deepsec workspace typescript vercel ai gateway vercel sandbox openai codex sdk claude agent sdk apache-2.0 apache license 2.0 separates inexpensive candidate discovery from targeted agent investigation revalidation and append-only history make findings easier to revisit without replacing earlier evidence supports local operation and optional parallel sandbox execution for large repositories deepsec runs coding agents with full shell access, so it should be used only on trusted code or in an appropriate sandbox full scans of large repositories can require substantial model spend; the documentation cites costs in the thousands or tens of thousands of dollars scans need provider credentials such as a direct openai or anthropic api key or vercel ai gateway; vercel-hosted worker sandboxes require a vercel account the retained evidence establishes no github project release deepsec is a security harness for finding vulnerabilities in your codebase powered by coding agents"
     },
     {
+      "id": "github:vercel-labs/fx",
+      "name": "fx",
+      "owner": "vercel-labs",
+      "url": "https://github.com/vercel-labs/fx",
+      "category": "coding-agents",
+      "topics": [
+        "coding-agents",
+        "agent-protocols",
+        "context-engineering",
+        "automation"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "cli",
+        "sdk",
+        "ide"
+      ],
+      "kind": "application",
+      "languages": [
+        "Zig"
+      ],
+      "technologies": [],
+      "license": "Apache-2.0",
+      "lifecycle": "experimental",
+      "archived": false,
+      "confidence": "high",
+      "stars": 4315,
+      "text": "vercel-labs fx fx application a terminal-oriented coding agent written in zig with a reusable core for scripts, editors and javascript apps. developers embedding coding tasks into command-line and editor workflows coding-agents coding-agents agent-protocols context-engineering automation improve-developer-workflow run one-shot requests from scripts resume sessions and compact older context connect editors over acp or embed libfx cli sdk ide native installer for macos or linux zig acp libfx apache-2.0 apache license 2.0 a native binary supports interactive and scripted use without a separate language runtime. the project is experimental. the documented native installer targets macos and linux on x86_64 or arm64. unix like coding agent"
+    },
+    {
       "id": "github:vercel-labs/native",
       "name": "Native SDK",
       "owner": "vercel-labs",
@@ -12815,6 +13698,40 @@
       "confidence": "high",
       "stars": 84029,
       "text": "vitejs vite vite application a frontend development server and production build tool that provides fast iteration and optimized static assets for modern web projects. web projects that need fast hot module replacement during development and optimized static assets for production. tooling integrations that use vite's typed javascript and plugin apis. developer-tooling web open-source frontend-development developer-productivity build-web-applications improve-developer-workflow typescript nodejs provides a development server that enhances native es modules. supports fast hot module replacement during development. builds optimized static production assets with rolldown. exposes typed plugin api and javascript api extension points. includes the vite package, create-vite scaffolder, and @vitejs/plugin-legacy package. cli sdk vite package from npm as a project development dependency create-vite package from npm for project scaffolding typescript native es modules rolldown hot module replacement plugin api javascript api mit mit license combines a development server and production build workflow in one tool. offers api-level extensibility with typed plugin and javascript interfaces. includes a first-party starter scaffolder and legacy-browser plugin package. the cached vite package requires node.js ^20.19.0 or >=22.12.0. the repository is a monorepo, so package versions can differ; v8.3.8 is the stable vite package release and the cached source package is 8.4.0-beta.1. production builds output static assets; application hosting and backend services remain outside this tool's scope. next generation frontend tooling. it's fast! build-tool dev-server frontend hmr vite"
+    },
+    {
+      "id": "github:voidzero-dev/void",
+      "name": "Void",
+      "owner": "voidzero-dev",
+      "url": "https://github.com/voidzero-dev/void",
+      "category": "infrastructure-and-ops",
+      "topics": [
+        "deployment",
+        "cloud",
+        "backend-development",
+        "frontend-development",
+        "devops"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "cli",
+        "sdk",
+        "web"
+      ],
+      "kind": "framework",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "nodejs"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 770,
+      "text": "voidzero-dev void void framework a vite-based sdk and deployment toolkit for building full-stack applications on cloudflare workers with resource provisioning and rollback support. teams deploying typed web applications and managing shared cloudflare environments infrastructure-and-ops deployment cloud backend-development frontend-development devops build-web-applications ship-and-operate-software typescript nodejs define file-based api routes provision resources and apply migrations inspect logs and roll back deployments cli sdk web install void as a development dependency and initialize the project typescript vite cloudflare workers mit mit license typed application apis and resource deployment share a toolchain. deployment targets cloudflare workers and requires access to the relevant account. the shared platform is a separate setup. build with vite. deploy with void."
     },
     {
       "id": "github:VoltAgent/voltagent",

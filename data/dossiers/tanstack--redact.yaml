@@ -1,0 +1,56 @@
+schema_version: 3
+repository_id: github:TanStack/redact
+research:
+  state: complete
+  source_commit: 61ad375ce3458979308861d2af70262a78da2b0b
+  bundle_collected_at: 2026-12-12T09:06:28.181Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: frontend-and-ui
+  topics:
+    - frontend-development
+    - web
+    - performance
+  ecosystems: []
+project:
+  name: Redact
+  kind: library
+  summary: An alternative React runtime that keeps the component and hook model while using synchronous rendering.
+  best_for:
+    - React developers evaluating client bundle and rendering trade-offs
+key_features:
+  - Reuse existing component imports
+  - Integrate with Vite or TanStack Start
+  - Compare client rendering with native React in Next.js examples
+usage:
+  interfaces:
+    - sdk
+  installation:
+    - Add @tanstack/redact and configure the framework integration
+  setup: moderate
+technology:
+  languages:
+    - TypeScript
+  notable_components:
+    - Vite
+    - React
+license:
+  spdx: MIT
+  name: MIT License
+  notes: null
+status:
+  lifecycle: active
+  archived: false
+  latest_release: "@tanstack/redact@0.3.1"
+  latest_release_at: 2026-11-04
+strengths:
+  - The runtime can be evaluated without adopting a new component syntax.
+caveats:
+  - API coverage does not guarantee identical React behavior, especially for concurrent rendering. Benchmark gains depend on the workload.
+sources:
+  - https://raw.githubusercontent.com/TanStack/redact/61ad375ce3458979308861d2af70262a78da2b0b/README.md
+  - https://raw.githubusercontent.com/TanStack/redact/61ad375ce3458979308861d2af70262a78da2b0b/LICENSE
+  - https://raw.githubusercontent.com/TanStack/redact/61ad375ce3458979308861d2af70262a78da2b0b/package.json
+  - https://github.com/TanStack/redact/releases.atom
+  - https://github.com/TanStack/redact/releases/tag/@tanstack/redact@0.3.1

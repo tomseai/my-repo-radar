@@ -2,7 +2,7 @@
 
 # Machine Learning
 
-[Back to the main catalog](../README.md) | **16 repositories**
+[Back to the main catalog](../README.md) | **17 repositories**
 
 ## Primary categories represented
 
@@ -10,7 +10,7 @@
 - [Data and Processing](../categories/data-and-processing.md) (1)
 - [Developer Tooling](../categories/developer-tooling.md) (1)
 - [Document and Media](../categories/document-and-media.md) (5)
-- [Learning and Reference](../categories/learning-and-reference.md) (8)
+- [Learning and Reference](../categories/learning-and-reference.md) (9)
 
 <a id="repo-babycommando--entity-db"></a>
 
@@ -333,6 +333,29 @@ A Python-centered OCR and document-understanding toolkit that converts images an
   - Provides PP-OCR scene text recognition and PP-StructureV3 document parsing pipelines
   - Produces structured document outputs including Markdown, JSON, and coordinate-rich results
   - Includes PaddleOCR-VL document vision-language models for tables, formulas, charts, and text
+
+<a id="repo-patchy631--ai-engineering-hub"></a>
+
+## [AI Engineering Hub](https://github.com/patchy631/ai-engineering-hub)
+
+A collection of practical AI tutorials and example projects covering retrieval, fine-tuning and agent applications.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-patchy631--ai-engineering-hub)
+- **Topics:** [Learning](../topics/learning.md#repo-patchy631--ai-engineering-hub) | [Tutorials](../topics/tutorials.md#repo-patchy631--ai-engineering-hub) | [LLMs](../topics/llms.md#repo-patchy631--ai-engineering-hub) | [AI Agents](../topics/ai-agents.md#repo-patchy631--ai-engineering-hub) | [MCP](../topics/mcp.md#repo-patchy631--ai-engineering-hub) | [Local Models](../topics/local-models.md#repo-patchy631--ai-engineering-hub) | [Machine Learning](../topics/machine-learning.md#repo-patchy631--ai-engineering-hub)
+- **Kind:** Guide
+- **Interfaces:** None established
+- **Ecosystems:** Ollama
+- **Best for:** Developers learning by adapting runnable examples
+- **Languages:** Python, Jupyter Notebook
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 42,366
+
+**Key features**
+
+  - Browse projects by difficulty
+  - Study retrieval with LlamaIndex and Ollama
+  - Explore fine-tuning and MCP examples
 
 <a id="repo-rohitg00--ai-engineering-from-scratch"></a>
 

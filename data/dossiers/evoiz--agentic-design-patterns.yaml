@@ -1,0 +1,55 @@
+schema_version: 3
+repository_id: github:evoiz/Agentic-Design-Patterns
+research:
+  state: needs-review
+  source_commit: e11e6fbd9d3d1d747edbf1f151d32f58480b55fc
+  bundle_collected_at: 2026-12-12T09:06:00.602Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: medium
+classification:
+  primary_category: learning-and-reference
+  topics:
+    - learning
+    - tutorials
+    - ai-agents
+    - prompt-engineering
+    - agent-orchestration
+  ecosystems: []
+project:
+  name: Agentic Design Patterns
+  kind: guide
+  summary: A reading and notebook collection accompanying Antonio Gulli’s guide to patterns for building agents.
+  best_for:
+    - Readers exploring agent design through chapter exercises
+key_features:
+  - Read the collected book
+  - Try prompt chaining examples
+  - Explore chapter and appendix notebooks
+usage:
+  interfaces: []
+  installation:
+    - Read the PDF or open chapter notebooks in Jupyter
+  setup: low
+technology:
+  languages:
+    - Python
+    - Jupyter Notebook
+  notable_components:
+    - Jupyter
+license:
+  spdx: null
+  name: Book rights reserved; examples described as MIT
+  notes: No matching LICENSE file is present in the pinned tree. Confirm reuse rights separately.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: null
+  latest_release_at: null
+strengths:
+  - Readers can move from a pattern description to a corresponding exercise.
+caveats:
+  - The README reserves book rights and describes examples as MIT, but the referenced license file is missing from the pinned tree.
+sources:
+  - https://raw.githubusercontent.com/evoiz/Agentic-Design-Patterns/e11e6fbd9d3d1d747edbf1f151d32f58480b55fc/README.md
+  - https://github.com/evoiz/Agentic-Design-Patterns/releases.atom
+  - https://github.com/evoiz/Agentic-Design-Patterns/tree/e11e6fbd9d3d1d747edbf1f151d32f58480b55fc/chapter_notebooks

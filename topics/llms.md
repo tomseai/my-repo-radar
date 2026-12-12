@@ -2,11 +2,11 @@
 
 # LLMs
 
-[Back to the main catalog](../README.md) | **107 repositories**
+[Back to the main catalog](../README.md) | **113 repositories**
 
 ## Primary categories represented
 
-- [Agent Frameworks](../categories/agent-frameworks.md) (13)
+- [Agent Frameworks](../categories/agent-frameworks.md) (14)
 - [Agent Workspaces](../categories/agent-workspaces.md) (1)
 - [AI Assistants](../categories/ai-assistants.md) (8)
 - [Automation and Tools](../categories/automation-and-tools.md) (2)
@@ -15,10 +15,10 @@
 - [Data and Processing](../categories/data-and-processing.md) (1)
 - [Developer Tooling](../categories/developer-tooling.md) (4)
 - [Document and Media](../categories/document-and-media.md) (4)
-- [Frontend and UI](../categories/frontend-and-ui.md) (3)
+- [Frontend and UI](../categories/frontend-and-ui.md) (4)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (2)
-- [Learning and Reference](../categories/learning-and-reference.md) (28)
-- [LLM Observability](../categories/llm-observability.md) (7)
+- [Learning and Reference](../categories/learning-and-reference.md) (30)
+- [LLM Observability](../categories/llm-observability.md) (9)
 - [Model Access](../categories/model-access.md) (10)
 - [Productivity and Content](../categories/productivity-and-content.md) (5)
 - [Testing and Quality](../categories/testing-and-quality.md) (1)
@@ -1288,6 +1288,29 @@ A low-level Python framework for building, managing, and deploying long-running 
   - Human-in-the-loop interrupts for inspecting and modifying agent state during execution
   - Short-term working memory and long-term persistent memory patterns
 
+<a id="repo-langflow-ai--langflow"></a>
+
+## [Langflow](https://github.com/langflow-ai/langflow)
+
+A visual builder for composing Python-based agent flows and publishing them as APIs or MCP tools after testing them in a playground.
+
+- **Category:** [Agent Frameworks](../categories/agent-frameworks.md#repo-langflow-ai--langflow)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-langflow-ai--langflow) | [Multi Agent](../topics/multi-agent.md#repo-langflow-ai--langflow) | [Agent Orchestration](../topics/agent-orchestration.md#repo-langflow-ai--langflow) | [MCP](../topics/mcp.md#repo-langflow-ai--langflow) | [Self Hosted](../topics/self-hosted.md#repo-langflow-ai--langflow) | [LLMs](../topics/llms.md#repo-langflow-ai--langflow)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop, API, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Teams prototyping workflows before exposing them to other applications
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 157,235
+
+**Key features**
+
+  - Customize components in Python
+  - Step through flows in a playground
+  - Export JSON or serve flows over an API
+
 <a id="repo-langfuse--langfuse"></a>
 
 ## [Langfuse](https://github.com/langfuse/langfuse)
@@ -1725,6 +1748,29 @@ A semantic ontology system that builds and serves governed business context from
   - Certify definitions and exchange models as Apache Ossie YAML
   - Retrieve relevant context and validate generated SQL against the catalog
 
+<a id="repo-ombharatiya--ai-system-design-guide"></a>
+
+## [AI System Design Guide](https://github.com/ombharatiya/ai-system-design-guide)
+
+A study guide to production AI architecture, retrieval, model evaluation and system design interviews.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-ombharatiya--ai-system-design-guide)
+- **Topics:** [Learning](../topics/learning.md#repo-ombharatiya--ai-system-design-guide) | [Reference](../topics/reference.md#repo-ombharatiya--ai-system-design-guide) | [LLMs](../topics/llms.md#repo-ombharatiya--ai-system-design-guide) | [AI Agents](../topics/ai-agents.md#repo-ombharatiya--ai-system-design-guide) | [Evaluation](../topics/evaluation.md#repo-ombharatiya--ai-system-design-guide) | [MCP](../topics/mcp.md#repo-ombharatiya--ai-system-design-guide) | [Agent Protocols](../topics/agent-protocols.md#repo-ombharatiya--ai-system-design-guide)
+- **Kind:** Guide
+- **Interfaces:** None established
+- **Ecosystems:** None established
+- **Best for:** Engineers preparing for architecture interviews or comparing system designs
+- **Languages:** Unknown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 4,976
+
+**Key features**
+
+  - Browse a question bank
+  - Study retrieval and agent architectures
+  - Follow case studies on production trade-offs
+
 <a id="repo-open-webui--open-webui"></a>
 
 ## [Open WebUI](https://github.com/open-webui/open-webui)
@@ -1747,6 +1793,29 @@ A self-hosted, offline-capable AI platform and web interface for local Ollama mo
   - Connects Ollama and OpenAI-compatible model APIs
   - Provides RAG with document extraction, vector stores, hybrid search, and reranking
   - Extends chats with filters, actions, pipes, tools, skills, MCP, MCPO, and OpenAPI servers
+
+<a id="repo-openai--evals"></a>
+
+## [OpenAI Evals](https://github.com/openai/evals)
+
+A Python framework and benchmark registry for evaluating language models and applications built on them.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-openai--evals)
+- **Topics:** [Evaluation](../topics/evaluation.md#repo-openai--evals) | [LLMs](../topics/llms.md#repo-openai--evals) | [Testing](../topics/testing.md#repo-openai--evals)
+- **Kind:** Framework
+- **Interfaces:** CLI, SDK
+- **Ecosystems:** None established
+- **Best for:** Developers turning representative tasks into repeatable model checks
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Unknown
+- **GitHub stars:** 19,875
+
+**Key features**
+
+  - Run registry evaluations
+  - Define custom evaluation logic
+  - Use private datasets for workload-specific cases
 
 <a id="repo-openai--openai-cookbook"></a>
 
@@ -1793,6 +1862,29 @@ A small Next.js prompt-to-app project that sends a user prompt to the Gemini API
   - Generates small applications from one prompt through the Gemini API
   - Uses Sandpack as the generated-code sandbox
   - Uses the Next.js App Router with Tailwind CSS
+
+<a id="repo-patchy631--ai-engineering-hub"></a>
+
+## [AI Engineering Hub](https://github.com/patchy631/ai-engineering-hub)
+
+A collection of practical AI tutorials and example projects covering retrieval, fine-tuning and agent applications.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-patchy631--ai-engineering-hub)
+- **Topics:** [Learning](../topics/learning.md#repo-patchy631--ai-engineering-hub) | [Tutorials](../topics/tutorials.md#repo-patchy631--ai-engineering-hub) | [LLMs](../topics/llms.md#repo-patchy631--ai-engineering-hub) | [AI Agents](../topics/ai-agents.md#repo-patchy631--ai-engineering-hub) | [MCP](../topics/mcp.md#repo-patchy631--ai-engineering-hub) | [Local Models](../topics/local-models.md#repo-patchy631--ai-engineering-hub) | [Machine Learning](../topics/machine-learning.md#repo-patchy631--ai-engineering-hub)
+- **Kind:** Guide
+- **Interfaces:** None established
+- **Ecosystems:** Ollama
+- **Best for:** Developers learning by adapting runnable examples
+- **Languages:** Python, Jupyter Notebook
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 42,366
+
+**Key features**
+
+  - Browse projects by difficulty
+  - Study retrieval with LlamaIndex and Ollama
+  - Explore fine-tuning and MCP examples
 
 <a id="repo-pipecat-ai--pipecat"></a>
 
@@ -1862,6 +1954,29 @@ An MIT-licensed AI gateway that presents one API for routing language and multim
   - Routes requests across language, vision, audio, and image model providers
   - Configurable retries, fallbacks, load balancing, timeouts, and routing rules
   - Input and output guardrails plus secure key-management options
+
+<a id="repo-pydantic--logfire"></a>
+
+## [Pydantic Logfire](https://github.com/pydantic/logfire)
+
+A Python instrumentation SDK built on OpenTelemetry for observing applications, including LLM and agent workloads.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-pydantic--logfire)
+- **Topics:** [Observability](../topics/observability.md#repo-pydantic--logfire) | [Tracing](../topics/tracing.md#repo-pydantic--logfire) | [LLMs](../topics/llms.md#repo-pydantic--logfire) | [AI Agents](../topics/ai-agents.md#repo-pydantic--logfire) | [Performance](../topics/performance.md#repo-pydantic--logfire)
+- **Kind:** Library
+- **Interfaces:** SDK, CLI
+- **Ecosystems:** None established
+- **Best for:** Python teams tracing requests and investigating application performance
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 4,584
+
+**Key features**
+
+  - Instrument common Python packages
+  - Inspect Python objects and event-loop telemetry
+  - Profile code and database queries
 
 <a id="repo-raybytes--chatmock"></a>
 
@@ -2184,6 +2299,29 @@ An agent writing skill and standalone scanners for identifying formulaic prose, 
   - Phrase, structure, and document-shape scanners
   - Reviewable cleanup suggestions and rewrite preservation checks
   - Voice profiles learned from approved writing samples
+
+<a id="repo-thesysdev--openui"></a>
+
+## [OpenUI](https://github.com/thesysdev/openui)
+
+A generative UI framework that streams model-produced component descriptions into web and native renderers.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-thesysdev--openui)
+- **Topics:** [Generative UI](../topics/generative-ui.md#repo-thesysdev--openui) | [UI Components](../topics/ui-components.md#repo-thesysdev--openui) | [Frontend Development](../topics/frontend-development.md#repo-thesysdev--openui) | [Mobile Development](../topics/mobile-development.md#repo-thesysdev--openui) | [LLMs](../topics/llms.md#repo-thesysdev--openui)
+- **Kind:** Framework
+- **Interfaces:** SDK, CLI
+- **Ecosystems:** None established
+- **Best for:** Teams rendering structured model responses across several platforms
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 22,895
+
+**Key features**
+
+  - Define a component vocabulary
+  - Parse OpenUI Lang incrementally
+  - Render web, mobile or messaging interfaces
 
 <a id="repo-tinyhumansai--openhuman"></a>
 

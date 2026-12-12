@@ -2,13 +2,13 @@
 
 # MCP
 
-[Back to the main catalog](../README.md) | **104 repositories**
+[Back to the main catalog](../README.md) | **114 repositories**
 
 ## Primary categories represented
 
-- [Agent Frameworks](../categories/agent-frameworks.md) (11)
+- [Agent Frameworks](../categories/agent-frameworks.md) (12)
 - [Agent Workflows](../categories/agent-workflows.md) (7)
-- [Agent Workspaces](../categories/agent-workspaces.md) (11)
+- [Agent Workspaces](../categories/agent-workspaces.md) (12)
 - [AI Assistants](../categories/ai-assistants.md) (9)
 - [Automation and Tools](../categories/automation-and-tools.md) (6)
 - [Coding Agents](../categories/coding-agents.md) (8)
@@ -16,13 +16,13 @@
 - [Data and Processing](../categories/data-and-processing.md) (1)
 - [Developer Tooling](../categories/developer-tooling.md) (1)
 - [Document and Media](../categories/document-and-media.md) (3)
-- [Frontend and UI](../categories/frontend-and-ui.md) (7)
+- [Frontend and UI](../categories/frontend-and-ui.md) (8)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (1)
-- [Learning and Reference](../categories/learning-and-reference.md) (10)
-- [LLM Observability](../categories/llm-observability.md) (4)
-- [Model Access](../categories/model-access.md) (3)
-- [Productivity and Content](../categories/productivity-and-content.md) (1)
-- [Testing and Quality](../categories/testing-and-quality.md) (4)
+- [Learning and Reference](../categories/learning-and-reference.md) (13)
+- [LLM Observability](../categories/llm-observability.md) (5)
+- [Model Access](../categories/model-access.md) (4)
+- [Productivity and Content](../categories/productivity-and-content.md) (2)
+- [Testing and Quality](../categories/testing-and-quality.md) (5)
 
 <a id="repo-777genius--agent-teams-ai"></a>
 
@@ -162,6 +162,29 @@ A TypeScript library for embedding an AI GUI agent into a web page, where a conf
   - Executes natural-language tasks through text-based DOM manipulation without screenshots
   - Supports configured mainstream or locally deployed language models
 
+<a id="repo-anomalyco--hex"></a>
+
+## [Hex](https://github.com/anomalyco/hex)
+
+A local dictation app that transcribes speech on the device and inserts text into the active application.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-anomalyco--hex)
+- **Topics:** [Speech to Text](../topics/speech-to-text.md#repo-anomalyco--hex) | [Local First](../topics/local-first.md#repo-anomalyco--hex) | [Local Models](../topics/local-models.md#repo-anomalyco--hex) | [MCP](../topics/mcp.md#repo-anomalyco--hex)
+- **Kind:** Application
+- **Interfaces:** Desktop, CLI, Agent integration
+- **Ecosystems:** None established
+- **Best for:** People dictating across desktop apps without a hosted transcription service
+- **Languages:** Rust
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 10,422
+
+**Key features**
+
+  - Hold or tap a shortcut to dictate
+  - Search past dictations and paste the last result again
+  - Record and transcribe meetings when enabled
+
 <a id="repo-arindam200--awesome-ai-apps"></a>
 
 ## [Awesome AI Apps](https://github.com/Arindam200/awesome-ai-apps)
@@ -230,6 +253,29 @@ A React visual-feedback library that lets users annotate page elements and copy 
   - Click-to-annotate elements with automatic selector identification
   - Text, multi-element, and area annotations, including open shadow roots and same-origin iframes
   - Pauses supported CSS animations, Web Animations, and videos to capture interface states
+
+<a id="repo-bergside--typeui"></a>
+
+## [TypeUI](https://github.com/bergside/typeui)
+
+A collection of design skills, prompts and MCP tooling for generating interfaces with coding agents.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-bergside--typeui)
+- **Topics:** [Design Systems](../topics/design-systems.md#repo-bergside--typeui) | [Frontend Development](../topics/frontend-development.md#repo-bergside--typeui) | [Agent Skills](../topics/agent-skills.md#repo-bergside--typeui) | [MCP](../topics/mcp.md#repo-bergside--typeui) | [Prompt Engineering](../topics/prompt-engineering.md#repo-bergside--typeui)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI
+- **Ecosystems:** Codex, Cline, OpenCode, OpenClaw, Hermes Agent
+- **Best for:** Developers supplying design constraints to an agent before generating layouts
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 2,308
+
+**Key features**
+
+  - Select design systems
+  - Retrieve layout prompts via MCP
+  - Install guidance on typography, spacing and contrast
 
 <a id="repo-browser-use--browser-use"></a>
 
@@ -668,6 +714,29 @@ A six-week course repository for coding and deploying AI agents with several age
   - Material for OpenAI Agents SDK, CrewAI, LangGraph, Google ADK, Pydantic AI, and MCP
   - Platform-specific setup instructions for Windows, macOS, and Linux
 
+<a id="repo-farion1231--cc-switch"></a>
+
+## [CC Switch](https://github.com/farion1231/cc-switch)
+
+A desktop manager for switching model providers and coordinating coding-tool settings across clients such as Claude Code and Codex.
+
+- **Category:** [Model Access](../categories/model-access.md#repo-farion1231--cc-switch)
+- **Topics:** [Multi Provider](../topics/multi-provider.md#repo-farion1231--cc-switch) | [Model Routing](../topics/model-routing.md#repo-farion1231--cc-switch) | [MCP](../topics/mcp.md#repo-farion1231--cc-switch) | [Agent Skills](../topics/agent-skills.md#repo-farion1231--cc-switch) | [Prompt Engineering](../topics/prompt-engineering.md#repo-farion1231--cc-switch)
+- **Kind:** Application
+- **Interfaces:** Desktop
+- **Ecosystems:** Claude Code, Codex, Gemini CLI, OpenCode, OpenClaw, Hermes Agent, Pi
+- **Best for:** Developers maintaining several agent clients and provider profiles
+- **Languages:** Rust, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 160,634
+
+**Key features**
+
+  - Switch provider profiles
+  - Sync MCP servers and skills to selected tools
+  - Manage per-tool prompts
+
 <a id="repo-foldkit--foldkit"></a>
 
 ## [Foldkit](https://github.com/foldkit/foldkit)
@@ -852,6 +921,29 @@ A hands-on beginner course for GitHub Copilot CLI that uses a Python book collec
   - Runnable terminal examples and assignments in every chapter
   - A single Python book collection application used throughout the learning path
 
+<a id="repo-github--evals"></a>
+
+## [GitHub Copilot Evals](https://github.com/github/evals)
+
+A Copilot plugin for repeatable tests of custom agents, skills and local MCP tools with saved traces for comparing runs.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-github--evals)
+- **Topics:** [Evaluation](../topics/evaluation.md#repo-github--evals) | [Agent Skills](../topics/agent-skills.md#repo-github--evals) | [Coding Agents](../topics/coding-agents.md#repo-github--evals) | [MCP](../topics/mcp.md#repo-github--evals) | [Tracing](../topics/tracing.md#repo-github--evals)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** IDE, Agent integration, CLI
+- **Ecosystems:** GitHub Copilot
+- **Best for:** Teams checking Copilot customizations for regressions
+- **Languages:** Unknown
+- **License:** GitHub Limited Use Source License 1.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 37
+
+**Key features**
+
+  - Create checks from tasks
+  - Run evaluations locally
+  - Compare saved traces and expected versus observed results
+
 <a id="repo-google-gemini--gemini-cli"></a>
 
 ## [Gemini CLI](https://github.com/google-gemini/gemini-cli)
@@ -943,6 +1035,29 @@ A local-first context-compression system for LLM applications and coding agents,
   - Routes JSON, code, prose, images, and other inputs to content-aware compressors
   - Exposes Python and TypeScript library integration paths
   - Runs as a local OpenAI-compatible proxy for no-code client changes
+
+<a id="repo-heymrun--heym"></a>
+
+## [Heym](https://github.com/heymrun/heym)
+
+A self-hosted visual runtime for coordinating agents and deterministic business workflows with approvals and retries.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-heymrun--heym)
+- **Topics:** [Agent Orchestration](../topics/agent-orchestration.md#repo-heymrun--heym) | [Automation](../topics/automation.md#repo-heymrun--heym) | [Self Hosted](../topics/self-hosted.md#repo-heymrun--heym) | [Evaluation](../topics/evaluation.md#repo-heymrun--heym) | [MCP](../topics/mcp.md#repo-heymrun--heym) | [Cost Management](../topics/cost-management.md#repo-heymrun--heym)
+- **Kind:** Application
+- **Interfaces:** Web, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Teams operating multi-step automations on their own infrastructure
+- **Languages:** Python
+- **License:** MIT with Commons Clause
+- **Lifecycle:** Active
+- **GitHub stars:** 1,807
+
+**Key features**
+
+  - Compose agent and deterministic nodes
+  - Pause for approvals or retry steps
+  - Inspect run history and model costs
 
 <a id="repo-hkuds--deeptutor"></a>
 
@@ -1128,6 +1243,29 @@ An opinionated, extensible Python agent harness built on LangGraph that bundles 
   - Provides pluggable filesystem, shell, sandbox, and remote execution backends
   - Summarizes long conversations and offloads large tool results to files
 
+<a id="repo-langflow-ai--langflow"></a>
+
+## [Langflow](https://github.com/langflow-ai/langflow)
+
+A visual builder for composing Python-based agent flows and publishing them as APIs or MCP tools after testing them in a playground.
+
+- **Category:** [Agent Frameworks](../categories/agent-frameworks.md#repo-langflow-ai--langflow)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-langflow-ai--langflow) | [Multi Agent](../topics/multi-agent.md#repo-langflow-ai--langflow) | [Agent Orchestration](../topics/agent-orchestration.md#repo-langflow-ai--langflow) | [MCP](../topics/mcp.md#repo-langflow-ai--langflow) | [Self Hosted](../topics/self-hosted.md#repo-langflow-ai--langflow) | [LLMs](../topics/llms.md#repo-langflow-ai--langflow)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop, API, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Teams prototyping workflows before exposing them to other applications
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 157,235
+
+**Key features**
+
+  - Customize components in Python
+  - Step through flows in a playground
+  - Export JSON or serve flows over an API
+
 <a id="repo-langroid--langroid"></a>
 
 ## [Langroid](https://github.com/langroid/langroid)
@@ -1242,6 +1380,29 @@ A high-performance AI gateway that exposes a single OpenAI-compatible API across
   - Unifies more than 23 providers through an OpenAI-compatible HTTP API
   - Provides automatic fallback and load balancing across providers, models, and API keys
   - Adds semantic caching, multimodal and streaming support, plus a plugin architecture
+
+<a id="repo-mcpjam--inspector"></a>
+
+## [MCPJam Inspector](https://github.com/MCPJam/inspector)
+
+An interactive inspector and regression testing toolkit for MCP servers and applications across client configurations, including OAuth flows.
+
+- **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-mcpjam--inspector)
+- **Topics:** [MCP](../topics/mcp.md#repo-mcpjam--inspector) | [Testing](../topics/testing.md#repo-mcpjam--inspector) | [Debugging](../topics/debugging.md#repo-mcpjam--inspector) | [Evaluation](../topics/evaluation.md#repo-mcpjam--inspector) | [Authentication](../topics/authentication.md#repo-mcpjam--inspector)
+- **Kind:** Application
+- **Interfaces:** Web, CLI, SDK
+- **Ecosystems:** Cursor
+- **Best for:** MCP developers checking tool behavior across client configurations
+- **Languages:** TypeScript
+- **License:** Apache 2.0 with evaluation-service exclusions
+- **Lifecycle:** Active
+- **GitHub stars:** 2,377
+
+**Key features**
+
+  - Exercise tools and resources
+  - Debug OAuth flows
+  - Run repeatable evaluations in CI
 
 <a id="repo-mempalace--mempalace"></a>
 
@@ -1542,6 +1703,29 @@ A semantic ontology system that builds and serves governed business context from
   - Certify definitions and exchange models as Apache Ossie YAML
   - Retrieve relevant context and validate generated SQL against the catalog
 
+<a id="repo-ombharatiya--ai-system-design-guide"></a>
+
+## [AI System Design Guide](https://github.com/ombharatiya/ai-system-design-guide)
+
+A study guide to production AI architecture, retrieval, model evaluation and system design interviews.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-ombharatiya--ai-system-design-guide)
+- **Topics:** [Learning](../topics/learning.md#repo-ombharatiya--ai-system-design-guide) | [Reference](../topics/reference.md#repo-ombharatiya--ai-system-design-guide) | [LLMs](../topics/llms.md#repo-ombharatiya--ai-system-design-guide) | [AI Agents](../topics/ai-agents.md#repo-ombharatiya--ai-system-design-guide) | [Evaluation](../topics/evaluation.md#repo-ombharatiya--ai-system-design-guide) | [MCP](../topics/mcp.md#repo-ombharatiya--ai-system-design-guide) | [Agent Protocols](../topics/agent-protocols.md#repo-ombharatiya--ai-system-design-guide)
+- **Kind:** Guide
+- **Interfaces:** None established
+- **Ecosystems:** None established
+- **Best for:** Engineers preparing for architecture interviews or comparing system designs
+- **Languages:** Unknown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 4,976
+
+**Key features**
+
+  - Browse a question bank
+  - Study retrieval and agent architectures
+  - Follow case studies on production trade-offs
+
 <a id="repo-open-gsd--gsd-core"></a>
 
 ## [GSD Core](https://github.com/open-gsd/gsd-core)
@@ -1680,6 +1864,29 @@ An open-source workspace for running coding agents in parallel with separate Git
   - Supports local, cloud, and remote-machine workspaces
   - Exposes workflow controls through a CLI, MCP server, and skills
 
+<a id="repo-patchy631--ai-engineering-hub"></a>
+
+## [AI Engineering Hub](https://github.com/patchy631/ai-engineering-hub)
+
+A collection of practical AI tutorials and example projects covering retrieval, fine-tuning and agent applications.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-patchy631--ai-engineering-hub)
+- **Topics:** [Learning](../topics/learning.md#repo-patchy631--ai-engineering-hub) | [Tutorials](../topics/tutorials.md#repo-patchy631--ai-engineering-hub) | [LLMs](../topics/llms.md#repo-patchy631--ai-engineering-hub) | [AI Agents](../topics/ai-agents.md#repo-patchy631--ai-engineering-hub) | [MCP](../topics/mcp.md#repo-patchy631--ai-engineering-hub) | [Local Models](../topics/local-models.md#repo-patchy631--ai-engineering-hub) | [Machine Learning](../topics/machine-learning.md#repo-patchy631--ai-engineering-hub)
+- **Kind:** Guide
+- **Interfaces:** None established
+- **Ecosystems:** Ollama
+- **Best for:** Developers learning by adapting runnable examples
+- **Languages:** Python, Jupyter Notebook
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 42,366
+
+**Key features**
+
+  - Browse projects by difficulty
+  - Study retrieval with LlamaIndex and Ollama
+  - Explore fine-tuning and MCP examples
+
 <a id="repo-pipecat-ai--pipecat"></a>
 
 ## [Pipecat](https://github.com/pipecat-ai/pipecat)
@@ -1817,6 +2024,29 @@ An agent meta-harness for Claude Code and Codex that layers specialized agents, 
   - Specialized agents for coding, testing, security, and documentation
   - Swarm coordination with hierarchical, mesh, and adaptive topologies
   - Persistent HNSW-indexed AgentDB vector memory and self-learning components
+
+<a id="repo-ryanalberts--best-of-agent-harnesses"></a>
+
+## [Best of Agent Harnesses](https://github.com/RyanAlberts/best-of-Agent-Harnesses)
+
+A ranked directory of agent harnesses with selection guides, configuration templates and installable skills.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-ryanalberts--best-of-agent-harnesses)
+- **Topics:** [Agent Harnesses](../topics/agent-harnesses.md#repo-ryanalberts--best-of-agent-harnesses) | [Reference](../topics/reference.md#repo-ryanalberts--best-of-agent-harnesses) | [Agent Skills](../topics/agent-skills.md#repo-ryanalberts--best-of-agent-harnesses) | [MCP](../topics/mcp.md#repo-ryanalberts--best-of-agent-harnesses) | [Coding Agents](../topics/coding-agents.md#repo-ryanalberts--best-of-agent-harnesses)
+- **Kind:** Curated List
+- **Interfaces:** Agent integration
+- **Ecosystems:** None established
+- **Best for:** Developers shortlisting harnesses for a particular workflow
+- **Languages:** Python
+- **License:** CC BY-SA 4.0 collection and MIT skills
+- **Lifecycle:** Active
+- **GitHub stars:** 1,735
+
+**Key features**
+
+  - Compare tools by use case
+  - Adapt setup playbooks
+  - Query recommendations through MCP
 
 <a id="repo-shanselman--sandbox-mcp"></a>
 

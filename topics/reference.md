@@ -2,12 +2,12 @@
 
 # Reference
 
-[Back to the main catalog](../README.md) | **44 repositories**
+[Back to the main catalog](../README.md) | **46 repositories**
 
 ## Primary categories represented
 
 - [Agent Workflows](../categories/agent-workflows.md) (1)
-- [Learning and Reference](../categories/learning-and-reference.md) (42)
+- [Learning and Reference](../categories/learning-and-reference.md) (44)
 - [Testing and Quality](../categories/testing-and-quality.md) (1)
 
 <a id="repo-ai-collection--ai-collection"></a>
@@ -792,6 +792,29 @@ A curated, traceable catalogue of reusable patterns for designing and operating 
   - Requires contributed patterns to be repeatable, agent-centric, and backed by a public reference
   - Provides website filtering and search by category, status, complexity, and other pattern attributes
 
+<a id="repo-ombharatiya--ai-system-design-guide"></a>
+
+## [AI System Design Guide](https://github.com/ombharatiya/ai-system-design-guide)
+
+A study guide to production AI architecture, retrieval, model evaluation and system design interviews.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-ombharatiya--ai-system-design-guide)
+- **Topics:** [Learning](../topics/learning.md#repo-ombharatiya--ai-system-design-guide) | [Reference](../topics/reference.md#repo-ombharatiya--ai-system-design-guide) | [LLMs](../topics/llms.md#repo-ombharatiya--ai-system-design-guide) | [AI Agents](../topics/ai-agents.md#repo-ombharatiya--ai-system-design-guide) | [Evaluation](../topics/evaluation.md#repo-ombharatiya--ai-system-design-guide) | [MCP](../topics/mcp.md#repo-ombharatiya--ai-system-design-guide) | [Agent Protocols](../topics/agent-protocols.md#repo-ombharatiya--ai-system-design-guide)
+- **Kind:** Guide
+- **Interfaces:** None established
+- **Ecosystems:** None established
+- **Best for:** Engineers preparing for architecture interviews or comparing system designs
+- **Languages:** Unknown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 4,976
+
+**Key features**
+
+  - Browse a question bank
+  - Study retrieval and agent architectures
+  - Follow case studies on production trade-offs
+
 <a id="repo-openai--openai-cookbook"></a>
 
 ## [OpenAI Cookbook](https://github.com/openai/openai-cookbook)
@@ -860,6 +883,29 @@ A versioned, Markdown-based reference that extracts and tracks Claude Code syste
   - Lists over 500 extracted prompt strings, including system, tool, agent, utility, and skill prompts
   - Records prompt token counts and notes that environment-specific interpolation can change counts in a live session
   - Maintains a changelog spanning Claude Code prompt changes from version 2.0.14 onward
+
+<a id="repo-ryanalberts--best-of-agent-harnesses"></a>
+
+## [Best of Agent Harnesses](https://github.com/RyanAlberts/best-of-Agent-Harnesses)
+
+A ranked directory of agent harnesses with selection guides, configuration templates and installable skills.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-ryanalberts--best-of-agent-harnesses)
+- **Topics:** [Agent Harnesses](../topics/agent-harnesses.md#repo-ryanalberts--best-of-agent-harnesses) | [Reference](../topics/reference.md#repo-ryanalberts--best-of-agent-harnesses) | [Agent Skills](../topics/agent-skills.md#repo-ryanalberts--best-of-agent-harnesses) | [MCP](../topics/mcp.md#repo-ryanalberts--best-of-agent-harnesses) | [Coding Agents](../topics/coding-agents.md#repo-ryanalberts--best-of-agent-harnesses)
+- **Kind:** Curated List
+- **Interfaces:** Agent integration
+- **Ecosystems:** None established
+- **Best for:** Developers shortlisting harnesses for a particular workflow
+- **Languages:** Python
+- **License:** CC BY-SA 4.0 collection and MIT skills
+- **Lifecycle:** Active
+- **GitHub stars:** 1,735
+
+**Key features**
+
+  - Compare tools by use case
+  - Adapt setup playbooks
+  - Query recommendations through MCP
 
 <a id="repo-sindresorhus--awesome"></a>
 

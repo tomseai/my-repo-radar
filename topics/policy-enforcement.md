@@ -2,15 +2,38 @@
 
 # Policy Enforcement
 
-[Back to the main catalog](../README.md) | **7 repositories**
+[Back to the main catalog](../README.md) | **9 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (1)
 - [Agent Workspaces](../categories/agent-workspaces.md) (1)
 - [Model Access](../categories/model-access.md) (1)
-- [Security and Safety](../categories/security-and-safety.md) (3)
+- [Security and Safety](../categories/security-and-safety.md) (5)
 - [Testing and Quality](../categories/testing-and-quality.md) (1)
+
+<a id="repo-cygnux-labs--tracekit"></a>
+
+## [Tracekit](https://github.com/Cygnux-Labs/Tracekit)
+
+An agent audit toolkit that checks tool calls against policy and records signed evidence of execution.
+
+- **Category:** [Security and Safety](../categories/security-and-safety.md#repo-cygnux-labs--tracekit)
+- **Topics:** [Agent Governance](../topics/agent-governance.md#repo-cygnux-labs--tracekit) | [Policy Enforcement](../topics/policy-enforcement.md#repo-cygnux-labs--tracekit) | [Tracing](../topics/tracing.md#repo-cygnux-labs--tracekit) | [Security](../topics/security.md#repo-cygnux-labs--tracekit) | [AI Agents](../topics/ai-agents.md#repo-cygnux-labs--tracekit)
+- **Kind:** Application
+- **Interfaces:** CLI, Agent integration, SDK
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Teams needing reviewable records of agent actions
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 1,014
+
+**Key features**
+
+  - Review coding-agent sessions
+  - Request approval for flagged calls
+  - Verify signed records offline
 
 <a id="repo-dicklesworthstone--destructive_command_guard"></a>
 
@@ -57,6 +80,29 @@ An opinionated, source-vendored Oxlint plugin and agent skill that enforces evid
   - Generic lint rules covering type evidence, runtime narrowing, dictionaries, mocks, assertions, performance, and spacing
   - Five opt-in Effect rules for tagged values, matching, error handling, and service construction boundaries
   - Agent skill for initial installation and customization-preserving updates with provenance tracking
+
+<a id="repo-failproofai--failproofai"></a>
+
+## [FailproofAI](https://github.com/FailproofAI/failproofai)
+
+A runtime policy and observability tool for finding agent failures and enforcing rules across harnesses.
+
+- **Category:** [Security and Safety](../categories/security-and-safety.md#repo-failproofai--failproofai)
+- **Topics:** [Policy Enforcement](../topics/policy-enforcement.md#repo-failproofai--failproofai) | [Agent Governance](../topics/agent-governance.md#repo-failproofai--failproofai) | [Agent Harnesses](../topics/agent-harnesses.md#repo-failproofai--failproofai) | [Observability](../topics/observability.md#repo-failproofai--failproofai) | [Tracing](../topics/tracing.md#repo-failproofai--failproofai)
+- **Kind:** Application
+- **Interfaces:** CLI, Agent integration, Web
+- **Ecosystems:** Claude Code, Codex, Cursor, OpenClaw, Hermes Agent
+- **Best for:** Teams applying common controls to unattended agents
+- **Languages:** TypeScript
+- **License:** MIT with Commons Clause
+- **Lifecycle:** Active
+- **GitHub stars:** 10,554
+
+**Key features**
+
+  - Capture execution history
+  - Inspect failures in a dashboard
+  - Apply shared rules through a policy API
 
 <a id="repo-mukul975--anthropic-cybersecurity-skills"></a>
 

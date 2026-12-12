@@ -1,0 +1,57 @@
+schema_version: 3
+repository_id: github:thesysdev/openui
+research:
+  state: complete
+  source_commit: d347e541969ff2757e9f699977e5177bbfa3eb97
+  bundle_collected_at: 2026-12-12T09:06:29.043Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: frontend-and-ui
+  topics:
+    - generative-ui
+    - ui-components
+    - frontend-development
+    - mobile-development
+    - llms
+  ecosystems: []
+project:
+  name: OpenUI
+  kind: framework
+  summary: A generative UI framework that streams model-produced component descriptions into web and native renderers.
+  best_for:
+    - Teams rendering structured model responses across several platforms
+key_features:
+  - Define a component vocabulary
+  - Parse OpenUI Lang incrementally
+  - Render web, mobile or messaging interfaces
+usage:
+  interfaces:
+    - sdk
+    - cli
+  installation:
+    - Scaffold with the OpenUI CLI or install runtime packages
+  setup: moderate
+technology:
+  languages:
+    - TypeScript
+  notable_components:
+    - OpenUI Lang
+license:
+  spdx: MIT
+  name: MIT License
+  notes: null
+status:
+  lifecycle: active
+  archived: false
+  latest_release: null
+  latest_release_at: null
+strengths:
+  - Shared output conventions separate generation from platform rendering.
+caveats:
+  - Packages ship independently. The 1.3.0 tag covers Swift and dashboard-library 1.2.0 is a component, not a framework-wide version.
+sources:
+  - https://raw.githubusercontent.com/thesysdev/openui/d347e541969ff2757e9f699977e5177bbfa3eb97/README.md
+  - https://raw.githubusercontent.com/thesysdev/openui/d347e541969ff2757e9f699977e5177bbfa3eb97/LICENSE
+  - https://raw.githubusercontent.com/thesysdev/openui/d347e541969ff2757e9f699977e5177bbfa3eb97/package.json
+  - https://github.com/thesysdev/openui/releases.atom

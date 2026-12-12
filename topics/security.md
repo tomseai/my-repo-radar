@@ -2,7 +2,7 @@
 
 # Security
 
-[Back to the main catalog](../README.md) | **25 repositories**
+[Back to the main catalog](../README.md) | **26 repositories**
 
 ## Primary categories represented
 
@@ -14,7 +14,7 @@
 - [Developer Tooling](../categories/developer-tooling.md) (2)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (1)
 - [Learning and Reference](../categories/learning-and-reference.md) (6)
-- [Security and Safety](../categories/security-and-safety.md) (7)
+- [Security and Safety](../categories/security-and-safety.md) (8)
 - [Testing and Quality](../categories/testing-and-quality.md) (1)
 
 <a id="repo-addyosmani--agent-engineer"></a>
@@ -85,6 +85,29 @@ A coding-agent skill for multi-phase security audits, using isolated agents to i
   - Reconnaissance and a coverage ledger guide isolated hunting agents
   - Fresh verifiers challenge candidates and independently check final records
   - Structured findings distinguish confirmed, unresolved, and rejected candidates
+
+<a id="repo-cygnux-labs--tracekit"></a>
+
+## [Tracekit](https://github.com/Cygnux-Labs/Tracekit)
+
+An agent audit toolkit that checks tool calls against policy and records signed evidence of execution.
+
+- **Category:** [Security and Safety](../categories/security-and-safety.md#repo-cygnux-labs--tracekit)
+- **Topics:** [Agent Governance](../topics/agent-governance.md#repo-cygnux-labs--tracekit) | [Policy Enforcement](../topics/policy-enforcement.md#repo-cygnux-labs--tracekit) | [Tracing](../topics/tracing.md#repo-cygnux-labs--tracekit) | [Security](../topics/security.md#repo-cygnux-labs--tracekit) | [AI Agents](../topics/ai-agents.md#repo-cygnux-labs--tracekit)
+- **Kind:** Application
+- **Interfaces:** CLI, Agent integration, SDK
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Teams needing reviewable records of agent actions
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 1,014
+
+**Key features**
+
+  - Review coding-agent sessions
+  - Request approval for flagged calls
+  - Verify signed records offline
 
 <a id="repo-dicklesworthstone--asupersync"></a>
 

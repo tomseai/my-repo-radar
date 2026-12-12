@@ -2,12 +2,12 @@
 
 # Payments
 
-[Back to the main catalog](../README.md) | **3 repositories**
+[Back to the main catalog](../README.md) | **4 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (1)
-- [Backend and Services](../categories/backend-and-services.md) (2)
+- [Backend and Services](../categories/backend-and-services.md) (3)
 
 <a id="repo-getbindu--bindu"></a>
 
@@ -54,6 +54,29 @@ An embedded Stripe billing framework for TypeScript that keeps billing state in 
   - Define products, plans, and metered features in TypeScript
   - Manage subscriptions and feature entitlements through one application API
   - Track usage and monthly limits for metered features
+
+<a id="repo-medusajs--medusa"></a>
+
+## [Medusa](https://github.com/medusajs/medusa)
+
+A modular commerce backend and framework for custom stores, marketplaces and order workflows with reusable cart and payment modules.
+
+- **Category:** [Backend and Services](../categories/backend-and-services.md#repo-medusajs--medusa)
+- **Topics:** [Ecommerce](../topics/ecommerce.md#repo-medusajs--medusa) | [Backend Development](../topics/backend-development.md#repo-medusajs--medusa) | [Payments](../topics/payments.md#repo-medusajs--medusa) | [API Development](../topics/api-development.md#repo-medusajs--medusa)
+- **Kind:** Framework
+- **Interfaces:** API, Web, CLI, SDK
+- **Ecosystems:** None established
+- **Best for:** Teams assembling commerce services without writing cart and order logic from scratch
+- **Languages:** TypeScript
+- **License:** MIT core with Enterprise Edition exclusions
+- **Lifecycle:** Active
+- **GitHub stars:** 37,685
+
+**Key features**
+
+  - Manage products and carts
+  - Expose store and admin APIs
+  - Extend commerce modules with workflows
 
 <a id="repo-vendurehq--vendure"></a>
 

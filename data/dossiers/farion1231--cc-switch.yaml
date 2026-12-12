@@ -1,0 +1,65 @@
+schema_version: 3
+repository_id: github:farion1231/cc-switch
+research:
+  state: complete
+  source_commit: 75272b3ff85a58274d97219c3b77773b0db8963c
+  bundle_collected_at: 2026-12-12T09:06:10.232Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: model-access
+  topics:
+    - multi-provider
+    - model-routing
+    - mcp
+    - agent-skills
+    - prompt-engineering
+  ecosystems:
+    - claude-code
+    - codex
+    - gemini-cli
+    - opencode
+    - openclaw
+    - hermes-agent
+    - pi
+project:
+  name: CC Switch
+  kind: application
+  summary: A desktop manager for switching model providers and coordinating coding-tool settings across clients such as Claude Code and Codex.
+  best_for:
+    - Developers maintaining several agent clients and provider profiles
+key_features:
+  - Switch provider profiles
+  - Sync MCP servers and skills to selected tools
+  - Manage per-tool prompts
+usage:
+  interfaces:
+    - desktop
+  installation:
+    - Desktop release installer
+  setup: low
+technology:
+  languages:
+    - Rust
+    - TypeScript
+  notable_components:
+    - MCP
+license:
+  spdx: MIT
+  name: MIT License
+  notes: null
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v4.0.52
+  latest_release_at: 2026-12-10
+strengths:
+  - Shared provider settings reduce repeated edits across clients.
+caveats:
+  - Prompts remain tool-specific and configuration support varies by client.
+sources:
+  - https://raw.githubusercontent.com/farion1231/cc-switch/75272b3ff85a58274d97219c3b77773b0db8963c/README.md
+  - https://raw.githubusercontent.com/farion1231/cc-switch/75272b3ff85a58274d97219c3b77773b0db8963c/LICENSE
+  - https://raw.githubusercontent.com/farion1231/cc-switch/75272b3ff85a58274d97219c3b77773b0db8963c/package.json
+  - https://github.com/farion1231/cc-switch/releases.atom
+  - https://github.com/farion1231/cc-switch/releases/tag/v4.0.52

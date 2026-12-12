@@ -2,16 +2,16 @@
 
 # Automation
 
-[Back to the main catalog](../README.md) | **63 repositories**
+[Back to the main catalog](../README.md) | **67 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (3)
 - [Agent Workflows](../categories/agent-workflows.md) (8)
-- [Agent Workspaces](../categories/agent-workspaces.md) (9)
-- [AI Assistants](../categories/ai-assistants.md) (7)
+- [Agent Workspaces](../categories/agent-workspaces.md) (11)
+- [AI Assistants](../categories/ai-assistants.md) (8)
 - [Automation and Tools](../categories/automation-and-tools.md) (4)
-- [Coding Agents](../categories/coding-agents.md) (3)
+- [Coding Agents](../categories/coding-agents.md) (4)
 - [Data and Processing](../categories/data-and-processing.md) (1)
 - [Developer Tooling](../categories/developer-tooling.md) (2)
 - [Document and Media](../categories/document-and-media.md) (4)
@@ -68,6 +68,29 @@ A stack-agnostic collection of six agent skills for reviewing and improving web 
   - A full web-quality audit skill that coordinates performance, accessibility, SEO, and best-practice checks
   - Dedicated performance guidance covering rendering, code splitting, images, fonts, caching, and server response
   - Core Web Vitals guidance for LCP, INP, and CLS with documented target thresholds
+
+<a id="repo-agenta-ai--agenta"></a>
+
+## [Agenta](https://github.com/Agenta-AI/agenta)
+
+A shared workspace for building specialized agents through conversation and running recurring team tasks.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-agenta-ai--agenta)
+- **Topics:** [Agent Orchestration](../topics/agent-orchestration.md#repo-agenta-ai--agenta) | [AI Agents](../topics/ai-agents.md#repo-agenta-ai--agenta) | [Automation](../topics/automation.md#repo-agenta-ai--agenta) | [Self Hosted](../topics/self-hosted.md#repo-agenta-ai--agenta) | [Multi Provider](../topics/multi-provider.md#repo-agenta-ai--agenta) | [Local Models](../topics/local-models.md#repo-agenta-ai--agenta)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** Ollama
+- **Best for:** Teams automating work across messaging and business apps
+- **Languages:** TypeScript, Python
+- **License:** MIT core with separate terms
+- **Lifecycle:** Active
+- **GitHub stars:** 4,992
+
+**Key features**
+
+  - Connect apps and refine instructions through feedback
+  - Trigger runs on schedules or app events
+  - Inspect run history and resume a session
 
 <a id="repo-ai-collection--ai-collection"></a>
 
@@ -528,6 +551,29 @@ A deterministic HTML and CSS video framework with a local CLI, preview and rende
   - Renders HTML, CSS, media, and seekable animations to MP4 deterministically
   - Provides init, preview, and render commands plus SDK and studio workflows
   - Bundles reusable agent skills for common video-production tasks
+
+<a id="repo-heymrun--heym"></a>
+
+## [Heym](https://github.com/heymrun/heym)
+
+A self-hosted visual runtime for coordinating agents and deterministic business workflows with approvals and retries.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-heymrun--heym)
+- **Topics:** [Agent Orchestration](../topics/agent-orchestration.md#repo-heymrun--heym) | [Automation](../topics/automation.md#repo-heymrun--heym) | [Self Hosted](../topics/self-hosted.md#repo-heymrun--heym) | [Evaluation](../topics/evaluation.md#repo-heymrun--heym) | [MCP](../topics/mcp.md#repo-heymrun--heym) | [Cost Management](../topics/cost-management.md#repo-heymrun--heym)
+- **Kind:** Application
+- **Interfaces:** Web, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Teams operating multi-step automations on their own infrastructure
+- **Languages:** Python
+- **License:** MIT with Commons Clause
+- **Lifecycle:** Active
+- **GitHub stars:** 1,807
+
+**Key features**
+
+  - Compose agent and deterministic nodes
+  - Pause for approvals or retry steps
+  - Inspect run history and model costs
 
 <a id="repo-hkuds--nanobot"></a>
 
@@ -1127,6 +1173,29 @@ A Windows CLI and optional MCP server for deploying, driving, and inspecting app
   - Native UI Automation, screenshots, recordings, and retained reports
   - Dependency diagnosis with explicit runtime provisioning
 
+<a id="repo-shenseanchen--waku-agent"></a>
+
+## [Waku Agent](https://github.com/ShenSeanChen/waku-agent)
+
+A local-first personal assistant with a Python agent loop, SQLite memory and event-driven background operation.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-shenseanchen--waku-agent)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-shenseanchen--waku-agent) | [Agent Harnesses](../topics/agent-harnesses.md#repo-shenseanchen--waku-agent) | [Agent Memory](../topics/agent-memory.md#repo-shenseanchen--waku-agent) | [Local First](../topics/local-first.md#repo-shenseanchen--waku-agent) | [Evaluation](../topics/evaluation.md#repo-shenseanchen--waku-agent) | [Automation](../topics/automation.md#repo-shenseanchen--waku-agent)
+- **Kind:** Application
+- **Interfaces:** CLI
+- **Ecosystems:** None established
+- **Best for:** Developers customizing a personal assistant and inspecting what it remembers
+- **Languages:** Python
+- **License:** MIT core with hosted and brand exceptions
+- **Lifecycle:** Active
+- **GitHub stars:** 2,435
+
+**Key features**
+
+  - Gate memory writes
+  - Run deterministic and model-judged evaluations
+  - Wake on messages or timers
+
 <a id="repo-shopify--roast"></a>
 
 ## [roast](https://github.com/Shopify/roast)
@@ -1379,6 +1448,29 @@ A Python framework for declarative LLM-powered processing of structured and unst
   - Provides map, reduce, filter, resolve, split, gather, cluster, and other data operators
   - Defines pipelines through a Python API or low-code YAML configuration
   - Parallelizes work and reports model-call costs while producing tabular results
+
+<a id="repo-vercel-labs--fx"></a>
+
+## [fx](https://github.com/vercel-labs/fx)
+
+A terminal-oriented coding agent written in Zig with a reusable core for scripts, editors and JavaScript apps.
+
+- **Category:** [Coding Agents](../categories/coding-agents.md#repo-vercel-labs--fx)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-vercel-labs--fx) | [Agent Protocols](../topics/agent-protocols.md#repo-vercel-labs--fx) | [Context Engineering](../topics/context-engineering.md#repo-vercel-labs--fx) | [Automation](../topics/automation.md#repo-vercel-labs--fx)
+- **Kind:** Application
+- **Interfaces:** CLI, SDK, IDE
+- **Ecosystems:** None established
+- **Best for:** Developers embedding coding tasks into command-line and editor workflows
+- **Languages:** Zig
+- **License:** Apache-2.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 4,315
+
+**Key features**
+
+  - Run one-shot requests from scripts
+  - Resume sessions and compact older context
+  - Connect editors over ACP or embed libfx
 
 <a id="repo-vercel-labs--native"></a>
 

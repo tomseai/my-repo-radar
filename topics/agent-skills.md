@@ -2,21 +2,22 @@
 
 # Agent Skills
 
-[Back to the main catalog](../README.md) | **82 repositories**
+[Back to the main catalog](../README.md) | **87 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (4)
 - [Agent Workflows](../categories/agent-workflows.md) (25)
-- [Agent Workspaces](../categories/agent-workspaces.md) (4)
+- [Agent Workspaces](../categories/agent-workspaces.md) (5)
 - [AI Assistants](../categories/ai-assistants.md) (6)
 - [Coding Agents](../categories/coding-agents.md) (6)
 - [Context and Memory](../categories/context-and-memory.md) (6)
 - [Developer Tooling](../categories/developer-tooling.md) (1)
 - [Document and Media](../categories/document-and-media.md) (1)
-- [Frontend and UI](../categories/frontend-and-ui.md) (7)
-- [Learning and Reference](../categories/learning-and-reference.md) (10)
-- [LLM Observability](../categories/llm-observability.md) (2)
+- [Frontend and UI](../categories/frontend-and-ui.md) (8)
+- [Learning and Reference](../categories/learning-and-reference.md) (11)
+- [LLM Observability](../categories/llm-observability.md) (3)
+- [Model Access](../categories/model-access.md) (1)
 - [Productivity and Content](../categories/productivity-and-content.md) (5)
 - [Security and Safety](../categories/security-and-safety.md) (2)
 - [Testing and Quality](../categories/testing-and-quality.md) (3)
@@ -181,6 +182,29 @@ An Anthropic agentic coding tool that works with a codebase through natural-lang
   - Executes routine coding tasks and explains complex code
   - Handles Git workflows through natural-language commands
   - Works from the terminal, supported IDEs, or GitHub mentions
+
+<a id="repo-bergside--typeui"></a>
+
+## [TypeUI](https://github.com/bergside/typeui)
+
+A collection of design skills, prompts and MCP tooling for generating interfaces with coding agents.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-bergside--typeui)
+- **Topics:** [Design Systems](../topics/design-systems.md#repo-bergside--typeui) | [Frontend Development](../topics/frontend-development.md#repo-bergside--typeui) | [Agent Skills](../topics/agent-skills.md#repo-bergside--typeui) | [MCP](../topics/mcp.md#repo-bergside--typeui) | [Prompt Engineering](../topics/prompt-engineering.md#repo-bergside--typeui)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI
+- **Ecosystems:** Codex, Cline, OpenCode, OpenClaw, Hermes Agent
+- **Best for:** Developers supplying design constraints to an agent before generating layouts
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 2,308
+
+**Key features**
+
+  - Select design systems
+  - Retrieve layout prompts via MCP
+  - Install guidance on typography, spacing and contrast
 
 <a id="repo-bmad-code-org--bmad-method"></a>
 
@@ -642,6 +666,29 @@ A cross-harness plugin of coding-agent skills that structures engineering work a
   - Interactive requirements and implementation-plan skills
   - Worktree-based implementation and task tracking
 
+<a id="repo-farion1231--cc-switch"></a>
+
+## [CC Switch](https://github.com/farion1231/cc-switch)
+
+A desktop manager for switching model providers and coordinating coding-tool settings across clients such as Claude Code and Codex.
+
+- **Category:** [Model Access](../categories/model-access.md#repo-farion1231--cc-switch)
+- **Topics:** [Multi Provider](../topics/multi-provider.md#repo-farion1231--cc-switch) | [Model Routing](../topics/model-routing.md#repo-farion1231--cc-switch) | [MCP](../topics/mcp.md#repo-farion1231--cc-switch) | [Agent Skills](../topics/agent-skills.md#repo-farion1231--cc-switch) | [Prompt Engineering](../topics/prompt-engineering.md#repo-farion1231--cc-switch)
+- **Kind:** Application
+- **Interfaces:** Desktop
+- **Ecosystems:** Claude Code, Codex, Gemini CLI, OpenCode, OpenClaw, Hermes Agent, Pi
+- **Best for:** Developers maintaining several agent clients and provider profiles
+- **Languages:** Rust, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 160,634
+
+**Key features**
+
+  - Switch provider profiles
+  - Sync MCP servers and skills to selected tools
+  - Manage per-tool prompts
+
 <a id="repo-garrytan--gbrain"></a>
 
 ## [GBrain](https://github.com/garrytan/gbrain)
@@ -733,6 +780,29 @@ A hands-on beginner course for GitHub Copilot CLI that uses a Python book collec
   - Eight progressive chapters from installation through complete feature workflows
   - Runnable terminal examples and assignments in every chapter
   - A single Python book collection application used throughout the learning path
+
+<a id="repo-github--evals"></a>
+
+## [GitHub Copilot Evals](https://github.com/github/evals)
+
+A Copilot plugin for repeatable tests of custom agents, skills and local MCP tools with saved traces for comparing runs.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-github--evals)
+- **Topics:** [Evaluation](../topics/evaluation.md#repo-github--evals) | [Agent Skills](../topics/agent-skills.md#repo-github--evals) | [Coding Agents](../topics/coding-agents.md#repo-github--evals) | [MCP](../topics/mcp.md#repo-github--evals) | [Tracing](../topics/tracing.md#repo-github--evals)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** IDE, Agent integration, CLI
+- **Ecosystems:** GitHub Copilot
+- **Best for:** Teams checking Copilot customizations for regressions
+- **Languages:** Unknown
+- **License:** GitHub Limited Use Source License 1.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 37
+
+**Key features**
+
+  - Create checks from tasks
+  - Run evaluations locally
+  - Compare saved traces and expected versus observed results
 
 <a id="repo-googlechrome--modern-web-guidance"></a>
 
@@ -940,6 +1010,29 @@ A portable agent-skill and Claude Code plugin for reviewing production code, arc
   - Produces symptom, source, consequence, and remedy chains with book citations and severity
   - Covers production-code decay, test-suite decay, architecture, debt, health, and sweep modes
   - Generates Mermaid dependency graphs, health scores, SARIF output, and CI gates
+
+<a id="repo-jetbrains--thinkrail"></a>
+
+## [ThinkRail](https://github.com/JetBrains/thinkrail)
+
+An agentic IDE built around Pi that isolates parallel work in Git worktrees and retains project specifications.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-jetbrains--thinkrail)
+- **Topics:** [Agent Development Environments](../topics/agent-development-environments.md#repo-jetbrains--thinkrail) | [Worktrees](../topics/worktrees.md#repo-jetbrains--thinkrail) | [Parallel Agents](../topics/parallel-agents.md#repo-jetbrains--thinkrail) | [Spec Driven Development](../topics/spec-driven-development.md#repo-jetbrains--thinkrail) | [Agent Skills](../topics/agent-skills.md#repo-jetbrains--thinkrail)
+- **Kind:** Application
+- **Interfaces:** Desktop, CLI, IDE
+- **Ecosystems:** Pi
+- **Best for:** Developers running independent coding tasks against one repository
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 8,587
+
+**Key features**
+
+  - Create branch-specific workspaces
+  - Retain project knowledge in a spec graph
+  - Extend the environment with skills and extensions
 
 <a id="repo-johnpapa--ai-ready"></a>
 
@@ -1492,6 +1585,29 @@ A coding and research agent for long-running work that combines recursive subage
   - Uses recursive language-model calls and a persistent IPython environment
   - Stores durable prompts, memories, skills, and subagent specifications
   - Runs through a background daemon with attach, resume, messaging, goals, and schedules
+
+<a id="repo-ryanalberts--best-of-agent-harnesses"></a>
+
+## [Best of Agent Harnesses](https://github.com/RyanAlberts/best-of-Agent-Harnesses)
+
+A ranked directory of agent harnesses with selection guides, configuration templates and installable skills.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-ryanalberts--best-of-agent-harnesses)
+- **Topics:** [Agent Harnesses](../topics/agent-harnesses.md#repo-ryanalberts--best-of-agent-harnesses) | [Reference](../topics/reference.md#repo-ryanalberts--best-of-agent-harnesses) | [Agent Skills](../topics/agent-skills.md#repo-ryanalberts--best-of-agent-harnesses) | [MCP](../topics/mcp.md#repo-ryanalberts--best-of-agent-harnesses) | [Coding Agents](../topics/coding-agents.md#repo-ryanalberts--best-of-agent-harnesses)
+- **Kind:** Curated List
+- **Interfaces:** Agent integration
+- **Ecosystems:** None established
+- **Best for:** Developers shortlisting harnesses for a particular workflow
+- **Languages:** Python
+- **License:** CC BY-SA 4.0 collection and MIT skills
+- **Lifecycle:** Active
+- **GitHub stars:** 1,735
+
+**Key features**
+
+  - Compare tools by use case
+  - Adapt setup playbooks
+  - Query recommendations through MCP
 
 <a id="repo-shubhamsaboo--awesome-llm-apps"></a>
 

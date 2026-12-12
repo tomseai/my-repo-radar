@@ -1,0 +1,61 @@
+schema_version: 3
+repository_id: github:Cygnux-Labs/Tracekit
+research:
+  state: complete
+  source_commit: 6aee805b50ac01ecbfbf7ee959ad44cde5c55856
+  bundle_collected_at: 2026-12-12T09:06:02.644Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: security-and-safety
+  topics:
+    - agent-governance
+    - policy-enforcement
+    - tracing
+    - security
+    - ai-agents
+  ecosystems:
+    - claude-code
+    - codex
+project:
+  name: Tracekit
+  kind: application
+  summary: An agent audit toolkit that checks tool calls against policy and records signed evidence of execution.
+  best_for:
+    - Teams needing reviewable records of agent actions
+key_features:
+  - Review coding-agent sessions
+  - Request approval for flagged calls
+  - Verify signed records offline
+usage:
+  interfaces:
+    - cli
+    - agent-integration
+    - sdk
+  installation:
+    - Install tracekit-ai with pip or use uv
+  setup: moderate
+technology:
+  languages:
+    - Python
+  notable_components:
+    - Signed audit log
+license:
+  spdx: MIT
+  name: MIT License
+  notes: null
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v1.8.2
+  latest_release_at: 2026-12-03
+strengths:
+  - Independent witnesses can cosign the append-only record.
+caveats:
+  - Reviewing historical sessions is distinct from enforcing policy on live calls. Witness-backed checks require a witness.
+sources:
+  - https://raw.githubusercontent.com/Cygnux-Labs/Tracekit/6aee805b50ac01ecbfbf7ee959ad44cde5c55856/README.md
+  - https://raw.githubusercontent.com/Cygnux-Labs/Tracekit/6aee805b50ac01ecbfbf7ee959ad44cde5c55856/LICENSE
+  - https://raw.githubusercontent.com/Cygnux-Labs/Tracekit/6aee805b50ac01ecbfbf7ee959ad44cde5c55856/pyproject.toml
+  - https://github.com/Cygnux-Labs/Tracekit/releases.atom
+  - https://github.com/Cygnux-Labs/Tracekit/releases/tag/v1.8.2

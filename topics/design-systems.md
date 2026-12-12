@@ -2,12 +2,35 @@
 
 # Design Systems
 
-[Back to the main catalog](../README.md) | **8 repositories**
+[Back to the main catalog](../README.md) | **9 repositories**
 
 ## Primary categories represented
 
-- [Frontend and UI](../categories/frontend-and-ui.md) (7)
+- [Frontend and UI](../categories/frontend-and-ui.md) (8)
 - [Learning and Reference](../categories/learning-and-reference.md) (1)
+
+<a id="repo-bergside--typeui"></a>
+
+## [TypeUI](https://github.com/bergside/typeui)
+
+A collection of design skills, prompts and MCP tooling for generating interfaces with coding agents.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-bergside--typeui)
+- **Topics:** [Design Systems](../topics/design-systems.md#repo-bergside--typeui) | [Frontend Development](../topics/frontend-development.md#repo-bergside--typeui) | [Agent Skills](../topics/agent-skills.md#repo-bergside--typeui) | [MCP](../topics/mcp.md#repo-bergside--typeui) | [Prompt Engineering](../topics/prompt-engineering.md#repo-bergside--typeui)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI
+- **Ecosystems:** Codex, Cline, OpenCode, OpenClaw, Hermes Agent
+- **Best for:** Developers supplying design constraints to an agent before generating layouts
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 2,308
+
+**Key features**
+
+  - Select design systems
+  - Retrieve layout prompts via MCP
+  - Install guidance on typography, spacing and contrast
 
 <a id="repo-carmahhawwari--ui-design-brain"></a>
 

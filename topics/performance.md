@@ -2,7 +2,7 @@
 
 # Performance
 
-[Back to the main catalog](../README.md) | **14 repositories**
+[Back to the main catalog](../README.md) | **16 repositories**
 
 ## Primary categories represented
 
@@ -10,9 +10,10 @@
 - [Backend and Services](../categories/backend-and-services.md) (1)
 - [Data and Processing](../categories/data-and-processing.md) (1)
 - [Developer Tooling](../categories/developer-tooling.md) (4)
-- [Frontend and UI](../categories/frontend-and-ui.md) (3)
+- [Frontend and UI](../categories/frontend-and-ui.md) (4)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (1)
 - [Learning and Reference](../categories/learning-and-reference.md) (1)
+- [LLM Observability](../categories/llm-observability.md) (1)
 - [Testing and Quality](../categories/testing-and-quality.md) (2)
 
 <a id="repo-addyosmani--web-quality-skills"></a>
@@ -313,6 +314,52 @@ A native Rust TUI network monitor for Windows that combines connection and bandw
   - Presents nine tabs for dashboards, connections, servers, packets, topology, alerts, firewall, devices, and networks
   - Resolves DNS names and fingerprints listening services and web technologies
   - Embeds GeoIP, server fingerprints, web signatures, and OUI vendor data
+
+<a id="repo-pydantic--logfire"></a>
+
+## [Pydantic Logfire](https://github.com/pydantic/logfire)
+
+A Python instrumentation SDK built on OpenTelemetry for observing applications, including LLM and agent workloads.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-pydantic--logfire)
+- **Topics:** [Observability](../topics/observability.md#repo-pydantic--logfire) | [Tracing](../topics/tracing.md#repo-pydantic--logfire) | [LLMs](../topics/llms.md#repo-pydantic--logfire) | [AI Agents](../topics/ai-agents.md#repo-pydantic--logfire) | [Performance](../topics/performance.md#repo-pydantic--logfire)
+- **Kind:** Library
+- **Interfaces:** SDK, CLI
+- **Ecosystems:** None established
+- **Best for:** Python teams tracing requests and investigating application performance
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 4,584
+
+**Key features**
+
+  - Instrument common Python packages
+  - Inspect Python objects and event-loop telemetry
+  - Profile code and database queries
+
+<a id="repo-tanstack--redact"></a>
+
+## [Redact](https://github.com/TanStack/redact)
+
+An alternative React runtime that keeps the component and hook model while using synchronous rendering.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-tanstack--redact)
+- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-tanstack--redact) | [Web](../topics/web.md#repo-tanstack--redact) | [Performance](../topics/performance.md#repo-tanstack--redact)
+- **Kind:** Library
+- **Interfaces:** SDK
+- **Ecosystems:** None established
+- **Best for:** React developers evaluating client bundle and rendering trade-offs
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 646
+
+**Key features**
+
+  - Reuse existing component imports
+  - Integrate with Vite or TanStack Start
+  - Compare client rendering with native React in Next.js examples
 
 <a id="repo-thedaviddias--front-end-checklist"></a>
 

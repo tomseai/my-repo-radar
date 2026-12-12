@@ -2,21 +2,21 @@
 
 # Local First
 
-[Back to the main catalog](../README.md) | **36 repositories**
+[Back to the main catalog](../README.md) | **39 repositories**
 
 ## Primary categories represented
 
 - [Agent Workspaces](../categories/agent-workspaces.md) (6)
-- [AI Assistants](../categories/ai-assistants.md) (4)
+- [AI Assistants](../categories/ai-assistants.md) (5)
 - [Context and Memory](../categories/context-and-memory.md) (9)
-- [Data and Processing](../categories/data-and-processing.md) (2)
+- [Data and Processing](../categories/data-and-processing.md) (3)
 - [Developer Tooling](../categories/developer-tooling.md) (1)
 - [Document and Media](../categories/document-and-media.md) (1)
 - [Frontend and UI](../categories/frontend-and-ui.md) (1)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (1)
 - [LLM Observability](../categories/llm-observability.md) (5)
 - [Model Access](../categories/model-access.md) (2)
-- [Productivity and Content](../categories/productivity-and-content.md) (4)
+- [Productivity and Content](../categories/productivity-and-content.md) (5)
 
 <a id="repo-addyosmani--recorder"></a>
 
@@ -63,6 +63,29 @@ A local web interface for the pi coding agent that reuses pi sessions and config
   - Resumes, branches, exports, and deletes existing pi sessions
   - Browses project files and renders Git diffs and file previews
   - Switches Git worktrees and configures providers, models, plugins, and skills
+
+<a id="repo-anomalyco--hex"></a>
+
+## [Hex](https://github.com/anomalyco/hex)
+
+A local dictation app that transcribes speech on the device and inserts text into the active application.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-anomalyco--hex)
+- **Topics:** [Speech to Text](../topics/speech-to-text.md#repo-anomalyco--hex) | [Local First](../topics/local-first.md#repo-anomalyco--hex) | [Local Models](../topics/local-models.md#repo-anomalyco--hex) | [MCP](../topics/mcp.md#repo-anomalyco--hex)
+- **Kind:** Application
+- **Interfaces:** Desktop, CLI, Agent integration
+- **Ecosystems:** None established
+- **Best for:** People dictating across desktop apps without a hosted transcription service
+- **Languages:** Rust
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 10,422
+
+**Key features**
+
+  - Hold or tap a shortcut to dictate
+  - Search past dictations and paste the last result again
+  - Record and transcribe meetings when enabled
 
 <a id="repo-babycommando--entity-db"></a>
 
@@ -616,6 +639,29 @@ A local API proxy and dashboard connecting coding clients to Anthropic Claude th
   - Streaming, session persistence and resume, concurrent sessions, and subagent model selection
   - Adapter instances and optional passthrough tool execution for connected clients
 
+<a id="repo-shenseanchen--waku-agent"></a>
+
+## [Waku Agent](https://github.com/ShenSeanChen/waku-agent)
+
+A local-first personal assistant with a Python agent loop, SQLite memory and event-driven background operation.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-shenseanchen--waku-agent)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-shenseanchen--waku-agent) | [Agent Harnesses](../topics/agent-harnesses.md#repo-shenseanchen--waku-agent) | [Agent Memory](../topics/agent-memory.md#repo-shenseanchen--waku-agent) | [Local First](../topics/local-first.md#repo-shenseanchen--waku-agent) | [Evaluation](../topics/evaluation.md#repo-shenseanchen--waku-agent) | [Automation](../topics/automation.md#repo-shenseanchen--waku-agent)
+- **Kind:** Application
+- **Interfaces:** CLI
+- **Ecosystems:** None established
+- **Best for:** Developers customizing a personal assistant and inspecting what it remembers
+- **Languages:** Python
+- **License:** MIT core with hosted and brand exceptions
+- **Lifecycle:** Active
+- **GitHub stars:** 2,435
+
+**Key features**
+
+  - Gate memory writes
+  - Run deterministic and model-judged evaluations
+  - Wake on messages or timers
+
 <a id="repo-shep-ai--shep"></a>
 
 ## [Shep](https://github.com/shep-ai/shep)
@@ -799,6 +845,29 @@ A local-first observability service for LLM agents that records their activity, 
   - Records local LLM calls, OpenTelemetry signals, hooks, and JSONL agent transcripts
   - Serves a dashboard with cost, latency, tool activity, replay, anomalies, and SQL access
   - Injects compact context through hooks and can block unresolved high-severity issues
+
+<a id="repo-tursodatabase--turso"></a>
+
+## [Turso Database](https://github.com/tursodatabase/turso)
+
+An embedded Rust SQL database with a SQLite-compatible frontend and an experimental Postgres frontend.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-tursodatabase--turso)
+- **Topics:** [Databases](../topics/databases.md#repo-tursodatabase--turso) | [Local First](../topics/local-first.md#repo-tursodatabase--turso) | [Search](../topics/search.md#repo-tursodatabase--turso) | [Backend Development](../topics/backend-development.md#repo-tursodatabase--turso)
+- **Kind:** Library
+- **Interfaces:** SDK, CLI
+- **Ecosystems:** None established
+- **Best for:** Application developers embedding a SQL engine in their own process
+- **Languages:** Rust
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 25,536
+
+**Key features**
+
+  - Compile SQL to virtual-machine bytecode
+  - Work with SQLite files
+  - Run exact vector searches through the engine
 
 <a id="repo-vasihemanth--tokentelemetry"></a>
 

@@ -2,39 +2,40 @@
 
 # Agent Workspaces
 
-[Back to the main catalog](../README.md) | **38 repositories**
+[Back to the main catalog](../README.md) | **42 repositories**
 
 ## Topics in this category
 
-- [Agent Development Environments](../topics/agent-development-environments.md) (7)
+- [Agent Development Environments](../topics/agent-development-environments.md) (8)
 - [Agent Frameworks](../topics/agent-frameworks.md) (1)
 - [Agent Governance](../topics/agent-governance.md) (3)
 - [Agent Harnesses](../topics/agent-harnesses.md) (3)
 - [Agent Memory](../topics/agent-memory.md) (4)
-- [Agent Orchestration](../topics/agent-orchestration.md) (20)
+- [Agent Orchestration](../topics/agent-orchestration.md) (23)
 - [Agent Protocols](../topics/agent-protocols.md) (2)
-- [Agent Skills](../topics/agent-skills.md) (4)
-- [AI Agents](../topics/ai-agents.md) (26)
-- [Automation](../topics/automation.md) (9)
+- [Agent Skills](../topics/agent-skills.md) (5)
+- [AI Agents](../topics/ai-agents.md) (27)
+- [Automation](../topics/automation.md) (11)
 - [Browser Automation](../topics/browser-automation.md) (1)
 - [Chat UI](../topics/chat-ui.md) (3)
 - [Code Review](../topics/code-review.md) (4)
 - [Coding Agents](../topics/coding-agents.md) (28)
 - [Computer Use](../topics/computer-use.md) (1)
-- [Cost Management](../topics/cost-management.md) (1)
+- [Cost Management](../topics/cost-management.md) (3)
 - [Cross Device](../topics/cross-device.md) (2)
 - [Developer Productivity](../topics/developer-productivity.md) (5)
+- [Evaluation](../topics/evaluation.md) (1)
 - [Generative UI](../topics/generative-ui.md) (1)
 - [Git](../topics/git.md) (13)
 - [LLMs](../topics/llms.md) (1)
 - [Local First](../topics/local-first.md) (6)
-- [Local Models](../topics/local-models.md) (2)
-- [MCP](../topics/mcp.md) (11)
-- [Multi Agent](../topics/multi-agent.md) (13)
-- [Multi Provider](../topics/multi-provider.md) (11)
-- [Observability](../topics/observability.md) (2)
+- [Local Models](../topics/local-models.md) (3)
+- [MCP](../topics/mcp.md) (12)
+- [Multi Agent](../topics/multi-agent.md) (14)
+- [Multi Provider](../topics/multi-provider.md) (12)
+- [Observability](../topics/observability.md) (3)
 - [Open Source](../topics/open-source.md) (3)
-- [Parallel Agents](../topics/parallel-agents.md) (10)
+- [Parallel Agents](../topics/parallel-agents.md) (11)
 - [Policy Enforcement](../topics/policy-enforcement.md) (1)
 - [Pull Requests](../topics/pull-requests.md) (2)
 - [Realtime](../topics/realtime.md) (1)
@@ -42,13 +43,13 @@
 - [Remote Control](../topics/remote-control.md) (5)
 - [Sandboxing](../topics/sandboxing.md) (3)
 - [Security](../topics/security.md) (2)
-- [Self Hosted](../topics/self-hosted.md) (15)
-- [Spec Driven Development](../topics/spec-driven-development.md) (2)
+- [Self Hosted](../topics/self-hosted.md) (18)
+- [Spec Driven Development](../topics/spec-driven-development.md) (3)
 - [Task Planning](../topics/task-planning.md) (6)
 - [Testing](../topics/testing.md) (1)
 - [Tool Use](../topics/tool-use.md) (1)
 - [Voice Control](../topics/voice-control.md) (1)
-- [Worktrees](../topics/worktrees.md) (16)
+- [Worktrees](../topics/worktrees.md) (17)
 
 <a id="repo-777genius--agent-teams-ai"></a>
 
@@ -95,6 +96,29 @@ A local web interface for the pi coding agent that reuses pi sessions and config
   - Resumes, branches, exports, and deletes existing pi sessions
   - Browses project files and renders Git diffs and file previews
   - Switches Git worktrees and configures providers, models, plugins, and skills
+
+<a id="repo-agenta-ai--agenta"></a>
+
+## [Agenta](https://github.com/Agenta-AI/agenta)
+
+A shared workspace for building specialized agents through conversation and running recurring team tasks.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-agenta-ai--agenta)
+- **Topics:** [Agent Orchestration](../topics/agent-orchestration.md#repo-agenta-ai--agenta) | [AI Agents](../topics/ai-agents.md#repo-agenta-ai--agenta) | [Automation](../topics/automation.md#repo-agenta-ai--agenta) | [Self Hosted](../topics/self-hosted.md#repo-agenta-ai--agenta) | [Multi Provider](../topics/multi-provider.md#repo-agenta-ai--agenta) | [Local Models](../topics/local-models.md#repo-agenta-ai--agenta)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** Ollama
+- **Best for:** Teams automating work across messaging and business apps
+- **Languages:** TypeScript, Python
+- **License:** MIT core with separate terms
+- **Lifecycle:** Active
+- **GitHub stars:** 4,992
+
+**Key features**
+
+  - Connect apps and refine instructions through feedback
+  - Trigger runs on schedules or app events
+  - Inspect run history and resume a session
 
 <a id="repo-andymik90--aperant"></a>
 
@@ -164,6 +188,29 @@ A sunsetting Kanban workspace for planning coding-agent work, running agents in 
   - Kanban issues for planning, prioritizing, and assigning work
   - Agent workspaces with a branch, terminal, and development server
   - Diff review with inline feedback sent back to an agent
+
+<a id="repo-builderz-labs--mission-control"></a>
+
+## [Mission Control](https://github.com/builderz-labs/mission-control)
+
+A self-hosted operations dashboard for assigning tasks to agent runtimes and reviewing their runs and spend.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-builderz-labs--mission-control)
+- **Topics:** [Agent Orchestration](../topics/agent-orchestration.md#repo-builderz-labs--mission-control) | [Multi Agent](../topics/multi-agent.md#repo-builderz-labs--mission-control) | [Observability](../topics/observability.md#repo-builderz-labs--mission-control) | [Cost Management](../topics/cost-management.md#repo-builderz-labs--mission-control) | [Self Hosted](../topics/self-hosted.md#repo-builderz-labs--mission-control)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** OpenClaw, Claude Code, Codex
+- **Best for:** Operators coordinating several coding agents
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Experimental
+- **GitHub stars:** 6,569
+
+**Key features**
+
+  - Dispatch tasks
+  - Inspect failed runs
+  - Track spending in a SQLite-backed dashboard
 
 <a id="repo-coleam00--archon"></a>
 
@@ -326,6 +373,29 @@ A Rust terminal workspace and runtime for coding agents that preserves real proc
   - Marks recognized agents as working, blocked, or idle
   - Supports workspaces, tabs, splits, keyboard and mouse control, and plugins
 
+<a id="repo-heymrun--heym"></a>
+
+## [Heym](https://github.com/heymrun/heym)
+
+A self-hosted visual runtime for coordinating agents and deterministic business workflows with approvals and retries.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-heymrun--heym)
+- **Topics:** [Agent Orchestration](../topics/agent-orchestration.md#repo-heymrun--heym) | [Automation](../topics/automation.md#repo-heymrun--heym) | [Self Hosted](../topics/self-hosted.md#repo-heymrun--heym) | [Evaluation](../topics/evaluation.md#repo-heymrun--heym) | [MCP](../topics/mcp.md#repo-heymrun--heym) | [Cost Management](../topics/cost-management.md#repo-heymrun--heym)
+- **Kind:** Application
+- **Interfaces:** Web, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Teams operating multi-step automations on their own infrastructure
+- **Languages:** Python
+- **License:** MIT with Commons Clause
+- **Lifecycle:** Active
+- **GitHub stars:** 1,807
+
+**Key features**
+
+  - Compose agent and deterministic nodes
+  - Pause for approvals or retry steps
+  - Inspect run history and model costs
+
 <a id="repo-humanlayer--humanlayer"></a>
 
 ## [HumanLayer](https://github.com/humanlayer/humanlayer)
@@ -394,6 +464,29 @@ An open-source, cross-platform cowork application that supplies a built-in AI ag
   - Built-in agent for file operations, web search, image generation, and MCP tools
   - Auto-detection and unified sessions for supported external CLI agents
   - Parallel team mode with leader delegation, task board, and asynchronous mailbox
+
+<a id="repo-jetbrains--thinkrail"></a>
+
+## [ThinkRail](https://github.com/JetBrains/thinkrail)
+
+An agentic IDE built around Pi that isolates parallel work in Git worktrees and retains project specifications.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-jetbrains--thinkrail)
+- **Topics:** [Agent Development Environments](../topics/agent-development-environments.md#repo-jetbrains--thinkrail) | [Worktrees](../topics/worktrees.md#repo-jetbrains--thinkrail) | [Parallel Agents](../topics/parallel-agents.md#repo-jetbrains--thinkrail) | [Spec Driven Development](../topics/spec-driven-development.md#repo-jetbrains--thinkrail) | [Agent Skills](../topics/agent-skills.md#repo-jetbrains--thinkrail)
+- **Kind:** Application
+- **Interfaces:** Desktop, CLI, IDE
+- **Ecosystems:** Pi
+- **Best for:** Developers running independent coding tasks against one repository
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 8,587
+
+**Key features**
+
+  - Create branch-specific workspaces
+  - Retain project knowledge in a spec graph
+  - Extend the environment with skills and extensions
 
 <a id="repo-lobehub--lobehub"></a>
 

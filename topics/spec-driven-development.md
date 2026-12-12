@@ -2,12 +2,12 @@
 
 # Spec Driven Development
 
-[Back to the main catalog](../README.md) | **12 repositories**
+[Back to the main catalog](../README.md) | **13 repositories**
 
 ## Primary categories represented
 
 - [Agent Workflows](../categories/agent-workflows.md) (9)
-- [Agent Workspaces](../categories/agent-workspaces.md) (2)
+- [Agent Workspaces](../categories/agent-workspaces.md) (3)
 - [Coding Agents](../categories/coding-agents.md) (1)
 
 <a id="repo-addyosmani--agent-skills"></a>
@@ -216,6 +216,29 @@ A local-first workspace where specialist coding agents plan work in specificatio
   - Specialist agents plan, delegate, and review work
   - Supports Claude Code, Codex, Cursor, OpenCode, and local models
   - Isolated workspace checkouts and branches
+
+<a id="repo-jetbrains--thinkrail"></a>
+
+## [ThinkRail](https://github.com/JetBrains/thinkrail)
+
+An agentic IDE built around Pi that isolates parallel work in Git worktrees and retains project specifications.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-jetbrains--thinkrail)
+- **Topics:** [Agent Development Environments](../topics/agent-development-environments.md#repo-jetbrains--thinkrail) | [Worktrees](../topics/worktrees.md#repo-jetbrains--thinkrail) | [Parallel Agents](../topics/parallel-agents.md#repo-jetbrains--thinkrail) | [Spec Driven Development](../topics/spec-driven-development.md#repo-jetbrains--thinkrail) | [Agent Skills](../topics/agent-skills.md#repo-jetbrains--thinkrail)
+- **Kind:** Application
+- **Interfaces:** Desktop, CLI, IDE
+- **Ecosystems:** Pi
+- **Best for:** Developers running independent coding tasks against one repository
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 8,587
+
+**Key features**
+
+  - Create branch-specific workspaces
+  - Retain project knowledge in a spec graph
+  - Extend the environment with skills and extensions
 
 <a id="repo-levi-qiao--longgraph-skill"></a>
 

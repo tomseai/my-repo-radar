@@ -2,13 +2,16 @@
 
 # Prompt Engineering
 
-[Back to the main catalog](../README.md) | **16 repositories**
+[Back to the main catalog](../README.md) | **20 repositories**
 
 ## Primary categories represented
 
 - [Agent Workflows](../categories/agent-workflows.md) (5)
 - [Context and Memory](../categories/context-and-memory.md) (1)
-- [Learning and Reference](../categories/learning-and-reference.md) (9)
+- [Frontend and UI](../categories/frontend-and-ui.md) (1)
+- [Learning and Reference](../categories/learning-and-reference.md) (10)
+- [LLM Observability](../categories/llm-observability.md) (1)
+- [Model Access](../categories/model-access.md) (1)
 - [Productivity and Content](../categories/productivity-and-content.md) (1)
 
 <a id="repo-asgeirtj--system_prompts_leaks"></a>
@@ -56,6 +59,29 @@ A hand-picked directory of tools and references for AI-assisted software develop
   - Groups web builders, IDEs, mobile tools, extensions, local apps, and CLI tools
   - Includes agentic task management, monitoring, documentation, and articles
   - Links directly to official sites or repositories with concise descriptions
+
+<a id="repo-bergside--typeui"></a>
+
+## [TypeUI](https://github.com/bergside/typeui)
+
+A collection of design skills, prompts and MCP tooling for generating interfaces with coding agents.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-bergside--typeui)
+- **Topics:** [Design Systems](../topics/design-systems.md#repo-bergside--typeui) | [Frontend Development](../topics/frontend-development.md#repo-bergside--typeui) | [Agent Skills](../topics/agent-skills.md#repo-bergside--typeui) | [MCP](../topics/mcp.md#repo-bergside--typeui) | [Prompt Engineering](../topics/prompt-engineering.md#repo-bergside--typeui)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI
+- **Ecosystems:** Codex, Cline, OpenCode, OpenClaw, Hermes Agent
+- **Best for:** Developers supplying design constraints to an agent before generating layouts
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 2,308
+
+**Key features**
+
+  - Select design systems
+  - Retrieve layout prompts via MCP
+  - Install guidance on typography, spacing and contrast
 
 <a id="repo-coleam00--context-engineering-intro"></a>
 
@@ -148,6 +174,52 @@ A Claude Code skill that adapts explanations to an audience's age, education, ro
   - Detects the intended audience from a prompt
   - Adjusts vocabulary, analogies, tone, depth, and framing
   - Includes an evaluation workflow comparing skill and baseline outputs
+
+<a id="repo-evoiz--agentic-design-patterns"></a>
+
+## [Agentic Design Patterns](https://github.com/evoiz/Agentic-Design-Patterns)
+
+A reading and notebook collection accompanying Antonio Gulli’s guide to patterns for building agents.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-evoiz--agentic-design-patterns)
+- **Topics:** [Learning](../topics/learning.md#repo-evoiz--agentic-design-patterns) | [Tutorials](../topics/tutorials.md#repo-evoiz--agentic-design-patterns) | [AI Agents](../topics/ai-agents.md#repo-evoiz--agentic-design-patterns) | [Prompt Engineering](../topics/prompt-engineering.md#repo-evoiz--agentic-design-patterns) | [Agent Orchestration](../topics/agent-orchestration.md#repo-evoiz--agentic-design-patterns)
+- **Kind:** Guide
+- **Interfaces:** None established
+- **Ecosystems:** None established
+- **Best for:** Readers exploring agent design through chapter exercises
+- **Languages:** Python, Jupyter Notebook
+- **License:** Book rights reserved; examples described as MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 4,243
+
+**Key features**
+
+  - Read the collected book
+  - Try prompt chaining examples
+  - Explore chapter and appendix notebooks
+
+<a id="repo-farion1231--cc-switch"></a>
+
+## [CC Switch](https://github.com/farion1231/cc-switch)
+
+A desktop manager for switching model providers and coordinating coding-tool settings across clients such as Claude Code and Codex.
+
+- **Category:** [Model Access](../categories/model-access.md#repo-farion1231--cc-switch)
+- **Topics:** [Multi Provider](../topics/multi-provider.md#repo-farion1231--cc-switch) | [Model Routing](../topics/model-routing.md#repo-farion1231--cc-switch) | [MCP](../topics/mcp.md#repo-farion1231--cc-switch) | [Agent Skills](../topics/agent-skills.md#repo-farion1231--cc-switch) | [Prompt Engineering](../topics/prompt-engineering.md#repo-farion1231--cc-switch)
+- **Kind:** Application
+- **Interfaces:** Desktop
+- **Ecosystems:** Claude Code, Codex, Gemini CLI, OpenCode, OpenClaw, Hermes Agent, Pi
+- **Best for:** Developers maintaining several agent clients and provider profiles
+- **Languages:** Rust, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 160,634
+
+**Key features**
+
+  - Switch provider profiles
+  - Sync MCP servers and skills to selected tools
+  - Manage per-tool prompts
 
 <a id="repo-github--awesome-copilot"></a>
 
@@ -263,6 +335,29 @@ A portable Markdown skill and prompt library that compiles durable executor-supe
   - Stores the task queue and progress in a single-writer ledger outside chat history
   - Separates execution from clean-context supervision through a one-way directive edge
   - Compiles focused delivery, convergence, research, or custom graph runs
+
+<a id="repo-linshenkx--prompt-optimizer"></a>
+
+## [Prompt Optimizer](https://github.com/linshenkx/prompt-optimizer)
+
+A prompt editor for iterating on instructions and comparing model responses side by side across multiple providers and settings.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-linshenkx--prompt-optimizer)
+- **Topics:** [Prompt Engineering](../topics/prompt-engineering.md#repo-linshenkx--prompt-optimizer) | [Evaluation](../topics/evaluation.md#repo-linshenkx--prompt-optimizer) | [Multi Provider](../topics/multi-provider.md#repo-linshenkx--prompt-optimizer) | [Local Models](../topics/local-models.md#repo-linshenkx--prompt-optimizer) | [Self Hosted](../topics/self-hosted.md#repo-linshenkx--prompt-optimizer)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop
+- **Ecosystems:** Ollama
+- **Best for:** People testing different prompts or model settings on one task
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 43,563
+
+**Key features**
+
+  - Refine prompts over multiple rounds
+  - Edit variable templates and message context
+  - Compare outputs in an arena
 
 <a id="repo-mgechev--skills-best-practices"></a>
 

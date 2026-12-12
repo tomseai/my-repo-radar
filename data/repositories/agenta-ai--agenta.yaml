@@ -1,0 +1,105 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-12T09:10:37.493Z
+  classification:
+    primary_category: agent-workspaces
+    state: confirmed
+    topics:
+      - agent-orchestration
+      - ai-agents
+      - automation
+      - self-hosted
+      - multi-provider
+      - local-models
+    technologies:
+      - typescript
+      - python
+    use_cases:
+      - run-personal-or-team-tools
+  summary:
+    one_line: A shared workspace for building specialized agents through conversation and running recurring team tasks.
+    why_useful: Teams can share an agent and use it from Slack, WhatsApp or Telegram.
+  evidence:
+    - claim: A shared workspace for building specialized agents through conversation and running recurring team tasks.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/Agenta-AI/agenta/d6b1b149b27b9146ded5497623cc9236a9473be9/README.md
+      checked_at: 2026-12-12
+      confidence: high
+    - claim: Connect apps and refine instructions through feedback; Trigger runs on schedules or app events; Inspect run history and resume a session
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/Agenta-AI/agenta/d6b1b149b27b9146ded5497623cc9236a9473be9/README.md
+      checked_at: 2026-12-12
+      confidence: high
+    - claim: Enterprise directories and web/website are excluded from the general MIT grant. Third-party terms remain in effect.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/Agenta-AI/agenta/d6b1b149b27b9146ded5497623cc9236a9473be9/LICENSE
+      checked_at: 2026-12-12
+      confidence: high
+    - claim: "Documented product support or dedicated examples: ollama."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/Agenta-AI/agenta/d6b1b149b27b9146ded5497623cc9236a9473be9/README.md
+      checked_at: 2026-12-12
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:Agenta-AI/agenta
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2023-04-26T09:54:28Z
+    default_branch: main
+    description: Agenta is a workspace where you and your team build agents and automations.
+    disabled: false
+    fetched_at: 2026-12-12T09:05:32.297Z
+    fork: false
+    forks: 740
+    homepage: http://www.agenta.ai
+    latest_release: null
+    license_spdx: NOASSERTION
+    open_issues: 326
+    primary_language: TypeScript
+    pushed_at: 2026-12-11T20:10:22Z
+    stars: 4992
+    topics:
+      - agent-builder
+      - agent-observability
+      - agent-orchestration
+      - agent-workspace
+      - agentic-ai
+      - ai-agent
+      - ai-agents
+      - ai-automation
+      - ai-company-os
+      - ai-coworker
+      - ai-skills-manager
+      - ai-workflow-automation
+      - ai-workflow-automation-agent
+      - ai-workflow-builder
+      - company-brain
+      - company-os
+      - harness
+      - open-source
+      - self-hosted
+      - workflow-automation
+    updated_at: 2026-12-12T04:52:16Z
+  sources:
+    - observed_at: 2026-12-05T22:13:21Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: R_kgDOJbjazA
+  host: github.com
+  name: agenta
+  owner: Agenta-AI
+  url: https://github.com/Agenta-AI/agenta
+version: 1

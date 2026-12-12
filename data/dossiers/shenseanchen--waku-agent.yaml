@@ -1,0 +1,58 @@
+schema_version: 3
+repository_id: github:ShenSeanChen/waku-agent
+research:
+  state: complete
+  source_commit: a59bbc4d350715a6acf6363352ef7215fa047acb
+  bundle_collected_at: 2026-12-12T09:06:27.126Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: ai-assistants
+  topics:
+    - ai-agents
+    - agent-harnesses
+    - agent-memory
+    - local-first
+    - evaluation
+    - automation
+  ecosystems: []
+project:
+  name: Waku Agent
+  kind: application
+  summary: A local-first personal assistant with a Python agent loop, SQLite memory and event-driven background operation.
+  best_for:
+    - Developers customizing a personal assistant and inspecting what it remembers
+key_features:
+  - Gate memory writes
+  - Run deterministic and model-judged evaluations
+  - Wake on messages or timers
+usage:
+  interfaces:
+    - cli
+  installation:
+    - Install waku-agent with pip and configure a model provider
+  setup: moderate
+technology:
+  languages:
+    - Python
+  notable_components:
+    - SQLite
+license:
+  spdx: null
+  name: MIT core with hosted and brand exceptions
+  notes: Hosted code is under Elastic License 2.0 and brand assets are separately controlled.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v0.1.19
+  latest_release_at: 2026-11-30
+strengths:
+  - The local memory database and agent loop can be inspected together.
+caveats:
+  - Local memory does not imply local inference. Provider credentials and rate limits still apply.
+sources:
+  - https://raw.githubusercontent.com/ShenSeanChen/waku-agent/a59bbc4d350715a6acf6363352ef7215fa047acb/README.md
+  - https://raw.githubusercontent.com/ShenSeanChen/waku-agent/a59bbc4d350715a6acf6363352ef7215fa047acb/LICENSE
+  - https://raw.githubusercontent.com/ShenSeanChen/waku-agent/a59bbc4d350715a6acf6363352ef7215fa047acb/pyproject.toml
+  - https://github.com/ShenSeanChen/waku-agent/releases.atom
+  - https://github.com/ShenSeanChen/waku-agent/releases/tag/v0.1.19

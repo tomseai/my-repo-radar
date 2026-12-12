@@ -2,7 +2,7 @@
 
 # Coding Agents
 
-[Back to the main catalog](../README.md) | **21 repositories**
+[Back to the main catalog](../README.md) | **22 repositories**
 
 ## Topics in this category
 
@@ -11,17 +11,17 @@
 - [Agent Harnesses](../topics/agent-harnesses.md) (6)
 - [Agent Memory](../topics/agent-memory.md) (1)
 - [Agent Orchestration](../topics/agent-orchestration.md) (3)
-- [Agent Protocols](../topics/agent-protocols.md) (1)
+- [Agent Protocols](../topics/agent-protocols.md) (2)
 - [Agent Skills](../topics/agent-skills.md) (6)
 - [AI Agents](../topics/ai-agents.md) (11)
-- [Automation](../topics/automation.md) (3)
+- [Automation](../topics/automation.md) (4)
 - [Code Generation](../topics/code-generation.md) (10)
 - [Codebase Indexing](../topics/codebase-indexing.md) (1)
 - [Codebase Search](../topics/codebase-search.md) (5)
-- [Coding Agents](../topics/coding-agents.md) (20)
+- [Coding Agents](../topics/coding-agents.md) (21)
 - [Computer Use](../topics/computer-use.md) (1)
 - [Containers](../topics/containers.md) (1)
-- [Context Engineering](../topics/context-engineering.md) (1)
+- [Context Engineering](../topics/context-engineering.md) (2)
 - [Debugging](../topics/debugging.md) (1)
 - [Developer Productivity](../topics/developer-productivity.md) (8)
 - [Evaluation](../topics/evaluation.md) (1)
@@ -481,6 +481,29 @@ A build-from-source Rust implementation of the claw CLI agent harness, explicitl
   - Builds a claw command-line binary for one-shot prompts and interactive sessions
   - Provides doctor and status commands for configuration and health checks
   - Supports Anthropic and OpenAI-compatible provider configuration
+
+<a id="repo-vercel-labs--fx"></a>
+
+## [fx](https://github.com/vercel-labs/fx)
+
+A terminal-oriented coding agent written in Zig with a reusable core for scripts, editors and JavaScript apps.
+
+- **Category:** [Coding Agents](../categories/coding-agents.md#repo-vercel-labs--fx)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-vercel-labs--fx) | [Agent Protocols](../topics/agent-protocols.md#repo-vercel-labs--fx) | [Context Engineering](../topics/context-engineering.md#repo-vercel-labs--fx) | [Automation](../topics/automation.md#repo-vercel-labs--fx)
+- **Kind:** Application
+- **Interfaces:** CLI, SDK, IDE
+- **Ecosystems:** None established
+- **Best for:** Developers embedding coding tasks into command-line and editor workflows
+- **Languages:** Zig
+- **License:** Apache-2.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 4,315
+
+**Key features**
+
+  - Run one-shot requests from scripts
+  - Resume sessions and compact older context
+  - Connect editors over ACP or embed libfx
 
 <a id="repo-vercel-labs--open-agents"></a>
 

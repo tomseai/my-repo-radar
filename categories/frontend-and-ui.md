@@ -2,43 +2,44 @@
 
 # Frontend and UI
 
-[Back to the main catalog](../README.md) | **33 repositories**
+[Back to the main catalog](../README.md) | **36 repositories**
 
 ## Topics in this category
 
 - [Accessibility](../topics/accessibility.md) (4)
 - [Agent Frameworks](../topics/agent-frameworks.md) (1)
 - [Agent Protocols](../topics/agent-protocols.md) (2)
-- [Agent Skills](../topics/agent-skills.md) (7)
+- [Agent Skills](../topics/agent-skills.md) (8)
 - [AI Agents](../topics/ai-agents.md) (6)
 - [Automation](../topics/automation.md) (1)
 - [Chat UI](../topics/chat-ui.md) (4)
 - [Code Generation](../topics/code-generation.md) (4)
 - [Code Review](../topics/code-review.md) (1)
 - [Coding Agents](../topics/coding-agents.md) (4)
-- [Design Systems](../topics/design-systems.md) (7)
+- [Design Systems](../topics/design-systems.md) (8)
 - [Desktop Development](../topics/desktop-development.md) (1)
 - [Developer Productivity](../topics/developer-productivity.md) (2)
 - [Documentation](../topics/documentation.md) (2)
 - [Forms](../topics/forms.md) (1)
-- [Frontend Development](../topics/frontend-development.md) (24)
-- [Generative UI](../topics/generative-ui.md) (5)
+- [Frontend Development](../topics/frontend-development.md) (27)
+- [Generative UI](../topics/generative-ui.md) (6)
 - [Git](../topics/git.md) (1)
-- [LLMs](../topics/llms.md) (3)
+- [LLMs](../topics/llms.md) (4)
 - [Local First](../topics/local-first.md) (1)
-- [MCP](../topics/mcp.md) (7)
-- [Mobile Development](../topics/mobile-development.md) (1)
+- [MCP](../topics/mcp.md) (8)
+- [Mobile Development](../topics/mobile-development.md) (2)
 - [Multi Provider](../topics/multi-provider.md) (1)
 - [Open Source](../topics/open-source.md) (3)
-- [Performance](../topics/performance.md) (3)
+- [Performance](../topics/performance.md) (4)
+- [Prompt Engineering](../topics/prompt-engineering.md) (1)
 - [Realtime](../topics/realtime.md) (1)
 - [Realtime Collaboration](../topics/realtime-collaboration.md) (1)
 - [Sandboxing](../topics/sandboxing.md) (1)
 - [Testing](../topics/testing.md) (2)
 - [Tool Use](../topics/tool-use.md) (3)
-- [UI Components](../topics/ui-components.md) (13)
+- [UI Components](../topics/ui-components.md) (14)
 - [Visualization](../topics/visualization.md) (3)
-- [Web](../topics/web.md) (15)
+- [Web](../topics/web.md) (16)
 
 <a id="repo-addyosmani--tunnel-bear-login"></a>
 
@@ -131,6 +132,29 @@ A TypeScript and React library for composing production AI chat interfaces from 
   - Composable Thread, Message, Composer, ThreadList, and ActionBar primitives
   - Styled Base UI or Radix UI starter components installed by its CLI
   - Streaming chat UX with retries, attachments, markdown, code highlighting, voice dictation, and accessibility
+
+<a id="repo-bergside--typeui"></a>
+
+## [TypeUI](https://github.com/bergside/typeui)
+
+A collection of design skills, prompts and MCP tooling for generating interfaces with coding agents.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-bergside--typeui)
+- **Topics:** [Design Systems](../topics/design-systems.md#repo-bergside--typeui) | [Frontend Development](../topics/frontend-development.md#repo-bergside--typeui) | [Agent Skills](../topics/agent-skills.md#repo-bergside--typeui) | [MCP](../topics/mcp.md#repo-bergside--typeui) | [Prompt Engineering](../topics/prompt-engineering.md#repo-bergside--typeui)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI
+- **Ecosystems:** Codex, Cline, OpenCode, OpenClaw, Hermes Agent
+- **Best for:** Developers supplying design constraints to an agent before generating layouts
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 2,308
+
+**Key features**
+
+  - Select design systems
+  - Retrieve layout prompts via MCP
+  - Install guidance on typography, spacing and contrast
 
 <a id="repo-blueedgetechno--win11react"></a>
 
@@ -729,6 +753,52 @@ A TypeScript reactive UI framework centered on JavaScript modules, tagged templa
   - Core package for reactive state, tagged-template rendering, and components
   - Separate framework package for asynchronous components and rendering boundaries
   - SSR package for rendering HTML and serializing asynchronous payloads
+
+<a id="repo-tanstack--redact"></a>
+
+## [Redact](https://github.com/TanStack/redact)
+
+An alternative React runtime that keeps the component and hook model while using synchronous rendering.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-tanstack--redact)
+- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-tanstack--redact) | [Web](../topics/web.md#repo-tanstack--redact) | [Performance](../topics/performance.md#repo-tanstack--redact)
+- **Kind:** Library
+- **Interfaces:** SDK
+- **Ecosystems:** None established
+- **Best for:** React developers evaluating client bundle and rendering trade-offs
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 646
+
+**Key features**
+
+  - Reuse existing component imports
+  - Integrate with Vite or TanStack Start
+  - Compare client rendering with native React in Next.js examples
+
+<a id="repo-thesysdev--openui"></a>
+
+## [OpenUI](https://github.com/thesysdev/openui)
+
+A generative UI framework that streams model-produced component descriptions into web and native renderers.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-thesysdev--openui)
+- **Topics:** [Generative UI](../topics/generative-ui.md#repo-thesysdev--openui) | [UI Components](../topics/ui-components.md#repo-thesysdev--openui) | [Frontend Development](../topics/frontend-development.md#repo-thesysdev--openui) | [Mobile Development](../topics/mobile-development.md#repo-thesysdev--openui) | [LLMs](../topics/llms.md#repo-thesysdev--openui)
+- **Kind:** Framework
+- **Interfaces:** SDK, CLI
+- **Ecosystems:** None established
+- **Best for:** Teams rendering structured model responses across several platforms
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 22,895
+
+**Key features**
+
+  - Define a component vocabulary
+  - Parse OpenUI Lang incrementally
+  - Render web, mobile or messaging interfaces
 
 <a id="repo-ueberdosis--tiptap"></a>
 

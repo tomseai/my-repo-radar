@@ -1,0 +1,105 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-12T09:10:37.493Z
+  classification:
+    primary_category: testing-and-quality
+    state: confirmed
+    topics:
+      - mcp
+      - testing
+      - debugging
+      - evaluation
+      - authentication
+    technologies:
+      - typescript
+      - nodejs
+    use_cases:
+      - test-software
+      - build-ai-products
+  summary:
+    one_line: An interactive inspector and regression testing toolkit for MCP servers and applications across client configurations, including OAuth flows.
+    why_useful: The playground and automated checks cover both interactive debugging and regressions.
+  evidence:
+    - claim: An interactive inspector and regression testing toolkit for MCP servers and applications across client configurations, including OAuth flows.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/MCPJam/inspector/7660ef0c38e7cef602a45a9a60eba864b35843c9/README.md
+      checked_at: 2026-12-12
+      confidence: high
+    - claim: Exercise tools and resources; Debug OAuth flows; Run repeatable evaluations in CI
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/MCPJam/inspector/7660ef0c38e7cef602a45a9a60eba864b35843c9/README.md
+      checked_at: 2026-12-12
+      confidence: high
+    - claim: The root license excludes server/services and server/routes/mcp/evals.ts under separate evaluation terms.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/MCPJam/inspector/7660ef0c38e7cef602a45a9a60eba864b35843c9/LICENSE
+      checked_at: 2026-12-12
+      confidence: high
+    - claim: "Documented product support or dedicated examples: cursor."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/MCPJam/inspector/7660ef0c38e7cef602a45a9a60eba864b35843c9/README.md
+      checked_at: 2026-12-12
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:MCPJam/inspector
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2025-05-23T15:56:00Z
+    default_branch: main
+    description: Testing and evaluation platform to chat, inspect, and debug MCP servers, MCP apps, and ChatGPT apps.
+    disabled: false
+    fetched_at: 2026-12-12T09:05:32.297Z
+    fork: false
+    forks: 331
+    homepage: https://www.mcpjam.com/
+    latest_release: null
+    license_spdx: NOASSERTION
+    open_issues: 521
+    primary_language: TypeScript
+    pushed_at: 2026-12-12T04:19:03Z
+    stars: 2377
+    topics:
+      - anthropic
+      - chatgpt
+      - cicd
+      - debugger
+      - evals
+      - evaluation
+      - inspector
+      - mcp
+      - mcp-apps
+      - mcp-clients
+      - mcp-inspector
+      - mcp-server
+      - mcp-tools
+      - modelcontextprotocol
+      - oauth
+      - oauth2
+      - openai
+      - openai-apps-sdk
+      - opensource
+      - tracing
+    updated_at: 2026-12-11T05:47:42Z
+  sources:
+    - observed_at: 2026-12-04T23:22:41Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: R_kgDOOvT9vA
+  host: github.com
+  name: inspector
+  owner: MCPJam
+  url: https://github.com/MCPJam/inspector
+version: 1

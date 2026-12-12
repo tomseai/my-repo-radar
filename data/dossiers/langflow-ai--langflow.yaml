@@ -1,0 +1,63 @@
+schema_version: 3
+repository_id: github:langflow-ai/langflow
+research:
+  state: complete
+  source_commit: cd11f71272941a78ba40f7139026988d90a47eaf
+  bundle_collected_at: 2026-12-12T09:06:14.380Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: agent-frameworks
+  topics:
+    - ai-agents
+    - multi-agent
+    - agent-orchestration
+    - mcp
+    - self-hosted
+    - llms
+  ecosystems: []
+project:
+  name: Langflow
+  kind: application
+  summary: A visual builder for composing Python-based agent flows and publishing them as APIs or MCP tools after testing them in a playground.
+  best_for:
+    - Teams prototyping workflows before exposing them to other applications
+key_features:
+  - Customize components in Python
+  - Step through flows in a playground
+  - Export JSON or serve flows over an API
+usage:
+  interfaces:
+    - web
+    - desktop
+    - api
+    - agent-integration
+  installation:
+    - Desktop app, Python package via uv or Docker
+  setup: moderate
+technology:
+  languages:
+    - Python
+  notable_components:
+    - Python components
+    - MCP
+license:
+  spdx: MIT
+  name: MIT License
+  notes: null
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v1.14.0
+  latest_release_at: 2026-12-08
+strengths:
+  - Visual iteration and editable components share the same workflow.
+caveats:
+  - Configure authentication before sharing a deployment. Development builds in the 1.15 series are not the stable release.
+sources:
+  - https://raw.githubusercontent.com/langflow-ai/langflow/cd11f71272941a78ba40f7139026988d90a47eaf/README.md
+  - https://raw.githubusercontent.com/langflow-ai/langflow/cd11f71272941a78ba40f7139026988d90a47eaf/LICENSE
+  - https://raw.githubusercontent.com/langflow-ai/langflow/cd11f71272941a78ba40f7139026988d90a47eaf/package.json
+  - https://raw.githubusercontent.com/langflow-ai/langflow/cd11f71272941a78ba40f7139026988d90a47eaf/pyproject.toml
+  - https://github.com/langflow-ai/langflow/releases.atom
+  - https://github.com/langflow-ai/langflow/releases/tag/v1.14.0

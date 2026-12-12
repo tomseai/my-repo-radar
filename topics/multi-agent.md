@@ -2,13 +2,13 @@
 
 # Multi Agent
 
-[Back to the main catalog](../README.md) | **42 repositories**
+[Back to the main catalog](../README.md) | **44 repositories**
 
 ## Primary categories represented
 
-- [Agent Frameworks](../categories/agent-frameworks.md) (9)
+- [Agent Frameworks](../categories/agent-frameworks.md) (10)
 - [Agent Workflows](../categories/agent-workflows.md) (7)
-- [Agent Workspaces](../categories/agent-workspaces.md) (13)
+- [Agent Workspaces](../categories/agent-workspaces.md) (14)
 - [AI Assistants](../categories/ai-assistants.md) (2)
 - [Coding Agents](../categories/coding-agents.md) (2)
 - [Context and Memory](../categories/context-and-memory.md) (3)
@@ -175,6 +175,29 @@ An AI-assisted software development method with agent skills and workflows for p
   - Guided workflows for planning requirements, user experience, architecture, and implementation
   - Specialized agent skills with context-sensitive help
   - Modular installation with official domain-specific extensions
+
+<a id="repo-builderz-labs--mission-control"></a>
+
+## [Mission Control](https://github.com/builderz-labs/mission-control)
+
+A self-hosted operations dashboard for assigning tasks to agent runtimes and reviewing their runs and spend.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-builderz-labs--mission-control)
+- **Topics:** [Agent Orchestration](../topics/agent-orchestration.md#repo-builderz-labs--mission-control) | [Multi Agent](../topics/multi-agent.md#repo-builderz-labs--mission-control) | [Observability](../topics/observability.md#repo-builderz-labs--mission-control) | [Cost Management](../topics/cost-management.md#repo-builderz-labs--mission-control) | [Self Hosted](../topics/self-hosted.md#repo-builderz-labs--mission-control)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** OpenClaw, Claude Code, Codex
+- **Best for:** Operators coordinating several coding agents
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Experimental
+- **GitHub stars:** 6,569
+
+**Key features**
+
+  - Dispatch tasks
+  - Inspect failed runs
+  - Track spending in a SQLite-backed dashboard
 
 <a id="repo-bytedance--deer-flow"></a>
 
@@ -451,6 +474,29 @@ A low-level Python framework for building, managing, and deploying long-running 
   - Durable execution that persists work and resumes from the last completed state after failures
   - Human-in-the-loop interrupts for inspecting and modifying agent state during execution
   - Short-term working memory and long-term persistent memory patterns
+
+<a id="repo-langflow-ai--langflow"></a>
+
+## [Langflow](https://github.com/langflow-ai/langflow)
+
+A visual builder for composing Python-based agent flows and publishing them as APIs or MCP tools after testing them in a playground.
+
+- **Category:** [Agent Frameworks](../categories/agent-frameworks.md#repo-langflow-ai--langflow)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-langflow-ai--langflow) | [Multi Agent](../topics/multi-agent.md#repo-langflow-ai--langflow) | [Agent Orchestration](../topics/agent-orchestration.md#repo-langflow-ai--langflow) | [MCP](../topics/mcp.md#repo-langflow-ai--langflow) | [Self Hosted](../topics/self-hosted.md#repo-langflow-ai--langflow) | [LLMs](../topics/llms.md#repo-langflow-ai--langflow)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop, API, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Teams prototyping workflows before exposing them to other applications
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 157,235
+
+**Key features**
+
+  - Customize components in Python
+  - Step through flows in a playground
+  - Export JSON or serve flows over an API
 
 <a id="repo-langroid--langroid"></a>
 

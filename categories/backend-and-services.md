@@ -2,22 +2,22 @@
 
 # Backend and Services
 
-[Back to the main catalog](../README.md) | **11 repositories**
+[Back to the main catalog](../README.md) | **12 repositories**
 
 ## Topics in this category
 
-- [API Development](../topics/api-development.md) (7)
+- [API Development](../topics/api-development.md) (8)
 - [Authentication](../topics/authentication.md) (2)
-- [Backend Development](../topics/backend-development.md) (7)
+- [Backend Development](../topics/backend-development.md) (8)
 - [Cloud](../topics/cloud.md) (1)
 - [CMS](../topics/cms.md) (1)
 - [Deployment](../topics/deployment.md) (1)
 - [Developer Productivity](../topics/developer-productivity.md) (1)
-- [Ecommerce](../topics/ecommerce.md) (1)
+- [Ecommerce](../topics/ecommerce.md) (2)
 - [Frontend Development](../topics/frontend-development.md) (1)
 - [Observability](../topics/observability.md) (3)
 - [Open Source](../topics/open-source.md) (3)
-- [Payments](../topics/payments.md) (2)
+- [Payments](../topics/payments.md) (3)
 - [Performance](../topics/performance.md) (1)
 - [Security](../topics/security.md) (1)
 - [Self Hosted](../topics/self-hosted.md) (2)
@@ -207,6 +207,29 @@ A small TypeScript web framework built on Web Standards for defining HTTP applic
   - Route definitions and HTTP response helpers through a compact TypeScript API
   - Built-in, custom, and third-party middleware support
   - Runtime adapters for edge platforms, serverless functions, and Node.js
+
+<a id="repo-medusajs--medusa"></a>
+
+## [Medusa](https://github.com/medusajs/medusa)
+
+A modular commerce backend and framework for custom stores, marketplaces and order workflows with reusable cart and payment modules.
+
+- **Category:** [Backend and Services](../categories/backend-and-services.md#repo-medusajs--medusa)
+- **Topics:** [Ecommerce](../topics/ecommerce.md#repo-medusajs--medusa) | [Backend Development](../topics/backend-development.md#repo-medusajs--medusa) | [Payments](../topics/payments.md#repo-medusajs--medusa) | [API Development](../topics/api-development.md#repo-medusajs--medusa)
+- **Kind:** Framework
+- **Interfaces:** API, Web, CLI, SDK
+- **Ecosystems:** None established
+- **Best for:** Teams assembling commerce services without writing cart and order logic from scratch
+- **Languages:** TypeScript
+- **License:** MIT core with Enterprise Edition exclusions
+- **Lifecycle:** Active
+- **GitHub stars:** 37,685
+
+**Key features**
+
+  - Manage products and carts
+  - Expose store and admin APIs
+  - Extend commerce modules with workflows
 
 <a id="repo-strapi--strapi"></a>
 

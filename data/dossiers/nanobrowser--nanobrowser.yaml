@@ -1,0 +1,57 @@
+schema_version: 3
+repository_id: github:nanobrowser/nanobrowser
+research:
+  state: complete
+  source_commit: 09ffdf47e53b1f2b35ccc815fbc83c56f266965f
+  bundle_collected_at: 2026-12-12T09:06:14.777Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: automation-and-tools
+  topics:
+    - browser-automation
+    - ai-agents
+    - local-models
+    - multi-provider
+  ecosystems:
+    - ollama
+project:
+  name: Nanobrowser
+  kind: skill-or-plugin
+  summary: A browser extension that carries out natural-language tasks in the current signed-in browser session.
+  best_for:
+    - People automating multi-tab tasks in Chrome or Edge
+key_features:
+  - Read and navigate pages from a side panel
+  - Request confirmation for consequential actions
+  - Save results as CSV or Markdown
+usage:
+  interfaces:
+    - web
+  installation:
+    - Browser extension from the Chrome Web Store or source build
+  setup: moderate
+technology:
+  languages:
+    - TypeScript
+  notable_components:
+    - Ollama
+license:
+  spdx: Apache-2.0
+  name: Apache License 2.0
+  notes: null
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v0.3.0
+  latest_release_at: 2026-10-15
+strengths:
+  - The agent can use an existing session and a local model instead of a separate remote browser.
+caveats:
+  - Page content goes to the selected model. Other browsers are not officially supported.
+sources:
+  - https://raw.githubusercontent.com/nanobrowser/nanobrowser/09ffdf47e53b1f2b35ccc815fbc83c56f266965f/README.md
+  - https://raw.githubusercontent.com/nanobrowser/nanobrowser/09ffdf47e53b1f2b35ccc815fbc83c56f266965f/LICENSE
+  - https://raw.githubusercontent.com/nanobrowser/nanobrowser/09ffdf47e53b1f2b35ccc815fbc83c56f266965f/package.json
+  - https://github.com/nanobrowser/nanobrowser/releases.atom
+  - https://github.com/nanobrowser/nanobrowser/releases/tag/v0.3.0

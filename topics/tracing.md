@@ -2,13 +2,14 @@
 
 # Tracing
 
-[Back to the main catalog](../README.md) | **8 repositories**
+[Back to the main catalog](../README.md) | **12 repositories**
 
 ## Primary categories represented
 
 - [Automation and Tools](../categories/automation-and-tools.md) (1)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (2)
-- [LLM Observability](../categories/llm-observability.md) (5)
+- [LLM Observability](../categories/llm-observability.md) (7)
+- [Security and Safety](../categories/security-and-safety.md) (2)
 
 <a id="repo-arize-ai--phoenix"></a>
 
@@ -56,6 +57,29 @@ An open-source platform for tracing, evaluating, testing, monitoring, and optimi
   - Build datasets and experiments with LLM-as-a-judge metrics
   - Annotate traces and spans with feedback scores through the SDK or web UI
 
+<a id="repo-cygnux-labs--tracekit"></a>
+
+## [Tracekit](https://github.com/Cygnux-Labs/Tracekit)
+
+An agent audit toolkit that checks tool calls against policy and records signed evidence of execution.
+
+- **Category:** [Security and Safety](../categories/security-and-safety.md#repo-cygnux-labs--tracekit)
+- **Topics:** [Agent Governance](../topics/agent-governance.md#repo-cygnux-labs--tracekit) | [Policy Enforcement](../topics/policy-enforcement.md#repo-cygnux-labs--tracekit) | [Tracing](../topics/tracing.md#repo-cygnux-labs--tracekit) | [Security](../topics/security.md#repo-cygnux-labs--tracekit) | [AI Agents](../topics/ai-agents.md#repo-cygnux-labs--tracekit)
+- **Kind:** Application
+- **Interfaces:** CLI, Agent integration, SDK
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Teams needing reviewable records of agent actions
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 1,014
+
+**Key features**
+
+  - Review coding-agent sessions
+  - Request approval for flagged calls
+  - Verify signed records offline
+
 <a id="repo-droidrun--mobilerun"></a>
 
 ## [Mobilerun](https://github.com/droidrun/mobilerun)
@@ -78,6 +102,52 @@ A Python framework for LLM agents that control Android and iOS devices with mobi
   - Controls device UI through taps, swipes, text input, app launching, and device-state tools
   - Combines accessibility trees and screenshots, with vision and screenshot-only modes
   - Offers direct execution and manager-executor reasoning modes for multi-step tasks
+
+<a id="repo-failproofai--failproofai"></a>
+
+## [FailproofAI](https://github.com/FailproofAI/failproofai)
+
+A runtime policy and observability tool for finding agent failures and enforcing rules across harnesses.
+
+- **Category:** [Security and Safety](../categories/security-and-safety.md#repo-failproofai--failproofai)
+- **Topics:** [Policy Enforcement](../topics/policy-enforcement.md#repo-failproofai--failproofai) | [Agent Governance](../topics/agent-governance.md#repo-failproofai--failproofai) | [Agent Harnesses](../topics/agent-harnesses.md#repo-failproofai--failproofai) | [Observability](../topics/observability.md#repo-failproofai--failproofai) | [Tracing](../topics/tracing.md#repo-failproofai--failproofai)
+- **Kind:** Application
+- **Interfaces:** CLI, Agent integration, Web
+- **Ecosystems:** Claude Code, Codex, Cursor, OpenClaw, Hermes Agent
+- **Best for:** Teams applying common controls to unattended agents
+- **Languages:** TypeScript
+- **License:** MIT with Commons Clause
+- **Lifecycle:** Active
+- **GitHub stars:** 10,554
+
+**Key features**
+
+  - Capture execution history
+  - Inspect failures in a dashboard
+  - Apply shared rules through a policy API
+
+<a id="repo-github--evals"></a>
+
+## [GitHub Copilot Evals](https://github.com/github/evals)
+
+A Copilot plugin for repeatable tests of custom agents, skills and local MCP tools with saved traces for comparing runs.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-github--evals)
+- **Topics:** [Evaluation](../topics/evaluation.md#repo-github--evals) | [Agent Skills](../topics/agent-skills.md#repo-github--evals) | [Coding Agents](../topics/coding-agents.md#repo-github--evals) | [MCP](../topics/mcp.md#repo-github--evals) | [Tracing](../topics/tracing.md#repo-github--evals)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** IDE, Agent integration, CLI
+- **Ecosystems:** GitHub Copilot
+- **Best for:** Teams checking Copilot customizations for regressions
+- **Languages:** Unknown
+- **License:** GitHub Limited Use Source License 1.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 37
+
+**Key features**
+
+  - Create checks from tasks
+  - Run evaluations locally
+  - Compare saved traces and expected versus observed results
 
 <a id="repo-grafana--docker-otel-lgtm"></a>
 
@@ -124,6 +194,29 @@ A local proxy and trace viewer for inspecting coding-agent API traffic, includin
   - Reverse and forward proxy modes for supported coding-agent clients
   - Local capture of prompts, messages, tool schemas, tool calls, and token usage
   - Self-contained HTML trace viewer with search, filtering, and structured request diffs
+
+<a id="repo-pydantic--logfire"></a>
+
+## [Pydantic Logfire](https://github.com/pydantic/logfire)
+
+A Python instrumentation SDK built on OpenTelemetry for observing applications, including LLM and agent workloads.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-pydantic--logfire)
+- **Topics:** [Observability](../topics/observability.md#repo-pydantic--logfire) | [Tracing](../topics/tracing.md#repo-pydantic--logfire) | [LLMs](../topics/llms.md#repo-pydantic--logfire) | [AI Agents](../topics/ai-agents.md#repo-pydantic--logfire) | [Performance](../topics/performance.md#repo-pydantic--logfire)
+- **Kind:** Library
+- **Interfaces:** SDK, CLI
+- **Ecosystems:** None established
+- **Best for:** Python teams tracing requests and investigating application performance
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 4,584
+
+**Key features**
+
+  - Instrument common Python packages
+  - Inspect Python objects and event-loop telemetry
+  - Profile code and database queries
 
 <a id="repo-superbasedapp--observer"></a>
 

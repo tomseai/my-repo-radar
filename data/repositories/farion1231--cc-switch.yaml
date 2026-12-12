@@ -1,0 +1,98 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-12T09:10:37.493Z
+  classification:
+    primary_category: model-access
+    state: confirmed
+    topics:
+      - multi-provider
+      - model-routing
+      - mcp
+      - agent-skills
+      - prompt-engineering
+    technologies:
+      - rust
+      - typescript
+    use_cases:
+      - improve-developer-workflow
+  summary:
+    one_line: A desktop manager for switching model providers and coordinating coding-tool settings across clients such as Claude Code and Codex.
+    why_useful: Shared provider settings reduce repeated edits across clients.
+  evidence:
+    - claim: A desktop manager for switching model providers and coordinating coding-tool settings across clients such as Claude Code and Codex.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/farion1231/cc-switch/75272b3ff85a58274d97219c3b77773b0db8963c/README.md
+      checked_at: 2026-12-12
+      confidence: high
+    - claim: Switch provider profiles; Sync MCP servers and skills to selected tools; Manage per-tool prompts
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/farion1231/cc-switch/75272b3ff85a58274d97219c3b77773b0db8963c/README.md
+      checked_at: 2026-12-12
+      confidence: high
+    - claim: "Documented product support or dedicated examples: claude-code, codex, gemini-cli, opencode, openclaw, hermes-agent, pi."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/farion1231/cc-switch/75272b3ff85a58274d97219c3b77773b0db8963c/README.md
+      checked_at: 2026-12-12
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:farion1231/cc-switch
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2025-08-04T14:16:16Z
+    default_branch: main
+    description: "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io"
+    disabled: false
+    fetched_at: 2026-12-12T09:05:32.297Z
+    fork: false
+    forks: 10452
+    homepage: https://ccswitch.io
+    latest_release: null
+    license_spdx: MIT
+    open_issues: 742
+    primary_language: Rust
+    pushed_at: 2026-12-12T08:13:04Z
+    stars: 160634
+    topics:
+      - ai-tools
+      - claude-code
+      - codex
+      - deepseek-harness
+      - desktop-app
+      - grok
+      - grokbuild
+      - hermes
+      - kimi-code
+      - mcp
+      - open-source
+      - opencode
+      - pi
+      - provider-management
+      - rust
+      - skills
+      - skills-management
+      - tauri
+      - wsl-support
+    updated_at: 2026-12-12T09:04:31Z
+  sources:
+    - observed_at: 2026-12-04T23:37:15Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: R_kgDOPYG9FA
+  host: github.com
+  name: cc-switch
+  owner: farion1231
+  url: https://github.com/farion1231/cc-switch
+version: 1

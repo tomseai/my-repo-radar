@@ -2,24 +2,25 @@
 
 # Learning and Reference
 
-[Back to the main catalog](../README.md) | **64 repositories**
+[Back to the main catalog](../README.md) | **68 repositories**
 
 ## Topics in this category
 
 - [Accessibility](../topics/accessibility.md) (1)
 - [Agent Frameworks](../topics/agent-frameworks.md) (2)
+- [Agent Harnesses](../topics/agent-harnesses.md) (1)
 - [Agent Memory](../topics/agent-memory.md) (4)
-- [Agent Orchestration](../topics/agent-orchestration.md) (6)
-- [Agent Protocols](../topics/agent-protocols.md) (2)
-- [Agent Skills](../topics/agent-skills.md) (10)
-- [AI Agents](../topics/ai-agents.md) (30)
+- [Agent Orchestration](../topics/agent-orchestration.md) (7)
+- [Agent Protocols](../topics/agent-protocols.md) (3)
+- [Agent Skills](../topics/agent-skills.md) (11)
+- [AI Agents](../topics/ai-agents.md) (33)
 - [API Development](../topics/api-development.md) (1)
 - [Automation](../topics/automation.md) (4)
 - [Backend Development](../topics/backend-development.md) (2)
 - [Chat UI](../topics/chat-ui.md) (1)
 - [Code Generation](../topics/code-generation.md) (7)
 - [Code Review](../topics/code-review.md) (2)
-- [Coding Agents](../topics/coding-agents.md) (8)
+- [Coding Agents](../topics/coding-agents.md) (9)
 - [Containers](../topics/containers.md) (1)
 - [Context Engineering](../topics/context-engineering.md) (3)
 - [Databases](../topics/databases.md) (2)
@@ -30,28 +31,29 @@
 - [DevOps](../topics/devops.md) (1)
 - [Document Processing](../topics/document-processing.md) (2)
 - [Documentation](../topics/documentation.md) (32)
-- [Evaluation](../topics/evaluation.md) (7)
+- [Evaluation](../topics/evaluation.md) (8)
 - [Formal Verification](../topics/formal-verification.md) (1)
 - [Frontend Development](../topics/frontend-development.md) (2)
 - [Generative UI](../topics/generative-ui.md) (2)
 - [GitHub](../topics/github.md) (1)
-- [Learning](../topics/learning.md) (38)
-- [LLMs](../topics/llms.md) (28)
-- [Machine Learning](../topics/machine-learning.md) (8)
-- [MCP](../topics/mcp.md) (10)
+- [Learning](../topics/learning.md) (41)
+- [LLMs](../topics/llms.md) (30)
+- [Local Models](../topics/local-models.md) (1)
+- [Machine Learning](../topics/machine-learning.md) (9)
+- [MCP](../topics/mcp.md) (13)
 - [Multi Agent](../topics/multi-agent.md) (5)
 - [Multimodal](../topics/multimodal.md) (2)
 - [Open Source](../topics/open-source.md) (6)
 - [Performance](../topics/performance.md) (1)
-- [Prompt Engineering](../topics/prompt-engineering.md) (9)
-- [Reference](../topics/reference.md) (42)
+- [Prompt Engineering](../topics/prompt-engineering.md) (10)
+- [Reference](../topics/reference.md) (44)
 - [Search](../topics/search.md) (1)
 - [Security](../topics/security.md) (6)
 - [Self Hosted](../topics/self-hosted.md) (1)
 - [Task Planning](../topics/task-planning.md) (2)
 - [Testing](../topics/testing.md) (4)
 - [Tool Use](../topics/tool-use.md) (5)
-- [Tutorials](../topics/tutorials.md) (26)
+- [Tutorials](../topics/tutorials.md) (28)
 - [UI Components](../topics/ui-components.md) (1)
 - [Visualization](../topics/visualization.md) (1)
 - [Web](../topics/web.md) (5)
@@ -654,6 +656,29 @@ A six-week course repository for coding and deploying AI agents with several age
   - Material for OpenAI Agents SDK, CrewAI, LangGraph, Google ADK, Pydantic AI, and MCP
   - Platform-specific setup instructions for Windows, macOS, and Linux
 
+<a id="repo-evoiz--agentic-design-patterns"></a>
+
+## [Agentic Design Patterns](https://github.com/evoiz/Agentic-Design-Patterns)
+
+A reading and notebook collection accompanying Antonio Gulli’s guide to patterns for building agents.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-evoiz--agentic-design-patterns)
+- **Topics:** [Learning](../topics/learning.md#repo-evoiz--agentic-design-patterns) | [Tutorials](../topics/tutorials.md#repo-evoiz--agentic-design-patterns) | [AI Agents](../topics/ai-agents.md#repo-evoiz--agentic-design-patterns) | [Prompt Engineering](../topics/prompt-engineering.md#repo-evoiz--agentic-design-patterns) | [Agent Orchestration](../topics/agent-orchestration.md#repo-evoiz--agentic-design-patterns)
+- **Kind:** Guide
+- **Interfaces:** None established
+- **Ecosystems:** None established
+- **Best for:** Readers exploring agent design through chapter exercises
+- **Languages:** Python, Jupyter Notebook
+- **License:** Book rights reserved; examples described as MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 4,243
+
+**Key features**
+
+  - Read the collected book
+  - Try prompt chaining examples
+  - Explore chapter and appendix notebooks
+
 <a id="repo-facundoolano--software-papers"></a>
 
 ## [Papers for Software Engineers](https://github.com/facundoolano/software-papers)
@@ -1206,6 +1231,29 @@ A curated, traceable catalogue of reusable patterns for designing and operating 
   - Requires contributed patterns to be repeatable, agent-centric, and backed by a public reference
   - Provides website filtering and search by category, status, complexity, and other pattern attributes
 
+<a id="repo-ombharatiya--ai-system-design-guide"></a>
+
+## [AI System Design Guide](https://github.com/ombharatiya/ai-system-design-guide)
+
+A study guide to production AI architecture, retrieval, model evaluation and system design interviews.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-ombharatiya--ai-system-design-guide)
+- **Topics:** [Learning](../topics/learning.md#repo-ombharatiya--ai-system-design-guide) | [Reference](../topics/reference.md#repo-ombharatiya--ai-system-design-guide) | [LLMs](../topics/llms.md#repo-ombharatiya--ai-system-design-guide) | [AI Agents](../topics/ai-agents.md#repo-ombharatiya--ai-system-design-guide) | [Evaluation](../topics/evaluation.md#repo-ombharatiya--ai-system-design-guide) | [MCP](../topics/mcp.md#repo-ombharatiya--ai-system-design-guide) | [Agent Protocols](../topics/agent-protocols.md#repo-ombharatiya--ai-system-design-guide)
+- **Kind:** Guide
+- **Interfaces:** None established
+- **Ecosystems:** None established
+- **Best for:** Engineers preparing for architecture interviews or comparing system designs
+- **Languages:** Unknown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 4,976
+
+**Key features**
+
+  - Browse a question bank
+  - Study retrieval and agent architectures
+  - Follow case studies on production trade-offs
+
 <a id="repo-openai--openai-cookbook"></a>
 
 ## [OpenAI Cookbook](https://github.com/openai/openai-cookbook)
@@ -1228,6 +1276,29 @@ An OpenAI-maintained collection of example code and guides for common OpenAI API
   - Example code and guides for common OpenAI API tasks
   - A browsable cookbook.openai.com documentation experience
   - Python-first examples whose concepts are intended to transfer to other languages
+
+<a id="repo-patchy631--ai-engineering-hub"></a>
+
+## [AI Engineering Hub](https://github.com/patchy631/ai-engineering-hub)
+
+A collection of practical AI tutorials and example projects covering retrieval, fine-tuning and agent applications.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-patchy631--ai-engineering-hub)
+- **Topics:** [Learning](../topics/learning.md#repo-patchy631--ai-engineering-hub) | [Tutorials](../topics/tutorials.md#repo-patchy631--ai-engineering-hub) | [LLMs](../topics/llms.md#repo-patchy631--ai-engineering-hub) | [AI Agents](../topics/ai-agents.md#repo-patchy631--ai-engineering-hub) | [MCP](../topics/mcp.md#repo-patchy631--ai-engineering-hub) | [Local Models](../topics/local-models.md#repo-patchy631--ai-engineering-hub) | [Machine Learning](../topics/machine-learning.md#repo-patchy631--ai-engineering-hub)
+- **Kind:** Guide
+- **Interfaces:** None established
+- **Ecosystems:** Ollama
+- **Best for:** Developers learning by adapting runnable examples
+- **Languages:** Python, Jupyter Notebook
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 42,366
+
+**Key features**
+
+  - Browse projects by difficulty
+  - Study retrieval with LlamaIndex and Ollama
+  - Explore fine-tuning and MCP examples
 
 <a id="repo-pberry--rewilding-software-engineering-book"></a>
 
@@ -1320,6 +1391,29 @@ A self-paced, from-scratch AI-engineering curriculum spanning mathematics, machi
   - 542 lessons across 20 phases from tool setup and mathematical foundations to production systems
   - Goal-oriented learning paths for AI foundations, LLM systems, and agent-assisted engineering
   - Runnable labs and staged projects with reference solutions and evaluation checks
+
+<a id="repo-ryanalberts--best-of-agent-harnesses"></a>
+
+## [Best of Agent Harnesses](https://github.com/RyanAlberts/best-of-Agent-Harnesses)
+
+A ranked directory of agent harnesses with selection guides, configuration templates and installable skills.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-ryanalberts--best-of-agent-harnesses)
+- **Topics:** [Agent Harnesses](../topics/agent-harnesses.md#repo-ryanalberts--best-of-agent-harnesses) | [Reference](../topics/reference.md#repo-ryanalberts--best-of-agent-harnesses) | [Agent Skills](../topics/agent-skills.md#repo-ryanalberts--best-of-agent-harnesses) | [MCP](../topics/mcp.md#repo-ryanalberts--best-of-agent-harnesses) | [Coding Agents](../topics/coding-agents.md#repo-ryanalberts--best-of-agent-harnesses)
+- **Kind:** Curated List
+- **Interfaces:** Agent integration
+- **Ecosystems:** None established
+- **Best for:** Developers shortlisting harnesses for a particular workflow
+- **Languages:** Python
+- **License:** CC BY-SA 4.0 collection and MIT skills
+- **Lifecycle:** Active
+- **GitHub stars:** 1,735
+
+**Key features**
+
+  - Compare tools by use case
+  - Adapt setup playbooks
+  - Query recommendations through MCP
 
 <a id="repo-shubhamsaboo--awesome-llm-apps"></a>
 

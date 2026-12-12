@@ -2,16 +2,66 @@
 
 # Local Models
 
-[Back to the main catalog](../README.md) | **12 repositories**
+[Back to the main catalog](../README.md) | **17 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (1)
-- [Agent Workspaces](../categories/agent-workspaces.md) (2)
+- [Agent Workspaces](../categories/agent-workspaces.md) (3)
 - [AI Assistants](../categories/ai-assistants.md) (4)
+- [Automation and Tools](../categories/automation-and-tools.md) (1)
 - [Coding Agents](../categories/coding-agents.md) (2)
 - [Context and Memory](../categories/context-and-memory.md) (1)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (2)
+- [Learning and Reference](../categories/learning-and-reference.md) (1)
+- [LLM Observability](../categories/llm-observability.md) (1)
+- [Productivity and Content](../categories/productivity-and-content.md) (1)
+
+<a id="repo-agenta-ai--agenta"></a>
+
+## [Agenta](https://github.com/Agenta-AI/agenta)
+
+A shared workspace for building specialized agents through conversation and running recurring team tasks.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-agenta-ai--agenta)
+- **Topics:** [Agent Orchestration](../topics/agent-orchestration.md#repo-agenta-ai--agenta) | [AI Agents](../topics/ai-agents.md#repo-agenta-ai--agenta) | [Automation](../topics/automation.md#repo-agenta-ai--agenta) | [Self Hosted](../topics/self-hosted.md#repo-agenta-ai--agenta) | [Multi Provider](../topics/multi-provider.md#repo-agenta-ai--agenta) | [Local Models](../topics/local-models.md#repo-agenta-ai--agenta)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** Ollama
+- **Best for:** Teams automating work across messaging and business apps
+- **Languages:** TypeScript, Python
+- **License:** MIT core with separate terms
+- **Lifecycle:** Active
+- **GitHub stars:** 4,992
+
+**Key features**
+
+  - Connect apps and refine instructions through feedback
+  - Trigger runs on schedules or app events
+  - Inspect run history and resume a session
+
+<a id="repo-anomalyco--hex"></a>
+
+## [Hex](https://github.com/anomalyco/hex)
+
+A local dictation app that transcribes speech on the device and inserts text into the active application.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-anomalyco--hex)
+- **Topics:** [Speech to Text](../topics/speech-to-text.md#repo-anomalyco--hex) | [Local First](../topics/local-first.md#repo-anomalyco--hex) | [Local Models](../topics/local-models.md#repo-anomalyco--hex) | [MCP](../topics/mcp.md#repo-anomalyco--hex)
+- **Kind:** Application
+- **Interfaces:** Desktop, CLI, Agent integration
+- **Ecosystems:** None established
+- **Best for:** People dictating across desktop apps without a hosted transcription service
+- **Languages:** Rust
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 10,422
+
+**Key features**
+
+  - Hold or tap a shortcut to dictate
+  - Search past dictations and paste the last result again
+  - Record and transcribe meetings when enabled
 
 <a id="repo-arunalabs--mode"></a>
 
@@ -174,6 +224,29 @@ A Python framework for building LLM applications through first-class agents and 
   - Message-based multi-agent orchestration inspired by the actor model
   - Pydantic-based typed tools and function calling with validation feedback
 
+<a id="repo-linshenkx--prompt-optimizer"></a>
+
+## [Prompt Optimizer](https://github.com/linshenkx/prompt-optimizer)
+
+A prompt editor for iterating on instructions and comparing model responses side by side across multiple providers and settings.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-linshenkx--prompt-optimizer)
+- **Topics:** [Prompt Engineering](../topics/prompt-engineering.md#repo-linshenkx--prompt-optimizer) | [Evaluation](../topics/evaluation.md#repo-linshenkx--prompt-optimizer) | [Multi Provider](../topics/multi-provider.md#repo-linshenkx--prompt-optimizer) | [Local Models](../topics/local-models.md#repo-linshenkx--prompt-optimizer) | [Self Hosted](../topics/self-hosted.md#repo-linshenkx--prompt-optimizer)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop
+- **Ecosystems:** Ollama
+- **Best for:** People testing different prompts or model settings on one task
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 43,563
+
+**Key features**
+
+  - Refine prompts over multiple rounds
+  - Edit variable templates and message context
+  - Compare outputs in an arena
+
 <a id="repo-n8n-io--self-hosted-ai-starter-kit"></a>
 
 ## [Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit)
@@ -196,6 +269,29 @@ Docker Compose template for a self-hosted n8n environment with Ollama, Qdrant, a
   - Runs n8n with PostgreSQL-backed persistence and an imported example workflow.
   - Includes Ollama and an initialization service that pulls the Llama 3.2 model.
   - Includes Qdrant as a persistent vector store exposed on its API port.
+
+<a id="repo-nanobrowser--nanobrowser"></a>
+
+## [Nanobrowser](https://github.com/nanobrowser/nanobrowser)
+
+A browser extension that carries out natural-language tasks in the current signed-in browser session.
+
+- **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-nanobrowser--nanobrowser)
+- **Topics:** [Browser Automation](../topics/browser-automation.md#repo-nanobrowser--nanobrowser) | [AI Agents](../topics/ai-agents.md#repo-nanobrowser--nanobrowser) | [Local Models](../topics/local-models.md#repo-nanobrowser--nanobrowser) | [Multi Provider](../topics/multi-provider.md#repo-nanobrowser--nanobrowser)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Web
+- **Ecosystems:** Ollama
+- **Best for:** People automating multi-tab tasks in Chrome or Edge
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 14,534
+
+**Key features**
+
+  - Read and navigate pages from a side panel
+  - Request confirmation for consequential actions
+  - Save results as CSV or Markdown
 
 <a id="repo-nomic-ai--gpt4all"></a>
 
@@ -242,6 +338,29 @@ A self-hosted, offline-capable AI platform and web interface for local Ollama mo
   - Connects Ollama and OpenAI-compatible model APIs
   - Provides RAG with document extraction, vector stores, hybrid search, and reranking
   - Extends chats with filters, actions, pipes, tools, skills, MCP, MCPO, and OpenAPI servers
+
+<a id="repo-patchy631--ai-engineering-hub"></a>
+
+## [AI Engineering Hub](https://github.com/patchy631/ai-engineering-hub)
+
+A collection of practical AI tutorials and example projects covering retrieval, fine-tuning and agent applications.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-patchy631--ai-engineering-hub)
+- **Topics:** [Learning](../topics/learning.md#repo-patchy631--ai-engineering-hub) | [Tutorials](../topics/tutorials.md#repo-patchy631--ai-engineering-hub) | [LLMs](../topics/llms.md#repo-patchy631--ai-engineering-hub) | [AI Agents](../topics/ai-agents.md#repo-patchy631--ai-engineering-hub) | [MCP](../topics/mcp.md#repo-patchy631--ai-engineering-hub) | [Local Models](../topics/local-models.md#repo-patchy631--ai-engineering-hub) | [Machine Learning](../topics/machine-learning.md#repo-patchy631--ai-engineering-hub)
+- **Kind:** Guide
+- **Interfaces:** None established
+- **Ecosystems:** Ollama
+- **Best for:** Developers learning by adapting runnable examples
+- **Languages:** Python, Jupyter Notebook
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 42,366
+
+**Key features**
+
+  - Browse projects by difficulty
+  - Study retrieval with LlamaIndex and Ollama
+  - Explore fine-tuning and MCP examples
 
 <a id="repo-stackblitz-labs--bolt.diy"></a>
 

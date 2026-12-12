@@ -2,12 +2,36 @@
 
 # Speech to Text
 
-[Back to the main catalog](../README.md) | **4 repositories**
+[Back to the main catalog](../README.md) | **5 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (1)
 - [Document and Media](../categories/document-and-media.md) (3)
+- [Productivity and Content](../categories/productivity-and-content.md) (1)
+
+<a id="repo-anomalyco--hex"></a>
+
+## [Hex](https://github.com/anomalyco/hex)
+
+A local dictation app that transcribes speech on the device and inserts text into the active application.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-anomalyco--hex)
+- **Topics:** [Speech to Text](../topics/speech-to-text.md#repo-anomalyco--hex) | [Local First](../topics/local-first.md#repo-anomalyco--hex) | [Local Models](../topics/local-models.md#repo-anomalyco--hex) | [MCP](../topics/mcp.md#repo-anomalyco--hex)
+- **Kind:** Application
+- **Interfaces:** Desktop, CLI, Agent integration
+- **Ecosystems:** None established
+- **Best for:** People dictating across desktop apps without a hosted transcription service
+- **Languages:** Rust
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 10,422
+
+**Key features**
+
+  - Hold or tap a shortcut to dictate
+  - Search past dictations and paste the last result again
+  - Record and transcribe meetings when enabled
 
 <a id="repo-m-bain--whisperx"></a>
 

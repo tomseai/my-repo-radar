@@ -1,0 +1,58 @@
+schema_version: 3
+repository_id: github:vercel-labs/fx
+research:
+  state: complete
+  source_commit: eb5c907290e89eb0cde3a203da6301bd7c9c5283
+  bundle_collected_at: 2026-12-12T09:06:31.095Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: coding-agents
+  topics:
+    - coding-agents
+    - agent-protocols
+    - context-engineering
+    - automation
+  ecosystems: []
+project:
+  name: fx
+  kind: application
+  summary: A terminal-oriented coding agent written in Zig with a reusable core for scripts, editors and JavaScript apps.
+  best_for:
+    - Developers embedding coding tasks into command-line and editor workflows
+key_features:
+  - Run one-shot requests from scripts
+  - Resume sessions and compact older context
+  - Connect editors over ACP or embed libfx
+usage:
+  interfaces:
+    - cli
+    - sdk
+    - ide
+  installation:
+    - Native installer for macOS or Linux
+  setup: moderate
+technology:
+  languages:
+    - Zig
+  notable_components:
+    - ACP
+    - libfx
+license:
+  spdx: Apache-2.0
+  name: Apache License 2.0
+  notes: null
+status:
+  lifecycle: experimental
+  archived: false
+  latest_release: v0.0.20
+  latest_release_at: 2026-12-09
+strengths:
+  - A native binary supports interactive and scripted use without a separate language runtime.
+caveats:
+  - The project is experimental. The documented native installer targets macOS and Linux on x86_64 or arm64.
+sources:
+  - https://raw.githubusercontent.com/vercel-labs/fx/eb5c907290e89eb0cde3a203da6301bd7c9c5283/README.md
+  - https://raw.githubusercontent.com/vercel-labs/fx/eb5c907290e89eb0cde3a203da6301bd7c9c5283/LICENSE
+  - https://github.com/vercel-labs/fx/releases.atom
+  - https://github.com/vercel-labs/fx/releases/tag/v0.0.20

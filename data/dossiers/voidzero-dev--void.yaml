@@ -1,0 +1,60 @@
+schema_version: 3
+repository_id: github:voidzero-dev/void
+research:
+  state: complete
+  source_commit: b4314e2a3748263403af8c4731a922a73aa301de
+  bundle_collected_at: 2026-12-12T09:06:34.302Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: infrastructure-and-ops
+  topics:
+    - deployment
+    - cloud
+    - backend-development
+    - frontend-development
+    - devops
+  ecosystems: []
+project:
+  name: Void
+  kind: framework
+  summary: A Vite-based SDK and deployment toolkit for building full-stack applications on Cloudflare Workers with resource provisioning and rollback support.
+  best_for:
+    - Teams deploying typed web applications and managing shared Cloudflare environments
+key_features:
+  - Define file-based API routes
+  - Provision resources and apply migrations
+  - Inspect logs and roll back deployments
+usage:
+  interfaces:
+    - cli
+    - sdk
+    - web
+  installation:
+    - Install void as a development dependency and initialize the project
+  setup: moderate
+technology:
+  languages:
+    - TypeScript
+  notable_components:
+    - Vite
+    - Cloudflare Workers
+license:
+  spdx: MIT
+  name: MIT License
+  notes: null
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v1.14.0
+  latest_release_at: 2026-12-09
+strengths:
+  - Typed application APIs and resource deployment share a toolchain.
+caveats:
+  - Deployment targets Cloudflare Workers and requires access to the relevant account. The shared platform is a separate setup.
+sources:
+  - https://raw.githubusercontent.com/voidzero-dev/void/b4314e2a3748263403af8c4731a922a73aa301de/README.md
+  - https://raw.githubusercontent.com/voidzero-dev/void/b4314e2a3748263403af8c4731a922a73aa301de/LICENSE
+  - https://raw.githubusercontent.com/voidzero-dev/void/b4314e2a3748263403af8c4731a922a73aa301de/package.json
+  - https://github.com/voidzero-dev/void/releases.atom
+  - https://github.com/voidzero-dev/void/releases/tag/v1.14.0

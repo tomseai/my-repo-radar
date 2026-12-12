@@ -2,7 +2,7 @@
 
 # Agent Frameworks
 
-[Back to the main catalog](../README.md) | **19 repositories**
+[Back to the main catalog](../README.md) | **20 repositories**
 
 ## Topics in this category
 
@@ -10,10 +10,10 @@
 - [Agent Governance](../topics/agent-governance.md) (1)
 - [Agent Harnesses](../topics/agent-harnesses.md) (3)
 - [Agent Memory](../topics/agent-memory.md) (6)
-- [Agent Orchestration](../topics/agent-orchestration.md) (10)
+- [Agent Orchestration](../topics/agent-orchestration.md) (11)
 - [Agent Protocols](../topics/agent-protocols.md) (2)
 - [Agent Skills](../topics/agent-skills.md) (4)
-- [AI Agents](../topics/ai-agents.md) (19)
+- [AI Agents](../topics/ai-agents.md) (20)
 - [API Development](../topics/api-development.md) (1)
 - [Authentication](../topics/authentication.md) (1)
 - [Automation](../topics/automation.md) (3)
@@ -26,10 +26,10 @@
 - [Deployment](../topics/deployment.md) (1)
 - [Document Processing](../topics/document-processing.md) (2)
 - [Evaluation](../topics/evaluation.md) (3)
-- [LLMs](../topics/llms.md) (13)
+- [LLMs](../topics/llms.md) (14)
 - [Local Models](../topics/local-models.md) (1)
-- [MCP](../topics/mcp.md) (11)
-- [Multi Agent](../topics/multi-agent.md) (9)
+- [MCP](../topics/mcp.md) (12)
+- [Multi Agent](../topics/multi-agent.md) (10)
 - [Multi Provider](../topics/multi-provider.md) (4)
 - [Multimodal](../topics/multimodal.md) (2)
 - [Observability](../topics/observability.md) (6)
@@ -39,6 +39,7 @@
 - [Realtime](../topics/realtime.md) (1)
 - [Sandboxing](../topics/sandboxing.md) (4)
 - [Security](../topics/security.md) (1)
+- [Self Hosted](../topics/self-hosted.md) (1)
 - [Speech to Text](../topics/speech-to-text.md) (1)
 - [Testing](../topics/testing.md) (1)
 - [Tool Use](../topics/tool-use.md) (9)
@@ -296,6 +297,29 @@ A low-level Python framework for building, managing, and deploying long-running 
   - Durable execution that persists work and resumes from the last completed state after failures
   - Human-in-the-loop interrupts for inspecting and modifying agent state during execution
   - Short-term working memory and long-term persistent memory patterns
+
+<a id="repo-langflow-ai--langflow"></a>
+
+## [Langflow](https://github.com/langflow-ai/langflow)
+
+A visual builder for composing Python-based agent flows and publishing them as APIs or MCP tools after testing them in a playground.
+
+- **Category:** [Agent Frameworks](../categories/agent-frameworks.md#repo-langflow-ai--langflow)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-langflow-ai--langflow) | [Multi Agent](../topics/multi-agent.md#repo-langflow-ai--langflow) | [Agent Orchestration](../topics/agent-orchestration.md#repo-langflow-ai--langflow) | [MCP](../topics/mcp.md#repo-langflow-ai--langflow) | [Self Hosted](../topics/self-hosted.md#repo-langflow-ai--langflow) | [LLMs](../topics/llms.md#repo-langflow-ai--langflow)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop, API, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Teams prototyping workflows before exposing them to other applications
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 157,235
+
+**Key features**
+
+  - Customize components in Python
+  - Step through flows in a playground
+  - Export JSON or serve flows over an API
 
 <a id="repo-langroid--langroid"></a>
 

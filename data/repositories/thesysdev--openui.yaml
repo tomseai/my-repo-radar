@@ -1,0 +1,88 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-12T09:10:37.493Z
+  classification:
+    primary_category: frontend-and-ui
+    state: confirmed
+    topics:
+      - generative-ui
+      - ui-components
+      - frontend-development
+      - mobile-development
+      - llms
+    technologies:
+      - typescript
+      - react
+      - vue
+      - svelte
+      - angular
+    use_cases:
+      - design-interfaces
+      - build-ai-products
+  summary:
+    one_line: A generative UI framework that streams model-produced component descriptions into web and native renderers.
+    why_useful: Shared output conventions separate generation from platform rendering.
+  evidence:
+    - claim: A generative UI framework that streams model-produced component descriptions into web and native renderers.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/thesysdev/openui/d347e541969ff2757e9f699977e5177bbfa3eb97/README.md
+      checked_at: 2026-12-12
+      confidence: high
+    - claim: Define a component vocabulary; Parse OpenUI Lang incrementally; Render web, mobile or messaging interfaces
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/thesysdev/openui/d347e541969ff2757e9f699977e5177bbfa3eb97/README.md
+      checked_at: 2026-12-12
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:thesysdev/openui
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2024-12-02T10:40:06Z
+    default_branch: main
+    description: The Open Standard for Generative UI
+    disabled: false
+    fetched_at: 2026-12-12T09:05:32.297Z
+    fork: false
+    forks: 1772
+    homepage: https://www.openui.com
+    latest_release: null
+    license_spdx: MIT
+    open_issues: 248
+    primary_language: TypeScript
+    pushed_at: 2026-12-11T11:42:51Z
+    stars: 22895
+    topics:
+      - ag-ui
+      - agent
+      - agents
+      - ai
+      - generative-ui
+      - javascript
+      - langchain
+      - llm
+      - mastra
+      - react
+    updated_at: 2026-12-12T09:04:54Z
+  sources:
+    - observed_at: 2026-12-02T23:04:37Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: R_kgDONXs8_A
+  host: github.com
+  name: openui
+  owner: thesysdev
+  url: https://github.com/thesysdev/openui
+version: 1

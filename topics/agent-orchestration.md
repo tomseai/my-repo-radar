@@ -2,16 +2,16 @@
 
 # Agent Orchestration
 
-[Back to the main catalog](../README.md) | **49 repositories**
+[Back to the main catalog](../README.md) | **54 repositories**
 
 ## Primary categories represented
 
-- [Agent Frameworks](../categories/agent-frameworks.md) (10)
+- [Agent Frameworks](../categories/agent-frameworks.md) (11)
 - [Agent Workflows](../categories/agent-workflows.md) (4)
-- [Agent Workspaces](../categories/agent-workspaces.md) (20)
+- [Agent Workspaces](../categories/agent-workspaces.md) (23)
 - [AI Assistants](../categories/ai-assistants.md) (4)
 - [Coding Agents](../categories/coding-agents.md) (3)
-- [Learning and Reference](../categories/learning-and-reference.md) (6)
+- [Learning and Reference](../categories/learning-and-reference.md) (7)
 - [LLM Observability](../categories/llm-observability.md) (1)
 - [Security and Safety](../categories/security-and-safety.md) (1)
 
@@ -84,6 +84,29 @@ A reference software-factory template and installer that adds a repository-owned
   - Routes issues through triage, specification, implementation, independent review, pull-request verification, and monitoring
   - Runs fail-closed type, lint, test, build, audit, mutation, and architecture gates at configurable levels
 
+<a id="repo-agenta-ai--agenta"></a>
+
+## [Agenta](https://github.com/Agenta-AI/agenta)
+
+A shared workspace for building specialized agents through conversation and running recurring team tasks.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-agenta-ai--agenta)
+- **Topics:** [Agent Orchestration](../topics/agent-orchestration.md#repo-agenta-ai--agenta) | [AI Agents](../topics/ai-agents.md#repo-agenta-ai--agenta) | [Automation](../topics/automation.md#repo-agenta-ai--agenta) | [Self Hosted](../topics/self-hosted.md#repo-agenta-ai--agenta) | [Multi Provider](../topics/multi-provider.md#repo-agenta-ai--agenta) | [Local Models](../topics/local-models.md#repo-agenta-ai--agenta)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** Ollama
+- **Best for:** Teams automating work across messaging and business apps
+- **Languages:** TypeScript, Python
+- **License:** MIT core with separate terms
+- **Lifecycle:** Active
+- **GitHub stars:** 4,992
+
+**Key features**
+
+  - Connect apps and refine instructions through feedback
+  - Trigger runs on schedules or app events
+  - Inspect run history and resume a session
+
 <a id="repo-automaker-org--automaker"></a>
 
 ## [Automaker](https://github.com/AutoMaker-Org/automaker)
@@ -129,6 +152,29 @@ A sunsetting Kanban workspace for planning coding-agent work, running agents in 
   - Kanban issues for planning, prioritizing, and assigning work
   - Agent workspaces with a branch, terminal, and development server
   - Diff review with inline feedback sent back to an agent
+
+<a id="repo-builderz-labs--mission-control"></a>
+
+## [Mission Control](https://github.com/builderz-labs/mission-control)
+
+A self-hosted operations dashboard for assigning tasks to agent runtimes and reviewing their runs and spend.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-builderz-labs--mission-control)
+- **Topics:** [Agent Orchestration](../topics/agent-orchestration.md#repo-builderz-labs--mission-control) | [Multi Agent](../topics/multi-agent.md#repo-builderz-labs--mission-control) | [Observability](../topics/observability.md#repo-builderz-labs--mission-control) | [Cost Management](../topics/cost-management.md#repo-builderz-labs--mission-control) | [Self Hosted](../topics/self-hosted.md#repo-builderz-labs--mission-control)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** OpenClaw, Claude Code, Codex
+- **Best for:** Operators coordinating several coding agents
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Experimental
+- **GitHub stars:** 6,569
+
+**Key features**
+
+  - Dispatch tasks
+  - Inspect failed runs
+  - Track spending in a SQLite-backed dashboard
 
 <a id="repo-bytedance--deer-flow"></a>
 
@@ -221,6 +267,29 @@ A self-hosted workflow engine for running YAML-defined processes with AI agents,
   - Defines planning, implementation, validation, review, and pull-request processes as YAML workflows with validation gates and artifacts
   - Isolates each workflow run in its own Git worktree, allowing parallel fixes without conflicts
   - Provides a web interface to run and monitor workflows and handle approval requests
+
+<a id="repo-evoiz--agentic-design-patterns"></a>
+
+## [Agentic Design Patterns](https://github.com/evoiz/Agentic-Design-Patterns)
+
+A reading and notebook collection accompanying Antonio Gulli’s guide to patterns for building agents.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-evoiz--agentic-design-patterns)
+- **Topics:** [Learning](../topics/learning.md#repo-evoiz--agentic-design-patterns) | [Tutorials](../topics/tutorials.md#repo-evoiz--agentic-design-patterns) | [AI Agents](../topics/ai-agents.md#repo-evoiz--agentic-design-patterns) | [Prompt Engineering](../topics/prompt-engineering.md#repo-evoiz--agentic-design-patterns) | [Agent Orchestration](../topics/agent-orchestration.md#repo-evoiz--agentic-design-patterns)
+- **Kind:** Guide
+- **Interfaces:** None established
+- **Ecosystems:** None established
+- **Best for:** Readers exploring agent design through chapter exercises
+- **Languages:** Python, Jupyter Notebook
+- **License:** Book rights reserved; examples described as MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 4,243
+
+**Key features**
+
+  - Read the collected book
+  - Try prompt chaining examples
+  - Explore chapter and appendix notebooks
 
 <a id="repo-garciaalan186--squeaky-clean"></a>
 
@@ -383,6 +452,29 @@ A maintained Markdown directory of Claude Code learning resources, extensions, a
   - Categorizes resources by workflow, including agent orchestration, testing, development lifecycle, configuration, design, and security
   - Includes dedicated sections for multi-agent orchestration, skills, memory and context persistence, observability, and linting
 
+<a id="repo-heymrun--heym"></a>
+
+## [Heym](https://github.com/heymrun/heym)
+
+A self-hosted visual runtime for coordinating agents and deterministic business workflows with approvals and retries.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-heymrun--heym)
+- **Topics:** [Agent Orchestration](../topics/agent-orchestration.md#repo-heymrun--heym) | [Automation](../topics/automation.md#repo-heymrun--heym) | [Self Hosted](../topics/self-hosted.md#repo-heymrun--heym) | [Evaluation](../topics/evaluation.md#repo-heymrun--heym) | [MCP](../topics/mcp.md#repo-heymrun--heym) | [Cost Management](../topics/cost-management.md#repo-heymrun--heym)
+- **Kind:** Application
+- **Interfaces:** Web, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Teams operating multi-step automations on their own infrastructure
+- **Languages:** Python
+- **License:** MIT with Commons Clause
+- **Lifecycle:** Active
+- **GitHub stars:** 1,807
+
+**Key features**
+
+  - Compose agent and deterministic nodes
+  - Pause for approvals or retry steps
+  - Inspect run history and model costs
+
 <a id="repo-humanlayer--12-factor-agents"></a>
 
 ## [12-Factor Agents](https://github.com/humanlayer/12-factor-agents)
@@ -520,6 +612,29 @@ A low-level Python framework for building, managing, and deploying long-running 
   - Durable execution that persists work and resumes from the last completed state after failures
   - Human-in-the-loop interrupts for inspecting and modifying agent state during execution
   - Short-term working memory and long-term persistent memory patterns
+
+<a id="repo-langflow-ai--langflow"></a>
+
+## [Langflow](https://github.com/langflow-ai/langflow)
+
+A visual builder for composing Python-based agent flows and publishing them as APIs or MCP tools after testing them in a playground.
+
+- **Category:** [Agent Frameworks](../categories/agent-frameworks.md#repo-langflow-ai--langflow)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-langflow-ai--langflow) | [Multi Agent](../topics/multi-agent.md#repo-langflow-ai--langflow) | [Agent Orchestration](../topics/agent-orchestration.md#repo-langflow-ai--langflow) | [MCP](../topics/mcp.md#repo-langflow-ai--langflow) | [Self Hosted](../topics/self-hosted.md#repo-langflow-ai--langflow) | [LLMs](../topics/llms.md#repo-langflow-ai--langflow)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop, API, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Teams prototyping workflows before exposing them to other applications
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 157,235
+
+**Key features**
+
+  - Customize components in Python
+  - Step through flows in a playground
+  - Export JSON or serve flows over an API
 
 <a id="repo-langroid--langroid"></a>
 

@@ -2,13 +2,14 @@
 
 # Backend Development
 
-[Back to the main catalog](../README.md) | **12 repositories**
+[Back to the main catalog](../README.md) | **15 repositories**
 
 ## Primary categories represented
 
-- [Backend and Services](../categories/backend-and-services.md) (7)
-- [Data and Processing](../categories/data-and-processing.md) (2)
+- [Backend and Services](../categories/backend-and-services.md) (8)
+- [Data and Processing](../categories/data-and-processing.md) (3)
 - [Developer Tooling](../categories/developer-tooling.md) (1)
+- [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (1)
 - [Learning and Reference](../categories/learning-and-reference.md) (2)
 
 <a id="repo-adonisjs--core"></a>
@@ -218,6 +219,29 @@ Work-in-progress chapter notes and architecture diagrams based on both volumes o
   - Foundational material on load balancing, caching, replication, message queues, consistent hashing, and distributed data
   - Case studies for chat, search autocomplete, video, file sync, maps, email, object storage, payments, wallets, and exchanges
 
+<a id="repo-medusajs--medusa"></a>
+
+## [Medusa](https://github.com/medusajs/medusa)
+
+A modular commerce backend and framework for custom stores, marketplaces and order workflows with reusable cart and payment modules.
+
+- **Category:** [Backend and Services](../categories/backend-and-services.md#repo-medusajs--medusa)
+- **Topics:** [Ecommerce](../topics/ecommerce.md#repo-medusajs--medusa) | [Backend Development](../topics/backend-development.md#repo-medusajs--medusa) | [Payments](../topics/payments.md#repo-medusajs--medusa) | [API Development](../topics/api-development.md#repo-medusajs--medusa)
+- **Kind:** Framework
+- **Interfaces:** API, Web, CLI, SDK
+- **Ecosystems:** None established
+- **Best for:** Teams assembling commerce services without writing cart and order logic from scratch
+- **Languages:** TypeScript
+- **License:** MIT core with Enterprise Edition exclusions
+- **Lifecycle:** Active
+- **GitHub stars:** 37,685
+
+**Key features**
+
+  - Manage products and carts
+  - Expose store and admin APIs
+  - Extend commerce modules with workflows
+
 <a id="repo-t3-oss--create-t3-app"></a>
 
 ## [create-t3-app](https://github.com/t3-oss/create-t3-app)
@@ -240,6 +264,29 @@ An interactive CLI that scaffolds modular, type-safe full-stack Next.js applicat
   - Published Node.js CLI package with a create-t3-app executable
   - Base template built on Next.js, React, TypeScript, Zod, and environment validation
   - Optional tRPC, Tailwind CSS, Prisma, Drizzle ORM, and database client integrations
+
+<a id="repo-tursodatabase--turso"></a>
+
+## [Turso Database](https://github.com/tursodatabase/turso)
+
+An embedded Rust SQL database with a SQLite-compatible frontend and an experimental Postgres frontend.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-tursodatabase--turso)
+- **Topics:** [Databases](../topics/databases.md#repo-tursodatabase--turso) | [Local First](../topics/local-first.md#repo-tursodatabase--turso) | [Search](../topics/search.md#repo-tursodatabase--turso) | [Backend Development](../topics/backend-development.md#repo-tursodatabase--turso)
+- **Kind:** Library
+- **Interfaces:** SDK, CLI
+- **Ecosystems:** None established
+- **Best for:** Application developers embedding a SQL engine in their own process
+- **Languages:** Rust
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 25,536
+
+**Key features**
+
+  - Compile SQL to virtual-machine bytecode
+  - Work with SQLite files
+  - Run exact vector searches through the engine
 
 <a id="repo-upstash--jstack"></a>
 
@@ -286,3 +333,26 @@ A plugin-first headless commerce platform for B2B and other storefronts, built a
   - Serves commerce functionality through an extensible GraphQL API.
   - Provides stable plugin contracts, service overrides, and custom-entity extension points.
   - Includes the @vendure/core framework, CLI, official plugins, admin dashboard, and e2e harness.
+
+<a id="repo-voidzero-dev--void"></a>
+
+## [Void](https://github.com/voidzero-dev/void)
+
+A Vite-based SDK and deployment toolkit for building full-stack applications on Cloudflare Workers with resource provisioning and rollback support.
+
+- **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-voidzero-dev--void)
+- **Topics:** [Deployment](../topics/deployment.md#repo-voidzero-dev--void) | [Cloud](../topics/cloud.md#repo-voidzero-dev--void) | [Backend Development](../topics/backend-development.md#repo-voidzero-dev--void) | [Frontend Development](../topics/frontend-development.md#repo-voidzero-dev--void) | [DevOps](../topics/devops.md#repo-voidzero-dev--void)
+- **Kind:** Framework
+- **Interfaces:** CLI, SDK, Web
+- **Ecosystems:** None established
+- **Best for:** Teams deploying typed web applications and managing shared Cloudflare environments
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 770
+
+**Key features**
+
+  - Define file-based API routes
+  - Provision resources and apply migrations
+  - Inspect logs and roll back deployments

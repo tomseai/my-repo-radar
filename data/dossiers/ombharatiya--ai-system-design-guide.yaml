@@ -1,0 +1,56 @@
+schema_version: 3
+repository_id: github:ombharatiya/ai-system-design-guide
+research:
+  state: complete
+  source_commit: 10bdeb25e7e461247d25634f2cc4a0800ae368f6
+  bundle_collected_at: 2026-12-12T09:06:16.522Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: learning-and-reference
+  topics:
+    - learning
+    - reference
+    - llms
+    - ai-agents
+    - evaluation
+    - mcp
+    - agent-protocols
+  ecosystems: []
+project:
+  name: AI System Design Guide
+  kind: guide
+  summary: A study guide to production AI architecture, retrieval, model evaluation and system design interviews.
+  best_for:
+    - Engineers preparing for architecture interviews or comparing system designs
+key_features:
+  - Browse a question bank
+  - Study retrieval and agent architectures
+  - Follow case studies on production trade-offs
+usage:
+  interfaces: []
+  installation:
+    - Read the Markdown chapters and question bank
+  setup: low
+technology:
+  languages: []
+  notable_components:
+    - MCP
+    - A2A
+license:
+  spdx: MIT
+  name: MIT License
+  notes: null
+status:
+  lifecycle: active
+  archived: false
+  latest_release: null
+  latest_release_at: null
+strengths:
+  - Cross-links connect interview questions to design discussions and examples.
+caveats:
+  - This is reading material rather than a deployable system. The release feed contains no entries.
+sources:
+  - https://raw.githubusercontent.com/ombharatiya/ai-system-design-guide/10bdeb25e7e461247d25634f2cc4a0800ae368f6/README.md
+  - https://raw.githubusercontent.com/ombharatiya/ai-system-design-guide/10bdeb25e7e461247d25634f2cc4a0800ae368f6/LICENSE
+  - https://github.com/ombharatiya/ai-system-design-guide/releases.atom

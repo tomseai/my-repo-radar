@@ -1,0 +1,87 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-12T09:10:37.493Z
+  classification:
+    primary_category: productivity-and-content
+    state: confirmed
+    topics:
+      - speech-to-text
+      - local-first
+      - local-models
+      - mcp
+    technologies:
+      - rust
+    use_cases:
+      - run-personal-or-team-tools
+  summary:
+    one_line: A local dictation app that transcribes speech on the device and inserts text into the active application.
+    why_useful: The downloaded model can keep transcribing without a network connection.
+  evidence:
+    - claim: A local dictation app that transcribes speech on the device and inserts text into the active application.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/anomalyco/hex/816a689b37531f85cf7c0958c5b8d5b67a69f763/README.md
+      checked_at: 2026-12-12
+      confidence: high
+    - claim: Hold or tap a shortcut to dictate; Search past dictations and paste the last result again; Record and transcribe meetings when enabled
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/anomalyco/hex/816a689b37531f85cf7c0958c5b8d5b67a69f763/README.md
+      checked_at: 2026-12-12
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:anomalyco/hex
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2026-07-17T23:48:56Z
+    default_branch: dev
+    description: Local voice dictation for mac, windows and linux
+    disabled: false
+    fetched_at: 2026-12-12T09:05:32.297Z
+    fork: false
+    forks: 783
+    homepage: https://anoma.ly/hex
+    latest_release: null
+    license_spdx: MIT
+    open_issues: 640
+    primary_language: Rust
+    pushed_at: 2026-12-12T09:02:12Z
+    stars: 10422
+    topics:
+      - dictation
+      - linux
+      - local-first
+      - macos
+      - mcp
+      - meeting-transcription
+      - offline
+      - open-source
+      - parakeet
+      - rust
+      - speech-recognition
+      - speech-to-text
+      - voice-control
+      - voice-dictation
+      - whisper
+    updated_at: 2026-12-12T08:50:42Z
+  sources:
+    - observed_at: 2026-12-02T22:42:40Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: R_kgDOTcCg9w
+  host: github.com
+  name: hex
+  owner: anomalyco
+  url: https://github.com/anomalyco/hex
+version: 1

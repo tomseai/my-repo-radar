@@ -1,0 +1,59 @@
+schema_version: 3
+repository_id: github:anomalyco/hex
+research:
+  state: complete
+  source_commit: 816a689b37531f85cf7c0958c5b8d5b67a69f763
+  bundle_collected_at: 2026-12-12T09:06:02.861Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: productivity-and-content
+  topics:
+    - speech-to-text
+    - local-first
+    - local-models
+    - mcp
+  ecosystems: []
+project:
+  name: Hex
+  kind: application
+  summary: A local dictation app that transcribes speech on the device and inserts text into the active application.
+  best_for:
+    - People dictating across desktop apps without a hosted transcription service
+key_features:
+  - Hold or tap a shortcut to dictate
+  - Search past dictations and paste the last result again
+  - Record and transcribe meetings when enabled
+usage:
+  interfaces:
+    - desktop
+    - cli
+    - agent-integration
+  installation:
+    - Desktop download for macOS, Windows or Linux
+  setup: low
+technology:
+  languages:
+    - Rust
+  notable_components:
+    - Parakeet
+    - MCP
+license:
+  spdx: MIT
+  name: MIT License
+  notes: null
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v3.8.1
+  latest_release_at: 2026-12-11
+strengths:
+  - The downloaded model can keep transcribing without a network connection.
+caveats:
+  - Initial setup downloads a model. Meeting recording is off by default and Labs features are experimental.
+sources:
+  - https://raw.githubusercontent.com/anomalyco/hex/816a689b37531f85cf7c0958c5b8d5b67a69f763/README.md
+  - https://raw.githubusercontent.com/anomalyco/hex/816a689b37531f85cf7c0958c5b8d5b67a69f763/LICENSE
+  - https://raw.githubusercontent.com/anomalyco/hex/816a689b37531f85cf7c0958c5b8d5b67a69f763/Cargo.toml
+  - https://github.com/anomalyco/hex/releases.atom
+  - https://github.com/anomalyco/hex/releases/tag/v3.8.1

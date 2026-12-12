@@ -2,31 +2,34 @@
 
 # LLM Observability
 
-[Back to the main catalog](../README.md) | **15 repositories**
+[Back to the main catalog](../README.md) | **19 repositories**
 
 ## Topics in this category
 
 - [Agent Orchestration](../topics/agent-orchestration.md) (1)
-- [Agent Skills](../topics/agent-skills.md) (2)
-- [AI Agents](../topics/ai-agents.md) (8)
+- [Agent Skills](../topics/agent-skills.md) (3)
+- [AI Agents](../topics/ai-agents.md) (9)
 - [Automation](../topics/automation.md) (1)
 - [Code Generation](../topics/code-generation.md) (1)
-- [Coding Agents](../topics/coding-agents.md) (6)
+- [Coding Agents](../topics/coding-agents.md) (7)
 - [Cost Management](../topics/cost-management.md) (5)
 - [Developer Productivity](../topics/developer-productivity.md) (3)
-- [Evaluation](../topics/evaluation.md) (6)
+- [Evaluation](../topics/evaluation.md) (9)
 - [Frontend Development](../topics/frontend-development.md) (1)
-- [LLMs](../topics/llms.md) (7)
+- [LLMs](../topics/llms.md) (9)
 - [Local First](../topics/local-first.md) (5)
-- [MCP](../topics/mcp.md) (4)
-- [Multi Provider](../topics/multi-provider.md) (1)
-- [Observability](../topics/observability.md) (13)
+- [Local Models](../topics/local-models.md) (1)
+- [MCP](../topics/mcp.md) (5)
+- [Multi Provider](../topics/multi-provider.md) (2)
+- [Observability](../topics/observability.md) (14)
 - [Open Source](../topics/open-source.md) (1)
+- [Performance](../topics/performance.md) (1)
+- [Prompt Engineering](../topics/prompt-engineering.md) (1)
 - [Search](../topics/search.md) (1)
-- [Self Hosted](../topics/self-hosted.md) (7)
-- [Testing](../topics/testing.md) (1)
+- [Self Hosted](../topics/self-hosted.md) (8)
+- [Testing](../topics/testing.md) (2)
 - [Token Usage](../topics/token-usage.md) (6)
-- [Tracing](../topics/tracing.md) (5)
+- [Tracing](../topics/tracing.md) (7)
 - [UI Components](../topics/ui-components.md) (1)
 
 <a id="repo-arize-ai--phoenix"></a>
@@ -144,6 +147,29 @@ A local-first CLI and set of dashboards that reads AI coding-tool session data f
   - Provides an interactive terminal dashboard, reports, JSON output, and a localhost web dashboard
   - Breaks down usage by task, model, tool, project, date range, and token category
 
+<a id="repo-github--evals"></a>
+
+## [GitHub Copilot Evals](https://github.com/github/evals)
+
+A Copilot plugin for repeatable tests of custom agents, skills and local MCP tools with saved traces for comparing runs.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-github--evals)
+- **Topics:** [Evaluation](../topics/evaluation.md#repo-github--evals) | [Agent Skills](../topics/agent-skills.md#repo-github--evals) | [Coding Agents](../topics/coding-agents.md#repo-github--evals) | [MCP](../topics/mcp.md#repo-github--evals) | [Tracing](../topics/tracing.md#repo-github--evals)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** IDE, Agent integration, CLI
+- **Ecosystems:** GitHub Copilot
+- **Best for:** Teams checking Copilot customizations for regressions
+- **Languages:** Unknown
+- **License:** GitHub Limited Use Source License 1.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 37
+
+**Key features**
+
+  - Create checks from tasks
+  - Run evaluations locally
+  - Compare saved traces and expected versus observed results
+
 <a id="repo-langfuse--langfuse"></a>
 
 ## [Langfuse](https://github.com/langfuse/langfuse)
@@ -189,6 +215,29 @@ A local proxy and trace viewer for inspecting coding-agent API traffic, includin
   - Reverse and forward proxy modes for supported coding-agent clients
   - Local capture of prompts, messages, tool schemas, tool calls, and token usage
   - Self-contained HTML trace viewer with search, filtering, and structured request diffs
+
+<a id="repo-linshenkx--prompt-optimizer"></a>
+
+## [Prompt Optimizer](https://github.com/linshenkx/prompt-optimizer)
+
+A prompt editor for iterating on instructions and comparing model responses side by side across multiple providers and settings.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-linshenkx--prompt-optimizer)
+- **Topics:** [Prompt Engineering](../topics/prompt-engineering.md#repo-linshenkx--prompt-optimizer) | [Evaluation](../topics/evaluation.md#repo-linshenkx--prompt-optimizer) | [Multi Provider](../topics/multi-provider.md#repo-linshenkx--prompt-optimizer) | [Local Models](../topics/local-models.md#repo-linshenkx--prompt-optimizer) | [Self Hosted](../topics/self-hosted.md#repo-linshenkx--prompt-optimizer)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop
+- **Ecosystems:** Ollama
+- **Best for:** People testing different prompts or model settings on one task
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 43,563
+
+**Key features**
+
+  - Refine prompts over multiple rounds
+  - Edit variable templates and message context
+  - Compare outputs in an arena
 
 <a id="repo-lmnr-ai--lmnr"></a>
 
@@ -236,6 +285,29 @@ A test and evaluation runner for agent skills that checks whether different agen
   - Supports deterministic checks and LLM rubric graders
   - Repeats trials for smoke, reliability, and regression testing
 
+<a id="repo-openai--evals"></a>
+
+## [OpenAI Evals](https://github.com/openai/evals)
+
+A Python framework and benchmark registry for evaluating language models and applications built on them.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-openai--evals)
+- **Topics:** [Evaluation](../topics/evaluation.md#repo-openai--evals) | [LLMs](../topics/llms.md#repo-openai--evals) | [Testing](../topics/testing.md#repo-openai--evals)
+- **Kind:** Framework
+- **Interfaces:** CLI, SDK
+- **Ecosystems:** None established
+- **Best for:** Developers turning representative tasks into repeatable model checks
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Unknown
+- **GitHub stars:** 19,875
+
+**Key features**
+
+  - Run registry evaluations
+  - Define custom evaluation logic
+  - Use private datasets for workload-specific cases
+
 <a id="repo-patoles--agent-flow"></a>
 
 ## [Agent Flow](https://github.com/patoles/agent-flow)
@@ -258,6 +330,29 @@ A real-time visualizer for Claude Code and Codex execution that displays detecte
   - Interactive live graph of agent execution, tool calls, branches, and return flows
   - Concurrent Claude Code and Codex session discovery with runtime filtering
   - Codex rollout tailing with tool calls, reasoning, and token-count display
+
+<a id="repo-pydantic--logfire"></a>
+
+## [Pydantic Logfire](https://github.com/pydantic/logfire)
+
+A Python instrumentation SDK built on OpenTelemetry for observing applications, including LLM and agent workloads.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-pydantic--logfire)
+- **Topics:** [Observability](../topics/observability.md#repo-pydantic--logfire) | [Tracing](../topics/tracing.md#repo-pydantic--logfire) | [LLMs](../topics/llms.md#repo-pydantic--logfire) | [AI Agents](../topics/ai-agents.md#repo-pydantic--logfire) | [Performance](../topics/performance.md#repo-pydantic--logfire)
+- **Kind:** Library
+- **Interfaces:** SDK, CLI
+- **Ecosystems:** None established
+- **Best for:** Python teams tracing requests and investigating application performance
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 4,584
+
+**Key features**
+
+  - Instrument common Python packages
+  - Inspect Python objects and event-loop telemetry
+  - Profile code and database queries
 
 <a id="repo-sunkenintime--which-ai"></a>
 

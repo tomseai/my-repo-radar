@@ -1,0 +1,63 @@
+schema_version: 3
+repository_id: github:bergside/typeui
+research:
+  state: complete
+  source_commit: efc5f21dff38692e4eaffc304fed465d7cb531e8
+  bundle_collected_at: 2026-12-12T09:05:58.811Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: frontend-and-ui
+  topics:
+    - design-systems
+    - frontend-development
+    - agent-skills
+    - mcp
+    - prompt-engineering
+  ecosystems:
+    - codex
+    - cline
+    - opencode
+    - openclaw
+    - hermes-agent
+project:
+  name: TypeUI
+  kind: skill-or-plugin
+  summary: A collection of design skills, prompts and MCP tooling for generating interfaces with coding agents.
+  best_for:
+    - Developers supplying design constraints to an agent before generating layouts
+key_features:
+  - Select design systems
+  - Retrieve layout prompts via MCP
+  - Install guidance on typography, spacing and contrast
+usage:
+  interfaces:
+    - agent-integration
+    - cli
+  installation:
+    - Agent plugin or TypeUI CLI
+  setup: low
+technology:
+  languages:
+    - TypeScript
+  notable_components:
+    - MCP
+license:
+  spdx: MIT
+  name: MIT License
+  notes: CLI and public registry only; do not assume Pro access.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v1.0.0
+  latest_release_at: 2026-06-01
+strengths:
+  - Reusable guidance can carry a consistent visual direction across prompts.
+caveats:
+  - The MIT grant covers the CLI and public registry; Pro content is a separate offering.
+sources:
+  - https://raw.githubusercontent.com/bergside/typeui/efc5f21dff38692e4eaffc304fed465d7cb531e8/README.md
+  - https://raw.githubusercontent.com/bergside/typeui/efc5f21dff38692e4eaffc304fed465d7cb531e8/LICENSE.md
+  - https://raw.githubusercontent.com/bergside/typeui/efc5f21dff38692e4eaffc304fed465d7cb531e8/package.json
+  - https://github.com/bergside/typeui/releases.atom
+  - https://github.com/bergside/typeui/releases/tag/v1.0.0

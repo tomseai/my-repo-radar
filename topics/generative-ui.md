@@ -2,13 +2,13 @@
 
 # Generative UI
 
-[Back to the main catalog](../README.md) | **9 repositories**
+[Back to the main catalog](../README.md) | **10 repositories**
 
 ## Primary categories represented
 
 - [Agent Workspaces](../categories/agent-workspaces.md) (1)
 - [Document and Media](../categories/document-and-media.md) (1)
-- [Frontend and UI](../categories/frontend-and-ui.md) (5)
+- [Frontend and UI](../categories/frontend-and-ui.md) (6)
 - [Learning and Reference](../categories/learning-and-reference.md) (2)
 
 <a id="repo-ag-ui-protocol--ag-ui"></a>
@@ -217,3 +217,26 @@ An Apache-2.0 collection of 100-plus runnable AI-agent, agent-skill, RAG, genera
   - Agent skills installable through skills.sh and intended for Claude Code, Codex, Cursor, and compatible agents
   - Starter agents designed as small API-key-driven examples alongside more advanced tool- and memory-oriented agents
   - Multi-agent, voice, always-on, autonomous-game, and standalone tool categories
+
+<a id="repo-thesysdev--openui"></a>
+
+## [OpenUI](https://github.com/thesysdev/openui)
+
+A generative UI framework that streams model-produced component descriptions into web and native renderers.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-thesysdev--openui)
+- **Topics:** [Generative UI](../topics/generative-ui.md#repo-thesysdev--openui) | [UI Components](../topics/ui-components.md#repo-thesysdev--openui) | [Frontend Development](../topics/frontend-development.md#repo-thesysdev--openui) | [Mobile Development](../topics/mobile-development.md#repo-thesysdev--openui) | [LLMs](../topics/llms.md#repo-thesysdev--openui)
+- **Kind:** Framework
+- **Interfaces:** SDK, CLI
+- **Ecosystems:** None established
+- **Best for:** Teams rendering structured model responses across several platforms
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 22,895
+
+**Key features**
+
+  - Define a component vocabulary
+  - Parse OpenUI Lang incrementally
+  - Render web, mobile or messaging interfaces

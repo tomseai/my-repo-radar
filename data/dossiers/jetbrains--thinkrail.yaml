@@ -1,0 +1,61 @@
+schema_version: 3
+repository_id: github:JetBrains/thinkrail
+research:
+  state: complete
+  source_commit: 4d39f639b4f6fc4383f73d64b67fe1d180aefea7
+  bundle_collected_at: 2026-12-12T09:06:11.337Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: agent-workspaces
+  topics:
+    - agent-development-environments
+    - worktrees
+    - parallel-agents
+    - spec-driven-development
+    - agent-skills
+  ecosystems:
+    - pi
+project:
+  name: ThinkRail
+  kind: application
+  summary: An agentic IDE built around Pi that isolates parallel work in Git worktrees and retains project specifications.
+  best_for:
+    - Developers running independent coding tasks against one repository
+key_features:
+  - Create branch-specific workspaces
+  - Retain project knowledge in a spec graph
+  - Extend the environment with skills and extensions
+usage:
+  interfaces:
+    - desktop
+    - cli
+    - ide
+  installation:
+    - Desktop installer or standalone CLI
+  setup: moderate
+technology:
+  languages:
+    - TypeScript
+  notable_components:
+    - Pi
+    - Git worktrees
+license:
+  spdx: Apache-2.0
+  name: Apache License 2.0
+  notes: null
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v0.5.0
+  latest_release_at: 2026-11-27
+strengths:
+  - Worktree isolation separates parallel edits while project guidance can be reused.
+caveats:
+  - Basic usage analytics are linked to an installation ID. The feed also contains 0.6.0 nightlies, excluded here.
+sources:
+  - https://raw.githubusercontent.com/JetBrains/thinkrail/4d39f639b4f6fc4383f73d64b67fe1d180aefea7/README.md
+  - https://raw.githubusercontent.com/JetBrains/thinkrail/4d39f639b4f6fc4383f73d64b67fe1d180aefea7/LICENSE
+  - https://raw.githubusercontent.com/JetBrains/thinkrail/4d39f639b4f6fc4383f73d64b67fe1d180aefea7/package.json
+  - https://github.com/JetBrains/thinkrail/releases.atom
+  - https://github.com/JetBrains/thinkrail/releases/tag/v0.5.0

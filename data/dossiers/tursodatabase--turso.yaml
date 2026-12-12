@@ -1,0 +1,58 @@
+schema_version: 3
+repository_id: github:tursodatabase/turso
+research:
+  state: complete
+  source_commit: 66a4f01b610c95259c269d14b873bbb9e3aae221
+  bundle_collected_at: 2026-12-12T09:06:28.973Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: data-and-processing
+  topics:
+    - databases
+    - local-first
+    - search
+    - backend-development
+  ecosystems: []
+project:
+  name: Turso Database
+  kind: library
+  summary: An embedded Rust SQL database with a SQLite-compatible frontend and an experimental Postgres frontend.
+  best_for:
+    - Application developers embedding a SQL engine in their own process
+key_features:
+  - Compile SQL to virtual-machine bytecode
+  - Work with SQLite files
+  - Run exact vector searches through the engine
+usage:
+  interfaces:
+    - sdk
+    - cli
+  installation:
+    - Install the Turso CLI or use a language binding
+  setup: moderate
+technology:
+  languages:
+    - Rust
+  notable_components:
+    - SQLite file format
+license:
+  spdx: MIT
+  name: MIT License
+  notes: null
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v0.8.4
+  latest_release_at: 2026-11-20
+strengths:
+  - Bindings expose the embedded engine to several languages.
+caveats:
+  - Postgres dialect and wire support are experimental. The 0.9 prereleases and Go binding tags are not stable engine releases.
+sources:
+  - https://raw.githubusercontent.com/tursodatabase/turso/66a4f01b610c95259c269d14b873bbb9e3aae221/README.md
+  - https://raw.githubusercontent.com/tursodatabase/turso/66a4f01b610c95259c269d14b873bbb9e3aae221/LICENSE.md
+  - https://raw.githubusercontent.com/tursodatabase/turso/66a4f01b610c95259c269d14b873bbb9e3aae221/Cargo.toml
+  - https://raw.githubusercontent.com/tursodatabase/turso/66a4f01b610c95259c269d14b873bbb9e3aae221/pyproject.toml
+  - https://github.com/tursodatabase/turso/releases.atom
+  - https://github.com/tursodatabase/turso/releases/tag/v0.8.4

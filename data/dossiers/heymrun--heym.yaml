@@ -1,0 +1,59 @@
+schema_version: 3
+repository_id: github:heymrun/heym
+research:
+  state: complete
+  source_commit: 9683850896c60a98e2402c197ba5920d4d0a7d19
+  bundle_collected_at: 2026-12-12T09:06:10.668Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: agent-workspaces
+  topics:
+    - agent-orchestration
+    - automation
+    - self-hosted
+    - evaluation
+    - mcp
+    - cost-management
+  ecosystems: []
+project:
+  name: Heym
+  kind: application
+  summary: A self-hosted visual runtime for coordinating agents and deterministic business workflows with approvals and retries.
+  best_for:
+    - Teams operating multi-step automations on their own infrastructure
+key_features:
+  - Compose agent and deterministic nodes
+  - Pause for approvals or retry steps
+  - Inspect run history and model costs
+usage:
+  interfaces:
+    - web
+    - agent-integration
+  installation:
+    - Docker Compose and Python 3
+  setup: high
+technology:
+  languages:
+    - Python
+  notable_components:
+    - PostgreSQL
+    - Docker Compose
+license:
+  spdx: null
+  name: MIT with Commons Clause
+  notes: The additional restriction on selling the software applies alongside MIT.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v0.0.182
+  latest_release_at: 2026-12-10
+strengths:
+  - Operators can inspect saved state alongside live execution.
+caveats:
+  - Deployment involves PostgreSQL, backend and frontend services. Commercial redistribution is subject to the Commons Clause.
+sources:
+  - https://raw.githubusercontent.com/heymrun/heym/9683850896c60a98e2402c197ba5920d4d0a7d19/README.md
+  - https://raw.githubusercontent.com/heymrun/heym/9683850896c60a98e2402c197ba5920d4d0a7d19/LICENSE
+  - https://github.com/heymrun/heym/releases.atom
+  - https://github.com/heymrun/heym/releases/tag/v0.0.182

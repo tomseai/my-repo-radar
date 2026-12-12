@@ -2,13 +2,13 @@
 
 # Agent Memory
 
-[Back to the main catalog](../README.md) | **34 repositories**
+[Back to the main catalog](../README.md) | **35 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (6)
 - [Agent Workspaces](../categories/agent-workspaces.md) (4)
-- [AI Assistants](../categories/ai-assistants.md) (6)
+- [AI Assistants](../categories/ai-assistants.md) (7)
 - [Coding Agents](../categories/coding-agents.md) (1)
 - [Context and Memory](../categories/context-and-memory.md) (13)
 - [Learning and Reference](../categories/learning-and-reference.md) (4)
@@ -679,6 +679,29 @@ An agent meta-harness for Claude Code and Codex that layers specialized agents, 
   - Specialized agents for coding, testing, security, and documentation
   - Swarm coordination with hierarchical, mesh, and adaptive topologies
   - Persistent HNSW-indexed AgentDB vector memory and self-learning components
+
+<a id="repo-shenseanchen--waku-agent"></a>
+
+## [Waku Agent](https://github.com/ShenSeanChen/waku-agent)
+
+A local-first personal assistant with a Python agent loop, SQLite memory and event-driven background operation.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-shenseanchen--waku-agent)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-shenseanchen--waku-agent) | [Agent Harnesses](../topics/agent-harnesses.md#repo-shenseanchen--waku-agent) | [Agent Memory](../topics/agent-memory.md#repo-shenseanchen--waku-agent) | [Local First](../topics/local-first.md#repo-shenseanchen--waku-agent) | [Evaluation](../topics/evaluation.md#repo-shenseanchen--waku-agent) | [Automation](../topics/automation.md#repo-shenseanchen--waku-agent)
+- **Kind:** Application
+- **Interfaces:** CLI
+- **Ecosystems:** None established
+- **Best for:** Developers customizing a personal assistant and inspecting what it remembers
+- **Languages:** Python
+- **License:** MIT core with hosted and brand exceptions
+- **Lifecycle:** Active
+- **GitHub stars:** 2,435
+
+**Key features**
+
+  - Gate memory writes
+  - Run deterministic and model-judged evaluations
+  - Wake on messages or timers
 
 <a id="repo-supermemoryai--supermemory"></a>
 

@@ -2,13 +2,14 @@
 
 # Agent Governance
 
-[Back to the main catalog](../README.md) | **9 repositories**
+[Back to the main catalog](../README.md) | **11 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (1)
 - [Agent Workflows](../categories/agent-workflows.md) (5)
 - [Agent Workspaces](../categories/agent-workspaces.md) (3)
+- [Security and Safety](../categories/security-and-safety.md) (2)
 
 <a id="repo-addyosmani--agent-skills"></a>
 
@@ -101,6 +102,52 @@ A self-hostable workspace for AI coworkers that connects built-in or external AG
   - Supports one computer per person and optional per-Bot containers, depending on deployment configuration
   - Evaluates policy and records an audit event before the action gateway executes an approved computer action
   - Supports human takeover for login and two-factor authentication
+
+<a id="repo-cygnux-labs--tracekit"></a>
+
+## [Tracekit](https://github.com/Cygnux-Labs/Tracekit)
+
+An agent audit toolkit that checks tool calls against policy and records signed evidence of execution.
+
+- **Category:** [Security and Safety](../categories/security-and-safety.md#repo-cygnux-labs--tracekit)
+- **Topics:** [Agent Governance](../topics/agent-governance.md#repo-cygnux-labs--tracekit) | [Policy Enforcement](../topics/policy-enforcement.md#repo-cygnux-labs--tracekit) | [Tracing](../topics/tracing.md#repo-cygnux-labs--tracekit) | [Security](../topics/security.md#repo-cygnux-labs--tracekit) | [AI Agents](../topics/ai-agents.md#repo-cygnux-labs--tracekit)
+- **Kind:** Application
+- **Interfaces:** CLI, Agent integration, SDK
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Teams needing reviewable records of agent actions
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 1,014
+
+**Key features**
+
+  - Review coding-agent sessions
+  - Request approval for flagged calls
+  - Verify signed records offline
+
+<a id="repo-failproofai--failproofai"></a>
+
+## [FailproofAI](https://github.com/FailproofAI/failproofai)
+
+A runtime policy and observability tool for finding agent failures and enforcing rules across harnesses.
+
+- **Category:** [Security and Safety](../categories/security-and-safety.md#repo-failproofai--failproofai)
+- **Topics:** [Policy Enforcement](../topics/policy-enforcement.md#repo-failproofai--failproofai) | [Agent Governance](../topics/agent-governance.md#repo-failproofai--failproofai) | [Agent Harnesses](../topics/agent-harnesses.md#repo-failproofai--failproofai) | [Observability](../topics/observability.md#repo-failproofai--failproofai) | [Tracing](../topics/tracing.md#repo-failproofai--failproofai)
+- **Kind:** Application
+- **Interfaces:** CLI, Agent integration, Web
+- **Ecosystems:** Claude Code, Codex, Cursor, OpenClaw, Hermes Agent
+- **Best for:** Teams applying common controls to unattended agents
+- **Languages:** TypeScript
+- **License:** MIT with Commons Clause
+- **Lifecycle:** Active
+- **GitHub stars:** 10,554
+
+**Key features**
+
+  - Capture execution history
+  - Inspect failures in a dashboard
+  - Apply shared rules through a policy API
 
 <a id="repo-levi-qiao--longgraph-skill"></a>
 

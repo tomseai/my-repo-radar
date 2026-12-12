@@ -1,0 +1,91 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-12T09:10:37.493Z
+  classification:
+    primary_category: backend-and-services
+    state: confirmed
+    topics:
+      - ecommerce
+      - backend-development
+      - payments
+      - api-development
+    technologies:
+      - typescript
+      - nodejs
+      - postgres
+    use_cases:
+      - build-backend-services
+      - build-web-applications
+  summary:
+    one_line: A modular commerce backend and framework for custom stores, marketplaces and order workflows with reusable cart and payment modules.
+    why_useful: A generated server and admin dashboard provide a starting point for custom storefronts.
+  evidence:
+    - claim: A modular commerce backend and framework for custom stores, marketplaces and order workflows with reusable cart and payment modules.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/medusajs/medusa/8324aabec6ed9befe10203d327111e259c263533/README.md
+      checked_at: 2026-12-12
+      confidence: high
+    - claim: Manage products and carts; Expose store and admin APIs; Extend commerce modules with workflows
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/medusajs/medusa/8324aabec6ed9befe10203d327111e259c263533/README.md
+      checked_at: 2026-12-12
+      confidence: high
+    - claim: Enterprise materials are identified separately in ENTERPRISE-LICENSE.md.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/medusajs/medusa/8324aabec6ed9befe10203d327111e259c263533/LICENSE
+      checked_at: 2026-12-12
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:medusajs/medusa
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2020-01-18T13:39:04Z
+    default_branch: develop
+    description: The world's most flexible commerce platform for agents and developers
+    disabled: false
+    fetched_at: 2026-12-12T09:05:32.297Z
+    fork: false
+    forks: 5622
+    homepage: https://medusajs.com
+    latest_release: null
+    license_spdx: NOASSERTION
+    open_issues: 153
+    primary_language: TypeScript
+    pushed_at: 2026-12-11T20:25:46Z
+    stars: 37685
+    topics:
+      - ai-coding
+      - ai-tools
+      - commerce
+      - e-commerce
+      - ecommerce
+      - framework
+      - javascript
+      - medusa
+      - nodejs
+      - react
+      - typescript
+    updated_at: 2026-12-12T08:54:28Z
+  sources:
+    - observed_at: 2026-12-05T21:23:44Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: MDEwOlJlcG9zaXRvcnkyMzQ3Mzk5NzY=
+  host: github.com
+  name: medusa
+  owner: medusajs
+  url: https://github.com/medusajs/medusa
+version: 1

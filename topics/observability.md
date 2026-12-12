@@ -2,20 +2,20 @@
 
 # Observability
 
-[Back to the main catalog](../README.md) | **40 repositories**
+[Back to the main catalog](../README.md) | **43 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (6)
 - [Agent Workflows](../categories/agent-workflows.md) (1)
-- [Agent Workspaces](../categories/agent-workspaces.md) (2)
+- [Agent Workspaces](../categories/agent-workspaces.md) (3)
 - [Automation and Tools](../categories/automation-and-tools.md) (1)
 - [Backend and Services](../categories/backend-and-services.md) (3)
 - [Developer Tooling](../categories/developer-tooling.md) (1)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (7)
-- [LLM Observability](../categories/llm-observability.md) (13)
+- [LLM Observability](../categories/llm-observability.md) (14)
 - [Model Access](../categories/model-access.md) (5)
-- [Security and Safety](../categories/security-and-safety.md) (1)
+- [Security and Safety](../categories/security-and-safety.md) (2)
 
 <a id="repo-adithya-s-k--gitvizz"></a>
 
@@ -108,6 +108,29 @@ A self-hosted monitoring application for Valkey and Redis that presents real-tim
   - Monitors Valkey and Redis with real-time views, slowlog analysis, audit trails, and metrics
   - Provides a NestJS/Fastify backend and React/Vite frontend
   - Ships an npx-installable CLI with an interactive connection and storage setup wizard
+
+<a id="repo-builderz-labs--mission-control"></a>
+
+## [Mission Control](https://github.com/builderz-labs/mission-control)
+
+A self-hosted operations dashboard for assigning tasks to agent runtimes and reviewing their runs and spend.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-builderz-labs--mission-control)
+- **Topics:** [Agent Orchestration](../topics/agent-orchestration.md#repo-builderz-labs--mission-control) | [Multi Agent](../topics/multi-agent.md#repo-builderz-labs--mission-control) | [Observability](../topics/observability.md#repo-builderz-labs--mission-control) | [Cost Management](../topics/cost-management.md#repo-builderz-labs--mission-control) | [Self Hosted](../topics/self-hosted.md#repo-builderz-labs--mission-control)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** OpenClaw, Claude Code, Codex
+- **Best for:** Operators coordinating several coding agents
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Experimental
+- **GitHub stars:** 6,569
+
+**Key features**
+
+  - Dispatch tasks
+  - Inspect failed runs
+  - Track spending in a SQLite-backed dashboard
 
 <a id="repo-ccusage--ccusage"></a>
 
@@ -292,6 +315,29 @@ An alpha React component library for exploring AI-agent traces as hierarchical t
   - Supplies a full TraceViewer with trace list, span tree, search, detail panel, and responsive layouts
   - Provides composable TraceList, TreeView, and DetailsView components for custom layouts
   - Normalizes OpenTelemetry and Langfuse data through adapters and shared trace types
+
+<a id="repo-failproofai--failproofai"></a>
+
+## [FailproofAI](https://github.com/FailproofAI/failproofai)
+
+A runtime policy and observability tool for finding agent failures and enforcing rules across harnesses.
+
+- **Category:** [Security and Safety](../categories/security-and-safety.md#repo-failproofai--failproofai)
+- **Topics:** [Policy Enforcement](../topics/policy-enforcement.md#repo-failproofai--failproofai) | [Agent Governance](../topics/agent-governance.md#repo-failproofai--failproofai) | [Agent Harnesses](../topics/agent-harnesses.md#repo-failproofai--failproofai) | [Observability](../topics/observability.md#repo-failproofai--failproofai) | [Tracing](../topics/tracing.md#repo-failproofai--failproofai)
+- **Kind:** Application
+- **Interfaces:** CLI, Agent integration, Web
+- **Ecosystems:** Claude Code, Codex, Cursor, OpenClaw, Hermes Agent
+- **Best for:** Teams applying common controls to unattended agents
+- **Languages:** TypeScript
+- **License:** MIT with Commons Clause
+- **Lifecycle:** Active
+- **GitHub stars:** 10,554
+
+**Key features**
+
+  - Capture execution history
+  - Inspect failures in a dashboard
+  - Apply shared rules through a policy API
 
 <a id="repo-gastownhall--gastown"></a>
 
@@ -706,6 +752,29 @@ A native Rust TUI network monitor for Windows that combines connection and bandw
   - Presents nine tabs for dashboards, connections, servers, packets, topology, alerts, firewall, devices, and networks
   - Resolves DNS names and fingerprints listening services and web technologies
   - Embeds GeoIP, server fingerprints, web signatures, and OUI vendor data
+
+<a id="repo-pydantic--logfire"></a>
+
+## [Pydantic Logfire](https://github.com/pydantic/logfire)
+
+A Python instrumentation SDK built on OpenTelemetry for observing applications, including LLM and agent workloads.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-pydantic--logfire)
+- **Topics:** [Observability](../topics/observability.md#repo-pydantic--logfire) | [Tracing](../topics/tracing.md#repo-pydantic--logfire) | [LLMs](../topics/llms.md#repo-pydantic--logfire) | [AI Agents](../topics/ai-agents.md#repo-pydantic--logfire) | [Performance](../topics/performance.md#repo-pydantic--logfire)
+- **Kind:** Library
+- **Interfaces:** SDK, CLI
+- **Ecosystems:** None established
+- **Best for:** Python teams tracing requests and investigating application performance
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 4,584
+
+**Key features**
+
+  - Instrument common Python packages
+  - Inspect Python objects and event-loop telemetry
+  - Profile code and database queries
 
 <a id="repo-rynfar--meridian"></a>
 

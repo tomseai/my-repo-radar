@@ -2,7 +2,7 @@
 
 # Coding Agents
 
-[Back to the main catalog](../README.md) | **114 repositories**
+[Back to the main catalog](../README.md) | **117 repositories**
 
 ## Primary categories represented
 
@@ -10,11 +10,11 @@
 - [Agent Workflows](../categories/agent-workflows.md) (27)
 - [Agent Workspaces](../categories/agent-workspaces.md) (28)
 - [Automation and Tools](../categories/automation-and-tools.md) (1)
-- [Coding Agents](../categories/coding-agents.md) (20)
+- [Coding Agents](../categories/coding-agents.md) (21)
 - [Context and Memory](../categories/context-and-memory.md) (10)
 - [Frontend and UI](../categories/frontend-and-ui.md) (4)
-- [Learning and Reference](../categories/learning-and-reference.md) (8)
-- [LLM Observability](../categories/llm-observability.md) (6)
+- [Learning and Reference](../categories/learning-and-reference.md) (9)
+- [LLM Observability](../categories/llm-observability.md) (7)
 - [Productivity and Content](../categories/productivity-and-content.md) (1)
 - [Security and Safety](../categories/security-and-safety.md) (4)
 - [Testing and Quality](../categories/testing-and-quality.md) (2)
@@ -1100,6 +1100,29 @@ A hands-on beginner course for GitHub Copilot CLI that uses a Python book collec
   - Runnable terminal examples and assignments in every chapter
   - A single Python book collection application used throughout the learning path
 
+<a id="repo-github--evals"></a>
+
+## [GitHub Copilot Evals](https://github.com/github/evals)
+
+A Copilot plugin for repeatable tests of custom agents, skills and local MCP tools with saved traces for comparing runs.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-github--evals)
+- **Topics:** [Evaluation](../topics/evaluation.md#repo-github--evals) | [Agent Skills](../topics/agent-skills.md#repo-github--evals) | [Coding Agents](../topics/coding-agents.md#repo-github--evals) | [MCP](../topics/mcp.md#repo-github--evals) | [Tracing](../topics/tracing.md#repo-github--evals)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** IDE, Agent integration, CLI
+- **Ecosystems:** GitHub Copilot
+- **Best for:** Teams checking Copilot customizations for regressions
+- **Languages:** Unknown
+- **License:** GitHub Limited Use Source License 1.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 37
+
+**Key features**
+
+  - Create checks from tasks
+  - Run evaluations locally
+  - Compare saved traces and expected versus observed results
+
 <a id="repo-github--spec-kit"></a>
 
 ## [Spec Kit](https://github.com/github/spec-kit)
@@ -2043,6 +2066,29 @@ A Rust command-line tool that compresses coding-agent command output and tracks 
   - Provides compact wrappers for files, Git and GitHub CLI, tests, builds, linters, containers, cloud, and data commands
   - Installs hooks, plugins, or rules for supported coding assistants to rewrite eligible shell commands automatically
 
+<a id="repo-ryanalberts--best-of-agent-harnesses"></a>
+
+## [Best of Agent Harnesses](https://github.com/RyanAlberts/best-of-Agent-Harnesses)
+
+A ranked directory of agent harnesses with selection guides, configuration templates and installable skills.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-ryanalberts--best-of-agent-harnesses)
+- **Topics:** [Agent Harnesses](../topics/agent-harnesses.md#repo-ryanalberts--best-of-agent-harnesses) | [Reference](../topics/reference.md#repo-ryanalberts--best-of-agent-harnesses) | [Agent Skills](../topics/agent-skills.md#repo-ryanalberts--best-of-agent-harnesses) | [MCP](../topics/mcp.md#repo-ryanalberts--best-of-agent-harnesses) | [Coding Agents](../topics/coding-agents.md#repo-ryanalberts--best-of-agent-harnesses)
+- **Kind:** Curated List
+- **Interfaces:** Agent integration
+- **Ecosystems:** None established
+- **Best for:** Developers shortlisting harnesses for a particular workflow
+- **Languages:** Python
+- **License:** CC BY-SA 4.0 collection and MIT skills
+- **Lifecycle:** Active
+- **GitHub stars:** 1,735
+
+**Key features**
+
+  - Compare tools by use case
+  - Adapt setup playbooks
+  - Query recommendations through MCP
+
 <a id="repo-samuelfaj--distill"></a>
 
 ## [Distill](https://github.com/samuelfaj/distill)
@@ -2525,6 +2571,29 @@ An agent-powered vulnerability-scanning CLI that combines matcher-based candidat
   - Fast regex matcher scans to find candidate code locations before AI investigation
   - AI-powered process and revalidate stages with Codex, Claude, or Pi backends
   - Resumable, append-only runs that preserve findings and analysis history
+
+<a id="repo-vercel-labs--fx"></a>
+
+## [fx](https://github.com/vercel-labs/fx)
+
+A terminal-oriented coding agent written in Zig with a reusable core for scripts, editors and JavaScript apps.
+
+- **Category:** [Coding Agents](../categories/coding-agents.md#repo-vercel-labs--fx)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-vercel-labs--fx) | [Agent Protocols](../topics/agent-protocols.md#repo-vercel-labs--fx) | [Context Engineering](../topics/context-engineering.md#repo-vercel-labs--fx) | [Automation](../topics/automation.md#repo-vercel-labs--fx)
+- **Kind:** Application
+- **Interfaces:** CLI, SDK, IDE
+- **Ecosystems:** None established
+- **Best for:** Developers embedding coding tasks into command-line and editor workflows
+- **Languages:** Zig
+- **License:** Apache-2.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 4,315
+
+**Key features**
+
+  - Run one-shot requests from scripts
+  - Resume sessions and compact older context
+  - Connect editors over ACP or embed libfx
 
 <a id="repo-vercel-labs--open-agents"></a>
 

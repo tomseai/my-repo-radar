@@ -2,26 +2,26 @@
 
 # AI Agents
 
-[Back to the main catalog](../README.md) | **161 repositories**
+[Back to the main catalog](../README.md) | **170 repositories**
 
 ## Primary categories represented
 
-- [Agent Frameworks](../categories/agent-frameworks.md) (19)
+- [Agent Frameworks](../categories/agent-frameworks.md) (20)
 - [Agent Workflows](../categories/agent-workflows.md) (9)
-- [Agent Workspaces](../categories/agent-workspaces.md) (26)
-- [AI Assistants](../categories/ai-assistants.md) (12)
-- [Automation and Tools](../categories/automation-and-tools.md) (9)
+- [Agent Workspaces](../categories/agent-workspaces.md) (27)
+- [AI Assistants](../categories/ai-assistants.md) (13)
+- [Automation and Tools](../categories/automation-and-tools.md) (10)
 - [Coding Agents](../categories/coding-agents.md) (11)
 - [Context and Memory](../categories/context-and-memory.md) (14)
 - [Data and Processing](../categories/data-and-processing.md) (2)
 - [Developer Tooling](../categories/developer-tooling.md) (2)
 - [Frontend and UI](../categories/frontend-and-ui.md) (6)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (3)
-- [Learning and Reference](../categories/learning-and-reference.md) (30)
-- [LLM Observability](../categories/llm-observability.md) (8)
+- [Learning and Reference](../categories/learning-and-reference.md) (33)
+- [LLM Observability](../categories/llm-observability.md) (9)
 - [Model Access](../categories/model-access.md) (1)
 - [Productivity and Content](../categories/productivity-and-content.md) (1)
-- [Security and Safety](../categories/security-and-safety.md) (4)
+- [Security and Safety](../categories/security-and-safety.md) (5)
 - [Testing and Quality](../categories/testing-and-quality.md) (4)
 
 <a id="repo-777genius--agent-teams-ai"></a>
@@ -161,6 +161,29 @@ An open event-based protocol and reference implementation for connecting AI-agen
   - Standard agent event types and compatible inputs for agent-human interaction
   - Streaming chat, bidirectional state synchronization, and context enrichment
   - Generative UI, structured messages, frontend tools, and human-in-the-loop flows
+
+<a id="repo-agenta-ai--agenta"></a>
+
+## [Agenta](https://github.com/Agenta-AI/agenta)
+
+A shared workspace for building specialized agents through conversation and running recurring team tasks.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-agenta-ai--agenta)
+- **Topics:** [Agent Orchestration](../topics/agent-orchestration.md#repo-agenta-ai--agenta) | [AI Agents](../topics/ai-agents.md#repo-agenta-ai--agenta) | [Automation](../topics/automation.md#repo-agenta-ai--agenta) | [Self Hosted](../topics/self-hosted.md#repo-agenta-ai--agenta) | [Multi Provider](../topics/multi-provider.md#repo-agenta-ai--agenta) | [Local Models](../topics/local-models.md#repo-agenta-ai--agenta)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** Ollama
+- **Best for:** Teams automating work across messaging and business apps
+- **Languages:** TypeScript, Python
+- **License:** MIT core with separate terms
+- **Lifecycle:** Active
+- **GitHub stars:** 4,992
+
+**Key features**
+
+  - Connect apps and refine instructions through feedback
+  - Trigger runs on schedules or app events
+  - Inspect run history and resume a session
 
 <a id="repo-agentscope-ai--agentscope"></a>
 
@@ -944,6 +967,29 @@ An open-source CopilotKit and AG-UI chat application that can answer with text, 
   - Registers agent-rendered React components, browser-side tools, tool renderers, and human-in-the-loop UI
   - Runs a Next.js frontend with a Python FastAPI/LangGraph agent service
 
+<a id="repo-cygnux-labs--tracekit"></a>
+
+## [Tracekit](https://github.com/Cygnux-Labs/Tracekit)
+
+An agent audit toolkit that checks tool calls against policy and records signed evidence of execution.
+
+- **Category:** [Security and Safety](../categories/security-and-safety.md#repo-cygnux-labs--tracekit)
+- **Topics:** [Agent Governance](../topics/agent-governance.md#repo-cygnux-labs--tracekit) | [Policy Enforcement](../topics/policy-enforcement.md#repo-cygnux-labs--tracekit) | [Tracing](../topics/tracing.md#repo-cygnux-labs--tracekit) | [Security](../topics/security.md#repo-cygnux-labs--tracekit) | [AI Agents](../topics/ai-agents.md#repo-cygnux-labs--tracekit)
+- **Kind:** Application
+- **Interfaces:** CLI, Agent integration, SDK
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Teams needing reviewable records of agent actions
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 1,014
+
+**Key features**
+
+  - Review coding-agent sessions
+  - Request approval for flagged calls
+  - Verify signed records offline
+
 <a id="repo-dair-ai--prompt-engineering-guide"></a>
 
 ## [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide)
@@ -1196,6 +1242,29 @@ An alpha React component library for exploring AI-agent traces as hierarchical t
   - Supplies a full TraceViewer with trace list, span tree, search, detail panel, and responsive layouts
   - Provides composable TraceList, TreeView, and DetailsView components for custom layouts
   - Normalizes OpenTelemetry and Langfuse data through adapters and shared trace types
+
+<a id="repo-evoiz--agentic-design-patterns"></a>
+
+## [Agentic Design Patterns](https://github.com/evoiz/Agentic-Design-Patterns)
+
+A reading and notebook collection accompanying Antonio Gulli’s guide to patterns for building agents.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-evoiz--agentic-design-patterns)
+- **Topics:** [Learning](../topics/learning.md#repo-evoiz--agentic-design-patterns) | [Tutorials](../topics/tutorials.md#repo-evoiz--agentic-design-patterns) | [AI Agents](../topics/ai-agents.md#repo-evoiz--agentic-design-patterns) | [Prompt Engineering](../topics/prompt-engineering.md#repo-evoiz--agentic-design-patterns) | [Agent Orchestration](../topics/agent-orchestration.md#repo-evoiz--agentic-design-patterns)
+- **Kind:** Guide
+- **Interfaces:** None established
+- **Ecosystems:** None established
+- **Best for:** Readers exploring agent design through chapter exercises
+- **Languages:** Python, Jupyter Notebook
+- **License:** Book rights reserved; examples described as MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 4,243
+
+**Key features**
+
+  - Read the collected book
+  - Try prompt chaining examples
+  - Explore chapter and appendix notebooks
 
 <a id="repo-firecrawl--firecrawl"></a>
 
@@ -1933,6 +2002,29 @@ A low-level Python framework for building, managing, and deploying long-running 
   - Human-in-the-loop interrupts for inspecting and modifying agent state during execution
   - Short-term working memory and long-term persistent memory patterns
 
+<a id="repo-langflow-ai--langflow"></a>
+
+## [Langflow](https://github.com/langflow-ai/langflow)
+
+A visual builder for composing Python-based agent flows and publishing them as APIs or MCP tools after testing them in a playground.
+
+- **Category:** [Agent Frameworks](../categories/agent-frameworks.md#repo-langflow-ai--langflow)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-langflow-ai--langflow) | [Multi Agent](../topics/multi-agent.md#repo-langflow-ai--langflow) | [Agent Orchestration](../topics/agent-orchestration.md#repo-langflow-ai--langflow) | [MCP](../topics/mcp.md#repo-langflow-ai--langflow) | [Self Hosted](../topics/self-hosted.md#repo-langflow-ai--langflow) | [LLMs](../topics/llms.md#repo-langflow-ai--langflow)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop, API, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Teams prototyping workflows before exposing them to other applications
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 157,235
+
+**Key features**
+
+  - Customize components in Python
+  - Step through flows in a playground
+  - Export JSON or serve flows over an API
+
 <a id="repo-langroid--langroid"></a>
 
 ## [Langroid](https://github.com/langroid/langroid)
@@ -2462,6 +2554,29 @@ Docker Compose template for a self-hosted n8n environment with Ollama, Qdrant, a
   - Includes Ollama and an initialization service that pulls the Llama 3.2 model.
   - Includes Qdrant as a persistent vector store exposed on its API port.
 
+<a id="repo-nanobrowser--nanobrowser"></a>
+
+## [Nanobrowser](https://github.com/nanobrowser/nanobrowser)
+
+A browser extension that carries out natural-language tasks in the current signed-in browser session.
+
+- **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-nanobrowser--nanobrowser)
+- **Topics:** [Browser Automation](../topics/browser-automation.md#repo-nanobrowser--nanobrowser) | [AI Agents](../topics/ai-agents.md#repo-nanobrowser--nanobrowser) | [Local Models](../topics/local-models.md#repo-nanobrowser--nanobrowser) | [Multi Provider](../topics/multi-provider.md#repo-nanobrowser--nanobrowser)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Web
+- **Ecosystems:** Ollama
+- **Best for:** People automating multi-tab tasks in Chrome or Edge
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 14,534
+
+**Key features**
+
+  - Read and navigate pages from a side panel
+  - Request confirmation for consequential actions
+  - Save results as CSV or Markdown
+
 <a id="repo-nanocoai--nanoclaw"></a>
 
 ## [NanoClaw](https://github.com/nanocoai/nanoclaw)
@@ -2668,6 +2783,29 @@ A coding-agent plugin and methodology built from composable skills and bootstrap
   - Provides skills for brainstorming, planning, test-driven development, debugging, review, and Git worktrees
   - Defines a staged workflow from approved design through implementation and branch completion
   - Documents installation for Claude Code, Codex, Cursor, Devin CLI, Gemini CLI, Grok Build CLI, Hermes Agent, OpenCode, Pi, and other agent harnesses
+
+<a id="repo-ombharatiya--ai-system-design-guide"></a>
+
+## [AI System Design Guide](https://github.com/ombharatiya/ai-system-design-guide)
+
+A study guide to production AI architecture, retrieval, model evaluation and system design interviews.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-ombharatiya--ai-system-design-guide)
+- **Topics:** [Learning](../topics/learning.md#repo-ombharatiya--ai-system-design-guide) | [Reference](../topics/reference.md#repo-ombharatiya--ai-system-design-guide) | [LLMs](../topics/llms.md#repo-ombharatiya--ai-system-design-guide) | [AI Agents](../topics/ai-agents.md#repo-ombharatiya--ai-system-design-guide) | [Evaluation](../topics/evaluation.md#repo-ombharatiya--ai-system-design-guide) | [MCP](../topics/mcp.md#repo-ombharatiya--ai-system-design-guide) | [Agent Protocols](../topics/agent-protocols.md#repo-ombharatiya--ai-system-design-guide)
+- **Kind:** Guide
+- **Interfaces:** None established
+- **Ecosystems:** None established
+- **Best for:** Engineers preparing for architecture interviews or comparing system designs
+- **Languages:** Unknown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 4,976
+
+**Key features**
+
+  - Browse a question bank
+  - Study retrieval and agent architectures
+  - Follow case studies on production trade-offs
 
 <a id="repo-omnigent-ai--omnigent"></a>
 
@@ -2922,6 +3060,29 @@ An open-source workspace for running coding agents in parallel with separate Git
   - Supports local, cloud, and remote-machine workspaces
   - Exposes workflow controls through a CLI, MCP server, and skills
 
+<a id="repo-patchy631--ai-engineering-hub"></a>
+
+## [AI Engineering Hub](https://github.com/patchy631/ai-engineering-hub)
+
+A collection of practical AI tutorials and example projects covering retrieval, fine-tuning and agent applications.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-patchy631--ai-engineering-hub)
+- **Topics:** [Learning](../topics/learning.md#repo-patchy631--ai-engineering-hub) | [Tutorials](../topics/tutorials.md#repo-patchy631--ai-engineering-hub) | [LLMs](../topics/llms.md#repo-patchy631--ai-engineering-hub) | [AI Agents](../topics/ai-agents.md#repo-patchy631--ai-engineering-hub) | [MCP](../topics/mcp.md#repo-patchy631--ai-engineering-hub) | [Local Models](../topics/local-models.md#repo-patchy631--ai-engineering-hub) | [Machine Learning](../topics/machine-learning.md#repo-patchy631--ai-engineering-hub)
+- **Kind:** Guide
+- **Interfaces:** None established
+- **Ecosystems:** Ollama
+- **Best for:** Developers learning by adapting runnable examples
+- **Languages:** Python, Jupyter Notebook
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 42,366
+
+**Key features**
+
+  - Browse projects by difficulty
+  - Study retrieval with LlamaIndex and Ollama
+  - Explore fine-tuning and MCP examples
+
 <a id="repo-patoles--agent-flow"></a>
 
 ## [Agent Flow](https://github.com/patoles/agent-flow)
@@ -3037,6 +3198,29 @@ A FastAPI-based memory service for stateful agents that stores interactions, pro
   - Runs background reasoning to create conclusions, representations, summaries, and peer cards
   - Provides context retrieval, hybrid search, low-latency representations, and a natural-language chat endpoint
 
+<a id="repo-pydantic--logfire"></a>
+
+## [Pydantic Logfire](https://github.com/pydantic/logfire)
+
+A Python instrumentation SDK built on OpenTelemetry for observing applications, including LLM and agent workloads.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-pydantic--logfire)
+- **Topics:** [Observability](../topics/observability.md#repo-pydantic--logfire) | [Tracing](../topics/tracing.md#repo-pydantic--logfire) | [LLMs](../topics/llms.md#repo-pydantic--logfire) | [AI Agents](../topics/ai-agents.md#repo-pydantic--logfire) | [Performance](../topics/performance.md#repo-pydantic--logfire)
+- **Kind:** Library
+- **Interfaces:** SDK, CLI
+- **Ecosystems:** None established
+- **Best for:** Python teams tracing requests and investigating application performance
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 4,584
+
+**Key features**
+
+  - Instrument common Python packages
+  - Inspect Python objects and event-loop telemetry
+  - Profile code and database queries
+
 <a id="repo-rohitg00--agentmemory"></a>
 
 ## [agentmemory](https://github.com/rohitg00/agentmemory)
@@ -3128,6 +3312,29 @@ A terminal coding-agent harness that assigns planning, delegated coding work, an
   - Configures a required main model, an optional worker model, and a utility model
   - Lets the main model specify and review work delegated to the worker
   - Uses the utility tier for extraction, summarization, and context compression
+
+<a id="repo-shenseanchen--waku-agent"></a>
+
+## [Waku Agent](https://github.com/ShenSeanChen/waku-agent)
+
+A local-first personal assistant with a Python agent loop, SQLite memory and event-driven background operation.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-shenseanchen--waku-agent)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-shenseanchen--waku-agent) | [Agent Harnesses](../topics/agent-harnesses.md#repo-shenseanchen--waku-agent) | [Agent Memory](../topics/agent-memory.md#repo-shenseanchen--waku-agent) | [Local First](../topics/local-first.md#repo-shenseanchen--waku-agent) | [Evaluation](../topics/evaluation.md#repo-shenseanchen--waku-agent) | [Automation](../topics/automation.md#repo-shenseanchen--waku-agent)
+- **Kind:** Application
+- **Interfaces:** CLI
+- **Ecosystems:** None established
+- **Best for:** Developers customizing a personal assistant and inspecting what it remembers
+- **Languages:** Python
+- **License:** MIT core with hosted and brand exceptions
+- **Lifecycle:** Active
+- **GitHub stars:** 2,435
+
+**Key features**
+
+  - Gate memory writes
+  - Run deterministic and model-judged evaluations
+  - Wake on messages or timers
 
 <a id="repo-shep-ai--shep"></a>
 

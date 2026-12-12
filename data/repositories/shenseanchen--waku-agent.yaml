@@ -1,0 +1,96 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-12T09:10:37.493Z
+  classification:
+    primary_category: ai-assistants
+    state: confirmed
+    topics:
+      - ai-agents
+      - agent-harnesses
+      - agent-memory
+      - local-first
+      - evaluation
+      - automation
+    technologies:
+      - python
+      - sqlite
+    use_cases:
+      - run-personal-or-team-tools
+      - build-ai-products
+  summary:
+    one_line: A local-first personal assistant with a Python agent loop, SQLite memory and event-driven background operation.
+    why_useful: The local memory database and agent loop can be inspected together.
+  evidence:
+    - claim: A local-first personal assistant with a Python agent loop, SQLite memory and event-driven background operation.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/ShenSeanChen/waku-agent/a59bbc4d350715a6acf6363352ef7215fa047acb/README.md
+      checked_at: 2026-12-12
+      confidence: high
+    - claim: Gate memory writes; Run deterministic and model-judged evaluations; Wake on messages or timers
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/ShenSeanChen/waku-agent/a59bbc4d350715a6acf6363352ef7215fa047acb/README.md
+      checked_at: 2026-12-12
+      confidence: high
+    - claim: Hosted code is under Elastic License 2.0 and brand assets are separately controlled.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/ShenSeanChen/waku-agent/a59bbc4d350715a6acf6363352ef7215fa047acb/README.md
+      checked_at: 2026-12-12
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:ShenSeanChen/waku-agent
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2026-07-10T12:20:50Z
+    default_branch: main
+    description: "Waku Agent is an open-source AI agent harness you own: loop, memory, evals, and an always-on layer (event inbox, timers, approvals, outbox), in code that stays readable."
+    disabled: false
+    fetched_at: 2026-12-12T09:05:32.297Z
+    fork: false
+    forks: 488
+    homepage: https://waku.one/gh
+    latest_release: null
+    license_spdx: MIT
+    open_issues: 45
+    primary_language: Python
+    pushed_at: 2026-12-11T02:04:04Z
+    stars: 2435
+    topics:
+      - agent-framework
+      - agent-harness
+      - ai-agent
+      - ai-assistant
+      - always-on-agent
+      - claude
+      - evals
+      - llm
+      - llmops
+      - local-first
+      - openai
+      - personal-assistant
+      - python
+      - slack-bot
+      - sqlite
+    updated_at: 2026-12-12T08:10:36Z
+  sources:
+    - observed_at: 2026-12-06T11:33:06Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: R_kgDOTUaVmQ
+  host: github.com
+  name: waku-agent
+  owner: ShenSeanChen
+  url: https://github.com/ShenSeanChen/waku-agent
+version: 1

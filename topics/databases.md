@@ -2,12 +2,12 @@
 
 # Databases
 
-[Back to the main catalog](../README.md) | **10 repositories**
+[Back to the main catalog](../README.md) | **11 repositories**
 
 ## Primary categories represented
 
 - [Context and Memory](../categories/context-and-memory.md) (2)
-- [Data and Processing](../categories/data-and-processing.md) (4)
+- [Data and Processing](../categories/data-and-processing.md) (5)
 - [Developer Tooling](../categories/developer-tooling.md) (1)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (1)
 - [Learning and Reference](../categories/learning-and-reference.md) (2)
@@ -241,3 +241,26 @@ An interactive CLI that scaffolds modular, type-safe full-stack Next.js applicat
   - Published Node.js CLI package with a create-t3-app executable
   - Base template built on Next.js, React, TypeScript, Zod, and environment validation
   - Optional tRPC, Tailwind CSS, Prisma, Drizzle ORM, and database client integrations
+
+<a id="repo-tursodatabase--turso"></a>
+
+## [Turso Database](https://github.com/tursodatabase/turso)
+
+An embedded Rust SQL database with a SQLite-compatible frontend and an experimental Postgres frontend.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-tursodatabase--turso)
+- **Topics:** [Databases](../topics/databases.md#repo-tursodatabase--turso) | [Local First](../topics/local-first.md#repo-tursodatabase--turso) | [Search](../topics/search.md#repo-tursodatabase--turso) | [Backend Development](../topics/backend-development.md#repo-tursodatabase--turso)
+- **Kind:** Library
+- **Interfaces:** SDK, CLI
+- **Ecosystems:** None established
+- **Best for:** Application developers embedding a SQL engine in their own process
+- **Languages:** Rust
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 25,536
+
+**Key features**
+
+  - Compile SQL to virtual-machine bytecode
+  - Work with SQLite files
+  - Run exact vector searches through the engine

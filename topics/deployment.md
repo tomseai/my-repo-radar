@@ -2,14 +2,14 @@
 
 # Deployment
 
-[Back to the main catalog](../README.md) | **8 repositories**
+[Back to the main catalog](../README.md) | **9 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (1)
 - [Backend and Services](../categories/backend-and-services.md) (1)
 - [Data and Processing](../categories/data-and-processing.md) (1)
-- [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (4)
+- [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (5)
 - [Learning and Reference](../categories/learning-and-reference.md) (1)
 
 <a id="repo-alchemy-run--alchemy"></a>
@@ -195,3 +195,26 @@ An open-source durable execution platform for TypeScript AI agents and workflows
   - Runs long-lived tasks with durability, retries, queues, concurrency, and idempotency
   - Supports human-in-the-loop waits, schedules, realtime updates, and streaming
   - Provides logs, tracing, observability, environments, and deployment tooling
+
+<a id="repo-voidzero-dev--void"></a>
+
+## [Void](https://github.com/voidzero-dev/void)
+
+A Vite-based SDK and deployment toolkit for building full-stack applications on Cloudflare Workers with resource provisioning and rollback support.
+
+- **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-voidzero-dev--void)
+- **Topics:** [Deployment](../topics/deployment.md#repo-voidzero-dev--void) | [Cloud](../topics/cloud.md#repo-voidzero-dev--void) | [Backend Development](../topics/backend-development.md#repo-voidzero-dev--void) | [Frontend Development](../topics/frontend-development.md#repo-voidzero-dev--void) | [DevOps](../topics/devops.md#repo-voidzero-dev--void)
+- **Kind:** Framework
+- **Interfaces:** CLI, SDK, Web
+- **Ecosystems:** None established
+- **Best for:** Teams deploying typed web applications and managing shared Cloudflare environments
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 770
+
+**Key features**
+
+  - Define file-based API routes
+  - Provision resources and apply migrations
+  - Inspect logs and roll back deployments

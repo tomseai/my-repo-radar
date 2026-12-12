@@ -1,0 +1,65 @@
+schema_version: 3
+repository_id: github:FailproofAI/failproofai
+research:
+  state: complete
+  source_commit: 0bd37dea0aa377249c8b6f16d50210cb93ea66fd
+  bundle_collected_at: 2026-12-12T09:06:08.506Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: security-and-safety
+  topics:
+    - policy-enforcement
+    - agent-governance
+    - agent-harnesses
+    - observability
+    - tracing
+  ecosystems:
+    - claude-code
+    - codex
+    - cursor
+    - openclaw
+    - hermes-agent
+project:
+  name: FailproofAI
+  kind: application
+  summary: A runtime policy and observability tool for finding agent failures and enforcing rules across harnesses.
+  best_for:
+    - Teams applying common controls to unattended agents
+key_features:
+  - Capture execution history
+  - Inspect failures in a dashboard
+  - Apply shared rules through a policy API
+usage:
+  interfaces:
+    - cli
+    - agent-integration
+    - web
+  installation:
+    - npm CLI and harness connection
+  setup: moderate
+technology:
+  languages:
+    - TypeScript
+  notable_components:
+    - Rust policy daemon
+license:
+  spdx: null
+  name: MIT with Commons Clause
+  notes: The additional condition restricts selling the software; not plain MIT.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v1.0.20
+  latest_release_at: 2026-12-03
+strengths:
+  - One policy model spans several coding-agent hosts.
+caveats:
+  - The documented onboarding connects to Failproof Cloud. Review the Commons Clause before offering it commercially.
+sources:
+  - https://raw.githubusercontent.com/FailproofAI/failproofai/0bd37dea0aa377249c8b6f16d50210cb93ea66fd/README.md
+  - https://raw.githubusercontent.com/FailproofAI/failproofai/0bd37dea0aa377249c8b6f16d50210cb93ea66fd/LICENSE
+  - https://raw.githubusercontent.com/FailproofAI/failproofai/0bd37dea0aa377249c8b6f16d50210cb93ea66fd/Cargo.toml
+  - https://raw.githubusercontent.com/FailproofAI/failproofai/0bd37dea0aa377249c8b6f16d50210cb93ea66fd/package.json
+  - https://github.com/FailproofAI/failproofai/releases.atom
+  - https://github.com/FailproofAI/failproofai/releases/tag/v1.0.20

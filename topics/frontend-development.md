@@ -2,7 +2,7 @@
 
 # Frontend Development
 
-[Back to the main catalog](../README.md) | **39 repositories**
+[Back to the main catalog](../README.md) | **43 repositories**
 
 ## Primary categories represented
 
@@ -11,7 +11,8 @@
 - [Context and Memory](../categories/context-and-memory.md) (1)
 - [Data and Processing](../categories/data-and-processing.md) (2)
 - [Developer Tooling](../categories/developer-tooling.md) (5)
-- [Frontend and UI](../categories/frontend-and-ui.md) (24)
+- [Frontend and UI](../categories/frontend-and-ui.md) (27)
+- [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (1)
 - [Learning and Reference](../categories/learning-and-reference.md) (2)
 - [LLM Observability](../categories/llm-observability.md) (1)
 - [Productivity and Content](../categories/productivity-and-content.md) (1)
@@ -62,6 +63,29 @@ A React visual-feedback library that lets users annotate page elements and copy 
   - Click-to-annotate elements with automatic selector identification
   - Text, multi-element, and area annotations, including open shadow roots and same-origin iframes
   - Pauses supported CSS animations, Web Animations, and videos to capture interface states
+
+<a id="repo-bergside--typeui"></a>
+
+## [TypeUI](https://github.com/bergside/typeui)
+
+A collection of design skills, prompts and MCP tooling for generating interfaces with coding agents.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-bergside--typeui)
+- **Topics:** [Design Systems](../topics/design-systems.md#repo-bergside--typeui) | [Frontend Development](../topics/frontend-development.md#repo-bergside--typeui) | [Agent Skills](../topics/agent-skills.md#repo-bergside--typeui) | [MCP](../topics/mcp.md#repo-bergside--typeui) | [Prompt Engineering](../topics/prompt-engineering.md#repo-bergside--typeui)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI
+- **Ecosystems:** Codex, Cline, OpenCode, OpenClaw, Hermes Agent
+- **Best for:** Developers supplying design constraints to an agent before generating layouts
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 2,308
+
+**Key features**
+
+  - Select design systems
+  - Retrieve layout prompts via MCP
+  - Install guidance on typography, spacing and contrast
 
 <a id="repo-blueedgetechno--win11react"></a>
 
@@ -753,6 +777,29 @@ An interactive CLI that scaffolds modular, type-safe full-stack Next.js applicat
   - Base template built on Next.js, React, TypeScript, Zod, and environment validation
   - Optional tRPC, Tailwind CSS, Prisma, Drizzle ORM, and database client integrations
 
+<a id="repo-tanstack--redact"></a>
+
+## [Redact](https://github.com/TanStack/redact)
+
+An alternative React runtime that keeps the component and hook model while using synchronous rendering.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-tanstack--redact)
+- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-tanstack--redact) | [Web](../topics/web.md#repo-tanstack--redact) | [Performance](../topics/performance.md#repo-tanstack--redact)
+- **Kind:** Library
+- **Interfaces:** SDK
+- **Ecosystems:** None established
+- **Best for:** React developers evaluating client bundle and rendering trade-offs
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 646
+
+**Key features**
+
+  - Reuse existing component imports
+  - Integrate with Vite or TanStack Start
+  - Compare client rendering with native React in Next.js examples
+
 <a id="repo-thedaviddias--front-end-checklist"></a>
 
 ## [Front-End Checklist](https://github.com/thedaviddias/Front-End-Checklist)
@@ -775,6 +822,29 @@ A front-end quality system containing 386 prioritized rules across eleven catego
   - 386 English rules organized into eleven active front-end quality categories
   - Priority labels for critical, high, medium, and low-impact findings
   - Hosted MCP server with tools to review code, audit public URLs, search rules, and retrieve workflows
+
+<a id="repo-thesysdev--openui"></a>
+
+## [OpenUI](https://github.com/thesysdev/openui)
+
+A generative UI framework that streams model-produced component descriptions into web and native renderers.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-thesysdev--openui)
+- **Topics:** [Generative UI](../topics/generative-ui.md#repo-thesysdev--openui) | [UI Components](../topics/ui-components.md#repo-thesysdev--openui) | [Frontend Development](../topics/frontend-development.md#repo-thesysdev--openui) | [Mobile Development](../topics/mobile-development.md#repo-thesysdev--openui) | [LLMs](../topics/llms.md#repo-thesysdev--openui)
+- **Kind:** Framework
+- **Interfaces:** SDK, CLI
+- **Ecosystems:** None established
+- **Best for:** Teams rendering structured model responses across several platforms
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 22,895
+
+**Key features**
+
+  - Define a component vocabulary
+  - Parse OpenUI Lang incrementally
+  - Render web, mobile or messaging interfaces
 
 <a id="repo-typescript-cheatsheets--react"></a>
 
@@ -890,6 +960,29 @@ A frontend development server and production build tool that provides fast itera
   - Provides a development server that enhances native ES modules.
   - Supports fast Hot Module Replacement during development.
   - Builds optimized static production assets with Rolldown.
+
+<a id="repo-voidzero-dev--void"></a>
+
+## [Void](https://github.com/voidzero-dev/void)
+
+A Vite-based SDK and deployment toolkit for building full-stack applications on Cloudflare Workers with resource provisioning and rollback support.
+
+- **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-voidzero-dev--void)
+- **Topics:** [Deployment](../topics/deployment.md#repo-voidzero-dev--void) | [Cloud](../topics/cloud.md#repo-voidzero-dev--void) | [Backend Development](../topics/backend-development.md#repo-voidzero-dev--void) | [Frontend Development](../topics/frontend-development.md#repo-voidzero-dev--void) | [DevOps](../topics/devops.md#repo-voidzero-dev--void)
+- **Kind:** Framework
+- **Interfaces:** CLI, SDK, Web
+- **Ecosystems:** None established
+- **Best for:** Teams deploying typed web applications and managing shared Cloudflare environments
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 770
+
+**Key features**
+
+  - Define file-based API routes
+  - Provision resources and apply migrations
+  - Inspect logs and roll back deployments
 
 <a id="repo-yjs--yjs"></a>
 

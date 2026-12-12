@@ -1,0 +1,55 @@
+schema_version: 3
+repository_id: github:RyanAlberts/best-of-Agent-Harnesses
+research:
+  state: complete
+  source_commit: 09714c687427e6c9a7325db2faae2245071a6f17
+  bundle_collected_at: 2026-12-12T09:06:21.952Z
+  researched_at: 2026-12-12T09:10:37.493Z
+  confidence: high
+classification:
+  primary_category: learning-and-reference
+  topics:
+    - agent-harnesses
+    - reference
+    - agent-skills
+    - mcp
+    - coding-agents
+  ecosystems: []
+project:
+  name: Best of Agent Harnesses
+  kind: curated-list
+  summary: A ranked directory of agent harnesses with selection guides, configuration templates and installable skills.
+  best_for:
+    - Developers shortlisting harnesses for a particular workflow
+key_features:
+  - Compare tools by use case
+  - Adapt setup playbooks
+  - Query recommendations through MCP
+usage:
+  interfaces:
+    - agent-integration
+  installation:
+    - Read the directory or connect its MCP server
+  setup: low
+technology:
+  languages:
+    - Python
+  notable_components:
+    - MCP
+license:
+  spdx: null
+  name: CC BY-SA 4.0 collection and MIT skills
+  notes: The collection requires attribution and share-alike; skills are separately MIT-licensed.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: null
+  latest_release_at: null
+strengths:
+  - Readers and agents can consult the same collection.
+caveats:
+  - Rankings are selection aids, not quality guarantees. Weekly digest releases describe list changes, not software versions.
+sources:
+  - https://raw.githubusercontent.com/RyanAlberts/best-of-Agent-Harnesses/09714c687427e6c9a7325db2faae2245071a6f17/README.md
+  - https://raw.githubusercontent.com/RyanAlberts/best-of-Agent-Harnesses/09714c687427e6c9a7325db2faae2245071a6f17/LICENSE
+  - https://github.com/RyanAlberts/best-of-Agent-Harnesses/releases.atom
