@@ -14,7 +14,9 @@ classification:
     - ai-agents
     - prompt-engineering
     - agent-orchestration
-  ecosystems: []
+  ecosystems:
+    - langchain
+    - langgraph
 project:
   name: Agentic Design Patterns
   kind: guide

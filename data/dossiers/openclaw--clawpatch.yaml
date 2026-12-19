@@ -15,7 +15,12 @@ classification:
     - automation
     - testing
     - open-source
-  ecosystems: []
+  ecosystems:
+    - codex
+    - claude-code
+    - opencode
+    - pi
+    - cursor
 project:
   name: Clawpatch
   kind: application
@@ -53,8 +58,8 @@ license:
 status:
   lifecycle: experimental
   archived: false
-  latest_release: v0.8.4
-  latest_release_at: 2026-10-21
+  latest_release: v0.8.5
+  latest_release_at: 2026-12-05
 strengths:
   - Review state, feature records, findings, and patch attempts are stored locally for auditability
   - The default review and revalidation paths use read-only provider constraints
@@ -66,10 +71,11 @@ caveats:
   - Automatic commits, pull requests, landing changes, rollback snapshots, and global process locks are not implemented
 sources:
   - https://raw.githubusercontent.com/openclaw/clawpatch/5b8c90e33fd667f6a93119a326d6729dfe1697cb/README.md
+  - https://raw.githubusercontent.com/openclaw/clawpatch/5b8c90e33fd667f6a93119a326d6729dfe1697cb/docs/providers.md
   - https://raw.githubusercontent.com/openclaw/clawpatch/5b8c90e33fd667f6a93119a326d6729dfe1697cb/docs/quickstart.md
   - https://raw.githubusercontent.com/openclaw/clawpatch/5b8c90e33fd667f6a93119a326d6729dfe1697cb/docs/safety.md
   - https://raw.githubusercontent.com/openclaw/clawpatch/5b8c90e33fd667f6a93119a326d6729dfe1697cb/LICENSE
   - https://raw.githubusercontent.com/openclaw/clawpatch/5b8c90e33fd667f6a93119a326d6729dfe1697cb/package.json
   - https://github.com/openclaw/clawpatch/releases.atom
-  - https://github.com/openclaw/clawpatch/releases/tag/v0.8.4
   - https://github.com/openclaw/clawpatch/commit/5b8c90e33fd667f6a93119a326d6729dfe1697cb
+  - https://github.com/openclaw/clawpatch/releases/tag/v0.8.5

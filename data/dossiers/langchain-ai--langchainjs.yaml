@@ -53,8 +53,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: 1.6.7
-  latest_release_at: 2026-11-18
+  latest_release: langchain@1.6.13
+  latest_release_at: 2026-12-18
 strengths:
   - Broad, composable provider and data integration surface behind common TypeScript abstractions
   - Supports both server-side and browser-adjacent JavaScript deployment targets
@@ -69,3 +69,4 @@ sources:
   - https://raw.githubusercontent.com/langchain-ai/langchainjs/f115c47f6f25032c485103b1548fd47c134f42ac/package.json
   - https://github.com/langchain-ai/langchainjs/releases.atom
   - https://www.npmjs.com/package/langchain/v/1.6.7
+  - https://github.com/langchain-ai/langchainjs/releases/tag/langchain%401.6.13

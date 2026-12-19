@@ -10,6 +10,8 @@ classification:
   primary_category: "agent-workspaces"
   topics:
     - coding-agents
+    - parallel-agents
+    - agent-protocols
     - agent-development-environments
     - multi-agent
     - git
@@ -46,6 +48,7 @@ key_features:
   - Desktop app, standalone HTTP/WebSocket server, and Docker deployment modes
 usage:
   interfaces:
+    - cli
     - web
     - desktop
     - mobile
@@ -75,8 +78,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.47.0
-  latest_release_at: 2026-11-20
+  latest_release: v0.56.0
+  latest_release_at: 2026-12-18
 strengths:
   - Centralizes sessions from many coding-agent CLIs while preserving desktop, browser, and self-hosted deployment choices
   - Combines delegation, worktrees, Git operations, MCP, skills, and automations in one workspace
@@ -93,4 +96,4 @@ sources:
   - https://raw.githubusercontent.com/spacering-net/codeg/a7427c4e66926f1de7f928d1b963cdb7f8566fe5/install.ps1
   - https://raw.githubusercontent.com/spacering-net/codeg/a7427c4e66926f1de7f928d1b963cdb7f8566fe5/docker-compose.yml
   - https://github.com/spacering-net/codeg/releases.atom
-  - https://github.com/spacering-net/codeg/releases/tag/v0.47.0
+  - https://github.com/spacering-net/codeg/releases/tag/v0.56.0

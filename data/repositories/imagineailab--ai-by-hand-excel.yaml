@@ -37,18 +37,18 @@ import:
     default_branch: main
     description: null
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 781
+    forks: 779
     homepage: null
     latest_release: null
     license_spdx: MIT
     open_issues: 6
     primary_language: null
     pushed_at: 2025-01-28T13:33:23Z
-    stars: 6299
+    stars: 6308
     topics: []
-    updated_at: 2026-11-20T08:04:12Z
+    updated_at: 2026-12-19T07:54:03Z
   sources:
     - observed_at: 2025-04-28T14:41:56Z
       relation: starred

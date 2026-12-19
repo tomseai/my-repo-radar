@@ -39,16 +39,16 @@ import:
     default_branch: main
     description: A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 5000
+    forks: 5102
     homepage: ""
     latest_release: null
     license_spdx: NOASSERTION
-    open_issues: 1309
+    open_issues: 1665
     primary_language: Python
-    pushed_at: 2026-11-22T09:06:59Z
-    stars: 58565
+    pushed_at: 2026-12-19T09:05:32Z
+    stars: 60333
     topics:
       - agent-skills
       - agentic-code
@@ -69,7 +69,7 @@ import:
       - coding-assistant
       - coding-assistants
       - llm
-    updated_at: 2026-11-22T11:50:11Z
+    updated_at: 2026-12-19T09:51:04Z
   sources:
     - observed_at: 2026-04-03T15:20:17Z
       relation: starred

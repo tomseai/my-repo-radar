@@ -24,7 +24,7 @@ A practical, beginner-oriented course that teaches AI-agent fundamentals, then i
 - **Languages:** Markdown
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 552
+- **GitHub stars:** 604
 
 **Key features**
 
@@ -39,15 +39,15 @@ A practical, beginner-oriented course that teaches AI-agent fundamentals, then i
 A weekly live-coding and Q&A series with a repository of episode notes and selected code, focused on taking AI applications from demos toward production through practical engineering topics.
 
 - **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-ai-that-works--ai-that-works)
-- **Topics:** [Learning](../topics/learning.md#repo-ai-that-works--ai-that-works) | [Tutorials](../topics/tutorials.md#repo-ai-that-works--ai-that-works) | [AI Agents](../topics/ai-agents.md#repo-ai-that-works--ai-that-works) | [LLMs](../topics/llms.md#repo-ai-that-works--ai-that-works) | [Context Engineering](../topics/context-engineering.md#repo-ai-that-works--ai-that-works) | [Evaluation](../topics/evaluation.md#repo-ai-that-works--ai-that-works) | [Documentation](../topics/documentation.md#repo-ai-that-works--ai-that-works)
+- **Topics:** [Learning](../topics/learning.md#repo-ai-that-works--ai-that-works) | [Tutorials](../topics/tutorials.md#repo-ai-that-works--ai-that-works) | [AI Agents](../topics/ai-agents.md#repo-ai-that-works--ai-that-works) | [Coding Agents](../topics/coding-agents.md#repo-ai-that-works--ai-that-works) | [LLMs](../topics/llms.md#repo-ai-that-works--ai-that-works) | [Context Engineering](../topics/context-engineering.md#repo-ai-that-works--ai-that-works) | [Evaluation](../topics/evaluation.md#repo-ai-that-works--ai-that-works) | [Documentation](../topics/documentation.md#repo-ai-that-works--ai-that-works)
 - **Kind:** Guide
 - **Interfaces:** None established
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code
 - **Best for:** Engineers learning production-oriented AI techniques from episode-based examples; Participants who want live discussion alongside selected Python and TypeScript materials
 - **Languages:** Python, TypeScript, Go, Markdown
 - **License:** No license file found in retained source bundle
 - **Lifecycle:** Active
-- **GitHub stars:** 2,016
+- **GitHub stars:** 2,019
 
 **Key features**
 
@@ -70,7 +70,7 @@ A curated, hands-on knowledge base for learning how to design and build producti
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 507
+- **GitHub stars:** 525
 
 **Key features**
 
@@ -85,7 +85,7 @@ A curated, hands-on knowledge base for learning how to design and build producti
 A collection of copyable code snippets, notebooks, and guides for building with Claude, covering common LLM capabilities, tool integrations, multimodal work, evaluation, and selected agent-oriented examples.
 
 - **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-anthropics--claude-cookbooks)
-- **Topics:** [Learning](../topics/learning.md#repo-anthropics--claude-cookbooks) | [LLMs](../topics/llms.md#repo-anthropics--claude-cookbooks) | [AI Agents](../topics/ai-agents.md#repo-anthropics--claude-cookbooks) | [Tool Use](../topics/tool-use.md#repo-anthropics--claude-cookbooks) | [Multimodal](../topics/multimodal.md#repo-anthropics--claude-cookbooks) | [Tutorials](../topics/tutorials.md#repo-anthropics--claude-cookbooks) | [Reference](../topics/reference.md#repo-anthropics--claude-cookbooks)
+- **Topics:** [Learning](../topics/learning.md#repo-anthropics--claude-cookbooks) | [LLMs](../topics/llms.md#repo-anthropics--claude-cookbooks) | [AI Agents](../topics/ai-agents.md#repo-anthropics--claude-cookbooks) | [Tool Use](../topics/tool-use.md#repo-anthropics--claude-cookbooks) | [Multimodal](../topics/multimodal.md#repo-anthropics--claude-cookbooks) | [Evaluation](../topics/evaluation.md#repo-anthropics--claude-cookbooks) | [Cost Management](../topics/cost-management.md#repo-anthropics--claude-cookbooks) | [Tutorials](../topics/tutorials.md#repo-anthropics--claude-cookbooks) | [Reference](../topics/reference.md#repo-anthropics--claude-cookbooks)
 - **Kind:** Reference
 - **Interfaces:** None established
 - **Ecosystems:** None established
@@ -93,7 +93,7 @@ A collection of copyable code snippets, notebooks, and guides for building with 
 - **Languages:** Python, Jupyter Notebook
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 55,016
+- **GitHub stars:** 56,493
 
 **Key features**
 
@@ -108,15 +108,15 @@ A collection of copyable code snippets, notebooks, and guides for building with 
 A categorized collection of independently runnable AI application examples and tutorials, spanning starter agents, RAG, voice, MCP, memory, advanced multi-step workflows, and fine-tuning rather than one integrated product.
 
 - **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-arindam200--awesome-ai-apps)
-- **Topics:** [Learning](../topics/learning.md#repo-arindam200--awesome-ai-apps) | [AI Agents](../topics/ai-agents.md#repo-arindam200--awesome-ai-apps) | [LLMs](../topics/llms.md#repo-arindam200--awesome-ai-apps) | [MCP](../topics/mcp.md#repo-arindam200--awesome-ai-apps) | [Agent Memory](../topics/agent-memory.md#repo-arindam200--awesome-ai-apps) | [Multimodal](../topics/multimodal.md#repo-arindam200--awesome-ai-apps) | [Tutorials](../topics/tutorials.md#repo-arindam200--awesome-ai-apps)
+- **Topics:** [Learning](../topics/learning.md#repo-arindam200--awesome-ai-apps) | [AI Agents](../topics/ai-agents.md#repo-arindam200--awesome-ai-apps) | [Multi Agent](../topics/multi-agent.md#repo-arindam200--awesome-ai-apps) | [LLMs](../topics/llms.md#repo-arindam200--awesome-ai-apps) | [MCP](../topics/mcp.md#repo-arindam200--awesome-ai-apps) | [Agent Memory](../topics/agent-memory.md#repo-arindam200--awesome-ai-apps) | [Multimodal](../topics/multimodal.md#repo-arindam200--awesome-ai-apps) | [Tutorials](../topics/tutorials.md#repo-arindam200--awesome-ai-apps)
 - **Kind:** Curated List
 - **Interfaces:** None established
-- **Ecosystems:** None established
+- **Ecosystems:** LangChain, LangGraph
 - **Best for:** Developers selecting a concrete AI example to inspect, adapt, or learn from; Teams surveying implementation patterns across agent, RAG, voice, and MCP projects
 - **Languages:** Python, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 16,774
+- **GitHub stars:** 17,328
 
 **Key features**
 
@@ -139,7 +139,7 @@ A learning-resource collection for low-level and object-oriented design, combini
 - **Languages:** Java, JavaScript, Go, Rust, TypeScript
 - **License:** GPL-3.0
 - **Lifecycle:** Active
-- **GitHub stars:** 28,211
+- **GitHub stars:** 28,560
 
 **Key features**
 
@@ -157,12 +157,12 @@ A hands-on notebook course for learning retrieval-augmented generation (RAG), pr
 - **Topics:** [Learning](../topics/learning.md#repo-bragai--brag-langchain) | [LLMs](../topics/llms.md#repo-bragai--brag-langchain) | [Machine Learning](../topics/machine-learning.md#repo-bragai--brag-langchain) | [Document Processing](../topics/document-processing.md#repo-bragai--brag-langchain) | [Tutorials](../topics/tutorials.md#repo-bragai--brag-langchain) | [Documentation](../topics/documentation.md#repo-bragai--brag-langchain)
 - **Kind:** Guide
 - **Interfaces:** None established
-- **Ecosystems:** None established
+- **Ecosystems:** LangChain
 - **Best for:** Developers learning how RAG pipelines fit together through runnable notebooks; Practitioners adapting examples for a LangChain-based RAG prototype
 - **Languages:** Python, Jupyter Notebook
 - **License:** MIT License with an additional attribution condition
 - **Lifecycle:** Unknown
-- **GitHub stars:** 4,203
+- **GitHub stars:** 4,210
 
 **Key features**
 
@@ -185,7 +185,7 @@ A compact interview-preparation guide that combines a suggested design discussio
 - **Languages:** Markdown
 - **License:** No license file found in retained source bundle
 - **Lifecycle:** Unknown
-- **GitHub stars:** 23,896
+- **GitHub stars:** 23,931
 
 **Key features**
 
@@ -208,7 +208,7 @@ A Markdown index of external, step-by-step guides for recreating software techno
 - **Languages:** Markdown
 - **License:** CC0-1.0
 - **Lifecycle:** Active
-- **GitHub stars:** 564,608
+- **GitHub stars:** 569,976
 
 **Key features**
 
@@ -231,7 +231,7 @@ A web-first guide and resource collection for learning prompt engineering with l
 - **Languages:** MDX, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 80,288
+- **GitHub stars:** 80,917
 
 **Key features**
 
@@ -254,7 +254,7 @@ An example public-library application illustrating domain-driven design from dis
 - **Languages:** Java, Groovy
 - **License:** MIT
 - **Lifecycle:** Unknown
-- **GitHub stars:** 6,071
+- **GitHub stars:** 6,089
 
 **Key features**
 
@@ -277,7 +277,7 @@ A beginner-oriented, iterative guide to applying domain-driven design from under
 - **Languages:** Unknown
 - **License:** Conflicting CC BY-SA 4.0 and CC BY 4.0 declarations
 - **Lifecycle:** Active
-- **GitHub stars:** 6,098
+- **GitHub stars:** 6,112
 
 **Key features**
 
@@ -300,7 +300,7 @@ An open learning reference for scalable-system design and interview preparation,
 - **Languages:** Markdown, Python
 - **License:** CC-BY-4.0
 - **Lifecycle:** Active
-- **GitHub stars:** 378,777
+- **GitHub stars:** 380,761
 
 **Key features**
 
@@ -323,7 +323,7 @@ An agent skill offering short interactive exercises grounded in a developer's AI
 - **Languages:** Shell
 - **License:** CC-BY-4.0
 - **Lifecycle:** Active
-- **GitHub stars:** 2,573
+- **GitHub stars:** 2,644
 
 **Key features**
 
@@ -338,15 +338,15 @@ An agent skill offering short interactive exercises grounded in a developer's AI
 A six-week course repository for coding and deploying AI agents with several agent SDKs, frameworks, and Model Context Protocol material.
 
 - **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-ed-donner--agents)
-- **Topics:** [Learning](../topics/learning.md#repo-ed-donner--agents) | [AI Agents](../topics/ai-agents.md#repo-ed-donner--agents) | [LLMs](../topics/llms.md#repo-ed-donner--agents) | [MCP](../topics/mcp.md#repo-ed-donner--agents) | [Tutorials](../topics/tutorials.md#repo-ed-donner--agents)
+- **Topics:** [Learning](../topics/learning.md#repo-ed-donner--agents) | [Local Models](../topics/local-models.md#repo-ed-donner--agents) | [AI Agents](../topics/ai-agents.md#repo-ed-donner--agents) | [LLMs](../topics/llms.md#repo-ed-donner--agents) | [MCP](../topics/mcp.md#repo-ed-donner--agents) | [Tutorials](../topics/tutorials.md#repo-ed-donner--agents)
 - **Kind:** Guide
 - **Interfaces:** None established
-- **Ecosystems:** LangGraph
+- **Ecosystems:** Ollama, LangGraph
 - **Best for:** Learners who want a structured introduction to agentic AI engineering; Comparing several agent SDKs and frameworks through course exercises
 - **Languages:** Jupyter Notebook, Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 6,653
+- **GitHub stars:** 6,802
 
 **Key features**
 
@@ -364,12 +364,12 @@ A reading and notebook collection accompanying Antonio Gulli’s guide to patter
 - **Topics:** [Learning](../topics/learning.md#repo-evoiz--agentic-design-patterns) | [Tutorials](../topics/tutorials.md#repo-evoiz--agentic-design-patterns) | [AI Agents](../topics/ai-agents.md#repo-evoiz--agentic-design-patterns) | [Prompt Engineering](../topics/prompt-engineering.md#repo-evoiz--agentic-design-patterns) | [Agent Orchestration](../topics/agent-orchestration.md#repo-evoiz--agentic-design-patterns)
 - **Kind:** Guide
 - **Interfaces:** None established
-- **Ecosystems:** None established
+- **Ecosystems:** LangChain, LangGraph
 - **Best for:** Readers exploring agent design through chapter exercises
 - **Languages:** Python, Jupyter Notebook
 - **License:** Book rights reserved; examples described as MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 4,243
+- **GitHub stars:** 4,265
 
 **Key features**
 
@@ -392,7 +392,7 @@ A community-created collection of GitHub Copilot agents, instructions, skills, h
 - **Languages:** Unknown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 41,437
+- **GitHub stars:** 42,264
 
 **Key features**
 
@@ -415,7 +415,7 @@ A hands-on beginner course for GitHub Copilot CLI that uses a Python book collec
 - **Languages:** Python, JavaScript, C#
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 2,922
+- **GitHub stars:** 2,938
 
 **Key features**
 
@@ -438,7 +438,7 @@ A free online guide that teaches TLA+ specifications and model checking so reade
 - **Languages:** TLA+
 - **License:** CC-BY-4.0
 - **Lifecycle:** Active
-- **GitHub stars:** 281
+- **GitHub stars:** 285
 
 **Key features**
 
@@ -461,7 +461,7 @@ A collection of Excel workbooks for manually working through machine-learning an
 - **Languages:** Unknown
 - **License:** MIT
 - **Lifecycle:** Unknown
-- **GitHub stars:** 6,299
+- **GitHub stars:** 6,308
 
 **Key features**
 
@@ -484,7 +484,7 @@ A curated reference directory for the LangChain ecosystem, covering the core fra
 - **Languages:** Unknown
 - **License:** CC0-1.0
 - **Lifecycle:** Active
-- **GitHub stars:** 9,601
+- **GitHub stars:** 9,614
 
 **Key features**
 
@@ -507,7 +507,7 @@ Work-in-progress chapter notes and architecture diagrams based on both volumes o
 - **Languages:** Markdown
 - **License:** No repository license grant
 - **Lifecycle:** Active
-- **GitHub stars:** 29,025
+- **GitHub stars:** 29,950
 
 **Key features**
 
@@ -524,13 +524,13 @@ A beginner-friendly, 12-week curriculum of AI lessons, executable notebooks, qui
 - **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-microsoft--ai-for-beginners)
 - **Topics:** [Learning](../topics/learning.md#repo-microsoft--ai-for-beginners) | [Tutorials](../topics/tutorials.md#repo-microsoft--ai-for-beginners) | [Machine Learning](../topics/machine-learning.md#repo-microsoft--ai-for-beginners) | [Documentation](../topics/documentation.md#repo-microsoft--ai-for-beginners) | [Open Source](../topics/open-source.md#repo-microsoft--ai-for-beginners)
 - **Kind:** Guide
-- **Interfaces:** None established
+- **Interfaces:** Web
 - **Ecosystems:** None established
 - **Best for:** Learners seeking a structured introduction to AI concepts and neural networks; Educators adapting an open curriculum with hands-on notebook material
 - **Languages:** Jupyter Notebook, Python, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 71,153
+- **GitHub stars:** 72,024
 
 **Key features**
 
@@ -548,12 +548,12 @@ A hands-on, multilingual curriculum for learning the Model Context Protocol, pro
 - **Topics:** [Learning](../topics/learning.md#repo-microsoft--mcp-for-beginners) | [MCP](../topics/mcp.md#repo-microsoft--mcp-for-beginners) | [Tutorials](../topics/tutorials.md#repo-microsoft--mcp-for-beginners) | [AI Agents](../topics/ai-agents.md#repo-microsoft--mcp-for-beginners) | [Security](../topics/security.md#repo-microsoft--mcp-for-beginners) | [Documentation](../topics/documentation.md#repo-microsoft--mcp-for-beginners) | [Open Source](../topics/open-source.md#repo-microsoft--mcp-for-beginners)
 - **Kind:** Guide
 - **Interfaces:** None established
-- **Ecosystems:** None established
+- **Ecosystems:** Cursor, Cline
 - **Best for:** Developers learning to build and integrate MCP clients and servers; Teams that want guided examples in C#, Java, JavaScript, Rust, Python, or TypeScript
 - **Languages:** C#, Java, JavaScript, Python, Rust, TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 17,697
+- **GitHub stars:** 17,905
 
 **Key features**
 
@@ -576,7 +576,7 @@ An OpenAI-maintained collection of example code and guides for common OpenAI API
 - **Languages:** Python, Jupyter Notebook
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 77,302
+- **GitHub stars:** 78,483
 
 **Key features**
 
@@ -594,12 +594,12 @@ A collection of practical AI tutorials and example projects covering retrieval, 
 - **Topics:** [Learning](../topics/learning.md#repo-patchy631--ai-engineering-hub) | [Tutorials](../topics/tutorials.md#repo-patchy631--ai-engineering-hub) | [LLMs](../topics/llms.md#repo-patchy631--ai-engineering-hub) | [AI Agents](../topics/ai-agents.md#repo-patchy631--ai-engineering-hub) | [MCP](../topics/mcp.md#repo-patchy631--ai-engineering-hub) | [Local Models](../topics/local-models.md#repo-patchy631--ai-engineering-hub) | [Machine Learning](../topics/machine-learning.md#repo-patchy631--ai-engineering-hub)
 - **Kind:** Guide
 - **Interfaces:** None established
-- **Ecosystems:** Ollama
+- **Ecosystems:** Ollama, Cursor
 - **Best for:** Developers learning by adapting runnable examples
 - **Languages:** Python, Jupyter Notebook
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 42,366
+- **GitHub stars:** 42,462
 
 **Key features**
 
@@ -617,12 +617,12 @@ A self-paced, from-scratch AI-engineering curriculum spanning mathematics, machi
 - **Topics:** [Learning](../topics/learning.md#repo-rohitg00--ai-engineering-from-scratch) | [Tutorials](../topics/tutorials.md#repo-rohitg00--ai-engineering-from-scratch) | [Machine Learning](../topics/machine-learning.md#repo-rohitg00--ai-engineering-from-scratch) | [LLMs](../topics/llms.md#repo-rohitg00--ai-engineering-from-scratch) | [AI Agents](../topics/ai-agents.md#repo-rohitg00--ai-engineering-from-scratch) | [MCP](../topics/mcp.md#repo-rohitg00--ai-engineering-from-scratch) | [Multi Agent](../topics/multi-agent.md#repo-rohitg00--ai-engineering-from-scratch)
 - **Kind:** Guide
 - **Interfaces:** Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Codex, Claude Code, Cursor
 - **Best for:** Developers seeking a structured, implementation-first route into AI engineering; Engineers who want focused LLM, agent, MCP, or production-system learning tracks
 - **Languages:** Python, TypeScript, Rust, Julia, Go
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 79,802
+- **GitHub stars:** 83,632
 
 **Key features**
 
@@ -645,7 +645,7 @@ A documentation resource for using React with TypeScript effectively, combining 
 - **Languages:** TypeScript, Markdown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 47,089
+- **GitHub stars:** 47,085
 
 **Key features**
 
@@ -660,7 +660,7 @@ A documentation resource for using React with TypeScript effectively, combining 
 A curated README-based collection of AI reading links, books, papers, research organizations, training environments, and selected notebooks.
 
 - **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-zslucky--awesome-ai-books)
-- **Topics:** [Documentation](../topics/documentation.md#repo-zslucky--awesome-ai-books) | [Reference](../topics/reference.md#repo-zslucky--awesome-ai-books) | [Tutorials](../topics/tutorials.md#repo-zslucky--awesome-ai-books) | [Machine Learning](../topics/machine-learning.md#repo-zslucky--awesome-ai-books) | [LLMs](../topics/llms.md#repo-zslucky--awesome-ai-books)
+- **Topics:** [Documentation](../topics/documentation.md#repo-zslucky--awesome-ai-books) | [Learning](../topics/learning.md#repo-zslucky--awesome-ai-books) | [Reference](../topics/reference.md#repo-zslucky--awesome-ai-books) | [Tutorials](../topics/tutorials.md#repo-zslucky--awesome-ai-books) | [Machine Learning](../topics/machine-learning.md#repo-zslucky--awesome-ai-books) | [LLMs](../topics/llms.md#repo-zslucky--awesome-ai-books)
 - **Kind:** Curated List
 - **Interfaces:** None established
 - **Ecosystems:** None established
@@ -668,7 +668,7 @@ A curated README-based collection of AI reading links, books, papers, research o
 - **Languages:** Jupyter Notebook
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 1,842
+- **GitHub stars:** 1,854
 
 **Key features**
 

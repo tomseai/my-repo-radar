@@ -33,7 +33,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Mermaid-derived compatibility specs and grammar files are also MIT licensed.
+  notes: Mermaid-derived specs and grammars are MIT licensed. The Lucide reset icon is covered by a separate ISC notice that must be preserved.
 status:
   lifecycle: active
   archived: false

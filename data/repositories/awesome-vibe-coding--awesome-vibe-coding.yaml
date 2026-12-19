@@ -41,16 +41,16 @@ import:
     default_branch: main
     description: A hand-picked collection of tools and resources for Vibe Coding
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 328
+    forks: 383
     homepage: https://vibecoding.rest/
     latest_release: null
     license_spdx: CC0-1.0
-    open_issues: 187
+    open_issues: 243
     primary_language: HTML
     pushed_at: 2026-08-13T09:17:26Z
-    stars: 899
+    stars: 916
     topics:
       - ai
       - ai-agents
@@ -66,7 +66,7 @@ import:
       - vibecode
       - vibecoding
       - vibecoding-tool
-    updated_at: 2026-11-22T11:13:51Z
+    updated_at: 2026-12-19T07:30:33Z
   sources:
     - observed_at: 2026-04-03T15:39:03Z
       relation: starred

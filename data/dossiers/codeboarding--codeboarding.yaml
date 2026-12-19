@@ -14,7 +14,7 @@ classification:
     - documentation
     - llms
     - multi-provider
-  ecosystems: []
+  ecosystems: [ollama, langchain]
 project:
   name: CodeBoarding
   kind: application
@@ -25,7 +25,7 @@ project:
     - Teams that want architecture diagrams and documentation in local, IDE, or CI workflows
 key_features:
   - Generates high-level and component-level Mermaid architecture diagrams
-  - Writes Markdown documentation and analysis output under .codeboarding
+  - Stores analysis in .codeboarding and optionally renders Markdown with Mermaid diagrams, HTML, MDX, or reStructuredText
   - Uses static analysis, language servers, and LLM interpretation for architectural insights
   - Supports full, incremental, partial-component, and remote-GitHub analysis commands
   - Offers a CLI, VS Code extension, web platform, and pull-request integration through a GitHub Action

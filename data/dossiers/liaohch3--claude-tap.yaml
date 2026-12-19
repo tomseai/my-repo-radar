@@ -10,12 +10,16 @@ classification:
   primary_category: "llm-observability"
   topics:
     - ai-agents
+    - token-usage
     - coding-agents
     - llms
     - observability
     - tracing
     - developer-productivity
   ecosystems:
+    - cursor
+    - openclaw
+    - hermes-agent
     - claude-code
     - codex
     - opencode
@@ -58,8 +62,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.1.146
-  latest_release_at: 2026-10-17
+  latest_release: v0.1.147
+  latest_release_at: 2026-11-25
 strengths:
   - Gives direct visibility into the data and context underlying agent behavior
   - Keeps traces and the viewer local rather than requiring a hosted dashboard
@@ -73,4 +77,4 @@ sources:
   - https://raw.githubusercontent.com/liaohch3/claude-tap/b21d17157b674a0562e0ed08f4c4c607e8e5a56f/LICENSE
   - https://raw.githubusercontent.com/liaohch3/claude-tap/b21d17157b674a0562e0ed08f4c4c607e8e5a56f/pyproject.toml
   - https://github.com/liaohch3/claude-tap/releases.atom
-  - https://github.com/liaohch3/claude-tap/releases/tag/v0.1.146
+  - https://github.com/liaohch3/claude-tap/releases/tag/v0.1.147

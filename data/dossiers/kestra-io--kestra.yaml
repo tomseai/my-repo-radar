@@ -17,6 +17,7 @@ classification:
     - deployment
     - containers
     - observability
+    - mcp
   ecosystems: []
 
 project:
@@ -42,6 +43,7 @@ usage:
     - cli
     - web
     - api
+    - agent-integration
   installation:
     - Docker container
     - Docker Compose
@@ -66,8 +68,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v2.0.11
-  latest_release_at: 2026-11-17
+  latest_release: v2.1.1
+  latest_release_at: 2026-12-15
 
 strengths:
   - One workflow model covers scheduled, event-driven, data, AI, and infrastructure automation
@@ -75,7 +77,7 @@ strengths:
   - Plugin and task-runner support connects common data, cloud, container, and scripting environments
 
 caveats:
-  - The retained release feed also contains v2.0.0 release candidates; v2.0.11 is the newest stable primary release observed
+  - The release feed mixes primary releases with maintenance branches and independently versioned components
   - Production deployment needs deliberate choices for persistence, queues, storage, authentication, and execution isolation
   - The included Compose configuration is development-oriented and mounts the Docker socket as root
   - The repository's Java build targets Java 25, which may affect contributors and self-builders
@@ -86,4 +88,4 @@ sources:
   - https://raw.githubusercontent.com/kestra-io/kestra/ad57636df342f0a211db4e5da88c3f7af95c404c/build.gradle
   - https://raw.githubusercontent.com/kestra-io/kestra/ad57636df342f0a211db4e5da88c3f7af95c404c/docker-compose.yml
   - https://github.com/kestra-io/kestra/releases.atom
-  - https://github.com/kestra-io/kestra/releases/tag/v2.0.11
+  - https://github.com/kestra-io/kestra/releases/tag/v2.1.1

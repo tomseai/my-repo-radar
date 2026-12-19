@@ -10,6 +10,8 @@ classification:
   primary_category: "llm-observability"
   topics:
     - ai-agents
+    - tracing
+    - visualization
     - observability
     - ui-components
     - llms
@@ -60,7 +62,7 @@ strengths:
 caveats:
   - The README explicitly labels the library alpha and warns that APIs may change
   - UI source is copied into the consuming project, and the README requires React 19+, Tailwind CSS 3, and TypeScript
-  - The GitHub release feed contains no entries, so no primary-project release can be established
+  - The feed lists v1.0.0 for the types and data packages, not a release of the complete UI library
 sources:
   - https://raw.githubusercontent.com/evilmartians/agent-prism/4fd371b5e4f25acd04278e94a0d4b21e543eb42c/readme.md
   - https://raw.githubusercontent.com/evilmartians/agent-prism/4fd371b5e4f25acd04278e94a0d4b21e543eb42c/packages/data/package.json

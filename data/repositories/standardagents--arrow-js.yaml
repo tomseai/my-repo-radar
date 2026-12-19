@@ -38,19 +38,19 @@ import:
     default_branch: main
     description: The first UI framework for the agentic era — tiny, performant, with WASM sandboxes for safe code execution.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 94
+    forks: 95
     homepage: https://arrow-js.com
     latest_release:
       tag: v1.0.6
       published_at: 2026-04-01T14:33:36Z
       url: https://github.com/standardagents/arrow-js/releases/tag/v1.0.6
     license_spdx: MIT
-    open_issues: 9
+    open_issues: 10
     primary_language: TypeScript
     pushed_at: 2026-07-01T16:52:04Z
-    stars: 3783
+    stars: 3788
     topics:
       - declarative
       - reactive
@@ -59,7 +59,7 @@ import:
       - ux
       - web
       - webcomponents
-    updated_at: 2026-11-20T23:49:16Z
+    updated_at: 2026-12-16T09:38:46Z
   sources:
     - observed_at: 2026-07-11T14:13:41Z
       relation: starred

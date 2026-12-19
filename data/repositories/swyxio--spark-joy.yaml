@@ -37,21 +37,21 @@ import:
     default_branch: master
     description: Archived — Spark Joy now lives on Forge.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 355
+    forks: 354
     homepage: https://forge.smol.ai/swyx/spark-joy
     latest_release: null
     license_spdx: MIT
-    open_issues: 21
+    open_issues: 20
     primary_language: null
     pushed_at: 2026-06-03T06:46:55Z
-    stars: 9775
+    stars: 9768
     topics:
       - awesome-list
       - css
       - design
-    updated_at: 2026-11-19T21:22:50Z
+    updated_at: 2026-12-16T22:09:02Z
   sources:
     - observed_at: 2025-04-06T12:41:42Z
       relation: starred

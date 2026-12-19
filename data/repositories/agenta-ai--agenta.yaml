@@ -57,16 +57,19 @@ import:
     default_branch: main
     description: Agenta is a workspace where you and your team build agents and automations.
     disabled: false
-    fetched_at: 2026-12-12T09:05:32.297Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 740
+    forks: 741
     homepage: http://www.agenta.ai
-    latest_release: null
+    latest_release:
+      tag: v0.133.7
+      url: https://github.com/Agenta-AI/agenta/releases/tag/v0.133.7
+      published_at: 2026-12-17T14:20:41Z
     license_spdx: NOASSERTION
-    open_issues: 326
+    open_issues: 340
     primary_language: TypeScript
-    pushed_at: 2026-12-11T20:10:22Z
-    stars: 4992
+    pushed_at: 2026-12-19T06:17:13Z
+    stars: 5002
     topics:
       - agent-builder
       - agent-observability
@@ -88,13 +91,13 @@ import:
       - open-source
       - self-hosted
       - workflow-automation
-    updated_at: 2026-12-12T04:52:16Z
+    updated_at: 2026-12-19T04:11:50Z
   sources:
     - observed_at: 2026-12-05T22:13:21Z
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: imported
+  state: refreshed
 repository:
   aliases: []
   github_node_id: R_kgDOJbjazA

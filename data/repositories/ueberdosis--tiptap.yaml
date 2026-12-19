@@ -36,39 +36,42 @@ id: "github:ueberdosis/tiptap"
 import:
   github_snapshot:
     archived: false
-    created_at: "2018-08-20T19:58:58Z"
-    default_branch: "main"
-    description: "The headless rich text editor framework for web artisans."
+    created_at: 2018-08-20T19:58:58Z
+    default_branch: main
+    description: The headless rich text editor framework for web artisans.
     disabled: false
-    fetched_at: "2026-11-28T16:27:57.775Z"
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 3222
-    homepage: "https://tiptap.dev"
-    latest_release: null
-    license_spdx: "MIT"
-    open_issues: 962
-    primary_language: "TypeScript"
-    pushed_at: "2026-11-27T14:06:50Z"
-    stars: 39157
+    forks: 3249
+    homepage: https://tiptap.dev
+    latest_release:
+      tag: v3.35.3
+      url: https://github.com/ueberdosis/tiptap/releases/tag/v3.35.3
+      published_at: 2026-12-18T18:05:04Z
+    license_spdx: MIT
+    open_issues: 936
+    primary_language: TypeScript
+    pushed_at: 2026-12-18T18:05:03Z
+    stars: 39336
     topics:
-      - "editor"
-      - "javascript"
-      - "js"
-      - "prosemirror"
-      - "react"
-      - "renderless-components"
-      - "rich-text"
-      - "tiptap"
-      - "vue"
-      - "wysiwyg"
-      - "wysiwyg-editor"
-    updated_at: "2026-11-28T15:49:07Z"
+      - editor
+      - javascript
+      - js
+      - prosemirror
+      - react
+      - renderless-components
+      - rich-text
+      - tiptap
+      - vue
+      - wysiwyg
+      - wysiwyg-editor
+    updated_at: 2026-12-19T09:51:07Z
   sources:
-    - observed_at: "2026-11-26T19:55:29Z"
-      relation: "starred"
-      source_id: "github:user:tomseai:stars"
-      source_url: "https://github.com/tomseai?tab=stars"
-  state: "imported"
+    - observed_at: 2026-11-26T19:55:29Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: refreshed
 repository:
   aliases: []
   github_node_id: "MDEwOlJlcG9zaXRvcnkxNDU0NjQ0NDU="

@@ -43,8 +43,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: rea-agents-6.10.1
-  latest_release_at: 2026-11-20
+  latest_release: rea-agents-7.2.0
+  latest_release_at: 2026-12-17
 strengths:
   - Offers both agent and terminal interfaces for local analysis
   - Covers multiple target types and records supporting evidence
@@ -57,4 +57,4 @@ sources:
   - https://raw.githubusercontent.com/morluto/rea/3d3e7db5b53329fa0a43c35cb26b9bfade0ee045/README.md
   - https://raw.githubusercontent.com/morluto/rea/3d3e7db5b53329fa0a43c35cb26b9bfade0ee045/LICENSE
   - https://github.com/morluto/rea/releases.atom
-  - https://github.com/morluto/rea/releases/tag/rea-agents-6.10.1
+  - https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0

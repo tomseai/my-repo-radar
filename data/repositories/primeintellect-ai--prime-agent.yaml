@@ -4,9 +4,8 @@ analysis:
     primary_category: "coding-agents"
     state: confirmed
     technologies:
-      - typescript
+      - rust
       - python
-      - nodejs
     topics:
       - coding-agents
       - agent-harnesses
@@ -20,6 +19,11 @@ analysis:
       - build-ai-products
       - improve-developer-workflow
   evidence:
+    - claim: The Rust implementation provides a terminal UI and CLI.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/PrimeIntellect-ai/prime-agent/783acb5d72a9b23f97fa4a793a67d421b3ec402d/CHANGELOG.md
+      checked_at: 2026-12-19
+      confidence: high
     - { "claim": "Primary purpose for the coding-agents category: A coding and research agent for long-running work that combines recursive subagents, a persistent Python environment, durable memory and skills, and background autonomy.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/PrimeIntellect-ai/prime-agent/783acb5d72a9b23f97fa4a793a67d421b3ec402d/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: A long-running coding and research agent with recursive subagents, memory, skills, and background autonomy.
       source_type: repository-file
@@ -47,21 +51,21 @@ import:
     default_branch: main
     description: A self-improving RLM agent for coding workflows and long-running autonomous tasks.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2530
+    forks: 2542
     homepage: ""
     latest_release:
-      tag: v0.10.5
-      published_at: 2026-11-18T19:15:02Z
-      url: https://github.com/PrimeIntellect-ai/prime-agent/releases/tag/v0.10.5
+      tag: v0.10.10
+      url: https://github.com/PrimeIntellect-ai/prime-agent/releases/tag/v0.10.10
+      published_at: 2026-12-19T04:44:10Z
     license_spdx: NOASSERTION
-    open_issues: 42
+    open_issues: 115
     primary_language: Rust
-    pushed_at: 2026-11-22T04:36:02Z
-    stars: 22878
+    pushed_at: 2026-12-19T05:27:10Z
+    stars: 23181
     topics: []
-    updated_at: 2026-11-22T10:33:52Z
+    updated_at: 2026-12-19T09:33:59Z
   sources:
     - observed_at: 2026-08-08T12:38:22Z
       relation: starred

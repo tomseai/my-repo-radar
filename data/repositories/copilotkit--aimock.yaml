@@ -39,19 +39,19 @@ import:
     default_branch: main
     description: Mock everything your AI app talks to — LLM APIs, MCP, A2A, AG-UI, vector DBs, search. One package, one port, zero dependencies.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 86
+    forks: 98
     homepage: http://aimock.copilotkit.dev/
     latest_release:
-      tag: v1.48.1
-      published_at: 2026-11-20T23:06:16Z
-      url: https://github.com/CopilotKit/aimock/releases/tag/v1.48.1
+      tag: v1.59.2
+      url: https://github.com/CopilotKit/aimock/releases/tag/v1.59.2
+      published_at: 2026-12-16T07:14:01Z
     license_spdx: MIT
-    open_issues: 3
+    open_issues: 6
     primary_language: TypeScript
-    pushed_at: 2026-11-20T23:06:15Z
-    stars: 1031
+    pushed_at: 2026-12-19T09:13:49Z
+    stars: 1060
     topics:
       - ai-testing
       - aimock
@@ -59,7 +59,7 @@ import:
       - mcp
       - mock-server
       - openai
-    updated_at: 2026-11-22T11:09:09Z
+    updated_at: 2026-12-18T12:08:05Z
   sources:
     - observed_at: 2026-04-12T17:06:21Z
       relation: starred

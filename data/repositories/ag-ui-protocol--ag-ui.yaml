@@ -41,26 +41,26 @@ import:
     default_branch: main
     description: "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications."
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2152
+    forks: 2049
     homepage: https://ag-ui.com
     latest_release:
-      tag: release/2026-11-21
-      published_at: 2026-11-21T18:04:24Z
-      url: https://github.com/ag-ui-protocol/ag-ui/releases/tag/release/2026-11-21
+      tag: release/2026-12-18
+      url: https://github.com/ag-ui-protocol/ag-ui/releases/tag/release%2F2026-12-18
+      published_at: 2026-12-18T08:19:48Z
     license_spdx: MIT
-    open_issues: 605
+    open_issues: 742
     primary_language: TypeScript
-    pushed_at: 2026-11-21T18:51:48Z
-    stars: 21096
+    pushed_at: 2026-12-19T02:16:20Z
+    stars: 23088
     topics:
       - ag-ui-protocol
       - agent-frontend
       - agent-ui
       - agentic-workflow
       - ai-agents
-    updated_at: 2026-11-22T12:04:46Z
+    updated_at: 2026-12-19T09:30:03Z
   sources:
     - observed_at: 2026-01-29T14:56:50Z
       relation: starred

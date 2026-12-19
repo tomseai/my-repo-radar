@@ -10,13 +10,15 @@ classification:
   primary_category: "context-and-memory"
   topics:
     - llms
+    - local-models
     - document-processing
     - search
     - multimodal
     - api-development
     - self-hosted
     - data-processing
-  ecosystems: []
+  ecosystems:
+    - ollama
 project:
   name: "LightRAG"
   kind: "framework"

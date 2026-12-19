@@ -14,24 +14,24 @@
 
 ## [Mobilerun](https://github.com/droidrun/mobilerun)
 
-A Python framework for LLM agents that control Android and iOS devices with mobile-native UI tools through a CLI, terminal UI, Docker, or Python API.
+A Python framework and CLI for controlling local and cloud Android and iOS devices with scripts, agent tasks or hosted MCP tools.
 
 - **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-droidrun--mobilerun)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-droidrun--mobilerun) | [Mobile Development](../topics/mobile-development.md#repo-droidrun--mobilerun) | [Computer Use](../topics/computer-use.md#repo-droidrun--mobilerun) | [Tool Use](../topics/tool-use.md#repo-droidrun--mobilerun) | [Multi Provider](../topics/multi-provider.md#repo-droidrun--mobilerun) | [Observability](../topics/observability.md#repo-droidrun--mobilerun) | [Tracing](../topics/tracing.md#repo-droidrun--mobilerun)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-droidrun--mobilerun) | [Automation](../topics/automation.md#repo-droidrun--mobilerun) | [Computer Use](../topics/computer-use.md#repo-droidrun--mobilerun) | [Mobile Development](../topics/mobile-development.md#repo-droidrun--mobilerun) | [Testing](../topics/testing.md#repo-droidrun--mobilerun) | [Tool Use](../topics/tool-use.md#repo-droidrun--mobilerun) | [MCP](../topics/mcp.md#repo-droidrun--mobilerun) | [Agent Skills](../topics/agent-skills.md#repo-droidrun--mobilerun)
 - **Kind:** Framework
-- **Interfaces:** CLI, TUI, SDK
-- **Ecosystems:** Ollama
-- **Best for:** Automating and testing workflows on locally connected mobile devices; Building mobile agents that need UI-tree, screenshot, gesture, and app-control tools
+- **Interfaces:** CLI, SDK, Agent integration
+- **Ecosystems:** Claude Code, Codex, Cursor, OpenCode
+- **Best for:** Teams testing app workflows on connected phones or cloud devices
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 10,089
+- **GitHub stars:** 10,406
 
 **Key features**
 
-  - Controls device UI through taps, swipes, text input, app launching, and device-state tools
-  - Combines accessibility trees and screenshots, with vision and screenshot-only modes
-  - Offers direct execution and manager-executor reasoning modes for multi-step tasks
+  - Control apps with taps, text input and screen inspection
+  - Record device sessions and replay macros
+  - Install agent skills and configure hosted MCP access for Claude Code, Codex, Cursor or OpenCode
 
 <a id="repo-e2e-inc--e2e"></a>
 
@@ -40,21 +40,21 @@ A Python framework for LLM agents that control Android and iOS devices with mobi
 An end-to-end testing framework for web and mobile apps combining natural-language agent actions with conventional locators and assertions.
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-e2e-inc--e2e)
-- **Topics:** [Testing](../topics/testing.md#repo-e2e-inc--e2e) | [Automation](../topics/automation.md#repo-e2e-inc--e2e) | [AI Agents](../topics/ai-agents.md#repo-e2e-inc--e2e) | [Browser Automation](../topics/browser-automation.md#repo-e2e-inc--e2e) | [MCP](../topics/mcp.md#repo-e2e-inc--e2e) | [Mobile Development](../topics/mobile-development.md#repo-e2e-inc--e2e)
+- **Topics:** [Testing](../topics/testing.md#repo-e2e-inc--e2e) | [Agent Protocols](../topics/agent-protocols.md#repo-e2e-inc--e2e) | [Automation](../topics/automation.md#repo-e2e-inc--e2e) | [AI Agents](../topics/ai-agents.md#repo-e2e-inc--e2e) | [Browser Automation](../topics/browser-automation.md#repo-e2e-inc--e2e) | [MCP](../topics/mcp.md#repo-e2e-inc--e2e) | [Mobile Development](../topics/mobile-development.md#repo-e2e-inc--e2e)
 - **Kind:** Framework
 - **Interfaces:** CLI, Agent integration, SDK
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex
 - **Best for:** Teams automating application journeys across browsers and mobile devices
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 14,113
+- **GitHub stars:** 15,221
 
 **Key features**
 
   - Agent-driven actions and assertions alongside deterministic test assertions
-  - Replays verified agent actions without model calls until the app changes
-  - Browser engines via Playwright and mobile simulators and emulators
+  - Replays cached, verified agent actions without calling the model when the recording still matches the app
+  - Browser testing across Chromium, Firefox and WebKit, plus mobile simulators and emulators
 
 <a id="repo-lynx-family--lynx"></a>
 
@@ -71,7 +71,7 @@ The core engine of an open-source family for creating native mobile and web user
 - **Languages:** C++, TypeScript, JavaScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 15,269
+- **GitHub stars:** 15,328
 
 **Key features**
 
@@ -89,12 +89,12 @@ A generative UI framework that streams model-produced component descriptions int
 - **Topics:** [Generative UI](../topics/generative-ui.md#repo-thesysdev--openui) | [UI Components](../topics/ui-components.md#repo-thesysdev--openui) | [Frontend Development](../topics/frontend-development.md#repo-thesysdev--openui) | [Mobile Development](../topics/mobile-development.md#repo-thesysdev--openui) | [LLMs](../topics/llms.md#repo-thesysdev--openui)
 - **Kind:** Framework
 - **Interfaces:** SDK, CLI
-- **Ecosystems:** None established
+- **Ecosystems:** LangChain, LangGraph
 - **Best for:** Teams rendering structured model responses across several platforms
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 22,895
+- **GitHub stars:** 24,496
 
 **Key features**
 

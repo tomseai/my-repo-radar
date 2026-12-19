@@ -39,19 +39,19 @@ import:
     default_branch: main
     description: Ask the oracle when you're stuck. Invoke GPT-5 Pro with a custom context and files.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
     forks: 433
     homepage: https://askoracle.sh
     latest_release:
-      tag: v0.23.1
-      published_at: 2026-11-16T06:58:22Z
-      url: https://github.com/steipete/oracle/releases/tag/v0.23.1
+      tag: v0.27.0
+      url: https://github.com/steipete/oracle/releases/tag/v0.27.0
+      published_at: 2026-12-12T23:33:17Z
     license_spdx: MIT
-    open_issues: 10
+    open_issues: 16
     primary_language: TypeScript
-    pushed_at: 2026-11-21T04:19:04Z
-    stars: 4074
+    pushed_at: 2026-12-18T20:25:05Z
+    stars: 4083
     topics:
       - agents
       - ai
@@ -61,7 +61,7 @@ import:
       - openai
       - opus
       - sonnet
-    updated_at: 2026-11-22T04:44:29Z
+    updated_at: 2026-12-18T14:45:32Z
   sources:
     - observed_at: 2026-04-25T21:42:22Z
       relation: starred

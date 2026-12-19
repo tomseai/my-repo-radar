@@ -41,19 +41,19 @@ import:
     default_branch: main
     description: "Fast and accurate AI powered file content types detection "
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1191
+    forks: 1196
     homepage: https://securityresearch.google/magika/
     latest_release:
       tag: cli/v1.1.0
       published_at: 2026-04-24T14:51:08Z
       url: https://github.com/google/magika/releases/tag/cli/v1.1.0
     license_spdx: Apache-2.0
-    open_issues: 160
+    open_issues: 172
     primary_language: Rust
-    pushed_at: 2026-11-20T17:20:40Z
-    stars: 18853
+    pushed_at: 2026-12-15T14:47:11Z
+    stars: 18934
     topics:
       - ai
       - deep-learning
@@ -62,7 +62,7 @@ import:
       - keras-models
       - mime-types
       - onnx
-    updated_at: 2026-11-22T04:44:06Z
+    updated_at: 2026-12-19T09:19:25Z
   sources:
     - observed_at: 2026-04-19T19:43:04Z
       relation: starred

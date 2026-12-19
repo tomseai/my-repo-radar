@@ -19,13 +19,13 @@ A local dictation app that transcribes speech on the device and inserts text int
 - **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-anomalyco--hex)
 - **Topics:** [Speech to Text](../topics/speech-to-text.md#repo-anomalyco--hex) | [Local First](../topics/local-first.md#repo-anomalyco--hex) | [Local Models](../topics/local-models.md#repo-anomalyco--hex) | [MCP](../topics/mcp.md#repo-anomalyco--hex)
 - **Kind:** Application
-- **Interfaces:** Desktop, CLI, Agent integration
-- **Ecosystems:** None established
+- **Interfaces:** Desktop, CLI, Agent integration, SDK
+- **Ecosystems:** OpenCode
 - **Best for:** People dictating across desktop apps without a hosted transcription service
 - **Languages:** Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 10,422
+- **GitHub stars:** 11,138
 
 **Key features**
 
@@ -48,7 +48,7 @@ A Python automatic speech-recognition tool that adds batched Whisper transcripti
 - **Languages:** Python
 - **License:** BSD-2-Clause
 - **Lifecycle:** Active
-- **GitHub stars:** 25,591
+- **GitHub stars:** 26,936
 
 **Key features**
 
@@ -71,7 +71,7 @@ A general-purpose Transformer speech-recognition model with Python and CLI tooli
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Unknown
-- **GitHub stars:** 113,305
+- **GitHub stars:** 115,110
 
 **Key features**
 
@@ -86,15 +86,15 @@ A general-purpose Transformer speech-recognition model with Python and CLI tooli
 An open-source Python framework for real-time voice and multimodal conversational agents, combining media pipelines, AI services, transports, structured conversations, and multi-agent coordination.
 
 - **Category:** [Agent Frameworks](../categories/agent-frameworks.md#repo-pipecat-ai--pipecat)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-pipecat-ai--pipecat) | [Agent Frameworks](../topics/agent-frameworks.md#repo-pipecat-ai--pipecat) | [Multi Agent](../topics/multi-agent.md#repo-pipecat-ai--pipecat) | [LLMs](../topics/llms.md#repo-pipecat-ai--pipecat) | [Realtime](../topics/realtime.md#repo-pipecat-ai--pipecat) | [Multimodal](../topics/multimodal.md#repo-pipecat-ai--pipecat) | [Speech to Text](../topics/speech-to-text.md#repo-pipecat-ai--pipecat) | [MCP](../topics/mcp.md#repo-pipecat-ai--pipecat) | [Observability](../topics/observability.md#repo-pipecat-ai--pipecat)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-pipecat-ai--pipecat) | [Agent Frameworks](../topics/agent-frameworks.md#repo-pipecat-ai--pipecat) | [Multi Agent](../topics/multi-agent.md#repo-pipecat-ai--pipecat) | [LLMs](../topics/llms.md#repo-pipecat-ai--pipecat) | [Realtime](../topics/realtime.md#repo-pipecat-ai--pipecat) | [Multimodal](../topics/multimodal.md#repo-pipecat-ai--pipecat) | [Multi Provider](../topics/multi-provider.md#repo-pipecat-ai--pipecat) | [Speech to Text](../topics/speech-to-text.md#repo-pipecat-ai--pipecat) | [MCP](../topics/mcp.md#repo-pipecat-ai--pipecat) | [Observability](../topics/observability.md#repo-pipecat-ai--pipecat)
 - **Kind:** Framework
 - **Interfaces:** CLI, SDK, API
-- **Ecosystems:** None established
+- **Ecosystems:** Ollama, LangChain
 - **Best for:** Building production-oriented voice, video, or multimodal conversational agents; Composing specialist agents that hand off, fan out, or run across processes and machines
 - **Languages:** Python
 - **License:** BSD-2-Clause
 - **Lifecycle:** Active
-- **GitHub stars:** 17,374
+- **GitHub stars:** 17,928
 
 **Key features**
 
@@ -117,7 +117,7 @@ A TypeScript CLI and package that uses Google Gemini models to analyze meeting a
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Unknown
-- **GitHub stars:** 568
+- **GitHub stars:** 569
 
 **Key features**
 

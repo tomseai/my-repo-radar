@@ -40,19 +40,19 @@ import:
     default_branch: main
     description: AI enabled pair programmer for Claude, GPT, O Series, Grok, Deepseek, Gemini and 300+ models
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1454
+    forks: 1449
     homepage: https://forgecode.dev
     latest_release:
       tag: v2.14.0
       published_at: 2026-10-01T08:41:12Z
       url: https://github.com/tailcallhq/forgecode/releases/tag/v2.14.0
     license_spdx: Apache-2.0
-    open_issues: 38
+    open_issues: 45
     primary_language: Rust
-    pushed_at: 2026-11-21T04:06:56Z
-    stars: 7635
+    pushed_at: 2026-12-18T19:57:19Z
+    stars: 7641
     topics:
       - ai-pair-programming
       - ai-workflows
@@ -70,7 +70,7 @@ import:
       - openai
       - qwen
       - shell
-    updated_at: 2026-11-21T21:21:51Z
+    updated_at: 2026-12-17T14:01:33Z
   sources:
     - observed_at: 2026-04-20T18:13:26Z
       relation: starred

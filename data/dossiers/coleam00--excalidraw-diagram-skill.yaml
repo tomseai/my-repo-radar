@@ -13,7 +13,7 @@ classification:
     - agent-skills
     - visualization
     - developer-productivity
-  ecosystems: []
+  ecosystems: [claude-code, opencode]
 project:
   name: Excalidraw Diagram Skill
   kind: skill-or-plugin

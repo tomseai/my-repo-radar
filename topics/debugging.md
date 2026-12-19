@@ -2,33 +2,56 @@
 
 # Debugging
 
-[Back to the main catalog](../README.md) | **7 repositories**
+[Back to the main catalog](../README.md) | **10 repositories**
 
 ## Primary categories represented
 
-- [Agent Workflows](../categories/agent-workflows.md) (1)
+- [Agent Workflows](../categories/agent-workflows.md) (2)
 - [Automation and Tools](../categories/automation-and-tools.md) (1)
-- [Coding Agents](../categories/coding-agents.md) (1)
-- [Developer Tooling](../categories/developer-tooling.md) (1)
+- [Coding Agents](../categories/coding-agents.md) (2)
+- [Developer Tooling](../categories/developer-tooling.md) (2)
 - [Learning and Reference](../categories/learning-and-reference.md) (1)
 - [Testing and Quality](../categories/testing-and-quality.md) (2)
+
+<a id="repo-can1357--oh-my-pi"></a>
+
+## [oh-my-pi](https://github.com/can1357/oh-my-pi)
+
+A cross-platform terminal coding agent that combines model-provider access, code-editing tools, code intelligence, debugging, browser control, and isolated subagents.
+
+- **Category:** [Coding Agents](../categories/coding-agents.md#repo-can1357--oh-my-pi)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-can1357--oh-my-pi) | [Agent Protocols](../topics/agent-protocols.md#repo-can1357--oh-my-pi) | [Local Models](../topics/local-models.md#repo-can1357--oh-my-pi) | [Computer Use](../topics/computer-use.md#repo-can1357--oh-my-pi) | [Browser Automation](../topics/browser-automation.md#repo-can1357--oh-my-pi) | [Debugging](../topics/debugging.md#repo-can1357--oh-my-pi) | [Coding Agents](../topics/coding-agents.md#repo-can1357--oh-my-pi) | [Multi Provider](../topics/multi-provider.md#repo-can1357--oh-my-pi) | [Tool Use](../topics/tool-use.md#repo-can1357--oh-my-pi) | [Codebase Search](../topics/codebase-search.md#repo-can1357--oh-my-pi) | [Worktrees](../topics/worktrees.md#repo-can1357--oh-my-pi)
+- **Kind:** Application
+- **Interfaces:** CLI, TUI, Web, IDE, Agent integration
+- **Ecosystems:** Cursor, Cline, Codex, GitHub Copilot, Ollama
+- **Best for:** Developers who want a feature-rich coding agent in a terminal interface; Workflows that need LSP or debugger access alongside agent-driven edits and commands
+- **Languages:** TypeScript, Rust
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 41,438
+
+**Key features**
+
+  - Provides read, write, search, hash-anchored edit, structural-edit, and shell tools
+  - Exposes LSP diagnostics, navigation, rename, code actions, and raw requests to the agent
+  - Drives Debug Adapter Protocol sessions for breakpoints, stepping, stacks, variables, and evaluation
 
 <a id="repo-chromedevtools--chrome-devtools-mcp"></a>
 
 ## [Chrome DevTools for agents](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 
-An MCP server and command-line tool that lets coding agents control and inspect a live Chrome browser for automation, debugging, and performance analysis.
+Chrome DevTools for agents provides an MCP server and CLI for automating Chrome, debugging pages and profiling performance.
 
 - **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-chromedevtools--chrome-devtools-mcp)
-- **Topics:** [MCP](../topics/mcp.md#repo-chromedevtools--chrome-devtools-mcp) | [Coding Agents](../topics/coding-agents.md#repo-chromedevtools--chrome-devtools-mcp) | [Browser Automation](../topics/browser-automation.md#repo-chromedevtools--chrome-devtools-mcp) | [Debugging](../topics/debugging.md#repo-chromedevtools--chrome-devtools-mcp) | [Performance](../topics/performance.md#repo-chromedevtools--chrome-devtools-mcp)
+- **Topics:** [MCP](../topics/mcp.md#repo-chromedevtools--chrome-devtools-mcp) | [Coding Agents](../topics/coding-agents.md#repo-chromedevtools--chrome-devtools-mcp) | [Browser Automation](../topics/browser-automation.md#repo-chromedevtools--chrome-devtools-mcp) | [Debugging](../topics/debugging.md#repo-chromedevtools--chrome-devtools-mcp) | [Performance](../topics/performance.md#repo-chromedevtools--chrome-devtools-mcp) | [Accessibility](../topics/accessibility.md#repo-chromedevtools--chrome-devtools-mcp)
 - **Kind:** MCP Server
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Gemini CLI, GitHub Copilot, Pi
 - **Best for:** Coding-agent workflows that need browser inspection and debugging; Developers investigating browser network, console, and performance issues
 - **Languages:** TypeScript, JavaScript
-- **License:** Apache-2.0
+- **License:** BSD-3-Clause
 - **Lifecycle:** Active
-- **GitHub stars:** 58,755
+- **GitHub stars:** 63,948
 
 **Key features**
 
@@ -45,13 +68,13 @@ A terminal-native GitHub Copilot coding agent that uses natural-language convers
 - **Category:** [Coding Agents](../categories/coding-agents.md#repo-github--copilot-cli)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-github--copilot-cli) | [Coding Agents](../topics/coding-agents.md#repo-github--copilot-cli) | [Code Generation](../topics/code-generation.md#repo-github--copilot-cli) | [Debugging](../topics/debugging.md#repo-github--copilot-cli) | [Automation](../topics/automation.md#repo-github--copilot-cli) | [GitHub](../topics/github.md#repo-github--copilot-cli) | [MCP](../topics/mcp.md#repo-github--copilot-cli) | [Developer Productivity](../topics/developer-productivity.md#repo-github--copilot-cli)
 - **Kind:** Application
-- **Interfaces:** CLI
+- **Interfaces:** API, CLI
 - **Ecosystems:** GitHub Copilot
 - **Best for:** Developers who want a synchronous Copilot agent in the terminal; GitHub workflows that benefit from repository, issue, and pull-request context
 - **Languages:** Unknown
 - **License:** GitHub Copilot CLI License
 - **Lifecycle:** Active
-- **GitHub stars:** 11,451
+- **GitHub stars:** 11,595
 
 **Key features**
 
@@ -74,7 +97,7 @@ A hands-on beginner course for GitHub Copilot CLI that uses a Python book collec
 - **Languages:** Python, JavaScript, C#
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 2,922
+- **GitHub stars:** 2,938
 
 **Key features**
 
@@ -86,18 +109,18 @@ A hands-on beginner course for GitHub Copilot CLI that uses a Python book collec
 
 ## [Skills For Real Engineers](https://github.com/mattpocock/skills)
 
-A composable collection of coding-agent skills and Markdown guidance for structured engineering workflows, available through skills.sh and as a managed plugins for multiple coding agents.
+A composable collection of coding-agent skills and Markdown guidance for structured engineering workflows, available through skills.sh and as managed plugins for multiple coding agents.
 
 - **Category:** [Agent Workflows](../categories/agent-workflows.md#repo-mattpocock--skills)
 - **Topics:** [Agent Skills](../topics/agent-skills.md#repo-mattpocock--skills) | [Coding Agents](../topics/coding-agents.md#repo-mattpocock--skills) | [Task Planning](../topics/task-planning.md#repo-mattpocock--skills) | [Testing](../topics/testing.md#repo-mattpocock--skills) | [Debugging](../topics/debugging.md#repo-mattpocock--skills) | [Code Review](../topics/code-review.md#repo-mattpocock--skills)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** Claude Code, Codex, GitHub Copilot
+- **Ecosystems:** Claude Code, Codex, GitHub Copilot, Gemini CLI
 - **Best for:** Teams wanting reusable agent instructions for planning, implementation, testing, debugging, and review; Developers who want to adapt installed skill files to their own project workflow
 - **Languages:** Markdown, Shell
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 330,079
+- **GitHub stars:** 352,468
 
 **Key features**
 
@@ -112,7 +135,7 @@ A composable collection of coding-agent skills and Markdown guidance for structu
 A TLA+ model checker that explores specified system states and reports property violations with TLC-style output, without requiring Java.
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-mattzcarey--everystate)
-- **Topics:** [Formal Verification](../topics/formal-verification.md#repo-mattzcarey--everystate) | [Testing](../topics/testing.md#repo-mattzcarey--everystate) | [Debugging](../topics/debugging.md#repo-mattzcarey--everystate) | [Developer Productivity](../topics/developer-productivity.md#repo-mattzcarey--everystate)
+- **Topics:** [Formal Verification](../topics/formal-verification.md#repo-mattzcarey--everystate) | [Agent Skills](../topics/agent-skills.md#repo-mattzcarey--everystate) | [Testing](../topics/testing.md#repo-mattzcarey--everystate) | [Debugging](../topics/debugging.md#repo-mattzcarey--everystate) | [Developer Productivity](../topics/developer-productivity.md#repo-mattzcarey--everystate)
 - **Kind:** Application
 - **Interfaces:** CLI, SDK, Agent integration
 - **Ecosystems:** None established
@@ -120,7 +143,7 @@ A TLA+ model checker that explores specified system states and reports property 
 - **Languages:** Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 634
+- **GitHub stars:** 1,287
 
 **Key features**
 
@@ -137,13 +160,13 @@ An interactive inspector and regression testing toolkit for MCP servers and appl
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-mcpjam--inspector)
 - **Topics:** [MCP](../topics/mcp.md#repo-mcpjam--inspector) | [Testing](../topics/testing.md#repo-mcpjam--inspector) | [Debugging](../topics/debugging.md#repo-mcpjam--inspector) | [Evaluation](../topics/evaluation.md#repo-mcpjam--inspector) | [Authentication](../topics/authentication.md#repo-mcpjam--inspector)
 - **Kind:** Application
-- **Interfaces:** Web, CLI, SDK
+- **Interfaces:** Web, Desktop, CLI, SDK
 - **Ecosystems:** Cursor
 - **Best for:** MCP developers checking tool behavior across client configurations
 - **Languages:** TypeScript
 - **License:** Apache 2.0 with evaluation-service exclusions
 - **Lifecycle:** Active
-- **GitHub stars:** 2,377
+- **GitHub stars:** 2,392
 
 **Key features**
 
@@ -166,10 +189,56 @@ The MIT-licensed Code - OSS source repository used to develop Visual Studio Code
 - **Languages:** TypeScript, JavaScript, Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 195,736
+- **GitHub stars:** 194,547
 
 **Key features**
 
   - Comprehensive code editing, navigation, and code-understanding support
   - Lightweight debugging
   - Extensibility model and integration with existing tools
+
+<a id="repo-obra--superpowers"></a>
+
+## [Superpowers](https://github.com/obra/superpowers)
+
+A coding-agent plugin and methodology built from composable skills and bootstrap instructions. It guides a workflow from requirements discovery and design through plans, test-driven implementation, review, worktree use, and branch completion.
+
+- **Category:** [Agent Workflows](../categories/agent-workflows.md#repo-obra--superpowers)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-obra--superpowers) | [Coding Agents](../topics/coding-agents.md#repo-obra--superpowers) | [Agent Skills](../topics/agent-skills.md#repo-obra--superpowers) | [Task Planning](../topics/task-planning.md#repo-obra--superpowers) | [Testing](../topics/testing.md#repo-obra--superpowers) | [Code Review](../topics/code-review.md#repo-obra--superpowers) | [Worktrees](../topics/worktrees.md#repo-obra--superpowers) | [Debugging](../topics/debugging.md#repo-obra--superpowers) | [Developer Productivity](../topics/developer-productivity.md#repo-obra--superpowers)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration
+- **Ecosystems:** Claude Code, Codex, OpenCode, Gemini CLI, Cursor, GitHub Copilot, Pi, Hermes Agent
+- **Best for:** Teams adopting a prescriptive, skill-triggered workflow for supported coding agents; Developers who want reusable guidance for planning, testing, debugging, and review
+- **Languages:** Shell, JavaScript, TypeScript, Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 340,636
+
+**Key features**
+
+  - Provides skills for brainstorming, planning, test-driven development, debugging, review, and Git worktrees
+  - Defines a staged workflow from approved design through implementation and branch completion
+  - Documents installation for Claude Code, Codex, Cursor, Devin CLI, Gemini CLI, Grok Build CLI, Hermes Agent, OpenCode, Pi, and other agent harnesses
+
+<a id="repo-quint-co--quint"></a>
+
+## [Quint](https://github.com/quint-co/quint)
+
+An executable specification language based on the Temporal Logic of Actions for modeling distributed systems and checking design properties before implementation.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-quint-co--quint)
+- **Topics:** [Formal Verification](../topics/formal-verification.md#repo-quint-co--quint) | [Testing](../topics/testing.md#repo-quint-co--quint) | [Agent Skills](../topics/agent-skills.md#repo-quint-co--quint) | [Debugging](../topics/debugging.md#repo-quint-co--quint)
+- **Kind:** Language
+- **Interfaces:** CLI, IDE, Agent integration
+- **Ecosystems:** Claude Code
+- **Best for:** Engineers exploring possible behaviors of distributed protocols and databases
+- **Languages:** TypeScript, Rust
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 2,398
+
+**Key features**
+
+  - Type-check executable specifications
+  - Check system properties and test implementations against specifications
+  - Install skills for writing, modeling and verifying Quint specifications

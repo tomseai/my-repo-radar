@@ -42,21 +42,21 @@ import:
     default_branch: main
     description: The agent engineering platform
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 3493
+    forks: 3537
     homepage: https://docs.langchain.com/langchain/
     latest_release:
-      tag: "@langchain/neo4j@0.1.34"
-      published_at: 2026-11-20T18:52:58Z
-      url: https://github.com/langchain-ai/langchainjs/releases/tag/%40langchain/neo4j%400.1.34
+      tag: langchain@1.6.13
+      url: https://github.com/langchain-ai/langchainjs/releases/tag/langchain%401.6.13
+      published_at: 2026-12-18T16:02:04Z
     license_spdx: MIT
-    open_issues: 811
+    open_issues: 918
     primary_language: TypeScript
-    pushed_at: 2026-11-20T23:45:30Z
-    stars: 18357
+    pushed_at: 2026-12-19T01:36:04Z
+    stars: 18399
     topics: []
-    updated_at: 2026-11-22T11:04:39Z
+    updated_at: 2026-12-19T02:54:23Z
   sources:
     - observed_at: 2025-01-05T15:38:19Z
       relation: starred

@@ -27,7 +27,7 @@ A JavaScript browser library for persisting vector embeddings in IndexedDB and s
 - **Languages:** JavaScript, WebAssembly
 - **License:** Apache-2.0
 - **Lifecycle:** Unknown
-- **GitHub stars:** 295
+- **GitHub stars:** 298
 
 **Key features**
 
@@ -45,12 +45,12 @@ A hands-on notebook course for learning retrieval-augmented generation (RAG), pr
 - **Topics:** [Learning](../topics/learning.md#repo-bragai--brag-langchain) | [LLMs](../topics/llms.md#repo-bragai--brag-langchain) | [Machine Learning](../topics/machine-learning.md#repo-bragai--brag-langchain) | [Document Processing](../topics/document-processing.md#repo-bragai--brag-langchain) | [Tutorials](../topics/tutorials.md#repo-bragai--brag-langchain) | [Documentation](../topics/documentation.md#repo-bragai--brag-langchain)
 - **Kind:** Guide
 - **Interfaces:** None established
-- **Ecosystems:** None established
+- **Ecosystems:** LangChain
 - **Best for:** Developers learning how RAG pipelines fit together through runnable notebooks; Practitioners adapting examples for a LangChain-based RAG prototype
 - **Languages:** Python, Jupyter Notebook
 - **License:** MIT License with an additional attribution condition
 - **Lifecycle:** Unknown
-- **GitHub stars:** 4,203
+- **GitHub stars:** 4,210
 
 **Key features**
 
@@ -73,19 +73,19 @@ A Python document-intelligence library and command-line converter that turns PDF
 - **Languages:** Python
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 41,016
+- **GitHub stars:** 41,292
 
 **Key features**
 
   - Converts PDF, image, PPTX, DOCX, XLSX, HTML, and EPUB inputs across languages
   - Preserves or formats tables, forms, equations, math, links, references, code blocks, and extracted images
-  - Provides CLI commands for individual files, directories, chunks, a Streamlit UI, and a small API server
+  - Includes single-file and batch CLI commands, an interactive browser viewer, a legacy Streamlit option and a small API server
 
 <a id="repo-datalab-to--surya"></a>
 
 ## [surya](https://github.com/datalab-to/surya)
 
-A Python-distributed multilingual document-understanding model suite for OCR, layout analysis and reading order, table recognition, text-line detection, and OCR-error detection on images and PDFs.
+A multilingual vision-language model with a Python client for OCR, layout analysis, reading order and table recognition in images and PDFs.
 
 - **Category:** [Document and Media](../categories/document-and-media.md#repo-datalab-to--surya)
 - **Topics:** [Document Processing](../topics/document-processing.md#repo-datalab-to--surya) | [Machine Learning](../topics/machine-learning.md#repo-datalab-to--surya) | [Multimodal](../topics/multimodal.md#repo-datalab-to--surya)
@@ -96,12 +96,12 @@ A Python-distributed multilingual document-understanding model suite for OCR, la
 - **Languages:** Python
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 21,610
+- **GitHub stars:** 21,689
 
 **Key features**
 
   - Runs OCR, layout, reading-order, and table-recognition tasks through one shared VLM server
-  - Provides separate models for text-line detection and OCR-error detection
+  - Returns recognized text as HTML with block labels and positions, including merged cells in tables
   - Accepts images, PDFs, and directories through task-specific CLI commands and writes structured JSON
 
 <a id="repo-georgezouq--awesome-ai-in-finance"></a>
@@ -111,7 +111,7 @@ A Python-distributed multilingual document-understanding model suite for OCR, la
 A curated directory of research, code, tools, courses, data sources, and trading-system resources for applying AI and machine learning in finance.
 
 - **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-georgezouq--awesome-ai-in-finance)
-- **Topics:** [Reference](../topics/reference.md#repo-georgezouq--awesome-ai-in-finance) | [Machine Learning](../topics/machine-learning.md#repo-georgezouq--awesome-ai-in-finance) | [LLMs](../topics/llms.md#repo-georgezouq--awesome-ai-in-finance) | [AI Agents](../topics/ai-agents.md#repo-georgezouq--awesome-ai-in-finance)
+- **Topics:** [Reference](../topics/reference.md#repo-georgezouq--awesome-ai-in-finance) | [Agent Skills](../topics/agent-skills.md#repo-georgezouq--awesome-ai-in-finance) | [MCP](../topics/mcp.md#repo-georgezouq--awesome-ai-in-finance) | [Machine Learning](../topics/machine-learning.md#repo-georgezouq--awesome-ai-in-finance) | [LLMs](../topics/llms.md#repo-georgezouq--awesome-ai-in-finance) | [AI Agents](../topics/ai-agents.md#repo-georgezouq--awesome-ai-in-finance)
 - **Kind:** Curated List
 - **Interfaces:** None established
 - **Ecosystems:** None established
@@ -119,7 +119,7 @@ A curated directory of research, code, tools, courses, data sources, and trading
 - **Languages:** Markdown
 - **License:** CC0-1.0
 - **Lifecycle:** Active
-- **GitHub stars:** 6,781
+- **GitHub stars:** 6,830
 
 **Key features**
 
@@ -142,7 +142,7 @@ A deep-learning file-content detector available as a Rust command-line tool and 
 - **Languages:** Rust, Python, TypeScript, Go
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 18,853
+- **GitHub stars:** 18,934
 
 **Key features**
 
@@ -165,7 +165,7 @@ A collection of Excel workbooks for manually working through machine-learning an
 - **Languages:** Unknown
 - **License:** MIT
 - **Lifecycle:** Unknown
-- **GitHub stars:** 6,299
+- **GitHub stars:** 6,308
 
 **Key features**
 
@@ -188,7 +188,7 @@ A large, community-contributed Markdown hub for finding, learning about, and bui
 - **Languages:** Markdown
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 2,030
+- **GitHub stars:** 2,036
 
 **Key features**
 
@@ -211,7 +211,7 @@ A Python automatic speech-recognition tool that adds batched Whisper transcripti
 - **Languages:** Python
 - **License:** BSD-2-Clause
 - **Lifecycle:** Active
-- **GitHub stars:** 25,591
+- **GitHub stars:** 26,936
 
 **Key features**
 
@@ -234,7 +234,7 @@ A Markdown directory of AI products and learning resources, grouped around text,
 - **Languages:** Markdown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 6,617
+- **GitHub stars:** 6,729
 
 **Key features**
 
@@ -251,13 +251,13 @@ A beginner-friendly, 12-week curriculum of AI lessons, executable notebooks, qui
 - **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-microsoft--ai-for-beginners)
 - **Topics:** [Learning](../topics/learning.md#repo-microsoft--ai-for-beginners) | [Tutorials](../topics/tutorials.md#repo-microsoft--ai-for-beginners) | [Machine Learning](../topics/machine-learning.md#repo-microsoft--ai-for-beginners) | [Documentation](../topics/documentation.md#repo-microsoft--ai-for-beginners) | [Open Source](../topics/open-source.md#repo-microsoft--ai-for-beginners)
 - **Kind:** Guide
-- **Interfaces:** None established
+- **Interfaces:** Web
 - **Ecosystems:** None established
 - **Best for:** Learners seeking a structured introduction to AI concepts and neural networks; Educators adapting an open curriculum with hands-on notebook material
 - **Languages:** Jupyter Notebook, Python, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 71,153
+- **GitHub stars:** 72,024
 
 **Key features**
 
@@ -280,7 +280,7 @@ A Python-based screen-parsing project that turns UI screenshots into structured,
 - **Languages:** Python, Jupyter Notebook
 - **License:** CC-BY-4.0
 - **Lifecycle:** Active
-- **GitHub stars:** 25,633
+- **GitHub stars:** 25,690
 
 **Key features**
 
@@ -303,7 +303,7 @@ A general-purpose Transformer speech-recognition model with Python and CLI tooli
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Unknown
-- **GitHub stars:** 113,305
+- **GitHub stars:** 115,110
 
 **Key features**
 
@@ -321,12 +321,12 @@ A Python-centered OCR and document-understanding toolkit that converts images an
 - **Topics:** [Document Processing](../topics/document-processing.md#repo-paddlepaddle--paddleocr) | [Machine Learning](../topics/machine-learning.md#repo-paddlepaddle--paddleocr) | [Multimodal](../topics/multimodal.md#repo-paddlepaddle--paddleocr) | [MCP](../topics/mcp.md#repo-paddlepaddle--paddleocr) | [Data Processing](../topics/data-processing.md#repo-paddlepaddle--paddleocr) | [API Development](../topics/api-development.md#repo-paddlepaddle--paddleocr) | [Open Source](../topics/open-source.md#repo-paddlepaddle--paddleocr)
 - **Kind:** Framework
 - **Interfaces:** CLI, Agent integration, SDK, API
-- **Ecosystems:** None established
+- **Ecosystems:** LangChain
 - **Best for:** Developers extracting text and structure from images or PDF documents for downstream applications; Teams preparing document data for RAG, LLM, or agent workflows with local or hosted inference options
 - **Languages:** Python, TypeScript, Go, Java, Kotlin
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 92,998
+- **GitHub stars:** 94,683
 
 **Key features**
 
@@ -344,12 +344,12 @@ A collection of practical AI tutorials and example projects covering retrieval, 
 - **Topics:** [Learning](../topics/learning.md#repo-patchy631--ai-engineering-hub) | [Tutorials](../topics/tutorials.md#repo-patchy631--ai-engineering-hub) | [LLMs](../topics/llms.md#repo-patchy631--ai-engineering-hub) | [AI Agents](../topics/ai-agents.md#repo-patchy631--ai-engineering-hub) | [MCP](../topics/mcp.md#repo-patchy631--ai-engineering-hub) | [Local Models](../topics/local-models.md#repo-patchy631--ai-engineering-hub) | [Machine Learning](../topics/machine-learning.md#repo-patchy631--ai-engineering-hub)
 - **Kind:** Guide
 - **Interfaces:** None established
-- **Ecosystems:** Ollama
+- **Ecosystems:** Ollama, Cursor
 - **Best for:** Developers learning by adapting runnable examples
 - **Languages:** Python, Jupyter Notebook
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 42,366
+- **GitHub stars:** 42,462
 
 **Key features**
 
@@ -367,12 +367,12 @@ A self-paced, from-scratch AI-engineering curriculum spanning mathematics, machi
 - **Topics:** [Learning](../topics/learning.md#repo-rohitg00--ai-engineering-from-scratch) | [Tutorials](../topics/tutorials.md#repo-rohitg00--ai-engineering-from-scratch) | [Machine Learning](../topics/machine-learning.md#repo-rohitg00--ai-engineering-from-scratch) | [LLMs](../topics/llms.md#repo-rohitg00--ai-engineering-from-scratch) | [AI Agents](../topics/ai-agents.md#repo-rohitg00--ai-engineering-from-scratch) | [MCP](../topics/mcp.md#repo-rohitg00--ai-engineering-from-scratch) | [Multi Agent](../topics/multi-agent.md#repo-rohitg00--ai-engineering-from-scratch)
 - **Kind:** Guide
 - **Interfaces:** Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Codex, Claude Code, Cursor
 - **Best for:** Developers seeking a structured, implementation-first route into AI engineering; Engineers who want focused LLM, agent, MCP, or production-system learning tracks
 - **Languages:** Python, TypeScript, Rust, Julia, Go
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 79,802
+- **GitHub stars:** 83,632
 
 **Key features**
 
@@ -387,7 +387,7 @@ A self-paced, from-scratch AI-engineering curriculum spanning mathematics, machi
 A curated README-based collection of AI reading links, books, papers, research organizations, training environments, and selected notebooks.
 
 - **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-zslucky--awesome-ai-books)
-- **Topics:** [Documentation](../topics/documentation.md#repo-zslucky--awesome-ai-books) | [Reference](../topics/reference.md#repo-zslucky--awesome-ai-books) | [Tutorials](../topics/tutorials.md#repo-zslucky--awesome-ai-books) | [Machine Learning](../topics/machine-learning.md#repo-zslucky--awesome-ai-books) | [LLMs](../topics/llms.md#repo-zslucky--awesome-ai-books)
+- **Topics:** [Documentation](../topics/documentation.md#repo-zslucky--awesome-ai-books) | [Learning](../topics/learning.md#repo-zslucky--awesome-ai-books) | [Reference](../topics/reference.md#repo-zslucky--awesome-ai-books) | [Tutorials](../topics/tutorials.md#repo-zslucky--awesome-ai-books) | [Machine Learning](../topics/machine-learning.md#repo-zslucky--awesome-ai-books) | [LLMs](../topics/llms.md#repo-zslucky--awesome-ai-books)
 - **Kind:** Curated List
 - **Interfaces:** None established
 - **Ecosystems:** None established
@@ -395,7 +395,7 @@ A curated README-based collection of AI reading links, books, papers, research o
 - **Languages:** Jupyter Notebook
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 1,842
+- **GitHub stars:** 1,854
 
 **Key features**
 

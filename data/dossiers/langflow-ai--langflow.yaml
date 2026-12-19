@@ -48,8 +48,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.14.0
-  latest_release_at: 2026-12-08
+  latest_release: v1.14.1
+  latest_release_at: 2026-12-15
 strengths:
   - Visual iteration and editable components share the same workflow.
 caveats:
@@ -60,4 +60,4 @@ sources:
   - https://raw.githubusercontent.com/langflow-ai/langflow/cd11f71272941a78ba40f7139026988d90a47eaf/package.json
   - https://raw.githubusercontent.com/langflow-ai/langflow/cd11f71272941a78ba40f7139026988d90a47eaf/pyproject.toml
   - https://github.com/langflow-ai/langflow/releases.atom
-  - https://github.com/langflow-ai/langflow/releases/tag/v1.14.0
+  - https://github.com/langflow-ai/langflow/releases/tag/v1.14.1

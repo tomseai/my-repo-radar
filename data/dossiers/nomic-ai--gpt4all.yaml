@@ -16,7 +16,8 @@ classification:
     - chat-ui
     - self-hosted
     - local-first
-  ecosystems: []
+  ecosystems:
+    - langchain
 
 project:
   name: GPT4All

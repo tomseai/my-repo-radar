@@ -14,7 +14,8 @@ classification:
     - generative-ui
     - agent-protocols
     - web
-  ecosystems: []
+  ecosystems:
+    - langgraph
 project:
   name: CopilotKit
   kind: framework
@@ -56,8 +57,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.90.0
-  latest_release_at: 2026-11-20
+  latest_release: v1.93.0
+  latest_release_at: 2026-12-16
 strengths:
   - Combines chat, UI rendering, shared state, and human-approval primitives in one framework
   - Supports multiple major web and mobile front-end targets from a shared agent interaction model
@@ -65,7 +66,7 @@ strengths:
 caveats:
   - A working application still requires an LLM provider key and integration with the chosen agent backend
   - Slack and Microsoft Teams channels are generally available through the cloud-hosted Intelligence service
-  - The monorepo feed also contains independently versioned channel packages; v1.90.0 is the primary CopilotKit release, not the newest feed entry
+  - Channel packages have independent versions; the release listed here is for CopilotKit itself
 sources:
   - https://raw.githubusercontent.com/CopilotKit/CopilotKit/4bf3945125a27a9eb21fe722d26bc90779e296fc/README.md
   - https://raw.githubusercontent.com/CopilotKit/CopilotKit/4bf3945125a27a9eb21fe722d26bc90779e296fc/LICENSE
@@ -73,4 +74,4 @@ sources:
   - https://raw.githubusercontent.com/CopilotKit/CopilotKit/4bf3945125a27a9eb21fe722d26bc90779e296fc/packages/core/package.json
   - https://raw.githubusercontent.com/CopilotKit/CopilotKit/4bf3945125a27a9eb21fe722d26bc90779e296fc/sdk-python/pyproject.toml
   - https://github.com/CopilotKit/CopilotKit/releases.atom
-  - https://github.com/CopilotKit/CopilotKit/releases/tag/v1.90.0
+  - https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.0

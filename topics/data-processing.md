@@ -27,13 +27,13 @@ A Python document-intelligence library and command-line converter that turns PDF
 - **Languages:** Python
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 41,016
+- **GitHub stars:** 41,292
 
 **Key features**
 
   - Converts PDF, image, PPTX, DOCX, XLSX, HTML, and EPUB inputs across languages
   - Preserves or formats tables, forms, equations, math, links, references, code blocks, and extracted images
-  - Provides CLI commands for individual files, directories, chunks, a Streamlit UI, and a small API server
+  - Includes single-file and batch CLI commands, an interactive browser viewer, a legacy Streamlit option and a small API server
 
 <a id="repo-foundationagents--openmanus"></a>
 
@@ -50,7 +50,7 @@ A Python framework and command-line runtime for configuring LLM-backed general a
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 59,007
+- **GitHub stars:** 59,115
 
 **Key features**
 
@@ -73,7 +73,7 @@ A deep-learning file-content detector available as a Rust command-line tool and 
 - **Languages:** Rust, Python, TypeScript, Go
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 18,853
+- **GitHub stars:** 18,934
 
 **Key features**
 
@@ -88,15 +88,15 @@ A deep-learning file-content detector available as a Rust command-line tool and 
 A retrieval-augmented generation framework combining knowledge graphs and vector search, with document ingestion, a Python SDK, REST API, and web interface.
 
 - **Category:** [Context and Memory](../categories/context-and-memory.md#repo-hkuds--lightrag)
-- **Topics:** [LLMs](../topics/llms.md#repo-hkuds--lightrag) | [Document Processing](../topics/document-processing.md#repo-hkuds--lightrag) | [Search](../topics/search.md#repo-hkuds--lightrag) | [Multimodal](../topics/multimodal.md#repo-hkuds--lightrag) | [API Development](../topics/api-development.md#repo-hkuds--lightrag) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--lightrag) | [Data Processing](../topics/data-processing.md#repo-hkuds--lightrag)
+- **Topics:** [LLMs](../topics/llms.md#repo-hkuds--lightrag) | [Local Models](../topics/local-models.md#repo-hkuds--lightrag) | [Document Processing](../topics/document-processing.md#repo-hkuds--lightrag) | [Search](../topics/search.md#repo-hkuds--lightrag) | [Multimodal](../topics/multimodal.md#repo-hkuds--lightrag) | [API Development](../topics/api-development.md#repo-hkuds--lightrag) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--lightrag) | [Data Processing](../topics/data-processing.md#repo-hkuds--lightrag)
 - **Kind:** Framework
 - **Interfaces:** CLI, Web, SDK, API
-- **Ecosystems:** None established
+- **Ecosystems:** Ollama
 - **Best for:** Developers building document-grounded question-answering systems; Exploring graph-based retrieval with configurable models and storage
 - **Languages:** Python, TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 40,923
+- **GitHub stars:** 41,227
 
 **Key features**
 
@@ -114,12 +114,12 @@ A semantic ontology system that builds and serves governed business context from
 - **Topics:** [Context Engineering](../topics/context-engineering.md#repo-nvidia--auto-ontology) | [Data Processing](../topics/data-processing.md#repo-nvidia--auto-ontology) | [Databases](../topics/databases.md#repo-nvidia--auto-ontology) | [Search](../topics/search.md#repo-nvidia--auto-ontology) | [LLMs](../topics/llms.md#repo-nvidia--auto-ontology) | [AI Agents](../topics/ai-agents.md#repo-nvidia--auto-ontology) | [MCP](../topics/mcp.md#repo-nvidia--auto-ontology) | [Self Hosted](../topics/self-hosted.md#repo-nvidia--auto-ontology)
 - **Kind:** Application
 - **Interfaces:** Web, API, CLI, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Cursor, LangChain
 - **Best for:** Teams grounding analytical agents in shared business definitions across data sources
 - **Languages:** Python, TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 17,605
+- **GitHub stars:** 20,548
 
 **Key features**
 
@@ -137,12 +137,12 @@ A Python-centered OCR and document-understanding toolkit that converts images an
 - **Topics:** [Document Processing](../topics/document-processing.md#repo-paddlepaddle--paddleocr) | [Machine Learning](../topics/machine-learning.md#repo-paddlepaddle--paddleocr) | [Multimodal](../topics/multimodal.md#repo-paddlepaddle--paddleocr) | [MCP](../topics/mcp.md#repo-paddlepaddle--paddleocr) | [Data Processing](../topics/data-processing.md#repo-paddlepaddle--paddleocr) | [API Development](../topics/api-development.md#repo-paddlepaddle--paddleocr) | [Open Source](../topics/open-source.md#repo-paddlepaddle--paddleocr)
 - **Kind:** Framework
 - **Interfaces:** CLI, Agent integration, SDK, API
-- **Ecosystems:** None established
+- **Ecosystems:** LangChain
 - **Best for:** Developers extracting text and structure from images or PDF documents for downstream applications; Teams preparing document data for RAG, LLM, or agent workflows with local or hosted inference options
 - **Languages:** Python, TypeScript, Go, Java, Kotlin
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 92,998
+- **GitHub stars:** 94,683
 
 **Key features**
 
@@ -157,15 +157,15 @@ A Python-centered OCR and document-understanding toolkit that converts images an
 A Python framework for declarative LLM-powered processing of structured and unstructured datasets, offering map-reduce-style operators, Python and YAML pipelines, automatic cost-quality optimization, parsing extras, and a visual playground.
 
 - **Category:** [Data and Processing](../categories/data-and-processing.md#repo-ucbepic--docetl)
-- **Topics:** [Document Processing](../topics/document-processing.md#repo-ucbepic--docetl) | [Data Processing](../topics/data-processing.md#repo-ucbepic--docetl) | [LLMs](../topics/llms.md#repo-ucbepic--docetl) | [Automation](../topics/automation.md#repo-ucbepic--docetl) | [Evaluation](../topics/evaluation.md#repo-ucbepic--docetl) | [Cost Management](../topics/cost-management.md#repo-ucbepic--docetl)
+- **Topics:** [Document Processing](../topics/document-processing.md#repo-ucbepic--docetl) | [Agent Skills](../topics/agent-skills.md#repo-ucbepic--docetl) | [Data Processing](../topics/data-processing.md#repo-ucbepic--docetl) | [LLMs](../topics/llms.md#repo-ucbepic--docetl) | [Automation](../topics/automation.md#repo-ucbepic--docetl) | [Evaluation](../topics/evaluation.md#repo-ucbepic--docetl) | [Cost Management](../topics/cost-management.md#repo-ucbepic--docetl)
 - **Kind:** Framework
-- **Interfaces:** CLI, TUI, Web, SDK
-- **Ecosystems:** None established
+- **Interfaces:** Agent integration, CLI, TUI, Web, SDK
+- **Ecosystems:** Claude Code
 - **Best for:** Data teams extracting, classifying, resolving, or summarizing large document collections; Developers who need repeatable LLM pipelines with explicit cost and quality optimization
 - **Languages:** Python, TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 4,266
+- **GitHub stars:** 4,347
 
 **Key features**
 
@@ -180,15 +180,15 @@ A Python framework for declarative LLM-powered processing of structured and unst
 A self-hostable LLM document-processing platform that turns documents into structured JSON through natural-language extraction prompts, APIs, and ETL workflows.
 
 - **Category:** [Document and Media](../categories/document-and-media.md#repo-zipstack--unstract)
-- **Topics:** [Document Processing](../topics/document-processing.md#repo-zipstack--unstract) | [LLMs](../topics/llms.md#repo-zipstack--unstract) | [Automation](../topics/automation.md#repo-zipstack--unstract) | [API Development](../topics/api-development.md#repo-zipstack--unstract) | [Data Processing](../topics/data-processing.md#repo-zipstack--unstract) | [MCP](../topics/mcp.md#repo-zipstack--unstract) | [Self Hosted](../topics/self-hosted.md#repo-zipstack--unstract)
+- **Topics:** [Document Processing](../topics/document-processing.md#repo-zipstack--unstract) | [Multi Provider](../topics/multi-provider.md#repo-zipstack--unstract) | [Local Models](../topics/local-models.md#repo-zipstack--unstract) | [LLMs](../topics/llms.md#repo-zipstack--unstract) | [Automation](../topics/automation.md#repo-zipstack--unstract) | [API Development](../topics/api-development.md#repo-zipstack--unstract) | [Data Processing](../topics/data-processing.md#repo-zipstack--unstract) | [MCP](../topics/mcp.md#repo-zipstack--unstract) | [Self Hosted](../topics/self-hosted.md#repo-zipstack--unstract)
 - **Kind:** Application
 - **Interfaces:** Web, Agent integration, API
-- **Ecosystems:** None established
+- **Ecosystems:** Ollama
 - **Best for:** Building document-extraction APIs without writing a custom LLM pipeline; Automating ingestion of business documents into data warehouses or other systems
 - **Languages:** Python, TypeScript
 - **License:** AGPL-3.0-only
 - **Lifecycle:** Active
-- **GitHub stars:** 7,463
+- **GitHub stars:** 7,516
 
 **Key features**
 

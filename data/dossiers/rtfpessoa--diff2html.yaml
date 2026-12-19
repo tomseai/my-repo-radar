@@ -58,9 +58,9 @@ strengths:
   - Covers common Git-diff presentation modes with syntax highlighting
   - Documents several consumption paths for browser and Node.js use
 caveats:
-  - Input support excludes combined and word-diff formats
+  - The pinned README excludes combined and word diffs from documented input support
   - Full syntax highlighting increases the browser bundle; the base UI can use a supplied implementation instead
-  - The pinned package manifest declares 3.0.0-beta.1. GitHub's Latest release is 3.4.55, while the recovered feed also lists tag 3.4.56.
+  - The pinned manifest declares 3.0.0-beta.1. GitHub marks 3.4.55 as Latest, but newer feed entries include 3.8.17.
 sources:
   - https://raw.githubusercontent.com/rtfpessoa/diff2html/72331ff5d13a8d4d1f11256a7b554dd0d69d7014/README.md
   - https://raw.githubusercontent.com/rtfpessoa/diff2html/72331ff5d13a8d4d1f11256a7b554dd0d69d7014/LICENSE.md

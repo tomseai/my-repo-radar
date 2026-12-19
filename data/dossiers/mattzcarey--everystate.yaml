@@ -10,6 +10,7 @@ classification:
   primary_category: testing-and-quality
   topics:
     - formal-verification
+    - agent-skills
     - testing
     - debugging
     - developer-productivity
@@ -49,17 +50,17 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.4.2
-  latest_release_at: "2026-11-29"
+  latest_release: v0.4.13
+  latest_release_at: 2026-12-17
 strengths:
   - Native and JavaScript interfaces support both command-line and embedded workflows
   - Counterexamples and trace conformance help connect model failures to real behavior
 caveats:
   - A successful check verifies the model, not the implementation; trace conformance covers only the supplied run.
-  - TLC compatibility is incomplete; the documented test suite does not fully match, and TLAPS proof checking and Java overrides are unsupported.
-  - State storage is in memory, while simulation samples behaviors rather than exhaustively checking them.
+  - TLC compatibility is incomplete; TLAPS proof checking and Java overrides are unsupported.
+  - Default state storage is in memory, while simulation samples behaviors rather than exhaustively checking them.
 sources:
   - https://raw.githubusercontent.com/mattzcarey/everystate/d331f768cd092fd387849bfcb33d3322f2291ed9/README.md
   - https://raw.githubusercontent.com/mattzcarey/everystate/d331f768cd092fd387849bfcb33d3322f2291ed9/LICENSE
   - https://raw.githubusercontent.com/mattzcarey/everystate/d331f768cd092fd387849bfcb33d3322f2291ed9/ARCHITECTURE.md
-  - https://github.com/mattzcarey/everystate/releases/tag/v0.4.2
+  - https://github.com/mattzcarey/everystate/releases/tag/v0.4.13

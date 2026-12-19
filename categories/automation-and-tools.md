@@ -2,36 +2,38 @@
 
 # Automation and Tools
 
-[Back to the main catalog](../README.md) | **13 repositories**
+[Back to the main catalog](../README.md) | **14 repositories**
 
 ## Topics in this category
 
-- [AI Agents](../topics/ai-agents.md) (10)
+- [Accessibility](../topics/accessibility.md) (1)
+- [Agent Skills](../topics/agent-skills.md) (1)
+- [AI Agents](../topics/ai-agents.md) (11)
 - [Authentication](../topics/authentication.md) (1)
-- [Automation](../topics/automation.md) (4)
+- [Automation](../topics/automation.md) (5)
 - [Browser Automation](../topics/browser-automation.md) (9)
 - [Coding Agents](../topics/coding-agents.md) (1)
-- [Computer Use](../topics/computer-use.md) (5)
+- [Computer Use](../topics/computer-use.md) (6)
 - [Containers](../topics/containers.md) (2)
 - [Debugging](../topics/debugging.md) (1)
 - [Developer Productivity](../topics/developer-productivity.md) (1)
 - [Document Processing](../topics/document-processing.md) (2)
+- [Evaluation](../topics/evaluation.md) (1)
 - [LLMs](../topics/llms.md) (2)
-- [Local Models](../topics/local-models.md) (1)
+- [Local Models](../topics/local-models.md) (3)
 - [Machine Learning](../topics/machine-learning.md) (1)
-- [MCP](../topics/mcp.md) (6)
+- [MCP](../topics/mcp.md) (10)
 - [Mobile Development](../topics/mobile-development.md) (1)
 - [Multi Provider](../topics/multi-provider.md) (3)
-- [Multimodal](../topics/multimodal.md) (1)
-- [Observability](../topics/observability.md) (1)
-- [Open Source](../topics/open-source.md) (5)
+- [Multimodal](../topics/multimodal.md) (2)
+- [Open Source](../topics/open-source.md) (4)
 - [Performance](../topics/performance.md) (1)
 - [Remote Control](../topics/remote-control.md) (1)
 - [Sandboxing](../topics/sandboxing.md) (2)
 - [Self Hosted](../topics/self-hosted.md) (2)
-- [Testing](../topics/testing.md) (2)
+- [Testing](../topics/testing.md) (3)
 - [Tool Use](../topics/tool-use.md) (5)
-- [Tracing](../topics/tracing.md) (1)
+- [Voice Control](../topics/voice-control.md) (1)
 - [Web](../topics/web.md) (3)
 - [Web Scraping](../topics/web-scraping.md) (4)
 - [Web Search](../topics/web-search.md) (1)
@@ -43,7 +45,7 @@
 A TypeScript library for embedding an AI GUI agent into a web page, where a configured language model performs text-based DOM interactions through the in-page PageAgent API rather than a headless browser or backend service.
 
 - **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-alibaba--page-agent)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-alibaba--page-agent) | [Browser Automation](../topics/browser-automation.md#repo-alibaba--page-agent) | [Web](../topics/web.md#repo-alibaba--page-agent) | [Tool Use](../topics/tool-use.md#repo-alibaba--page-agent) | [MCP](../topics/mcp.md#repo-alibaba--page-agent)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-alibaba--page-agent) | [Browser Automation](../topics/browser-automation.md#repo-alibaba--page-agent) | [Local Models](../topics/local-models.md#repo-alibaba--page-agent) | [Web](../topics/web.md#repo-alibaba--page-agent) | [Tool Use](../topics/tool-use.md#repo-alibaba--page-agent) | [MCP](../topics/mcp.md#repo-alibaba--page-agent)
 - **Kind:** Library
 - **Interfaces:** Web, Agent integration, SDK
 - **Ecosystems:** None established
@@ -51,7 +53,7 @@ A TypeScript library for embedding an AI GUI agent into a web page, where a conf
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 29,734
+- **GitHub stars:** 29,802
 
 **Key features**
 
@@ -74,7 +76,7 @@ A Python library and CLI for language-model-driven browser tasks, built around a
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 121,730
+- **GitHub stars:** 123,879
 
 **Key features**
 
@@ -86,18 +88,18 @@ A Python library and CLI for language-model-driven browser tasks, built around a
 
 ## [Chrome DevTools for agents](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 
-An MCP server and command-line tool that lets coding agents control and inspect a live Chrome browser for automation, debugging, and performance analysis.
+Chrome DevTools for agents provides an MCP server and CLI for automating Chrome, debugging pages and profiling performance.
 
 - **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-chromedevtools--chrome-devtools-mcp)
-- **Topics:** [MCP](../topics/mcp.md#repo-chromedevtools--chrome-devtools-mcp) | [Coding Agents](../topics/coding-agents.md#repo-chromedevtools--chrome-devtools-mcp) | [Browser Automation](../topics/browser-automation.md#repo-chromedevtools--chrome-devtools-mcp) | [Debugging](../topics/debugging.md#repo-chromedevtools--chrome-devtools-mcp) | [Performance](../topics/performance.md#repo-chromedevtools--chrome-devtools-mcp)
+- **Topics:** [MCP](../topics/mcp.md#repo-chromedevtools--chrome-devtools-mcp) | [Coding Agents](../topics/coding-agents.md#repo-chromedevtools--chrome-devtools-mcp) | [Browser Automation](../topics/browser-automation.md#repo-chromedevtools--chrome-devtools-mcp) | [Debugging](../topics/debugging.md#repo-chromedevtools--chrome-devtools-mcp) | [Performance](../topics/performance.md#repo-chromedevtools--chrome-devtools-mcp) | [Accessibility](../topics/accessibility.md#repo-chromedevtools--chrome-devtools-mcp)
 - **Kind:** MCP Server
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Gemini CLI, GitHub Copilot, Pi
 - **Best for:** Coding-agent workflows that need browser inspection and debugging; Developers investigating browser network, console, and performance issues
 - **Languages:** TypeScript, JavaScript
-- **License:** Apache-2.0
+- **License:** BSD-3-Clause
 - **Lifecycle:** Active
-- **GitHub stars:** 58,755
+- **GitHub stars:** 63,948
 
 **Key features**
 
@@ -120,7 +122,7 @@ Python and JavaScript wrappers that launch a custom Chromium binary through Play
 - **Languages:** Python, TypeScript, C++
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 33,017
+- **GitHub stars:** 36,162
 
 **Key features**
 
@@ -138,12 +140,12 @@ A TypeScript and Python SDK monorepo for giving AI agents authenticated, session
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-composiohq--composio) | [Tool Use](../topics/tool-use.md#repo-composiohq--composio) | [Automation](../topics/automation.md#repo-composiohq--composio) | [Authentication](../topics/authentication.md#repo-composiohq--composio) | [MCP](../topics/mcp.md#repo-composiohq--composio) | [Multi Provider](../topics/multi-provider.md#repo-composiohq--composio) | [Sandboxing](../topics/sandboxing.md#repo-composiohq--composio)
 - **Kind:** Library
 - **Interfaces:** CLI, Agent integration, SDK
-- **Ecosystems:** LangChain
+- **Ecosystems:** LangChain, LangGraph, Vercel AI SDK
 - **Best for:** Agent builders who need authenticated third-party tools scoped to individual users; Teams integrating agent frameworks through SDK adapters or a session-hosted MCP endpoint
 - **Languages:** TypeScript, Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 31,233
+- **GitHub stars:** 31,652
 
 **Key features**
 
@@ -155,24 +157,24 @@ A TypeScript and Python SDK monorepo for giving AI agents authenticated, session
 
 ## [Mobilerun](https://github.com/droidrun/mobilerun)
 
-A Python framework for LLM agents that control Android and iOS devices with mobile-native UI tools through a CLI, terminal UI, Docker, or Python API.
+A Python framework and CLI for controlling local and cloud Android and iOS devices with scripts, agent tasks or hosted MCP tools.
 
 - **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-droidrun--mobilerun)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-droidrun--mobilerun) | [Mobile Development](../topics/mobile-development.md#repo-droidrun--mobilerun) | [Computer Use](../topics/computer-use.md#repo-droidrun--mobilerun) | [Tool Use](../topics/tool-use.md#repo-droidrun--mobilerun) | [Multi Provider](../topics/multi-provider.md#repo-droidrun--mobilerun) | [Observability](../topics/observability.md#repo-droidrun--mobilerun) | [Tracing](../topics/tracing.md#repo-droidrun--mobilerun)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-droidrun--mobilerun) | [Automation](../topics/automation.md#repo-droidrun--mobilerun) | [Computer Use](../topics/computer-use.md#repo-droidrun--mobilerun) | [Mobile Development](../topics/mobile-development.md#repo-droidrun--mobilerun) | [Testing](../topics/testing.md#repo-droidrun--mobilerun) | [Tool Use](../topics/tool-use.md#repo-droidrun--mobilerun) | [MCP](../topics/mcp.md#repo-droidrun--mobilerun) | [Agent Skills](../topics/agent-skills.md#repo-droidrun--mobilerun)
 - **Kind:** Framework
-- **Interfaces:** CLI, TUI, SDK
-- **Ecosystems:** Ollama
-- **Best for:** Automating and testing workflows on locally connected mobile devices; Building mobile agents that need UI-tree, screenshot, gesture, and app-control tools
+- **Interfaces:** CLI, SDK, Agent integration
+- **Ecosystems:** Claude Code, Codex, Cursor, OpenCode
+- **Best for:** Teams testing app workflows on connected phones or cloud devices
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 10,089
+- **GitHub stars:** 10,406
 
 **Key features**
 
-  - Controls device UI through taps, swipes, text input, app launching, and device-state tools
-  - Combines accessibility trees and screenshots, with vision and screenshot-only modes
-  - Offers direct execution and manager-executor reasoning modes for multi-step tasks
+  - Control apps with taps, text input and screen inspection
+  - Record device sessions and replay macros
+  - Install agent skills and configure hosted MCP access for Claude Code, Codex, Cursor or OpenCode
 
 <a id="repo-firecrawl--firecrawl"></a>
 
@@ -181,15 +183,15 @@ A Python framework for LLM agents that control Android and iOS devices with mobi
 A web-content toolkit with a local CLI and MCP server, a hosted API, and a separately deployable self-hosted server for extracting and using website content.
 
 - **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-firecrawl--firecrawl)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-firecrawl--firecrawl) | [LLMs](../topics/llms.md#repo-firecrawl--firecrawl) | [Web Search](../topics/web-search.md#repo-firecrawl--firecrawl) | [Web Scraping](../topics/web-scraping.md#repo-firecrawl--firecrawl) | [Browser Automation](../topics/browser-automation.md#repo-firecrawl--firecrawl) | [Document Processing](../topics/document-processing.md#repo-firecrawl--firecrawl) | [Self Hosted](../topics/self-hosted.md#repo-firecrawl--firecrawl) | [Open Source](../topics/open-source.md#repo-firecrawl--firecrawl)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-firecrawl--firecrawl) | [MCP](../topics/mcp.md#repo-firecrawl--firecrawl) | [LLMs](../topics/llms.md#repo-firecrawl--firecrawl) | [Web Search](../topics/web-search.md#repo-firecrawl--firecrawl) | [Web Scraping](../topics/web-scraping.md#repo-firecrawl--firecrawl) | [Browser Automation](../topics/browser-automation.md#repo-firecrawl--firecrawl) | [Document Processing](../topics/document-processing.md#repo-firecrawl--firecrawl) | [Self Hosted](../topics/self-hosted.md#repo-firecrawl--firecrawl) | [Open Source](../topics/open-source.md#repo-firecrawl--firecrawl)
 - **Kind:** Service
 - **Interfaces:** CLI, Agent integration, SDK, API
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Cursor, Gemini CLI, Codex
 - **Best for:** Developers supplying web content to AI applications and agents; Teams choosing between a local parser, hosted web tools, and a self-hosted server
 - **Languages:** TypeScript, Go, Python, Rust
 - **License:** AGPL-3.0-or-later
 - **Lifecycle:** Active
-- **GitHub stars:** 206,568
+- **GitHub stars:** 221,820
 
 **Key features**
 
@@ -206,13 +208,13 @@ A Node.js CLI that turns supported websites, logged-in Chrome sessions, Electron
 - **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-jackwener--opencli)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-jackwener--opencli) | [Browser Automation](../topics/browser-automation.md#repo-jackwener--opencli) | [Computer Use](../topics/computer-use.md#repo-jackwener--opencli) | [Tool Use](../topics/tool-use.md#repo-jackwener--opencli) | [Web](../topics/web.md#repo-jackwener--opencli) | [Automation](../topics/automation.md#repo-jackwener--opencli) | [Developer Productivity](../topics/developer-productivity.md#repo-jackwener--opencli) | [Open Source](../topics/open-source.md#repo-jackwener--opencli)
 - **Kind:** Application
-- **Interfaces:** CLI, Web, Agent integration
+- **Interfaces:** CLI, Desktop, Web, Agent integration
 - **Ecosystems:** None established
 - **Best for:** Developers and agents automating websites through an existing authenticated Chrome profile; Authors building reusable site adapters or consolidating local tools behind one CLI
 - **Languages:** JavaScript, TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 31,223
+- **GitHub stars:** 33,617
 
 **Key features**
 
@@ -235,7 +237,7 @@ A Python-based screen-parsing project that turns UI screenshots into structured,
 - **Languages:** Python, Jupyter Notebook
 - **License:** CC-BY-4.0
 - **Lifecycle:** Active
-- **GitHub stars:** 25,633
+- **GitHub stars:** 25,690
 
 **Key features**
 
@@ -252,13 +254,13 @@ A Model Context Protocol server that lets LLM clients automate web pages through
 - **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-microsoft--playwright-mcp)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-microsoft--playwright-mcp) | [MCP](../topics/mcp.md#repo-microsoft--playwright-mcp) | [Browser Automation](../topics/browser-automation.md#repo-microsoft--playwright-mcp) | [Automation](../topics/automation.md#repo-microsoft--playwright-mcp)
 - **Kind:** MCP Server
-- **Interfaces:** Agent integration, API
+- **Interfaces:** SDK, Agent integration, API
 - **Ecosystems:** None established
 - **Best for:** MCP-enabled agents that need deterministic browser interaction; Exploratory automation or long-running workflows that benefit from persistent browser context
 - **Languages:** TypeScript, JavaScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 39,994
+- **GitHub stars:** 41,226
 
 **Key features**
 
@@ -281,7 +283,7 @@ A browser extension that carries out natural-language tasks in the current signe
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 14,534
+- **GitHub stars:** 14,608
 
 **Key features**
 
@@ -296,15 +298,15 @@ A browser extension that carries out natural-language tasks in the current signe
 A computer-use monorepo for building and evaluating agents through Cua Spaces for shared desktops, cross-platform desktop drivers, virtual machines, and benchmarks for computer-use agents.
 
 - **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-trycua--cua)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-trycua--cua) | [Computer Use](../topics/computer-use.md#repo-trycua--cua) | [Sandboxing](../topics/sandboxing.md#repo-trycua--cua) | [Remote Control](../topics/remote-control.md#repo-trycua--cua) | [Automation](../topics/automation.md#repo-trycua--cua) | [MCP](../topics/mcp.md#repo-trycua--cua) | [Containers](../topics/containers.md#repo-trycua--cua) | [Testing](../topics/testing.md#repo-trycua--cua) | [Open Source](../topics/open-source.md#repo-trycua--cua)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-trycua--cua) | [Evaluation](../topics/evaluation.md#repo-trycua--cua) | [Computer Use](../topics/computer-use.md#repo-trycua--cua) | [Sandboxing](../topics/sandboxing.md#repo-trycua--cua) | [Remote Control](../topics/remote-control.md#repo-trycua--cua) | [Automation](../topics/automation.md#repo-trycua--cua) | [MCP](../topics/mcp.md#repo-trycua--cua) | [Containers](../topics/containers.md#repo-trycua--cua) | [Testing](../topics/testing.md#repo-trycua--cua)
 - **Kind:** Framework
-- **Interfaces:** CLI, Agent integration, SDK
+- **Interfaces:** Desktop, API, CLI, Agent integration, SDK
 - **Ecosystems:** None established
 - **Best for:** Building agents that operate desktop, mobile, container, or VM interfaces; Evaluating or training computer-use agents in reproducible environments
 - **Languages:** Python, Rust, Go, TypeScript
 - **License:** Mixed MIT and FSL-1.1-MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 32,769
+- **GitHub stars:** 36,381
 
 **Key features**
 
@@ -319,18 +321,41 @@ A computer-use monorepo for building and evaluating agents through Cua Spaces fo
 A Python crawler and scraper that uses browser automation to turn web pages into LLM-ready Markdown or structured data for agents, RAG, and pipelines.
 
 - **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-unclecode--crawl4ai)
-- **Topics:** [Web Scraping](../topics/web-scraping.md#repo-unclecode--crawl4ai) | [LLMs](../topics/llms.md#repo-unclecode--crawl4ai) | [Web](../topics/web.md#repo-unclecode--crawl4ai) | [Browser Automation](../topics/browser-automation.md#repo-unclecode--crawl4ai) | [Document Processing](../topics/document-processing.md#repo-unclecode--crawl4ai) | [Self Hosted](../topics/self-hosted.md#repo-unclecode--crawl4ai) | [Open Source](../topics/open-source.md#repo-unclecode--crawl4ai)
+- **Topics:** [Web Scraping](../topics/web-scraping.md#repo-unclecode--crawl4ai) | [MCP](../topics/mcp.md#repo-unclecode--crawl4ai) | [LLMs](../topics/llms.md#repo-unclecode--crawl4ai) | [Web](../topics/web.md#repo-unclecode--crawl4ai) | [Browser Automation](../topics/browser-automation.md#repo-unclecode--crawl4ai) | [Document Processing](../topics/document-processing.md#repo-unclecode--crawl4ai) | [Self Hosted](../topics/self-hosted.md#repo-unclecode--crawl4ai) | [Open Source](../topics/open-source.md#repo-unclecode--crawl4ai)
 - **Kind:** Library
-- **Interfaces:** CLI, SDK, API
-- **Ecosystems:** None established
+- **Interfaces:** Web, Agent integration, CLI, SDK, API
+- **Ecosystems:** Claude Code, Ollama
 - **Best for:** Python projects that need controllable asynchronous web extraction; Preparing crawled web content for LLM, RAG, or structured-data workflows
 - **Languages:** Python, JavaScript
 - **License:** Apache License 2.0 with an additional attribution requirement
 - **Lifecycle:** Active
-- **GitHub stars:** 87,654
+- **GitHub stars:** 89,173
 
 **Key features**
 
   - Asynchronous single-URL and multi-URL crawling through AsyncWebCrawler
   - Clean and relevance-filtered Markdown with citations and custom strategies
   - CSS/XPath and LLM-driven structured-data extraction
+
+<a id="repo-walidboulanouar--freefall"></a>
+
+## [Freefall](https://github.com/walidboulanouar/freefall)
+
+A voice-controlled desktop agent that uses screen context to plan and perform mouse and keyboard actions with hosted or local models.
+
+- **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-walidboulanouar--freefall)
+- **Topics:** [MCP](../topics/mcp.md#repo-walidboulanouar--freefall) | [Computer Use](../topics/computer-use.md#repo-walidboulanouar--freefall) | [Voice Control](../topics/voice-control.md#repo-walidboulanouar--freefall) | [Multimodal](../topics/multimodal.md#repo-walidboulanouar--freefall) | [Multi Provider](../topics/multi-provider.md#repo-walidboulanouar--freefall) | [Local Models](../topics/local-models.md#repo-walidboulanouar--freefall) | [AI Agents](../topics/ai-agents.md#repo-walidboulanouar--freefall)
+- **Kind:** Application
+- **Interfaces:** Agent integration, API, Desktop, CLI
+- **Ecosystems:** Claude Code, Cursor, Ollama, Codex
+- **Best for:** People directing desktop tasks by voice while retaining the ability to interrupt execution
+- **Languages:** Python, Rust, Swift
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 31,977
+
+**Key features**
+
+  - Exposes screen observation and task control through an MCP server over stdio or authenticated HTTP.
+  - Stream voice and screen context to a selected model
+  - Limit visual context to one application in private mode

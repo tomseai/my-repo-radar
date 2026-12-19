@@ -39,16 +39,16 @@ import:
     default_branch: main
     description: Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 270
+    forks: 283
     homepage: ""
     latest_release: null
     license_spdx: MIT
-    open_issues: 9
+    open_issues: 12
     primary_language: Shell
     pushed_at: 2026-08-24T21:07:36Z
-    stars: 3117
+    stars: 3332
     topics:
       - accessibility
       - agent-skills
@@ -58,7 +58,7 @@ import:
       - skills
       - testing
       - web-performance
-    updated_at: 2026-11-22T03:23:17Z
+    updated_at: 2026-12-19T03:50:44Z
   sources:
     - observed_at: 2026-02-02T14:31:37Z
       relation: starred

@@ -10,6 +10,7 @@ classification:
   primary_category: "context-and-memory"
   topics:
     - ai-agents
+    - local-models
     - agent-memory
     - agent-skills
     - llms
@@ -21,6 +22,8 @@ classification:
   ecosystems:
     - claude-code
     - openclaw
+    - codex
+    - ollama
 project:
   name: Cognee
   kind: framework
@@ -35,7 +38,7 @@ key_features:
   - Routes retrieval across graph, vector, and session-memory search strategies
   - Offers a local UI, API service, CLI, and MCP server deployment modes
   - Supports embedded local development and Postgres, graph, vector, and cache backends
-  - Includes Claude Code and OpenClaw integration paths
+  - Provides setup instructions for Claude Code, Codex and OpenClaw memory plugins
 usage:
   interfaces:
     - cli
@@ -65,8 +68,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.6.10
-  latest_release_at: 2026-11-18
+  latest_release: v1.6.17
+  latest_release_at: 2026-12-18
 strengths:
   - Combines persistent graph and vector retrieval rather than a single retrieval mechanism
   - Exposes the memory layer through several local and service interfaces
@@ -81,4 +84,4 @@ sources:
   - https://raw.githubusercontent.com/topoteretes/cognee/1961133d0c68b450fe8e71941a756371e94f7c04/LICENSE
   - https://raw.githubusercontent.com/topoteretes/cognee/1961133d0c68b450fe8e71941a756371e94f7c04/pyproject.toml
   - https://github.com/topoteretes/cognee/releases.atom
-  - https://github.com/topoteretes/cognee/releases/tag/v1.6.10
+  - https://github.com/topoteretes/cognee/releases/tag/v1.6.17

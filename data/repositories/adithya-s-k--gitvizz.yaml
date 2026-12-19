@@ -45,18 +45,18 @@ import:
     default_branch: main
     description: Visualize and analyze GitHub or local repositories using LLM-friendly summaries, file structure, and interactive dependency graphs.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 57
+    forks: 58
     homepage: https://gitvizz.com
     latest_release: null
     license_spdx: null
     open_issues: 7
     primary_language: TypeScript
     pushed_at: 2026-02-12T15:33:32Z
-    stars: 466
+    stars: 469
     topics: []
-    updated_at: 2026-11-13T03:44:09Z
+    updated_at: 2026-12-01T07:08:06Z
   sources:
     - observed_at: 2026-05-18T18:32:49Z
       relation: starred

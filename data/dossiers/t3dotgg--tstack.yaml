@@ -15,7 +15,9 @@ classification:
     - pull-requests
     - github
     - developer-productivity
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
 project:
   name: tstack
   kind: skill-or-plugin

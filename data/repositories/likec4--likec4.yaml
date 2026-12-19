@@ -7,12 +7,14 @@ analysis:
       - typescript
     topics:
       - visualization
+      - mcp
       - documentation
       - developer-productivity
     use_cases:
       - design-interfaces
       - improve-developer-workflow
   evidence:
+    - {"claim":"LikeC4 exposes removal-impact and list-diffs through MCP.","source_type":"repository-file","url":"https://raw.githubusercontent.com/likec4/likec4/f3362dac2ba35f36a89df05d22a786fd9aa90706/CHANGELOG.md","checked_at":"2026-12-19","confidence":"high"}
     - { "claim": "Primary purpose for the developer-tooling category: A modeling language and toolchain for generating software architecture diagrams from a textual model.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/likec4/likec4/f3362dac2ba35f36a89df05d22a786fd9aa90706/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: A modeling language and toolchain for generating software architecture diagrams from a textual model.
       source_type: repository-file
@@ -40,25 +42,25 @@ import:
     default_branch: main
     description: Visualize, collaborate, and evolve the software architecture with always actual and live diagrams from your code
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 433
+    forks: 486
     homepage: https://likec4.dev
     latest_release:
-      tag: v1.61.0
-      published_at: 2026-11-14T16:49:54Z
-      url: https://github.com/likec4/likec4/releases/tag/v1.61.0
+      tag: v1.62.0
+      url: https://github.com/likec4/likec4/releases/tag/v1.62.0
+      published_at: 2026-12-16T13:42:23Z
     license_spdx: MIT
-    open_issues: 201
+    open_issues: 200
     primary_language: TypeScript
-    pushed_at: 2026-11-21T01:04:27Z
-    stars: 6136
+    pushed_at: 2026-12-19T03:09:05Z
+    stars: 6595
     topics:
       - architecture
       - architecture-as-code
       - c4
       - diagrams
-    updated_at: 2026-11-22T07:34:24Z
+    updated_at: 2026-12-19T03:30:11Z
   sources:
     - observed_at: 2026-11-21T21:15:05Z
       relation: starred

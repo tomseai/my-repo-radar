@@ -2,11 +2,12 @@
 
 # LLM Gateways
 
-[Back to the main catalog](../README.md) | **7 repositories**
+[Back to the main catalog](../README.md) | **10 repositories**
 
 ## Primary categories represented
 
-- [Model Access](../categories/model-access.md) (7)
+- [LLM Observability](../categories/llm-observability.md) (1)
+- [Model Access](../categories/model-access.md) (9)
 
 <a id="repo-berriai--litellm"></a>
 
@@ -15,15 +16,15 @@
 A Python SDK and deployable AI gateway that presents a unified API for many LLM providers and adds centralized production controls.
 
 - **Category:** [Model Access](../categories/model-access.md#repo-berriai--litellm)
-- **Topics:** [LLMs](../topics/llms.md#repo-berriai--litellm) | [LLM Gateways](../topics/llm-gateways.md#repo-berriai--litellm) | [Multi Provider](../topics/multi-provider.md#repo-berriai--litellm) | [Model Routing](../topics/model-routing.md#repo-berriai--litellm) | [Authentication](../topics/authentication.md#repo-berriai--litellm) | [Observability](../topics/observability.md#repo-berriai--litellm) | [Self Hosted](../topics/self-hosted.md#repo-berriai--litellm)
+- **Topics:** [LLMs](../topics/llms.md#repo-berriai--litellm) | [Cost Management](../topics/cost-management.md#repo-berriai--litellm) | [MCP](../topics/mcp.md#repo-berriai--litellm) | [LLM Gateways](../topics/llm-gateways.md#repo-berriai--litellm) | [Multi Provider](../topics/multi-provider.md#repo-berriai--litellm) | [Model Routing](../topics/model-routing.md#repo-berriai--litellm) | [Authentication](../topics/authentication.md#repo-berriai--litellm) | [Observability](../topics/observability.md#repo-berriai--litellm) | [Self Hosted](../topics/self-hosted.md#repo-berriai--litellm)
 - **Kind:** Service
 - **Interfaces:** CLI, Web, SDK, API
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex, OpenCode, Pi, Ollama
 - **Best for:** Applications that need a provider-neutral LLM client interface; Teams centralizing model access, virtual keys, spend controls, and routing
 - **Languages:** Python, Rust, TypeScript
 - **License:** MIT for most repository content, with separate terms for litellm/enterprise/
 - **Lifecycle:** Active
-- **GitHub stars:** 63,690
+- **GitHub stars:** 65,310
 
 **Key features**
 
@@ -41,12 +42,12 @@ A self-hosted AI gateway, dashboard, and command-line tool that routes compatibl
 - **Topics:** [LLMs](../topics/llms.md#repo-cheaper-inference--omniroute) | [LLM Gateways](../topics/llm-gateways.md#repo-cheaper-inference--omniroute) | [Model Routing](../topics/model-routing.md#repo-cheaper-inference--omniroute) | [Multi Provider](../topics/multi-provider.md#repo-cheaper-inference--omniroute) | [MCP](../topics/mcp.md#repo-cheaper-inference--omniroute) | [Self Hosted](../topics/self-hosted.md#repo-cheaper-inference--omniroute) | [Token Usage](../topics/token-usage.md#repo-cheaper-inference--omniroute)
 - **Kind:** Service
 - **Interfaces:** CLI, Web, Agent integration, API
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex, OpenCode, Gemini CLI, Cline, Ollama
 - **Best for:** Centralizing local or remote routing for several coding tools and AI providers; Applying configurable fallback, quota management, and compression to agent traffic
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 89,505
+- **GitHub stars:** 94,936
 
 **Key features**
 
@@ -64,18 +65,64 @@ A self-hosted AI gateway and dashboard that presents one OpenAI-compatible endpo
 - **Topics:** [LLMs](../topics/llms.md#repo-decolua--9router) | [LLM Gateways](../topics/llm-gateways.md#repo-decolua--9router) | [Model Routing](../topics/model-routing.md#repo-decolua--9router) | [Multi Provider](../topics/multi-provider.md#repo-decolua--9router) | [Self Hosted](../topics/self-hosted.md#repo-decolua--9router) | [Token Usage](../topics/token-usage.md#repo-decolua--9router)
 - **Kind:** Service
 - **Interfaces:** CLI, Web, API
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex, GitHub Copilot, Cursor, OpenClaw
 - **Best for:** Running local or self-hosted model routing for compatible coding tools; Combining provider subscriptions, API keys, and fallback models behind one endpoint
 - **Languages:** JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 32,727
+- **GitHub stars:** 33,551
 
 **Key features**
 
   - OpenAI-compatible API plus translation among OpenAI, Claude, Gemini, Cursor, Kiro, Vertex, and other formats
   - Configurable model combinations with account- and provider-level fallback
   - OAuth and API-key provider connections with token refresh and quota tracking
+
+<a id="repo-farion1231--cc-switch"></a>
+
+## [CC Switch](https://github.com/farion1231/cc-switch)
+
+A desktop manager for switching model providers and coordinating coding-tool settings across clients such as Claude Code and Codex.
+
+- **Category:** [Model Access](../categories/model-access.md#repo-farion1231--cc-switch)
+- **Topics:** [Multi Provider](../topics/multi-provider.md#repo-farion1231--cc-switch) | [LLM Gateways](../topics/llm-gateways.md#repo-farion1231--cc-switch) | [Model Routing](../topics/model-routing.md#repo-farion1231--cc-switch) | [MCP](../topics/mcp.md#repo-farion1231--cc-switch) | [Agent Skills](../topics/agent-skills.md#repo-farion1231--cc-switch) | [Prompt Engineering](../topics/prompt-engineering.md#repo-farion1231--cc-switch)
+- **Kind:** Application
+- **Interfaces:** Desktop, API
+- **Ecosystems:** GitHub Copilot, Claude Code, Codex, Gemini CLI, OpenCode, OpenClaw, Hermes Agent, Pi
+- **Best for:** Developers maintaining several agent clients and provider profiles
+- **Languages:** Rust, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 162,482
+
+**Key features**
+
+  - Switch provider profiles
+  - Optionally route requests through a local proxy with format conversion and failover for supported clients
+  - Sync MCP servers and skills to selected tools
+
+<a id="repo-langfuse--langfuse"></a>
+
+## [Langfuse](https://github.com/langfuse/langfuse)
+
+An LLM engineering platform for tracing, prompt management, evaluation, datasets, and debugging AI applications.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-langfuse--langfuse)
+- **Topics:** [LLMs](../topics/llms.md#repo-langfuse--langfuse) | [Tracing](../topics/tracing.md#repo-langfuse--langfuse) | [Evaluation](../topics/evaluation.md#repo-langfuse--langfuse) | [LLM Gateways](../topics/llm-gateways.md#repo-langfuse--langfuse) | [Cost Management](../topics/cost-management.md#repo-langfuse--langfuse) | [Observability](../topics/observability.md#repo-langfuse--langfuse) | [Self Hosted](../topics/self-hosted.md#repo-langfuse--langfuse)
+- **Kind:** Application
+- **Interfaces:** Web, SDK, API
+- **Ecosystems:** LangChain, LangGraph, Vercel AI SDK
+- **Best for:** Teams developing and operating LLM applications that need observability and evaluation; Organizations choosing between managed Cloud and self-hosted LLMOps infrastructure
+- **Languages:** TypeScript
+- **License:** MIT Expat for non-EE code; separate EE license
+- **Lifecycle:** Active
+- **GitHub stars:** 38,814
+
+**Key features**
+
+  - Trace LLM calls, retrieval, embeddings, agent actions, sessions, and application logic
+  - Version, collaboratively manage, and cache prompts
+  - Run LLM-as-a-judge, code, feedback, manual-labeling, and custom evaluations
 
 <a id="repo-maximhq--bifrost"></a>
 
@@ -87,18 +134,41 @@ A high-performance AI gateway that exposes a single OpenAI-compatible API across
 - **Topics:** [LLMs](../topics/llms.md#repo-maximhq--bifrost) | [LLM Gateways](../topics/llm-gateways.md#repo-maximhq--bifrost) | [Multi Provider](../topics/multi-provider.md#repo-maximhq--bifrost) | [Model Routing](../topics/model-routing.md#repo-maximhq--bifrost) | [Observability](../topics/observability.md#repo-maximhq--bifrost) | [Cost Management](../topics/cost-management.md#repo-maximhq--bifrost) | [MCP](../topics/mcp.md#repo-maximhq--bifrost) | [Authentication](../topics/authentication.md#repo-maximhq--bifrost)
 - **Kind:** Service
 - **Interfaces:** CLI, Web, SDK, API
-- **Ecosystems:** None established
+- **Ecosystems:** Ollama, LangChain
 - **Best for:** Backend teams centralizing access to multiple AI providers behind a compatible API; Production AI services that need routing reliability, usage governance, and request observability
 - **Languages:** Go, TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 9,945
+- **GitHub stars:** 10,544
 
 **Key features**
 
-  - Unifies more than 23 providers through an OpenAI-compatible HTTP API
+  - Unifies at least 23 providers through an OpenAI-compatible HTTP API
   - Provides automatic fallback and load balancing across providers, models, and API keys
   - Adds semantic caching, multimodal and streaming support, plus a plugin architecture
+
+<a id="repo-mnfst--llm-gateway"></a>
+
+## [Manifest LLM Gateway](https://github.com/mnfst/llm-gateway)
+
+An open-source service for routing AI-agent and application requests through one OpenAI-compatible endpoint while connecting provider keys, subscriptions, local models, fallbacks, and usage tracking.
+
+- **Category:** [Model Access](../categories/model-access.md#repo-mnfst--llm-gateway)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-mnfst--llm-gateway) | [LLMs](../topics/llms.md#repo-mnfst--llm-gateway) | [Model Routing](../topics/model-routing.md#repo-mnfst--llm-gateway) | [LLM Gateways](../topics/llm-gateways.md#repo-mnfst--llm-gateway) | [Local Models](../topics/local-models.md#repo-mnfst--llm-gateway) | [Cost Management](../topics/cost-management.md#repo-mnfst--llm-gateway) | [Multi Provider](../topics/multi-provider.md#repo-mnfst--llm-gateway) | [Observability](../topics/observability.md#repo-mnfst--llm-gateway) | [Self Hosted](../topics/self-hosted.md#repo-mnfst--llm-gateway)
+- **Kind:** Service
+- **Interfaces:** Web, API
+- **Ecosystems:** GitHub Copilot, Ollama
+- **Best for:** Teams centralizing provider access and model routing for AI applications; Self-hosted deployments that need model fallbacks and spend or token visibility
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 7,713
+
+**Key features**
+
+  - Routes requests according to complexity, specificity, and custom HTTP headers
+  - Mixes API-key providers, subscription flows, local models, and custom compatible endpoints
+  - Provides fallback routing when a model query fails
 
 <a id="repo-portkey-ai--gateway"></a>
 
@@ -107,15 +177,15 @@ A high-performance AI gateway that exposes a single OpenAI-compatible API across
 An MIT-licensed AI gateway that presents one API for routing language and multimodal-model requests, with configurable reliability, security, and operational controls for applications that use multiple providers.
 
 - **Category:** [Model Access](../categories/model-access.md#repo-portkey-ai--gateway)
-- **Topics:** [LLMs](../topics/llms.md#repo-portkey-ai--gateway) | [LLM Gateways](../topics/llm-gateways.md#repo-portkey-ai--gateway) | [Model Routing](../topics/model-routing.md#repo-portkey-ai--gateway) | [Observability](../topics/observability.md#repo-portkey-ai--gateway) | [Policy Enforcement](../topics/policy-enforcement.md#repo-portkey-ai--gateway) | [Self Hosted](../topics/self-hosted.md#repo-portkey-ai--gateway) | [MCP](../topics/mcp.md#repo-portkey-ai--gateway)
+- **Topics:** [LLMs](../topics/llms.md#repo-portkey-ai--gateway) | [LLM Gateways](../topics/llm-gateways.md#repo-portkey-ai--gateway) | [Model Routing](../topics/model-routing.md#repo-portkey-ai--gateway) | [Multi Provider](../topics/multi-provider.md#repo-portkey-ai--gateway) | [Observability](../topics/observability.md#repo-portkey-ai--gateway) | [Policy Enforcement](../topics/policy-enforcement.md#repo-portkey-ai--gateway) | [Self Hosted](../topics/self-hosted.md#repo-portkey-ai--gateway) | [MCP](../topics/mcp.md#repo-portkey-ai--gateway)
 - **Kind:** Service
 - **Interfaces:** CLI, Web, API
-- **Ecosystems:** None established
+- **Ecosystems:** LangChain, Vercel AI SDK, Ollama
 - **Best for:** Teams centralizing model-provider routing and reliability policies; AI applications that need a self-hosted gateway and local request logs
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 13,427
+- **GitHub stars:** 13,527
 
 **Key features**
 
@@ -133,12 +203,12 @@ A Go proxy service that presents OpenAI-, Gemini-, Claude-, Codex-, and Grok-com
 - **Topics:** [LLMs](../topics/llms.md#repo-router-for-me--cliproxyapi) | [LLM Gateways](../topics/llm-gateways.md#repo-router-for-me--cliproxyapi) | [Multi Provider](../topics/multi-provider.md#repo-router-for-me--cliproxyapi) | [API Development](../topics/api-development.md#repo-router-for-me--cliproxyapi) | [Authentication](../topics/authentication.md#repo-router-for-me--cliproxyapi) | [Self Hosted](../topics/self-hosted.md#repo-router-for-me--cliproxyapi)
 - **Kind:** Service
 - **Interfaces:** CLI, SDK, API
-- **Ecosystems:** Claude Code, Codex
+- **Ecosystems:** Claude Code, Codex, Gemini CLI
 - **Best for:** Developers who need one compatible API endpoint for supported CLI-account providers; Self-hosters who want to rotate multiple provider accounts and connect compatible clients or SDKs
 - **Languages:** Go
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 59,210
+- **GitHub stars:** 60,958
 
 **Key features**
 
@@ -156,12 +226,12 @@ A local API proxy and dashboard connecting coding clients to Anthropic Claude th
 - **Topics:** [LLMs](../topics/llms.md#repo-rynfar--meridian) | [LLM Gateways](../topics/llm-gateways.md#repo-rynfar--meridian) | [API Development](../topics/api-development.md#repo-rynfar--meridian) | [Local First](../topics/local-first.md#repo-rynfar--meridian) | [Observability](../topics/observability.md#repo-rynfar--meridian) | [Self Hosted](../topics/self-hosted.md#repo-rynfar--meridian)
 - **Kind:** Service
 - **Interfaces:** CLI, Web, Desktop, API
-- **Ecosystems:** None established
+- **Ecosystems:** Pi, OpenCode
 - **Best for:** Connecting compatible coding clients to a signed-in Claude environment or trying the Antigravity preview; Running local, concurrent Claude-backed coding-agent sessions through a common endpoint
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 2,213
+- **GitHub stars:** 2,238
 
 **Key features**
 

@@ -41,23 +41,23 @@ import:
     default_branch: main
     description: A collection of projects showcasing RAG, agents, workflows, and other AI use cases
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1899
+    forks: 1976
     homepage: https://studio1hq.com
     latest_release: null
     license_spdx: MIT
-    open_issues: 74
+    open_issues: 67
     primary_language: Python
-    pushed_at: 2026-11-16T12:20:04Z
-    stars: 16774
+    pushed_at: 2026-12-19T06:45:08Z
+    stars: 17328
     topics:
       - agents
       - ai
       - hacktoberfest
       - llm
       - mcp
-    updated_at: 2026-11-22T10:50:31Z
+    updated_at: 2026-12-19T07:13:18Z
   sources:
     - observed_at: 2026-04-03T15:36:21Z
       relation: starred

@@ -18,7 +18,8 @@ classification:
     - git
     - task-planning
     - testing
-  ecosystems: []
+  ecosystems:
+    - claude-code
 
 project:
   name: Aperant

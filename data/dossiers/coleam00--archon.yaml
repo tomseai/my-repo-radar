@@ -16,7 +16,7 @@ classification:
     - git
     - worktrees
     - pull-requests
-  ecosystems: []
+  ecosystems: [claude-code, codex, pi]
 project:
   name: Archon
   kind: application
@@ -26,7 +26,7 @@ project:
     - Developers who need planning, validation, review, and pull-request steps to be repeatable
 key_features:
   - Defines planning, implementation, validation, review, and pull-request processes as YAML workflows with validation gates and artifacts
-  - Isolates each workflow run in its own Git worktree, allowing parallel fixes without conflicts
+  - Gives repository runs separate Git worktrees by default so tasks can run in parallel
   - Provides a web interface to run and monitor workflows and handle approval requests
   - Queues runs and pauses for approval, keeping transcripts, events, and cost records in SQLite or PostgreSQL
 usage:
@@ -45,8 +45,9 @@ technology:
     - Bun
     - Docker
     - Git worktrees
-    - Claude Agent SDK
-    - OpenCode SDK
+    - Claude Code
+    - Codex
+    - Pi
 license:
   spdx: MIT
   name: MIT License
@@ -54,8 +55,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.14.0
-  latest_release_at: 2026-11-07
+  latest_release: v0.20.2
+  latest_release_at: 2026-12-19
 strengths:
   - Keeps process structure in portable YAML while reserving model judgment for individual workflow steps
   - Makes workflows project-local and versionable, with repository files overriding bundled defaults
@@ -69,4 +70,4 @@ sources:
   - https://raw.githubusercontent.com/coleam00/Archon/54655d1146911243dba1b42ab8f67e7b5183e521/LICENSE
   - https://raw.githubusercontent.com/coleam00/Archon/54655d1146911243dba1b42ab8f67e7b5183e521/package.json
   - https://github.com/coleam00/Archon/releases.atom
-  - https://github.com/coleam00/Archon/releases/tag/v0.14.0
+  - https://github.com/coleam00/Archon/releases/tag/v0.20.2

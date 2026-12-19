@@ -50,16 +50,16 @@ import:
     default_branch: main
     description: ThinkRail is the agentic IDE that gets better every time you use it
     disabled: false
-    fetched_at: 2026-12-12T09:05:32.297Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 561
+    forks: 570
     homepage: https://thinkrail.ai/
     latest_release: null
     license_spdx: Apache-2.0
-    open_issues: 214
+    open_issues: 234
     primary_language: TypeScript
-    pushed_at: 2026-12-12T07:56:46Z
-    stars: 8587
+    pushed_at: 2026-12-18T11:53:31Z
+    stars: 8625
     topics:
       - agent
       - agent-skills
@@ -74,13 +74,13 @@ import:
       - spec-driven-development
       - vibe-coding
       - vibecoding
-    updated_at: 2026-12-12T08:03:51Z
+    updated_at: 2026-12-19T05:58:35Z
   sources:
     - observed_at: 2026-12-05T21:31:04Z
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: imported
+  state: refreshed
 repository:
   aliases: []
   github_node_id: R_kgDOTRU_yQ

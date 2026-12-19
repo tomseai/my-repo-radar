@@ -39,19 +39,19 @@ import:
     default_branch: main
     description: 🐻 Bear necessities for state management in React
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2402
+    forks: 2372
     homepage: https://zustand-demo.pmnd.rs/
     latest_release:
       tag: v5.1.0
       published_at: 2026-11-06T14:01:00Z
       url: https://github.com/pmndrs/zustand/releases/tag/v5.1.0
     license_spdx: MIT
-    open_issues: 4
+    open_issues: 3
     primary_language: TypeScript
-    pushed_at: 2026-11-21T06:25:30Z
-    stars: 58976
+    pushed_at: 2026-12-14T18:42:22Z
+    stars: 59136
     topics:
       - hacktoberfest
       - hooks
@@ -60,7 +60,7 @@ import:
       - reactjs
       - redux
       - state-management
-    updated_at: 2026-11-22T11:26:58Z
+    updated_at: 2026-12-19T08:51:28Z
   sources:
     - observed_at: 2024-12-31T14:45:28Z
       relation: starred

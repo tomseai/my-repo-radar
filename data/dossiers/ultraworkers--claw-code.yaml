@@ -10,6 +10,7 @@ classification:
   primary_category: "coding-agents"
   topics:
     - coding-agents
+    - local-models
     - agent-harnesses
     - llms
     - multi-provider
@@ -17,7 +18,7 @@ classification:
     - containers
     - developer-productivity
     - open-source
-  ecosystems: []
+  ecosystems: [ollama]
 project:
   name: Claw Code
   kind: application
@@ -58,8 +59,8 @@ license:
 status:
   lifecycle: experimental
   archived: false
-  latest_release: v0.1.13
-  latest_release_at: 2026-11-09
+  latest_release: v0.1.158
+  latest_release_at: 2026-12-19
 strengths:
   - The Rust workspace exposes a concrete, buildable CLI implementation
   - Documentation covers local, Windows, and container-oriented workflows
@@ -74,4 +75,4 @@ sources:
   - https://raw.githubusercontent.com/ultraworkers/claw-code/508b4d862d42a5fa5bde8df5b2d3670f4d4ca324/rust/Cargo.toml
   - https://raw.githubusercontent.com/ultraworkers/claw-code/508b4d862d42a5fa5bde8df5b2d3670f4d4ca324/rust/crates/claw-rag-service/Cargo.toml
   - https://github.com/ultraworkers/claw-code/releases.atom
-  - https://github.com/ultraworkers/claw-code/releases/tag/v0.1.13
+  - https://github.com/ultraworkers/claw-code/releases/tag/v0.1.158

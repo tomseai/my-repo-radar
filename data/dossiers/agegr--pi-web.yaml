@@ -2,9 +2,9 @@ schema_version: 3
 repository_id: github:agegr/pi-web
 research:
   state: complete
-  source_commit: 432366bd510c72ce7b678a6cb1220f9cac1ed56c
-  bundle_collected_at: 2026-11-22T12:09:02.541Z
-  researched_at: 2026-11-22T12:24:10.310Z
+  source_commit: db7106fb6966b18390debedbffb5ff57168ae2de
+  bundle_collected_at: 2026-12-19T10:18:43.568Z
+  researched_at: 2026-12-19T10:19:00.232Z
   confidence: high
 classification:
   primary_category: "agent-workspaces"
@@ -18,24 +18,29 @@ classification:
   ecosystems:
     - pi
 project:
-  name: pi-web
+  name: Pi Web
   kind: application
   summary: >-
-    A local web interface for the pi coding agent that reuses pi sessions and configuration while adding project browsing, Git diffs, worktrees, and model setup.
+    Pi Web provides a local browser workspace for the pi coding agent, with desktop launchers for macOS and Windows.
   best_for:
     - Pi users who prefer a browser workspace over a terminal-only interface
     - Developers managing pi sessions, files, diffs, and worktrees from one local UI
 key_features:
   - Resumes, branches, exports, and deletes existing pi sessions
+  - References a bounded transcript from another conversation as context
   - Browses project files and renders Git diffs and file previews
   - Switches Git worktrees and configures providers, models, plugins, and skills
   - Shares pi configuration and session files instead of creating a separate store
 usage:
   interfaces:
     - web
+    - desktop
+    - cli
   installation:
+    - Desktop downloads for macOS 13.5 or later and Windows 10 or 11
     - npx @agegr/pi-web@latest
     - global npm package
+    - Docker image from ghcr.io/agegr/pi-web
   setup: low
 technology:
   languages:
@@ -51,16 +56,18 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.18.0
-  latest_release_at: 2026-11-20
+  latest_release: v0.23.0
+  latest_release_at: 2026-12-18
 strengths:
   - Adds visual session and repository controls without replacing pi's local state
   - Binds to loopback by default for a simple local workflow
 caveats:
-  - Requires Node.js 22.19 or newer and an existing pi-compatible environment
+  - The npm installation requires Node.js 22.19 or newer.
   - Remote exposure should use a password plus HTTPS or a private network because the agent can execute privileged actions
 sources:
-  - https://raw.githubusercontent.com/agegr/pi-web/432366bd510c72ce7b678a6cb1220f9cac1ed56c/README.md
-  - https://raw.githubusercontent.com/agegr/pi-web/432366bd510c72ce7b678a6cb1220f9cac1ed56c/LICENSE
+  - https://raw.githubusercontent.com/agegr/pi-web/db7106fb6966b18390debedbffb5ff57168ae2de/README.md
+  - https://raw.githubusercontent.com/agegr/pi-web/db7106fb6966b18390debedbffb5ff57168ae2de/docs/macos-app.md
+  - https://raw.githubusercontent.com/agegr/pi-web/db7106fb6966b18390debedbffb5ff57168ae2de/package.json
+  - https://raw.githubusercontent.com/agegr/pi-web/db7106fb6966b18390debedbffb5ff57168ae2de/LICENSE
   - https://github.com/agegr/pi-web/releases.atom
-  - https://github.com/agegr/pi-web/releases/tag/v0.18.0
+  - https://github.com/agegr/pi-web/releases/tag/v0.23.0

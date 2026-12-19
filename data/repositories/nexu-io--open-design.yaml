@@ -12,6 +12,11 @@ analysis:
     use_cases:
       - "design-interfaces"
   evidence:
+    - claim: OpenDesign documents dedicated MCP configuration commands for Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, OpenClaw, Cline, Pi and Hermes Agent.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/nexu-io/open-design/e033aad1d15a9d4084316e5223f2c6597fd32619/README.md
+      checked_at: 2026-12-19
+      confidence: high
     - { "claim": "Primary purpose for the frontend-and-ui category: A collaborative design workspace that uses installed coding agents or OpenDesign Cloud to create prototypes, decks, and motion graphics from briefs and shared design systems.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/nexu-io/open-design/e033aad1d15a9d4084316e5223f2c6597fd32619/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: "Open Design is a local-first desktop application that uses coding agents, skills, design systems, plugins, a CLI, and an MCP server to generate and export web, desktop, and mobile prototypes, dashboards, decks, images, and video."
       source_type: "repository-file"
@@ -39,19 +44,19 @@ import:
     default_branch: main
     description: The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 12325
+    forks: 12642
     homepage: https://open-design.ai
     latest_release:
-      tag: open-design-v0.27.2
-      published_at: 2026-11-19T10:59:48Z
-      url: https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.2
+      tag: open-design-v0.27.4
+      url: https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.4
+      published_at: 2026-12-09T12:30:01Z
     license_spdx: Apache-2.0
-    open_issues: 1440
+    open_issues: 1646
     primary_language: TypeScript
-    pushed_at: 2026-11-22T04:19:58Z
-    stars: 108907
+    pushed_at: 2026-12-19T08:29:21Z
+    stars: 112764
     topics:
       - agent-skills
       - ai-design
@@ -73,7 +78,7 @@ import:
       - prototyping
       - ui-generator
       - vibe-coding
-    updated_at: 2026-11-22T12:04:32Z
+    updated_at: 2026-12-19T10:09:27Z
   sources:
     - observed_at: 2026-07-18T11:01:19Z
       relation: starred

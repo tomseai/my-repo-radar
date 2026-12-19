@@ -15,9 +15,13 @@ classification:
     - reference
   ecosystems:
     - claude-code
+    - codex
+    - cursor
+    - gemini-cli
+    - github-copilot
 project:
   name: System Prompts Leaks
-  kind: curated-list
+  kind: reference
   summary: >-
     A repository-organized reference collection of extracted and published system prompts, injected reminders, skills, and commands for AI chatbots and developer tools.
   best_for:

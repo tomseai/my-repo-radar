@@ -40,19 +40,19 @@ import:
     default_branch: main
     description: Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 912
+    forks: 936
     homepage: https://codeburn.app/
     latest_release:
-      tag: desktop-v0.9.28
-      published_at: 2026-11-08T02:28:10Z
-      url: https://github.com/getagentseal/codeburn/releases/tag/desktop-v0.9.28
+      tag: v0.9.29
+      url: https://github.com/getagentseal/codeburn/releases/tag/v0.9.29
+      published_at: 2026-12-14T18:04:28Z
     license_spdx: MIT
-    open_issues: 35
+    open_issues: 84
     primary_language: TypeScript
-    pushed_at: 2026-11-20T12:25:06Z
-    stars: 11882
+    pushed_at: 2026-12-19T07:39:44Z
+    stars: 12139
     topics:
       - ai-coding
       - claude-code
@@ -66,7 +66,7 @@ import:
       - terminal-ui
       - token-usage
       - web-dashboard
-    updated_at: 2026-11-22T08:39:02Z
+    updated_at: 2026-12-19T04:56:25Z
   sources:
     - observed_at: 2026-04-26T09:09:38Z
       relation: starred

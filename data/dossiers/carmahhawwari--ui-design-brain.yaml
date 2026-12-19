@@ -23,13 +23,13 @@ project:
   name: UI Design Brain
   kind: skill-or-plugin
   summary: >-
-    A Cursor skill and Markdown knowledge pack for AI-assisted UI development, supplying component-specific best practices, layout patterns, aliases, accessibility guidance, design directions, and anti-patterns for more than 60 interface components.
+    A Cursor skill and Markdown knowledge pack for AI-assisted UI development, supplying component-specific best practices, layout patterns, aliases, accessibility guidance, design directions, and anti-patterns for about 60 interface components.
   best_for:
     - Cursor users who want reusable UI design guidance applied while generating interfaces
     - Teams sharing component and layout conventions through a project-local Cursor skill
 
 key_features:
-  - Guidance for more than 60 common interface components
+  - Guidance for about 60 common interface components
   - Component best practices, common layouts, aliases, and anti-patterns
   - Accessibility guidance including focus, ARIA, and keyboard-navigation considerations
   - Five named design directions, from modern SaaS to data-dashboard styling

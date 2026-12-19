@@ -8,6 +8,8 @@ analysis:
       - "react"
     topics:
       - ai-agents
+      - tracing
+      - visualization
       - llms
       - observability
     use_cases:
@@ -42,16 +44,16 @@ import:
     default_branch: main
     description: React components for visualizing traces from AI agents
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 25
+    forks: 24
     homepage: https://storybook.agent-prism.evilmartians.io/?utm_source=github&utm_medium=social
     latest_release: null
     license_spdx: MIT
     open_issues: 15
     primary_language: TypeScript
     pushed_at: 2026-10-08T07:51:19Z
-    stars: 410
+    stars: 414
     topics:
       - ai-agents
       - ai-monitoring
@@ -73,7 +75,7 @@ import:
       - tracing
       - typescript
       - ui-components
-    updated_at: 2026-11-22T01:30:04Z
+    updated_at: 2026-12-15T18:17:53Z
   sources:
     - observed_at: 2026-07-18T10:42:02Z
       relation: starred

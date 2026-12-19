@@ -39,21 +39,21 @@ import:
     default_branch: main
     description: Agent Engineer - a practical course for software engineers
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 96
+    forks: 102
     homepage: ""
     latest_release: null
     license_spdx: Apache-2.0
     open_issues: 4
     primary_language: null
     pushed_at: 2026-07-16T07:45:25Z
-    stars: 552
+    stars: 604
     topics:
       - agentic-framework
       - ai-agents
       - generative-ai
-    updated_at: 2026-11-21T02:35:34Z
+    updated_at: 2026-12-19T08:16:55Z
   sources:
     - observed_at: 2026-07-12T13:47:21Z
       relation: starred

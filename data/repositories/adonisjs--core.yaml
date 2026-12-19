@@ -39,19 +39,19 @@ import:
     default_branch: 7.x
     description: AdonisJS is a TypeScript-first web framework for building web apps and API servers. It comes with support for testing, modern tooling, an ecosystem of official packages, and more.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 670
+    forks: 677
     homepage: https://adonisjs.com
     latest_release:
-      tag: v7.7.0
-      published_at: 2026-11-19T06:48:17Z
-      url: https://github.com/adonisjs/core/releases/tag/v7.7.0
+      tag: v7.7.2
+      url: https://github.com/adonisjs/core/releases/tag/v7.7.2
+      published_at: 2026-11-30T08:40:56Z
     license_spdx: MIT
     open_issues: 12
     primary_language: TypeScript
-    pushed_at: 2026-11-19T06:48:16Z
-    stars: 19192
+    pushed_at: 2026-12-14T07:29:08Z
+    stars: 19204
     topics:
       - core
       - framework
@@ -61,7 +61,7 @@ import:
       - typescript
       - typescript-framework
       - web-framework
-    updated_at: 2026-11-21T02:50:02Z
+    updated_at: 2026-12-16T22:03:18Z
   sources:
     - observed_at: 2026-05-23T13:18:26Z
       relation: starred

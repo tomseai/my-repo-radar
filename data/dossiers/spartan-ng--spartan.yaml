@@ -31,6 +31,7 @@ key_features:
   - MCP server that exposes spartan documentation and components to AI assistants
 usage:
   interfaces:
+    - cli
     - agent-integration
     - sdk
   installation:
@@ -53,12 +54,11 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.10.0
-  latest_release_at: "2026-11-20"
+  latest_release: v1.11.3
+  latest_release_at: 2026-12-07
 strengths:
   - Separates accessible component behavior from application-owned styling
   - Provides UI primitives, installation tooling, and documented Angular workflows
-  - The current stable release and package versions align at 1.10.0
 caveats:
   - Styled helm components are copied into the consuming project rather than published as an npm package
   - The cached brain package declares Angular 21 through 22 and Tailwind CSS 4 peer-dependency ranges
@@ -69,3 +69,4 @@ sources:
   - https://raw.githubusercontent.com/spartan-ng/spartan/0f84d71b1f73e991bb5988b3736a692eda611caa/libs/brain/package.json
   - https://raw.githubusercontent.com/spartan-ng/spartan/0f84d71b1f73e991bb5988b3736a692eda611caa/libs/mcp/package.json
   - https://github.com/spartan-ng/spartan/releases.atom
+  - https://github.com/spartan-ng/spartan/releases/tag/v1.11.3

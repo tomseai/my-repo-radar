@@ -2,35 +2,39 @@
 
 # LLM Observability
 
-[Back to the main catalog](../README.md) | **19 repositories**
+[Back to the main catalog](../README.md) | **20 repositories**
 
 ## Topics in this category
 
 - [Agent Orchestration](../topics/agent-orchestration.md) (1)
 - [Agent Skills](../topics/agent-skills.md) (3)
-- [AI Agents](../topics/ai-agents.md) (9)
+- [AI Agents](../topics/ai-agents.md) (10)
 - [Automation](../topics/automation.md) (1)
 - [Code Generation](../topics/code-generation.md) (1)
-- [Coding Agents](../topics/coding-agents.md) (7)
-- [Cost Management](../topics/cost-management.md) (5)
+- [Coding Agents](../topics/coding-agents.md) (8)
+- [Containers](../topics/containers.md) (1)
+- [Cost Management](../topics/cost-management.md) (6)
 - [Developer Productivity](../topics/developer-productivity.md) (3)
-- [Evaluation](../topics/evaluation.md) (9)
+- [Evaluation](../topics/evaluation.md) (11)
 - [Frontend Development](../topics/frontend-development.md) (1)
+- [LLM Gateways](../topics/llm-gateways.md) (1)
 - [LLMs](../topics/llms.md) (9)
 - [Local First](../topics/local-first.md) (5)
 - [Local Models](../topics/local-models.md) (1)
-- [MCP](../topics/mcp.md) (5)
+- [MCP](../topics/mcp.md) (8)
 - [Multi Provider](../topics/multi-provider.md) (2)
 - [Observability](../topics/observability.md) (14)
 - [Open Source](../topics/open-source.md) (1)
 - [Performance](../topics/performance.md) (1)
 - [Prompt Engineering](../topics/prompt-engineering.md) (1)
+- [Sandboxing](../topics/sandboxing.md) (1)
 - [Search](../topics/search.md) (1)
 - [Self Hosted](../topics/self-hosted.md) (8)
-- [Testing](../topics/testing.md) (2)
-- [Token Usage](../topics/token-usage.md) (6)
-- [Tracing](../topics/tracing.md) (7)
+- [Testing](../topics/testing.md) (3)
+- [Token Usage](../topics/token-usage.md) (9)
+- [Tracing](../topics/tracing.md) (11)
 - [UI Components](../topics/ui-components.md) (1)
+- [Visualization](../topics/visualization.md) (2)
 
 <a id="repo-arize-ai--phoenix"></a>
 
@@ -42,12 +46,12 @@ An AI observability and evaluation platform for tracing LLM applications, testin
 - **Topics:** [LLMs](../topics/llms.md#repo-arize-ai--phoenix) | [Observability](../topics/observability.md#repo-arize-ai--phoenix) | [Tracing](../topics/tracing.md#repo-arize-ai--phoenix) | [Evaluation](../topics/evaluation.md#repo-arize-ai--phoenix) | [Self Hosted](../topics/self-hosted.md#repo-arize-ai--phoenix) | [MCP](../topics/mcp.md#repo-arize-ai--phoenix)
 - **Kind:** Application
 - **Interfaces:** CLI, Web, Agent integration, SDK, API
-- **Ecosystems:** None established
+- **Ecosystems:** LangChain, LangGraph, Ollama, Vercel AI SDK
 - **Best for:** Teams operating LLM applications that need trace inspection and evaluation workflows; Developers who want local, containerized, or cloud deployment choices
 - **Languages:** Python, TypeScript
 - **License:** Elastic-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 12,372
+- **GitHub stars:** 12,731
 
 **Key features**
 
@@ -70,7 +74,7 @@ A local CLI that reads supported coding-agent usage logs and reports token count
 - **Languages:** Rust, TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 19,541
+- **GitHub stars:** 19,961
 
 **Key features**
 
@@ -85,15 +89,15 @@ A local CLI that reads supported coding-agent usage logs and reports token count
 An open-source platform for tracing, evaluating, testing, monitoring, and optimizing LLM applications and AI agents across development and production.
 
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-comet-ml--opik)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-comet-ml--opik) | [LLMs](../topics/llms.md#repo-comet-ml--opik) | [Observability](../topics/observability.md#repo-comet-ml--opik) | [Tracing](../topics/tracing.md#repo-comet-ml--opik) | [Evaluation](../topics/evaluation.md#repo-comet-ml--opik) | [Token Usage](../topics/token-usage.md#repo-comet-ml--opik) | [Self Hosted](../topics/self-hosted.md#repo-comet-ml--opik) | [Open Source](../topics/open-source.md#repo-comet-ml--opik)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-comet-ml--opik) | [LLMs](../topics/llms.md#repo-comet-ml--opik) | [Observability](../topics/observability.md#repo-comet-ml--opik) | [Tracing](../topics/tracing.md#repo-comet-ml--opik) | [MCP](../topics/mcp.md#repo-comet-ml--opik) | [Evaluation](../topics/evaluation.md#repo-comet-ml--opik) | [Token Usage](../topics/token-usage.md#repo-comet-ml--opik) | [Self Hosted](../topics/self-hosted.md#repo-comet-ml--opik) | [Open Source](../topics/open-source.md#repo-comet-ml--opik)
 - **Kind:** Application
-- **Interfaces:** Web, SDK, API
-- **Ecosystems:** None established
+- **Interfaces:** Web, SDK, API, Agent integration, CLI
+- **Ecosystems:** Claude Code, Cursor, LangChain, LangGraph, Ollama, Vercel AI SDK
 - **Best for:** ML and engineering teams operating LLM applications or agentic workflows; Self-hosted teams that need trace-level observability and evaluation
 - **Languages:** Python, TypeScript, Java
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 23,485
+- **GitHub stars:** 23,662
 
 **Key features**
 
@@ -108,7 +112,7 @@ An open-source platform for tracing, evaluating, testing, monitoring, and optimi
 An alpha React component library for exploring AI-agent traces as hierarchical timelines, using adapters that normalize OpenTelemetry and Langfuse data.
 
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-evilmartians--agent-prism)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-evilmartians--agent-prism) | [Observability](../topics/observability.md#repo-evilmartians--agent-prism) | [UI Components](../topics/ui-components.md#repo-evilmartians--agent-prism) | [LLMs](../topics/llms.md#repo-evilmartians--agent-prism)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-evilmartians--agent-prism) | [Tracing](../topics/tracing.md#repo-evilmartians--agent-prism) | [Visualization](../topics/visualization.md#repo-evilmartians--agent-prism) | [Observability](../topics/observability.md#repo-evilmartians--agent-prism) | [UI Components](../topics/ui-components.md#repo-evilmartians--agent-prism) | [LLMs](../topics/llms.md#repo-evilmartians--agent-prism)
 - **Kind:** Library
 - **Interfaces:** Web, SDK
 - **Ecosystems:** None established
@@ -116,7 +120,7 @@ An alpha React component library for exploring AI-agent traces as hierarchical t
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Experimental
-- **GitHub stars:** 410
+- **GitHub stars:** 414
 
 **Key features**
 
@@ -133,13 +137,13 @@ A local-first CLI and set of dashboards that reads AI coding-tool session data f
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-getagentseal--codeburn)
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-getagentseal--codeburn) | [Local First](../topics/local-first.md#repo-getagentseal--codeburn) | [Observability](../topics/observability.md#repo-getagentseal--codeburn) | [Token Usage](../topics/token-usage.md#repo-getagentseal--codeburn) | [Cost Management](../topics/cost-management.md#repo-getagentseal--codeburn) | [MCP](../topics/mcp.md#repo-getagentseal--codeburn)
 - **Kind:** Application
-- **Interfaces:** CLI, TUI, Web, Desktop, Agent integration
-- **Ecosystems:** Claude Code
+- **Interfaces:** IDE, CLI, TUI, Web, Desktop, Agent integration
+- **Ecosystems:** Codex, Cursor, Cline, GitHub Copilot, Gemini CLI, Hermes Agent, OpenClaw, OpenCode, Pi, Claude Code
 - **Best for:** Developers comparing AI coding-agent spend across local tools and models; Teams seeking local reports and budget-analysis tools without a request proxy
 - **Languages:** TypeScript, Swift
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 11,882
+- **GitHub stars:** 12,139
 
 **Key features**
 
@@ -162,13 +166,36 @@ A Copilot plugin for repeatable tests of custom agents, skills and local MCP too
 - **Languages:** Unknown
 - **License:** GitHub Limited Use Source License 1.0
 - **Lifecycle:** Experimental
-- **GitHub stars:** 37
+- **GitHub stars:** 46
 
 **Key features**
 
   - Create checks from tasks
   - Run evaluations locally
   - Compare saved traces and expected versus observed results
+
+<a id="repo-harbor-framework--harbor"></a>
+
+## [Harbor](https://github.com/harbor-framework/harbor)
+
+A Python framework for running agent benchmarks in isolated environments, comparing agent and model combinations and generating training rollouts.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-harbor-framework--harbor)
+- **Topics:** [Evaluation](../topics/evaluation.md#repo-harbor-framework--harbor) | [AI Agents](../topics/ai-agents.md#repo-harbor-framework--harbor) | [Coding Agents](../topics/coding-agents.md#repo-harbor-framework--harbor) | [Sandboxing](../topics/sandboxing.md#repo-harbor-framework--harbor) | [Testing](../topics/testing.md#repo-harbor-framework--harbor) | [Containers](../topics/containers.md#repo-harbor-framework--harbor)
+- **Kind:** Framework
+- **Interfaces:** CLI, SDK
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Teams evaluating coding agents on reproducible tasks such as Terminal-Bench
+- **Languages:** Python
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 8,212
+
+**Key features**
+
+  - Build and share benchmark datasets and environments
+  - Run concurrent trials locally in Docker or through cloud providers
+  - Generate rollouts for reinforcement learning
 
 <a id="repo-langfuse--langfuse"></a>
 
@@ -177,15 +204,15 @@ A Copilot plugin for repeatable tests of custom agents, skills and local MCP too
 An LLM engineering platform for tracing, prompt management, evaluation, datasets, and debugging AI applications.
 
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-langfuse--langfuse)
-- **Topics:** [LLMs](../topics/llms.md#repo-langfuse--langfuse) | [Observability](../topics/observability.md#repo-langfuse--langfuse) | [Self Hosted](../topics/self-hosted.md#repo-langfuse--langfuse)
+- **Topics:** [LLMs](../topics/llms.md#repo-langfuse--langfuse) | [Tracing](../topics/tracing.md#repo-langfuse--langfuse) | [Evaluation](../topics/evaluation.md#repo-langfuse--langfuse) | [LLM Gateways](../topics/llm-gateways.md#repo-langfuse--langfuse) | [Cost Management](../topics/cost-management.md#repo-langfuse--langfuse) | [Observability](../topics/observability.md#repo-langfuse--langfuse) | [Self Hosted](../topics/self-hosted.md#repo-langfuse--langfuse)
 - **Kind:** Application
 - **Interfaces:** Web, SDK, API
-- **Ecosystems:** None established
+- **Ecosystems:** LangChain, LangGraph, Vercel AI SDK
 - **Best for:** Teams developing and operating LLM applications that need observability and evaluation; Organizations choosing between managed Cloud and self-hosted LLMOps infrastructure
 - **Languages:** TypeScript
 - **License:** MIT Expat for non-EE code; separate EE license
 - **Lifecycle:** Active
-- **GitHub stars:** 37,720
+- **GitHub stars:** 38,814
 
 **Key features**
 
@@ -200,15 +227,15 @@ An LLM engineering platform for tracing, prompt management, evaluation, datasets
 A local proxy and trace viewer for inspecting coding-agent API traffic, including agent context, tool calls, streaming responses, token use, and request differences.
 
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-liaohch3--claude-tap)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-liaohch3--claude-tap) | [Coding Agents](../topics/coding-agents.md#repo-liaohch3--claude-tap) | [LLMs](../topics/llms.md#repo-liaohch3--claude-tap) | [Observability](../topics/observability.md#repo-liaohch3--claude-tap) | [Tracing](../topics/tracing.md#repo-liaohch3--claude-tap) | [Developer Productivity](../topics/developer-productivity.md#repo-liaohch3--claude-tap)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-liaohch3--claude-tap) | [Token Usage](../topics/token-usage.md#repo-liaohch3--claude-tap) | [Coding Agents](../topics/coding-agents.md#repo-liaohch3--claude-tap) | [LLMs](../topics/llms.md#repo-liaohch3--claude-tap) | [Observability](../topics/observability.md#repo-liaohch3--claude-tap) | [Tracing](../topics/tracing.md#repo-liaohch3--claude-tap) | [Developer Productivity](../topics/developer-productivity.md#repo-liaohch3--claude-tap)
 - **Kind:** Application
 - **Interfaces:** CLI, Web
-- **Ecosystems:** Claude Code, Codex, OpenCode, Gemini CLI, Pi
+- **Ecosystems:** Cursor, OpenClaw, Hermes Agent, Claude Code, Codex, OpenCode, Gemini CLI, Pi
 - **Best for:** Developers debugging the prompts, tools, and context sent by coding agents; Reviewing or exporting local traces from supported agent CLIs and the Codex App
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 3,358
+- **GitHub stars:** 3,392
 
 **Key features**
 
@@ -223,15 +250,15 @@ A local proxy and trace viewer for inspecting coding-agent API traffic, includin
 A prompt editor for iterating on instructions and comparing model responses side by side across multiple providers and settings.
 
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-linshenkx--prompt-optimizer)
-- **Topics:** [Prompt Engineering](../topics/prompt-engineering.md#repo-linshenkx--prompt-optimizer) | [Evaluation](../topics/evaluation.md#repo-linshenkx--prompt-optimizer) | [Multi Provider](../topics/multi-provider.md#repo-linshenkx--prompt-optimizer) | [Local Models](../topics/local-models.md#repo-linshenkx--prompt-optimizer) | [Self Hosted](../topics/self-hosted.md#repo-linshenkx--prompt-optimizer)
+- **Topics:** [Prompt Engineering](../topics/prompt-engineering.md#repo-linshenkx--prompt-optimizer) | [MCP](../topics/mcp.md#repo-linshenkx--prompt-optimizer) | [Evaluation](../topics/evaluation.md#repo-linshenkx--prompt-optimizer) | [Multi Provider](../topics/multi-provider.md#repo-linshenkx--prompt-optimizer) | [Local Models](../topics/local-models.md#repo-linshenkx--prompt-optimizer) | [Self Hosted](../topics/self-hosted.md#repo-linshenkx--prompt-optimizer)
 - **Kind:** Application
-- **Interfaces:** Web, Desktop
+- **Interfaces:** Agent integration, Web, Desktop
 - **Ecosystems:** Ollama
 - **Best for:** People testing different prompts or model settings on one task
 - **Languages:** TypeScript
 - **License:** AGPL-3.0-only
 - **Lifecycle:** Active
-- **GitHub stars:** 43,563
+- **GitHub stars:** 43,845
 
 **Key features**
 
@@ -246,15 +273,15 @@ A prompt editor for iterating on instructions and comparing model responses side
 An open-source observability platform for AI agents that combines OpenTelemetry-native tracing, evaluations, alerting signals, datasets, dashboards, and real-time trace investigation.
 
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-lmnr-ai--lmnr)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-lmnr-ai--lmnr) | [LLMs](../topics/llms.md#repo-lmnr-ai--lmnr) | [Observability](../topics/observability.md#repo-lmnr-ai--lmnr) | [Evaluation](../topics/evaluation.md#repo-lmnr-ai--lmnr) | [Self Hosted](../topics/self-hosted.md#repo-lmnr-ai--lmnr)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-lmnr-ai--lmnr) | [Tracing](../topics/tracing.md#repo-lmnr-ai--lmnr) | [MCP](../topics/mcp.md#repo-lmnr-ai--lmnr) | [LLMs](../topics/llms.md#repo-lmnr-ai--lmnr) | [Observability](../topics/observability.md#repo-lmnr-ai--lmnr) | [Evaluation](../topics/evaluation.md#repo-lmnr-ai--lmnr) | [Self Hosted](../topics/self-hosted.md#repo-lmnr-ai--lmnr)
 - **Kind:** Application
 - **Interfaces:** CLI, Web, Agent integration, SDK
-- **Ecosystems:** None established
+- **Ecosystems:** LangChain, Vercel AI SDK
 - **Best for:** Teams instrumenting, evaluating, and debugging AI-agent applications; Organizations that need a managed option or a self-hosted observability stack
 - **Languages:** TypeScript, Python, Rust
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 3,519
+- **GitHub stars:** 3,577
 
 **Key features**
 
@@ -266,23 +293,23 @@ An open-source observability platform for AI agents that combines OpenTelemetry-
 
 ## [skillgrade](https://github.com/mgechev/skillgrade)
 
-A test and evaluation runner for agent skills that checks whether different agents discover and use SKILL.md instructions with deterministic or model-based graders.
+An evaluation runner for coding agents that grades tasks with scripts, model rubrics, or human reviewers, with optional tests for agent skills.
 
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-mgechev--skillgrade)
 - **Topics:** [Agent Skills](../topics/agent-skills.md#repo-mgechev--skillgrade) | [Evaluation](../topics/evaluation.md#repo-mgechev--skillgrade) | [Testing](../topics/testing.md#repo-mgechev--skillgrade) | [Multi Provider](../topics/multi-provider.md#repo-mgechev--skillgrade) | [Automation](../topics/automation.md#repo-mgechev--skillgrade)
 - **Kind:** Application
 - **Interfaces:** CLI, Web
-- **Ecosystems:** Codex, OpenCode
+- **Ecosystems:** Codex, OpenCode, Gemini CLI, Claude Code
 - **Best for:** Skill authors validating behavior across several agent harnesses and models; Teams adding repeatable skill regression checks to continuous integration
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 737
+- **GitHub stars:** 741
 
 **Key features**
 
-  - Runs skill scenarios against Gemini, Claude, Codex, ACP, OpenCode, or custom commands
-  - Supports deterministic checks and LLM rubric graders
+  - Runs tasks against Gemini CLI, Claude Code, Codex, ACP, OpenCode, or custom commands
+  - Supports deterministic checks, LLM rubrics, and human review
   - Repeats trials for smoke, reliability, and regression testing
 
 <a id="repo-openai--evals"></a>
@@ -300,7 +327,7 @@ A Python framework and benchmark registry for evaluating language models and app
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Unknown
-- **GitHub stars:** 19,875
+- **GitHub stars:** 19,949
 
 **Key features**
 
@@ -315,15 +342,15 @@ A Python framework and benchmark registry for evaluating language models and app
 A real-time visualizer for Claude Code and Codex execution that displays detected sessions, branching, tool calls, timelines, transcripts, and file-attention data in a browser or VS Code webview.
 
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-patoles--agent-flow)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-patoles--agent-flow) | [Agent Orchestration](../topics/agent-orchestration.md#repo-patoles--agent-flow) | [Observability](../topics/observability.md#repo-patoles--agent-flow) | [Developer Productivity](../topics/developer-productivity.md#repo-patoles--agent-flow)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-patoles--agent-flow) | [Agent Orchestration](../topics/agent-orchestration.md#repo-patoles--agent-flow) | [Observability](../topics/observability.md#repo-patoles--agent-flow) | [Visualization](../topics/visualization.md#repo-patoles--agent-flow) | [Token Usage](../topics/token-usage.md#repo-patoles--agent-flow) | [Developer Productivity](../topics/developer-productivity.md#repo-patoles--agent-flow)
 - **Kind:** Application
-- **Interfaces:** CLI, Web, IDE
+- **Interfaces:** CLI, Web, IDE, Agent integration
 - **Ecosystems:** Claude Code, Codex
 - **Best for:** Debugging and understanding active Claude Code or Codex sessions; Comparing concurrent agent sessions and tool-call sequences
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 1,806
+- **GitHub stars:** 1,852
 
 **Key features**
 
@@ -341,12 +368,12 @@ A Python instrumentation SDK built on OpenTelemetry for observing applications, 
 - **Topics:** [Observability](../topics/observability.md#repo-pydantic--logfire) | [Tracing](../topics/tracing.md#repo-pydantic--logfire) | [LLMs](../topics/llms.md#repo-pydantic--logfire) | [AI Agents](../topics/ai-agents.md#repo-pydantic--logfire) | [Performance](../topics/performance.md#repo-pydantic--logfire)
 - **Kind:** Library
 - **Interfaces:** SDK, CLI
-- **Ecosystems:** None established
+- **Ecosystems:** Codex
 - **Best for:** Python teams tracing requests and investigating application performance
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 4,584
+- **GitHub stars:** 4,604
 
 **Key features**
 
@@ -369,7 +396,7 @@ A visual gallery for comparing AI-generated landing-page designs across models, 
 - **Languages:** TypeScript
 - **License:** No repository-wide license identified
 - **Lifecycle:** Active
-- **GitHub stars:** 152
+- **GitHub stars:** 160
 
 **Key features**
 
@@ -381,18 +408,18 @@ A visual gallery for comparing AI-generated landing-page designs across models, 
 
 ## [SuperBased Observer](https://github.com/superbasedapp/observer)
 
-A local-first observability and cost-attribution tool for AI coding activity, with a CLI, dashboard, provider proxy, MCP server, terminals, and optional team rollups.
+A local-first observability and cost-attribution tool for AI coding activity, with a CLI, dashboard, provider proxy, MCP server, terminals, and action guardrails.
 
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-superbasedapp--observer)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-superbasedapp--observer) | [Coding Agents](../topics/coding-agents.md#repo-superbasedapp--observer) | [Observability](../topics/observability.md#repo-superbasedapp--observer) | [Tracing](../topics/tracing.md#repo-superbasedapp--observer) | [Token Usage](../topics/token-usage.md#repo-superbasedapp--observer) | [Cost Management](../topics/cost-management.md#repo-superbasedapp--observer) | [Local First](../topics/local-first.md#repo-superbasedapp--observer) | [MCP](../topics/mcp.md#repo-superbasedapp--observer)
 - **Kind:** Application
-- **Interfaces:** CLI, Web, Agent integration, API
-- **Ecosystems:** None established
-- **Best for:** Developers reconciling token use and cost across many AI coding tools; Teams that want local capture before selectively enabling shared observability
+- **Interfaces:** IDE, CLI, Web, Agent integration, API
+- **Ecosystems:** Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, Cline, OpenCode, OpenClaw, Pi, Hermes Agent
+- **Best for:** Developers reconciling token use and cost across many AI coding tools; Teams inspecting agent actions and enforcing custom rules
 - **Languages:** Go, TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 62
+- **GitHub stars:** 76
 
 **Key features**
 
@@ -407,10 +434,10 @@ A local-first observability and cost-attribution tool for AI coding activity, wi
 A local-first observability service for LLM agents that records their activity, presents it in a dashboard, and returns operational context through hooks and MCP.
 
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-tma1-ai--tma1)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-tma1-ai--tma1) | [Coding Agents](../topics/coding-agents.md#repo-tma1-ai--tma1) | [Observability](../topics/observability.md#repo-tma1-ai--tma1) | [Tracing](../topics/tracing.md#repo-tma1-ai--tma1) | [MCP](../topics/mcp.md#repo-tma1-ai--tma1) | [Local First](../topics/local-first.md#repo-tma1-ai--tma1) | [Self Hosted](../topics/self-hosted.md#repo-tma1-ai--tma1) | [Developer Productivity](../topics/developer-productivity.md#repo-tma1-ai--tma1)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-tma1-ai--tma1) | [Token Usage](../topics/token-usage.md#repo-tma1-ai--tma1) | [Coding Agents](../topics/coding-agents.md#repo-tma1-ai--tma1) | [Observability](../topics/observability.md#repo-tma1-ai--tma1) | [Tracing](../topics/tracing.md#repo-tma1-ai--tma1) | [MCP](../topics/mcp.md#repo-tma1-ai--tma1) | [Local First](../topics/local-first.md#repo-tma1-ai--tma1) | [Self Hosted](../topics/self-hosted.md#repo-tma1-ai--tma1) | [Developer Productivity](../topics/developer-productivity.md#repo-tma1-ai--tma1)
 - **Kind:** Application
 - **Interfaces:** CLI, Web, Agent integration, API
-- **Ecosystems:** Claude Code, Codex, GitHub Copilot
+- **Ecosystems:** Claude Code, Codex, GitHub Copilot, OpenCode
 - **Best for:** Developers running Claude Code or Codex who want local agent-loop visibility; Teams or individuals who want failures and session context fed back to coding agents
 - **Languages:** Go, JavaScript
 - **License:** Apache-2.0
@@ -430,15 +457,15 @@ A local-first observability service for LLM agents that records their activity, 
 A local dashboard that reads supported AI-agent session logs to show token use, costs, tool calls, reasoning traces, budgets, and project analytics.
 
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-vasihemanth--tokentelemetry)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-vasihemanth--tokentelemetry) | [Observability](../topics/observability.md#repo-vasihemanth--tokentelemetry) | [Token Usage](../topics/token-usage.md#repo-vasihemanth--tokentelemetry) | [Cost Management](../topics/cost-management.md#repo-vasihemanth--tokentelemetry) | [Local First](../topics/local-first.md#repo-vasihemanth--tokentelemetry) | [Self Hosted](../topics/self-hosted.md#repo-vasihemanth--tokentelemetry)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-vasihemanth--tokentelemetry) | [Tracing](../topics/tracing.md#repo-vasihemanth--tokentelemetry) | [Observability](../topics/observability.md#repo-vasihemanth--tokentelemetry) | [Token Usage](../topics/token-usage.md#repo-vasihemanth--tokentelemetry) | [Cost Management](../topics/cost-management.md#repo-vasihemanth--tokentelemetry) | [Local First](../topics/local-first.md#repo-vasihemanth--tokentelemetry) | [Self Hosted](../topics/self-hosted.md#repo-vasihemanth--tokentelemetry)
 - **Kind:** Application
 - **Interfaces:** CLI, Web, API
-- **Ecosystems:** Hermes Agent
+- **Ecosystems:** Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, OpenCode, Cline, Pi, Hermes Agent
 - **Best for:** Developers comparing token use and costs across local coding-agent sessions; Teams needing a local, read-only view of supported AI-agent activity
 - **Languages:** Python, TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 387
+- **GitHub stars:** 394
 
 **Key features**
 
@@ -461,7 +488,7 @@ A hosted or self-hosted dashboard and API for collecting AI coding-session data 
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Maintenance
-- **GitHub stars:** 413
+- **GitHub stars:** 414
 
 **Key features**
 

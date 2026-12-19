@@ -37,7 +37,7 @@ key_features:
   - Mines recent pull-request review comments for repeated team conventions
   - Generates or audits AGENTS.md and GitHub Copilot instructions without overwriting files
   - Can prepare CI, issue and pull-request templates, contributing guidance, and an MCP configuration
-  - Produces an AI-readiness report based on eleven tracked repository assets
+  - Reports repository readiness by checking agent instructions and developer workflow assets
   - Supports monorepos with scoped instruction files and a maintenance matrix
 
 usage:
@@ -62,8 +62,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.3.0
-  latest_release_at: 2026-09-05
+  latest_release: v1.5.0
+  latest_release_at: 2026-12-11
 
 strengths:
   - Uses the target repository's code and contribution history rather than generic instruction templates
@@ -80,4 +80,4 @@ sources:
   - https://raw.githubusercontent.com/johnpapa/ai-ready/c251292d2aaf264cd21ac624a98dc34a8baa6150/docs/how-it-works.md
   - https://raw.githubusercontent.com/johnpapa/ai-ready/c251292d2aaf264cd21ac624a98dc34a8baa6150/LICENSE
   - https://github.com/johnpapa/ai-ready/releases.atom
-  - https://github.com/johnpapa/ai-ready/releases/tag/v1.3.0
+  - https://github.com/johnpapa/ai-ready/releases/tag/v1.5.0

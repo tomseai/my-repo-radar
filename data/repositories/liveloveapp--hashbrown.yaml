@@ -10,6 +10,8 @@ analysis:
       - "nodejs"
     topics:
       - ai-agents
+      - tool-use
+      - sandboxing
       - llms
       - web
       - code-generation
@@ -18,6 +20,7 @@ analysis:
       - "build-web-applications"
       - "design-interfaces"
   evidence:
+    - {"claim":"Hashbrown runs tools in the browser and supports sandboxed execution of model-generated JavaScript.","source_type":"repository-file","url":"https://raw.githubusercontent.com/liveloveapp/hashbrown/201344360ab8fb5f211e1e503760b6e69cbc7f0e/README.md","checked_at":"2026-12-19","confidence":"high"}
     - { "claim": "Primary purpose for the frontend-and-ui category: A TypeScript framework of core, React, Angular, and provider packages for adding streaming LLM features, structured results, tool calls, generated UI, and code execution to web applications.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/liveloveapp/hashbrown/201344360ab8fb5f211e1e503760b6e69cbc7f0e/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: "Hashbrown is an open-source framework for browser-running agents that embeds LLM-powered capabilities in React and Angular components through UI packages and Node backend SDK wrappers."
       source_type: "repository-file"
@@ -50,19 +53,19 @@ import:
     default_branch: main
     description: Hashbrown is a framework for building agents that run the browser. Built for Angular and React.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
     forks: 63
     homepage: https://www.hashbrown.dev
     latest_release:
-      tag: v0.8.3
-      published_at: 2026-10-26T23:11:28Z
-      url: https://github.com/liveloveapp/hashbrown/releases/tag/v0.8.3
+      tag: v0.10.0
+      url: https://github.com/liveloveapp/hashbrown/releases/tag/v0.10.0
+      published_at: 2026-12-18T02:30:08Z
     license_spdx: NOASSERTION
-    open_issues: 15
+    open_issues: 12
     primary_language: TypeScript
-    pushed_at: 2026-11-21T01:33:12Z
-    stars: 736
+    pushed_at: 2026-12-19T04:21:03Z
+    stars: 737
     topics:
       - ai
       - angular
@@ -71,7 +74,7 @@ import:
       - typescript
       - ui
       - ux
-    updated_at: 2026-11-21T18:32:37Z
+    updated_at: 2026-12-16T23:38:29Z
   sources:
     - observed_at: 2026-03-22T14:37:41Z
       relation: starred

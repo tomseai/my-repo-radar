@@ -2,12 +2,11 @@
 
 # Desktop Development
 
-[Back to the main catalog](../README.md) | **3 repositories**
+[Back to the main catalog](../README.md) | **2 repositories**
 
 ## Primary categories represented
 
 - [Frontend and UI](../categories/frontend-and-ui.md) (1)
-- [Productivity and Content](../categories/productivity-and-content.md) (1)
 - [Testing and Quality](../categories/testing-and-quality.md) (1)
 
 <a id="repo-shanselman--sandbox-mcp"></a>
@@ -17,44 +16,21 @@
 A Windows CLI and optional MCP server for deploying, driving, and inspecting applications in disposable Windows Sandbox machines.
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-shanselman--sandbox-mcp)
-- **Topics:** [Testing](../topics/testing.md#repo-shanselman--sandbox-mcp) | [Sandboxing](../topics/sandboxing.md#repo-shanselman--sandbox-mcp) | [Computer Use](../topics/computer-use.md#repo-shanselman--sandbox-mcp) | [MCP](../topics/mcp.md#repo-shanselman--sandbox-mcp) | [Desktop Development](../topics/desktop-development.md#repo-shanselman--sandbox-mcp) | [Automation](../topics/automation.md#repo-shanselman--sandbox-mcp)
+- **Topics:** [Testing](../topics/testing.md#repo-shanselman--sandbox-mcp) | [Sandboxing](../topics/sandboxing.md#repo-shanselman--sandbox-mcp) | [Computer Use](../topics/computer-use.md#repo-shanselman--sandbox-mcp) | [MCP](../topics/mcp.md#repo-shanselman--sandbox-mcp) | [Desktop Development](../topics/desktop-development.md#repo-shanselman--sandbox-mcp) | [Automation](../topics/automation.md#repo-shanselman--sandbox-mcp) | [Agent Skills](../topics/agent-skills.md#repo-shanselman--sandbox-mcp)
 - **Kind:** Application
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** GitHub Copilot
 - **Best for:** Testing Windows applications on a clean machine without development-machine prerequisites; Giving coding agents an isolated Windows desktop for GUI checks
 - **Languages:** JavaScript, PowerShell, C#
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 498
+- **GitHub stars:** 515
 
 **Key features**
 
   - Shared engine behind the sbx CLI and MCP tools
   - Native UI Automation, screenshots, recordings, and retained reports
   - Dependency diagnosis with explicit runtime provisioning
-
-<a id="repo-tyrrrz--youtubedownloader"></a>
-
-## [YoutubeDownloader](https://github.com/Tyrrrz/YoutubeDownloader)
-
-A cross-platform graphical application for downloading YouTube videos, playlists, and channels from URLs or search queries, with selectable media formats, languages, subtitles, tags, and account access for private content.
-
-- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-tyrrrz--youtubedownloader)
-- **Topics:** [Desktop Development](../topics/desktop-development.md#repo-tyrrrz--youtubedownloader) | [Open Source](../topics/open-source.md#repo-tyrrrz--youtubedownloader)
-- **Kind:** Application
-- **Interfaces:** Desktop
-- **Ecosystems:** None established
-- **Best for:** Downloading YouTube media, playlists, or channels through a desktop graphical interface; Selecting video formats and preserving alternate audio, subtitles, and media tags
-- **Languages:** C#
-- **License:** MIT
-- **Lifecycle:** Maintenance
-- **GitHub stars:** 16,781
-
-**Key features**
-
-  - Downloads videos by URL, playlist, channel, or keyword search query
-  - Lets users select video quality and output format
-  - Embeds alternate-language audio tracks, subtitles, and media tags automatically
 
 <a id="repo-vercel-labs--native"></a>
 
@@ -65,13 +41,13 @@ A declarative toolkit for compiling TypeScript-authored desktop interfaces to na
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-vercel-labs--native)
 - **Topics:** [Desktop Development](../topics/desktop-development.md#repo-vercel-labs--native) | [UI Components](../topics/ui-components.md#repo-vercel-labs--native) | [Design Systems](../topics/design-systems.md#repo-vercel-labs--native) | [Testing](../topics/testing.md#repo-vercel-labs--native) | [Agent Skills](../topics/agent-skills.md#repo-vercel-labs--native) | [Automation](../topics/automation.md#repo-vercel-labs--native) | [Developer Productivity](../topics/developer-productivity.md#repo-vercel-labs--native)
 - **Kind:** Framework
-- **Interfaces:** CLI, SDK, API
+- **Interfaces:** Agent integration, CLI, SDK, API
 - **Ecosystems:** None established
 - **Best for:** Developers building lightweight native desktop applications from TypeScript; Agent-driven UI workflows that benefit from deterministic record and replay
 - **Languages:** Zig, TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Experimental
-- **GitHub stars:** 7,852
+- **GitHub stars:** 7,893
 
 **Key features**
 

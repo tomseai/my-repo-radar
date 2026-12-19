@@ -42,16 +42,16 @@ import:
     default_branch: master
     description: Connect APIs, remarkably fast.  Free for developers.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 5885
+    forks: 5943
     homepage: https://pipedream.com
     latest_release: null
     license_spdx: NOASSERTION
-    open_issues: 4755
+    open_issues: 5005
     primary_language: JavaScript
-    pushed_at: 2026-11-22T10:02:24Z
-    stars: 11796
+    pushed_at: 2026-12-18T22:50:59Z
+    stars: 11815
     topics:
       - apis
       - automation
@@ -72,7 +72,7 @@ import:
       - typescript
       - workflow
       - workflows
-    updated_at: 2026-11-21T02:55:01Z
+    updated_at: 2026-12-18T14:16:11Z
   sources:
     - observed_at: 2025-04-13T12:49:27Z
       relation: starred

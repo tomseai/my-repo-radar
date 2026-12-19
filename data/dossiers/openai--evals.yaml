@@ -38,7 +38,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Contributors must have rights to submit evaluation data.
+  notes: The code is MIT licensed. Registry datasets have separate terms, including CC BY-NC 4.0 restrictions on some components. Check each dataset before reuse.
 status:
   lifecycle: unknown
   archived: false

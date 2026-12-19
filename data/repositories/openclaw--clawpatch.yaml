@@ -42,23 +42,23 @@ import:
     default_branch: main
     description: Review code. Patch bugs. Land PRs.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
     forks: 119
     homepage: https://clawpatch.ai
     latest_release:
-      tag: v0.8.4
-      published_at: 2026-10-21T09:22:46Z
-      url: https://github.com/openclaw/clawpatch/releases/tag/v0.8.4
+      tag: v0.8.5
+      url: https://github.com/openclaw/clawpatch/releases/tag/v0.8.5
+      published_at: 2026-12-05T20:24:18Z
     license_spdx: MIT
-    open_issues: 0
+    open_issues: 2
     primary_language: TypeScript
-    pushed_at: 2026-11-21T23:23:25Z
-    stars: 820
+    pushed_at: 2026-12-18T18:45:14Z
+    stars: 825
     topics:
       - bot
       - review
-    updated_at: 2026-11-21T05:31:50Z
+    updated_at: 2026-12-17T14:35:23Z
   sources:
     - observed_at: 2026-05-18T22:34:31Z
       relation: starred

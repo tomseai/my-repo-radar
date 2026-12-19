@@ -40,19 +40,19 @@ import:
     default_branch: main
     description: Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2135
+    forks: 2178
     homepage: https://happy.engineering/
     latest_release:
-      tag: cli-1.2.5
-      published_at: 2026-09-22T10:11:19Z
-      url: https://github.com/slopus/happy/releases/tag/cli-1.2.5
+      tag: cli-1.2.8
+      url: https://github.com/slopus/happy/releases/tag/cli-1.2.8
+      published_at: 2026-12-07T03:36:45Z
     license_spdx: MIT
-    open_issues: 1137
+    open_issues: 1149
     primary_language: Swift
-    pushed_at: 2026-11-20T07:23:12Z
-    stars: 24754
+    pushed_at: 2026-12-19T09:53:42Z
+    stars: 25125
     topics:
       - agent-orchestration
       - ai-agents
@@ -63,7 +63,7 @@ import:
       - coding-agents
       - grok
       - hacktoberfest
-    updated_at: 2026-11-22T11:41:47Z
+    updated_at: 2026-12-19T09:10:38Z
   sources:
     - observed_at: 2026-07-19T14:00:02Z
       relation: starred

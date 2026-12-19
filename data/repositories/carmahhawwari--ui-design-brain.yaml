@@ -38,7 +38,7 @@ import:
     default_branch: main
     description: A Cursor skill that gives AI agents real UI component knowledge — best practices, layout patterns, and design-system conventions for 60+ interface components — so it generates production-grade UI instead of generic output.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
     forks: 75
     homepage: null
@@ -47,9 +47,9 @@ import:
     open_issues: 0
     primary_language: null
     pushed_at: 2026-02-28T07:25:16Z
-    stars: 910
+    stars: 920
     topics: []
-    updated_at: 2026-11-21T10:13:17Z
+    updated_at: 2026-12-17T13:07:32Z
   sources:
     - observed_at: 2026-03-02T19:08:43Z
       relation: starred

@@ -1,0 +1,68 @@
+schema_version: 3
+repository_id: github:Devolutions/UniGetUI
+research:
+  state: complete
+  source_commit: b4120db84e9db763b2306b2afcc7f7ab5f26c2db
+  bundle_collected_at: 2026-12-19T10:05:35.778Z
+  researched_at: 2026-12-19T10:07:12.820Z
+  confidence: high
+classification:
+  primary_category: developer-tooling
+  topics:
+    - agent-skills
+    - developer-productivity
+    - automation
+  ecosystems:
+    - claude-code
+    - codex
+    - cursor
+project:
+  name: UniGetUI
+  kind: application
+  summary: A desktop interface for finding, installing and updating software across multiple package managers, including WinGet, Scoop and Homebrew.
+  best_for:
+    - People managing software from multiple package sources on one machine
+key_features:
+  - Search and manage packages in a bundled terminal UI without opening the desktop window
+  - Manage Claude Code and Codex plugins and local Cursor imports through the optional Agent Skills extension
+  - Search for packages across managers
+  - Install, update and remove applications
+  - Control the running application through a console launcher and IPC
+usage:
+  interfaces:
+    - tui
+    - desktop
+    - cli
+    - api
+  installation:
+    - Microsoft Store or official platform installer
+  setup: low
+technology:
+  languages:
+    - C#
+  notable_components:
+    - WinGet
+    - Scoop
+    - Homebrew
+license:
+  spdx: MIT
+  name: MIT License
+  notes: null
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v2027.1.0
+  latest_release_at: 2026-12-09
+strengths:
+  - One interface covers system packages and developer tools without replacing their underlying managers.
+caveats:
+  - Windows is the primary platform. Available package managers differ on macOS and Linux.
+  - Packages come from third parties. Use official installer links and verify package publishers.
+sources:
+  - https://raw.githubusercontent.com/Devolutions/UniGetUI/b4120db84e9db763b2306b2afcc7f7ab5f26c2db/README.md
+  - https://raw.githubusercontent.com/Devolutions/UniGetUI/b4120db84e9db763b2306b2afcc7f7ab5f26c2db/docs/TUI.md
+  - https://raw.githubusercontent.com/Devolutions/UniGetUI/b4120db84e9db763b2306b2afcc7f7ab5f26c2db/docs/CLI.md
+  - https://raw.githubusercontent.com/Devolutions/UniGetUI/b4120db84e9db763b2306b2afcc7f7ab5f26c2db/docs/IPC.md
+  - https://raw.githubusercontent.com/Devolutions/UniGetUI/b4120db84e9db763b2306b2afcc7f7ab5f26c2db/LICENSE
+  - https://github.com/Devolutions/UniGetUI/releases.atom
+  - https://github.com/Devolutions/UniGetUI/releases/tag/v2027.1.0

@@ -6,6 +6,7 @@ analysis:
     technologies:
       - "typescript"
     topics:
+      - mcp
       - ai-agents
       - llms
       - search
@@ -17,6 +18,7 @@ analysis:
       - "build-backend-services"
       - "manage-data"
   evidence:
+    - {"claim":"Firecrawl Local provides an MCP server for coding agents.","source_type":"repository-file","url":"https://raw.githubusercontent.com/firecrawl/firecrawl/3487d929360fa3544a18b2cdd92615f4d24ba1a3/README.md","checked_at":"2026-12-19","confidence":"high"}
     - { "claim": "Primary purpose for the automation-and-tools category: A web-content toolkit with a local CLI and MCP server, a hosted API, and a separately deployable self-hosted server for extracting and using website content.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/firecrawl/firecrawl/3487d929360fa3544a18b2cdd92615f4d24ba1a3/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: "Firecrawl is an open-source web-context API for search, scraping, interaction, crawling, and agent-driven data gathering that produces Markdown and structured data for AI systems."
       source_type: "repository-file"
@@ -42,21 +44,21 @@ import:
     archived: false
     created_at: 2024-04-15T21:02:29Z
     default_branch: main
-    description: Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
+    description: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 10797
+    forks: 11677
     homepage: https://firecrawl.dev
     latest_release:
       tag: v2.11.0
       published_at: 2026-06-19T15:09:30Z
       url: https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0
     license_spdx: AGPL-3.0
-    open_issues: 912
+    open_issues: 1021
     primary_language: TypeScript
-    pushed_at: 2026-11-22T06:23:11Z
-    stars: 206568
+    pushed_at: 2026-12-18T23:07:23Z
+    stars: 221820
     topics:
       - ai
       - ai-agents
@@ -77,7 +79,7 @@ import:
       - web-scraping
       - web-search
       - webscraping
-    updated_at: 2026-11-22T12:02:18Z
+    updated_at: 2026-12-19T10:08:09Z
   sources:
     - observed_at: 2026-07-19T15:56:53Z
       relation: starred

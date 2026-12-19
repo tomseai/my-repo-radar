@@ -53,9 +53,10 @@ strengths:
 caveats:
   - "This is a reading compilation, not an interactive mapping tool"
   - "README lists broken MOBI cross-references and other formatting work"
-  - "Newest observed book release 0.19.2 is marked prerelease; no stable release is established"
+  - "The release feed lists 0.19.2 as a diagram fix and describes 0.19.1 as a prerelease; no stable release is established"
   - "Last imported push was in November 2025; ongoing maintenance is not established"
 sources:
+  - https://github.com/andrewharmellaw/wardley-maps-book/releases.atom
   - "https://raw.githubusercontent.com/andrewharmellaw/wardley-maps-book/5d216e75776840a7b34f57f953ec4a0e4164d396/README.md"
   - "https://raw.githubusercontent.com/andrewharmellaw/wardley-maps-book/5d216e75776840a7b34f57f953ec4a0e4164d396/LICENCE.md"
   - "https://raw.githubusercontent.com/andrewharmellaw/wardley-maps-book/5d216e75776840a7b34f57f953ec4a0e4164d396/CONTRIBUTING.md"

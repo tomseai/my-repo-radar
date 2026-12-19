@@ -43,9 +43,9 @@ import:
     default_branch: main
     description: null
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 584
+    forks: 583
     homepage: https://automaker.app/
     latest_release:
       tag: v1.0.0
@@ -55,9 +55,9 @@ import:
     open_issues: 9
     primary_language: TypeScript
     pushed_at: 2026-05-22T16:38:23Z
-    stars: 3227
+    stars: 3224
     topics: []
-    updated_at: 2026-11-20T23:10:48Z
+    updated_at: 2026-12-18T07:01:32Z
   sources:
     - observed_at: 2026-01-15T12:38:09Z
       relation: starred

@@ -20,6 +20,13 @@ classification:
     - claude-code
     - codex
     - gemini-cli
+    - opencode
+    - cursor
+    - github-copilot
+    - openclaw
+    - hermes-agent
+    - pi
+    - cline
 project:
   name: caveman
   kind: skill-or-plugin
@@ -48,6 +55,7 @@ usage:
 technology:
   languages:
     - JavaScript
+    - Go
   notable_components:
     - Node.js
     - Model Context Protocol
@@ -59,8 +67,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v4.2.0
-  latest_release_at: 2026-11-22
+  latest_release: v5.1.0
+  latest_release_at: 2026-11-30
 strengths:
   - Covers multiple coding-agent installation models from one repository
   - Clearly distinguishes output-token reduction from broader agent compression
@@ -68,13 +76,15 @@ strengths:
 caveats:
   - The standalone response-style skill does not compress input or reasoning; input compression requires separate tooling
   - The response skill adds input tokens; measured savings vary by workload and benchmark, and automatic model routing has unresolved quality tradeoffs
-  - Terse workloads or request-priced providers can be net-negative, so provider-level A/B measurement is advised
+  - The input-compression benchmark uses synthetic large-output tasks; compare total costs on representative sessions before assuming savings
   - The convenience installers download and execute software; the project documents a clone-and-dry-run alternative
+  - CLI usage telemetry is on by default. Opting into Auto sends prompts, attachments and response excerpts to Caveman Cloud, which may retain them on the free plan
   - Supported-agent behavior and activation differ by the chosen installation path
 sources:
+  - https://raw.githubusercontent.com/JuliusBrussee/caveman/70f4f34e834893ea9af9f4fc6022266bd56d18b1/go.mod
+  - https://raw.githubusercontent.com/JuliusBrussee/caveman/70f4f34e834893ea9af9f4fc6022266bd56d18b1/packages/pi-extension/package.json
   - https://raw.githubusercontent.com/JuliusBrussee/caveman/70f4f34e834893ea9af9f4fc6022266bd56d18b1/README.md
   - https://raw.githubusercontent.com/JuliusBrussee/caveman/70f4f34e834893ea9af9f4fc6022266bd56d18b1/INSTALL.md
-  - https://raw.githubusercontent.com/JuliusBrussee/caveman/70f4f34e834893ea9af9f4fc6022266bd56d18b1/docs/HONEST-NUMBERS.md
   - https://raw.githubusercontent.com/JuliusBrussee/caveman/70f4f34e834893ea9af9f4fc6022266bd56d18b1/LICENSE
   - https://github.com/JuliusBrussee/caveman/releases.atom
-  - https://github.com/JuliusBrussee/caveman/releases/tag/v4.2.0
+  - https://github.com/JuliusBrussee/caveman/releases/tag/v5.1.0

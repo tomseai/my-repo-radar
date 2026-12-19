@@ -10,6 +10,8 @@ classification:
   primary_category: "learning-and-reference"
   topics:
     - reference
+    - agent-skills
+    - mcp
     - machine-learning
     - llms
     - ai-agents

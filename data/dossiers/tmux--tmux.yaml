@@ -49,12 +49,11 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: '3.8'
-  latest_release_at: "2026-09-09"
+  latest_release: 3.8a
+  latest_release_at: 2026-12-09
 strengths:
   - Keeps shell work available across detach and reattach cycles instead of tying it to one terminal window
   - Documents source builds, platform support, debugging, and user-facing references in the pinned README
-  - Maintains scheduled regression testing on Ubuntu, including ARM64, and macOS
 caveats:
   - The cached README documents source installation only, not platform package-manager commands
   - Building requires libevent, ncurses, a C compiler, make, pkg-config, and a yacc implementation
@@ -63,5 +62,5 @@ caveats:
 sources:
   - https://raw.githubusercontent.com/tmux/tmux/78a19c87c833c0ae3312b4cd1194ee3fa2135e18/README
   - https://raw.githubusercontent.com/tmux/tmux/78a19c87c833c0ae3312b4cd1194ee3fa2135e18/SECURITY.md
-  - https://raw.githubusercontent.com/tmux/tmux/78a19c87c833c0ae3312b4cd1194ee3fa2135e18/.github/workflows/regress.yml
   - https://github.com/tmux/tmux/releases.atom
+  - https://github.com/tmux/tmux/releases/tag/3.8a

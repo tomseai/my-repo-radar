@@ -10,6 +10,8 @@ classification:
   primary_category: "ai-assistants"
   topics:
     - ai-agents
+    - local-models
+    - multi-provider
     - agent-harnesses
     - agent-memory
     - agent-orchestration
@@ -18,7 +20,7 @@ classification:
     - mcp
     - local-first
     - automation
-  ecosystems: []
+  ecosystems: [ollama]
 project:
   name: OpenHuman
   kind: application
@@ -29,7 +31,7 @@ project:
     - Rust developers embedding agents or running multiple agents from a headless service
 key_features:
   - Recalls relevant context from files, repositories, feeds, and apps through a configurable memory engine
-  - Runs checkpointed agent workflows and provides a Rust API for embedding agents
+  - Embeds a Rust agent runtime directly in an application without a separate daemon
   - Runs durable workflow graphs with cron, event, or manual triggers and approval steps
   - Includes web search, scraping, browser, coding, voice, and media-generation tools
   - Supports OAuth integrations, MCP servers, skills, and messaging channels

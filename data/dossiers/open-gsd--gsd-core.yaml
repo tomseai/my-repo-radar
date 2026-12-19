@@ -29,6 +29,8 @@ classification:
     - opencode
     - github-copilot
     - cursor
+    - cline
+    - hermes-agent
 project:
   name: GSD Core
   kind: skill-or-plugin
@@ -68,8 +70,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.22.0
-  latest_release_at: 2026-11-19
+  latest_release: v1.25.0
+  latest_release_at: 2026-12-12
 strengths:
   - Reduces long-session context accumulation by assigning heavy work to fresh subagents
   - Connects planning artifacts, parallel execution, verification, and pull-request shipping
@@ -83,5 +85,5 @@ sources:
   - https://raw.githubusercontent.com/open-gsd/gsd-core/5dce95efcb17691462991526930269675b960e43/docs/ARCHITECTURE.md
   - https://raw.githubusercontent.com/open-gsd/gsd-core/5dce95efcb17691462991526930269675b960e43/package.json
   - https://raw.githubusercontent.com/open-gsd/gsd-core/5dce95efcb17691462991526930269675b960e43/LICENSE
-  - https://github.com/open-gsd/gsd-core/releases/tag/v1.22.0
   - https://github.com/open-gsd/gsd-core/commit/5dce95efcb17691462991526930269675b960e43
+  - https://github.com/open-gsd/gsd-core/releases/tag/v1.25.0

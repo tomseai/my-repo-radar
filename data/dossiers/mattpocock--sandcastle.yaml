@@ -14,7 +14,11 @@ classification:
     - sandboxing
     - worktrees
     - git
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
+    - opencode
+    - pi
 project:
   name: Sandcastle
   kind: library
@@ -54,8 +58,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.14.0
-  latest_release_at: 2026-11-02
+  latest_release: v0.20.0
+  latest_release_at: 2026-12-17
 strengths:
   - Separates agent execution from a pluggable sandbox-provider choice
   - Makes branch and commit collection explicit rather than leaving Git workflow to each caller
@@ -65,9 +69,10 @@ caveats:
   - Native, container, and cloud providers have different isolation and environment requirements
   - Choosing noSandbox intentionally runs the agent on the host and skips container isolation
 sources:
+  - https://raw.githubusercontent.com/mattpocock/sandcastle/1b380ca5e7a9fbece96c49d9edba264c1f512c4e/docs/adr/0014-docker-uid-alignment-via-build-arg.md
   - https://raw.githubusercontent.com/mattpocock/sandcastle/1b380ca5e7a9fbece96c49d9edba264c1f512c4e/README.md
   - https://raw.githubusercontent.com/mattpocock/sandcastle/1b380ca5e7a9fbece96c49d9edba264c1f512c4e/package.json
   - https://raw.githubusercontent.com/mattpocock/sandcastle/1b380ca5e7a9fbece96c49d9edba264c1f512c4e/docs/guide/getting-started.md
   - https://raw.githubusercontent.com/mattpocock/sandcastle/1b380ca5e7a9fbece96c49d9edba264c1f512c4e/LICENSE
   - https://github.com/mattpocock/sandcastle/releases.atom
-  - https://github.com/mattpocock/sandcastle/releases/tag/v0.14.0
+  - https://github.com/mattpocock/sandcastle/releases/tag/v0.20.0

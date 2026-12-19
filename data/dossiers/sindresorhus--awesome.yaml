@@ -49,15 +49,17 @@ status:
   latest_release_at: null
 strengths:
   - Broad, navigable starting point for locating specialized resource lists
-  - Clear contribution path and index-specific review guidance
+  - The contribution guide documents review criteria for new lists
   - Lightweight to use because it is a link index with no software installation
 caveats:
   - It is a directory of external lists, not an application, library, or unified resource database
   - Coverage and freshness of linked lists depend on their independent maintainers
+  - The repository description notes a temporary pause on pull requests. Check whether submissions have reopened before preparing one.
   - The cached releases feed contains no release entries, so no latest release can be established
 sources:
   - https://raw.githubusercontent.com/sindresorhus/awesome/bc98e517ddca672f55f9857d714fc3ea3c3540b2/readme.md
   - https://raw.githubusercontent.com/sindresorhus/awesome/bc98e517ddca672f55f9857d714fc3ea3c3540b2/contributing.md
   - https://raw.githubusercontent.com/sindresorhus/awesome/bc98e517ddca672f55f9857d714fc3ea3c3540b2/license
   - https://raw.githubusercontent.com/sindresorhus/awesome/bc98e517ddca672f55f9857d714fc3ea3c3540b2/.github/workflows/main.yml
+  - https://github.com/sindresorhus/awesome
   - https://github.com/sindresorhus/awesome/releases.atom

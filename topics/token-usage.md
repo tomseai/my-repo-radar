@@ -2,36 +2,37 @@
 
 # Token Usage
 
-[Back to the main catalog](../README.md) | **13 repositories**
+[Back to the main catalog](../README.md) | **16 repositories**
 
 ## Primary categories represented
 
+- [Agent Workspaces](../categories/agent-workspaces.md) (1)
 - [Context and Memory](../categories/context-and-memory.md) (4)
-- [LLM Observability](../categories/llm-observability.md) (6)
-- [Model Access](../categories/model-access.md) (3)
+- [LLM Observability](../categories/llm-observability.md) (9)
+- [Model Access](../categories/model-access.md) (2)
 
-<a id="repo-0xtbug--zero-limit"></a>
+<a id="repo-777genius--agent-teams-ai"></a>
 
-## [ZeroLimit](https://github.com/0xtbug/zero-limit)
+## [Agent Teams AI](https://github.com/777genius/agent-teams-ai)
 
-A cross-platform desktop application that uses CLIProxyAPI to monitor quota usage for supported AI coding-assistant accounts and manage a local proxy or connect to a remote HTTPS server.
+An Electron desktop application for creating and supervising autonomous multi-agent teams that coordinate coding and broader project tasks across supported local runtimes and provider-backed coding agents.
 
-- **Category:** [Model Access](../categories/model-access.md#repo-0xtbug--zero-limit)
-- **Topics:** [Multi Provider](../topics/multi-provider.md#repo-0xtbug--zero-limit) | [Token Usage](../topics/token-usage.md#repo-0xtbug--zero-limit)
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-777genius--agent-teams-ai)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-777genius--agent-teams-ai) | [Coding Agents](../topics/coding-agents.md#repo-777genius--agent-teams-ai) | [Agent Orchestration](../topics/agent-orchestration.md#repo-777genius--agent-teams-ai) | [Multi Agent](../topics/multi-agent.md#repo-777genius--agent-teams-ai) | [Parallel Agents](../topics/parallel-agents.md#repo-777genius--agent-teams-ai) | [Code Review](../topics/code-review.md#repo-777genius--agent-teams-ai) | [Token Usage](../topics/token-usage.md#repo-777genius--agent-teams-ai) | [Cost Management](../topics/cost-management.md#repo-777genius--agent-teams-ai) | [Multi Provider](../topics/multi-provider.md#repo-777genius--agent-teams-ai) | [MCP](../topics/mcp.md#repo-777genius--agent-teams-ai) | [Worktrees](../topics/worktrees.md#repo-777genius--agent-teams-ai)
 - **Kind:** Application
-- **Interfaces:** Desktop
-- **Ecosystems:** GitHub Copilot
-- **Best for:** Developers who use multiple supported AI coding-assistant accounts; Users who want a GUI for a local or remote CLIProxyAPI server
-- **Languages:** TypeScript, Rust
-- **License:** MIT
+- **Interfaces:** Web, Desktop, Agent integration, API
+- **Ecosystems:** Claude Code, Codex, OpenCode, Cursor, GitHub Copilot
+- **Best for:** Developers who want a visual workspace for parallel coding-agent teams; Teams that need task, review, runtime-log, and token-usage visibility
+- **Languages:** TypeScript
+- **License:** AGPL-3.0
 - **Lifecycle:** Active
-- **GitHub stars:** 238
+- **GitHub stars:** 2,673
 
 **Key features**
 
-  - One dashboard for supported Gemini, Claude, Codex, Antigravity, Kiro, and GitHub Copilot accounts
-  - Visual per-account quota progress with manual refresh
-  - Start, stop, and optionally auto-start a local CLIProxyAPI process
+  - Create role-based teams whose agents can delegate, message, review, and complete tasks
+  - Track work on a kanban board with per-task logs, messages, and status history
+  - Review detected code changes by accepting, rejecting, or commenting on individual hunks
 
 <a id="repo-alexgreensh--token-optimizer"></a>
 
@@ -42,13 +43,13 @@ A plugin suite for supported AI coding assistants that audits context and token 
 - **Category:** [Context and Memory](../categories/context-and-memory.md#repo-alexgreensh--token-optimizer)
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-alexgreensh--token-optimizer) | [Context Engineering](../topics/context-engineering.md#repo-alexgreensh--token-optimizer) | [Token Usage](../topics/token-usage.md#repo-alexgreensh--token-optimizer) | [Developer Productivity](../topics/developer-productivity.md#repo-alexgreensh--token-optimizer)
 - **Kind:** Skill Or Plugin
-- **Interfaces:** CLI, Web, IDE, Agent integration
-- **Ecosystems:** Claude Code, Codex, OpenCode, GitHub Copilot, OpenClaw, Hermes Agent
+- **Interfaces:** CLI, Web, IDE, Desktop, Agent integration
+- **Ecosystems:** Claude Code, Codex, OpenCode, GitHub Copilot, OpenClaw, Hermes Agent, Pi, Cursor
 - **Best for:** Users of supported coding assistants who want to inspect and reduce context waste; Developers who want automatic session checkpoints and token-use diagnostics
 - **Languages:** Python, TypeScript
 - **License:** PolyForm-Noncommercial-1.0.0
 - **Lifecycle:** Active
-- **GitHub stars:** 3,043
+- **GitHub stars:** 3,364
 
 **Key features**
 
@@ -71,7 +72,7 @@ A local CLI that reads supported coding-agent usage logs and reports token count
 - **Languages:** Rust, TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 19,541
+- **GitHub stars:** 19,961
 
 **Key features**
 
@@ -89,12 +90,12 @@ A self-hosted AI gateway, dashboard, and command-line tool that routes compatibl
 - **Topics:** [LLMs](../topics/llms.md#repo-cheaper-inference--omniroute) | [LLM Gateways](../topics/llm-gateways.md#repo-cheaper-inference--omniroute) | [Model Routing](../topics/model-routing.md#repo-cheaper-inference--omniroute) | [Multi Provider](../topics/multi-provider.md#repo-cheaper-inference--omniroute) | [MCP](../topics/mcp.md#repo-cheaper-inference--omniroute) | [Self Hosted](../topics/self-hosted.md#repo-cheaper-inference--omniroute) | [Token Usage](../topics/token-usage.md#repo-cheaper-inference--omniroute)
 - **Kind:** Service
 - **Interfaces:** CLI, Web, Agent integration, API
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex, OpenCode, Gemini CLI, Cline, Ollama
 - **Best for:** Centralizing local or remote routing for several coding tools and AI providers; Applying configurable fallback, quota management, and compression to agent traffic
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 89,505
+- **GitHub stars:** 94,936
 
 **Key features**
 
@@ -109,15 +110,15 @@ A self-hosted AI gateway, dashboard, and command-line tool that routes compatibl
 An open-source platform for tracing, evaluating, testing, monitoring, and optimizing LLM applications and AI agents across development and production.
 
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-comet-ml--opik)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-comet-ml--opik) | [LLMs](../topics/llms.md#repo-comet-ml--opik) | [Observability](../topics/observability.md#repo-comet-ml--opik) | [Tracing](../topics/tracing.md#repo-comet-ml--opik) | [Evaluation](../topics/evaluation.md#repo-comet-ml--opik) | [Token Usage](../topics/token-usage.md#repo-comet-ml--opik) | [Self Hosted](../topics/self-hosted.md#repo-comet-ml--opik) | [Open Source](../topics/open-source.md#repo-comet-ml--opik)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-comet-ml--opik) | [LLMs](../topics/llms.md#repo-comet-ml--opik) | [Observability](../topics/observability.md#repo-comet-ml--opik) | [Tracing](../topics/tracing.md#repo-comet-ml--opik) | [MCP](../topics/mcp.md#repo-comet-ml--opik) | [Evaluation](../topics/evaluation.md#repo-comet-ml--opik) | [Token Usage](../topics/token-usage.md#repo-comet-ml--opik) | [Self Hosted](../topics/self-hosted.md#repo-comet-ml--opik) | [Open Source](../topics/open-source.md#repo-comet-ml--opik)
 - **Kind:** Application
-- **Interfaces:** Web, SDK, API
-- **Ecosystems:** None established
+- **Interfaces:** Web, SDK, API, Agent integration, CLI
+- **Ecosystems:** Claude Code, Cursor, LangChain, LangGraph, Ollama, Vercel AI SDK
 - **Best for:** ML and engineering teams operating LLM applications or agentic workflows; Self-hosted teams that need trace-level observability and evaluation
 - **Languages:** Python, TypeScript, Java
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 23,485
+- **GitHub stars:** 23,662
 
 **Key features**
 
@@ -135,12 +136,12 @@ A self-hosted AI gateway and dashboard that presents one OpenAI-compatible endpo
 - **Topics:** [LLMs](../topics/llms.md#repo-decolua--9router) | [LLM Gateways](../topics/llm-gateways.md#repo-decolua--9router) | [Model Routing](../topics/model-routing.md#repo-decolua--9router) | [Multi Provider](../topics/multi-provider.md#repo-decolua--9router) | [Self Hosted](../topics/self-hosted.md#repo-decolua--9router) | [Token Usage](../topics/token-usage.md#repo-decolua--9router)
 - **Kind:** Service
 - **Interfaces:** CLI, Web, API
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex, GitHub Copilot, Cursor, OpenClaw
 - **Best for:** Running local or self-hosted model routing for compatible coding tools; Combining provider subscriptions, API keys, and fallback models behind one endpoint
 - **Languages:** JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 32,727
+- **GitHub stars:** 33,551
 
 **Key features**
 
@@ -157,13 +158,13 @@ A local-first CLI and set of dashboards that reads AI coding-tool session data f
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-getagentseal--codeburn)
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-getagentseal--codeburn) | [Local First](../topics/local-first.md#repo-getagentseal--codeburn) | [Observability](../topics/observability.md#repo-getagentseal--codeburn) | [Token Usage](../topics/token-usage.md#repo-getagentseal--codeburn) | [Cost Management](../topics/cost-management.md#repo-getagentseal--codeburn) | [MCP](../topics/mcp.md#repo-getagentseal--codeburn)
 - **Kind:** Application
-- **Interfaces:** CLI, TUI, Web, Desktop, Agent integration
-- **Ecosystems:** Claude Code
+- **Interfaces:** IDE, CLI, TUI, Web, Desktop, Agent integration
+- **Ecosystems:** Codex, Cursor, Cline, GitHub Copilot, Gemini CLI, Hermes Agent, OpenClaw, OpenCode, Pi, Claude Code
 - **Best for:** Developers comparing AI coding-agent spend across local tools and models; Teams seeking local reports and budget-analysis tools without a request proxy
 - **Languages:** TypeScript, Swift
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 11,882
+- **GitHub stars:** 12,139
 
 **Key features**
 
@@ -181,12 +182,12 @@ A local-first context-compression system for LLM applications and coding agents,
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-headroomlabs-ai--headroom) | [LLMs](../topics/llms.md#repo-headroomlabs-ai--headroom) | [Context Engineering](../topics/context-engineering.md#repo-headroomlabs-ai--headroom) | [Token Usage](../topics/token-usage.md#repo-headroomlabs-ai--headroom) | [Agent Memory](../topics/agent-memory.md#repo-headroomlabs-ai--headroom) | [MCP](../topics/mcp.md#repo-headroomlabs-ai--headroom) | [Local First](../topics/local-first.md#repo-headroomlabs-ai--headroom)
 - **Kind:** Framework
 - **Interfaces:** CLI, Agent integration, SDK, API
-- **Ecosystems:** Claude Code, Codex, OpenCode, GitHub Copilot, Cursor, Cline, OpenClaw
+- **Ecosystems:** LangChain, LangGraph, Claude Code, Codex, OpenCode, GitHub Copilot, Cursor, Cline, OpenClaw
 - **Best for:** Coding-agent users who need to reduce tool-output and context size; Application teams that want compression without rewriting their LLM integration
 - **Languages:** Python, TypeScript, Rust
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 80,358
+- **GitHub stars:** 82,300
 
 **Key features**
 
@@ -204,18 +205,64 @@ An agent tooling collection combining terse response skills with optional proxy-
 - **Topics:** [Agent Skills](../topics/agent-skills.md#repo-juliusbrussee--caveman) | [Coding Agents](../topics/coding-agents.md#repo-juliusbrussee--caveman) | [Prompt Engineering](../topics/prompt-engineering.md#repo-juliusbrussee--caveman) | [Token Usage](../topics/token-usage.md#repo-juliusbrussee--caveman) | [MCP](../topics/mcp.md#repo-juliusbrussee--caveman) | [Open Source](../topics/open-source.md#repo-juliusbrussee--caveman)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** Claude Code, Codex, Gemini CLI
+- **Ecosystems:** Claude Code, Codex, Gemini CLI, OpenCode, Cursor, GitHub Copilot, OpenClaw, Hermes Agent, Pi, Cline
 - **Best for:** Users of supported AI coding agents who prefer concise technical replies; Output-heavy agent sessions where shorter responses are worth measuring
-- **Languages:** JavaScript
+- **Languages:** JavaScript, Go
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 122,069
+- **GitHub stars:** 127,552
 
 **Key features**
 
   - Response-style skills offer several levels of concision
   - Commands for concise commit messages, code-review comments, and session statistics
   - Optional compression of named agent-memory files while preserving code, URLs, and paths
+
+<a id="repo-liaohch3--claude-tap"></a>
+
+## [claude-tap](https://github.com/liaohch3/claude-tap)
+
+A local proxy and trace viewer for inspecting coding-agent API traffic, including agent context, tool calls, streaming responses, token use, and request differences.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-liaohch3--claude-tap)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-liaohch3--claude-tap) | [Token Usage](../topics/token-usage.md#repo-liaohch3--claude-tap) | [Coding Agents](../topics/coding-agents.md#repo-liaohch3--claude-tap) | [LLMs](../topics/llms.md#repo-liaohch3--claude-tap) | [Observability](../topics/observability.md#repo-liaohch3--claude-tap) | [Tracing](../topics/tracing.md#repo-liaohch3--claude-tap) | [Developer Productivity](../topics/developer-productivity.md#repo-liaohch3--claude-tap)
+- **Kind:** Application
+- **Interfaces:** CLI, Web
+- **Ecosystems:** Cursor, OpenClaw, Hermes Agent, Claude Code, Codex, OpenCode, Gemini CLI, Pi
+- **Best for:** Developers debugging the prompts, tools, and context sent by coding agents; Reviewing or exporting local traces from supported agent CLIs and the Codex App
+- **Languages:** Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 3,392
+
+**Key features**
+
+  - Reverse and forward proxy modes for supported coding-agent clients
+  - Local capture of prompts, messages, tool schemas, tool calls, and token usage
+  - Self-contained HTML trace viewer with search, filtering, and structured request diffs
+
+<a id="repo-patoles--agent-flow"></a>
+
+## [Agent Flow](https://github.com/patoles/agent-flow)
+
+A real-time visualizer for Claude Code and Codex execution that displays detected sessions, branching, tool calls, timelines, transcripts, and file-attention data in a browser or VS Code webview.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-patoles--agent-flow)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-patoles--agent-flow) | [Agent Orchestration](../topics/agent-orchestration.md#repo-patoles--agent-flow) | [Observability](../topics/observability.md#repo-patoles--agent-flow) | [Visualization](../topics/visualization.md#repo-patoles--agent-flow) | [Token Usage](../topics/token-usage.md#repo-patoles--agent-flow) | [Developer Productivity](../topics/developer-productivity.md#repo-patoles--agent-flow)
+- **Kind:** Application
+- **Interfaces:** CLI, Web, IDE, Agent integration
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Debugging and understanding active Claude Code or Codex sessions; Comparing concurrent agent sessions and tool-call sequences
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 1,852
+
+**Key features**
+
+  - Interactive live graph of agent execution, tool calls, branches, and return flows
+  - Concurrent Claude Code and Codex session discovery with runtime filtering
+  - Codex rollout tailing with tool calls, reasoning, and token-count display
 
 <a id="repo-rtk-ai--rtk"></a>
 
@@ -227,12 +274,12 @@ A Rust command-line tool that compresses coding-agent command output and tracks 
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-rtk-ai--rtk) | [Context Engineering](../topics/context-engineering.md#repo-rtk-ai--rtk) | [Token Usage](../topics/token-usage.md#repo-rtk-ai--rtk) | [Developer Productivity](../topics/developer-productivity.md#repo-rtk-ai--rtk) | [Git](../topics/git.md#repo-rtk-ai--rtk) | [Testing](../topics/testing.md#repo-rtk-ai--rtk)
 - **Kind:** Application
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** Claude Code, Codex
+- **Ecosystems:** Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, OpenClaw, Pi, Hermes Agent, Cline
 - **Best for:** Coding-agent users who want more compact shell-command context without changing their normal developer commands; Teams that want local token-savings analytics and configurable command-output filtering
 - **Languages:** Rust
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 87,463
+- **GitHub stars:** 90,343
 
 **Key features**
 
@@ -244,24 +291,47 @@ A Rust command-line tool that compresses coding-agent command output and tracks 
 
 ## [SuperBased Observer](https://github.com/superbasedapp/observer)
 
-A local-first observability and cost-attribution tool for AI coding activity, with a CLI, dashboard, provider proxy, MCP server, terminals, and optional team rollups.
+A local-first observability and cost-attribution tool for AI coding activity, with a CLI, dashboard, provider proxy, MCP server, terminals, and action guardrails.
 
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-superbasedapp--observer)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-superbasedapp--observer) | [Coding Agents](../topics/coding-agents.md#repo-superbasedapp--observer) | [Observability](../topics/observability.md#repo-superbasedapp--observer) | [Tracing](../topics/tracing.md#repo-superbasedapp--observer) | [Token Usage](../topics/token-usage.md#repo-superbasedapp--observer) | [Cost Management](../topics/cost-management.md#repo-superbasedapp--observer) | [Local First](../topics/local-first.md#repo-superbasedapp--observer) | [MCP](../topics/mcp.md#repo-superbasedapp--observer)
 - **Kind:** Application
-- **Interfaces:** CLI, Web, Agent integration, API
-- **Ecosystems:** None established
-- **Best for:** Developers reconciling token use and cost across many AI coding tools; Teams that want local capture before selectively enabling shared observability
+- **Interfaces:** IDE, CLI, Web, Agent integration, API
+- **Ecosystems:** Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, Cline, OpenCode, OpenClaw, Pi, Hermes Agent
+- **Best for:** Developers reconciling token use and cost across many AI coding tools; Teams inspecting agent actions and enforcing custom rules
 - **Languages:** Go, TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 62
+- **GitHub stars:** 76
 
 **Key features**
 
   - Normalizes local session data from dozens of coding-agent tools
   - Captures provider-returned token counts and pricing through an optional proxy
   - Offers local usage reports, dashboard, terminals, CLI, MCP, traces, and guardrails
+
+<a id="repo-tma1-ai--tma1"></a>
+
+## [TMA1](https://github.com/tma1-ai/tma1)
+
+A local-first observability service for LLM agents that records their activity, presents it in a dashboard, and returns operational context through hooks and MCP.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-tma1-ai--tma1)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-tma1-ai--tma1) | [Token Usage](../topics/token-usage.md#repo-tma1-ai--tma1) | [Coding Agents](../topics/coding-agents.md#repo-tma1-ai--tma1) | [Observability](../topics/observability.md#repo-tma1-ai--tma1) | [Tracing](../topics/tracing.md#repo-tma1-ai--tma1) | [MCP](../topics/mcp.md#repo-tma1-ai--tma1) | [Local First](../topics/local-first.md#repo-tma1-ai--tma1) | [Self Hosted](../topics/self-hosted.md#repo-tma1-ai--tma1) | [Developer Productivity](../topics/developer-productivity.md#repo-tma1-ai--tma1)
+- **Kind:** Application
+- **Interfaces:** CLI, Web, Agent integration, API
+- **Ecosystems:** Claude Code, Codex, GitHub Copilot, OpenCode
+- **Best for:** Developers running Claude Code or Codex who want local agent-loop visibility; Teams or individuals who want failures and session context fed back to coding agents
+- **Languages:** Go, JavaScript
+- **License:** Apache-2.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 125
+
+**Key features**
+
+  - Records local LLM calls, OpenTelemetry signals, hooks, and JSONL agent transcripts
+  - Serves a dashboard with cost, latency, tool activity, replay, anomalies, and SQL access
+  - Injects compact context through hooks and can block unresolved high-severity issues
 
 <a id="repo-vasihemanth--tokentelemetry"></a>
 
@@ -270,15 +340,15 @@ A local-first observability and cost-attribution tool for AI coding activity, wi
 A local dashboard that reads supported AI-agent session logs to show token use, costs, tool calls, reasoning traces, budgets, and project analytics.
 
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-vasihemanth--tokentelemetry)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-vasihemanth--tokentelemetry) | [Observability](../topics/observability.md#repo-vasihemanth--tokentelemetry) | [Token Usage](../topics/token-usage.md#repo-vasihemanth--tokentelemetry) | [Cost Management](../topics/cost-management.md#repo-vasihemanth--tokentelemetry) | [Local First](../topics/local-first.md#repo-vasihemanth--tokentelemetry) | [Self Hosted](../topics/self-hosted.md#repo-vasihemanth--tokentelemetry)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-vasihemanth--tokentelemetry) | [Tracing](../topics/tracing.md#repo-vasihemanth--tokentelemetry) | [Observability](../topics/observability.md#repo-vasihemanth--tokentelemetry) | [Token Usage](../topics/token-usage.md#repo-vasihemanth--tokentelemetry) | [Cost Management](../topics/cost-management.md#repo-vasihemanth--tokentelemetry) | [Local First](../topics/local-first.md#repo-vasihemanth--tokentelemetry) | [Self Hosted](../topics/self-hosted.md#repo-vasihemanth--tokentelemetry)
 - **Kind:** Application
 - **Interfaces:** CLI, Web, API
-- **Ecosystems:** Hermes Agent
+- **Ecosystems:** Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, OpenCode, Cline, Pi, Hermes Agent
 - **Best for:** Developers comparing token use and costs across local coding-agent sessions; Teams needing a local, read-only view of supported AI-agent activity
 - **Languages:** Python, TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 387
+- **GitHub stars:** 394
 
 **Key features**
 
@@ -301,7 +371,7 @@ A hosted or self-hosted dashboard and API for collecting AI coding-session data 
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Maintenance
-- **GitHub stars:** 413
+- **GitHub stars:** 414
 
 **Key features**
 

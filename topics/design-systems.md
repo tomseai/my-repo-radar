@@ -19,12 +19,12 @@ A collection of design skills, prompts and MCP tooling for generating interfaces
 - **Topics:** [Design Systems](../topics/design-systems.md#repo-bergside--typeui) | [Frontend Development](../topics/frontend-development.md#repo-bergside--typeui) | [Agent Skills](../topics/agent-skills.md#repo-bergside--typeui) | [MCP](../topics/mcp.md#repo-bergside--typeui) | [Prompt Engineering](../topics/prompt-engineering.md#repo-bergside--typeui)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** Agent integration, CLI
-- **Ecosystems:** Codex, Cline, OpenCode, OpenClaw, Hermes Agent
+- **Ecosystems:** Codex, Cline, OpenCode, OpenClaw, Hermes Agent, Cursor, GitHub Copilot
 - **Best for:** Developers supplying design constraints to an agent before generating layouts
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 2,308
+- **GitHub stars:** 2,322
 
 **Key features**
 
@@ -36,7 +36,7 @@ A collection of design skills, prompts and MCP tooling for generating interfaces
 
 ## [UI Design Brain](https://github.com/carmahhawwari/ui-design-brain)
 
-A Cursor skill and Markdown knowledge pack for AI-assisted UI development, supplying component-specific best practices, layout patterns, aliases, accessibility guidance, design directions, and anti-patterns for more than 60 interface components.
+A Cursor skill and Markdown knowledge pack for AI-assisted UI development, supplying component-specific best practices, layout patterns, aliases, accessibility guidance, design directions, and anti-patterns for about 60 interface components.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-carmahhawwari--ui-design-brain)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-carmahhawwari--ui-design-brain) | [Agent Skills](../topics/agent-skills.md#repo-carmahhawwari--ui-design-brain) | [Code Generation](../topics/code-generation.md#repo-carmahhawwari--ui-design-brain) | [Design Systems](../topics/design-systems.md#repo-carmahhawwari--ui-design-brain) | [Accessibility](../topics/accessibility.md#repo-carmahhawwari--ui-design-brain) | [Frontend Development](../topics/frontend-development.md#repo-carmahhawwari--ui-design-brain)
@@ -47,11 +47,11 @@ A Cursor skill and Markdown knowledge pack for AI-assisted UI development, suppl
 - **Languages:** Unknown
 - **License:** MIT
 - **Lifecycle:** Unknown
-- **GitHub stars:** 910
+- **GitHub stars:** 920
 
 **Key features**
 
-  - Guidance for more than 60 common interface components
+  - Guidance for about 60 common interface components
   - Component best practices, common layouts, aliases, and anti-patterns
   - Accessibility guidance including focus, ARIA, and keyboard-navigation considerations
 
@@ -70,11 +70,11 @@ A frontend-design skill for coding agents that guides visual direction, website 
 - **Languages:** Markdown, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 119,906
+- **GitHub stars:** 131,156
 
 **Key features**
 
-  - Ships design-taste-frontend as the single skill in the main repository
+  - Provides the design-taste-frontend skill for planning and implementing websites
   - Supplies layout, typography, illustration, and motion assets for website design
   - Checks responsive layout, visual consistency, and performance in headless Chrome
 
@@ -88,12 +88,12 @@ A collaborative design workspace that uses installed coding agents or OpenDesign
 - **Topics:** [Design Systems](../topics/design-systems.md#repo-nexu-io--open-design) | [Code Generation](../topics/code-generation.md#repo-nexu-io--open-design) | [Coding Agents](../topics/coding-agents.md#repo-nexu-io--open-design) | [MCP](../topics/mcp.md#repo-nexu-io--open-design) | [Local First](../topics/local-first.md#repo-nexu-io--open-design)
 - **Kind:** Application
 - **Interfaces:** CLI, Web, Desktop, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, OpenClaw, Cline, Pi, Hermes Agent
 - **Best for:** Designers and developers prototyping interfaces with a local coding agent or hosted model access; Teams that want reusable DESIGN.md-based brand and design-system inputs
 - **Languages:** TypeScript, JavaScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 108,907
+- **GitHub stars:** 112,764
 
 **Key features**
 
@@ -110,17 +110,17 @@ A design skill and command suite for AI coding tools, paired with browser iterat
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-pbakaus--impeccable)
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-pbakaus--impeccable) | [Agent Skills](../topics/agent-skills.md#repo-pbakaus--impeccable) | [Frontend Development](../topics/frontend-development.md#repo-pbakaus--impeccable) | [Design Systems](../topics/design-systems.md#repo-pbakaus--impeccable) | [Accessibility](../topics/accessibility.md#repo-pbakaus--impeccable)
 - **Kind:** Skill Or Plugin
-- **Interfaces:** CLI, Agent integration
-- **Ecosystems:** Claude Code, Codex, OpenCode, Gemini CLI, GitHub Copilot, Cursor, Pi, Hermes Agent
+- **Interfaces:** CLI, Agent integration, IDE, Web
+- **Ecosystems:** Claude Code, Codex, OpenCode, Gemini CLI, GitHub Copilot, Pi, Hermes Agent
 - **Best for:** Teams guiding AI coding agents toward an established frontend design language; Reviewing generated interface code for repeatable design and accessibility issues
-- **Languages:** JavaScript
+- **Languages:** Rust, JavaScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 114,759
+- **GitHub stars:** 128,282
 
 **Key features**
 
-  - One skill with 24 design commands, including setup, critique, audit, and live iteration
+  - Design commands, including setup, critique, audit, and live iteration
   - Project design context through PRODUCT.md and optional DESIGN.md
   - Standalone CLI detector for directories, HTML files, URLs, and JSON output
 
@@ -133,13 +133,13 @@ An Angular monorepo for accessible headless UI primitives, copy-paste shadcn-sty
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-spartan-ng--spartan)
 - **Topics:** [Frontend Development](../topics/frontend-development.md#repo-spartan-ng--spartan) | [UI Components](../topics/ui-components.md#repo-spartan-ng--spartan) | [Design Systems](../topics/design-systems.md#repo-spartan-ng--spartan) | [Accessibility](../topics/accessibility.md#repo-spartan-ng--spartan) | [MCP](../topics/mcp.md#repo-spartan-ng--spartan)
 - **Kind:** Library
-- **Interfaces:** Agent integration, SDK
+- **Interfaces:** CLI, Agent integration, SDK
 - **Ecosystems:** None established
 - **Best for:** Angular teams building accessible, customizable component interfaces; Nx or Angular workspaces that want generated spartan UI integration
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 3,007
+- **GitHub stars:** 3,029
 
 **Key features**
 
@@ -162,7 +162,7 @@ A large, hand-curated README index of resources for adding visual flair, usabili
 - **Languages:** Markdown
 - **License:** MIT
 - **Lifecycle:** Archived
-- **GitHub stars:** 9,775
+- **GitHub stars:** 9,768
 
 **Key features**
 
@@ -179,13 +179,13 @@ A declarative toolkit for compiling TypeScript-authored desktop interfaces to na
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-vercel-labs--native)
 - **Topics:** [Desktop Development](../topics/desktop-development.md#repo-vercel-labs--native) | [UI Components](../topics/ui-components.md#repo-vercel-labs--native) | [Design Systems](../topics/design-systems.md#repo-vercel-labs--native) | [Testing](../topics/testing.md#repo-vercel-labs--native) | [Agent Skills](../topics/agent-skills.md#repo-vercel-labs--native) | [Automation](../topics/automation.md#repo-vercel-labs--native) | [Developer Productivity](../topics/developer-productivity.md#repo-vercel-labs--native)
 - **Kind:** Framework
-- **Interfaces:** CLI, SDK, API
+- **Interfaces:** Agent integration, CLI, SDK, API
 - **Ecosystems:** None established
 - **Best for:** Developers building lightweight native desktop applications from TypeScript; Agent-driven UI workflows that benefit from deterministic record and replay
 - **Languages:** Zig, TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Experimental
-- **GitHub stars:** 7,852
+- **GitHub stars:** 7,893
 
 **Key features**
 
@@ -203,12 +203,12 @@ A shadcn/ui-based React component library and registry for adding customizable c
 - **Topics:** [LLMs](../topics/llms.md#repo-vercel--ai-elements) | [Chat UI](../topics/chat-ui.md#repo-vercel--ai-elements) | [UI Components](../topics/ui-components.md#repo-vercel--ai-elements) | [Design Systems](../topics/design-systems.md#repo-vercel--ai-elements) | [Frontend Development](../topics/frontend-development.md#repo-vercel--ai-elements) | [Open Source](../topics/open-source.md#repo-vercel--ai-elements)
 - **Kind:** Library
 - **Interfaces:** CLI, SDK
-- **Ecosystems:** None established
+- **Ecosystems:** Vercel AI SDK
 - **Best for:** Teams building a customizable chat or generative-AI interface with Next.js; Projects that already use shadcn/ui, Tailwind CSS, and the AI SDK
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Maintenance
-- **GitHub stars:** 2,533
+- **GitHub stars:** 2,551
 
 **Key features**
 

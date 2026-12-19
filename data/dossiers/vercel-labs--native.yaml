@@ -32,6 +32,7 @@ key_features:
   - Supports Zig cores and optional embedded web content
 usage:
   interfaces:
+    - agent-integration
     - cli
     - sdk
     - api
@@ -59,10 +60,11 @@ strengths:
   - Targets genuinely native binaries while retaining a TypeScript authoring experience
   - Includes testing and automation workflows
 caveats:
-  - macOS support is the deepest; Linux and Windows are less mature and mobile support is experimental
+  - Platform capabilities vary and mobile support is experimental. The CLI requires Node.js 24 or later.
   - The project is pre-1.0 and its custom UI model differs from browser frameworks
 sources:
   - https://raw.githubusercontent.com/vercel-labs/native/4d47c2cfcd256e7835a31342058cb321d5c75217/README.md
+  - https://raw.githubusercontent.com/vercel-labs/native/4d47c2cfcd256e7835a31342058cb321d5c75217/CHANGELOG.md
   - https://raw.githubusercontent.com/vercel-labs/native/4d47c2cfcd256e7835a31342058cb321d5c75217/LICENSE
   - https://github.com/vercel-labs/native/releases.atom
   - https://github.com/vercel-labs/native/releases/tag/v0.11.1

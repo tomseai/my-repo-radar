@@ -14,7 +14,10 @@ classification:
     - agent-skills
     - mcp
     - coding-agents
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
+    - gemini-cli
 project:
   name: Best of Agent Harnesses
   kind: curated-list

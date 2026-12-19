@@ -41,19 +41,19 @@ import:
     default_branch: main
     description: A coding agent for open models like Kimi K3.1 and GLM 5.3
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 5944
+    forks: 5957
     homepage: http://openinterpreter.com/
     latest_release:
-      tag: rust-v0.0.61
-      published_at: 2026-11-11T04:39:22Z
-      url: https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.61
+      tag: rust-v0.0.71
+      url: https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71
+      published_at: 2026-12-07T10:20:25Z
     license_spdx: Apache-2.0
-    open_issues: 39
+    open_issues: 37
     primary_language: Rust
-    pushed_at: 2026-11-22T11:33:43Z
-    stars: 68935
+    pushed_at: 2026-12-14T07:46:15Z
+    stars: 69094
     topics:
       - acp
       - coding-agent
@@ -62,7 +62,7 @@ import:
       - python
       - qwen
       - rust
-    updated_at: 2026-11-22T10:50:41Z
+    updated_at: 2026-12-19T08:34:01Z
   sources:
     - observed_at: 2025-01-02T16:28:47Z
       relation: starred

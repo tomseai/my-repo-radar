@@ -42,21 +42,21 @@ import:
     default_branch: master
     description: Garry's Opinionated OpenClaw/Hermes Agent Brain
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 5010
+    forks: 5148
     homepage: ""
     latest_release:
-      tag: v0.60.759.0
-      published_at: 2026-11-21T21:59:25Z
-      url: https://github.com/garrytan/gbrain/releases/tag/v0.60.759.0
+      tag: v0.60.862.0
+      url: https://github.com/garrytan/gbrain/releases/tag/v0.60.862.0
+      published_at: 2026-12-18T22:18:31Z
     license_spdx: MIT
-    open_issues: 377
+    open_issues: 1258
     primary_language: TypeScript
-    pushed_at: 2026-11-22T12:06:42Z
-    stars: 33388
+    pushed_at: 2026-12-19T10:09:27Z
+    stars: 34523
     topics: []
-    updated_at: 2026-11-22T11:42:39Z
+    updated_at: 2026-12-19T09:24:35Z
   sources:
     - observed_at: 2026-06-28T09:15:24Z
       relation: starred

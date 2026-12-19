@@ -5,11 +5,12 @@ research:
   source_commit: 3487d929360fa3544a18b2cdd92615f4d24ba1a3
   bundle_collected_at: 2026-11-22T12:09:27.394Z
   researched_at: 2026-11-22T12:23:23.125Z
-  confidence: high
+  confidence: medium
 classification:
   primary_category: "automation-and-tools"
   topics:
     - ai-agents
+    - mcp
     - llms
     - web-search
     - web-scraping
@@ -17,7 +18,11 @@ classification:
     - document-processing
     - self-hosted
     - open-source
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - cursor
+    - gemini-cli
+    - codex
 project:
   name: firecrawl
   kind: service
@@ -68,9 +73,9 @@ strengths:
   - Produces formats intended for LLM and agent consumption, including Markdown and structured data
   - Offers hosted, self-hosted, CLI, and multi-language SDK access paths
 caveats:
-  - The main codebase uses AGPL-3.0-or-later, while SDK and UI licensing varies by directory
+  - The root license is AGPL-3.0-or-later; apps/api/package.json declares ISC and the README identifies MIT exceptions. Verify component terms before reuse.
   - Full server self-hosting requires queues, databases, and environment configuration; the standalone local tool has a separate, lighter setup
-  - Local scraping and crawling run on the user’s machine; search and Alexandria require Firecrawl Cloud
+  - Local scraping can fall back to Firecrawl Cloud when a single page fails to load; set FIRECRAWL_CLOUD=off for local-only processing. Search and Alexandria require Cloud.
   - The release feed mixes automated API image tags with project releases; the documented project tag is v2.11.0
 sources:
   - https://raw.githubusercontent.com/firecrawl/firecrawl/3487d929360fa3544a18b2cdd92615f4d24ba1a3/README.md

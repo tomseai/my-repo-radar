@@ -15,6 +15,7 @@ classification:
     - testing
     - performance
     - accessibility
+    - mcp
     - web
   ecosystems:
     - claude-code
@@ -62,7 +63,7 @@ strengths:
   - Offers focused skills as well as an orchestrating audit skill, so prompts can match the scope of the task
   - Reuses one skills directory across supported agent integrations instead of maintaining separate guidance
 caveats:
-  - Live Lighthouse audits require Chrome DevTools MCP; without browser tools the skills cannot perform those measurements
+  - Chrome DevTools MCP is optional. Alternatives include Lighthouse CLI, PageSpeed Insights, manual browser checks and static inspection.
   - The stated performance budgets and score targets are recommendations, so projects still need context-specific measurement and prioritization
   - Codex plugin installation requires Codex CLI v0.122 or later; the documented symlink-based layout may need a local copy on Windows
   - The cached release feed has no entries, so a latest versioned release cannot be established

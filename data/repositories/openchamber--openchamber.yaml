@@ -46,28 +46,28 @@ import:
     archived: false
     created_at: 2025-09-11T10:34:59Z
     default_branch: main
-    description: Agentic Development Environment based on OpenCode AI agent
+    description: Open-source workspace for AI coding agents. Work with one agent or coordinate dozens. Choose your models, run on your own machines and pick up where you left off from any device.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1537
+    forks: 1659
     homepage: https://openchamber.dev/
     latest_release:
-      tag: v2.8.0
-      published_at: 2026-11-22T00:41:17Z
-      url: https://github.com/openchamber/openchamber/releases/tag/v2.8.0
+      tag: v2.11.0
+      url: https://github.com/openchamber/openchamber/releases/tag/v2.11.0
+      published_at: 2026-12-18T20:34:46Z
     license_spdx: MIT
-    open_issues: 523
+    open_issues: 740
     primary_language: TypeScript
-    pushed_at: 2026-11-22T10:25:07Z
-    stars: 13159
+    pushed_at: 2026-12-19T10:08:51Z
+    stars: 13864
     topics:
       - agentic-engineering
       - agents
       - ai
       - enginering
       - opencode
-    updated_at: 2026-11-22T11:43:27Z
+    updated_at: 2026-12-19T08:40:44Z
   sources:
     - observed_at: 2026-06-21T15:10:15Z
       relation: starred

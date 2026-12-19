@@ -5,7 +5,7 @@ research:
   source_commit: 0e3236eb1a0f5577852ab7bb5121f5dd46d42f1d
   bundle_collected_at: 2026-11-22T12:09:05.542Z
   researched_at: 2026-11-22T12:24:36.203Z
-  confidence: high
+  confidence: medium
 classification:
   primary_category: "context-and-memory"
   topics:
@@ -32,6 +32,7 @@ usage:
     - cli
     - agent-integration
     - sdk
+    - api
   installation:
     - npm development dependency
     - build from source with pnpm
@@ -61,7 +62,7 @@ caveats:
   - The library is React-only and requires React 18 or later
   - The README states that mobile browsers are not supported
   - The PolyForm Shield license prohibits competing uses and is not a permissive open-source license
-  - The widget and MCP package are independently versioned. Widget v3.1.2 appears as a Git tag, while v3.1.0 is the latest published GitHub release.
+  - The widget and MCP server are versioned separately. GitHub identifies v3.1.0 as latest, while the feed also lists widget v3.1.2 without establishing its stable status.
 sources:
   - https://raw.githubusercontent.com/benjitaylor/agentation/0e3236eb1a0f5577852ab7bb5121f5dd46d42f1d/README.md
   - https://raw.githubusercontent.com/benjitaylor/agentation/0e3236eb1a0f5577852ab7bb5121f5dd46d42f1d/LICENSE

@@ -6,6 +6,7 @@ analysis:
     state: confirmed
     topics:
       - agent-orchestration
+      - browser-automation
       - automation
       - self-hosted
       - evaluation
@@ -27,14 +28,14 @@ analysis:
       url: https://raw.githubusercontent.com/heymrun/heym/9683850896c60a98e2402c197ba5920d4d0a7d19/README.md
       checked_at: 2026-12-12
       confidence: high
-    - claim: Compose agent and deterministic nodes; Pause for approvals or retry steps; Inspect run history and model costs
+    - claim: Compose agent and deterministic nodes; Pause for approvals or retry steps; Inspect run history and model costs; automate browsers with Playwright
       source_type: repository-file
       url: https://raw.githubusercontent.com/heymrun/heym/9683850896c60a98e2402c197ba5920d4d0a7d19/README.md
       checked_at: 2026-12-12
       confidence: high
     - claim: The additional restriction on selling the software applies alongside MIT.
       source_type: repository-file
-      url: https://raw.githubusercontent.com/heymrun/heym/9683850896c60a98e2402c197ba5920d4d0a7d19/README.md
+      url: https://raw.githubusercontent.com/heymrun/heym/9683850896c60a98e2402c197ba5920d4d0a7d19/LICENSE
       checked_at: 2026-12-12
       confidence: high
 curation:
@@ -54,16 +55,19 @@ import:
     default_branch: main
     description: Build agentic systems. Run them with confidence. Orchestrate agents, automate business processes, inspect every execution, and keep humans in control. Deploy Heym on your own infrastructure(k8s - docker)
     disabled: false
-    fetched_at: 2026-12-12T09:05:32.297Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 136
+    forks: 126
     homepage: https://heym.run
-    latest_release: null
+    latest_release:
+      tag: v0.0.188
+      url: https://github.com/heymrun/heym/releases/tag/v0.0.188
+      published_at: 2026-12-18T19:53:42Z
     license_spdx: NOASSERTION
-    open_issues: 9
+    open_issues: 1
     primary_language: Python
-    pushed_at: 2026-12-11T13:03:11Z
-    stars: 1807
+    pushed_at: 2026-12-19T09:18:41Z
+    stars: 1532
     topics:
       - a2a
       - a2a-mcp
@@ -85,13 +89,13 @@ import:
       - no-code-automation
       - rag
       - self-hosted
-    updated_at: 2026-12-12T06:40:00Z
+    updated_at: 2026-12-19T08:59:41Z
   sources:
     - observed_at: 2026-12-05T22:33:28Z
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: imported
+  state: refreshed
 repository:
   aliases: []
   github_node_id: R_kgDORzAxAA

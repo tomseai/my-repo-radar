@@ -52,8 +52,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: 15.2.0
-  latest_release_at: "2026-07-15"
+  latest_release: 16.0.0
+  latest_release_at: 2026-11-22
 strengths:
   - Fast code-search defaults that avoid ignored, hidden, and binary files
   - Broad installation options and first-class Windows, macOS, and Linux support
@@ -63,9 +63,10 @@ caveats:
   - Look-around and backreferences require opting into the PCRE2 engine
   - Performance can vary on patterns or workloads with unfavorable optimization opportunities
   - Default filtering skips ignored, hidden, and binary files unless explicitly overridden
-  - The release feed also contains internal crate releases; 15.2.0 is the newest ripgrep CLI release, while ignore-0.4.34 is a newer component entry
+  - The release feed also contains internal crate releases; ignore-prefixed tags identify the ignore crate rather than the ripgrep CLI
 sources:
   - https://raw.githubusercontent.com/BurntSushi/ripgrep/d095d52d8850cf0ee2afd5ad8fcf23c0e139518c/README.md
   - https://raw.githubusercontent.com/BurntSushi/ripgrep/d095d52d8850cf0ee2afd5ad8fcf23c0e139518c/Cargo.toml
   - https://raw.githubusercontent.com/BurntSushi/ripgrep/d095d52d8850cf0ee2afd5ad8fcf23c0e139518c/CHANGELOG.md
   - https://github.com/BurntSushi/ripgrep/releases.atom
+  - https://github.com/BurntSushi/ripgrep/releases/tag/16.0.0

@@ -40,18 +40,18 @@ import:
     default_branch: main
     description: "🧠 Curated collection of system prompts for top AI tools. Perfect for AI agent builders and prompt engineers. Incuding: ChatGPT, Claude, Perplexity, Manus, Claude-Code, Loveable, v0, Grok, same new, windsurf, notion, and MetaAI. "
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 914
+    forks: 915
     homepage: ""
     latest_release: null
     license_spdx: MIT
-    open_issues: 31
+    open_issues: 30
     primary_language: TypeScript
     pushed_at: 2026-09-29T20:38:31Z
-    stars: 6300
+    stars: 6341
     topics: []
-    updated_at: 2026-11-22T06:29:13Z
+    updated_at: 2026-12-18T14:56:40Z
   sources:
     - observed_at: 2025-04-13T12:01:50Z
       relation: starred

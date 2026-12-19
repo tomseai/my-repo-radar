@@ -38,18 +38,18 @@ import:
     default_branch: main
     description: The setup I use for pi. Changes a ton, don't recommend hard copying it, just a taste of what's possible with it
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 115
+    forks: 113
     homepage: null
     latest_release: null
     license_spdx: MIT
     open_issues: 6
     primary_language: TypeScript
     pushed_at: 2026-10-05T04:02:32Z
-    stars: 1099
+    stars: 1109
     topics: []
-    updated_at: 2026-11-21T15:09:40Z
+    updated_at: 2026-12-17T09:42:39Z
   sources:
     - observed_at: 2026-07-04T14:51:12Z
       relation: starred

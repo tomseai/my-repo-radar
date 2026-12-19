@@ -2,9 +2,9 @@ schema_version: 3
 repository_id: github:foldkit/foldkit
 research:
   state: complete
-  source_commit: 144eeb4797f1b1d7a07fde8b112bae5d290fe90d
-  bundle_collected_at: 2026-11-22T12:09:30.588Z
-  researched_at: 2026-11-22T12:28:13.437063+00:00
+  source_commit: fc919b58e85de5603ca20d15ef7900eb43572d5e
+  bundle_collected_at: 2026-12-19T10:20:07.500Z
+  researched_at: 2026-12-19T10:20:30.283Z
   confidence: high
 classification:
   primary_category: "frontend-and-ui"
@@ -21,20 +21,20 @@ project:
   summary: >-
     A TypeScript frontend framework built on Effect and Elm-style architecture, with explicit models, updates, effects, routing, UI components, and deterministic testing.
   best_for:
-    - Teams prioritizing explicit state transitions and testable frontend behavior
-    - Effect users who want an Elm-like architecture with TypeScript tooling
+    - Teams maintaining Foldkit 0.x applications with explicit state transitions and testable frontend behavior
+    - Developers studying Elm-style architecture with Effect and TypeScript
 key_features:
   - Centralizes state in a model and pure update function without hooks or hidden mutation
   - Represents commands, subscriptions, routing, and managed resources as explicit effects
-  - Includes accessible UI components, virtual DOM rendering, and React embedding
-  - Provides time-travel devtools, MCP inspection, scenes, tests, and hot-module replacement
+  - Includes UI components, routing, server rendering and embedded apps
+  - Provides Story and Scene testing, state tracing and MCP inspection of models and message history
 usage:
   interfaces:
     - agent-integration
     - sdk
   installation:
     - npm packages
-    - project templates
+    - CLI setup guide
   setup: moderate
 technology:
   languages:
@@ -42,7 +42,7 @@ technology:
   notable_components:
     - Effect
     - Elm architecture
-    - virtual DOM
+    - DevTools MCP
 license:
   spdx: MIT
   name: MIT License
@@ -50,16 +50,16 @@ license:
 status:
   lifecycle: experimental
   archived: false
-  latest_release: foldkit@0.171.0
-  latest_release_at: 2026-11-17
+  latest_release: foldkit@0.171.1
+  latest_release_at: 2026-11-30
 strengths:
   - Makes state changes and side effects explicit and inspectable
   - Integrates runtime devtools and deterministic scene testing into the framework
 caveats:
-  - The project is pre-1.0 and may introduce breaking changes in minor releases
-  - The architecture and Effect dependency impose a larger learning curve than conventional React patterns
+  - The maintainers advise against new Foldkit 0.x projects. Frontend development has moved to Effect UI, currently in public preview.
+  - Critical fixes for existing apps are planned at least until Effect UI publishes an upgrade guide. The recorded tag tracks the core package, not UI or DevTools.
 sources:
-  - https://raw.githubusercontent.com/foldkit/foldkit/144eeb4797f1b1d7a07fde8b112bae5d290fe90d/README.md
-  - https://raw.githubusercontent.com/foldkit/foldkit/144eeb4797f1b1d7a07fde8b112bae5d290fe90d/LICENSE
+  - https://raw.githubusercontent.com/foldkit/foldkit/fc919b58e85de5603ca20d15ef7900eb43572d5e/README.md
+  - https://raw.githubusercontent.com/foldkit/foldkit/fc919b58e85de5603ca20d15ef7900eb43572d5e/LICENSE
   - https://github.com/foldkit/foldkit/releases.atom
-  - https://github.com/foldkit/foldkit/releases/tag/foldkit%400.171.0
+  - https://github.com/foldkit/foldkit/releases/tag/foldkit%400.171.1

@@ -49,22 +49,22 @@ import:
     default_branch: master
     description: "DeepSeek Harness: Everything is a Plugin."
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 35490
+    forks: 37440
     homepage: https://deepseek.com/harness
     latest_release: null
     license_spdx: MIT
     open_issues: 0
     primary_language: TypeScript
-    pushed_at: 2026-11-22T11:00:05Z
-    stars: 285342
+    pushed_at: 2026-12-17T11:51:47Z
+    stars: 297397
     topics:
       - ai-agents
       - cordis
       - dsh
       - dsh-plugin
-    updated_at: 2026-11-22T12:06:27Z
+    updated_at: 2026-12-19T10:09:05Z
   sources:
     - observed_at: 2026-08-20T14:52:55Z
       relation: starred

@@ -1,19 +1,21 @@
 analysis:
-  analyzed_at: "2026-07-19T19:29:23.939Z"
+  analyzed_at: "2026-12-19T10:19:04.786Z"
   classification:
     primary_category: "document-and-media"
     state: "provisional"
-    technologies: []
+    technologies:
+      - python
     topics:
+      - document-processing
       - machine-learning
+      - multimodal
     use_cases:
       - "manage-data"
   evidence:
-    - { "claim": "Primary purpose for the document-and-media category: A Python-distributed multilingual document-understanding model suite for OCR, layout analysis and reading order, table recognition, text-line detection, and OCR-error detection on images and PDFs.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/datalab-to/surya/253888005c21865f0ded5d50872727f2a3b307f1/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
-    - claim: "Surya is a multilingual OCR model with document layout analysis, reading-order detection, table recognition, text-line detection, and OCR-error detection models."
+    - claim: "Surya uses a multilingual vision-language model for OCR, reading order, document layout and tables, with Python predictors and a browser viewer."
       source_type: "repository-file"
-      url: "https://github.com/datalab-to/surya/blob/master/README.md"
-      checked_at: "2026-07-19"
+      url: "https://raw.githubusercontent.com/datalab-to/surya/2b5782bf7b671eaf745283e76bb1b8524a52e1ea/README.md"
+      checked_at: "2026-12-19"
       confidence: "high"
   state: "researched"
   summary:
@@ -36,25 +38,27 @@ import:
     default_branch: master
     description: OCR, layout analysis, reading order, table recognition in 90+ languages
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1569
+    forks: 1581
     homepage: https://www.datalab.to
     latest_release:
-      tag: v0.24.0
-      published_at: 2026-11-13T15:24:54Z
-      url: https://github.com/datalab-to/surya/releases/tag/v0.24.0
+      tag: v0.24.1
+      url: https://github.com/datalab-to/surya/releases/tag/v0.24.1
+      published_at: 2026-12-04T22:53:49Z
     license_spdx: Apache-2.0
-    open_issues: 2
+    open_issues: 9
     primary_language: Python
-    pushed_at: 2026-11-13T15:24:54Z
-    stars: 21610
+    pushed_at: 2026-12-17T01:36:09Z
+    stars: 21689
     topics:
       - deep-learning
       - document-ai
+      - document-parsing
       - layout-analysis
       - multilingual-ocr
       - ocr
+      - optical-character-recognition
       - pdf
       - python
       - reading-order
@@ -62,7 +66,7 @@ import:
       - text-recognition
       - vision-language-model
       - vllm
-    updated_at: 2026-11-22T04:29:00Z
+    updated_at: 2026-12-19T05:58:18Z
   sources:
     - observed_at: 2025-05-31T10:34:01Z
       relation: starred

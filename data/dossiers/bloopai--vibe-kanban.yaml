@@ -12,6 +12,8 @@ classification:
   primary_category: "agent-workspaces"
   topics:
     - ai-agents
+    - mcp
+    - pull-requests
     - coding-agents
     - agent-orchestration
     - task-planning
@@ -74,8 +76,8 @@ license:
 status:
   lifecycle: deprecated
   archived: false
-  latest_release: v0.1.46.1794744340
-  latest_release_at: 2026-11-15
+  latest_release: v0.1.48.1796459290
+  latest_release_at: 2026-12-05
 
 strengths:
   - Combines task planning, isolated agent execution, review, preview, and pull requests
@@ -92,4 +94,4 @@ sources:
   - https://raw.githubusercontent.com/BloopAI/vibe-kanban/3f095f0186f6e68d67143d38b02da2238f6524d8/Cargo.toml
   - https://raw.githubusercontent.com/BloopAI/vibe-kanban/3f095f0186f6e68d67143d38b02da2238f6524d8/npx-cli/package.json
   - https://github.com/BloopAI/vibe-kanban/releases.atom
-  - https://github.com/BloopAI/vibe-kanban/releases/tag/v0.1.46.1794744340
+  - https://github.com/BloopAI/vibe-kanban/releases/tag/v0.1.48.1796459290

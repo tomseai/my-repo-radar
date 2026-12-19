@@ -26,7 +26,7 @@ An educational React recreation of a TunnelBear-inspired login form with a bear 
 - **Languages:** TypeScript, JavaScript
 - **License:** No open-source license declared
 - **Lifecycle:** Unknown
-- **GitHub stars:** 407
+- **GitHub stars:** 406
 
 **Key features**
 
@@ -41,15 +41,15 @@ An educational React recreation of a TunnelBear-inspired login form with a bear 
 A terminal UI library with a Zig core, C ABI, Rust and TypeScript interfaces, and React and Solid rendering layers.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-anomalyco--opentui)
-- **Topics:** [UI Components](../topics/ui-components.md#repo-anomalyco--opentui)
+- **Topics:** [UI Components](../topics/ui-components.md#repo-anomalyco--opentui) | [Agent Skills](../topics/agent-skills.md#repo-anomalyco--opentui)
 - **Kind:** Library
-- **Interfaces:** SDK
+- **Interfaces:** SDK, Agent integration
 - **Ecosystems:** None established
 - **Best for:** Developers building terminal applications in TypeScript or Rust; Teams wanting a native core with optional React or Solid rendering layers
 - **Languages:** Zig, TypeScript, Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 13,886
+- **GitHub stars:** 14,166
 
 **Key features**
 
@@ -67,12 +67,12 @@ A TypeScript and React library for composing production AI chat interfaces from 
 - **Topics:** [Chat UI](../topics/chat-ui.md#repo-assistant-ui--assistant-ui) | [Generative UI](../topics/generative-ui.md#repo-assistant-ui--assistant-ui) | [UI Components](../topics/ui-components.md#repo-assistant-ui--assistant-ui) | [LLMs](../topics/llms.md#repo-assistant-ui--assistant-ui) | [Tool Use](../topics/tool-use.md#repo-assistant-ui--assistant-ui)
 - **Kind:** Library
 - **Interfaces:** CLI, SDK
-- **Ecosystems:** LangChain, LangGraph, Vercel AI SDK
+- **Ecosystems:** LangChain, LangGraph, Vercel AI SDK, OpenCode
 - **Best for:** React teams building custom AI chat or copilot experiences; Projects that need to connect a chat UI to the AI SDK, agent frameworks, or a custom backend
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 13,371
+- **GitHub stars:** 13,688
 
 **Key features**
 
@@ -87,7 +87,7 @@ A TypeScript and React library for composing production AI chat interfaces from 
 An alpha React component library for exploring AI-agent traces as hierarchical timelines, using adapters that normalize OpenTelemetry and Langfuse data.
 
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-evilmartians--agent-prism)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-evilmartians--agent-prism) | [Observability](../topics/observability.md#repo-evilmartians--agent-prism) | [UI Components](../topics/ui-components.md#repo-evilmartians--agent-prism) | [LLMs](../topics/llms.md#repo-evilmartians--agent-prism)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-evilmartians--agent-prism) | [Tracing](../topics/tracing.md#repo-evilmartians--agent-prism) | [Visualization](../topics/visualization.md#repo-evilmartians--agent-prism) | [Observability](../topics/observability.md#repo-evilmartians--agent-prism) | [UI Components](../topics/ui-components.md#repo-evilmartians--agent-prism) | [LLMs](../topics/llms.md#repo-evilmartians--agent-prism)
 - **Kind:** Library
 - **Interfaces:** Web, SDK
 - **Ecosystems:** None established
@@ -95,7 +95,7 @@ An alpha React component library for exploring AI-agent traces as hierarchical t
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Experimental
-- **GitHub stars:** 410
+- **GitHub stars:** 414
 
 **Key features**
 
@@ -114,17 +114,17 @@ A TypeScript frontend framework built on Effect and Elm-style architecture, with
 - **Kind:** Framework
 - **Interfaces:** Agent integration, SDK
 - **Ecosystems:** None established
-- **Best for:** Teams prioritizing explicit state transitions and testable frontend behavior; Effect users who want an Elm-like architecture with TypeScript tooling
+- **Best for:** Teams maintaining Foldkit 0.x applications with explicit state transitions and testable frontend behavior; Developers studying Elm-style architecture with Effect and TypeScript
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Experimental
-- **GitHub stars:** 1,302
+- **GitHub stars:** 1,348
 
 **Key features**
 
   - Centralizes state in a model and pure update function without hooks or hidden mutation
   - Represents commands, subscriptions, routing, and managed resources as explicit effects
-  - Includes accessible UI components, virtual DOM rendering, and React embedding
+  - Includes UI components, routing, server rendering and embedded apps
 
 <a id="repo-gridstack--gridstack.js"></a>
 
@@ -141,7 +141,7 @@ A TypeScript library for building responsive, draggable, resizable dashboard gri
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 9,260
+- **GitHub stars:** 9,270
 
 **Key features**
 
@@ -158,13 +158,13 @@ A collaboration SDK and hosted infrastructure for adding realtime synchronizatio
 - **Category:** [Data and Processing](../categories/data-and-processing.md#repo-liveblocks--liveblocks)
 - **Topics:** [Realtime Collaboration](../topics/realtime-collaboration.md#repo-liveblocks--liveblocks) | [Realtime](../topics/realtime.md#repo-liveblocks--liveblocks) | [AI Agents](../topics/ai-agents.md#repo-liveblocks--liveblocks) | [Frontend Development](../topics/frontend-development.md#repo-liveblocks--liveblocks) | [UI Components](../topics/ui-components.md#repo-liveblocks--liveblocks)
 - **Kind:** Library
-- **Interfaces:** Web, SDK, API
+- **Interfaces:** CLI, Web, SDK, API
 - **Ecosystems:** None established
 - **Best for:** Product teams adding realtime collaboration without building synchronization infrastructure; React and JavaScript teams building collaborative editors and shared workspaces
 - **Languages:** TypeScript, Python
 - **License:** Mixed Apache-2.0 and AGPL-3.0-or-later licensing
 - **Lifecycle:** Active
-- **GitHub stars:** 4,773
+- **GitHub stars:** 4,806
 
 **Key features**
 
@@ -179,7 +179,7 @@ A collaboration SDK and hosted infrastructure for adding realtime synchronizatio
 A TypeScript framework of core, React, Angular, and provider packages for adding streaming LLM features, structured results, tool calls, generated UI, and code execution to web applications.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-liveloveapp--hashbrown)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-liveloveapp--hashbrown) | [Agent Frameworks](../topics/agent-frameworks.md#repo-liveloveapp--hashbrown) | [LLMs](../topics/llms.md#repo-liveloveapp--hashbrown) | [Code Generation](../topics/code-generation.md#repo-liveloveapp--hashbrown) | [Generative UI](../topics/generative-ui.md#repo-liveloveapp--hashbrown) | [Multi Provider](../topics/multi-provider.md#repo-liveloveapp--hashbrown) | [Frontend Development](../topics/frontend-development.md#repo-liveloveapp--hashbrown) | [UI Components](../topics/ui-components.md#repo-liveloveapp--hashbrown)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-liveloveapp--hashbrown) | [Tool Use](../topics/tool-use.md#repo-liveloveapp--hashbrown) | [Sandboxing](../topics/sandboxing.md#repo-liveloveapp--hashbrown) | [Agent Frameworks](../topics/agent-frameworks.md#repo-liveloveapp--hashbrown) | [LLMs](../topics/llms.md#repo-liveloveapp--hashbrown) | [Code Generation](../topics/code-generation.md#repo-liveloveapp--hashbrown) | [Generative UI](../topics/generative-ui.md#repo-liveloveapp--hashbrown) | [Multi Provider](../topics/multi-provider.md#repo-liveloveapp--hashbrown) | [Frontend Development](../topics/frontend-development.md#repo-liveloveapp--hashbrown) | [UI Components](../topics/ui-components.md#repo-liveloveapp--hashbrown)
 - **Kind:** Framework
 - **Interfaces:** SDK
 - **Ecosystems:** Ollama
@@ -187,7 +187,7 @@ A TypeScript framework of core, React, Angular, and provider packages for adding
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 736
+- **GitHub stars:** 737
 
 **Key features**
 
@@ -202,15 +202,15 @@ A TypeScript framework of core, React, Angular, and provider packages for adding
 A specification and TypeScript SDK for delivering interactive HTML views from MCP tools so compliant chat clients can render forms, charts, dashboards, and other embedded interfaces inline in a conversation.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-modelcontextprotocol--ext-apps)
-- **Topics:** [MCP](../topics/mcp.md#repo-modelcontextprotocol--ext-apps) | [Chat UI](../topics/chat-ui.md#repo-modelcontextprotocol--ext-apps) | [UI Components](../topics/ui-components.md#repo-modelcontextprotocol--ext-apps)
+- **Topics:** [MCP](../topics/mcp.md#repo-modelcontextprotocol--ext-apps) | [Chat UI](../topics/chat-ui.md#repo-modelcontextprotocol--ext-apps) | [UI Components](../topics/ui-components.md#repo-modelcontextprotocol--ext-apps) | [Agent Skills](../topics/agent-skills.md#repo-modelcontextprotocol--ext-apps)
 - **Kind:** Specification
 - **Interfaces:** Agent integration, SDK
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code
 - **Best for:** MCP server authors adding interactive UI resources to tool results; Chat-client and web-view developers embedding and communicating with MCP App views
 - **Languages:** TypeScript, JavaScript
 - **License:** Mixed licensing during Apache-2.0 transition
 - **Lifecycle:** Active
-- **GitHub stars:** 3,135
+- **GitHub stars:** 3,272
 
 **Key features**
 
@@ -233,7 +233,7 @@ A TypeScript monorepo for public packages that render code diffs and file trees,
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 6,638
+- **GitHub stars:** 6,773
 
 **Key features**
 
@@ -256,7 +256,7 @@ A TypeScript library that parses Git or unified diffs and renders them as format
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 3,433
+- **GitHub stars:** 3,444
 
 **Key features**
 
@@ -273,13 +273,13 @@ An Angular monorepo for accessible headless UI primitives, copy-paste shadcn-sty
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-spartan-ng--spartan)
 - **Topics:** [Frontend Development](../topics/frontend-development.md#repo-spartan-ng--spartan) | [UI Components](../topics/ui-components.md#repo-spartan-ng--spartan) | [Design Systems](../topics/design-systems.md#repo-spartan-ng--spartan) | [Accessibility](../topics/accessibility.md#repo-spartan-ng--spartan) | [MCP](../topics/mcp.md#repo-spartan-ng--spartan)
 - **Kind:** Library
-- **Interfaces:** Agent integration, SDK
+- **Interfaces:** CLI, Agent integration, SDK
 - **Ecosystems:** None established
 - **Best for:** Angular teams building accessible, customizable component interfaces; Nx or Angular workspaces that want generated spartan UI integration
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 3,007
+- **GitHub stars:** 3,029
 
 **Key features**
 
@@ -302,7 +302,7 @@ A large, hand-curated README index of resources for adding visual flair, usabili
 - **Languages:** Markdown
 - **License:** MIT
 - **Lifecycle:** Archived
-- **GitHub stars:** 9,775
+- **GitHub stars:** 9,768
 
 **Key features**
 
@@ -320,12 +320,12 @@ A generative UI framework that streams model-produced component descriptions int
 - **Topics:** [Generative UI](../topics/generative-ui.md#repo-thesysdev--openui) | [UI Components](../topics/ui-components.md#repo-thesysdev--openui) | [Frontend Development](../topics/frontend-development.md#repo-thesysdev--openui) | [Mobile Development](../topics/mobile-development.md#repo-thesysdev--openui) | [LLMs](../topics/llms.md#repo-thesysdev--openui)
 - **Kind:** Framework
 - **Interfaces:** SDK, CLI
-- **Ecosystems:** None established
+- **Ecosystems:** LangChain, LangGraph
 - **Best for:** Teams rendering structured model responses across several platforms
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 22,895
+- **GitHub stars:** 24,496
 
 **Key features**
 
@@ -348,7 +348,7 @@ A headless rich-text editor framework built on ProseMirror, with extensible docu
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 39,157
+- **GitHub stars:** 39,336
 
 **Key features**
 
@@ -365,13 +365,13 @@ A declarative toolkit for compiling TypeScript-authored desktop interfaces to na
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-vercel-labs--native)
 - **Topics:** [Desktop Development](../topics/desktop-development.md#repo-vercel-labs--native) | [UI Components](../topics/ui-components.md#repo-vercel-labs--native) | [Design Systems](../topics/design-systems.md#repo-vercel-labs--native) | [Testing](../topics/testing.md#repo-vercel-labs--native) | [Agent Skills](../topics/agent-skills.md#repo-vercel-labs--native) | [Automation](../topics/automation.md#repo-vercel-labs--native) | [Developer Productivity](../topics/developer-productivity.md#repo-vercel-labs--native)
 - **Kind:** Framework
-- **Interfaces:** CLI, SDK, API
+- **Interfaces:** Agent integration, CLI, SDK, API
 - **Ecosystems:** None established
 - **Best for:** Developers building lightweight native desktop applications from TypeScript; Agent-driven UI workflows that benefit from deterministic record and replay
 - **Languages:** Zig, TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Experimental
-- **GitHub stars:** 7,852
+- **GitHub stars:** 7,893
 
 **Key features**
 
@@ -389,12 +389,12 @@ A shadcn/ui-based React component library and registry for adding customizable c
 - **Topics:** [LLMs](../topics/llms.md#repo-vercel--ai-elements) | [Chat UI](../topics/chat-ui.md#repo-vercel--ai-elements) | [UI Components](../topics/ui-components.md#repo-vercel--ai-elements) | [Design Systems](../topics/design-systems.md#repo-vercel--ai-elements) | [Frontend Development](../topics/frontend-development.md#repo-vercel--ai-elements) | [Open Source](../topics/open-source.md#repo-vercel--ai-elements)
 - **Kind:** Library
 - **Interfaces:** CLI, SDK
-- **Ecosystems:** None established
+- **Ecosystems:** Vercel AI SDK
 - **Best for:** Teams building a customizable chat or generative-AI interface with Next.js; Projects that already use shadcn/ui, Tailwind CSS, and the AI SDK
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Maintenance
-- **GitHub stars:** 2,533
+- **GitHub stars:** 2,551
 
 **Key features**
 

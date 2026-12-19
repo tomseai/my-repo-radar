@@ -6,7 +6,7 @@ analysis:
     technologies: []
     topics:
       - learning
-      - code-generation
+      - developer-productivity
     use_cases:
       - "improve-developer-workflow"
       - "learn-and-reference"
@@ -38,21 +38,21 @@ import:
     default_branch: main
     description: 🧠 Cognitive load is what matters
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 311
+    forks: 310
     homepage: ""
     latest_release:
       tag: v1.3.0
       published_at: 2024-11-09T07:48:19Z
       url: https://github.com/zakirullin/cognitive-load/releases/tag/v1.3.0
     license_spdx: CC-BY-4.0
-    open_issues: 23
+    open_issues: 22
     primary_language: null
     pushed_at: 2026-10-26T07:56:08Z
-    stars: 12545
+    stars: 12574
     topics: []
-    updated_at: 2026-11-21T16:00:10Z
+    updated_at: 2026-12-19T09:00:33Z
   sources:
     - observed_at: 2025-01-03T09:38:22Z
       relation: starred

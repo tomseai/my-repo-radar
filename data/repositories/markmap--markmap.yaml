@@ -34,30 +34,30 @@ id: "github:markmap/markmap"
 import:
   github_snapshot:
     archived: false
-    created_at: "2020-01-13T10:23:34Z"
-    default_branch: "master"
-    description: "Build mindmaps with plain text"
+    created_at: 2020-01-13T10:23:34Z
+    default_branch: master
+    description: Build mindmaps with plain text
     disabled: false
-    fetched_at: "2026-11-28T17:10:07.012Z"
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1027
-    homepage: "https://markmap.js.org/"
+    forks: 1036
+    homepage: https://markmap.js.org
     latest_release: null
-    license_spdx: "MIT"
-    open_issues: 35
-    primary_language: "TypeScript"
-    pushed_at: "2026-11-23T05:29:41Z"
-    stars: 13309
+    license_spdx: MIT
+    open_issues: 36
+    primary_language: TypeScript
+    pushed_at: 2026-12-17T12:26:36Z
+    stars: 13388
     topics:
-      - "markmap"
-      - "mindmap"
-    updated_at: "2026-11-28T16:31:42Z"
+      - markmap
+      - mindmap
+    updated_at: 2026-12-19T09:46:16Z
   sources:
-    - observed_at: "2026-11-28T16:31:42Z"
-      relation: "starred"
-      source_id: "github:user:tomseai:stars"
-      source_url: "https://github.com/tomseai?tab=stars"
-  state: "imported"
+    - observed_at: 2026-11-28T16:31:42Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: refreshed
 repository:
   aliases: []
   github_node_id: "MDEwOlJlcG9zaXRvcnkyMzM1Njg3ODc="

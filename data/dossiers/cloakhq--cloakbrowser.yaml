@@ -55,8 +55,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: null
-  latest_release_at: null
+  latest_release: v0.8.1
+  latest_release_at: 2026-12-14
 strengths:
   - Keeps familiar Playwright and Puppeteer-style interfaces while selecting its custom binary
   - Supports local, Docker, and Linux, Windows, and macOS binary workflows
@@ -64,7 +64,7 @@ strengths:
 caveats:
   - The current Chromium builds and fingerprint claims are vendor assertions; their effectiveness varies by target and can change
   - Every launch requires a license key; the free key requires an email address and allows one concurrent session, while Pro offers higher concurrency
-  - The README identifies wrapper version v0.7.3, but a published primary wrapper release and its publication date could not be verified
+  - The release feed mixes wrapper tags with separately licensed Chromium builds. Only the wrapper version describes the library.
   - The source bundle does not retain the separate binary-license text, so its detailed redistribution terms remain unverified here
   - Proxy and GeoIP features can make external requests and require users to supply suitable proxy infrastructure
 sources:
@@ -73,3 +73,4 @@ sources:
   - https://raw.githubusercontent.com/CloakHQ/CloakBrowser/3f7504b1fce760575e5bcf155bc73be7e4199edb/pyproject.toml
   - https://raw.githubusercontent.com/CloakHQ/CloakBrowser/3f7504b1fce760575e5bcf155bc73be7e4199edb/js/package.json
   - https://github.com/CloakHQ/CloakBrowser/releases.atom
+  - https://github.com/CloakHQ/CloakBrowser/releases/tag/v0.8.1

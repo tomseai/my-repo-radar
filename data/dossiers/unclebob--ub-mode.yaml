@@ -13,7 +13,7 @@ classification:
     - agent-skills
     - testing
     - developer-productivity
-  ecosystems: []
+  ecosystems: [claude-code, cursor]
 project:
   name: ub-mode
   kind: skill-or-plugin

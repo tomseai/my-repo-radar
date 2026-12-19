@@ -8,16 +8,24 @@ analysis:
       - "docker"
     topics:
       - ai-agents
-      - llms
+      - agent-frameworks
+      - agent-orchestration
+      - agent-skills
       - automation
       - self-hosted
-      - open-source
+      - multi-provider
+      - mcp
     use_cases:
       - "build-ai-products"
       - "run-personal-or-team-tools"
   evidence:
+    - claim: "The platform uses PolyForm Shield while files outside autogpt_platform use MIT."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/Significant-Gravitas/AutoGPT/dd0b5f73266ea5f3dfab37ebccd93049af58e106/LICENSE
+      checked_at: "2026-12-19"
+      confidence: high
     - { "claim": "Primary purpose for the agent-workspaces category: An AI-agent platform for briefing specialist agents in conversation, delegating work through a coordinator, and building recurring workflows. It offers paid hosting and Docker-based self-hosting.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/Significant-Gravitas/AutoGPT/dd0b5f73266ea5f3dfab37ebccd93049af58e106/README.md", "checked_at": "2026-11-28", "confidence": "high" }
-    - claim: "AutoGPT is an open-source platform for building, deploying, and running AI agents that carry out complete workflows on demand, on schedules, or from triggers, with both hosted and self-hosted deployment paths."
+    - claim: "AutoGPT is a platform for building, deploying, and running AI agents that carry out complete workflows on demand, on schedules, or from triggers, with both hosted and self-hosted deployment paths."
       source_type: "repository-file"
       url: "https://github.com/Significant-Gravitas/AutoGPT/blob/master/README.md"
       checked_at: "2026-07-19"
@@ -41,34 +49,43 @@ import:
     archived: false
     created_at: 2023-03-16T09:21:07Z
     default_branch: master
-    description: AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.
+    description: AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 45827
+    forks: 45774
     homepage: https://agpt.co
     latest_release:
       tag: autogpt-platform-beta-v0.12.0
       published_at: 2026-11-19T18:03:33Z
       url: https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.0
     license_spdx: NOASSERTION
-    open_issues: 796
+    open_issues: 849
     primary_language: Python
-    pushed_at: 2026-11-22T12:00:59Z
-    stars: 188130
+    pushed_at: 2026-12-19T10:08:31Z
+    stars: 188610
     topics:
       - agentic-ai
+      - agentic-workflow
       - agents
       - ai
+      - ai-agent-builder
+      - ai-agents
       - artificial-intelligence
+      - automation
       - autonomous-agents
       - claude
       - gpt
-      - llama-api
       - llm
+      - mcp
+      - mcp-client
+      - n8n-alternative
+      - no-code
       - openai
       - python
-    updated_at: 2026-11-22T11:25:05Z
+      - self-hosted
+      - workflow-automation
+    updated_at: 2026-12-19T09:17:44Z
   sources:
     - observed_at: 2026-07-19T14:42:27Z
       relation: starred

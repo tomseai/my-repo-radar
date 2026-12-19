@@ -55,19 +55,19 @@ import:
     default_branch: main
     description: "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool."
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1649
+    forks: 2081
     homepage: https://open.bot
     latest_release:
-      tag: v1.1.2
-      published_at: 2026-11-20T13:45:59Z
-      url: https://github.com/CopilotKit/OpenBot/releases/tag/v1.1.2
+      tag: v1.3.0
+      url: https://github.com/CopilotKit/OpenBot/releases/tag/v1.3.0
+      published_at: 2026-12-19T06:41:59Z
     license_spdx: MIT
-    open_issues: 161
+    open_issues: 428
     primary_language: TypeScript
-    pushed_at: 2026-11-22T10:23:16Z
-    stars: 13167
+    pushed_at: 2026-12-19T09:30:54Z
+    stars: 16413
     topics:
       - ag-ui
       - agent-governance
@@ -76,7 +76,7 @@ import:
       - copilotkit
       - generative-ui
       - mcp
-    updated_at: 2026-11-22T11:32:48Z
+    updated_at: 2026-12-19T09:52:53Z
   sources:
     - observed_at: 2026-09-06T20:49:48Z
       relation: starred

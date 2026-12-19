@@ -10,6 +10,7 @@ classification:
   primary_category: "frontend-and-ui"
   topics:
     - ui-components
+    - agent-skills
   ecosystems: []
 project:
   name: OpenTUI
@@ -27,9 +28,11 @@ key_features:
 usage:
   interfaces:
     - sdk
+    - agent-integration
   installation:
     - documented package installation for core, React, or Solid
     - Rust crates or a source checkout
+    - Optional OpenTUI skill for coding agents
   setup: moderate
 technology:
   languages:
@@ -48,8 +51,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.9.7
-  latest_release_at: 2026-11-20
+  latest_release: v0.9.19
+  latest_release_at: 2026-12-18
 strengths:
   - The core, bindings, and package roles are clearly described in the README
   - Native core and language-neutral C ABI offer a path beyond TypeScript bindings
@@ -57,12 +60,12 @@ strengths:
 caveats:
   - Development from source requires Bun 1.4.1 or later and Zig 0.17.1
   - The repository is a monorepo with optional packages whose APIs and runtimes differ
-  - The release feed includes snapshot entries; v0.9.7 was selected as the named project release matching core version
+  - The release feed also includes snapshots, which are excluded from the project release selection
   - Package and build requirements vary across the TypeScript and Rust interfaces
 sources:
   - https://raw.githubusercontent.com/anomalyco/opentui/c4902076513086f1015533ec27075c63185f1e30/README.md
   - https://raw.githubusercontent.com/anomalyco/opentui/c4902076513086f1015533ec27075c63185f1e30/packages/core/package.json
   - https://raw.githubusercontent.com/anomalyco/opentui/c4902076513086f1015533ec27075c63185f1e30/LICENSE
   - https://github.com/anomalyco/opentui/releases.atom
-  - https://github.com/anomalyco/opentui/releases/tag/v0.9.7
   - https://raw.githubusercontent.com/anomalyco/opentui/c4902076513086f1015533ec27075c63185f1e30/packages/rust/Cargo.toml
+  - https://github.com/anomalyco/opentui/releases/tag/v0.9.19

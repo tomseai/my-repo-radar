@@ -15,7 +15,8 @@ classification:
     - document-processing
     - tutorials
     - documentation
-  ecosystems: []
+  ecosystems:
+    - langchain
 project:
   name: bRAG-langchain
   kind: guide
@@ -33,7 +34,7 @@ usage:
   interfaces: []
   installation:
     - Clone the repository and create a Python 3.11 virtual environment
-    - Install the pinned project dependency list with pip
+    - Install the project dependency list with pip
     - Configure required provider and vector-store environment variables in .env
   setup: moderate
 technology:

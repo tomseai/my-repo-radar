@@ -40,9 +40,9 @@ import:
     default_branch: main
     description: "The best way to start a full-stack, typesafe Next.js app "
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1555
+    forks: 1563
     homepage: https://create.t3.gg
     latest_release:
       tag: create-t3-app@7.40.0
@@ -52,7 +52,7 @@ import:
     open_issues: 140
     primary_language: TypeScript
     pushed_at: 2025-12-13T10:39:23Z
-    stars: 29248
+    stars: 29265
     topics:
       - cli
       - create-t3-app
@@ -66,7 +66,7 @@ import:
       - tailwindcss
       - trpc
       - typescript
-    updated_at: 2026-11-22T07:41:24Z
+    updated_at: 2026-12-19T08:20:21Z
   sources:
     - observed_at: 2024-12-31T14:21:11Z
       relation: starred

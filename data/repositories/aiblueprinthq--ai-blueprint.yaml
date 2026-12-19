@@ -49,27 +49,27 @@ import:
     default_branch: main
     description: A file-backed, spec-driven AI coding workflow framework for building real software while staying in control.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 133
+    forks: 134
     homepage: https://ai-blueprint.dev
     latest_release:
-      tag: v1.16.1
-      published_at: 2026-11-13T13:41:41Z
-      url: https://github.com/aiblueprinthq/ai-blueprint/releases/tag/v1.16.1
+      tag: v1.19.1
+      url: https://github.com/aiblueprinthq/ai-blueprint/releases/tag/v1.19.1
+      published_at: 2026-12-18T19:45:35Z
     license_spdx: MIT
-    open_issues: 2
+    open_issues: 1
     primary_language: TypeScript
-    pushed_at: 2026-11-14T11:46:05Z
-    stars: 516
+    pushed_at: 2026-12-18T19:43:56Z
+    stars: 538
     topics: []
-    updated_at: 2026-11-22T01:02:42Z
+    updated_at: 2026-12-19T02:35:01Z
   sources:
     - observed_at: 2026-08-16T09:01:29Z
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: transferred
+  state: refreshed
 repository:
   aliases:
     - github:bradtraversy/ai-blueprint

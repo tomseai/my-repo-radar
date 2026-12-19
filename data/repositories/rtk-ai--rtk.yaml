@@ -39,19 +39,19 @@ import:
     default_branch: develop
     description: CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 5613
+    forks: 5875
     homepage: https://www.rtk-ai.app
     latest_release:
-      tag: v1.2.1
-      published_at: 2026-11-19T17:49:33Z
-      url: https://github.com/rtk-ai/rtk/releases/tag/v1.2.1
+      tag: v1.4.0
+      url: https://github.com/rtk-ai/rtk/releases/tag/v1.4.0
+      published_at: 2026-12-16T08:26:32Z
     license_spdx: Apache-2.0
-    open_issues: 1692
+    open_issues: 1773
     primary_language: Rust
-    pushed_at: 2026-11-21T20:13:11Z
-    stars: 87463
+    pushed_at: 2026-12-18T16:20:16Z
+    stars: 90343
     topics:
       - agentic-coding
       - ai-coding
@@ -66,7 +66,7 @@ import:
       - productivity
       - rust
       - token-optimization
-    updated_at: 2026-11-22T11:49:40Z
+    updated_at: 2026-12-19T09:26:13Z
   sources:
     - observed_at: 2026-04-25T17:26:42Z
       relation: starred

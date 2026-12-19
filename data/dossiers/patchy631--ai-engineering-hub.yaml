@@ -18,6 +18,7 @@ classification:
     - machine-learning
   ecosystems:
     - ollama
+    - cursor
 project:
   name: AI Engineering Hub
   kind: guide

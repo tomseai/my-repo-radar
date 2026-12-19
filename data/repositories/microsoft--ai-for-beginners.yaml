@@ -39,16 +39,16 @@ import:
     default_branch: main
     description: 12 Weeks, 24 Lessons, AI for All!
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 13847
+    forks: 14112
     homepage: ""
     latest_release: null
     license_spdx: MIT
-    open_issues: 12
+    open_issues: 2
     primary_language: Jupyter Notebook
-    pushed_at: 2026-11-15T19:46:34Z
-    stars: 71153
+    pushed_at: 2026-12-19T08:16:04Z
+    stars: 72024
     topics:
       - ai
       - artificial-intelligence
@@ -60,7 +60,7 @@ import:
       - microsoft-for-beginners
       - nlp
       - rnn
-    updated_at: 2026-11-22T10:42:22Z
+    updated_at: 2026-12-19T09:27:45Z
   sources:
     - observed_at: 2026-04-03T15:28:29Z
       relation: starred

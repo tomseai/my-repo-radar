@@ -56,8 +56,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: 1.2.24
-  latest_release_at: 2026-11-20
+  latest_release: 1.3.5
+  latest_release_at: 2026-12-18
 strengths:
   - Explicit primitives for state persistence, resumption, and intervention suit long-lived workflows
   - Can be used without LangChain despite integrating with the broader LangChain ecosystem
@@ -65,11 +65,11 @@ strengths:
 caveats:
   - It is deliberately low-level; upstream directs developers seeking a faster agent start to a higher-level package
   - Durable execution and long-term memory require application-specific state and storage decisions
-  - Repository releases include separately versioned CLI and support packages; 1.2.24 is the primary langgraph library release
+  - The release shown is for the primary langgraph library, not the separately versioned CLI or support packages
 sources:
   - https://raw.githubusercontent.com/langchain-ai/langgraph/c6335a4255dc1d8abc25a7677f9c072c7ab27b9c/README.md
   - https://raw.githubusercontent.com/langchain-ai/langgraph/c6335a4255dc1d8abc25a7677f9c072c7ab27b9c/LICENSE
   - https://raw.githubusercontent.com/langchain-ai/langgraph/c6335a4255dc1d8abc25a7677f9c072c7ab27b9c/libs/langgraph/pyproject.toml
   - https://raw.githubusercontent.com/langchain-ai/langgraph/c6335a4255dc1d8abc25a7677f9c072c7ab27b9c/libs/checkpoint-postgres/pyproject.toml
   - https://github.com/langchain-ai/langgraph/releases.atom
-  - https://github.com/langchain-ai/langgraph/releases/tag/1.2.24
+  - https://github.com/langchain-ai/langgraph/releases/tag/1.3.5

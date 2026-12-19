@@ -7,6 +7,8 @@ analysis:
       - "rust"
       - "sqlite"
     topics:
+      - local-models
+      - multi-provider
       - ai-agents
       - llms
       - automation
@@ -16,6 +18,11 @@ analysis:
       - "run-personal-or-team-tools"
       - "collaborate-on-work"
   evidence:
+    - claim: OpenHuman supports local models through Ollama and other runtimes alongside multiple BYOK providers.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/tinyhumansai/openhuman/7c3ae314275337b9a9cd1c88f3e8ed16b0843e3b/README.md
+      checked_at: 2026-12-19
+      confidence: high
     - { "claim": "Primary purpose for the ai-assistants category: An early-beta agent harness for desktop, terminal, headless, and embedded Rust use, with persistent memory, workflow graphs, tools, and integrations.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/tinyhumansai/openhuman/7c3ae314275337b9a9cd1c88f3e8ed16b0843e3b/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: "OpenHuman is a local-first personal AI system with persistent local memory, agent orchestration, research tools, visual workflows, integrations, and on-device privacy controls."
       source_type: "repository-file"
@@ -43,19 +50,19 @@ import:
     default_branch: main
     description: The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 4229
+    forks: 4251
     homepage: https://tinyhumans.ai/openhuman
     latest_release:
       tag: v0.64.15
       published_at: 2026-10-09T05:08:30Z
       url: https://github.com/tinyhumansai/openhuman/releases/tag/v0.64.15
     license_spdx: GPL-3.0
-    open_issues: 305
+    open_issues: 323
     primary_language: Rust
-    pushed_at: 2026-11-20T06:19:40Z
-    stars: 42805
+    pushed_at: 2026-12-15T11:30:52Z
+    stars: 43231
     topics:
       - agent-orchestration
       - ai-agents
@@ -69,7 +76,7 @@ import:
       - rust
       - second-brain
       - tauri
-    updated_at: 2026-11-22T11:53:12Z
+    updated_at: 2026-12-19T10:06:55Z
   sources:
     - observed_at: 2026-07-19T17:50:40Z
       relation: starred

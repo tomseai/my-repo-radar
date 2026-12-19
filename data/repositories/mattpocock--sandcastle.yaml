@@ -46,21 +46,21 @@ import:
     default_branch: main
     description: Orchestrate sandboxed coding agents in TypeScript with sandcastle.run()
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 995
+    forks: 1027
     homepage: ""
     latest_release:
-      tag: v0.14.0
-      published_at: 2026-11-02T22:13:58Z
-      url: https://github.com/mattpocock/sandcastle/releases/tag/v0.14.0
+      tag: v0.20.0
+      url: https://github.com/mattpocock/sandcastle/releases/tag/v0.20.0
+      published_at: 2026-12-17T08:16:07Z
     license_spdx: MIT
-    open_issues: 133
+    open_issues: 75
     primary_language: TypeScript
-    pushed_at: 2026-11-18T16:18:07Z
-    stars: 9223
+    pushed_at: 2026-12-18T13:31:08Z
+    stars: 9584
     topics: []
-    updated_at: 2026-11-22T10:31:09Z
+    updated_at: 2026-12-19T01:48:28Z
   sources:
     - observed_at: 2026-04-25T18:09:24Z
       relation: starred

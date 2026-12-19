@@ -38,18 +38,18 @@ import:
     default_branch: main
     description: An agent skill to de-AI your writing
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 64
+    forks: 77
     homepage: ""
     latest_release: null
     license_spdx: null
-    open_issues: 10
+    open_issues: 16
     primary_language: Python
     pushed_at: 2026-11-14T18:34:06Z
-    stars: 1202
+    stars: 1367
     topics: []
-    updated_at: 2026-11-22T04:43:59Z
+    updated_at: 2026-12-19T02:31:09Z
   sources:
     - observed_at: 2026-09-22T17:23:59Z
       relation: starred

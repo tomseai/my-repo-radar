@@ -42,18 +42,18 @@ import:
     default_branch: main
     description: Deepsec is a security harness for finding vulnerabilities in your codebase powered by coding agents
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 525
+    forks: 538
     homepage: https://deepsec.sh/
     latest_release: null
     license_spdx: Apache-2.0
-    open_issues: 81
+    open_issues: 93
     primary_language: TypeScript
-    pushed_at: 2026-11-20T21:16:12Z
-    stars: 8508
+    pushed_at: 2026-12-08T16:22:32Z
+    stars: 8749
     topics: []
-    updated_at: 2026-11-22T11:41:02Z
+    updated_at: 2026-12-19T08:57:26Z
   sources:
     - observed_at: 2026-06-30T04:46:20Z
       relation: starred

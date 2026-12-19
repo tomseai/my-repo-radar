@@ -51,16 +51,16 @@ import:
     default_branch: main
     description: "Tracekit records what your AI agents do, decides each tool call before it runs, and gives you a signed record anyone can verify offline: tamper-evident tracing, policy gates and cross-checks for AI agents."
     disabled: false
-    fetched_at: 2026-12-12T09:05:32.297Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
     forks: 181
     homepage: https://cygnuxlabs.com/tracekit
     latest_release: null
     license_spdx: MIT
-    open_issues: 104
+    open_issues: 111
     primary_language: Python
     pushed_at: 2026-12-11T19:45:05Z
-    stars: 1014
+    stars: 1013
     topics:
       - agent-observability
       - agent-security
@@ -82,13 +82,13 @@ import:
       - provenance
       - tamper-evident
       - transparency-log
-    updated_at: 2026-12-12T05:27:15Z
+    updated_at: 2026-12-18T15:50:22Z
   sources:
     - observed_at: 2026-12-05T22:19:26Z
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: imported
+  state: refreshed
 repository:
   aliases: []
   github_node_id: R_kgDOUsvuUg

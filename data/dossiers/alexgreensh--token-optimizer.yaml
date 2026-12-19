@@ -5,7 +5,7 @@ research:
   source_commit: e3f1a2dcad8d8999096b8a881c4d98cdba4ef1a5
   bundle_collected_at: 2026-11-22T12:09:01.498Z
   researched_at: 2026-11-22T12:28:55.072Z
-  confidence: high
+  confidence: medium
 classification:
   primary_category: "context-and-memory"
   topics:
@@ -20,6 +20,8 @@ classification:
     - github-copilot
     - openclaw
     - hermes-agent
+    - pi
+    - cursor
 project:
   name: Token Optimizer
   kind: skill-or-plugin
@@ -39,6 +41,7 @@ usage:
     - cli
     - web
     - ide
+    - desktop
     - agent-integration
   installation:
     - Claude Code or Codex plugin marketplace
@@ -58,12 +61,12 @@ license:
   spdx: PolyForm-Noncommercial-1.0.0
   name: PolyForm Noncommercial License 1.0.0
   notes: >-
-    PolyForm Noncommercial is supplemented by an internal business-use grant for organizations with fewer than five people and average monthly gross revenue below USD 20,000. The limits apply across entities under common control.
+    The README describes a small-business exception for companies with fewer than five people and monthly revenue below USD 20,000, including parent and sister companies. Other commercial users need a separate license.
 status:
   lifecycle: active
   archived: false
-  latest_release: v5.13.75
-  latest_release_at: 2026-11-19
+  latest_release: v5.13.88
+  latest_release_at: 2026-12-17
 strengths:
   - Combines token diagnostics, automatic interventions, and session-continuity tooling in one supported-assistant integration
   - Documents several installation paths instead of requiring a single coding-assistant runtime
@@ -71,12 +74,13 @@ strengths:
 caveats:
   - The project reports metered session data and modeled savings separately. Upstream describes a small output-token comparison and says it has yet to run a task pass-rate study.
   - Feature availability and setup differ by coding-assistant integration; GitHub Copilot support is marked beta
-  - The small-business permission covers internal use. External hosting, redistribution, and other commercial uses require separate terms.
+  - The retained bundle lacks the full small-business grant. Check LICENSE-SMALL-BUSINESS.md for eligibility and permitted uses before relying on the exception.
   - The retained source describes Python 3.9+ and platform-specific hook behavior, so installation should be checked for the chosen assistant and OS
 sources:
   - https://raw.githubusercontent.com/alexgreensh/token-optimizer/e3f1a2dcad8d8999096b8a881c4d98cdba4ef1a5/README.md
   - https://raw.githubusercontent.com/alexgreensh/token-optimizer/e3f1a2dcad8d8999096b8a881c4d98cdba4ef1a5/LICENSE
   - https://raw.githubusercontent.com/alexgreensh/token-optimizer/e3f1a2dcad8d8999096b8a881c4d98cdba4ef1a5/LICENSE-SMALL-BUSINESS.md
   - https://raw.githubusercontent.com/alexgreensh/token-optimizer/e3f1a2dcad8d8999096b8a881c4d98cdba4ef1a5/docs/codex.md
+  - https://raw.githubusercontent.com/alexgreensh/token-optimizer/e3f1a2dcad8d8999096b8a881c4d98cdba4ef1a5/docs/copilot.md
   - https://github.com/alexgreensh/token-optimizer/releases.atom
-  - https://github.com/alexgreensh/token-optimizer/releases/tag/v5.13.75
+  - https://github.com/alexgreensh/token-optimizer/releases/tag/v5.13.88

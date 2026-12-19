@@ -6,6 +6,7 @@ analysis:
     technologies:
       - "python"
     topics:
+      - mcp
       - llms
       - search
       - web
@@ -14,6 +15,11 @@ analysis:
       - "build-ai-products"
       - "manage-data"
   evidence:
+    - claim: Crawl4AI documents both hosted and self-hosted MCP access.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/unclecode/crawl4ai/67a717723f6413eeb5a5b14569aef8308f888adc/README.md
+      checked_at: 2026-12-19
+      confidence: high
     - { "claim": "Primary purpose for the automation-and-tools category: A Python crawler and scraper that uses browser automation to turn web pages into LLM-ready Markdown or structured data for agents, RAG, and pipelines.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/unclecode/crawl4ai/67a717723f6413eeb5a5b14569aef8308f888adc/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: "Crawl4AI is an open-source, LLM-friendly web crawler and scraper for extracting and structuring web data, with asynchronous crawler APIs and content-filtering and Markdown-generation strategies."
       source_type: "repository-file"
@@ -41,19 +47,19 @@ import:
     default_branch: main
     description: "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it."
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 9140
-    homepage: https://crawl4ai.com/?ref=github-about
+    forks: 9337
+    homepage: https://crawl4ai.com/signin/?ref=github-about
     latest_release:
       tag: v0.9.6
       published_at: 2026-11-20T09:46:52Z
       url: https://github.com/unclecode/crawl4ai/releases/tag/v0.9.6
     license_spdx: Apache-2.0
-    open_issues: 343
+    open_issues: 417
     primary_language: Python
-    pushed_at: 2026-11-20T12:51:39Z
-    stars: 87654
+    pushed_at: 2026-12-18T15:13:49Z
+    stars: 89173
     topics:
       - ai
       - ai-agents
@@ -71,7 +77,7 @@ import:
       - web-crawler
       - web-crawling
       - web-scraping
-    updated_at: 2026-11-22T11:48:55Z
+    updated_at: 2026-12-19T10:03:04Z
   sources:
     - observed_at: 2025-01-03T15:12:31Z
       relation: starred

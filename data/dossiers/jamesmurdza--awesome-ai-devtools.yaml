@@ -2,10 +2,10 @@ schema_version: 3
 repository_id: github:jamesmurdza/awesome-ai-devtools
 research:
   state: complete
-  source_commit: 90b5d6207719bbffa7417eeee3d326145accfa33
-  bundle_collected_at: 2026-07-19T20:43:28.753Z
-  researched_at: 2026-07-20T00:00:00+02:00
-  confidence: medium
+  source_commit: 9be675dce14dc05fe66f022e6e8713ec6e6a45b0
+  bundle_collected_at: 2026-12-19T10:13:15.273Z
+  researched_at: 2026-12-19T10:19:07.711Z
+  confidence: high
 classification:
   primary_category: "learning-and-reference"
   topics:
@@ -13,12 +13,12 @@ classification:
     - code-generation
     - developer-productivity
     - documentation
+    - reference
   ecosystems: []
 project:
   name: Awesome AI-Powered Developer Tools
   kind: curated-list
-  summary: >-
-    A GitHub-curated reference of AI-powered developer tools, organized by development environment, terminal, web, desktop, workflow, agent infrastructure, specialized-tool, and resource categories.
+  summary: A curated directory groups AI developer tools by environment and task, from editor extensions to automated code review.
   best_for:
     - Developers comparing AI-assisted development tools across several interface types
     - Researchers who need a broad starting index for developer-focused AI tools
@@ -27,7 +27,7 @@ key_features:
   - Groups browser-based tools into app builders, UI generators, coding agents, codebase intelligence, and database tools
   - Covers automated pull-request review, CI/CD, and testing tools alongside coding assistants
   - Includes agent-infrastructure sections for orchestration, sandboxing, context management, and usage analytics
-  - Enforces contribution-template checks for AI and developer focus, clear descriptions, and consistent entry style
+  - Automatically closes pull requests missing the required description or checklist content
 usage:
   interfaces: []
   installation:
@@ -40,10 +40,9 @@ technology:
   notable_components:
     - GitHub Actions pull-request template check
 license:
-  spdx: null
-  name: No license file or SPDX identifier found in the retained source bundle
-  notes: >-
-    Reuse terms are unspecified. Do not assume permission to reproduce or redistribute the list beyond rights that otherwise apply.
+  spdx: CC0-1.0
+  name: Creative Commons CC0 1.0 Universal
+  notes: The public domain dedication applies to the compilation, not the software or services it links to.
 status:
   lifecycle: active
   archived: false
@@ -52,13 +51,11 @@ status:
 strengths:
   - Presents a navigable cross-section of developer-facing AI tools rather than only coding agents
   - Uses fine-grained headings that make comparison by workflow or interface quicker
-  - Has an automated pull-request check that reinforces the list's stated contribution criteria
+  - Groups agent cost tracking and isolation separately from the tools that generate code
 caveats:
   - It is a directory of external tools, so individual capabilities, pricing, availability, and licenses require separate verification
-  - The retained release feed has no entries; there is no project release to report
-  - No repository license was retained, leaving reuse conditions for the compilation unclear
   - Descriptions are editorial list entries and are not independent evaluations or compatibility guarantees
 sources:
-  - https://raw.githubusercontent.com/jamesmurdza/awesome-ai-devtools/90b5d6207719bbffa7417eeee3d326145accfa33/README.md
-  - https://raw.githubusercontent.com/jamesmurdza/awesome-ai-devtools/90b5d6207719bbffa7417eeee3d326145accfa33/.github/workflows/pr-template-check.yml
-  - https://github.com/jamesmurdza/awesome-ai-devtools/releases.atom
+  - https://raw.githubusercontent.com/jamesmurdza/awesome-ai-devtools/9be675dce14dc05fe66f022e6e8713ec6e6a45b0/README.md
+  - https://raw.githubusercontent.com/jamesmurdza/awesome-ai-devtools/9be675dce14dc05fe66f022e6e8713ec6e6a45b0/LICENSE
+  - https://raw.githubusercontent.com/jamesmurdza/awesome-ai-devtools/9be675dce14dc05fe66f022e6e8713ec6e6a45b0/.github/workflows/pr-template-check.yml

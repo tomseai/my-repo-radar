@@ -10,7 +10,8 @@ classification:
   primary_category: "learning-and-reference"
   topics:
     - llms
-    - documentation
+    - reference
+    - chat-ui
   ecosystems: []
 project:
   name: Awesome ChatGPT API
@@ -35,7 +36,7 @@ technology:
     - Markdown
   notable_components:
     - Categorized external project links
-    - GitHub Pages deployment workflow
+    - Cloudflare Pages deployment workflow
 license:
   spdx: null
   name: No license declared

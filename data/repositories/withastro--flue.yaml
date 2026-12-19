@@ -42,21 +42,21 @@ import:
     default_branch: main
     description: The sandbox agent framework.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 531
+    forks: 536
     homepage: https://www.flueframework.com
     latest_release:
       tag: "@flue/cli@2.2.2"
       published_at: 2026-09-28T20:38:48Z
       url: https://github.com/withastro/flue/releases/tag/%40flue/cli%402.2.2
     license_spdx: Apache-2.0
-    open_issues: 74
+    open_issues: 3
     primary_language: TypeScript
-    pushed_at: 2026-11-18T08:57:27Z
-    stars: 8685
+    pushed_at: 2026-12-18T18:30:20Z
+    stars: 8745
     topics: []
-    updated_at: 2026-11-22T11:20:12Z
+    updated_at: 2026-12-19T04:02:57Z
   sources:
     - observed_at: 2026-07-05T11:59:34Z
       relation: starred

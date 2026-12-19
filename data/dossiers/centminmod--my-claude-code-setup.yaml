@@ -11,12 +11,14 @@ classification:
   primary_category: "agent-workflows"
   topics:
     - coding-agents
+    - parallel-agents
     - agent-skills
     - mcp
     - git
     - worktrees
     - developer-productivity
   ecosystems:
+    - codex
     - claude-code
 
 project:

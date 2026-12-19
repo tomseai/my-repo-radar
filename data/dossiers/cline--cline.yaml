@@ -15,9 +15,11 @@ classification:
     - mcp
     - multi-agent
     - multi-provider
+    - local-models
     - agent-skills
   ecosystems:
     - cline
+    - ollama
 project:
   name: Cline
   kind: application
@@ -36,6 +38,7 @@ key_features:
 usage:
   interfaces:
     - cli
+    - tui
     - desktop
     - ide
     - sdk
@@ -60,14 +63,14 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: CLI v3.0.75
-  latest_release_at: 2026-11-21
+  latest_release: cli-v3.0.77
+  latest_release_at: 2026-12-16
 strengths:
   - Supports IDE, CLI, and SDK entry points instead of restricting coding-agent use to one interface
   - Documents provider flexibility, custom tools, MCP integration, multi-agent teams, and recurring schedules
   - Keeps human approval available for file edits and terminal commands while offering automation modes
 caveats:
-  - The CLI, desktop app, IDE extension, SDK packages, and nightly builds have independent release tracks. CLI v3.0.75 matches the retained CLI manifest; v4.1.27 is the separately tagged VS Code release.
+  - Release tracks are independent. The selected release is the CLI, not an IDE extension, desktop app, SDK package, or nightly build.
   - The JetBrains client is described as not open-sourced in this repository, despite being part of the broader product offering
   - Model-provider credentials, permissions, costs, and connector access controls need separate configuration and review
   - Automated or headless operation can execute development actions without the interactive approval flow
@@ -77,5 +80,4 @@ sources:
   - https://raw.githubusercontent.com/cline/cline/8075d2e35cf5cad67c24f180c80a05d311b74a3e/package.json
   - https://raw.githubusercontent.com/cline/cline/8075d2e35cf5cad67c24f180c80a05d311b74a3e/apps/cli/package.json
   - https://github.com/cline/cline/releases.atom
-  - https://github.com/cline/cline/releases/tag/cli-v3.0.75
-  - https://github.com/cline/cline/releases/tag/v4.1.27
+  - https://github.com/cline/cline/releases/tag/cli-v3.0.77

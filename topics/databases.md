@@ -2,10 +2,11 @@
 
 # Databases
 
-[Back to the main catalog](../README.md) | **11 repositories**
+[Back to the main catalog](../README.md) | **12 repositories**
 
 ## Primary categories represented
 
+- [Backend and Services](../categories/backend-and-services.md) (1)
 - [Context and Memory](../categories/context-and-memory.md) (2)
 - [Data and Processing](../categories/data-and-processing.md) (5)
 - [Developer Tooling](../categories/developer-tooling.md) (1)
@@ -27,7 +28,7 @@ A JavaScript browser library for persisting vector embeddings in IndexedDB and s
 - **Languages:** JavaScript, WebAssembly
 - **License:** Apache-2.0
 - **Lifecycle:** Unknown
-- **GitHub stars:** 295
+- **GitHub stars:** 298
 
 **Key features**
 
@@ -42,15 +43,15 @@ A JavaScript browser library for persisting vector embeddings in IndexedDB and s
 A self-hosted monitoring application for Valkey and Redis that presents real-time activity, slowlog analysis, audit trails, and database metrics.
 
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-betterdb-inc--monitor)
-- **Topics:** [Observability](../topics/observability.md#repo-betterdb-inc--monitor) | [Databases](../topics/databases.md#repo-betterdb-inc--monitor) | [Self Hosted](../topics/self-hosted.md#repo-betterdb-inc--monitor)
+- **Topics:** [Observability](../topics/observability.md#repo-betterdb-inc--monitor) | [MCP](../topics/mcp.md#repo-betterdb-inc--monitor) | [Databases](../topics/databases.md#repo-betterdb-inc--monitor) | [Self Hosted](../topics/self-hosted.md#repo-betterdb-inc--monitor)
 - **Kind:** Application
-- **Interfaces:** CLI, Web, API
+- **Interfaces:** CLI, Web, API, Agent integration
 - **Ecosystems:** None established
 - **Best for:** Operators who need a web interface for a Valkey or Redis instance; Teams that want either an interactive CLI setup or a Docker deployment
 - **Languages:** TypeScript, Python
 - **License:** MIT Expat outside separately licensed paths
 - **Lifecycle:** Active
-- **GitHub stars:** 1,308
+- **GitHub stars:** 2,008
 
 **Key features**
 
@@ -65,15 +66,15 @@ A self-hosted monitoring application for Valkey and Redis that presents real-tim
 A reactive database and application backend that combines strongly consistent TypeScript server functions with client libraries for dynamic, live-updating applications.
 
 - **Category:** [Data and Processing](../categories/data-and-processing.md#repo-convex--convex-backend)
-- **Topics:** [Databases](../topics/databases.md#repo-convex--convex-backend) | [Backend Development](../topics/backend-development.md#repo-convex--convex-backend) | [Realtime](../topics/realtime.md#repo-convex--convex-backend) | [Self Hosted](../topics/self-hosted.md#repo-convex--convex-backend) | [Open Source](../topics/open-source.md#repo-convex--convex-backend) | [Deployment](../topics/deployment.md#repo-convex--convex-backend)
+- **Topics:** [Databases](../topics/databases.md#repo-convex--convex-backend) | [Backend Development](../topics/backend-development.md#repo-convex--convex-backend) | [Realtime](../topics/realtime.md#repo-convex--convex-backend) | [Self Hosted](../topics/self-hosted.md#repo-convex--convex-backend) | [Deployment](../topics/deployment.md#repo-convex--convex-backend)
 - **Kind:** Service
-- **Interfaces:** CLI, Web, API
+- **Interfaces:** SDK, CLI, Web, API
 - **Ecosystems:** None established
 - **Best for:** Teams building a reactive web application with TypeScript server logic; Operators who need an available self-hosted Convex backend
 - **Languages:** Rust, TypeScript
 - **License:** FSL-1.1-Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 12,808
+- **GitHub stars:** 12,867
 
 **Key features**
 
@@ -96,13 +97,36 @@ A Go SQL database that versions tables and schema with Git-like cloning, branchi
 - **Languages:** Go
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 24,957
+- **GitHub stars:** 25,163
 
 **Key features**
 
   - Git-like clone, branch, merge, push, pull, commit, diff, and history operations for tables
   - MySQL-compatible server and client interfaces for SQL data and schema access
   - SQL system tables, functions, and stored procedures for version-control operations
+
+<a id="repo-effect-ts--effect"></a>
+
+## [Effect](https://github.com/Effect-TS/effect)
+
+A TypeScript library and package monorepo for building type-safe, production-grade applications, centered on the Effect package and companion packages for platform, testing, observability, SQL, AI, and UI integrations.
+
+- **Category:** [Backend and Services](../categories/backend-and-services.md#repo-effect-ts--effect)
+- **Topics:** [Testing](../topics/testing.md#repo-effect-ts--effect) | [Backend Development](../topics/backend-development.md#repo-effect-ts--effect) | [API Development](../topics/api-development.md#repo-effect-ts--effect) | [Databases](../topics/databases.md#repo-effect-ts--effect) | [Observability](../topics/observability.md#repo-effect-ts--effect)
+- **Kind:** Library
+- **Interfaces:** SDK
+- **Ecosystems:** None established
+- **Best for:** TypeScript applications that need a shared foundation for typed application concerns; Teams adopting the Effect package ecosystem across Node.js, Bun, or browser targets
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 17,987
+
+**Key features**
+
+  - The primary effect package is presented as a TypeScript standard-library foundation for production software
+  - A dedicated testing module is exported from the primary package
+  - Primary-package exports cover AI, CLI, cluster, HTTP, observability, persistence, RPC, schema, SQL, workflow, and workers
 
 <a id="repo-facundoolano--software-papers"></a>
 
@@ -119,7 +143,7 @@ A curated, topic-organized reading list of accessible papers for software engine
 - **Languages:** Markdown, Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 6,636
+- **GitHub stars:** 6,642
 
 **Key features**
 
@@ -142,7 +166,7 @@ Work-in-progress chapter notes and architecture diagrams based on both volumes o
 - **Languages:** Markdown
 - **License:** No repository license grant
 - **Lifecycle:** Active
-- **GitHub stars:** 29,025
+- **GitHub stars:** 29,950
 
 **Key features**
 
@@ -157,15 +181,15 @@ Work-in-progress chapter notes and architecture diagrams based on both volumes o
 A local-first, Python-based memory tool that mines project files and AI conversations into verbatim searchable storage, exposes a CLI and MCP server, and organizes scoped memories with pluggable retrieval backends.
 
 - **Category:** [Context and Memory](../categories/context-and-memory.md#repo-mempalace--mempalace)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-mempalace--mempalace) | [Agent Memory](../topics/agent-memory.md#repo-mempalace--mempalace) | [MCP](../topics/mcp.md#repo-mempalace--mempalace) | [Local First](../topics/local-first.md#repo-mempalace--mempalace) | [Self Hosted](../topics/self-hosted.md#repo-mempalace--mempalace) | [Databases](../topics/databases.md#repo-mempalace--mempalace)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-mempalace--mempalace) | [Agent Memory](../topics/agent-memory.md#repo-mempalace--mempalace) | [MCP](../topics/mcp.md#repo-mempalace--mempalace) | [Agent Skills](../topics/agent-skills.md#repo-mempalace--mempalace) | [Local First](../topics/local-first.md#repo-mempalace--mempalace) | [Self Hosted](../topics/self-hosted.md#repo-mempalace--mempalace) | [Databases](../topics/databases.md#repo-mempalace--mempalace)
 - **Kind:** Application
 - **Interfaces:** CLI, Agent integration, SDK
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex, Cursor
 - **Best for:** Retaining and retrieving local coding-agent or conversation context without a required cloud API; Developers who want searchable project and transcript memory with scoped storage boundaries
 - **Languages:** Python, Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 60,655
+- **GitHub stars:** 61,028
 
 **Key features**
 
@@ -188,7 +212,7 @@ A monorepo for an agent platform built on Electric's Postgres read-path sync eng
 - **Languages:** TypeScript, Elixir
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 10,435
+- **GitHub stars:** 10,455
 
 **Key features**
 
@@ -206,12 +230,12 @@ A semantic ontology system that builds and serves governed business context from
 - **Topics:** [Context Engineering](../topics/context-engineering.md#repo-nvidia--auto-ontology) | [Data Processing](../topics/data-processing.md#repo-nvidia--auto-ontology) | [Databases](../topics/databases.md#repo-nvidia--auto-ontology) | [Search](../topics/search.md#repo-nvidia--auto-ontology) | [LLMs](../topics/llms.md#repo-nvidia--auto-ontology) | [AI Agents](../topics/ai-agents.md#repo-nvidia--auto-ontology) | [MCP](../topics/mcp.md#repo-nvidia--auto-ontology) | [Self Hosted](../topics/self-hosted.md#repo-nvidia--auto-ontology)
 - **Kind:** Application
 - **Interfaces:** Web, API, CLI, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Cursor, LangChain
 - **Best for:** Teams grounding analytical agents in shared business definitions across data sources
 - **Languages:** Python, TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 17,605
+- **GitHub stars:** 20,548
 
 **Key features**
 
@@ -234,7 +258,7 @@ An interactive CLI that scaffolds modular, type-safe full-stack Next.js applicat
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Maintenance
-- **GitHub stars:** 29,248
+- **GitHub stars:** 29,265
 
 **Key features**
 
@@ -257,7 +281,7 @@ An embedded Rust SQL database with a SQLite-compatible frontend and an experimen
 - **Languages:** Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 25,536
+- **GitHub stars:** 25,617
 
 **Key features**
 

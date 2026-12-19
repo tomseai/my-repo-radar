@@ -12,7 +12,6 @@ analysis:
     topics:
       - realtime
       - self-hosted
-      - open-source
     use_cases:
       - "manage-data"
       - "build-web-applications"
@@ -45,32 +44,32 @@ import:
     default_branch: main
     description: The open-source reactive database for app developers
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 859
+    forks: 878
     homepage: https://docs.convex.dev
     latest_release:
       tag: precompiled-2026-11-21-cf39368
       published_at: 2026-11-21T02:21:21Z
       url: https://github.com/convex/convex-backend/releases/tag/precompiled-2026-11-21-cf39368
     license_spdx: NOASSERTION
-    open_issues: 282
+    open_issues: 310
     primary_language: TypeScript
-    pushed_at: 2026-11-21T07:25:40Z
-    stars: 12808
+    pushed_at: 2026-12-19T01:19:23Z
+    stars: 12867
     topics:
       - backend
       - convex
       - database
       - rust
       - typescript
-    updated_at: 2026-11-22T09:34:20Z
+    updated_at: 2026-12-19T08:00:06Z
   sources:
     - observed_at: 2026-01-31T12:20:05Z
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: transferred
+  state: refreshed
 repository:
   aliases:
     - github:get-convex/convex-backend

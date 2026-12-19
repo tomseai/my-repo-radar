@@ -2,72 +2,61 @@ schema_version: 3
 repository_id: github:vercel-labs/open-agents
 research:
   state: complete
-  source_commit: cf865e94de7729751c747171785b6ce57e7b178c
-  bundle_collected_at: 2026-07-19T20:45:53.258Z
-  researched_at: 2026-07-20T16:13:10.340Z
+  source_commit: 71cac9f3874b3fcd0082a3f3db7ce63db87feafd
+  bundle_collected_at: 2026-12-19T10:18:48.347Z
+  researched_at: 2026-12-19T10:18:56.165Z
   confidence: high
 classification:
-  primary_category: "coding-agents"
+  primary_category: learning-and-reference
   topics:
     - coding-agents
-    - agent-harnesses
-    - agent-skills
-    - sandboxing
-    - github
-    - pull-requests
-    - open-source
+    - reference
+    - documentation
   ecosystems: []
 project:
   name: Open Agents
-  kind: template
-  summary: >-
-    A Vercel-deployable reference application for background coding agents, combining a web interface, durable agent workflows, isolated sandbox VMs, and GitHub-based code-change workflows.
+  kind: reference
+  summary: A migration reference and website for the former Open Agents coding-agent template, directing developers to Vercel’s eve framework.
   best_for:
-    - Teams that want to fork and adapt a cloud-hosted coding-agent application
-    - Developers needing durable agent runs that can continue independently of a browser session
+    - Developers migrating an Open Agents project to eve
+    - Readers looking for the legacy background coding agent source
 key_features:
-  - Chat-driven coding agent with file, search, shell, task, skill, and web tools
-  - Durable Workflow SDK runs with streaming, cancellation, and reconnectable execution
-  - Isolated Vercel Sandboxes with repository cloning, branch work, and snapshot-based resume
-  - Optional auto-commit, push, and pull-request creation through a GitHub App
-  - Session sharing and optional ElevenLabs voice transcription
+  - Compares chat sessions, sandbox execution and pull requests with their eve equivalents
+  - Links to coding, knowledge assistant and issue automation templates maintained outside this repository
+  - Identifies the legacy implementation at commit cf865e94
+  - Includes the Next.js site for open-agents.dev
 usage:
   interfaces:
     - web
   installation:
-    - fork and deploy on Vercel
-    - local pnpm workspace setup
-  setup: high
+    - Read the migration notes or visit open-agents.dev
+    - For local site development use Node.js 24 and pnpm install followed by pnpm dev
+  setup: low
 technology:
   languages:
     - TypeScript
   notable_components:
     - Next.js
-    - Vercel Workflow SDK
-    - Vercel Sandbox
-    - PostgreSQL
-    - Better Auth
+    - React
+    - pnpm
 license:
   spdx: MIT
   name: MIT License
-  notes: null
+  notes: Retain the copyright and permission notices in copies or substantial portions.
 status:
-  lifecycle: active
+  lifecycle: deprecated
   archived: false
   latest_release: null
   latest_release_at: null
 strengths:
-  - Provides an end-to-end reference implementation rather than only an agent runtime or sandbox abstraction
-  - Separates durable agent control flow from the sandbox execution environment
-  - Includes GitHub workflows for taking a request through to code changes and pull requests
+  - Maps the former coding workflow to an eve template and identifies the last legacy implementation for comparison.
 caveats:
-  - It is intended to be forked and adapted, not used as an opaque hosted product
-  - Full deployment requires PostgreSQL plus Vercel OAuth and GitHub App credentials for sign-in and repository workflows
-  - The sandbox implementation is Vercel-specific, although the agent and sandbox are separated architecturally
-  - The project is released as a web application and the captured GitHub release feed has no entries; no standalone release version is established
+  - The default branch now contains the project site, not a deployable background coding agent.
+  - Slack and GitHub triggers and Vercel Sandbox execution belong to the separate eve Coding Agent template.
+  - The release feed is empty. The private website package version does not identify a coding agent release.
 sources:
-  - https://raw.githubusercontent.com/vercel-labs/open-agents/cf865e94de7729751c747171785b6ce57e7b178c/README.md
-  - https://raw.githubusercontent.com/vercel-labs/open-agents/cf865e94de7729751c747171785b6ce57e7b178c/LICENSE.md
-  - https://raw.githubusercontent.com/vercel-labs/open-agents/cf865e94de7729751c747171785b6ce57e7b178c/docs/agents/architecture.md
-  - https://raw.githubusercontent.com/vercel-labs/open-agents/cf865e94de7729751c747171785b6ce57e7b178c/docs/release.md
+  - https://raw.githubusercontent.com/vercel-labs/open-agents/71cac9f3874b3fcd0082a3f3db7ce63db87feafd/README.md
+  - https://raw.githubusercontent.com/vercel-labs/open-agents/71cac9f3874b3fcd0082a3f3db7ce63db87feafd/LICENSE.md
+  - https://raw.githubusercontent.com/vercel-labs/open-agents/71cac9f3874b3fcd0082a3f3db7ce63db87feafd/package.json
+  - https://raw.githubusercontent.com/vercel-labs/open-agents/71cac9f3874b3fcd0082a3f3db7ce63db87feafd/apps/web/package.json
   - https://github.com/vercel-labs/open-agents/releases.atom

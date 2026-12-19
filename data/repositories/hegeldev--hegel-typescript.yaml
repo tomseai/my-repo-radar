@@ -43,7 +43,7 @@ import:
     default_branch: main
     description: Property-based testing for TypeScript, built on Hypothesis
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
     forks: 4
     homepage: ""
@@ -52,12 +52,12 @@ import:
       published_at: 2026-10-14T15:41:00Z
       url: https://github.com/hegeldev/hegel-typescript/releases/tag/v0.4.10
     license_spdx: MIT
-    open_issues: 9
+    open_issues: 7
     primary_language: null
     pushed_at: 2026-10-22T11:10:06Z
-    stars: 79
+    stars: 83
     topics: []
-    updated_at: 2026-11-15T08:32:07Z
+    updated_at: 2026-12-11T21:04:46Z
   sources:
     - observed_at: 2026-09-24T17:25:22Z
       relation: starred

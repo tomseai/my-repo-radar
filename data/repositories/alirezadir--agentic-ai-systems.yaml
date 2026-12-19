@@ -40,16 +40,16 @@ import:
     default_branch: main
     description: Practical system design, tools, and hands-on resources for building Gen-AI agents & agentic AI systems.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 111
+    forks: 117
     homepage: ""
     latest_release: null
     license_spdx: MIT
-    open_issues: 6
+    open_issues: 7
     primary_language: Python
     pushed_at: 2026-11-16T05:19:53Z
-    stars: 507
+    stars: 525
     topics:
       - agentic-ai
       - agentic-framework
@@ -66,7 +66,7 @@ import:
       - openai
       - openai-agents
       - rag
-    updated_at: 2026-11-22T10:44:06Z
+    updated_at: 2026-12-18T07:54:52Z
   sources:
     - observed_at: 2026-03-28T14:25:02Z
       relation: starred

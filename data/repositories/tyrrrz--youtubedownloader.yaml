@@ -36,19 +36,19 @@ import:
     default_branch: prime
     description: Downloads videos and playlists from YouTube
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2116
+    forks: 2127
     homepage: https://github.com/Tyrrrz/YoutubeDownloader/releases
     latest_release:
-      tag: 1.17.1
-      published_at: 2026-10-25T14:26:35Z
-      url: https://github.com/Tyrrrz/YoutubeDownloader/releases/tag/1.17.1
+      tag: 1.17.2
+      url: https://github.com/Tyrrrz/YoutubeDownloader/releases/tag/1.17.2
+      published_at: 2026-11-29T12:35:21Z
     license_spdx: MIT
     open_issues: 13
     primary_language: C#
-    pushed_at: 2026-11-06T16:14:55Z
-    stars: 16781
+    pushed_at: 2026-12-03T14:19:43Z
+    stars: 16942
     topics:
       - download
       - downloader
@@ -60,7 +60,7 @@ import:
       - video
       - webm
       - youtube
-    updated_at: 2026-11-22T09:43:42Z
+    updated_at: 2026-12-19T08:47:09Z
   sources:
     - observed_at: 2025-02-23T11:18:56Z
       relation: starred

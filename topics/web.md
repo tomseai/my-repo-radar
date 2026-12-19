@@ -11,10 +11,10 @@
 - [Coding Agents](../categories/coding-agents.md) (1)
 - [Data and Processing](../categories/data-and-processing.md) (1)
 - [Developer Tooling](../categories/developer-tooling.md) (4)
-- [Document and Media](../categories/document-and-media.md) (1)
+- [Document and Media](../categories/document-and-media.md) (2)
 - [Frontend and UI](../categories/frontend-and-ui.md) (16)
 - [Learning and Reference](../categories/learning-and-reference.md) (5)
-- [Productivity and Content](../categories/productivity-and-content.md) (4)
+- [Productivity and Content](../categories/productivity-and-content.md) (3)
 - [Testing and Quality](../categories/testing-and-quality.md) (2)
 
 <a id="repo-addyosmani--recorder"></a>
@@ -23,7 +23,7 @@
 
 A browser-hosted screen and camera recorder that captures a tab, window, or screen locally and downloads recordings as WEBM or optionally converted MP4.
 
-- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-addyosmani--recorder)
+- **Category:** [Document and Media](../categories/document-and-media.md#repo-addyosmani--recorder)
 - **Topics:** [Web](../topics/web.md#repo-addyosmani--recorder) | [Local First](../topics/local-first.md#repo-addyosmani--recorder)
 - **Kind:** Application
 - **Interfaces:** Web
@@ -55,7 +55,7 @@ An educational React recreation of a TunnelBear-inspired login form with a bear 
 - **Languages:** TypeScript, JavaScript
 - **License:** No open-source license declared
 - **Lifecycle:** Unknown
-- **GitHub stars:** 407
+- **GitHub stars:** 406
 
 **Key features**
 
@@ -70,7 +70,7 @@ An educational React recreation of a TunnelBear-inspired login form with a bear 
 A stack-agnostic collection of six agent skills for reviewing and improving web performance, Core Web Vitals, accessibility, SEO, and best practices.
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-addyosmani--web-quality-skills)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-addyosmani--web-quality-skills) | [Agent Skills](../topics/agent-skills.md#repo-addyosmani--web-quality-skills) | [Automation](../topics/automation.md#repo-addyosmani--web-quality-skills) | [Testing](../topics/testing.md#repo-addyosmani--web-quality-skills) | [Performance](../topics/performance.md#repo-addyosmani--web-quality-skills) | [Accessibility](../topics/accessibility.md#repo-addyosmani--web-quality-skills) | [Web](../topics/web.md#repo-addyosmani--web-quality-skills)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-addyosmani--web-quality-skills) | [Agent Skills](../topics/agent-skills.md#repo-addyosmani--web-quality-skills) | [Automation](../topics/automation.md#repo-addyosmani--web-quality-skills) | [Testing](../topics/testing.md#repo-addyosmani--web-quality-skills) | [Performance](../topics/performance.md#repo-addyosmani--web-quality-skills) | [Accessibility](../topics/accessibility.md#repo-addyosmani--web-quality-skills) | [MCP](../topics/mcp.md#repo-addyosmani--web-quality-skills) | [Web](../topics/web.md#repo-addyosmani--web-quality-skills)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** Agent integration
 - **Ecosystems:** Claude Code, Codex, Gemini CLI
@@ -78,7 +78,7 @@ A stack-agnostic collection of six agent skills for reviewing and improving web 
 - **Languages:** Shell
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 3,117
+- **GitHub stars:** 3,332
 
 **Key features**
 
@@ -101,7 +101,7 @@ The TypeScript-first, full-stack MVC framework core for Node.js web applications
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 19,192
+- **GitHub stars:** 19,204
 
 **Key features**
 
@@ -116,7 +116,7 @@ The TypeScript-first, full-stack MVC framework core for Node.js web applications
 A TypeScript library for embedding an AI GUI agent into a web page, where a configured language model performs text-based DOM interactions through the in-page PageAgent API rather than a headless browser or backend service.
 
 - **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-alibaba--page-agent)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-alibaba--page-agent) | [Browser Automation](../topics/browser-automation.md#repo-alibaba--page-agent) | [Web](../topics/web.md#repo-alibaba--page-agent) | [Tool Use](../topics/tool-use.md#repo-alibaba--page-agent) | [MCP](../topics/mcp.md#repo-alibaba--page-agent)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-alibaba--page-agent) | [Browser Automation](../topics/browser-automation.md#repo-alibaba--page-agent) | [Local Models](../topics/local-models.md#repo-alibaba--page-agent) | [Web](../topics/web.md#repo-alibaba--page-agent) | [Tool Use](../topics/tool-use.md#repo-alibaba--page-agent) | [MCP](../topics/mcp.md#repo-alibaba--page-agent)
 - **Kind:** Library
 - **Interfaces:** Web, Agent integration, SDK
 - **Ecosystems:** None established
@@ -124,7 +124,7 @@ A TypeScript library for embedding an AI GUI agent into a web page, where a conf
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 29,734
+- **GitHub stars:** 29,802
 
 **Key features**
 
@@ -147,7 +147,7 @@ A TypeScript library for deploying or embedding a self-hosted, OAuth 2.0 authori
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Experimental
-- **GitHub stars:** 7,453
+- **GitHub stars:** 7,475
 
 **Key features**
 
@@ -170,7 +170,7 @@ A JavaScript browser library for persisting vector embeddings in IndexedDB and s
 - **Languages:** JavaScript, WebAssembly
 - **License:** Apache-2.0
 - **Lifecycle:** Unknown
-- **GitHub stars:** 295
+- **GitHub stars:** 298
 
 **Key features**
 
@@ -193,7 +193,7 @@ A Markdown directory of third-party AI-product directories, intended to help AI 
 - **Languages:** Markdown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 902
+- **GitHub stars:** 906
 
 **Key features**
 
@@ -205,22 +205,22 @@ A Markdown directory of third-party AI-product directories, intended to help AI 
 
 ## [Best of AI](https://github.com/best-of-ai/best-of-ai)
 
-A community-maintained directory and companion website that organizes AI tools by category, professional role, and a maintainer-defined leaderboard.
+Best of AI organizes AI tools by category and profession in a multilingual directory with a searchable website.
 
 - **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-best-of-ai--best-of-ai)
 - **Topics:** [LLMs](../topics/llms.md#repo-best-of-ai--best-of-ai) | [AI Agents](../topics/ai-agents.md#repo-best-of-ai--best-of-ai) | [Reference](../topics/reference.md#repo-best-of-ai--best-of-ai) | [Web](../topics/web.md#repo-best-of-ai--best-of-ai)
 - **Kind:** Curated List
-- **Interfaces:** None established
+- **Interfaces:** Web
 - **Ecosystems:** None established
 - **Best for:** Browsing categorized AI-tool listings and linked tool reviews; Suggesting a new listing or correcting a directory entry through an issue or pull request
 - **Languages:** HTML, Python
-- **License:** Repository-wide license not established
+- **License:** MIT AND CC0-1.0
 - **Lifecycle:** Active
-- **GitHub stars:** 775
+- **GitHub stars:** 833
 
 **Key features**
 
-  - Generated Markdown indexes in multiple languages, with AI tools grouped by category
+  - Search and filters on the five-language site, plus categorized Markdown listings with pricing labels
   - A leaderboard and category listings that link to individual review pages on the companion website
   - Role-oriented tool collections for professionals such as developers, designers, and marketers
 
@@ -228,7 +228,7 @@ A community-maintained directory and companion website that organizes AI tools b
 
 ## [Pretext](https://github.com/chenglou/pretext)
 
-A JavaScript and TypeScript library for calculating multiline text layout without DOM measurement or reflow, using cached canvas-based measurement and Unicode-aware line breaking for height prediction and manual rendering in DOM, Canvas, SVG, or future server-side targets.
+A JavaScript and TypeScript library for measuring multiline text without DOM reflow, using cached canvas measurements and Unicode-aware line breaking for height prediction and custom rendering.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-chenglou--pretext)
 - **Topics:** [Frontend Development](../topics/frontend-development.md#repo-chenglou--pretext) | [Web](../topics/web.md#repo-chenglou--pretext) | [Performance](../topics/performance.md#repo-chenglou--pretext)
@@ -239,7 +239,7 @@ A JavaScript and TypeScript library for calculating multiline text layout withou
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 51,087
+- **GitHub stars:** 51,217
 
 **Key features**
 
@@ -262,7 +262,7 @@ A TypeScript library that combines Markdown and React for technical content site
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 5,400
+- **GitHub stars:** 5,409
 
 **Key features**
 
@@ -277,7 +277,7 @@ A TypeScript library that combines Markdown and React for technical content site
 A browser-based, VS Code-style interface for browsing GitHub repositories by replacing github.com with github1s.com in a repository URL.
 
 - **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-conwnet--github1s)
-- **Topics:** [GitHub](../topics/github.md#repo-conwnet--github1s) | [Web](../topics/web.md#repo-conwnet--github1s) | [Codebase Search](../topics/codebase-search.md#repo-conwnet--github1s) | [Developer Productivity](../topics/developer-productivity.md#repo-conwnet--github1s)
+- **Topics:** [GitHub](../topics/github.md#repo-conwnet--github1s) | [Chat UI](../topics/chat-ui.md#repo-conwnet--github1s) | [MCP](../topics/mcp.md#repo-conwnet--github1s) | [Web](../topics/web.md#repo-conwnet--github1s) | [Codebase Search](../topics/codebase-search.md#repo-conwnet--github1s) | [Developer Productivity](../topics/developer-productivity.md#repo-conwnet--github1s)
 - **Kind:** Application
 - **Interfaces:** Web
 - **Ecosystems:** None established
@@ -285,7 +285,7 @@ A browser-based, VS Code-style interface for browsing GitHub repositories by rep
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 23,307
+- **GitHub stars:** 23,320
 
 **Key features**
 
@@ -303,12 +303,12 @@ A multi-platform framework for adding agent-driven chat, generative UI, shared s
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-copilotkit--copilotkit) | [Chat UI](../topics/chat-ui.md#repo-copilotkit--copilotkit) | [Generative UI](../topics/generative-ui.md#repo-copilotkit--copilotkit) | [Agent Protocols](../topics/agent-protocols.md#repo-copilotkit--copilotkit) | [Web](../topics/web.md#repo-copilotkit--copilotkit)
 - **Kind:** Framework
 - **Interfaces:** SDK
-- **Ecosystems:** None established
+- **Ecosystems:** LangGraph
 - **Best for:** Product teams building agent-facing web or mobile application interfaces; Teams that need one agent interaction model across supported front-end surfaces
 - **Languages:** TypeScript, Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 38,872
+- **GitHub stars:** 39,329
 
 **Key features**
 
@@ -326,12 +326,12 @@ A conceptual guide and set of examples that compares controlled, declarative, an
 - **Topics:** [Learning](../topics/learning.md#repo-copilotkit--generative-ui) | [AI Agents](../topics/ai-agents.md#repo-copilotkit--generative-ui) | [Generative UI](../topics/generative-ui.md#repo-copilotkit--generative-ui) | [Agent Protocols](../topics/agent-protocols.md#repo-copilotkit--generative-ui) | [MCP](../topics/mcp.md#repo-copilotkit--generative-ui) | [Documentation](../topics/documentation.md#repo-copilotkit--generative-ui) | [Reference](../topics/reference.md#repo-copilotkit--generative-ui) | [Web](../topics/web.md#repo-copilotkit--generative-ui)
 - **Kind:** Guide
 - **Interfaces:** None established
-- **Ecosystems:** None established
+- **Ecosystems:** LangGraph
 - **Best for:** Developers choosing a generative UI pattern or agent-to-application protocol; Learners who want implementation-oriented examples for CopilotKit-based generative UI
 - **Languages:** Unknown
 - **License:** No license terms established
 - **Lifecycle:** Deprecated
-- **GitHub stars:** 900
+- **GitHub stars:** 923
 
 **Key features**
 
@@ -346,7 +346,7 @@ A conceptual guide and set of examples that compares controlled, declarative, an
 A scheduled TypeScript application that collects selected X posts and web pages, uses an AI provider to identify trends, and sends Slack or Discord notifications.
 
 - **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-ericciarla--trendfinder)
-- **Topics:** [LLMs](../topics/llms.md#repo-ericciarla--trendfinder) | [Automation](../topics/automation.md#repo-ericciarla--trendfinder) | [Web](../topics/web.md#repo-ericciarla--trendfinder) | [Web Scraping](../topics/web-scraping.md#repo-ericciarla--trendfinder) | [Containers](../topics/containers.md#repo-ericciarla--trendfinder)
+- **Topics:** [LLMs](../topics/llms.md#repo-ericciarla--trendfinder) | [Multi Provider](../topics/multi-provider.md#repo-ericciarla--trendfinder) | [Automation](../topics/automation.md#repo-ericciarla--trendfinder) | [Web](../topics/web.md#repo-ericciarla--trendfinder) | [Web Scraping](../topics/web-scraping.md#repo-ericciarla--trendfinder) | [Containers](../topics/containers.md#repo-ericciarla--trendfinder)
 - **Kind:** Application
 - **Interfaces:** None established
 - **Ecosystems:** None established
@@ -354,13 +354,13 @@ A scheduled TypeScript application that collects selected X posts and web pages,
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Unknown
-- **GitHub stars:** 4,130
+- **GitHub stars:** 4,137
 
 **Key features**
 
   - Scheduled collection of selected X posts through the X API
   - Website release and news extraction through Firecrawl
-  - Together AI-based analysis of trends, releases, sentiment, and relevance
+  - Trend and sentiment analysis with Together AI; configuration also lists DeepSeek and OpenAI keys
 
 <a id="repo-fastify--fastify"></a>
 
@@ -377,7 +377,7 @@ A Node.js web framework for building HTTP servers and APIs with route schemas, s
 - **Languages:** JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 37,453
+- **GitHub stars:** 37,525
 
 **Key features**
 
@@ -400,7 +400,7 @@ A distribution of coding-agent skills and searchable guides for modern web APIs,
 - **Languages:** JavaScript
 - **License:** Apache License 2.0 and CC BY 4.0
 - **Lifecycle:** Active
-- **GitHub stars:** 27,561
+- **GitHub stars:** 31,168
 
 **Key features**
 
@@ -423,7 +423,7 @@ A TypeScript library for building responsive, draggable, resizable dashboard gri
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 9,260
+- **GitHub stars:** 9,270
 
 **Key features**
 
@@ -446,7 +446,7 @@ An HTML presentation framework for authoring and presenting browser-based slide 
 - **Languages:** JavaScript, TypeScript, HTML, CSS
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 72,615
+- **GitHub stars:** 72,798
 
 **Key features**
 
@@ -464,12 +464,12 @@ A zero-configuration Node.js CLI that turns a folder of Markdown or MDX files in
 - **Topics:** [Web](../topics/web.md#repo-haydenbleasel--blume) | [Documentation](../topics/documentation.md#repo-haydenbleasel--blume) | [Frontend Development](../topics/frontend-development.md#repo-haydenbleasel--blume) | [MCP](../topics/mcp.md#repo-haydenbleasel--blume) | [Agent Skills](../topics/agent-skills.md#repo-haydenbleasel--blume)
 - **Kind:** Application
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex
 - **Best for:** Teams that want a docs site without maintaining an Astro application scaffold; Documentation authors who need Markdown or MDX content, local search, and static-host deployment
 - **Languages:** TypeScript, MDX
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 1,846
+- **GitHub stars:** 1,879
 
 **Key features**
 
@@ -486,19 +486,19 @@ A deterministic HTML and CSS video framework with a local CLI, preview and rende
 - **Category:** [Document and Media](../categories/document-and-media.md#repo-heygen-com--hyperframes)
 - **Topics:** [Multimodal](../topics/multimodal.md#repo-heygen-com--hyperframes) | [Agent Skills](../topics/agent-skills.md#repo-heygen-com--hyperframes) | [Web](../topics/web.md#repo-heygen-com--hyperframes) | [Automation](../topics/automation.md#repo-heygen-com--hyperframes) | [Generative UI](../topics/generative-ui.md#repo-heygen-com--hyperframes)
 - **Kind:** Framework
-- **Interfaces:** CLI, Web, Agent integration, SDK
-- **Ecosystems:** None established
+- **Interfaces:** CLI, Web, Desktop, Agent integration, SDK
+- **Ecosystems:** Claude Code, Codex, OpenCode, Cursor, Gemini CLI, GitHub Copilot
 - **Best for:** Developers generating videos from familiar web technologies; Agents automating repeatable product, explainer, caption, and motion-graphics videos
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 88,021
+- **GitHub stars:** 110,322
 
 **Key features**
 
   - Renders HTML, CSS, media, and seekable animations to MP4 deterministically
   - Provides init, preview, and render commands plus SDK and studio workflows
-  - Bundles reusable agent skills for common video-production tasks
+  - Studio offers a downloadable video editor with agent-assisted editing
 
 <a id="repo-honojs--hono"></a>
 
@@ -515,7 +515,7 @@ A small TypeScript web framework built on Web Standards for defining HTTP applic
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 33,013
+- **GitHub stars:** 33,450
 
 **Key features**
 
@@ -532,13 +532,13 @@ A Node.js CLI that turns supported websites, logged-in Chrome sessions, Electron
 - **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-jackwener--opencli)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-jackwener--opencli) | [Browser Automation](../topics/browser-automation.md#repo-jackwener--opencli) | [Computer Use](../topics/computer-use.md#repo-jackwener--opencli) | [Tool Use](../topics/tool-use.md#repo-jackwener--opencli) | [Web](../topics/web.md#repo-jackwener--opencli) | [Automation](../topics/automation.md#repo-jackwener--opencli) | [Developer Productivity](../topics/developer-productivity.md#repo-jackwener--opencli) | [Open Source](../topics/open-source.md#repo-jackwener--opencli)
 - **Kind:** Application
-- **Interfaces:** CLI, Web, Agent integration
+- **Interfaces:** CLI, Desktop, Web, Agent integration
 - **Ecosystems:** None established
 - **Best for:** Developers and agents automating websites through an existing authenticated Chrome profile; Authors building reusable site adapters or consolidating local tools behind one CLI
 - **Languages:** JavaScript, TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 31,223
+- **GitHub stars:** 33,617
 
 **Key features**
 
@@ -561,7 +561,7 @@ A cross-platform desktop GUI, also known as youtube-dl-gui, that uses yt-dlp to 
 - **Languages:** Rust, TypeScript
 - **License:** AGPL-3.0-or-later
 - **Lifecycle:** Active
-- **GitHub stars:** 9,760
+- **GitHub stars:** 9,894
 
 **Key features**
 
@@ -584,7 +584,7 @@ A JavaScript animation library for animating CSS properties, SVG, DOM attributes
 - **Languages:** JavaScript, TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 74,968
+- **GitHub stars:** 76,151
 
 **Key features**
 
@@ -607,7 +607,7 @@ The core engine of an open-source family for creating native mobile and web user
 - **Languages:** C++, TypeScript, JavaScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 15,269
+- **GitHub stars:** 15,328
 
 **Key features**
 
@@ -630,7 +630,7 @@ A TypeScript monorepo for public packages that render code diffs and file trees,
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 6,638
+- **GitHub stars:** 6,773
 
 **Key features**
 
@@ -653,7 +653,7 @@ An atom-based state-management library for React that composes primitive and der
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 21,336
+- **GitHub stars:** 21,405
 
 **Key features**
 
@@ -676,7 +676,7 @@ A small, hook-based state-management library for React that creates stores witho
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 58,976
+- **GitHub stars:** 59,136
 
 **Key features**
 
@@ -699,7 +699,7 @@ An open-source browser platform for building Python applications with Pyodide or
 - **Languages:** Python, JavaScript, HTML
 - **License:** Apache-2.0
 - **Lifecycle:** Maintenance
-- **GitHub stars:** 18,670
+- **GitHub stars:** 18,667
 
 **Key features**
 
@@ -722,7 +722,7 @@ A TypeScript library that parses Git or unified diffs and renders them as format
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 3,433
+- **GitHub stars:** 3,444
 
 **Key features**
 
@@ -734,24 +734,24 @@ A TypeScript library that parses Git or unified diffs and renders them as format
 
 ## [Bolt.new](https://github.com/stackblitz/bolt.new)
 
-An AI-powered browser development agent that prompts, runs, edits, and deploys full-stack JavaScript applications in an in-browser WebContainers environment without requiring a local development setup.
+An open-source example of a browser coding agent using WebContainers and the Vercel AI SDK, built from core components of the commercial Bolt.new service.
 
 - **Category:** [Coding Agents](../categories/coding-agents.md#repo-stackblitz--bolt.new)
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-stackblitz--bolt.new) | [Agent Development Environments](../topics/agent-development-environments.md#repo-stackblitz--bolt.new) | [Code Generation](../topics/code-generation.md#repo-stackblitz--bolt.new) | [Web](../topics/web.md#repo-stackblitz--bolt.new)
 - **Kind:** Application
 - **Interfaces:** Web
-- **Ecosystems:** None established
+- **Ecosystems:** Vercel AI SDK
 - **Best for:** Developers, product managers, and designers prototyping full-stack JavaScript applications in a browser; Teams building an AI-powered development experience on top of the open-source Bolt codebase
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Experimental
-- **GitHub stars:** 16,610
+- **GitHub stars:** 16,629
 
 **Key features**
 
   - Gives an AI model control of the project filesystem, Node.js server, package manager, terminal, and browser console
   - Uses WebContainers to install npm packages and run Node.js-based development stacks in the browser
-  - Supports prompting, editing, running, sharing, and deploying full-stack applications from the web interface
+  - The hosted service supports prompting, editing, running, sharing, and deploying full-stack applications from the web interface
 
 <a id="repo-standardagents--arrow-js"></a>
 
@@ -762,13 +762,13 @@ A TypeScript reactive UI framework centered on JavaScript modules, tagged templa
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-standardagents--arrow-js)
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-standardagents--arrow-js) | [Agent Skills](../topics/agent-skills.md#repo-standardagents--arrow-js) | [Frontend Development](../topics/frontend-development.md#repo-standardagents--arrow-js) | [Sandboxing](../topics/sandboxing.md#repo-standardagents--arrow-js) | [Web](../topics/web.md#repo-standardagents--arrow-js)
 - **Kind:** Framework
-- **Interfaces:** SDK
+- **Interfaces:** CLI, IDE, Agent integration, SDK
 - **Ecosystems:** None established
 - **Best for:** Developers who want a small reactive DOM runtime with a minimal core API; Projects that need to add async components, SSR, and hydration without changing component models
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 3,783
+- **GitHub stars:** 3,788
 
 **Key features**
 
@@ -791,7 +791,7 @@ A self-hosted, JavaScript and TypeScript headless CMS for visually modeling cont
 - **Languages:** JavaScript, TypeScript
 - **License:** NOASSERTION
 - **Lifecycle:** Active
-- **GitHub stars:** 73,533
+- **GitHub stars:** 73,625
 
 **Key features**
 
@@ -814,7 +814,7 @@ A large, hand-curated README index of resources for adding visual flair, usabili
 - **Languages:** Markdown
 - **License:** MIT
 - **Lifecycle:** Archived
-- **GitHub stars:** 9,775
+- **GitHub stars:** 9,768
 
 **Key features**
 
@@ -837,7 +837,7 @@ An interactive CLI that scaffolds modular, type-safe full-stack Next.js applicat
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Maintenance
-- **GitHub stars:** 29,248
+- **GitHub stars:** 29,265
 
 **Key features**
 
@@ -875,7 +875,7 @@ An alternative React runtime that keeps the component and hook model while using
 A front-end quality system containing 386 prioritized rules across eleven categories, delivered as a browsable website, a README checklist, reusable skills, and hosted or local MCP tooling for review and audit workflows.
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-thedaviddias--front-end-checklist)
-- **Topics:** [Web](../topics/web.md#repo-thedaviddias--front-end-checklist) | [Frontend Development](../topics/frontend-development.md#repo-thedaviddias--front-end-checklist) | [Accessibility](../topics/accessibility.md#repo-thedaviddias--front-end-checklist) | [Security](../topics/security.md#repo-thedaviddias--front-end-checklist) | [Testing](../topics/testing.md#repo-thedaviddias--front-end-checklist) | [Performance](../topics/performance.md#repo-thedaviddias--front-end-checklist) | [MCP](../topics/mcp.md#repo-thedaviddias--front-end-checklist) | [AI Agents](../topics/ai-agents.md#repo-thedaviddias--front-end-checklist) | [Documentation](../topics/documentation.md#repo-thedaviddias--front-end-checklist)
+- **Topics:** [Web](../topics/web.md#repo-thedaviddias--front-end-checklist) | [Agent Skills](../topics/agent-skills.md#repo-thedaviddias--front-end-checklist) | [Frontend Development](../topics/frontend-development.md#repo-thedaviddias--front-end-checklist) | [Accessibility](../topics/accessibility.md#repo-thedaviddias--front-end-checklist) | [Security](../topics/security.md#repo-thedaviddias--front-end-checklist) | [Testing](../topics/testing.md#repo-thedaviddias--front-end-checklist) | [Performance](../topics/performance.md#repo-thedaviddias--front-end-checklist) | [MCP](../topics/mcp.md#repo-thedaviddias--front-end-checklist) | [AI Agents](../topics/ai-agents.md#repo-thedaviddias--front-end-checklist) | [Documentation](../topics/documentation.md#repo-thedaviddias--front-end-checklist)
 - **Kind:** Reference
 - **Interfaces:** Web, Agent integration
 - **Ecosystems:** None established
@@ -883,7 +883,7 @@ A front-end quality system containing 386 prioritized rules across eleven catego
 - **Languages:** TypeScript, MDX
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 74,793
+- **GitHub stars:** 75,051
 
 **Key features**
 
@@ -906,7 +906,7 @@ A broad technical reference of tools, manuals, cheatsheets, links, and shell exa
 - **Languages:** Unknown
 - **License:** MIT
 - **Lifecycle:** Maintenance
-- **GitHub stars:** 260,417
+- **GitHub stars:** 267,111
 
 **Key features**
 
@@ -921,15 +921,15 @@ A broad technical reference of tools, manuals, cheatsheets, links, and shell exa
 A Python crawler and scraper that uses browser automation to turn web pages into LLM-ready Markdown or structured data for agents, RAG, and pipelines.
 
 - **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-unclecode--crawl4ai)
-- **Topics:** [Web Scraping](../topics/web-scraping.md#repo-unclecode--crawl4ai) | [LLMs](../topics/llms.md#repo-unclecode--crawl4ai) | [Web](../topics/web.md#repo-unclecode--crawl4ai) | [Browser Automation](../topics/browser-automation.md#repo-unclecode--crawl4ai) | [Document Processing](../topics/document-processing.md#repo-unclecode--crawl4ai) | [Self Hosted](../topics/self-hosted.md#repo-unclecode--crawl4ai) | [Open Source](../topics/open-source.md#repo-unclecode--crawl4ai)
+- **Topics:** [Web Scraping](../topics/web-scraping.md#repo-unclecode--crawl4ai) | [MCP](../topics/mcp.md#repo-unclecode--crawl4ai) | [LLMs](../topics/llms.md#repo-unclecode--crawl4ai) | [Web](../topics/web.md#repo-unclecode--crawl4ai) | [Browser Automation](../topics/browser-automation.md#repo-unclecode--crawl4ai) | [Document Processing](../topics/document-processing.md#repo-unclecode--crawl4ai) | [Self Hosted](../topics/self-hosted.md#repo-unclecode--crawl4ai) | [Open Source](../topics/open-source.md#repo-unclecode--crawl4ai)
 - **Kind:** Library
-- **Interfaces:** CLI, SDK, API
-- **Ecosystems:** None established
+- **Interfaces:** Web, Agent integration, CLI, SDK, API
+- **Ecosystems:** Claude Code, Ollama
 - **Best for:** Python projects that need controllable asynchronous web extraction; Preparing crawled web content for LLM, RAG, or structured-data workflows
 - **Languages:** Python, JavaScript
 - **License:** Apache License 2.0 with an additional attribution requirement
 - **Lifecycle:** Active
-- **GitHub stars:** 87,654
+- **GitHub stars:** 89,173
 
 **Key features**
 
@@ -952,7 +952,7 @@ A type-safe application stack for building lightweight end-to-end Next.js applic
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Unknown
-- **GitHub stars:** 3,737
+- **GitHub stars:** 3,738
 
 **Key features**
 
@@ -967,21 +967,21 @@ A type-safe application stack for building lightweight end-to-end Next.js applic
 A local-development CLI that replaces per-app port numbers with stable, named URLs by running a local reverse proxy around existing development commands, with configurable TLS, routing, aliases, and sharing modes.
 
 - **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-vercel-labs--portless)
-- **Topics:** [Web](../topics/web.md#repo-vercel-labs--portless) | [Developer Productivity](../topics/developer-productivity.md#repo-vercel-labs--portless) | [Worktrees](../topics/worktrees.md#repo-vercel-labs--portless) | [Open Source](../topics/open-source.md#repo-vercel-labs--portless)
+- **Topics:** [Web](../topics/web.md#repo-vercel-labs--portless) | [Agent Skills](../topics/agent-skills.md#repo-vercel-labs--portless) | [MCP](../topics/mcp.md#repo-vercel-labs--portless) | [Developer Productivity](../topics/developer-productivity.md#repo-vercel-labs--portless) | [Worktrees](../topics/worktrees.md#repo-vercel-labs--portless) | [Open Source](../topics/open-source.md#repo-vercel-labs--portless)
 - **Kind:** Application
-- **Interfaces:** CLI, API
+- **Interfaces:** Agent integration, CLI, API
 - **Ecosystems:** None established
 - **Best for:** Developers who run several local web services and want stable browser URLs; Teams or agents whose local commands need predictable URLs without manually managing ports
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 12,945
+- **GitHub stars:** 13,062
 
 **Key features**
 
+  - Provides a development skill and an MCP server for route discovery and alias management.
   - Runs an existing development command behind a named local URL such as https://myapp.localhost
   - Assigns an available application port and injects compatible port and host flags for supported frameworks
-  - Provides local HTTPS and HTTP/2 with a generated, system-trusted certificate authority by default
 
 <a id="repo-vitejs--vite"></a>
 
@@ -998,7 +998,7 @@ A frontend development server and production build tool that provides fast itera
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 84,029
+- **GitHub stars:** 84,546
 
 **Key features**
 

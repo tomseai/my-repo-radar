@@ -17,6 +17,8 @@ classification:
     - code-generation
     - developer-productivity
     - agent-skills
+    - mcp
+    - github
   ecosystems:
     - claude-code
 
@@ -33,13 +35,14 @@ key_features:
   - Executes routine coding tasks and explains complex code
   - Handles Git workflows through natural-language commands
   - Works from the terminal, supported IDEs, or GitHub mentions
-  - Includes plugins with custom commands and agents
+  - Supports plugins maintained in a separate official repository and connects to MCP servers
   - Provides organization-oriented settings and MDM deployment examples
   - Maintains detailed release notes, including permission and security fixes
 
 usage:
   interfaces:
     - cli
+    - tui
     - ide
     - agent-integration
   installation:
@@ -65,8 +68,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v2.1.330
-  latest_release_at: 2026-11-20
+  latest_release: v2.1.353
+  latest_release_at: 2026-12-18
 
 strengths:
   - Integrates an agentic coding workflow across terminal, IDE, and GitHub surfaces
@@ -81,6 +84,5 @@ sources:
   - https://raw.githubusercontent.com/anthropics/claude-code/1006c2e4f783f016963fb290d3eb4afaa2d448b1/README.md
   - https://raw.githubusercontent.com/anthropics/claude-code/1006c2e4f783f016963fb290d3eb4afaa2d448b1/LICENSE.md
   - https://raw.githubusercontent.com/anthropics/claude-code/1006c2e4f783f016963fb290d3eb4afaa2d448b1/examples/settings/README.md
-  - https://raw.githubusercontent.com/anthropics/claude-code/015170d3fd84fb57ef4685a64b673fadd0690dc1/CHANGELOG.md
   - https://github.com/anthropics/claude-code/releases.atom
-  - https://github.com/anthropics/claude-code/releases/tag/v2.1.330
+  - https://github.com/anthropics/claude-code/releases/tag/v2.1.353

@@ -10,12 +10,13 @@ classification:
   primary_category: "data-and-processing"
   topics:
     - document-processing
+    - agent-skills
     - data-processing
     - llms
     - automation
     - evaluation
     - cost-management
-  ecosystems: []
+  ecosystems: [claude-code]
 project:
   name: DocETL
   kind: framework
@@ -32,11 +33,13 @@ key_features:
   - Includes model cascades, plan rewrites, document parsers, a TUI, and DocWrangler UI
 usage:
   interfaces:
+    - agent-integration
     - cli
     - tui
     - web
     - sdk
   installation:
+    - optional Claude Code skill via docetl install-skill
     - Python package via pip
     - source checkout via uv
     - Docker Compose for the UI stack
@@ -74,4 +77,5 @@ sources:
   - https://raw.githubusercontent.com/ucbepic/docetl/63c49b96f22290c4333d54e7caa6a02fb2607e66/LICENSE
   - https://raw.githubusercontent.com/ucbepic/docetl/63c49b96f22290c4333d54e7caa6a02fb2607e66/pyproject.toml
   - https://raw.githubusercontent.com/ucbepic/docetl/63c49b96f22290c4333d54e7caa6a02fb2607e66/docs/optimization/overview.md
+  - https://raw.githubusercontent.com/ucbepic/docetl/63c49b96f22290c4333d54e7caa6a02fb2607e66/docs/quickstart-claude-code.md
   - https://github.com/ucbepic/docetl/releases.atom

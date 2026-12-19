@@ -29,7 +29,8 @@ key_features:
   - Lesson-linked quizzes that can be run locally or accessed online
   - Maintains translations with Co-op Translator and documents a sparse-checkout option to omit them
 usage:
-  interfaces: []
+  interfaces:
+    - web
   installation:
     - Read the curriculum on GitHub
     - Clone the repository

@@ -64,7 +64,7 @@ caveats:
   - The current iteration emphasizes newer recommendations, so it has a different selection from the previous list
   - Third-party resource security incidents must be handled through each resource's own policy; the repository cannot investigate or enforce them
   - CC BY-NC-ND 4.0 prohibits commercial use and modified redistribution without separate permission
-  - The newest retained release-feed entry, multi-list-backup, is a backup tag rather than a versioned release of the primary directory, so no latest project release is stated
+  - The newest tags are backups or migration snapshots. The older 2026.04.05.2 lists directory updates, but no stable release is confirmed
 sources:
   - https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/22528392312ddcb0f4c2e5f9408304515ad2f8ad/README.md
   - https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/22528392312ddcb0f4c2e5f9408304515ad2f8ad/LICENSE

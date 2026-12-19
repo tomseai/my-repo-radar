@@ -11,6 +11,7 @@ classification:
   primary_category: "agent-workspaces"
   topics:
     - ai-agents
+    - parallel-agents
     - agent-orchestration
     - multi-agent
     - agent-memory
@@ -40,6 +41,7 @@ key_features:
 
 usage:
   interfaces:
+    - mobile
     - cli
     - web
     - desktop
@@ -66,8 +68,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v2.3.5
-  latest_release_at: 2026-11-22
+  latest_release: v2.3.10
+  latest_release_at: 2026-12-18
 
 strengths:
   - Combines agent creation, scheduling, collaboration, and memory in one workspace
@@ -83,4 +85,4 @@ sources:
   - https://raw.githubusercontent.com/lobehub/lobehub/ed5f42c00b49ad820ddd863ba595f85a4a30e9d7/LICENSE
   - https://raw.githubusercontent.com/lobehub/lobehub/ed5f42c00b49ad820ddd863ba595f85a4a30e9d7/apps/cli/package.json
   - https://github.com/lobehub/lobehub/releases.atom
-  - https://github.com/lobehub/lobehub/releases/tag/v2.3.5
+  - https://github.com/lobehub/lobehub/releases/tag/v2.3.10

@@ -14,7 +14,12 @@ classification:
     - agent-orchestration
     - remote-control
     - developer-productivity
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
+    - opencode
+    - pi
+    - hermes-agent
 project:
   name: herdr
   kind: application
@@ -32,6 +37,7 @@ usage:
   interfaces:
     - cli
     - tui
+    - agent-integration
     - api
   installation:
     - shell or PowerShell installer
@@ -61,6 +67,7 @@ caveats:
   - The retained release feed contains preview builds; v0.9.5 is the newest stable release
 sources:
   - https://raw.githubusercontent.com/herdrdev/herdr/e8d7d9705a7a2c89cef4dd42079379f05685af87/README.md
+  - https://raw.githubusercontent.com/herdrdev/herdr/e8d7d9705a7a2c89cef4dd42079379f05685af87/CHANGELOG.md
   - https://raw.githubusercontent.com/herdrdev/herdr/e8d7d9705a7a2c89cef4dd42079379f05685af87/LICENSE
   - https://github.com/herdrdev/herdr/releases.atom
   - https://github.com/herdrdev/herdr/releases/tag/v0.9.5

@@ -5,7 +5,10 @@ analysis:
     state: "provisional"
     technologies:
       - "typescript"
-    topics: []
+    topics:
+      - backend-development
+      - api-development
+      - databases
     use_cases: []
   evidence:
     - { "claim": "Primary purpose for the backend-and-services category: A TypeScript library and package monorepo for building type-safe, production-grade applications, centered on the Effect package and companion packages for platform, testing, observability, SQL, AI, and UI integrations.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/Effect-TS/effect/dd5f2f322fbad042a3a186cef593bf42affe5ce9/README.md", "checked_at": "2026-11-28", "confidence": "high" }
@@ -35,19 +38,19 @@ import:
     default_branch: main
     description: Build production-ready applications in TypeScript
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 917
+    forks: 1015
     homepage: https://effect.website
     latest_release:
-      tag: "@effect/openapi-generator@4.1.5"
-      published_at: 2026-11-20T09:10:20Z
-      url: https://github.com/Effect-TS/effect/releases/tag/%40effect/openapi-generator%404.1.5
+      tag: effect@4.2.1
+      url: https://github.com/Effect-TS/effect/releases/tag/effect%404.2.1
+      published_at: 2026-12-06T18:54:58Z
     license_spdx: MIT
-    open_issues: 173
+    open_issues: 437
     primary_language: TypeScript
-    pushed_at: 2026-11-22T10:23:55Z
-    stars: 17650
+    pushed_at: 2026-12-19T09:06:00Z
+    stars: 17987
     topics:
       - cli
       - clustering
@@ -62,7 +65,7 @@ import:
       - schema
       - typescript
       - workflows
-    updated_at: 2026-11-22T09:58:23Z
+    updated_at: 2026-12-19T08:42:16Z
   sources:
     - observed_at: 2026-04-03T20:52:10Z
       relation: starred

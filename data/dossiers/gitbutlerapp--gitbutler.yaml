@@ -10,6 +10,7 @@ classification:
   primary_category: "developer-tooling"
   topics:
     - git
+    - agent-skills
     - developer-productivity
     - code-review
     - pull-requests
@@ -31,6 +32,7 @@ key_features:
   - Shared Rust engine for the desktop app and the but CLI
 usage:
   interfaces:
+    - agent-integration
     - cli
     - desktop
   installation:
@@ -52,8 +54,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: release/0.23.5
-  latest_release_at: 2026-11-20
+  latest_release: release/0.23.6
+  latest_release_at: 2026-12-18
 strengths:
   - Advanced Git workflows are available through both a GUI and CLI
   - Strong support for commit restructuring, conflicts, and recovery
@@ -68,4 +70,4 @@ sources:
   - https://raw.githubusercontent.com/gitbutlerapp/gitbutler/9939b47318d59d91c482d44974d26b186c319d16/apps/desktop/package.json
   - https://raw.githubusercontent.com/gitbutlerapp/gitbutler/9939b47318d59d91c482d44974d26b186c319d16/LICENSE.md
   - https://github.com/gitbutlerapp/gitbutler/releases.atom
-  - https://github.com/gitbutlerapp/gitbutler/releases/tag/release/0.23.5
+  - https://github.com/gitbutlerapp/gitbutler/releases/tag/release%2F0.23.6

@@ -46,19 +46,19 @@ import:
     default_branch: next
     description: Create state-machine-powered LLM agents using XState
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 28
+    forks: 29
     homepage: https://stately.ai/docs/agents
     latest_release:
       tag: v1.1.6
       published_at: 2024-09-28T17:19:08Z
       url: https://github.com/statelyai/agent/releases/tag/v1.1.6
     license_spdx: MIT
-    open_issues: 17
+    open_issues: 16
     primary_language: TypeScript
-    pushed_at: 2026-11-22T04:21:20Z
-    stars: 505
+    pushed_at: 2026-12-05T08:33:19Z
+    stars: 517
     topics:
       - agents
       - ai
@@ -66,7 +66,7 @@ import:
       - state-machine
       - statechart
       - workflow
-    updated_at: 2026-11-17T03:20:03Z
+    updated_at: 2026-12-15T05:33:34Z
   sources:
     - observed_at: 2026-08-15T12:34:51Z
       relation: starred

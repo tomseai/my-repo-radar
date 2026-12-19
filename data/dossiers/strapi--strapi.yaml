@@ -56,8 +56,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v5.63.0
-  latest_release_at: 2026-11-18
+  latest_release: v5.67.0
+  latest_release_at: 2026-12-16
 strengths:
   - Couples a content-editor workflow with generated APIs rather than requiring separate CMS and backend services
   - Covers common content operations, localization, media, publishing, and authorization in the core product
@@ -71,4 +71,4 @@ sources:
   - https://raw.githubusercontent.com/strapi/strapi/d42ae3fd836a35e23b42a8b0a32cb3c19fdd20a2/LICENSE
   - https://raw.githubusercontent.com/strapi/strapi/d42ae3fd836a35e23b42a8b0a32cb3c19fdd20a2/package.json
   - https://github.com/strapi/strapi/releases.atom
-  - https://github.com/strapi/strapi/releases/tag/v5.63.0
+  - https://github.com/strapi/strapi/releases/tag/v5.67.0

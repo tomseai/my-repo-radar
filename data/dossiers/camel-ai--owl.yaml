@@ -10,6 +10,7 @@ classification:
   primary_category: "agent-frameworks"
   topics:
     - ai-agents
+    - local-models
     - agent-frameworks
     - multi-agent
     - agent-orchestration
@@ -19,7 +20,8 @@ classification:
     - document-processing
     - multimodal
     - mcp
-  ecosystems: []
+  ecosystems:
+    - ollama
 project:
   name: OWL
   kind: framework

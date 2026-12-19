@@ -49,16 +49,16 @@ import:
     default_branch: master
     description: Open-source AI agent for web automation. Use your real, logged-in browser to automate daily tasks.
     disabled: false
-    fetched_at: 2026-12-12T09:05:32.297Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1578
+    forks: 1586
     homepage: https://nanobrowser.ai
     latest_release: null
     license_spdx: Apache-2.0
-    open_issues: 73
+    open_issues: 130
     primary_language: TypeScript
     pushed_at: 2026-12-04T13:37:49Z
-    stars: 14534
+    stars: 14608
     topics:
       - agent
       - ai-agents
@@ -80,13 +80,13 @@ import:
       - web-agent
       - web-automation
       - web-scraping
-    updated_at: 2026-12-12T06:43:08Z
+    updated_at: 2026-12-19T04:39:41Z
   sources:
     - observed_at: 2026-12-05T21:22:56Z
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: imported
+  state: refreshed
 repository:
   aliases: []
   github_node_id: R_kgDONkPjQg

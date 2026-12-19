@@ -2,10 +2,10 @@ schema_version: 3
 repository_id: github:best-of-ai/best-of-ai
 research:
   state: complete
-  source_commit: f227635a6d89ca2867c72f33b1a61dbdd105f193
-  bundle_collected_at: 2026-11-22T12:09:04.682Z
-  researched_at: 2026-11-22T12:22:10.747Z
-  confidence: medium
+  source_commit: 34026f2c91d44a2debc01adbe9c76105a81dae91
+  bundle_collected_at: 2026-12-19T10:13:15.055Z
+  researched_at: 2026-12-19T10:19:07.711Z
+  confidence: high
 classification:
   primary_category: "learning-and-reference"
   topics:
@@ -17,19 +17,19 @@ classification:
 project:
   name: Best of AI
   kind: curated-list
-  summary: >-
-    A community-maintained directory and companion website that organizes AI tools by category, professional role, and a maintainer-defined leaderboard.
+  summary: Best of AI organizes AI tools by category and profession in a multilingual directory with a searchable website.
   best_for:
     - Browsing categorized AI-tool listings and linked tool reviews
     - Suggesting a new listing or correcting a directory entry through an issue or pull request
 key_features:
-  - Generated Markdown indexes in multiple languages, with AI tools grouped by category
+  - Search and filters on the five-language site, plus categorized Markdown listings with pricing labels
   - A leaderboard and category listings that link to individual review pages on the companion website
   - Role-oriented tool collections for professionals such as developers, designers, and marketers
   - Contribution instructions for English tool records, translations, categories, corrections, and issue-based submissions
   - GitHub workflows for GitHub Pages deployment, README regeneration, and issue-submission review
 usage:
-  interfaces: []
+  interfaces:
+    - web
   installation:
     - Browse README.md or bestofai.io
     - Open an issue or submit a pull request to propose a listing
@@ -45,10 +45,12 @@ technology:
     - GitHub Pages deployment workflow
     - Automated README-generation workflow
 license:
-  spdx: null
-  name: Repository-wide license not established
+  spdx: MIT AND CC0-1.0
+  name: MIT License for software and CC0 1.0 Universal for content
   notes: >-
-    The README labels the project MIT, but the retained commit tree is truncated and does not establish a root LICENSE file and the imported GitHub snapshot has no SPDX value; repository-wide reuse terms cannot be independently confirmed.
+    The README mentions only MIT. LICENSE assigns MIT to templates, styles, scripts and configuration,
+    with notices required in copies or substantial portions. It dedicates content, data, translations
+    and generated READMEs to the public domain under CC0, with attribution optional.
 status:
   lifecycle: active
   archived: false
@@ -59,14 +61,13 @@ strengths:
   - Documents concrete paths for submissions, corrections, and category changes
   - Uses automation to regenerate its published Markdown index and deploy the companion static site
 caveats:
+  - Untranslated pages fall back to English
   - Curatorial statements and leaderboard positions are maintainer judgments, not independently verified quality measures
   - The repository links to third-party tools whose pricing, availability, and claims can change independently
-  - README claims an MIT license, but the retained source bundle does not establish the actual repository-wide license terms
-  - The cached releases feed has no entries, so no latest versioned release can be established
 sources:
-  - https://raw.githubusercontent.com/best-of-ai/best-of-ai/f227635a6d89ca2867c72f33b1a61dbdd105f193/README.md
-  - https://raw.githubusercontent.com/best-of-ai/best-of-ai/f227635a6d89ca2867c72f33b1a61dbdd105f193/CONTRIBUTING.md
-  - https://raw.githubusercontent.com/best-of-ai/best-of-ai/f227635a6d89ca2867c72f33b1a61dbdd105f193/.github/workflows/deploy.yml
-  - https://raw.githubusercontent.com/best-of-ai/best-of-ai/f227635a6d89ca2867c72f33b1a61dbdd105f193/.github/workflows/issue2pr.yml
-  - https://github.com/best-of-ai/best-of-ai/tree/f227635a6d89ca2867c72f33b1a61dbdd105f193
-  - https://github.com/best-of-ai/best-of-ai/releases.atom
+  - https://raw.githubusercontent.com/best-of-ai/best-of-ai/34026f2c91d44a2debc01adbe9c76105a81dae91/README.md
+  - https://raw.githubusercontent.com/best-of-ai/best-of-ai/34026f2c91d44a2debc01adbe9c76105a81dae91/LICENSE
+  - https://raw.githubusercontent.com/best-of-ai/best-of-ai/34026f2c91d44a2debc01adbe9c76105a81dae91/CONTRIBUTING.md
+  - https://raw.githubusercontent.com/best-of-ai/best-of-ai/34026f2c91d44a2debc01adbe9c76105a81dae91/.github/workflows/deploy.yml
+  - https://raw.githubusercontent.com/best-of-ai/best-of-ai/34026f2c91d44a2debc01adbe9c76105a81dae91/.github/workflows/issue2pr.yml
+  - https://raw.githubusercontent.com/best-of-ai/best-of-ai/34026f2c91d44a2debc01adbe9c76105a81dae91/.github/workflows/update-readme.yml

@@ -2,17 +2,18 @@
 
 # Sandboxing
 
-[Back to the main catalog](../README.md) | **22 repositories**
+[Back to the main catalog](../README.md) | **25 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (4)
 - [Agent Workspaces](../categories/agent-workspaces.md) (3)
-- [AI Assistants](../categories/ai-assistants.md) (2)
+- [AI Assistants](../categories/ai-assistants.md) (4)
 - [Automation and Tools](../categories/automation-and-tools.md) (2)
-- [Coding Agents](../categories/coding-agents.md) (5)
+- [Coding Agents](../categories/coding-agents.md) (4)
 - [Data and Processing](../categories/data-and-processing.md) (1)
-- [Frontend and UI](../categories/frontend-and-ui.md) (1)
+- [Frontend and UI](../categories/frontend-and-ui.md) (2)
+- [LLM Observability](../categories/llm-observability.md) (1)
 - [Security and Safety](../categories/security-and-safety.md) (3)
 - [Testing and Quality](../categories/testing-and-quality.md) (1)
 
@@ -23,15 +24,15 @@
 A Python framework for building and operating LLM agents with event streaming, permission checks, tool execution, isolated workspaces, and multi-tenant agent services.
 
 - **Category:** [Agent Frameworks](../categories/agent-frameworks.md#repo-agentscope-ai--agentscope)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-agentscope-ai--agentscope) | [Agent Frameworks](../topics/agent-frameworks.md#repo-agentscope-ai--agentscope) | [Multi Agent](../topics/multi-agent.md#repo-agentscope-ai--agentscope) | [LLMs](../topics/llms.md#repo-agentscope-ai--agentscope) | [Tool Use](../topics/tool-use.md#repo-agentscope-ai--agentscope) | [MCP](../topics/mcp.md#repo-agentscope-ai--agentscope) | [Sandboxing](../topics/sandboxing.md#repo-agentscope-ai--agentscope)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-agentscope-ai--agentscope) | [Agent Frameworks](../topics/agent-frameworks.md#repo-agentscope-ai--agentscope) | [Multi Agent](../topics/multi-agent.md#repo-agentscope-ai--agentscope) | [Agent Orchestration](../topics/agent-orchestration.md#repo-agentscope-ai--agentscope) | [Model Routing](../topics/model-routing.md#repo-agentscope-ai--agentscope) | [Multi Provider](../topics/multi-provider.md#repo-agentscope-ai--agentscope) | [LLMs](../topics/llms.md#repo-agentscope-ai--agentscope) | [Tool Use](../topics/tool-use.md#repo-agentscope-ai--agentscope) | [MCP](../topics/mcp.md#repo-agentscope-ai--agentscope) | [Sandboxing](../topics/sandboxing.md#repo-agentscope-ai--agentscope)
 - **Kind:** Framework
-- **Interfaces:** SDK
+- **Interfaces:** SDK, API
 - **Ecosystems:** None established
 - **Best for:** Teams building Python LLM agents with tools and human-in-the-loop interactions; Teams that need multi-session agent services with workspace isolation
 - **Languages:** Python, TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 36,464
+- **GitHub stars:** 37,754
 
 **Key features**
 
@@ -49,12 +50,12 @@ A self-hostable super-agent harness and application for long-running work, combi
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-bytedance--deer-flow) | [Agent Harnesses](../topics/agent-harnesses.md#repo-bytedance--deer-flow) | [Agent Orchestration](../topics/agent-orchestration.md#repo-bytedance--deer-flow) | [Multi Agent](../topics/multi-agent.md#repo-bytedance--deer-flow) | [Agent Memory](../topics/agent-memory.md#repo-bytedance--deer-flow) | [Agent Skills](../topics/agent-skills.md#repo-bytedance--deer-flow) | [Sandboxing](../topics/sandboxing.md#repo-bytedance--deer-flow) | [MCP](../topics/mcp.md#repo-bytedance--deer-flow) | [Self Hosted](../topics/self-hosted.md#repo-bytedance--deer-flow)
 - **Kind:** Application
 - **Interfaces:** TUI, Web, SDK, API
-- **Ecosystems:** None established
+- **Ecosystems:** LangChain, LangGraph
 - **Best for:** Teams deploying an extensible agent workspace for research, coding, and multi-step automation; Developers who need web, terminal, embedded-Python, or supported chat-channel access to one agent runtime
 - **Languages:** Python, TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 85,596
+- **GitHub stars:** 86,610
 
 **Key features**
 
@@ -72,12 +73,12 @@ A TypeScript and Python SDK monorepo for giving AI agents authenticated, session
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-composiohq--composio) | [Tool Use](../topics/tool-use.md#repo-composiohq--composio) | [Automation](../topics/automation.md#repo-composiohq--composio) | [Authentication](../topics/authentication.md#repo-composiohq--composio) | [MCP](../topics/mcp.md#repo-composiohq--composio) | [Multi Provider](../topics/multi-provider.md#repo-composiohq--composio) | [Sandboxing](../topics/sandboxing.md#repo-composiohq--composio)
 - **Kind:** Library
 - **Interfaces:** CLI, Agent integration, SDK
-- **Ecosystems:** LangChain
+- **Ecosystems:** LangChain, LangGraph, Vercel AI SDK
 - **Best for:** Agent builders who need authenticated third-party tools scoped to individual users; Teams integrating agent frameworks through SDK adapters or a session-hosted MCP endpoint
 - **Languages:** TypeScript, Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 31,233
+- **GitHub stars:** 31,652
 
 **Key features**
 
@@ -94,19 +95,19 @@ A self-hostable workspace for AI coworkers that connects built-in or external AG
 - **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-copilotkit--openbot)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-copilotkit--openbot) | [Agent Governance](../topics/agent-governance.md#repo-copilotkit--openbot) | [Agent Protocols](../topics/agent-protocols.md#repo-copilotkit--openbot) | [Computer Use](../topics/computer-use.md#repo-copilotkit--openbot) | [Browser Automation](../topics/browser-automation.md#repo-copilotkit--openbot) | [Tool Use](../topics/tool-use.md#repo-copilotkit--openbot) | [MCP](../topics/mcp.md#repo-copilotkit--openbot) | [Agent Skills](../topics/agent-skills.md#repo-copilotkit--openbot) | [Generative UI](../topics/generative-ui.md#repo-copilotkit--openbot) | [Chat UI](../topics/chat-ui.md#repo-copilotkit--openbot) | [Self Hosted](../topics/self-hosted.md#repo-copilotkit--openbot) | [Sandboxing](../topics/sandboxing.md#repo-copilotkit--openbot) | [Automation](../topics/automation.md#repo-copilotkit--openbot) | [Local Models](../topics/local-models.md#repo-copilotkit--openbot)
 - **Kind:** Template
-- **Interfaces:** Web, Desktop, API
-- **Ecosystems:** None established
+- **Interfaces:** Mobile, Web, Desktop, API
+- **Ecosystems:** LangGraph
 - **Best for:** Teams building self-hosted AI coworkers that operate browsers, files, and external tools; Developers bringing AG-UI agents into a governed multi-user web workspace
 - **Languages:** TypeScript, Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 13,167
+- **GitHub stars:** 16,413
 
 **Key features**
 
+  - Connects web, desktop, iOS and Android clients to the same workspace; the pinned README links to early access for web and mobile
   - Supports one computer per person and optional per-Bot containers, depending on deployment configuration
   - Evaluates policy and records an audit event before the action gateway executes an approved computer action
-  - Supports human takeover for login and two-factor authentication
 
 <a id="repo-deepseek-ai--deepseek-harness"></a>
 
@@ -117,19 +118,19 @@ A developer-preview agent harness built around an everything-is-a-plugin Cordis 
 - **Category:** [Agent Frameworks](../categories/agent-frameworks.md#repo-deepseek-ai--deepseek-harness)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-deepseek-ai--deepseek-harness) | [Coding Agents](../topics/coding-agents.md#repo-deepseek-ai--deepseek-harness) | [Agent Harnesses](../topics/agent-harnesses.md#repo-deepseek-ai--deepseek-harness) | [Agent Skills](../topics/agent-skills.md#repo-deepseek-ai--deepseek-harness) | [Tool Use](../topics/tool-use.md#repo-deepseek-ai--deepseek-harness) | [MCP](../topics/mcp.md#repo-deepseek-ai--deepseek-harness) | [Computer Use](../topics/computer-use.md#repo-deepseek-ai--deepseek-harness) | [Browser Automation](../topics/browser-automation.md#repo-deepseek-ai--deepseek-harness) | [Sandboxing](../topics/sandboxing.md#repo-deepseek-ai--deepseek-harness)
 - **Kind:** Framework
-- **Interfaces:** CLI, Web, Agent integration, SDK
+- **Interfaces:** Desktop, CLI, Web, Agent integration, SDK
 - **Ecosystems:** None established
 - **Best for:** Developers evaluating a highly modular local harness for coding and tool-using agents; Plugin authors experimenting with DeepSeek Harness services, tools, interfaces, and runtime extensions
 - **Languages:** TypeScript, Python
 - **License:** MIT
 - **Lifecycle:** Experimental
-- **GitHub stars:** 285,342
+- **GitHub stars:** 297,397
 
 **Key features**
 
   - Cordis-based plugin architecture used across the agent runtime, tools, interfaces, and configuration
-  - Local Web UI with session management, file previews, trajectories, and an integrated multi-tab terminal
-  - Headless operation that accepts tasks on standard input, resumes sessions, and streams JSON events
+  - Local Web UI with automatic browser launch for local sessions and a URL for SSH sessions
+  - Includes a headless CLI profile and an Electron shell for the bundled runtime and external plugins
 
 <a id="repo-earendil-works--pi"></a>
 
@@ -138,7 +139,7 @@ A developer-preview agent harness built around an everything-is-a-plugin Cordis 
 A TypeScript monorepo for a multi-provider LLM API, tool-calling agent runtime, terminal UI library, and interactive coding-agent CLI.
 
 - **Category:** [Coding Agents](../categories/coding-agents.md#repo-earendil-works--pi)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-earendil-works--pi) | [Coding Agents](../topics/coding-agents.md#repo-earendil-works--pi) | [Agent Harnesses](../topics/agent-harnesses.md#repo-earendil-works--pi) | [Tool Use](../topics/tool-use.md#repo-earendil-works--pi) | [Multi Provider](../topics/multi-provider.md#repo-earendil-works--pi) | [Sandboxing](../topics/sandboxing.md#repo-earendil-works--pi)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-earendil-works--pi) | [Agent Skills](../topics/agent-skills.md#repo-earendil-works--pi) | [Coding Agents](../topics/coding-agents.md#repo-earendil-works--pi) | [Agent Harnesses](../topics/agent-harnesses.md#repo-earendil-works--pi) | [Tool Use](../topics/tool-use.md#repo-earendil-works--pi) | [Multi Provider](../topics/multi-provider.md#repo-earendil-works--pi) | [Sandboxing](../topics/sandboxing.md#repo-earendil-works--pi)
 - **Kind:** Application
 - **Interfaces:** CLI, TUI, SDK, API
 - **Ecosystems:** Pi
@@ -146,13 +147,36 @@ A TypeScript monorepo for a multi-provider LLM API, tool-calling agent runtime, 
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 123,278
+- **GitHub stars:** 127,723
 
 **Key features**
 
   - Interactive coding-agent CLI with read, bash, edit, write, and session-management tools
   - General-purpose agent runtime with tool calling, state management, transport abstraction, and attachments
   - Unified API for OpenAI, Anthropic, Google, and other LLM providers
+
+<a id="repo-harbor-framework--harbor"></a>
+
+## [Harbor](https://github.com/harbor-framework/harbor)
+
+A Python framework for running agent benchmarks in isolated environments, comparing agent and model combinations and generating training rollouts.
+
+- **Category:** [LLM Observability](../categories/llm-observability.md#repo-harbor-framework--harbor)
+- **Topics:** [Evaluation](../topics/evaluation.md#repo-harbor-framework--harbor) | [AI Agents](../topics/ai-agents.md#repo-harbor-framework--harbor) | [Coding Agents](../topics/coding-agents.md#repo-harbor-framework--harbor) | [Sandboxing](../topics/sandboxing.md#repo-harbor-framework--harbor) | [Testing](../topics/testing.md#repo-harbor-framework--harbor) | [Containers](../topics/containers.md#repo-harbor-framework--harbor)
+- **Kind:** Framework
+- **Interfaces:** CLI, SDK
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Teams evaluating coding agents on reproducible tasks such as Terminal-Bench
+- **Languages:** Python
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 8,212
+
+**Key features**
+
+  - Build and share benchmark datasets and environments
+  - Run concurrent trials locally in Docker or through cloud providers
+  - Generate rollouts for reinforcement learning
 
 <a id="repo-langchain-ai--deepagents"></a>
 
@@ -161,21 +185,44 @@ A TypeScript monorepo for a multi-provider LLM API, tool-calling agent runtime, 
 An opinionated, extensible Python agent harness built on LangGraph that bundles planning, subagents, filesystem and shell tools, context management, persistent memory, human approval, skills, and pluggable model or sandbox backends.
 
 - **Category:** [Agent Frameworks](../categories/agent-frameworks.md#repo-langchain-ai--deepagents)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-langchain-ai--deepagents) | [Agent Harnesses](../topics/agent-harnesses.md#repo-langchain-ai--deepagents) | [Agent Orchestration](../topics/agent-orchestration.md#repo-langchain-ai--deepagents) | [Multi Agent](../topics/multi-agent.md#repo-langchain-ai--deepagents) | [Agent Memory](../topics/agent-memory.md#repo-langchain-ai--deepagents) | [Agent Skills](../topics/agent-skills.md#repo-langchain-ai--deepagents) | [Tool Use](../topics/tool-use.md#repo-langchain-ai--deepagents) | [MCP](../topics/mcp.md#repo-langchain-ai--deepagents) | [Sandboxing](../topics/sandboxing.md#repo-langchain-ai--deepagents) | [LLMs](../topics/llms.md#repo-langchain-ai--deepagents)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-langchain-ai--deepagents) | [Task Planning](../topics/task-planning.md#repo-langchain-ai--deepagents) | [Agent Harnesses](../topics/agent-harnesses.md#repo-langchain-ai--deepagents) | [Agent Orchestration](../topics/agent-orchestration.md#repo-langchain-ai--deepagents) | [Multi Agent](../topics/multi-agent.md#repo-langchain-ai--deepagents) | [Agent Memory](../topics/agent-memory.md#repo-langchain-ai--deepagents) | [Agent Skills](../topics/agent-skills.md#repo-langchain-ai--deepagents) | [Tool Use](../topics/tool-use.md#repo-langchain-ai--deepagents) | [MCP](../topics/mcp.md#repo-langchain-ai--deepagents) | [Sandboxing](../topics/sandboxing.md#repo-langchain-ai--deepagents) | [LLMs](../topics/llms.md#repo-langchain-ai--deepagents)
 - **Kind:** Framework
-- **Interfaces:** SDK
-- **Ecosystems:** LangGraph
+- **Interfaces:** CLI, SDK
+- **Ecosystems:** LangChain, LangGraph
 - **Best for:** Teams that want a batteries-included harness for long-running, multi-step agents; Developers who need subagents, memory, skills, and sandbox controls without assembling each primitive
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 31,514
+- **GitHub stars:** 32,097
 
 **Key features**
 
   - Delegates work to subagents with isolated context windows
   - Provides pluggable filesystem, shell, sandbox, and remote execution backends
   - Summarizes long conversations and offloads large tool results to files
+
+<a id="repo-liveloveapp--hashbrown"></a>
+
+## [hashbrown](https://github.com/liveloveapp/hashbrown)
+
+A TypeScript framework of core, React, Angular, and provider packages for adding streaming LLM features, structured results, tool calls, generated UI, and code execution to web applications.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-liveloveapp--hashbrown)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-liveloveapp--hashbrown) | [Tool Use](../topics/tool-use.md#repo-liveloveapp--hashbrown) | [Sandboxing](../topics/sandboxing.md#repo-liveloveapp--hashbrown) | [Agent Frameworks](../topics/agent-frameworks.md#repo-liveloveapp--hashbrown) | [LLMs](../topics/llms.md#repo-liveloveapp--hashbrown) | [Code Generation](../topics/code-generation.md#repo-liveloveapp--hashbrown) | [Generative UI](../topics/generative-ui.md#repo-liveloveapp--hashbrown) | [Multi Provider](../topics/multi-provider.md#repo-liveloveapp--hashbrown) | [Frontend Development](../topics/frontend-development.md#repo-liveloveapp--hashbrown) | [UI Components](../topics/ui-components.md#repo-liveloveapp--hashbrown)
+- **Kind:** Framework
+- **Interfaces:** SDK
+- **Ecosystems:** Ollama
+- **Best for:** React or Angular teams building interactive, LLM-powered web interfaces; Applications that need consistent provider wrappers between a Node backend and UI state
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 737
+
+**Key features**
+
+  - Core state primitives with framework bindings for React and Angular
+  - Provider packages for OpenAI, Azure OpenAI, Anthropic, Bedrock, Ollama, and Google
+  - HTTP streaming between Node backend wrappers and UI hooks or resources
 
 <a id="repo-mattpocock--sandcastle"></a>
 
@@ -187,12 +234,12 @@ A TypeScript library and CLI for running coding agents in configurable sandboxed
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-mattpocock--sandcastle) | [Agent Orchestration](../topics/agent-orchestration.md#repo-mattpocock--sandcastle) | [Sandboxing](../topics/sandboxing.md#repo-mattpocock--sandcastle) | [Worktrees](../topics/worktrees.md#repo-mattpocock--sandcastle) | [Git](../topics/git.md#repo-mattpocock--sandcastle)
 - **Kind:** Library
 - **Interfaces:** CLI, SDK
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex, OpenCode, Pi
 - **Best for:** Automating isolated coding-agent runs from TypeScript, scripts, or CI; Building parallel agent or review workflows with explicit Git branch handling
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 9,223
+- **GitHub stars:** 9,584
 
 **Key features**
 
@@ -210,18 +257,41 @@ Self-hosted, messaging-based AI assistant that routes each agent session through
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-nanocoai--nanoclaw) | [Agent Orchestration](../topics/agent-orchestration.md#repo-nanocoai--nanoclaw) | [Agent Memory](../topics/agent-memory.md#repo-nanocoai--nanoclaw) | [Agent Skills](../topics/agent-skills.md#repo-nanocoai--nanoclaw) | [Chat UI](../topics/chat-ui.md#repo-nanocoai--nanoclaw) | [Automation](../topics/automation.md#repo-nanocoai--nanoclaw) | [Self Hosted](../topics/self-hosted.md#repo-nanocoai--nanoclaw) | [Sandboxing](../topics/sandboxing.md#repo-nanocoai--nanoclaw) | [Containers](../topics/containers.md#repo-nanocoai--nanoclaw)
 - **Kind:** Application
 - **Interfaces:** CLI
-- **Ecosystems:** Codex, OpenCode, Cursor
+- **Ecosystems:** Claude Code, Codex, OpenCode, Cursor
 - **Best for:** Individual users building a customizable personal assistant across selected messaging channels.; Developers who want per-agent filesystem mounts and container isolation instead of a shared host process.
 - **Languages:** TypeScript, JavaScript, Shell
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 31,139
+- **GitHub stars:** 31,316
 
 **Key features**
 
   - Routes messages through a Node host, per-session SQLite inbound and outbound databases, and per-agent containers.
   - Supports skill-installed messaging channels, including Telegram, Discord, WhatsApp, Slack, Teams, and email.
   - Runs recurring scheduled tasks and can use script gates to avoid unnecessary agent wakeups.
+
+<a id="repo-nearai--ironclaw"></a>
+
+## [IronClaw](https://github.com/nearai/ironclaw)
+
+A Rust-based personal AI-assistant runtime that offers command-line, web, and messaging-channel operation with configurable model providers.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-nearai--ironclaw)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-nearai--ironclaw) | [Agent Memory](../topics/agent-memory.md#repo-nearai--ironclaw) | [Multi Provider](../topics/multi-provider.md#repo-nearai--ironclaw) | [MCP](../topics/mcp.md#repo-nearai--ironclaw) | [Security](../topics/security.md#repo-nearai--ironclaw) | [Sandboxing](../topics/sandboxing.md#repo-nearai--ironclaw) | [Secrets Management](../topics/secrets-management.md#repo-nearai--ironclaw)
+- **Kind:** Application
+- **Interfaces:** CLI, TUI, Web, API
+- **Ecosystems:** None established
+- **Best for:** Individuals who want to run a configurable, security-focused personal agent; Operators who need local or hosted agent services with persistent storage
+- **Languages:** Rust
+- **License:** MIT OR Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 12,724
+
+**Key features**
+
+  - Supports a REPL, HTTP webhooks, a browser gateway, and WASM-based messaging channels
+  - Configures built-in, OpenAI-compatible, and local model-provider routes
+  - Connects Model Context Protocol servers and loadable WASM tools or channels
 
 <a id="repo-neondatabase--electric"></a>
 
@@ -238,7 +308,7 @@ A monorepo for an agent platform built on Electric's Postgres read-path sync eng
 - **Languages:** TypeScript, Elixir
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 10,435
+- **GitHub stars:** 10,455
 
 **Key features**
 
@@ -250,24 +320,24 @@ A monorepo for an agent platform built on Electric's Postgres read-path sync eng
 
 ## [NVIDIA NemoClaw](https://github.com/NVIDIA/NemoClaw)
 
-An alpha reference stack and CLI for running supported AI agents in NVIDIA OpenShell sandboxes, with guided onboarding, managed inference and network policy, and sandbox lifecycle tools.
+NemoClaw deploys OpenClaw and Hermes in NVIDIA OpenShell sandboxes from YAML, with separate network policies and model choices for each agent.
 
 - **Category:** [Security and Safety](../categories/security-and-safety.md#repo-nvidia--nemoclaw)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-nvidia--nemoclaw) | [Agent Harnesses](../topics/agent-harnesses.md#repo-nvidia--nemoclaw) | [Sandboxing](../topics/sandboxing.md#repo-nvidia--nemoclaw) | [Security](../topics/security.md#repo-nvidia--nemoclaw) | [Policy Enforcement](../topics/policy-enforcement.md#repo-nvidia--nemoclaw) | [Self Hosted](../topics/self-hosted.md#repo-nvidia--nemoclaw)
-- **Kind:** Framework
-- **Interfaces:** CLI
-- **Ecosystems:** OpenClaw, Hermes Agent
-- **Best for:** Teams that need a reference deployment pattern for constrained always-on agents; Operators running supported agents with OpenShell sandbox and egress controls
-- **Languages:** TypeScript, Python
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-nvidia--nemoclaw) | [Sandboxing](../topics/sandboxing.md#repo-nvidia--nemoclaw) | [Security](../topics/security.md#repo-nvidia--nemoclaw) | [Policy Enforcement](../topics/policy-enforcement.md#repo-nvidia--nemoclaw) | [Secrets Management](../topics/secrets-management.md#repo-nvidia--nemoclaw) | [Self Hosted](../topics/self-hosted.md#repo-nvidia--nemoclaw) | [Deployment](../topics/deployment.md#repo-nvidia--nemoclaw) | [Containers](../topics/containers.md#repo-nvidia--nemoclaw) | [Local Models](../topics/local-models.md#repo-nvidia--nemoclaw) | [Multi Provider](../topics/multi-provider.md#repo-nvidia--nemoclaw) | [MCP](../topics/mcp.md#repo-nvidia--nemoclaw) | [Agent Skills](../topics/agent-skills.md#repo-nvidia--nemoclaw)
+- **Kind:** Application
+- **Interfaces:** CLI, SDK
+- **Ecosystems:** OpenClaw, Hermes Agent, Ollama
+- **Best for:** Operators reviewing changes to sandboxed agent deployments before rollout; Teams sharing a deployment configuration across multiple agents
+- **Languages:** Rust
 - **License:** Apache-2.0
-- **Lifecycle:** Experimental
-- **GitHub stars:** 23,066
+- **Lifecycle:** Active
+- **GitHub stars:** 23,233
 
 **Key features**
 
-  - Creates an OpenShell sandbox configured for the selected supported agent
-  - Routes model traffic through OpenShell while keeping credentials on the host
-  - Applies declarative egress rules and asks the operator to approve unknown hosts
+  - Previews changes with nemoclaw plan and applies them with nemoclaw apply
+  - Declares network access per sandbox and routes API credentials through OpenShell
+  - Connects hosted endpoints or managed vLLM, Ollama and llama.cpp services
 
 <a id="repo-omnigent-ai--omnigent"></a>
 
@@ -276,15 +346,15 @@ An alpha reference stack and CLI for running supported AI agents in NVIDIA OpenS
 An alpha open-source meta-harness and agent runtime that provides a common orchestration layer across coding-agent harnesses and custom agents, with collaborative sessions, sandbox targets, and configurable action and spend policies.
 
 - **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-omnigent-ai--omnigent)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-omnigent-ai--omnigent) | [Agent Harnesses](../topics/agent-harnesses.md#repo-omnigent-ai--omnigent) | [Agent Orchestration](../topics/agent-orchestration.md#repo-omnigent-ai--omnigent) | [Multi Agent](../topics/multi-agent.md#repo-omnigent-ai--omnigent) | [Agent Governance](../topics/agent-governance.md#repo-omnigent-ai--omnigent) | [Sandboxing](../topics/sandboxing.md#repo-omnigent-ai--omnigent) | [Policy Enforcement](../topics/policy-enforcement.md#repo-omnigent-ai--omnigent) | [Self Hosted](../topics/self-hosted.md#repo-omnigent-ai--omnigent)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-omnigent-ai--omnigent) | [Agent Harnesses](../topics/agent-harnesses.md#repo-omnigent-ai--omnigent) | [Agent Orchestration](../topics/agent-orchestration.md#repo-omnigent-ai--omnigent) | [Multi Agent](../topics/multi-agent.md#repo-omnigent-ai--omnigent) | [Agent Governance](../topics/agent-governance.md#repo-omnigent-ai--omnigent) | [Sandboxing](../topics/sandboxing.md#repo-omnigent-ai--omnigent) | [Policy Enforcement](../topics/policy-enforcement.md#repo-omnigent-ai--omnigent) | [Self Hosted](../topics/self-hosted.md#repo-omnigent-ai--omnigent) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-omnigent-ai--omnigent)
 - **Kind:** Framework
-- **Interfaces:** CLI, Web, Desktop
-- **Ecosystems:** Claude Code, Codex, OpenCode, Cursor, Pi, Hermes Agent
+- **Interfaces:** CLI, Web, Desktop, IDE
+- **Ecosystems:** Claude Code, Codex, OpenCode, Cursor, GitHub Copilot, Pi, Hermes Agent
 - **Best for:** Developers who need to mix supported coding-agent harnesses and custom YAML agents; Teams that want shared agent sessions across terminal, browser, phone, or desktop interfaces
 - **Languages:** Python, TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Experimental
-- **GitHub stars:** 11,489
+- **GitHub stars:** 11,858
 
 **Key features**
 
@@ -307,7 +377,7 @@ A Rust terminal coding agent, forked from OpenAI Codex, that targets lower-cost 
 - **Languages:** Rust
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 68,935
+- **GitHub stars:** 69,094
 
 **Key features**
 
@@ -330,7 +400,7 @@ A small Next.js prompt-to-app project that sends a user prompt to the Gemini API
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Unknown
-- **GitHub stars:** 936
+- **GitHub stars:** 933
 
 **Key features**
 
@@ -345,15 +415,15 @@ A small Next.js prompt-to-app project that sends a user prompt to the Gemini API
 A Windows CLI and optional MCP server for deploying, driving, and inspecting applications in disposable Windows Sandbox machines.
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-shanselman--sandbox-mcp)
-- **Topics:** [Testing](../topics/testing.md#repo-shanselman--sandbox-mcp) | [Sandboxing](../topics/sandboxing.md#repo-shanselman--sandbox-mcp) | [Computer Use](../topics/computer-use.md#repo-shanselman--sandbox-mcp) | [MCP](../topics/mcp.md#repo-shanselman--sandbox-mcp) | [Desktop Development](../topics/desktop-development.md#repo-shanselman--sandbox-mcp) | [Automation](../topics/automation.md#repo-shanselman--sandbox-mcp)
+- **Topics:** [Testing](../topics/testing.md#repo-shanselman--sandbox-mcp) | [Sandboxing](../topics/sandboxing.md#repo-shanselman--sandbox-mcp) | [Computer Use](../topics/computer-use.md#repo-shanselman--sandbox-mcp) | [MCP](../topics/mcp.md#repo-shanselman--sandbox-mcp) | [Desktop Development](../topics/desktop-development.md#repo-shanselman--sandbox-mcp) | [Automation](../topics/automation.md#repo-shanselman--sandbox-mcp) | [Agent Skills](../topics/agent-skills.md#repo-shanselman--sandbox-mcp)
 - **Kind:** Application
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** GitHub Copilot
 - **Best for:** Testing Windows applications on a clean machine without development-machine prerequisites; Giving coding agents an isolated Windows desktop for GUI checks
 - **Languages:** JavaScript, PowerShell, C#
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 498
+- **GitHub stars:** 515
 
 **Key features**
 
@@ -365,10 +435,10 @@ A Windows CLI and optional MCP server for deploying, driving, and inspecting app
 
 ## [CloudCLI UI](https://github.com/siteboon/claudecodeui)
 
-A self-hostable web, desktop, and mobile interface for viewing projects and sessions and working with Claude Code, Cursor CLI, Codex, and related agents.
+A self-hostable web and desktop interface with responsive mobile access for viewing projects and sessions and working with Claude Code, Cursor CLI, Codex, and related agents.
 
 - **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-siteboon--claudecodeui)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-siteboon--claudecodeui) | [Coding Agents](../topics/coding-agents.md#repo-siteboon--claudecodeui) | [Self Hosted](../topics/self-hosted.md#repo-siteboon--claudecodeui) | [Sandboxing](../topics/sandboxing.md#repo-siteboon--claudecodeui) | [Multi Provider](../topics/multi-provider.md#repo-siteboon--claudecodeui)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-siteboon--claudecodeui) | [Remote Control](../topics/remote-control.md#repo-siteboon--claudecodeui) | [Chat UI](../topics/chat-ui.md#repo-siteboon--claudecodeui) | [Git](../topics/git.md#repo-siteboon--claudecodeui) | [Coding Agents](../topics/coding-agents.md#repo-siteboon--claudecodeui) | [Self Hosted](../topics/self-hosted.md#repo-siteboon--claudecodeui) | [Sandboxing](../topics/sandboxing.md#repo-siteboon--claudecodeui) | [Multi Provider](../topics/multi-provider.md#repo-siteboon--claudecodeui)
 - **Kind:** Application
 - **Interfaces:** Web, Desktop, API
 - **Ecosystems:** Claude Code, Codex, Cursor
@@ -376,7 +446,7 @@ A self-hostable web, desktop, and mobile interface for viewing projects and sess
 - **Languages:** TypeScript
 - **License:** AGPL-3.0-or-later
 - **Lifecycle:** Active
-- **GitHub stars:** 14,718
+- **GitHub stars:** 15,064
 
 **Key features**
 
@@ -393,13 +463,13 @@ A TypeScript reactive UI framework centered on JavaScript modules, tagged templa
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-standardagents--arrow-js)
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-standardagents--arrow-js) | [Agent Skills](../topics/agent-skills.md#repo-standardagents--arrow-js) | [Frontend Development](../topics/frontend-development.md#repo-standardagents--arrow-js) | [Sandboxing](../topics/sandboxing.md#repo-standardagents--arrow-js) | [Web](../topics/web.md#repo-standardagents--arrow-js)
 - **Kind:** Framework
-- **Interfaces:** SDK
+- **Interfaces:** CLI, IDE, Agent integration, SDK
 - **Ecosystems:** None established
 - **Best for:** Developers who want a small reactive DOM runtime with a minimal core API; Projects that need to add async components, SSR, and hydration without changing component models
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 3,783
+- **GitHub stars:** 3,788
 
 **Key features**
 
@@ -414,15 +484,15 @@ A TypeScript reactive UI framework centered on JavaScript modules, tagged templa
 A computer-use monorepo for building and evaluating agents through Cua Spaces for shared desktops, cross-platform desktop drivers, virtual machines, and benchmarks for computer-use agents.
 
 - **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-trycua--cua)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-trycua--cua) | [Computer Use](../topics/computer-use.md#repo-trycua--cua) | [Sandboxing](../topics/sandboxing.md#repo-trycua--cua) | [Remote Control](../topics/remote-control.md#repo-trycua--cua) | [Automation](../topics/automation.md#repo-trycua--cua) | [MCP](../topics/mcp.md#repo-trycua--cua) | [Containers](../topics/containers.md#repo-trycua--cua) | [Testing](../topics/testing.md#repo-trycua--cua) | [Open Source](../topics/open-source.md#repo-trycua--cua)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-trycua--cua) | [Evaluation](../topics/evaluation.md#repo-trycua--cua) | [Computer Use](../topics/computer-use.md#repo-trycua--cua) | [Sandboxing](../topics/sandboxing.md#repo-trycua--cua) | [Remote Control](../topics/remote-control.md#repo-trycua--cua) | [Automation](../topics/automation.md#repo-trycua--cua) | [MCP](../topics/mcp.md#repo-trycua--cua) | [Containers](../topics/containers.md#repo-trycua--cua) | [Testing](../topics/testing.md#repo-trycua--cua)
 - **Kind:** Framework
-- **Interfaces:** CLI, Agent integration, SDK
+- **Interfaces:** Desktop, API, CLI, Agent integration, SDK
 - **Ecosystems:** None established
 - **Best for:** Building agents that operate desktop, mobile, container, or VM interfaces; Evaluating or training computer-use agents in reproducible environments
 - **Languages:** Python, Rust, Go, TypeScript
 - **License:** Mixed MIT and FSL-1.1-MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 32,769
+- **GitHub stars:** 36,381
 
 **Key features**
 
@@ -445,36 +515,13 @@ An agent-powered vulnerability-scanning CLI that combines matcher-based candidat
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 8,508
+- **GitHub stars:** 8,749
 
 **Key features**
 
   - Fast regex matcher scans to find candidate code locations before AI investigation
   - AI-powered process and revalidate stages with Codex, Claude, or Pi backends
   - Resumable, append-only runs that preserve findings and analysis history
-
-<a id="repo-vercel-labs--open-agents"></a>
-
-## [Open Agents](https://github.com/vercel-labs/open-agents)
-
-A Vercel-deployable reference application for background coding agents, combining a web interface, durable agent workflows, isolated sandbox VMs, and GitHub-based code-change workflows.
-
-- **Category:** [Coding Agents](../categories/coding-agents.md#repo-vercel-labs--open-agents)
-- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-vercel-labs--open-agents) | [Agent Harnesses](../topics/agent-harnesses.md#repo-vercel-labs--open-agents) | [Agent Skills](../topics/agent-skills.md#repo-vercel-labs--open-agents) | [Sandboxing](../topics/sandboxing.md#repo-vercel-labs--open-agents) | [GitHub](../topics/github.md#repo-vercel-labs--open-agents) | [Pull Requests](../topics/pull-requests.md#repo-vercel-labs--open-agents) | [Open Source](../topics/open-source.md#repo-vercel-labs--open-agents)
-- **Kind:** Template
-- **Interfaces:** Web
-- **Ecosystems:** None established
-- **Best for:** Teams that want to fork and adapt a cloud-hosted coding-agent application; Developers needing durable agent runs that can continue independently of a browser session
-- **Languages:** TypeScript
-- **License:** MIT
-- **Lifecycle:** Active
-- **GitHub stars:** 5,912
-
-**Key features**
-
-  - Chat-driven coding agent with file, search, shell, task, skill, and web tools
-  - Durable Workflow SDK runs with streaming, cancellation, and reconnectable execution
-  - Isolated Vercel Sandboxes with repository cloning, branch work, and snapshot-based resume
 
 <a id="repo-withastro--flue"></a>
 
@@ -491,7 +538,7 @@ A TypeScript agent-harness framework for building agents with persistent session
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Experimental
-- **GitHub stars:** 8,685
+- **GitHub stars:** 8,745
 
 **Key features**
 
@@ -508,16 +555,39 @@ A Rust terminal coding agent distributed as the grok CLI and full-screen TUI, wi
 - **Category:** [Coding Agents](../categories/coding-agents.md#repo-xai-org--grok-build)
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-xai-org--grok-build) | [Codebase Search](../topics/codebase-search.md#repo-xai-org--grok-build) | [Web Search](../topics/web-search.md#repo-xai-org--grok-build) | [Sandboxing](../topics/sandboxing.md#repo-xai-org--grok-build) | [MCP](../topics/mcp.md#repo-xai-org--grok-build) | [Agent Protocols](../topics/agent-protocols.md#repo-xai-org--grok-build) | [Agent Skills](../topics/agent-skills.md#repo-xai-org--grok-build)
 - **Kind:** Application
-- **Interfaces:** CLI, TUI, Agent integration
+- **Interfaces:** IDE, CLI, TUI, Agent integration
 - **Ecosystems:** None established
 - **Best for:** Developers who prefer a terminal-first Grok coding-agent workflow; Scripted or CI-adjacent agent tasks and editors that support the Agent Client Protocol
 - **Languages:** Rust
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 27,825
+- **GitHub stars:** 28,327
 
 **Key features**
 
   - Full-screen, mouse-interactive terminal UI
   - Codebase-aware file editing and shell-command execution
   - Web search and management of long-running tasks
+
+<a id="repo-zeroclaw-labs--zeroclaw"></a>
+
+## [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw)
+
+A self-hosted Rust agent runtime for operating a personal AI assistant through chat channels, a CLI, a gateway, and an optional web dashboard.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-zeroclaw-labs--zeroclaw)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-zeroclaw-labs--zeroclaw) | [MCP](../topics/mcp.md#repo-zeroclaw-labs--zeroclaw) | [Local Models](../topics/local-models.md#repo-zeroclaw-labs--zeroclaw) | [Model Routing](../topics/model-routing.md#repo-zeroclaw-labs--zeroclaw) | [Agent Protocols](../topics/agent-protocols.md#repo-zeroclaw-labs--zeroclaw) | [Sandboxing](../topics/sandboxing.md#repo-zeroclaw-labs--zeroclaw) | [Agent Harnesses](../topics/agent-harnesses.md#repo-zeroclaw-labs--zeroclaw) | [Automation](../topics/automation.md#repo-zeroclaw-labs--zeroclaw) | [Multi Provider](../topics/multi-provider.md#repo-zeroclaw-labs--zeroclaw) | [Tool Use](../topics/tool-use.md#repo-zeroclaw-labs--zeroclaw) | [Security](../topics/security.md#repo-zeroclaw-labs--zeroclaw) | [Self Hosted](../topics/self-hosted.md#repo-zeroclaw-labs--zeroclaw)
+- **Kind:** Application
+- **Interfaces:** IDE, Desktop, CLI, Web, Agent integration, API
+- **Ecosystems:** Codex, Ollama
+- **Best for:** Running a configurable personal agent on your own machine and workspace; Connecting one agent to multiple messaging channels, tools, and model providers
+- **Languages:** Rust, TypeScript
+- **License:** MIT OR Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 33,821
+
+**Key features**
+
+  - Supports ACP editor sessions and includes a Tauri desktop tray app in the source tree.
+  - Pluggable LLM providers, including Anthropic, OpenAI, Ollama, and compatible endpoints
+  - More than 30 configurable channel adapters, including CLI, email, webhooks, and chat platforms

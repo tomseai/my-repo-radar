@@ -38,21 +38,21 @@ import:
     default_branch: develop
     description: Autonomous multi-session AI coding
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1883
+    forks: 1867
     homepage: https://aperant.com
     latest_release:
       tag: v2.7.6
       published_at: 2026-02-20T11:47:15Z
       url: https://github.com/AndyMik90/Aperant/releases/tag/v2.7.6
     license_spdx: AGPL-3.0
-    open_issues: 19
+    open_issues: 14
     primary_language: TypeScript
     pushed_at: 2026-06-14T08:27:00Z
-    stars: 14623
+    stars: 14634
     topics: []
-    updated_at: 2026-11-21T03:39:40Z
+    updated_at: 2026-12-18T01:13:49Z
   sources:
     - observed_at: 2026-01-26T14:54:43Z
       relation: starred

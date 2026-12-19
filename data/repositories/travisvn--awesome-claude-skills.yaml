@@ -6,6 +6,7 @@ analysis:
     technologies: []
     topics:
       - ai-agents
+      - learning
       - llms
     use_cases:
       - "learn-and-reference"
@@ -38,16 +39,16 @@ import:
     default_branch: main
     description: A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2178
+    forks: 2319
     homepage: ""
     latest_release: null
     license_spdx: null
-    open_issues: 949
+    open_issues: 1070
     primary_language: null
     pushed_at: 2026-04-28T19:30:24Z
-    stars: 15904
+    stars: 16137
     topics:
       - agentic-coding
       - anthropic
@@ -60,7 +61,7 @@ import:
       - claude-desktop
       - claude-skills
       - claudeskills
-    updated_at: 2026-11-22T12:02:45Z
+    updated_at: 2026-12-19T08:45:37Z
   sources:
     - observed_at: 2026-04-03T15:33:24Z
       relation: starred

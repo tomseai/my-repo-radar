@@ -12,11 +12,13 @@ classification:
     - learning
     - tutorials
     - ai-agents
+    - coding-agents
     - llms
     - context-engineering
     - evaluation
     - documentation
-  ecosystems: []
+  ecosystems:
+    - claude-code
 project:
   name: AI That Works
   kind: guide

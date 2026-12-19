@@ -21,19 +21,23 @@ classification:
   ecosystems:
     - claude-code
     - codex
+    - opencode
+    - cursor
+    - pi
+    - github-copilot
 project:
   name: brooks-lint
   kind: skill-or-plugin
   summary: >-
-    A portable agent-skill and Claude Code plugin for reviewing production code, architecture, technical debt, and tests against risk dimensions synthesized from twelve software-engineering books.
+    A portable agent-skill and Claude Code plugin for reviewing production code, architecture, technical debt, and tests against risk dimensions synthesized from software engineering literature.
   best_for:
     - Developers who want structured AI-assisted code and architecture reviews
     - Teams auditing technical debt and test quality across several agent platforms
 key_features:
   - Produces symptom, source, consequence, and remedy chains with book citations and severity
   - Covers production-code decay, test-suite decay, architecture, debt, health, and sweep modes
-  - Generates Mermaid dependency graphs, health scores, SARIF output, and CI gates
-  - Supports strict, balanced, and legacy-friendly scoring plus project-specific suppressions
+  - Produces a health dashboard and offers a separate GitHub Action for diff-only reviews
+  - Supports configurable strictness, custom risks, and scoped suppressions
   - Installs as standard Agent Skills across many coding-agent platforms
 usage:
   interfaces:
@@ -50,7 +54,7 @@ technology:
   notable_components:
     - Agent Skills
     - SARIF 2.1.0
-    - Mermaid graphs
+    - Health dashboard
     - evaluation corpus
 license:
   spdx: MIT
@@ -59,8 +63,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v2.0.0
-  latest_release_at: 2026-11-17
+  latest_release: v2.2.0
+  latest_release_at: 2026-12-15
 strengths:
   - Gives review findings a consistent structure, severity vocabulary, and cited rationale
   - Covers architectural and test-quality concerns that syntax-oriented linters do not model
@@ -75,4 +79,4 @@ sources:
   - https://raw.githubusercontent.com/hyhmrright/brooks-lint/5e2d4b92e8e11a0af7e0da6fc074a13b3cf9288c/package.json
   - https://raw.githubusercontent.com/hyhmrright/brooks-lint/5e2d4b92e8e11a0af7e0da6fc074a13b3cf9288c/LICENSE
   - https://github.com/hyhmrright/brooks-lint/releases.atom
-  - https://github.com/hyhmrright/brooks-lint/releases/tag/v2.0.0
+  - https://github.com/hyhmrright/brooks-lint/releases/tag/v2.2.0

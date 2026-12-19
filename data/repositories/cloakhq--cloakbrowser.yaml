@@ -42,19 +42,19 @@ import:
     default_branch: main
     description: Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2743
+    forks: 3093
     homepage: https://cloakbrowser.dev/
     latest_release:
-      tag: chromium-v156.0.8078.47.8-pro
-      published_at: 2026-11-21T18:24:58Z
-      url: https://github.com/CloakHQ/CloakBrowser/releases/tag/chromium-v156.0.8078.47.8-pro
+      tag: v0.8.1
+      url: https://github.com/CloakHQ/CloakBrowser/releases/tag/v0.8.1
+      published_at: 2026-12-14T07:23:52Z
     license_spdx: MIT
-    open_issues: 170
+    open_issues: 184
     primary_language: Python
-    pushed_at: 2026-11-21T18:23:50Z
-    stars: 33017
+    pushed_at: 2026-12-15T18:09:41Z
+    stars: 36162
     topics:
       - ai-agents
       - anti-detect
@@ -76,7 +76,7 @@ import:
       - undetected
       - web-scraping
       - webscraping
-    updated_at: 2026-11-22T10:44:21Z
+    updated_at: 2026-12-19T09:52:42Z
   sources:
     - observed_at: 2026-07-19T16:02:55Z
       relation: starred

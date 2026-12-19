@@ -38,19 +38,19 @@ import:
     default_branch: main
     description: Open Video Downloader - A cross-platform GUI for youtube-dl made in Rust with Tauri and Vue + Typescript.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 701
+    forks: 708
     homepage: https://jely2002.github.io/youtube-dl-gui/
     latest_release:
       tag: app-v3.2.1
       published_at: 2026-07-05T12:06:40Z
       url: https://github.com/jely2002/youtube-dl-gui/releases/tag/app-v3.2.1
     license_spdx: AGPL-3.0
-    open_issues: 100
+    open_issues: 112
     primary_language: Rust
     pushed_at: 2026-10-31T23:39:26Z
-    stars: 9760
+    stars: 9894
     topics:
       - cross-platform-gui
       - downloader
@@ -61,7 +61,7 @@ import:
       - youtube-dl
       - youtube-dl-gui
       - ytdl
-    updated_at: 2026-11-22T10:27:42Z
+    updated_at: 2026-12-19T07:58:05Z
   sources:
     - observed_at: 2025-02-23T11:27:57Z
       relation: starred

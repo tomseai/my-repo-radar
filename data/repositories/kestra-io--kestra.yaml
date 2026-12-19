@@ -9,6 +9,7 @@ analysis:
       - "terraform"
     topics:
       - automation
+      - mcp
       - git
       - self-hosted
       - open-source
@@ -43,19 +44,19 @@ import:
     default_branch: develop
     description: Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 3547
+    forks: 3559
     homepage: https://go.kestra.io/home
     latest_release:
-      tag: v2.0.11
-      published_at: 2026-11-17T14:26:39Z
-      url: https://github.com/kestra-io/kestra/releases/tag/v2.0.11
+      tag: v2.1.1
+      url: https://github.com/kestra-io/kestra/releases/tag/v2.1.1
+      published_at: 2026-12-15T17:49:30Z
     license_spdx: Apache-2.0
-    open_issues: 624
+    open_issues: 637
     primary_language: Java
-    pushed_at: 2026-11-20T18:12:34Z
-    stars: 30310
+    pushed_at: 2026-12-18T19:20:11Z
+    stars: 30551
     topics:
       - ai-agents
       - automation
@@ -77,7 +78,7 @@ import:
       - pipeline-as-code
       - scheduler
       - workflow
-    updated_at: 2026-11-22T10:53:17Z
+    updated_at: 2026-12-19T07:29:17Z
   sources:
     - observed_at: 2026-07-19T16:02:08Z
       relation: starred

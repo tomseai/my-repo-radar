@@ -37,26 +37,26 @@ import:
     default_branch: main
     description: Visual Studio Code
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 44646
+    forks: 43457
     homepage: https://code.visualstudio.com
     latest_release:
-      tag: 1.147.0
-      published_at: 2026-11-18T09:45:23Z
-      url: https://github.com/microsoft/vscode/releases/tag/1.147.0
+      tag: 1.151.1
+      url: https://github.com/microsoft/vscode/releases/tag/1.151.1
+      published_at: 2026-12-19T06:35:07Z
     license_spdx: MIT
-    open_issues: 21772
+    open_issues: 20822
     primary_language: TypeScript
-    pushed_at: 2026-11-22T12:05:57Z
-    stars: 195736
+    pushed_at: 2026-12-19T10:08:53Z
+    stars: 194547
     topics:
       - editor
       - electron
       - microsoft
       - typescript
       - visual-studio-code
-    updated_at: 2026-11-22T11:49:27Z
+    updated_at: 2026-12-19T09:40:33Z
   sources:
     - observed_at: 2026-04-25T21:54:51Z
       relation: starred

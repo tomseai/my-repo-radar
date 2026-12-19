@@ -10,6 +10,9 @@ classification:
   primary_category: "ai-assistants"
   topics:
     - chat-ui
+    - local-models
+    - web-search
+    - mcp
     - llms
     - local-first
     - multi-provider
@@ -55,20 +58,23 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.24.4
-  latest_release_at: "2026-11-12"
+  latest_release: v1.25.1
+  latest_release_at: 2026-12-18
 strengths:
   - Combines local chat storage, multi-provider access, and packaged cross-platform clients
   - Supports both hosted services and Ollama-backed local models through one chat interface
   - Provides useful chat ergonomics such as streaming, reusable prompts, quoting, and rich text rendering
 caveats:
   - Hosted-model use requires users to configure a compatible provider and any required credentials
-  - Source builds require Node.js 22.13 or newer within the 22.x series
+  - The package manifest requires Node.js 22.13 or newer within 22.x despite the README listing 20.x through 22.x
+  - Built-in cloud MCP services are paid; custom stdio MCP servers are desktop-only, while HTTP works across platforms
   - Team sharing is an optional component rather than the default local single-user workflow
   - GPL-3.0 copyleft may not fit proprietary redistribution or embedded-product plans
 sources:
+  - https://raw.githubusercontent.com/chatboxai/chatbox/446bcf43e7a89a0411218821de54d87d7f3cfe11/docs/product/tools-and-integrations.md
   - https://raw.githubusercontent.com/chatboxai/chatbox/446bcf43e7a89a0411218821de54d87d7f3cfe11/README.md
   - https://raw.githubusercontent.com/chatboxai/chatbox/446bcf43e7a89a0411218821de54d87d7f3cfe11/LICENSE
   - https://raw.githubusercontent.com/chatboxai/chatbox/446bcf43e7a89a0411218821de54d87d7f3cfe11/package.json
   - https://raw.githubusercontent.com/chatboxai/chatbox/446bcf43e7a89a0411218821de54d87d7f3cfe11/team-sharing/Dockerfile
   - https://github.com/chatboxai/chatbox/releases.atom
+  - https://github.com/chatboxai/chatbox/releases/tag/v1.25.1

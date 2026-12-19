@@ -41,19 +41,19 @@ import:
     default_branch: main
     description: Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2782
+    forks: 2833
     homepage: https://supermemory.ai/docs
     latest_release:
       tag: server-v0.0.9
       published_at: 2026-10-12T18:59:36Z
       url: https://github.com/supermemoryai/supermemory/releases/tag/server-v0.0.9
     license_spdx: MIT
-    open_issues: 68
+    open_issues: 86
     primary_language: TypeScript
-    pushed_at: 2026-11-22T10:25:14Z
-    stars: 31686
+    pushed_at: 2026-12-18T19:09:34Z
+    stars: 32246
     topics:
       - agent-memory
       - ai-memory
@@ -67,7 +67,7 @@ import:
       - tailwindcss
       - typescript
       - vite
-    updated_at: 2026-11-22T11:23:11Z
+    updated_at: 2026-12-19T10:09:05Z
   sources:
     - observed_at: 2026-07-19T18:28:34Z
       relation: starred

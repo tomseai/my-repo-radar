@@ -36,6 +36,7 @@ key_features:
   - Autopilot mode that encourages continued work until task completion
 usage:
   interfaces:
+    - api
     - cli
   installation:
     - official install script
@@ -58,8 +59,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.0.114
-  latest_release_at: "2026-11-18"
+  latest_release: v1.0.129
+  latest_release_at: 2026-12-18
 strengths:
   - Keeps agentic coding work in a terminal while using GitHub context
   - Exposes extension points through built-in GitHub MCP and custom MCP servers
@@ -74,3 +75,4 @@ sources:
   - https://raw.githubusercontent.com/github/copilot-cli/c41b148a2a85a8502c9e7bf73cb4d04d707f6576/LICENSE.md
   - https://raw.githubusercontent.com/github/copilot-cli/c41b148a2a85a8502c9e7bf73cb4d04d707f6576/container/Dockerfile
   - https://github.com/github/copilot-cli/releases.atom
+  - https://github.com/github/copilot-cli/releases/tag/v1.0.129

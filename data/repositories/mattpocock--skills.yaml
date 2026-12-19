@@ -11,7 +11,7 @@ analysis:
       - "improve-developer-workflow"
       - "learn-and-reference"
   evidence:
-    - { "claim": "Primary purpose for the agent-workflows category: A composable collection of coding-agent skills and Markdown guidance for structured engineering workflows, available through skills.sh and as a managed plugins for multiple coding agents.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/mattpocock/skills/abeeaf95660ba9e8b7c753eb38f441ca707a8823/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - { "claim": "Primary purpose for the agent-workflows category: A composable collection of coding-agent skills and Markdown guidance for structured engineering workflows, available through skills.sh and as managed plugins for multiple coding agents.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/mattpocock/skills/abeeaf95660ba9e8b7c753eb38f441ca707a8823/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: "Skills for Real Engineers is a collection of composable agent skills for engineering workflows, including planning, triage, specifications, implementation, test-driven development, debugging, and code review."
       source_type: "repository-file"
       url: "https://github.com/mattpocock/skills/blob/main/README.md"
@@ -43,21 +43,21 @@ import:
     default_branch: main
     description: Skills for Real Engineers. Straight from my .agents directory.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 27740
+    forks: 29896
     homepage: https://aihero.dev/skills
     latest_release:
       tag: v1.3.2
       published_at: 2026-10-29T10:27:41Z
       url: https://github.com/mattpocock/skills/releases/tag/v1.3.2
     license_spdx: MIT
-    open_issues: 262
+    open_issues: 227
     primary_language: Shell
-    pushed_at: 2026-11-19T13:35:13Z
-    stars: 330079
+    pushed_at: 2026-12-19T08:55:17Z
+    stars: 352468
     topics: []
-    updated_at: 2026-11-22T12:06:50Z
+    updated_at: 2026-12-19T10:09:00Z
   sources:
     - observed_at: 2026-04-26T20:05:36Z
       relation: starred

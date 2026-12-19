@@ -1,0 +1,110 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-19T10:07:12.820Z
+  classification:
+    primary_category: automation-and-tools
+    state: confirmed
+    topics:
+      - mcp
+      - computer-use
+      - voice-control
+      - multimodal
+      - multi-provider
+      - local-models
+      - ai-agents
+    technologies:
+      - python
+      - rust
+      - swift
+    use_cases:
+      - run-personal-or-team-tools
+  summary:
+    one_line: A voice-controlled desktop agent that uses screen context to plan and perform mouse and keyboard actions with hosted or local models.
+    why_useful: The app supports local Ollama inference as well as a Codex CLI connection and hosted providers.
+  evidence:
+    - claim: Exposes screen observation and task control through an MCP server over stdio or authenticated HTTP.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/walidboulanouar/freefall/67d375713405aab12cea4bc5eadab121d822af71/README.md
+      checked_at: 2026-12-19
+      confidence: high
+    - claim: A voice-controlled desktop agent that uses screen context to plan and perform mouse and keyboard actions with hosted or local models.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/walidboulanouar/freefall/67d375713405aab12cea4bc5eadab121d822af71/README.md
+      checked_at: 2026-12-19
+      confidence: high
+    - claim: Stream voice and screen context to a selected model; Limit visual context to one application in private mode; Pause on manual input or stop with a double Escape
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/walidboulanouar/freefall/67d375713405aab12cea4bc5eadab121d822af71/README.md
+      checked_at: 2026-12-19
+      confidence: high
+    - claim: "Product-specific integration or skills: ollama, codex."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/walidboulanouar/freefall/67d375713405aab12cea4bc5eadab121d822af71/README.md
+      checked_at: 2026-12-19
+      confidence: high
+    - claim: By default the selected model receives the entire screen after consent. Review sensitive content and provider settings before use.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/walidboulanouar/freefall/67d375713405aab12cea4bc5eadab121d822af71/SECURITY.md
+      checked_at: 2026-12-19
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:walidboulanouar/freefall
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2026-12-15T00:03:35Z
+    default_branch: main
+    description: "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
+    disabled: false
+    fetched_at: 2026-12-19T10:09:28.681Z
+    fork: false
+    forks: 5516
+    homepage: freefall.run
+    latest_release: null
+    license_spdx: MIT
+    open_issues: 1963
+    primary_language: Python
+    pushed_at: 2026-12-18T07:10:27Z
+    stars: 31977
+    topics:
+      - ai-agent
+      - claude
+      - computer-use
+      - desktop-agent
+      - gemini
+      - linux
+      - llm
+      - macos
+      - mcp
+      - open-source
+      - openai
+      - screen-agent
+      - skydive-alternative
+      - swift
+      - swiftui
+      - voice-assistant
+      - voice-control
+      - windows
+    updated_at: 2026-12-19T10:09:05Z
+  sources:
+    - observed_at: 2026-12-19T10:04:06Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: refreshed
+repository:
+  aliases: []
+  github_node_id: R_kgDOWTsu2g
+  host: github.com
+  name: freefall
+  owner: walidboulanouar
+  url: https://github.com/walidboulanouar/freefall
+version: 1

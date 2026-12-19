@@ -41,16 +41,16 @@ import:
     default_branch: main
     description: "Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL."
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1454
+    forks: 1536
     homepage: https://gitdiagram.com
     latest_release: null
     license_spdx: MIT
-    open_issues: 55
+    open_issues: 61
     primary_language: TypeScript
-    pushed_at: 2026-11-21T11:14:27Z
-    stars: 19071
+    pushed_at: 2026-12-16T16:25:15Z
+    stars: 20317
     topics:
       - ai
       - architecture-diagram
@@ -68,7 +68,7 @@ import:
       - software-architecture
       - system-design
       - video
-    updated_at: 2026-11-22T11:47:55Z
+    updated_at: 2026-12-19T09:51:13Z
   sources:
     - observed_at: 2026-05-18T18:45:15Z
       relation: starred

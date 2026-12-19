@@ -10,6 +10,7 @@ classification:
   primary_category: llm-observability
   topics:
     - prompt-engineering
+    - mcp
     - evaluation
     - multi-provider
     - local-models
@@ -28,6 +29,7 @@ key_features:
   - Compare outputs in an arena
 usage:
   interfaces:
+    - agent-integration
     - web
     - desktop
   installation:
@@ -45,15 +47,16 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v2.19.0
-  latest_release_at: 2026-12-08
+  latest_release: v2.19.1
+  latest_release_at: 2026-12-16
 strengths:
   - The desktop client supports local Ollama models as well as remote providers.
 caveats:
+  - The optional stdio MCP server requires Node.js 24–26.
   - Do not embed provider secrets in a public frontend build. Side-by-side comparisons still require human judgment.
 sources:
   - https://raw.githubusercontent.com/linshenkx/prompt-optimizer/878f6fda44dc09fa094f89329fa2d55e5c818248/README.md
   - https://raw.githubusercontent.com/linshenkx/prompt-optimizer/878f6fda44dc09fa094f89329fa2d55e5c818248/LICENSE
   - https://raw.githubusercontent.com/linshenkx/prompt-optimizer/878f6fda44dc09fa094f89329fa2d55e5c818248/package.json
   - https://github.com/linshenkx/prompt-optimizer/releases.atom
-  - https://github.com/linshenkx/prompt-optimizer/releases/tag/v2.19.0
+  - https://github.com/linshenkx/prompt-optimizer/releases/tag/v2.19.1

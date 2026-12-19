@@ -12,6 +12,10 @@ classification:
   primary_category: "agent-workspaces"
   topics:
     - ai-agents
+    - code-review
+    - pull-requests
+    - chat-ui
+    - remote-control
     - coding-agents
     - parallel-agents
     - agent-orchestration
@@ -74,8 +78,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.4.269
-  latest_release_at: 2026-11-21
+  latest_release: v1.4.314
+  latest_release_at: 2026-12-18
 
 strengths:
   - Combines agent orchestration, worktree isolation, terminal work, and review
@@ -84,7 +88,7 @@ strengths:
 
 caveats:
   - It coordinates external terminal agents; subscriptions and authentication remain separate
-  - The feed lists v1.4.270, but the release API did not establish a published release; v1.4.269 remains the latest verified release
+  - The version shown is for the desktop product, not the separately versioned Android companion
   - The release feed also includes an issue-assets entry unrelated to product versioning
   - Building from source requires Node.js 24 and the pnpm toolchain specified by the project
 
@@ -93,4 +97,4 @@ sources:
   - https://raw.githubusercontent.com/stablyai/orca/8408e2dfa0f5a73f708fd01e62ea3ba184f0a548/package.json
   - https://raw.githubusercontent.com/stablyai/orca/8408e2dfa0f5a73f708fd01e62ea3ba184f0a548/LICENSE
   - https://github.com/stablyai/orca/releases.atom
-  - https://github.com/stablyai/orca/releases/tag/v1.4.269
+  - https://github.com/stablyai/orca/releases/tag/v1.4.314

@@ -10,6 +10,7 @@ classification:
   primary_category: infrastructure-and-ops
   topics:
     - deployment
+    - agent-skills
     - cloud
     - backend-development
     - frontend-development
@@ -22,11 +23,13 @@ project:
   best_for:
     - Teams deploying typed web applications and managing shared Cloudflare environments
 key_features:
+  - Links bundled skills for detected coding agents during project initialization.
   - Define file-based API routes
   - Provision resources and apply migrations
   - Inspect logs and roll back deployments
 usage:
   interfaces:
+    - agent-integration
     - cli
     - sdk
     - web
@@ -46,8 +49,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.14.0
-  latest_release_at: 2026-12-09
+  latest_release: v1.18.1
+  latest_release_at: 2026-12-18
 strengths:
   - Typed application APIs and resource deployment share a toolchain.
 caveats:
@@ -57,4 +60,4 @@ sources:
   - https://raw.githubusercontent.com/voidzero-dev/void/b4314e2a3748263403af8c4731a922a73aa301de/LICENSE
   - https://raw.githubusercontent.com/voidzero-dev/void/b4314e2a3748263403af8c4731a922a73aa301de/package.json
   - https://github.com/voidzero-dev/void/releases.atom
-  - https://github.com/voidzero-dev/void/releases/tag/v1.14.0
+  - https://github.com/voidzero-dev/void/releases/tag/v1.18.1

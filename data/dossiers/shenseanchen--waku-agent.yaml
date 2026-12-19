@@ -15,7 +15,9 @@ classification:
     - local-first
     - evaluation
     - automation
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
 project:
   name: Waku Agent
   kind: application
@@ -26,9 +28,12 @@ key_features:
   - Gate memory writes
   - Run deterministic and model-judged evaluations
   - Wake on messages or timers
+  - Inspect activity in a local browser dashboard and export skills to Claude Code and Codex
 usage:
   interfaces:
     - cli
+    - web
+    - agent-integration
   installation:
     - Install waku-agent with pip and configure a model provider
   setup: moderate
@@ -40,12 +45,12 @@ technology:
 license:
   spdx: null
   name: MIT core with hosted and brand exceptions
-  notes: Hosted code is under Elastic License 2.0 and brand assets are separately controlled.
+  notes: Hosted code uses Elastic License 2.0 and cannot be offered as a hosted service to others. Brand assets are separately controlled.
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.1.19
-  latest_release_at: 2026-11-30
+  latest_release: v0.1.20
+  latest_release_at: 2026-12-16
 strengths:
   - The local memory database and agent loop can be inspected together.
 caveats:
@@ -55,4 +60,4 @@ sources:
   - https://raw.githubusercontent.com/ShenSeanChen/waku-agent/a59bbc4d350715a6acf6363352ef7215fa047acb/LICENSE
   - https://raw.githubusercontent.com/ShenSeanChen/waku-agent/a59bbc4d350715a6acf6363352ef7215fa047acb/pyproject.toml
   - https://github.com/ShenSeanChen/waku-agent/releases.atom
-  - https://github.com/ShenSeanChen/waku-agent/releases/tag/v0.1.19
+  - https://github.com/ShenSeanChen/waku-agent/releases/tag/v0.1.20

@@ -11,11 +11,13 @@ classification:
   primary_category: "context-and-memory"
   topics:
     - code-generation
+    - context-engineering
+    - codebase-search
     - llms
     - developer-productivity
     - multi-provider
     - local-first
-  ecosystems: []
+  ecosystems: [codex, claude-code, opencode]
 
 project:
   name: CWC
@@ -60,8 +62,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: 2026.1122.511
-  latest_release_at: 2026-11-22
+  latest_release: 2026.1219.612
+  latest_release_at: 2026-12-19
 
 strengths:
   - Keeps context selection and prompt construction inside the editor workflow
@@ -79,4 +81,4 @@ sources:
   - https://raw.githubusercontent.com/CodeWebChat/CWC/ac244512d5db42bf6c30965c52fd6bfdba4380d8/docs/privacy.mdx
   - https://raw.githubusercontent.com/CodeWebChat/CWC/5f266e841e8218042169fda10e14e81a60d9011a/apps/editor/package.json
   - https://github.com/CodeWebChat/CWC/releases.atom
-  - https://github.com/CodeWebChat/CWC/releases/tag/2026.1122.511
+  - https://github.com/CodeWebChat/CWC/releases/tag/2026.1219.612

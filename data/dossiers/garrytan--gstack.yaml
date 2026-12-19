@@ -17,6 +17,10 @@ classification:
     - security
     - developer-productivity
   ecosystems:
+    - github-copilot
+    - gemini-cli
+    - openclaw
+    - hermes-agent
     - claude-code
     - codex
     - opencode
@@ -60,8 +64,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.102.2.0
-  latest_release_at: 2026-11-21
+  latest_release: v1.113.1.0
+  latest_release_at: 2026-12-18
 strengths:
   - Covers a broad delivery loop, from requirements and planning through testing, review, and PR release work
   - Supports several coding-agent hosts instead of requiring a single model provider
@@ -75,4 +79,4 @@ sources:
   - https://raw.githubusercontent.com/garrytan/gstack/113deeaf9c99847c719cc9d1dd826ea2ef7ce4e5/LICENSE
   - https://raw.githubusercontent.com/garrytan/gstack/113deeaf9c99847c719cc9d1dd826ea2ef7ce4e5/package.json
   - https://github.com/garrytan/gstack/releases.atom
-  - https://github.com/garrytan/gstack/releases/tag/v1.102.2.0
+  - https://github.com/garrytan/gstack/releases/tag/v1.113.1.0

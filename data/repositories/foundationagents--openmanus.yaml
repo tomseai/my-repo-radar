@@ -41,21 +41,21 @@ import:
     default_branch: main
     description: No fortress, purely open ground.  OpenManus is Coming.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 10227
+    forks: 10241
     homepage: https://openmanus.github.io/
     latest_release:
       tag: v0.3.0
       published_at: 2025-04-10T02:47:41Z
       url: https://github.com/FoundationAgents/OpenManus/releases/tag/v0.3.0
     license_spdx: MIT
-    open_issues: 443
+    open_issues: 447
     primary_language: Python
     pushed_at: 2026-11-02T08:38:21Z
-    stars: 59007
+    stars: 59115
     topics: []
-    updated_at: 2026-11-22T10:51:32Z
+    updated_at: 2026-12-19T09:59:01Z
   sources:
     - observed_at: 2025-03-14T17:41:40Z
       relation: starred

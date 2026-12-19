@@ -18,6 +18,8 @@ classification:
     - sandboxing
   ecosystems:
     - langchain
+    - langgraph
+    - vercel-ai-sdk
 project:
   name: composio
   kind: library
@@ -67,7 +69,7 @@ strengths:
   - Covers both TypeScript and Python with framework-specific provider adapters
 caveats:
   - Creating a session requires a COMPOSIO_API_KEY from the Composio dashboard
-  - The Python SDK requires Python 3.11 or later
+  - The Python SDK requires Python 3.11 or newer but below 3.16
   - The retained release feed lists independently versioned packages, not a clear release for the SDK monorepo as a whole, so no project-wide latest release is stated
   - Root MIT licensing conflicts with the Apache classifier in cached Python package metadata; confirm the applicable terms before distributing that SDK
   - Windows x64 installation is experimental; WSL is recommended for a fully supported setup, and Windows ARM64 is unsupported

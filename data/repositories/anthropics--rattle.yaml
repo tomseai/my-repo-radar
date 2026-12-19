@@ -1,0 +1,77 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-19T10:07:12.820Z
+  classification:
+    primary_category: developer-tooling
+    state: confirmed
+    topics:
+      - formal-verification
+      - testing
+      - developer-productivity
+    technologies:
+      - rust
+    use_cases:
+      - test-software
+      - improve-developer-workflow
+  summary:
+    one_line: Rust-like systems language and research compiler that turns function contracts into proof obligations and targets x86 Linux executables.
+    why_useful: The repository includes examples, a proof assistant and a processor model alongside the compiler.
+  evidence:
+    - claim: Rust-like systems language and research compiler that turns function contracts into proof obligations and targets x86 Linux executables.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md
+      checked_at: 2026-12-19
+      confidence: high
+    - claim: Express preconditions and postconditions in AnTT; Discharge routine obligations with the borrow checker; Check backend refinements against an x86 process model
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/README.md
+      checked_at: 2026-12-19
+      confidence: high
+    - claim: The authors explicitly do not maintain this research preview or accept contributions. It is not security audited and should not be used for deployment or untrusted code.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md
+      checked_at: 2026-12-19
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:anthropics/rattle
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2026-12-17T15:10:54Z
+    default_branch: main
+    description: null
+    disabled: false
+    fetched_at: 2026-12-19T10:09:28.681Z
+    fork: false
+    forks: 852
+    homepage: null
+    latest_release: null
+    license_spdx: Apache-2.0
+    open_issues: 122
+    primary_language: Rust
+    pushed_at: 2026-12-17T18:59:46Z
+    stars: 14465
+    topics: []
+    updated_at: 2026-12-19T10:09:28Z
+  sources:
+    - observed_at: 2026-12-18T20:17:20Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: refreshed
+repository:
+  aliases: []
+  github_node_id: R_kgDOWXTwag
+  host: github.com
+  name: rattle
+  owner: anthropics
+  url: https://github.com/anthropics/rattle
+version: 1

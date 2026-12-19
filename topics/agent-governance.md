@@ -21,12 +21,12 @@ An MIT-licensed engineering workflow pack with 26 reusable agent skills, special
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-addyosmani--agent-skills) | [Coding Agents](../topics/coding-agents.md#repo-addyosmani--agent-skills) | [Agent Skills](../topics/agent-skills.md#repo-addyosmani--agent-skills) | [Agent Governance](../topics/agent-governance.md#repo-addyosmani--agent-skills) | [Spec Driven Development](../topics/spec-driven-development.md#repo-addyosmani--agent-skills) | [Testing](../topics/testing.md#repo-addyosmani--agent-skills) | [Code Review](../topics/code-review.md#repo-addyosmani--agent-skills) | [Developer Productivity](../topics/developer-productivity.md#repo-addyosmani--agent-skills)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** Claude Code, Gemini CLI
+- **Ecosystems:** Claude Code, Gemini CLI, Codex, OpenCode, GitHub Copilot, Cursor
 - **Best for:** Adding reusable, verification-oriented development workflows to compatible coding agents; Selecting focused skills for specification, planning, implementation, testing, review, and shipping
 - **Languages:** JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 119,672
+- **GitHub stars:** 125,686
 
 **Key features**
 
@@ -49,7 +49,7 @@ A reference software-factory template and installer that adds a repository-owned
 - **Languages:** Shell, Markdown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 374
+- **GitHub stars:** 466
 
 **Key features**
 
@@ -72,7 +72,7 @@ A file-backed, spec-driven workflow overlay for building existing software proje
 - **Languages:** JavaScript, Markdown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 516
+- **GitHub stars:** 538
 
 **Key features**
 
@@ -89,19 +89,19 @@ A self-hostable workspace for AI coworkers that connects built-in or external AG
 - **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-copilotkit--openbot)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-copilotkit--openbot) | [Agent Governance](../topics/agent-governance.md#repo-copilotkit--openbot) | [Agent Protocols](../topics/agent-protocols.md#repo-copilotkit--openbot) | [Computer Use](../topics/computer-use.md#repo-copilotkit--openbot) | [Browser Automation](../topics/browser-automation.md#repo-copilotkit--openbot) | [Tool Use](../topics/tool-use.md#repo-copilotkit--openbot) | [MCP](../topics/mcp.md#repo-copilotkit--openbot) | [Agent Skills](../topics/agent-skills.md#repo-copilotkit--openbot) | [Generative UI](../topics/generative-ui.md#repo-copilotkit--openbot) | [Chat UI](../topics/chat-ui.md#repo-copilotkit--openbot) | [Self Hosted](../topics/self-hosted.md#repo-copilotkit--openbot) | [Sandboxing](../topics/sandboxing.md#repo-copilotkit--openbot) | [Automation](../topics/automation.md#repo-copilotkit--openbot) | [Local Models](../topics/local-models.md#repo-copilotkit--openbot)
 - **Kind:** Template
-- **Interfaces:** Web, Desktop, API
-- **Ecosystems:** None established
+- **Interfaces:** Mobile, Web, Desktop, API
+- **Ecosystems:** LangGraph
 - **Best for:** Teams building self-hosted AI coworkers that operate browsers, files, and external tools; Developers bringing AG-UI agents into a governed multi-user web workspace
 - **Languages:** TypeScript, Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 13,167
+- **GitHub stars:** 16,413
 
 **Key features**
 
+  - Connects web, desktop, iOS and Android clients to the same workspace; the pinned README links to early access for web and mobile
   - Supports one computer per person and optional per-Bot containers, depending on deployment configuration
   - Evaluates policy and records an audit event before the action gateway executes an approved computer action
-  - Supports human takeover for login and two-factor authentication
 
 <a id="repo-cygnux-labs--tracekit"></a>
 
@@ -110,21 +110,21 @@ A self-hostable workspace for AI coworkers that connects built-in or external AG
 An agent audit toolkit that checks tool calls against policy and records signed evidence of execution.
 
 - **Category:** [Security and Safety](../categories/security-and-safety.md#repo-cygnux-labs--tracekit)
-- **Topics:** [Agent Governance](../topics/agent-governance.md#repo-cygnux-labs--tracekit) | [Policy Enforcement](../topics/policy-enforcement.md#repo-cygnux-labs--tracekit) | [Tracing](../topics/tracing.md#repo-cygnux-labs--tracekit) | [Security](../topics/security.md#repo-cygnux-labs--tracekit) | [AI Agents](../topics/ai-agents.md#repo-cygnux-labs--tracekit)
+- **Topics:** [Agent Governance](../topics/agent-governance.md#repo-cygnux-labs--tracekit) | [MCP](../topics/mcp.md#repo-cygnux-labs--tracekit) | [Policy Enforcement](../topics/policy-enforcement.md#repo-cygnux-labs--tracekit) | [Tracing](../topics/tracing.md#repo-cygnux-labs--tracekit) | [Security](../topics/security.md#repo-cygnux-labs--tracekit) | [AI Agents](../topics/ai-agents.md#repo-cygnux-labs--tracekit)
 - **Kind:** Application
-- **Interfaces:** CLI, Agent integration, SDK
-- **Ecosystems:** Claude Code, Codex
+- **Interfaces:** Web, CLI, Agent integration, SDK
+- **Ecosystems:** Claude Code, Codex, LangChain, LangGraph, Cursor, Gemini CLI, OpenCode, Cline, GitHub Copilot, Hermes Agent, Vercel AI SDK
 - **Best for:** Teams needing reviewable records of agent actions
-- **Languages:** Python
+- **Languages:** Python, TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 1,014
+- **GitHub stars:** 1,013
 
 **Key features**
 
   - Review coding-agent sessions
   - Request approval for flagged calls
-  - Verify signed records offline
+  - Verify signed records offline with the CLI or browser verifier
 
 <a id="repo-failproofai--failproofai"></a>
 
@@ -135,13 +135,13 @@ A runtime policy and observability tool for finding agent failures and enforcing
 - **Category:** [Security and Safety](../categories/security-and-safety.md#repo-failproofai--failproofai)
 - **Topics:** [Policy Enforcement](../topics/policy-enforcement.md#repo-failproofai--failproofai) | [Agent Governance](../topics/agent-governance.md#repo-failproofai--failproofai) | [Agent Harnesses](../topics/agent-harnesses.md#repo-failproofai--failproofai) | [Observability](../topics/observability.md#repo-failproofai--failproofai) | [Tracing](../topics/tracing.md#repo-failproofai--failproofai)
 - **Kind:** Application
-- **Interfaces:** CLI, Agent integration, Web
-- **Ecosystems:** Claude Code, Codex, Cursor, OpenClaw, Hermes Agent
+- **Interfaces:** CLI, Agent integration, Web, SDK
+- **Ecosystems:** GitHub Copilot, OpenCode, Pi, LangChain, Claude Code, Codex, Cursor, OpenClaw, Hermes Agent
 - **Best for:** Teams applying common controls to unattended agents
 - **Languages:** TypeScript
 - **License:** MIT with Commons Clause
 - **Lifecycle:** Active
-- **GitHub stars:** 10,554
+- **GitHub stars:** 10,573
 
 **Key features**
 
@@ -179,15 +179,15 @@ A portable Markdown skill and prompt library that compiles durable executor-supe
 An alpha open-source meta-harness and agent runtime that provides a common orchestration layer across coding-agent harnesses and custom agents, with collaborative sessions, sandbox targets, and configurable action and spend policies.
 
 - **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-omnigent-ai--omnigent)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-omnigent-ai--omnigent) | [Agent Harnesses](../topics/agent-harnesses.md#repo-omnigent-ai--omnigent) | [Agent Orchestration](../topics/agent-orchestration.md#repo-omnigent-ai--omnigent) | [Multi Agent](../topics/multi-agent.md#repo-omnigent-ai--omnigent) | [Agent Governance](../topics/agent-governance.md#repo-omnigent-ai--omnigent) | [Sandboxing](../topics/sandboxing.md#repo-omnigent-ai--omnigent) | [Policy Enforcement](../topics/policy-enforcement.md#repo-omnigent-ai--omnigent) | [Self Hosted](../topics/self-hosted.md#repo-omnigent-ai--omnigent)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-omnigent-ai--omnigent) | [Agent Harnesses](../topics/agent-harnesses.md#repo-omnigent-ai--omnigent) | [Agent Orchestration](../topics/agent-orchestration.md#repo-omnigent-ai--omnigent) | [Multi Agent](../topics/multi-agent.md#repo-omnigent-ai--omnigent) | [Agent Governance](../topics/agent-governance.md#repo-omnigent-ai--omnigent) | [Sandboxing](../topics/sandboxing.md#repo-omnigent-ai--omnigent) | [Policy Enforcement](../topics/policy-enforcement.md#repo-omnigent-ai--omnigent) | [Self Hosted](../topics/self-hosted.md#repo-omnigent-ai--omnigent) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-omnigent-ai--omnigent)
 - **Kind:** Framework
-- **Interfaces:** CLI, Web, Desktop
-- **Ecosystems:** Claude Code, Codex, OpenCode, Cursor, Pi, Hermes Agent
+- **Interfaces:** CLI, Web, Desktop, IDE
+- **Ecosystems:** Claude Code, Codex, OpenCode, Cursor, GitHub Copilot, Pi, Hermes Agent
 - **Best for:** Developers who need to mix supported coding-agent harnesses and custom YAML agents; Teams that want shared agent sessions across terminal, browser, phone, or desktop interfaces
 - **Languages:** Python, TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Experimental
-- **GitHub stars:** 11,489
+- **GitHub stars:** 11,858
 
 **Key features**
 
@@ -202,15 +202,15 @@ An alpha open-source meta-harness and agent runtime that provides a common orche
 A self-hosted Node.js server and React control plane for coordinating teams of AI agents around company goals, tasks, budgets, governance, and operational visibility.
 
 - **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-paperclipai--paperclip)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-paperclipai--paperclip) | [Agent Orchestration](../topics/agent-orchestration.md#repo-paperclipai--paperclip) | [Multi Agent](../topics/multi-agent.md#repo-paperclipai--paperclip) | [Agent Governance](../topics/agent-governance.md#repo-paperclipai--paperclip) | [Cost Management](../topics/cost-management.md#repo-paperclipai--paperclip) | [Observability](../topics/observability.md#repo-paperclipai--paperclip) | [Self Hosted](../topics/self-hosted.md#repo-paperclipai--paperclip)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-paperclipai--paperclip) | [Agent Orchestration](../topics/agent-orchestration.md#repo-paperclipai--paperclip) | [Multi Agent](../topics/multi-agent.md#repo-paperclipai--paperclip) | [Agent Governance](../topics/agent-governance.md#repo-paperclipai--paperclip) | [Cost Management](../topics/cost-management.md#repo-paperclipai--paperclip) | [Observability](../topics/observability.md#repo-paperclipai--paperclip) | [Self Hosted](../topics/self-hosted.md#repo-paperclipai--paperclip) | [MCP](../topics/mcp.md#repo-paperclipai--paperclip)
 - **Kind:** Application
-- **Interfaces:** CLI, Web
-- **Ecosystems:** Claude Code, Codex, OpenCode, Cursor, Pi, OpenClaw
+- **Interfaces:** CLI, Web, API, Agent integration
+- **Ecosystems:** Claude Code, Codex, OpenCode, Cursor, Pi, OpenClaw, Gemini CLI, Hermes Agent
 - **Best for:** Teams operating many agent runtimes that need one task and supervision system; Organizations that need cost controls, approvals, auditability, and scheduled agent work
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 115,806
+- **GitHub stars:** 123,004
 
 **Key features**
 
@@ -228,12 +228,12 @@ A software factory framework for versioning and deploying reusable coding-agent 
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-staltz--fabrica) | [Agent Skills](../topics/agent-skills.md#repo-staltz--fabrica) | [Agent Governance](../topics/agent-governance.md#repo-staltz--fabrica) | [MCP](../topics/mcp.md#repo-staltz--fabrica) | [Automation](../topics/automation.md#repo-staltz--fabrica) | [Observability](../topics/observability.md#repo-staltz--fabrica)
 - **Kind:** Framework
 - **Interfaces:** CLI, Web, Desktop, Agent integration
-- **Ecosystems:** Cursor
+- **Ecosystems:** Claude Code, Cursor
 - **Best for:** Teams sharing coding-agent workflows across projects and tools
 - **Languages:** Go
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 32
+- **GitHub stars:** 37
 
 **Key features**
 
@@ -251,12 +251,12 @@ A TypeScript framework for representing LLM-agent control flow as XState machine
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-statelyai--agent) | [Agent Frameworks](../topics/agent-frameworks.md#repo-statelyai--agent) | [Agent Governance](../topics/agent-governance.md#repo-statelyai--agent) | [Policy Enforcement](../topics/policy-enforcement.md#repo-statelyai--agent) | [Multi Provider](../topics/multi-provider.md#repo-statelyai--agent) | [Observability](../topics/observability.md#repo-statelyai--agent) | [Evaluation](../topics/evaluation.md#repo-statelyai--agent) | [Testing](../topics/testing.md#repo-statelyai--agent)
 - **Kind:** Framework
 - **Interfaces:** SDK
-- **Ecosystems:** None established
+- **Ecosystems:** Vercel AI SDK
 - **Best for:** Teams that need inspectable, resumable agent workflows with explicit legal transitions; Developers testing agent control flow independently from live model calls
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Experimental
-- **GitHub stars:** 505
+- **GitHub stars:** 517
 
 **Key features**
 

@@ -40,19 +40,19 @@ import:
     default_branch: main
     description: Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 4075
+    forks: 4181
     homepage: https://deusdata.github.io/codebase-memory-mcp/
     latest_release:
-      tag: v0.12.1
-      published_at: 2026-10-16T23:35:48Z
-      url: https://github.com/DeusData/codebase-memory-mcp/releases/tag/v0.12.1
+      tag: v0.13.0
+      url: https://github.com/DeusData/codebase-memory-mcp/releases/tag/v0.13.0
+      published_at: 2026-12-09T20:37:26Z
     license_spdx: MIT
-    open_issues: 590
+    open_issues: 563
     primary_language: C
-    pushed_at: 2026-11-21T05:43:43Z
-    stars: 49018
+    pushed_at: 2026-12-19T05:53:40Z
+    stars: 50167
     topics:
       - aider
       - ast
@@ -74,7 +74,7 @@ import:
       - sqlite
       - tree-sitter
       - windsurf
-    updated_at: 2026-11-22T12:01:58Z
+    updated_at: 2026-12-19T07:39:41Z
   sources:
     - observed_at: 2026-06-24T11:03:52Z
       relation: starred

@@ -2,21 +2,21 @@
 
 # Local First
 
-[Back to the main catalog](../README.md) | **39 repositories**
+[Back to the main catalog](../README.md) | **40 repositories**
 
 ## Primary categories represented
 
-- [Agent Workspaces](../categories/agent-workspaces.md) (6)
-- [AI Assistants](../categories/ai-assistants.md) (5)
+- [Agent Workspaces](../categories/agent-workspaces.md) (7)
+- [AI Assistants](../categories/ai-assistants.md) (6)
 - [Context and Memory](../categories/context-and-memory.md) (9)
 - [Data and Processing](../categories/data-and-processing.md) (3)
 - [Developer Tooling](../categories/developer-tooling.md) (1)
-- [Document and Media](../categories/document-and-media.md) (1)
+- [Document and Media](../categories/document-and-media.md) (2)
 - [Frontend and UI](../categories/frontend-and-ui.md) (1)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (1)
 - [LLM Observability](../categories/llm-observability.md) (5)
 - [Model Access](../categories/model-access.md) (2)
-- [Productivity and Content](../categories/productivity-and-content.md) (5)
+- [Productivity and Content](../categories/productivity-and-content.md) (3)
 
 <a id="repo-addyosmani--recorder"></a>
 
@@ -24,7 +24,7 @@
 
 A browser-hosted screen and camera recorder that captures a tab, window, or screen locally and downloads recordings as WEBM or optionally converted MP4.
 
-- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-addyosmani--recorder)
+- **Category:** [Document and Media](../categories/document-and-media.md#repo-addyosmani--recorder)
 - **Topics:** [Web](../topics/web.md#repo-addyosmani--recorder) | [Local First](../topics/local-first.md#repo-addyosmani--recorder)
 - **Kind:** Application
 - **Interfaces:** Web
@@ -43,26 +43,26 @@ A browser-hosted screen and camera recorder that captures a tab, window, or scre
 
 <a id="repo-agegr--pi-web"></a>
 
-## [pi-web](https://github.com/agegr/pi-web)
+## [Pi Web](https://github.com/agegr/pi-web)
 
-A local web interface for the pi coding agent that reuses pi sessions and configuration while adding project browsing, Git diffs, worktrees, and model setup.
+Pi Web provides a local browser workspace for the pi coding agent, with desktop launchers for macOS and Windows.
 
 - **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-agegr--pi-web)
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-agegr--pi-web) | [Agent Development Environments](../topics/agent-development-environments.md#repo-agegr--pi-web) | [Git](../topics/git.md#repo-agegr--pi-web) | [Worktrees](../topics/worktrees.md#repo-agegr--pi-web) | [Local First](../topics/local-first.md#repo-agegr--pi-web) | [Multi Provider](../topics/multi-provider.md#repo-agegr--pi-web)
 - **Kind:** Application
-- **Interfaces:** Web
+- **Interfaces:** Web, Desktop, CLI
 - **Ecosystems:** Pi
 - **Best for:** Pi users who prefer a browser workspace over a terminal-only interface; Developers managing pi sessions, files, diffs, and worktrees from one local UI
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 8,361
+- **GitHub stars:** 8,759
 
 **Key features**
 
   - Resumes, branches, exports, and deletes existing pi sessions
+  - References a bounded transcript from another conversation as context
   - Browses project files and renders Git diffs and file previews
-  - Switches Git worktrees and configures providers, models, plugins, and skills
 
 <a id="repo-anomalyco--hex"></a>
 
@@ -73,13 +73,13 @@ A local dictation app that transcribes speech on the device and inserts text int
 - **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-anomalyco--hex)
 - **Topics:** [Speech to Text](../topics/speech-to-text.md#repo-anomalyco--hex) | [Local First](../topics/local-first.md#repo-anomalyco--hex) | [Local Models](../topics/local-models.md#repo-anomalyco--hex) | [MCP](../topics/mcp.md#repo-anomalyco--hex)
 - **Kind:** Application
-- **Interfaces:** Desktop, CLI, Agent integration
-- **Ecosystems:** None established
+- **Interfaces:** Desktop, CLI, Agent integration, SDK
+- **Ecosystems:** OpenCode
 - **Best for:** People dictating across desktop apps without a hosted transcription service
 - **Languages:** Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 10,422
+- **GitHub stars:** 11,138
 
 **Key features**
 
@@ -102,7 +102,7 @@ A JavaScript browser library for persisting vector embeddings in IndexedDB and s
 - **Languages:** JavaScript, WebAssembly
 - **License:** Apache-2.0
 - **Lifecycle:** Unknown
-- **GitHub stars:** 295
+- **GitHub stars:** 298
 
 **Key features**
 
@@ -125,7 +125,7 @@ A local CLI that reads supported coding-agent usage logs and reports token count
 - **Languages:** Rust, TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 19,541
+- **GitHub stars:** 19,961
 
 **Key features**
 
@@ -140,7 +140,7 @@ A local CLI that reads supported coding-agent usage logs and reports token count
 A GPL-3.0 desktop-first AI chat client for Windows, macOS, and Linux that also provides web and mobile clients for conversations with hosted and locally served language-model providers.
 
 - **Category:** [AI Assistants](../categories/ai-assistants.md#repo-chatboxai--chatbox)
-- **Topics:** [Chat UI](../topics/chat-ui.md#repo-chatboxai--chatbox) | [LLMs](../topics/llms.md#repo-chatboxai--chatbox) | [Local First](../topics/local-first.md#repo-chatboxai--chatbox) | [Multi Provider](../topics/multi-provider.md#repo-chatboxai--chatbox)
+- **Topics:** [Chat UI](../topics/chat-ui.md#repo-chatboxai--chatbox) | [Local Models](../topics/local-models.md#repo-chatboxai--chatbox) | [Web Search](../topics/web-search.md#repo-chatboxai--chatbox) | [MCP](../topics/mcp.md#repo-chatboxai--chatbox) | [LLMs](../topics/llms.md#repo-chatboxai--chatbox) | [Local First](../topics/local-first.md#repo-chatboxai--chatbox) | [Multi Provider](../topics/multi-provider.md#repo-chatboxai--chatbox)
 - **Kind:** Application
 - **Interfaces:** Web, Desktop, Mobile
 - **Ecosystems:** Ollama
@@ -148,7 +148,7 @@ A GPL-3.0 desktop-first AI chat client for Windows, macOS, and Linux that also p
 - **Languages:** TypeScript
 - **License:** GPL-3.0
 - **Lifecycle:** Active
-- **GitHub stars:** 42,474
+- **GitHub stars:** 42,814
 
 **Key features**
 
@@ -163,7 +163,7 @@ A GPL-3.0 desktop-first AI chat client for Windows, macOS, and Linux that also p
 An MIT-licensed AI chat application available as a deployable web/PWA client and Tauri desktop application, with local browser storage, hosted and self-hosted model endpoints, and optional MCP support.
 
 - **Category:** [AI Assistants](../categories/ai-assistants.md#repo-chatgptnextweb--nextchat)
-- **Topics:** [Chat UI](../topics/chat-ui.md#repo-chatgptnextweb--nextchat) | [LLMs](../topics/llms.md#repo-chatgptnextweb--nextchat) | [Self Hosted](../topics/self-hosted.md#repo-chatgptnextweb--nextchat) | [Local First](../topics/local-first.md#repo-chatgptnextweb--nextchat) | [MCP](../topics/mcp.md#repo-chatgptnextweb--nextchat)
+- **Topics:** [Chat UI](../topics/chat-ui.md#repo-chatgptnextweb--nextchat) | [Multi Provider](../topics/multi-provider.md#repo-chatgptnextweb--nextchat) | [LLMs](../topics/llms.md#repo-chatgptnextweb--nextchat) | [Self Hosted](../topics/self-hosted.md#repo-chatgptnextweb--nextchat) | [Local First](../topics/local-first.md#repo-chatgptnextweb--nextchat) | [MCP](../topics/mcp.md#repo-chatgptnextweb--nextchat)
 - **Kind:** Application
 - **Interfaces:** Web, Desktop, Mobile
 - **Ecosystems:** None established
@@ -171,7 +171,7 @@ An MIT-licensed AI chat application available as a deployable web/PWA client and
 - **Languages:** TypeScript, Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 88,983
+- **GitHub stars:** 88,973
 
 **Key features**
 
@@ -186,15 +186,15 @@ An MIT-licensed AI chat application available as a deployable web/PWA client and
 An editor extension that turns selected workspace files into structured Markdown prompts for browser chatbots, configured model APIs, or agentic CLIs and helps apply the resulting edits.
 
 - **Category:** [Context and Memory](../categories/context-and-memory.md#repo-codewebchat--cwc)
-- **Topics:** [Code Generation](../topics/code-generation.md#repo-codewebchat--cwc) | [LLMs](../topics/llms.md#repo-codewebchat--cwc) | [Developer Productivity](../topics/developer-productivity.md#repo-codewebchat--cwc) | [Multi Provider](../topics/multi-provider.md#repo-codewebchat--cwc) | [Local First](../topics/local-first.md#repo-codewebchat--cwc)
+- **Topics:** [Code Generation](../topics/code-generation.md#repo-codewebchat--cwc) | [Context Engineering](../topics/context-engineering.md#repo-codewebchat--cwc) | [Codebase Search](../topics/codebase-search.md#repo-codewebchat--cwc) | [LLMs](../topics/llms.md#repo-codewebchat--cwc) | [Developer Productivity](../topics/developer-productivity.md#repo-codewebchat--cwc) | [Multi Provider](../topics/multi-provider.md#repo-codewebchat--cwc) | [Local First](../topics/local-first.md#repo-codewebchat--cwc)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** Web, IDE
-- **Ecosystems:** None established
+- **Ecosystems:** Codex, Claude Code, OpenCode
 - **Best for:** VS Code users who want file-aware prompts for hosted chats or their own model APIs; Developers who want to move selected code context between the editor and web chat tools
 - **Languages:** TypeScript
 - **License:** NOASSERTION
 - **Lifecycle:** Active
-- **GitHub stars:** 1,408
+- **GitHub stars:** 1,409
 
 **Key features**
 
@@ -212,12 +212,12 @@ A local MCP code-intelligence server and CLI that indexes repositories into pers
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-deusdata--codebase-memory-mcp) | [Coding Agents](../topics/coding-agents.md#repo-deusdata--codebase-memory-mcp) | [MCP](../topics/mcp.md#repo-deusdata--codebase-memory-mcp) | [Codebase Indexing](../topics/codebase-indexing.md#repo-deusdata--codebase-memory-mcp) | [Codebase Search](../topics/codebase-search.md#repo-deusdata--codebase-memory-mcp) | [Agent Memory](../topics/agent-memory.md#repo-deusdata--codebase-memory-mcp) | [Local First](../topics/local-first.md#repo-deusdata--codebase-memory-mcp) | [Visualization](../topics/visualization.md#repo-deusdata--codebase-memory-mcp)
 - **Kind:** MCP Server
 - **Interfaces:** CLI, Web, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex, Gemini CLI, OpenCode, Cursor, Hermes Agent, Cline, Pi
 - **Best for:** Giving MCP-compatible coding agents structural repository context; Exploring architecture, call paths, search results, and change impact
 - **Languages:** C, TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 49,018
+- **GitHub stars:** 50,167
 
 **Key features**
 
@@ -240,7 +240,7 @@ An open-source, hand-drawn-style virtual whiteboard for diagrams and wireframes,
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 136,103
+- **GitHub stars:** 137,670
 
 **Key features**
 
@@ -258,18 +258,41 @@ A self-hostable knowledge layer for agents that syncs Markdown brain repositorie
 - **Topics:** [Agent Memory](../topics/agent-memory.md#repo-garrytan--gbrain) | [Agent Skills](../topics/agent-skills.md#repo-garrytan--gbrain) | [MCP](../topics/mcp.md#repo-garrytan--gbrain) | [Search](../topics/search.md#repo-garrytan--gbrain) | [Self Hosted](../topics/self-hosted.md#repo-garrytan--gbrain) | [Local First](../topics/local-first.md#repo-garrytan--gbrain) | [Authentication](../topics/authentication.md#repo-garrytan--gbrain) | [LLMs](../topics/llms.md#repo-garrytan--gbrain)
 - **Kind:** Service
 - **Interfaces:** CLI, Web, Agent integration, API
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex, Hermes Agent, OpenClaw, OpenCode, Cursor
 - **Best for:** Agent users who need persistent, source-linked personal or team memory; Teams willing to operate a Postgres deployment for remote shared access
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 33,388
+- **GitHub stars:** 34,523
 
 **Key features**
 
   - Hybrid vector, keyword, reciprocal-rank, reranker, and graph-aware search
   - Cited answer synthesis with explicit knowledge-gap analysis
   - Markdown brain repository as the system of record with database synchronization
+
+<a id="repo-generalaction--emdash"></a>
+
+## [Emdash Classic](https://github.com/generalaction/emdash)
+
+A local-first desktop environment for running AI coding agents in parallel in isolated Git worktrees, then reviewing and integrating their changes.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-generalaction--emdash)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-generalaction--emdash) | [Local First](../topics/local-first.md#repo-generalaction--emdash) | [Code Review](../topics/code-review.md#repo-generalaction--emdash) | [Pull Requests](../topics/pull-requests.md#repo-generalaction--emdash) | [Coding Agents](../topics/coding-agents.md#repo-generalaction--emdash) | [Parallel Agents](../topics/parallel-agents.md#repo-generalaction--emdash) | [Agent Development Environments](../topics/agent-development-environments.md#repo-generalaction--emdash) | [Automation](../topics/automation.md#repo-generalaction--emdash) | [Git](../topics/git.md#repo-generalaction--emdash) | [Worktrees](../topics/worktrees.md#repo-generalaction--emdash) | [Remote Control](../topics/remote-control.md#repo-generalaction--emdash)
+- **Kind:** Application
+- **Interfaces:** Desktop
+- **Ecosystems:** Claude Code, Codex, OpenCode, GitHub Copilot, Cursor
+- **Best for:** Developers managing several coding-agent tasks across local or SSH-connected projects; Teams that want ticket intake, change review, and pull-request workflows in one desktop app
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 6,385
+
+**Key features**
+
+  - Run several coding agents concurrently without manually managing terminals
+  - Isolate each task in its own Git worktree and branch
+  - Send tickets from issue trackers and project-management tools to an agent
 
 <a id="repo-getagentseal--codeburn"></a>
 
@@ -280,13 +303,13 @@ A local-first CLI and set of dashboards that reads AI coding-tool session data f
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-getagentseal--codeburn)
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-getagentseal--codeburn) | [Local First](../topics/local-first.md#repo-getagentseal--codeburn) | [Observability](../topics/observability.md#repo-getagentseal--codeburn) | [Token Usage](../topics/token-usage.md#repo-getagentseal--codeburn) | [Cost Management](../topics/cost-management.md#repo-getagentseal--codeburn) | [MCP](../topics/mcp.md#repo-getagentseal--codeburn)
 - **Kind:** Application
-- **Interfaces:** CLI, TUI, Web, Desktop, Agent integration
-- **Ecosystems:** Claude Code
+- **Interfaces:** IDE, CLI, TUI, Web, Desktop, Agent integration
+- **Ecosystems:** Codex, Cursor, Cline, GitHub Copilot, Gemini CLI, Hermes Agent, OpenClaw, OpenCode, Pi, Claude Code
 - **Best for:** Developers comparing AI coding-agent spend across local tools and models; Teams seeking local reports and budget-analysis tools without a request proxy
 - **Languages:** TypeScript, Swift
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 11,882
+- **GitHub stars:** 12,139
 
 **Key features**
 
@@ -301,15 +324,15 @@ A local-first CLI and set of dashboards that reads AI coding-tool session data f
 A Python CLI and coding-assistant skill that maps code and selected project materials into a traversable knowledge graph, then supports focused query, path, explanation, report, and visual-graph workflows over that output.
 
 - **Category:** [Context and Memory](../categories/context-and-memory.md#repo-graphify-labs--graphify)
-- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-graphify-labs--graphify) | [Agent Skills](../topics/agent-skills.md#repo-graphify-labs--graphify) | [Codebase Indexing](../topics/codebase-indexing.md#repo-graphify-labs--graphify) | [Codebase Search](../topics/codebase-search.md#repo-graphify-labs--graphify) | [Visualization](../topics/visualization.md#repo-graphify-labs--graphify) | [Local First](../topics/local-first.md#repo-graphify-labs--graphify)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-graphify-labs--graphify) | [MCP](../topics/mcp.md#repo-graphify-labs--graphify) | [Local Models](../topics/local-models.md#repo-graphify-labs--graphify) | [Agent Skills](../topics/agent-skills.md#repo-graphify-labs--graphify) | [Codebase Indexing](../topics/codebase-indexing.md#repo-graphify-labs--graphify) | [Codebase Search](../topics/codebase-search.md#repo-graphify-labs--graphify) | [Visualization](../topics/visualization.md#repo-graphify-labs--graphify) | [Local First](../topics/local-first.md#repo-graphify-labs--graphify)
 - **Kind:** Application
 - **Interfaces:** CLI, Web, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex, OpenCode, Gemini CLI, GitHub Copilot, Cursor, Pi, OpenClaw, Hermes Agent, Ollama
 - **Best for:** Developers orienting coding agents in a medium or large codebase; Teams that need code, schema, and supporting-document relationships in one graph
 - **Languages:** Python
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 151,789
+- **GitHub stars:** 162,574
 
 **Key features**
 
@@ -327,12 +350,12 @@ A local-first context-compression system for LLM applications and coding agents,
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-headroomlabs-ai--headroom) | [LLMs](../topics/llms.md#repo-headroomlabs-ai--headroom) | [Context Engineering](../topics/context-engineering.md#repo-headroomlabs-ai--headroom) | [Token Usage](../topics/token-usage.md#repo-headroomlabs-ai--headroom) | [Agent Memory](../topics/agent-memory.md#repo-headroomlabs-ai--headroom) | [MCP](../topics/mcp.md#repo-headroomlabs-ai--headroom) | [Local First](../topics/local-first.md#repo-headroomlabs-ai--headroom)
 - **Kind:** Framework
 - **Interfaces:** CLI, Agent integration, SDK, API
-- **Ecosystems:** Claude Code, Codex, OpenCode, GitHub Copilot, Cursor, Cline, OpenClaw
+- **Ecosystems:** LangChain, LangGraph, Claude Code, Codex, OpenCode, GitHub Copilot, Cursor, Cline, OpenClaw
 - **Best for:** Coding-agent users who need to reduce tool-output and context size; Application teams that want compression without rewriting their LLM integration
 - **Languages:** Python, TypeScript, Rust
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 80,358
+- **GitHub stars:** 82,300
 
 **Key features**
 
@@ -349,13 +372,13 @@ A local-first workspace where specialist coding agents plan work in specificatio
 - **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-intent-hq--intent)
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-intent-hq--intent) | [Agent Orchestration](../topics/agent-orchestration.md#repo-intent-hq--intent) | [Multi Agent](../topics/multi-agent.md#repo-intent-hq--intent) | [Parallel Agents](../topics/parallel-agents.md#repo-intent-hq--intent) | [Spec Driven Development](../topics/spec-driven-development.md#repo-intent-hq--intent) | [Local First](../topics/local-first.md#repo-intent-hq--intent) | [MCP](../topics/mcp.md#repo-intent-hq--intent)
 - **Kind:** Application
-- **Interfaces:** Web, Desktop, Mobile, API
+- **Interfaces:** Web, Desktop, Mobile, API, Agent integration
 - **Ecosystems:** Claude Code, Codex, OpenCode, Cursor
 - **Best for:** Teams coordinating coding agents across a shared repository
 - **Languages:** Rust, JavaScript, Swift
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 463
+- **GitHub stars:** 522
 
 **Key features**
 
@@ -372,42 +395,19 @@ A local-first, SQLite-backed memory system for AI agents that stores project and
 - **Category:** [Context and Memory](../categories/context-and-memory.md#repo-kitfunso--hippo-memory)
 - **Topics:** [Agent Memory](../topics/agent-memory.md#repo-kitfunso--hippo-memory) | [AI Agents](../topics/ai-agents.md#repo-kitfunso--hippo-memory) | [MCP](../topics/mcp.md#repo-kitfunso--hippo-memory) | [Local First](../topics/local-first.md#repo-kitfunso--hippo-memory) | [Self Hosted](../topics/self-hosted.md#repo-kitfunso--hippo-memory) | [Multi Agent](../topics/multi-agent.md#repo-kitfunso--hippo-memory) | [Open Source](../topics/open-source.md#repo-kitfunso--hippo-memory)
 - **Kind:** Service
-- **Interfaces:** CLI, Web, Agent integration, API
-- **Ecosystems:** Codex, OpenClaw
+- **Interfaces:** CLI, Web, Agent integration, API, SDK
+- **Ecosystems:** Codex, OpenClaw, Claude Code, Cursor, OpenCode, Pi, GitHub Copilot
 - **Best for:** Teams or individuals wanting persistent context across CLI agent tools and projects; Agent workflows that need inspectable local memory, recall, and session handoffs
 - **Languages:** TypeScript, JavaScript, Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 794
+- **GitHub stars:** 809
 
 **Key features**
 
   - Buffer, episodic, and semantic memory layers with consolidation and decay
   - CLI commands for initialization, recall, capture, import, snapshots, and handoffs
   - Stdio MCP server plus HTTP API and an OpenClaw plugin
-
-<a id="repo-mapletechlabs--hazel"></a>
-
-## [Hazel Chat](https://github.com/MapleTechLabs/hazel)
-
-A team chat application with channels and direct messages, a Foldkit web interface, and real-time synchronization from Cloudflare Durable Objects into TanStack DB.
-
-- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-mapletechlabs--hazel)
-- **Topics:** [Chat UI](../topics/chat-ui.md#repo-mapletechlabs--hazel) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-mapletechlabs--hazel) | [Local First](../topics/local-first.md#repo-mapletechlabs--hazel) | [Realtime](../topics/realtime.md#repo-mapletechlabs--hazel)
-- **Kind:** Application
-- **Interfaces:** CLI, Web
-- **Ecosystems:** None established
-- **Best for:** Teams looking for an inspectable, real-time team chat application; Developers studying an Effect and Cloudflare Durable Objects application
-- **Languages:** TypeScript
-- **License:** FSL-1.1-ALv2
-- **Lifecycle:** Active
-- **GitHub stars:** 741
-
-**Key features**
-
-  - Real-time channels and direct messages with presence and typing indicators
-  - Emoji reactions, pinned messages, file attachments, and notifications
-  - Type-safe Effect RPC for client-server communication
 
 <a id="repo-mempalace--mempalace"></a>
 
@@ -416,15 +416,15 @@ A team chat application with channels and direct messages, a Foldkit web interfa
 A local-first, Python-based memory tool that mines project files and AI conversations into verbatim searchable storage, exposes a CLI and MCP server, and organizes scoped memories with pluggable retrieval backends.
 
 - **Category:** [Context and Memory](../categories/context-and-memory.md#repo-mempalace--mempalace)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-mempalace--mempalace) | [Agent Memory](../topics/agent-memory.md#repo-mempalace--mempalace) | [MCP](../topics/mcp.md#repo-mempalace--mempalace) | [Local First](../topics/local-first.md#repo-mempalace--mempalace) | [Self Hosted](../topics/self-hosted.md#repo-mempalace--mempalace) | [Databases](../topics/databases.md#repo-mempalace--mempalace)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-mempalace--mempalace) | [Agent Memory](../topics/agent-memory.md#repo-mempalace--mempalace) | [MCP](../topics/mcp.md#repo-mempalace--mempalace) | [Agent Skills](../topics/agent-skills.md#repo-mempalace--mempalace) | [Local First](../topics/local-first.md#repo-mempalace--mempalace) | [Self Hosted](../topics/self-hosted.md#repo-mempalace--mempalace) | [Databases](../topics/databases.md#repo-mempalace--mempalace)
 - **Kind:** Application
 - **Interfaces:** CLI, Agent integration, SDK
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex, Cursor
 - **Best for:** Retaining and retrieving local coding-agent or conversation context without a required cloud API; Developers who want searchable project and transcript memory with scoped storage boundaries
 - **Languages:** Python, Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 60,655
+- **GitHub stars:** 61,028
 
 **Key features**
 
@@ -447,7 +447,7 @@ A Python memory framework and service for LLM applications and agents that provi
 - **Languages:** Python, TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 12,476
+- **GitHub stars:** 12,672
 
 **Key features**
 
@@ -470,7 +470,7 @@ A local software analysis toolkit exposing application and binary analysis to AI
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 473,417
+- **GitHub stars:** 504,326
 
 **Key features**
 
@@ -493,7 +493,7 @@ A self-hosted browser interface for Hermes Agent that provides chat, session, wo
 - **Languages:** Python, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 19,605
+- **GitHub stars:** 19,866
 
 **Key features**
 
@@ -511,12 +511,12 @@ A collaborative design workspace that uses installed coding agents or OpenDesign
 - **Topics:** [Design Systems](../topics/design-systems.md#repo-nexu-io--open-design) | [Code Generation](../topics/code-generation.md#repo-nexu-io--open-design) | [Coding Agents](../topics/coding-agents.md#repo-nexu-io--open-design) | [MCP](../topics/mcp.md#repo-nexu-io--open-design) | [Local First](../topics/local-first.md#repo-nexu-io--open-design)
 - **Kind:** Application
 - **Interfaces:** CLI, Web, Desktop, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, OpenClaw, Cline, Pi, Hermes Agent
 - **Best for:** Designers and developers prototyping interfaces with a local coding agent or hosted model access; Teams that want reusable DESIGN.md-based brand and design-system inputs
 - **Languages:** TypeScript, JavaScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 108,907
+- **GitHub stars:** 112,764
 
 **Key features**
 
@@ -534,18 +534,41 @@ A desktop application and Python client for downloading and running local large 
 - **Topics:** [LLMs](../topics/llms.md#repo-nomic-ai--gpt4all) | [Local Models](../topics/local-models.md#repo-nomic-ai--gpt4all) | [Chat UI](../topics/chat-ui.md#repo-nomic-ai--gpt4all) | [Self Hosted](../topics/self-hosted.md#repo-nomic-ai--gpt4all) | [Local First](../topics/local-first.md#repo-nomic-ai--gpt4all)
 - **Kind:** Application
 - **Interfaces:** Desktop, SDK, API
-- **Ecosystems:** None established
+- **Ecosystems:** LangChain
 - **Best for:** Private local LLM chat on supported desktop operating systems; Python applications that need to load and generate with local models
 - **Languages:** C++, Python
 - **License:** MIT
 - **Lifecycle:** Unknown
-- **GitHub stars:** 77,328
+- **GitHub stars:** 77,331
 
 **Key features**
 
   - Desktop installers for Windows, Windows ARM, macOS, and Ubuntu
   - Python package for loading a model, starting a chat session, and generating text
   - Local model execution without API calls or a GPU requirement
+
+<a id="repo-openclaw--openclaw"></a>
+
+## [OpenClaw](https://github.com/openclaw/openclaw)
+
+A self-hosted, personal AI assistant with a local-first gateway that connects to existing messaging channels and companion apps across desktop and mobile devices.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-openclaw--openclaw)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-openclaw--openclaw) | [Chat UI](../topics/chat-ui.md#repo-openclaw--openclaw) | [Self Hosted](../topics/self-hosted.md#repo-openclaw--openclaw) | [Automation](../topics/automation.md#repo-openclaw--openclaw) | [Agent Skills](../topics/agent-skills.md#repo-openclaw--openclaw) | [Local Models](../topics/local-models.md#repo-openclaw--openclaw) | [Cross Device](../topics/cross-device.md#repo-openclaw--openclaw) | [Local First](../topics/local-first.md#repo-openclaw--openclaw) | [Open Source](../topics/open-source.md#repo-openclaw--openclaw)
+- **Kind:** Application
+- **Interfaces:** CLI, TUI, Web, Desktop, Mobile
+- **Ecosystems:** OpenClaw, Codex
+- **Best for:** Individuals operating an always-on personal assistant on their own devices; Users who want to interact with one assistant through messaging channels, voice, and a live canvas
+- **Languages:** TypeScript, Kotlin, Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 396,430
+
+**Key features**
+
+  - Connects a personal assistant to messaging channels including WhatsApp, Telegram, Slack, Discord, and Signal
+  - Uses a local-first gateway as the control plane for sessions, channels, tools, and events
+  - Verifies model access and sets up the workspace and gateway during onboarding
 
 <a id="repo-psmux--psnet"></a>
 
@@ -562,7 +585,7 @@ A native Rust TUI network monitor for Windows that combines connection and bandw
 - **Languages:** Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 152
+- **GitHub stars:** 161
 
 **Key features**
 
@@ -577,15 +600,15 @@ A native Rust TUI network monitor for Windows that combines connection and bandw
 An MIT-licensed local compatibility server that signs in with a ChatGPT account and exposes supported Codex models through OpenAI-compatible responses and Ollama-compatible endpoints for other chat and coding tools.
 
 - **Category:** [Model Access](../categories/model-access.md#repo-raybytes--chatmock)
-- **Topics:** [LLMs](../topics/llms.md#repo-raybytes--chatmock) | [Tool Use](../topics/tool-use.md#repo-raybytes--chatmock) | [Web Search](../topics/web-search.md#repo-raybytes--chatmock) | [Self Hosted](../topics/self-hosted.md#repo-raybytes--chatmock) | [Local First](../topics/local-first.md#repo-raybytes--chatmock) | [Open Source](../topics/open-source.md#repo-raybytes--chatmock)
+- **Topics:** [LLMs](../topics/llms.md#repo-raybytes--chatmock) | [Tool Use](../topics/tool-use.md#repo-raybytes--chatmock) | [Multimodal](../topics/multimodal.md#repo-raybytes--chatmock) | [Web Search](../topics/web-search.md#repo-raybytes--chatmock) | [Self Hosted](../topics/self-hosted.md#repo-raybytes--chatmock) | [Local First](../topics/local-first.md#repo-raybytes--chatmock) | [Open Source](../topics/open-source.md#repo-raybytes--chatmock)
 - **Kind:** Service
 - **Interfaces:** CLI, Desktop, API
-- **Ecosystems:** None established
+- **Ecosystems:** Codex
 - **Best for:** Developers connecting compatible local clients to their ChatGPT account; Tools that accept OpenAI-compatible or Ollama-compatible model endpoints
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 1,566
+- **GitHub stars:** 1,565
 
 **Key features**
 
@@ -608,7 +631,7 @@ A local PDF and document parsing library and CLI that performs spatial text extr
 - **Languages:** Rust, TypeScript, Python
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 13,076
+- **GitHub stars:** 13,753
 
 **Key features**
 
@@ -626,12 +649,12 @@ A local API proxy and dashboard connecting coding clients to Anthropic Claude th
 - **Topics:** [LLMs](../topics/llms.md#repo-rynfar--meridian) | [LLM Gateways](../topics/llm-gateways.md#repo-rynfar--meridian) | [API Development](../topics/api-development.md#repo-rynfar--meridian) | [Local First](../topics/local-first.md#repo-rynfar--meridian) | [Observability](../topics/observability.md#repo-rynfar--meridian) | [Self Hosted](../topics/self-hosted.md#repo-rynfar--meridian)
 - **Kind:** Service
 - **Interfaces:** CLI, Web, Desktop, API
-- **Ecosystems:** None established
+- **Ecosystems:** Pi, OpenCode
 - **Best for:** Connecting compatible coding clients to a signed-in Claude environment or trying the Antigravity preview; Running local, concurrent Claude-backed coding-agent sessions through a common endpoint
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 2,213
+- **GitHub stars:** 2,238
 
 **Key features**
 
@@ -648,13 +671,13 @@ A local-first personal assistant with a Python agent loop, SQLite memory and eve
 - **Category:** [AI Assistants](../categories/ai-assistants.md#repo-shenseanchen--waku-agent)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-shenseanchen--waku-agent) | [Agent Harnesses](../topics/agent-harnesses.md#repo-shenseanchen--waku-agent) | [Agent Memory](../topics/agent-memory.md#repo-shenseanchen--waku-agent) | [Local First](../topics/local-first.md#repo-shenseanchen--waku-agent) | [Evaluation](../topics/evaluation.md#repo-shenseanchen--waku-agent) | [Automation](../topics/automation.md#repo-shenseanchen--waku-agent)
 - **Kind:** Application
-- **Interfaces:** CLI
-- **Ecosystems:** None established
+- **Interfaces:** CLI, Web, Agent integration
+- **Ecosystems:** Claude Code, Codex
 - **Best for:** Developers customizing a personal assistant and inspecting what it remembers
 - **Languages:** Python
 - **License:** MIT core with hosted and brand exceptions
 - **Lifecycle:** Active
-- **GitHub stars:** 2,435
+- **GitHub stars:** 2,489
 
 **Key features**
 
@@ -677,7 +700,7 @@ A local-first orchestrator that runs parallel coding agents in isolated Git work
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 282
+- **GitHub stars:** 300
 
 **Key features**
 
@@ -694,19 +717,19 @@ A privacy-first personal knowledge-management application with a block-based Mar
 - **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-siyuan-note--siyuan)
 - **Topics:** [Self Hosted](../topics/self-hosted.md#repo-siyuan-note--siyuan) | [Local First](../topics/local-first.md#repo-siyuan-note--siyuan) | [Search](../topics/search.md#repo-siyuan-note--siyuan) | [Open Source](../topics/open-source.md#repo-siyuan-note--siyuan)
 - **Kind:** Application
-- **Interfaces:** CLI, Web, Desktop, Mobile
+- **Interfaces:** API, CLI, Web, Desktop, Mobile
 - **Ecosystems:** None established
 - **Best for:** Individuals who want a block-oriented personal knowledge base; Self-hosters who want local workspace data with a browser interface
 - **Languages:** TypeScript, Go
 - **License:** AGPL-3.0
 - **Lifecycle:** Active
-- **GitHub stars:** 47,338
+- **GitHub stars:** 47,743
 
 **Key features**
 
   - Block references, two-way links, custom attributes, and embedded SQL queries
   - Markdown WYSIWYG editing, large-document editing, and outline views
-  - Full-text and asset-content search through the built-in CLI
+  - Full-text and asset-content search through the built-in CLI (excluding encrypted notebooks)
 
 <a id="repo-spacering-net--codeg"></a>
 
@@ -715,15 +738,15 @@ A privacy-first personal knowledge-management application with a block-based Mar
 A local-first multi-agent coding workspace that aggregates sessions from many coding-agent CLIs and adds collaboration, Git worktrees, MCP and skill management, automation, and desktop, browser-server, or Docker deployment.
 
 - **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-spacering-net--codeg)
-- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-spacering-net--codeg) | [Agent Development Environments](../topics/agent-development-environments.md#repo-spacering-net--codeg) | [Multi Agent](../topics/multi-agent.md#repo-spacering-net--codeg) | [Git](../topics/git.md#repo-spacering-net--codeg) | [Worktrees](../topics/worktrees.md#repo-spacering-net--codeg) | [MCP](../topics/mcp.md#repo-spacering-net--codeg) | [Agent Skills](../topics/agent-skills.md#repo-spacering-net--codeg) | [Automation](../topics/automation.md#repo-spacering-net--codeg) | [Self Hosted](../topics/self-hosted.md#repo-spacering-net--codeg) | [Local First](../topics/local-first.md#repo-spacering-net--codeg)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-spacering-net--codeg) | [Parallel Agents](../topics/parallel-agents.md#repo-spacering-net--codeg) | [Agent Protocols](../topics/agent-protocols.md#repo-spacering-net--codeg) | [Agent Development Environments](../topics/agent-development-environments.md#repo-spacering-net--codeg) | [Multi Agent](../topics/multi-agent.md#repo-spacering-net--codeg) | [Git](../topics/git.md#repo-spacering-net--codeg) | [Worktrees](../topics/worktrees.md#repo-spacering-net--codeg) | [MCP](../topics/mcp.md#repo-spacering-net--codeg) | [Agent Skills](../topics/agent-skills.md#repo-spacering-net--codeg) | [Automation](../topics/automation.md#repo-spacering-net--codeg) | [Self Hosted](../topics/self-hosted.md#repo-spacering-net--codeg) | [Local First](../topics/local-first.md#repo-spacering-net--codeg)
 - **Kind:** Application
-- **Interfaces:** Web, Desktop, Mobile, Agent integration
+- **Interfaces:** CLI, Web, Desktop, Mobile, Agent integration
 - **Ecosystems:** Claude Code, Codex, OpenCode, Gemini CLI, Cursor, Cline, Pi, OpenClaw, Hermes Agent
 - **Best for:** Developers coordinating sessions from several local coding agents in one workspace; Teams that need a self-hosted browser workspace or desktop interface for agent-assisted Git work
 - **Languages:** TypeScript, Rust
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 4,566
+- **GitHub stars:** 5,032
 
 **Key features**
 
@@ -735,18 +758,18 @@ A local-first multi-agent coding workspace that aggregates sessions from many co
 
 ## [SuperBased Observer](https://github.com/superbasedapp/observer)
 
-A local-first observability and cost-attribution tool for AI coding activity, with a CLI, dashboard, provider proxy, MCP server, terminals, and optional team rollups.
+A local-first observability and cost-attribution tool for AI coding activity, with a CLI, dashboard, provider proxy, MCP server, terminals, and action guardrails.
 
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-superbasedapp--observer)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-superbasedapp--observer) | [Coding Agents](../topics/coding-agents.md#repo-superbasedapp--observer) | [Observability](../topics/observability.md#repo-superbasedapp--observer) | [Tracing](../topics/tracing.md#repo-superbasedapp--observer) | [Token Usage](../topics/token-usage.md#repo-superbasedapp--observer) | [Cost Management](../topics/cost-management.md#repo-superbasedapp--observer) | [Local First](../topics/local-first.md#repo-superbasedapp--observer) | [MCP](../topics/mcp.md#repo-superbasedapp--observer)
 - **Kind:** Application
-- **Interfaces:** CLI, Web, Agent integration, API
-- **Ecosystems:** None established
-- **Best for:** Developers reconciling token use and cost across many AI coding tools; Teams that want local capture before selectively enabling shared observability
+- **Interfaces:** IDE, CLI, Web, Agent integration, API
+- **Ecosystems:** Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, Cline, OpenCode, OpenClaw, Pi, Hermes Agent
+- **Best for:** Developers reconciling token use and cost across many AI coding tools; Teams inspecting agent actions and enforcing custom rules
 - **Languages:** Go, TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 62
+- **GitHub stars:** 76
 
 **Key features**
 
@@ -763,13 +786,13 @@ A persistent-memory plugin for coding agents that captures session activity, cre
 - **Category:** [Context and Memory](../categories/context-and-memory.md#repo-thedotmack--claude-mem)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-thedotmack--claude-mem) | [Agent Memory](../topics/agent-memory.md#repo-thedotmack--claude-mem) | [Coding Agents](../topics/coding-agents.md#repo-thedotmack--claude-mem) | [Context Engineering](../topics/context-engineering.md#repo-thedotmack--claude-mem) | [MCP](../topics/mcp.md#repo-thedotmack--claude-mem) | [Local First](../topics/local-first.md#repo-thedotmack--claude-mem) | [Search](../topics/search.md#repo-thedotmack--claude-mem) | [Developer Productivity](../topics/developer-productivity.md#repo-thedotmack--claude-mem)
 - **Kind:** Skill Or Plugin
-- **Interfaces:** CLI, Web, Agent integration, API
-- **Ecosystems:** Claude Code, OpenClaw
+- **Interfaces:** SDK, CLI, Web, Agent integration, API
+- **Ecosystems:** Claude Code, OpenClaw, Codex, OpenCode, Cursor, Pi, GitHub Copilot
 - **Best for:** Coding-agent users who want searchable continuity across sessions with a supported host; Supported coding-agent users who need local project-memory retrieval
 - **Languages:** TypeScript, JavaScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 118,943
+- **GitHub stars:** 123,392
 
 **Key features**
 
@@ -786,13 +809,13 @@ A local-first application that wraps supported coding-agent CLIs, persists their
 - **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-tiann--hapi)
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-tiann--hapi) | [Remote Control](../topics/remote-control.md#repo-tiann--hapi) | [Cross Device](../topics/cross-device.md#repo-tiann--hapi) | [Local First](../topics/local-first.md#repo-tiann--hapi) | [Self Hosted](../topics/self-hosted.md#repo-tiann--hapi) | [MCP](../topics/mcp.md#repo-tiann--hapi) | [Developer Productivity](../topics/developer-productivity.md#repo-tiann--hapi)
 - **Kind:** Application
-- **Interfaces:** CLI, Web, Mobile
-- **Ecosystems:** Claude Code, Codex, OpenCode, Cursor
+- **Interfaces:** Agent integration, CLI, Web, Mobile
+- **Ecosystems:** Claude Code, Codex, OpenCode, Cursor, Pi, GitHub Copilot
 - **Best for:** Developers who need to continue or supervise local coding-agent sessions from another device; Teams or individuals willing to run a local or self-hosted hub for remote session access
 - **Languages:** TypeScript
 - **License:** AGPL-3.0-only
 - **Lifecycle:** Active
-- **GitHub stars:** 5,442
+- **GitHub stars:** 5,657
 
 **Key features**
 
@@ -807,20 +830,20 @@ A local-first application that wraps supported coding-agent CLIs, persists their
 An early-beta agent harness for desktop, terminal, headless, and embedded Rust use, with persistent memory, workflow graphs, tools, and integrations.
 
 - **Category:** [AI Assistants](../categories/ai-assistants.md#repo-tinyhumansai--openhuman)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-tinyhumansai--openhuman) | [Agent Harnesses](../topics/agent-harnesses.md#repo-tinyhumansai--openhuman) | [Agent Memory](../topics/agent-memory.md#repo-tinyhumansai--openhuman) | [Agent Orchestration](../topics/agent-orchestration.md#repo-tinyhumansai--openhuman) | [Multi Agent](../topics/multi-agent.md#repo-tinyhumansai--openhuman) | [LLMs](../topics/llms.md#repo-tinyhumansai--openhuman) | [MCP](../topics/mcp.md#repo-tinyhumansai--openhuman) | [Local First](../topics/local-first.md#repo-tinyhumansai--openhuman) | [Automation](../topics/automation.md#repo-tinyhumansai--openhuman)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-tinyhumansai--openhuman) | [Local Models](../topics/local-models.md#repo-tinyhumansai--openhuman) | [Multi Provider](../topics/multi-provider.md#repo-tinyhumansai--openhuman) | [Agent Harnesses](../topics/agent-harnesses.md#repo-tinyhumansai--openhuman) | [Agent Memory](../topics/agent-memory.md#repo-tinyhumansai--openhuman) | [Agent Orchestration](../topics/agent-orchestration.md#repo-tinyhumansai--openhuman) | [Multi Agent](../topics/multi-agent.md#repo-tinyhumansai--openhuman) | [LLMs](../topics/llms.md#repo-tinyhumansai--openhuman) | [MCP](../topics/mcp.md#repo-tinyhumansai--openhuman) | [Local First](../topics/local-first.md#repo-tinyhumansai--openhuman) | [Automation](../topics/automation.md#repo-tinyhumansai--openhuman)
 - **Kind:** Application
 - **Interfaces:** TUI, Desktop, SDK, API
-- **Ecosystems:** None established
+- **Ecosystems:** Ollama
 - **Best for:** Individuals who want a local desktop agent with durable personal context; Users who want to review agent-proposed workflows and multi-agent runs
 - **Languages:** Rust, TypeScript, JavaScript
 - **License:** GPL-3.0
 - **Lifecycle:** Experimental
-- **GitHub stars:** 42,805
+- **GitHub stars:** 43,231
 
 **Key features**
 
   - Recalls relevant context from files, repositories, feeds, and apps through a configurable memory engine
-  - Runs checkpointed agent workflows and provides a Rust API for embedding agents
+  - Embeds a Rust agent runtime directly in an application without a separate daemon
   - Runs durable workflow graphs with cron, event, or manual triggers and approval steps
 
 <a id="repo-tma1-ai--tma1"></a>
@@ -830,10 +853,10 @@ An early-beta agent harness for desktop, terminal, headless, and embedded Rust u
 A local-first observability service for LLM agents that records their activity, presents it in a dashboard, and returns operational context through hooks and MCP.
 
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-tma1-ai--tma1)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-tma1-ai--tma1) | [Coding Agents](../topics/coding-agents.md#repo-tma1-ai--tma1) | [Observability](../topics/observability.md#repo-tma1-ai--tma1) | [Tracing](../topics/tracing.md#repo-tma1-ai--tma1) | [MCP](../topics/mcp.md#repo-tma1-ai--tma1) | [Local First](../topics/local-first.md#repo-tma1-ai--tma1) | [Self Hosted](../topics/self-hosted.md#repo-tma1-ai--tma1) | [Developer Productivity](../topics/developer-productivity.md#repo-tma1-ai--tma1)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-tma1-ai--tma1) | [Token Usage](../topics/token-usage.md#repo-tma1-ai--tma1) | [Coding Agents](../topics/coding-agents.md#repo-tma1-ai--tma1) | [Observability](../topics/observability.md#repo-tma1-ai--tma1) | [Tracing](../topics/tracing.md#repo-tma1-ai--tma1) | [MCP](../topics/mcp.md#repo-tma1-ai--tma1) | [Local First](../topics/local-first.md#repo-tma1-ai--tma1) | [Self Hosted](../topics/self-hosted.md#repo-tma1-ai--tma1) | [Developer Productivity](../topics/developer-productivity.md#repo-tma1-ai--tma1)
 - **Kind:** Application
 - **Interfaces:** CLI, Web, Agent integration, API
-- **Ecosystems:** Claude Code, Codex, GitHub Copilot
+- **Ecosystems:** Claude Code, Codex, GitHub Copilot, OpenCode
 - **Best for:** Developers running Claude Code or Codex who want local agent-loop visibility; Teams or individuals who want failures and session context fed back to coding agents
 - **Languages:** Go, JavaScript
 - **License:** Apache-2.0
@@ -861,7 +884,7 @@ An embedded Rust SQL database with a SQLite-compatible frontend and an experimen
 - **Languages:** Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 25,536
+- **GitHub stars:** 25,617
 
 **Key features**
 
@@ -876,15 +899,15 @@ An embedded Rust SQL database with a SQLite-compatible frontend and an experimen
 A local dashboard that reads supported AI-agent session logs to show token use, costs, tool calls, reasoning traces, budgets, and project analytics.
 
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-vasihemanth--tokentelemetry)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-vasihemanth--tokentelemetry) | [Observability](../topics/observability.md#repo-vasihemanth--tokentelemetry) | [Token Usage](../topics/token-usage.md#repo-vasihemanth--tokentelemetry) | [Cost Management](../topics/cost-management.md#repo-vasihemanth--tokentelemetry) | [Local First](../topics/local-first.md#repo-vasihemanth--tokentelemetry) | [Self Hosted](../topics/self-hosted.md#repo-vasihemanth--tokentelemetry)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-vasihemanth--tokentelemetry) | [Tracing](../topics/tracing.md#repo-vasihemanth--tokentelemetry) | [Observability](../topics/observability.md#repo-vasihemanth--tokentelemetry) | [Token Usage](../topics/token-usage.md#repo-vasihemanth--tokentelemetry) | [Cost Management](../topics/cost-management.md#repo-vasihemanth--tokentelemetry) | [Local First](../topics/local-first.md#repo-vasihemanth--tokentelemetry) | [Self Hosted](../topics/self-hosted.md#repo-vasihemanth--tokentelemetry)
 - **Kind:** Application
 - **Interfaces:** CLI, Web, API
-- **Ecosystems:** Hermes Agent
+- **Ecosystems:** Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, OpenCode, Cline, Pi, Hermes Agent
 - **Best for:** Developers comparing token use and costs across local coding-agent sessions; Teams needing a local, read-only view of supported AI-agent activity
 - **Languages:** Python, TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 387
+- **GitHub stars:** 394
 
 **Key features**
 
@@ -907,7 +930,7 @@ A high-performance CRDT framework with shared data types for building collaborat
 - **Languages:** JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 23,096
+- **GitHub stars:** 23,202
 
 **Key features**
 

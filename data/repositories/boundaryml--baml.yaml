@@ -42,26 +42,26 @@ import:
     default_branch: canary
     description: The programming language for agents
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 524
+    forks: 534
     homepage: https://boundaryml.com/explore
     latest_release:
       tag: baml-language-0.26.1-nightly.20261120.a
       published_at: 2026-11-21T09:09:15Z
       url: https://github.com/BoundaryML/baml/releases/tag/baml-language-0.26.1-nightly.20261120.a
     license_spdx: Apache-2.0
-    open_issues: 362
+    open_issues: 493
     primary_language: Rust
-    pushed_at: 2026-11-21T09:09:15Z
-    stars: 9531
+    pushed_at: 2026-12-19T05:59:21Z
+    stars: 9702
     topics:
       - boundaryml
       - guardrails
       - llm
       - programming-language
       - structured-data
-    updated_at: 2026-11-22T08:47:51Z
+    updated_at: 2026-12-19T08:49:39Z
   sources:
     - observed_at: 2026-07-20T18:31:05Z
       relation: starred

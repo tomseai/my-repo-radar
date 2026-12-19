@@ -14,7 +14,13 @@ classification:
     - web
     - automation
     - generative-ui
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
+    - opencode
+    - cursor
+    - gemini-cli
+    - github-copilot
 project:
   name: Hyperframes
   kind: framework
@@ -26,15 +32,18 @@ project:
 key_features:
   - Renders HTML, CSS, media, and seekable animations to MP4 deterministically
   - Provides init, preview, and render commands plus SDK and studio workflows
+  - Studio offers a downloadable video editor with agent-assisted editing
   - Bundles reusable agent skills for common video-production tasks
   - Supports local rendering and optional cloud or Lambda execution
 usage:
   interfaces:
     - cli
     - web
+    - desktop
     - agent-integration
     - sdk
   installation:
+    - Studio desktop download
     - npx hyperframes init
     - npm package
   setup: moderate
@@ -52,16 +61,16 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.9.80
-  latest_release_at: 2026-11-22
+  latest_release: v0.10.50
+  latest_release_at: 2026-12-19
 strengths:
   - Uses standard web primitives while keeping frame output deterministic
   - Gives both humans and agents reusable local and hosted rendering paths
 caveats:
-  - Local workflows require Node.js 22 or newer and FFmpeg
+  - Local CLI rendering requires FFmpeg and a supported Node.js version; check the minimum for the installed release
   - Cloud rendering and some hosted workflows introduce separate service dependencies and costs
 sources:
   - https://raw.githubusercontent.com/heygen-com/hyperframes/679a5a7e0b8d6ecc75ac79c3780d814b0d2bb40d/README.md
   - https://raw.githubusercontent.com/heygen-com/hyperframes/679a5a7e0b8d6ecc75ac79c3780d814b0d2bb40d/LICENSE
   - https://github.com/heygen-com/hyperframes/releases.atom
-  - https://github.com/heygen-com/hyperframes/releases/tag/v0.9.80
+  - https://github.com/heygen-com/hyperframes/releases/tag/v0.10.50

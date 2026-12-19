@@ -6,17 +6,16 @@
 
 ## Primary categories represented
 
-- [Backend and Services](../categories/backend-and-services.md) (1)
-- [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (6)
+- [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (7)
 
 <a id="repo-alchemy-run--alchemy"></a>
 
 ## [Alchemy](https://github.com/alchemy-run/alchemy)
 
-A TypeScript infrastructure-as-code framework built on Effect that combines cloud resources and application logic in one type-safe executable program.
+Alchemy is a TypeScript framework built on Effect that combines cloud infrastructure, verifiable domain models and AI processes.
 
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-alchemy-run--alchemy)
-- **Topics:** [Cloud](../topics/cloud.md#repo-alchemy-run--alchemy) | [Deployment](../topics/deployment.md#repo-alchemy-run--alchemy) | [DevOps](../topics/devops.md#repo-alchemy-run--alchemy) | [Automation](../topics/automation.md#repo-alchemy-run--alchemy) | [Developer Productivity](../topics/developer-productivity.md#repo-alchemy-run--alchemy)
+- **Topics:** [Cloud](../topics/cloud.md#repo-alchemy-run--alchemy) | [Deployment](../topics/deployment.md#repo-alchemy-run--alchemy) | [Formal Verification](../topics/formal-verification.md#repo-alchemy-run--alchemy) | [Testing](../topics/testing.md#repo-alchemy-run--alchemy) | [DevOps](../topics/devops.md#repo-alchemy-run--alchemy) | [Automation](../topics/automation.md#repo-alchemy-run--alchemy) | [Developer Productivity](../topics/developer-productivity.md#repo-alchemy-run--alchemy)
 - **Kind:** Framework
 - **Interfaces:** CLI, SDK
 - **Ecosystems:** None established
@@ -24,36 +23,36 @@ A TypeScript infrastructure-as-code framework built on Effect that combines clou
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Experimental
-- **GitHub stars:** 2,041
+- **GitHub stars:** 2,449
 
 **Key features**
 
-  - Models infrastructure resources and application logic in one Effect program
-  - Provides typed bindings, errors, planning, deployment, and local development
-  - Supports AWS services, Cloudflare resources, IAM, SDKs, and smoke tests
+  - Defines domain commands, events and rules alongside infrastructure in TypeScript
+  - Tests scenarios in memory and checks invariants with counterexample search
+  - Describes AI processes in terms of permitted queries and commands
 
 <a id="repo-encoredev--encore"></a>
 
 ## [Encore](https://github.com/encoredev/encore)
 
-A Go and TypeScript backend framework with local infrastructure orchestration and an optional managed cloud deployment platform.
+A Cloud SDK and CLI for declaring infrastructure in backend code, running it locally and optionally provisioning it in your own AWS or Google Cloud account.
 
-- **Category:** [Backend and Services](../categories/backend-and-services.md#repo-encoredev--encore)
-- **Topics:** [Backend Development](../topics/backend-development.md#repo-encoredev--encore) | [API Development](../topics/api-development.md#repo-encoredev--encore) | [Cloud](../topics/cloud.md#repo-encoredev--encore) | [Deployment](../topics/deployment.md#repo-encoredev--encore) | [Observability](../topics/observability.md#repo-encoredev--encore)
+- **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-encoredev--encore)
+- **Topics:** [Backend Development](../topics/backend-development.md#repo-encoredev--encore) | [Cloud](../topics/cloud.md#repo-encoredev--encore) | [Deployment](../topics/deployment.md#repo-encoredev--encore) | [DevOps](../topics/devops.md#repo-encoredev--encore) | [Observability](../topics/observability.md#repo-encoredev--encore) | [Testing](../topics/testing.md#repo-encoredev--encore) | [MCP](../topics/mcp.md#repo-encoredev--encore) | [Agent Skills](../topics/agent-skills.md#repo-encoredev--encore)
 - **Kind:** Framework
 - **Interfaces:** CLI, Web, Agent integration, SDK
-- **Ecosystems:** None established
-- **Best for:** Teams building backend services with consistent local and cloud infrastructure
-- **Languages:** Go, TypeScript, Rust
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Teams managing infrastructure for distributed backend services
+- **Languages:** Go, TypeScript, Python, Rust
 - **License:** MPL-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 12,733
+- **GitHub stars:** 12,861
 
 **Key features**
 
-  - Declare services, databases, messaging, storage, and other infrastructure in application code
-  - Run local infrastructure with a dashboard and distributed traces
-  - Provision and deploy to AWS or Google Cloud through the optional platform
+  - Declare resources such as PostgreSQL, queues, Redis and object storage alongside application code
+  - Mix TypeScript, Go, Python and Rust services and keep existing HTTP frameworks
+  - Run local services and native test suites with isolated infrastructure for each test run
 
 <a id="repo-kestra-io--kestra"></a>
 
@@ -62,15 +61,15 @@ A Go and TypeScript backend framework with local infrastructure orchestration an
 An open-source, event-driven orchestration platform for declarative YAML workflows across data, AI, infrastructure, and process automation, with a web UI, APIs, scheduling, event triggers, and a plugin ecosystem.
 
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-kestra-io--kestra)
-- **Topics:** [Automation](../topics/automation.md#repo-kestra-io--kestra) | [DevOps](../topics/devops.md#repo-kestra-io--kestra) | [Cloud](../topics/cloud.md#repo-kestra-io--kestra) | [Self Hosted](../topics/self-hosted.md#repo-kestra-io--kestra) | [Deployment](../topics/deployment.md#repo-kestra-io--kestra) | [Containers](../topics/containers.md#repo-kestra-io--kestra) | [Observability](../topics/observability.md#repo-kestra-io--kestra)
+- **Topics:** [Automation](../topics/automation.md#repo-kestra-io--kestra) | [DevOps](../topics/devops.md#repo-kestra-io--kestra) | [Cloud](../topics/cloud.md#repo-kestra-io--kestra) | [Self Hosted](../topics/self-hosted.md#repo-kestra-io--kestra) | [Deployment](../topics/deployment.md#repo-kestra-io--kestra) | [Containers](../topics/containers.md#repo-kestra-io--kestra) | [Observability](../topics/observability.md#repo-kestra-io--kestra) | [MCP](../topics/mcp.md#repo-kestra-io--kestra)
 - **Kind:** Service
-- **Interfaces:** CLI, Web, API
+- **Interfaces:** CLI, Web, API, Agent integration
 - **Ecosystems:** None established
 - **Best for:** Teams operating scheduled or event-driven data, infrastructure, or AI workflows; Developers who want workflows defined as code but editable and observable in a UI
 - **Languages:** Java
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 30,310
+- **GitHub stars:** 30,551
 
 **Key features**
 
@@ -87,13 +86,13 @@ A multi-language, code-first toolchain for defining, running, observing, and dep
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-microsoft--aspire)
 - **Topics:** [Observability](../topics/observability.md#repo-microsoft--aspire) | [Deployment](../topics/deployment.md#repo-microsoft--aspire) | [Cloud](../topics/cloud.md#repo-microsoft--aspire) | [Containers](../topics/containers.md#repo-microsoft--aspire) | [Developer Productivity](../topics/developer-productivity.md#repo-microsoft--aspire)
 - **Kind:** Framework
-- **Interfaces:** CLI, Web, IDE
+- **Interfaces:** CLI, Web, IDE, SDK
 - **Ecosystems:** None established
 - **Best for:** Teams developing distributed applications with services and dependent resources; Workflows that need local orchestration and OpenTelemetry-based observability
 - **Languages:** C#, TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 6,445
+- **GitHub stars:** 6,497
 
 **Key features**
 
@@ -116,7 +115,7 @@ A hosted developer integration platform for building event-driven workflows with
 - **Languages:** JavaScript, TypeScript, Python, Go, Bash
 - **License:** Pipedream Source Available License Version 1.0
 - **Lifecycle:** Active
-- **GitHub stars:** 11,796
+- **GitHub stars:** 11,815
 
 **Key features**
 
@@ -131,7 +130,7 @@ A hosted developer integration platform for building event-driven workflows with
 An open-source durable execution platform for TypeScript AI agents and workflows, available as a managed cloud service or a self-hosted deployment.
 
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-triggerdotdev--trigger.dev)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-triggerdotdev--trigger.dev) | [Automation](../topics/automation.md#repo-triggerdotdev--trigger.dev) | [Deployment](../topics/deployment.md#repo-triggerdotdev--trigger.dev) | [Cloud](../topics/cloud.md#repo-triggerdotdev--trigger.dev) | [Self Hosted](../topics/self-hosted.md#repo-triggerdotdev--trigger.dev) | [Observability](../topics/observability.md#repo-triggerdotdev--trigger.dev) | [Tracing](../topics/tracing.md#repo-triggerdotdev--trigger.dev) | [Realtime](../topics/realtime.md#repo-triggerdotdev--trigger.dev) | [API Development](../topics/api-development.md#repo-triggerdotdev--trigger.dev)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-triggerdotdev--trigger.dev) | [MCP](../topics/mcp.md#repo-triggerdotdev--trigger.dev) | [Automation](../topics/automation.md#repo-triggerdotdev--trigger.dev) | [Deployment](../topics/deployment.md#repo-triggerdotdev--trigger.dev) | [Cloud](../topics/cloud.md#repo-triggerdotdev--trigger.dev) | [Self Hosted](../topics/self-hosted.md#repo-triggerdotdev--trigger.dev) | [Observability](../topics/observability.md#repo-triggerdotdev--trigger.dev) | [Tracing](../topics/tracing.md#repo-triggerdotdev--trigger.dev) | [Realtime](../topics/realtime.md#repo-triggerdotdev--trigger.dev) | [API Development](../topics/api-development.md#repo-triggerdotdev--trigger.dev)
 - **Kind:** Service
 - **Interfaces:** CLI, Web, Agent integration, SDK
 - **Ecosystems:** Vercel AI SDK
@@ -139,7 +138,7 @@ An open-source durable execution platform for TypeScript AI agents and workflows
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 16,802
+- **GitHub stars:** 16,983
 
 **Key features**
 
@@ -154,18 +153,18 @@ An open-source durable execution platform for TypeScript AI agents and workflows
 A Vite-based SDK and deployment toolkit for building full-stack applications on Cloudflare Workers with resource provisioning and rollback support.
 
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-voidzero-dev--void)
-- **Topics:** [Deployment](../topics/deployment.md#repo-voidzero-dev--void) | [Cloud](../topics/cloud.md#repo-voidzero-dev--void) | [Backend Development](../topics/backend-development.md#repo-voidzero-dev--void) | [Frontend Development](../topics/frontend-development.md#repo-voidzero-dev--void) | [DevOps](../topics/devops.md#repo-voidzero-dev--void)
+- **Topics:** [Deployment](../topics/deployment.md#repo-voidzero-dev--void) | [Agent Skills](../topics/agent-skills.md#repo-voidzero-dev--void) | [Cloud](../topics/cloud.md#repo-voidzero-dev--void) | [Backend Development](../topics/backend-development.md#repo-voidzero-dev--void) | [Frontend Development](../topics/frontend-development.md#repo-voidzero-dev--void) | [DevOps](../topics/devops.md#repo-voidzero-dev--void)
 - **Kind:** Framework
-- **Interfaces:** CLI, SDK, Web
+- **Interfaces:** Agent integration, CLI, SDK, Web
 - **Ecosystems:** None established
 - **Best for:** Teams deploying typed web applications and managing shared Cloudflare environments
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 770
+- **GitHub stars:** 812
 
 **Key features**
 
+  - Links bundled skills for detected coding agents during project initialization.
   - Define file-based API routes
   - Provision resources and apply migrations
-  - Inspect logs and roll back deployments

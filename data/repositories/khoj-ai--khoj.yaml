@@ -44,19 +44,19 @@ import:
     default_branch: master
     description: Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2560
+    forks: 2610
     homepage: https://khoj.dev
     latest_release:
       tag: 2.0.0-beta.28
       published_at: 2026-03-26T03:36:04Z
       url: https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.28
     license_spdx: AGPL-3.0
-    open_issues: 177
+    open_issues: 67
     primary_language: Python
-    pushed_at: 2026-08-02T01:55:40Z
-    stars: 38206
+    pushed_at: 2026-12-18T00:42:19Z
+    stars: 38488
     topics:
       - agent
       - ai
@@ -78,7 +78,7 @@ import:
       - semantic-search
       - stt
       - whatsapp-ai
-    updated_at: 2026-11-22T10:46:13Z
+    updated_at: 2026-12-19T08:38:36Z
   sources:
     - observed_at: 2026-04-25T21:15:09Z
       relation: starred

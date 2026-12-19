@@ -13,6 +13,9 @@ classification:
     - coding-agents
     - agent-harnesses
     - agent-orchestration
+    - agent-memory
+    - multi-agent
+    - multi-provider
     - agent-skills
     - mcp
     - codebase-search
@@ -52,12 +55,12 @@ technology:
 license:
   spdx: SUL-1.0
   name: Sustainable Use License 1.0
-  notes: Repository content outside third-party components is under SUL-1.0; it permits internal-business, non-commercial, and personal use but restricts commercial distribution and requires notices. Incorporated third-party components retain their original licenses.
+  notes: SUL-1.0 limits use and modification to internal business, non-commercial, or personal purposes. Distribution must be free of charge and non-commercial, with notices intact. Incorporated third-party components keep their own licenses.
 status:
   lifecycle: active
   archived: false
-  latest_release: v5.1.81
-  latest_release_at: 2026-11-21
+  latest_release: v5.1.154
+  latest_release_at: 2026-12-18
 strengths:
   - Combines cross-session Markdown memory and model selection in the same workflow
   - Provides a migration path from earlier editions with existing custom providers and skills
@@ -71,5 +74,5 @@ sources:
   - https://raw.githubusercontent.com/code-yeongyu/oh-my-openagent/7e0921df8ae2e0323a7079fe40bc55b39473a8a2/LICENSE.md
   - https://raw.githubusercontent.com/code-yeongyu/oh-my-openagent/7e0921df8ae2e0323a7079fe40bc55b39473a8a2/package.json
   - https://github.com/code-yeongyu/oh-my-openagent/releases.atom
-  - https://github.com/code-yeongyu/oh-my-openagent/releases/tag/v5.1.81
   - https://raw.githubusercontent.com/code-yeongyu/oh-my-openagent/7e0921df8ae2e0323a7079fe40bc55b39473a8a2/CONTRIBUTING.md
+  - https://github.com/code-yeongyu/oh-my-openagent/releases/tag/v5.1.154

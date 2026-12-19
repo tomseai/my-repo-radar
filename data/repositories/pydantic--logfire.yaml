@@ -51,16 +51,16 @@ import:
     default_branch: main
     description: AI observability platform for production LLM and agent systems.
     disabled: false
-    fetched_at: 2026-12-12T09:05:32.297Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 402
+    forks: 404
     homepage: https://pydantic.dev/logfire/
     latest_release: null
     license_spdx: MIT
-    open_issues: 252
+    open_issues: 240
     primary_language: Python
-    pushed_at: 2026-12-11T00:10:31Z
-    stars: 4584
+    pushed_at: 2026-12-19T02:47:10Z
+    stars: 4604
     topics:
       - agent-observability
       - ai
@@ -78,13 +78,13 @@ import:
       - pydantic-ai
       - python
       - trace
-    updated_at: 2026-12-12T04:20:22Z
+    updated_at: 2026-12-19T00:15:09Z
   sources:
     - observed_at: 2026-12-04T23:18:57Z
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: imported
+  state: refreshed
 repository:
   aliases: []
   github_node_id: R_kgDOLyFVuA

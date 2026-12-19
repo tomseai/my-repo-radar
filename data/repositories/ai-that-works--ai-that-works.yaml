@@ -38,18 +38,18 @@ import:
     default_branch: main
     description: 🦄 ai that works - every tuesday 10 AM PST
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 145
+    forks: 147
     homepage: https://www.boundaryml.com/podcast
     latest_release: null
     license_spdx: null
     open_issues: 8
     primary_language: TypeScript
-    pushed_at: 2026-11-22T10:54:31Z
-    stars: 2016
+    pushed_at: 2026-12-15T03:57:45Z
+    stars: 2019
     topics: []
-    updated_at: 2026-11-21T06:36:47Z
+    updated_at: 2026-12-09T08:45:36Z
   sources:
     - observed_at: 2026-04-26T18:09:28Z
       relation: starred

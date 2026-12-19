@@ -46,29 +46,29 @@ import:
     default_branch: main
     description: "A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of databases."
     disabled: false
-    fetched_at: 2026-12-12T09:05:32.297Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1605
+    forks: 1620
     homepage: ""
     latest_release: null
     license_spdx: MIT
-    open_issues: 2149
+    open_issues: 2244
     primary_language: Rust
-    pushed_at: 2026-12-12T05:49:54Z
-    stars: 25536
+    pushed_at: 2026-12-19T09:24:08Z
+    stars: 25617
     topics:
       - database
       - embedded-database
       - sql
       - sqlite3
       - webassembly
-    updated_at: 2026-12-12T08:44:12Z
+    updated_at: 2026-12-19T08:44:52Z
   sources:
     - observed_at: 2026-12-04T22:45:14Z
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: imported
+  state: refreshed
 repository:
   aliases: []
   github_node_id: R_kgDOKLsOZA

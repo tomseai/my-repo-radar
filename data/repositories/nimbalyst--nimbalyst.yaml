@@ -1,5 +1,5 @@
 analysis:
-  analyzed_at: "2026-07-19T19:42:52.223Z"
+  analyzed_at: "2026-12-19T10:19:30.752Z"
   classification:
     primary_category: "agent-workspaces"
     state: "confirmed"
@@ -7,26 +7,31 @@ analysis:
       - "typescript"
       - "javascript"
     topics:
-      - ai-agents
+      - coding-agents
+      - agent-development-environments
+      - parallel-agents
+      - worktrees
       - git
+      - mcp
+      - realtime-collaboration
     use_cases:
       - "improve-developer-workflow"
       - "collaborate-on-work"
   evidence:
     - claim: "Primary purpose for the agent-workspaces category: An open-source visual desktop workspace for working with coding agents, files, sessions, tasks, and Git worktrees, with a companion mobile app."
       source_type: repository-file
-      url: https://raw.githubusercontent.com/nimbalyst/nimbalyst/813acfb4ce14e3432c263e2173c23c4a130f7441/README.md
-      checked_at: 2026-11-28
+      url: https://raw.githubusercontent.com/nimbalyst/nimbalyst/b7d617cac98d1ed84d534d445f6086cd3251a3fe/README.md
+      checked_at: 2026-12-19
       confidence: high
     - claim: Nimbalyst is a local visual workspace and session manager for running coding agents in parallel, visually reviewing and editing files, tracking tasks, and managing Git worktrees across desktop and mobile clients; its desktop application is a TypeScript and Electron monorepo.
       source_type: repository-file
-      url: https://github.com/nimbalyst/nimbalyst/blob/main/README.md
-      checked_at: 2026-07-19
+      url: https://raw.githubusercontent.com/nimbalyst/nimbalyst/b7d617cac98d1ed84d534d445f6086cd3251a3fe/README.md
+      checked_at: 2026-12-19
       confidence: high
     - claim: "Ecosystem backfill: claude-code, codex, opencode, github-copilot. Product-specific support is documented in the pinned primary source."
       source_type: repository-file
-      url: https://raw.githubusercontent.com/nimbalyst/nimbalyst/813acfb4ce14e3432c263e2173c23c4a130f7441/README.md
-      checked_at: 2026-11-28
+      url: https://raw.githubusercontent.com/nimbalyst/nimbalyst/b7d617cac98d1ed84d534d445f6086cd3251a3fe/README.md
+      checked_at: 2026-12-19
       confidence: high
   state: "complete"
   summary:
@@ -49,19 +54,19 @@ import:
     default_branch: main
     description: Nimbalyst - The open-source visual workspace for Claude Code, Codex, and OpenCode. Run multiple coding agents in parallel, edit their work visually in markdown, mockups, and diagrams, and track tasks. Free, MIT-licensed desktop app for macOS, Windows, Linux, with mobile companion for iOS and Android.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 342
+    forks: 369
     homepage: https://nimbalyst.com/
     latest_release:
-      tag: v0.83.0
-      published_at: 2026-11-10T00:50:53Z
-      url: https://github.com/nimbalyst/nimbalyst/releases/tag/v0.83.0
+      tag: v0.86.4
+      url: https://github.com/nimbalyst/nimbalyst/releases/tag/v0.86.4
+      published_at: 2026-12-14T21:10:35Z
     license_spdx: MIT
-    open_issues: 830
+    open_issues: 782
     primary_language: TypeScript
-    pushed_at: 2026-11-21T03:55:08Z
-    stars: 2096
+    pushed_at: 2026-12-17T19:09:52Z
+    stars: 2206
     topics:
       - agentic-ai
       - agentic-ide
@@ -80,7 +85,7 @@ import:
       - opencode
       - worktree-manager
       - wysiwyg-editor
-    updated_at: 2026-11-21T18:47:13Z
+    updated_at: 2026-12-19T08:34:31Z
   sources:
     - observed_at: 2026-07-19T17:40:25Z
       relation: starred

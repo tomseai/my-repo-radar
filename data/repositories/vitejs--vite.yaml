@@ -40,26 +40,26 @@ import:
     default_branch: main
     description: Next generation frontend tooling. It's fast!
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 9232
+    forks: 9378
     homepage: http://vite.dev
     latest_release:
-      tag: v8.3.8
-      published_at: 2026-11-11T02:46:37Z
-      url: https://github.com/vitejs/vite/releases/tag/v8.3.8
+      tag: v8.4.4
+      url: https://github.com/vitejs/vite/releases/tag/v8.4.4
+      published_at: 2026-12-15T11:26:29Z
     license_spdx: MIT
-    open_issues: 818
+    open_issues: 892
     primary_language: TypeScript
-    pushed_at: 2026-11-20T23:52:48Z
-    stars: 84029
+    pushed_at: 2026-12-18T05:16:17Z
+    stars: 84546
     topics:
       - build-tool
       - dev-server
       - frontend
       - hmr
       - vite
-    updated_at: 2026-11-22T11:37:25Z
+    updated_at: 2026-12-19T09:09:17Z
   sources:
     - observed_at: 2024-12-17T16:56:37Z
       relation: starred

@@ -38,19 +38,19 @@ import:
     default_branch: master
     description: ripgrep recursively searches directories for a regex pattern while respecting your gitignore
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 3515
+    forks: 3151
     homepage: ""
     latest_release:
-      tag: 15.2.0
-      published_at: 2026-07-15T16:26:10Z
-      url: https://github.com/BurntSushi/ripgrep/releases/tag/15.2.0
+      tag: 16.0.0
+      url: https://github.com/BurntSushi/ripgrep/releases/tag/16.0.0
+      published_at: 2026-11-22T22:59:48Z
     license_spdx: Unlicense
-    open_issues: 95
+    open_issues: 110
     primary_language: Rust
-    pushed_at: 2026-11-22T03:31:46Z
-    stars: 70137
+    pushed_at: 2026-11-24T14:57:01Z
+    stars: 71126
     topics:
       - cli
       - command-line
@@ -62,7 +62,7 @@ import:
       - ripgrep
       - rust
       - search
-    updated_at: 2026-11-22T11:33:19Z
+    updated_at: 2026-12-19T09:59:59Z
   sources:
     - observed_at: 2026-07-11T15:46:44Z
       relation: starred

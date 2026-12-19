@@ -20,6 +20,7 @@ classification:
     - claude-code
     - codex
     - cursor
+    - langgraph
 project:
   name: Awesome LLM Apps
   kind: curated-list

@@ -6,10 +6,16 @@ analysis:
     technologies: []
     topics:
       - llms
+      - agent-skills
       - developer-productivity
     use_cases:
       - improve-developer-workflow
   evidence:
+    - claim: "The writing skill has dedicated Claude Code, Codex and pi installation instructions."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/blader/humanizer/a32f24407364c74c812b43c15926d638bee1e072/README.md
+      checked_at: 2026-12-19
+      confidence: high
     - { "claim": "Primary purpose for the productivity-and-content category: An agent skill for revising formulaic AI-written prose while preserving its claims and adapting to a writer's voice.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/blader/humanizer/a32f24407364c74c812b43c15926d638bee1e072/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: An agent skill for revising formulaic AI-written prose while preserving its claims and adapting to a writer's voice.
       source_type: repository-file
@@ -37,19 +43,19 @@ import:
     default_branch: main
     description: Agent skill that removes signs of AI-generated writing from text
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 5645
+    forks: 6554
     homepage: https://skills.sh/blader/humanizer
     latest_release:
-      tag: v4.0.0
-      published_at: 2026-11-10T01:35:15Z
-      url: https://github.com/blader/humanizer/releases/tag/v4.0.0
+      tag: v5.0.0
+      url: https://github.com/blader/humanizer/releases/tag/v5.0.0
+      published_at: 2026-12-13T07:49:05Z
     license_spdx: MIT
-    open_issues: 4
+    open_issues: 6
     primary_language: Python
-    pushed_at: 2026-11-19T18:53:14Z
-    stars: 72133
+    pushed_at: 2026-12-13T07:49:04Z
+    stars: 82318
     topics:
       - agent-skills
       - ai-humanizer
@@ -64,7 +70,7 @@ import:
       - llm
       - prompt-engineering
       - writing-tools
-    updated_at: 2026-11-22T12:05:58Z
+    updated_at: 2026-12-19T10:05:08Z
   sources:
     - observed_at: 2026-09-22T17:44:58Z
       relation: starred

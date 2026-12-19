@@ -50,8 +50,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v2.7.6
-  latest_release_at: 2026-11-21
+  latest_release: v2.8.6
+  latest_release_at: 2026-12-19
 strengths:
   - Makes data and schema history available through both SQL and familiar Git-style commands
   - Supports standard MySQL-compatible clients as well as its own CLI
@@ -66,4 +66,4 @@ sources:
   - https://raw.githubusercontent.com/dolthub/dolt/1dc4f710c87b75f8560d168e8df4fd2bd391834f/go/go.mod
   - https://raw.githubusercontent.com/dolthub/dolt/1dc4f710c87b75f8560d168e8df4fd2bd391834f/SECURITY.md
   - https://github.com/dolthub/dolt/releases.atom
-  - https://github.com/dolthub/dolt/releases/tag/v2.7.6
+  - https://github.com/dolthub/dolt/releases/tag/v2.8.6

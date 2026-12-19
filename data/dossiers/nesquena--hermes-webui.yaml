@@ -63,8 +63,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.52.727
-  latest_release_at: 2026-11-22
+  latest_release: v0.52.797
+  latest_release_at: 2026-12-13
 
 strengths:
   - Extends a Hermes installation without requiring a frontend build pipeline
@@ -74,11 +74,11 @@ strengths:
 caveats:
   - It depends on a working Hermes Agent installation and its configured providers or models
   - Password authentication is disabled by default for localhost; network exposure requires suitable access controls
-  - The feed has newer exp-v0.52.734 experimental releases; v0.52.727 is the newest non-experimental release retained in the feed
+  - The release feed mixes stable builds and experimental builds tagged exp-v; the listed release excludes experimental builds
 
 sources:
   - https://raw.githubusercontent.com/nesquena/hermes-webui/c07f3b0cb4a19d69ffe42c3e1128c17b9bd3f048/README.md
   - https://raw.githubusercontent.com/nesquena/hermes-webui/c07f3b0cb4a19d69ffe42c3e1128c17b9bd3f048/LICENSE
   - https://raw.githubusercontent.com/nesquena/hermes-webui/c07f3b0cb4a19d69ffe42c3e1128c17b9bd3f048/docker-compose.yml
   - https://github.com/nesquena/hermes-webui/releases.atom
-  - https://github.com/nesquena/hermes-webui/releases/tag/v0.52.727
+  - https://github.com/nesquena/hermes-webui/releases/tag/v0.52.797

@@ -10,13 +10,18 @@ classification:
   primary_category: "learning-and-reference"
   topics:
     - learning
+    - web-search
     - ai-agents
     - document-processing
     - agent-memory
     - mcp
     - agent-skills
     - self-hosted
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
+    - gemini-cli
+    - opencode
 project:
   name: "DeepTutor"
   kind: "application"
@@ -60,8 +65,8 @@ license:
 status:
   lifecycle: "active"
   archived: false
-  latest_release: "v1.7.4"
-  latest_release_at: "2026-11-20"
+  latest_release: v1.7.7
+  latest_release_at: 2026-12-13
 strengths:
   - "Connects study materials and multiple learning workflows in one workspace"
   - "Offers lighter CLI usage separately from the full web installation"
@@ -70,8 +75,8 @@ caveats:
   - "Desktop distribution is described as preview; Windows previews are unsigned"
   - "Feature modules share a Python environment and must match the core version; generated learning content needs review"
 sources:
-  - "https://raw.githubusercontent.com/HKUDS/DeepTutor/c929888e783bcf55d73444eb838a7e1e032db0b0/README.md"
-  - "https://raw.githubusercontent.com/HKUDS/DeepTutor/c929888e783bcf55d73444eb838a7e1e032db0b0/LICENSE"
-  - "https://raw.githubusercontent.com/HKUDS/DeepTutor/c929888e783bcf55d73444eb838a7e1e032db0b0/web/package.json"
-  - "https://raw.githubusercontent.com/HKUDS/DeepTutor/c929888e783bcf55d73444eb838a7e1e032db0b0/apps/desktop/package.json"
-  - "https://github.com/HKUDS/DeepTutor/releases/tag/v1.7.4"
+  - https://raw.githubusercontent.com/HKUDS/DeepTutor/c929888e783bcf55d73444eb838a7e1e032db0b0/README.md
+  - https://raw.githubusercontent.com/HKUDS/DeepTutor/c929888e783bcf55d73444eb838a7e1e032db0b0/LICENSE
+  - https://raw.githubusercontent.com/HKUDS/DeepTutor/c929888e783bcf55d73444eb838a7e1e032db0b0/web/package.json
+  - https://raw.githubusercontent.com/HKUDS/DeepTutor/c929888e783bcf55d73444eb838a7e1e032db0b0/apps/desktop/package.json
+  - https://github.com/HKUDS/DeepTutor/releases/tag/v1.7.7

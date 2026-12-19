@@ -10,11 +10,13 @@ classification:
   primary_category: model-access
   topics:
     - multi-provider
+    - llm-gateways
     - model-routing
     - mcp
     - agent-skills
     - prompt-engineering
   ecosystems:
+    - github-copilot
     - claude-code
     - codex
     - gemini-cli
@@ -30,11 +32,13 @@ project:
     - Developers maintaining several agent clients and provider profiles
 key_features:
   - Switch provider profiles
+  - Optionally route requests through a local proxy with format conversion and failover for supported clients
   - Sync MCP servers and skills to selected tools
   - Manage per-tool prompts
 usage:
   interfaces:
     - desktop
+    - api
   installation:
     - Desktop release installer
   setup: low
@@ -51,15 +55,16 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v4.0.52
-  latest_release_at: 2026-12-10
+  latest_release: v4.0.58
+  latest_release_at: 2026-12-18
 strengths:
   - Shared provider settings reduce repeated edits across clients.
 caveats:
   - Prompts remain tool-specific and configuration support varies by client.
 sources:
   - https://raw.githubusercontent.com/farion1231/cc-switch/75272b3ff85a58274d97219c3b77773b0db8963c/README.md
+  - https://raw.githubusercontent.com/farion1231/cc-switch/75272b3ff85a58274d97219c3b77773b0db8963c/docs/copilot-cli-integration-zh.md
   - https://raw.githubusercontent.com/farion1231/cc-switch/75272b3ff85a58274d97219c3b77773b0db8963c/LICENSE
   - https://raw.githubusercontent.com/farion1231/cc-switch/75272b3ff85a58274d97219c3b77773b0db8963c/package.json
   - https://github.com/farion1231/cc-switch/releases.atom
-  - https://github.com/farion1231/cc-switch/releases/tag/v4.0.52
+  - https://github.com/farion1231/cc-switch/releases/tag/v4.0.58

@@ -6,18 +6,25 @@ analysis:
     technologies:
       - "typescript"
     topics:
+      - remote-control
+      - cross-device
       - ai-agents
       - git
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - claim: Paradev supports remote workspaces and mobile and web access.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/ParadevAI/Paradev/fb2a331fc858a8bf98c4c60c43a330d4a821f6c2/README.md
+      checked_at: 2026-12-19
+      confidence: high
     - { "claim": "Primary purpose for the agent-workspaces category: An open-source workspace for running coding agents in parallel with separate Git worktrees, branches, and terminals, and for reviewing changes and resuming work across devices.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/ParadevAI/Paradev/fb2a331fc858a8bf98c4c60c43a330d4a821f6c2/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: An open-source workspace for running parallel coding agents across local and remote environments. It combines isolated Git worktrees with terminal, review, and cross-device access.
       source_type: repository-file
       url: https://raw.githubusercontent.com/ParadevAI/Paradev/fb2a331fc858a8bf98c4c60c43a330d4a821f6c2/README.md
       checked_at: 2026-11-22
       confidence: high
-  state: "researched"
+  state: "complete"
   summary:
     one_line: An open-source workspace for running parallel coding agents across local and remote environments.
     why_useful: It combines isolated Git worktrees with terminal, review, and cross-device access.
@@ -38,19 +45,19 @@ import:
     default_branch: main
     description: Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1482
+    forks: 1590
     homepage: https://paradev.com
     latest_release:
-      tag: desktop-v2.0.11
-      published_at: 2026-11-20T19:35:05Z
-      url: https://github.com/ParadevAI/Paradev/releases/tag/desktop-v2.0.11
+      tag: desktop-v2.0.21
+      url: https://github.com/ParadevAI/Paradev/releases/tag/desktop-v2.0.21
+      published_at: 2026-12-18T23:13:46Z
     license_spdx: MIT
-    open_issues: 1248
+    open_issues: 1433
     primary_language: TypeScript
-    pushed_at: 2026-11-22T11:18:34Z
-    stars: 16465
+    pushed_at: 2026-12-19T03:59:00Z
+    stars: 17547
     topics:
       - ade
       - agent
@@ -72,13 +79,13 @@ import:
       - parallel-agents
       - terminal
       - worktrees
-    updated_at: 2026-11-22T12:03:48Z
+    updated_at: 2026-12-19T09:49:58Z
   sources:
     - observed_at: 2026-07-19T13:25:31Z
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: transferred
+  state: refreshed
 repository:
   aliases:
     - github:superset-sh/superset

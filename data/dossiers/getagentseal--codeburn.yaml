@@ -16,6 +16,15 @@ classification:
     - cost-management
     - mcp
   ecosystems:
+    - codex
+    - cursor
+    - cline
+    - github-copilot
+    - gemini-cli
+    - hermes-agent
+    - openclaw
+    - opencode
+    - pi
     - claude-code
 project:
   name: CodeBurn
@@ -34,6 +43,7 @@ key_features:
   - Exposes local usage and savings analysis through a stdio MCP server
 usage:
   interfaces:
+    - ide
     - cli
     - tui
     - web
@@ -62,8 +72,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.9.28
-  latest_release_at: 2026-11-08
+  latest_release: v0.9.29
+  latest_release_at: 2026-12-14
 
 strengths:
   - Keeps session parsing and the web dashboard on the user's machine; the dashboard binds to localhost
@@ -74,7 +84,7 @@ caveats:
   - Requires Node.js 22.15+ and local session data from at least one supported tool
   - Parsed fields and cost accuracy depend on each upstream tool's changing local data formats; some providers require estimation
   - Pull-request attribution depends on the session data available to the tool
-  - Desktop and menu-bar releases are versioned separately; v0.9.28 is the latest primary CLI package release in the retained feed
+  - Desktop and menu-bar versions have separate tags; the recorded release tracks the primary CLI package.
 
 sources:
   - https://raw.githubusercontent.com/getagentseal/codeburn/c08d761087afe8aaf132777f58326a6e7fecc7ef/README.md
@@ -82,5 +92,5 @@ sources:
   - https://raw.githubusercontent.com/getagentseal/codeburn/c08d761087afe8aaf132777f58326a6e7fecc7ef/package.json
   - https://raw.githubusercontent.com/getagentseal/codeburn/c08d761087afe8aaf132777f58326a6e7fecc7ef/docs/architecture.md
   - https://github.com/getagentseal/codeburn/releases.atom
-  - https://github.com/getagentseal/codeburn/releases/tag/v0.9.28
   - https://github.com/getagentseal/codeburn/commit/c08d761087afe8aaf132777f58326a6e7fecc7ef
+  - https://github.com/getagentseal/codeburn/releases/tag/v0.9.29

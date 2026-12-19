@@ -1,0 +1,60 @@
+schema_version: 3
+repository_id: github:anthropics/rattle
+research:
+  state: complete
+  source_commit: 3237c1496bb7566637d2bacf51c67d8c984d4e56
+  bundle_collected_at: 2026-12-19T10:05:35.824Z
+  researched_at: 2026-12-19T10:07:12.820Z
+  confidence: high
+classification:
+  primary_category: developer-tooling
+  topics:
+    - formal-verification
+    - testing
+    - developer-productivity
+  ecosystems: []
+project:
+  name: Rattle
+  kind: language
+  summary: Rust-like systems language and research compiler that turns function contracts into proof obligations and targets x86 Linux executables.
+  best_for:
+    - Language researchers studying how compiler proofs connect program contracts to machine code
+key_features:
+  - Express preconditions and postconditions in AnTT
+  - Discharge routine obligations with the borrow checker
+  - Check backend refinements against an x86 process model
+usage:
+  interfaces:
+    - cli
+  installation:
+    - Bootstrap the compiler from source with Rust, Cargo and GNU tools
+  setup: high
+technology:
+  languages:
+    - Rattle
+    - Rust
+    - Lean
+  notable_components:
+    - AnTT
+    - Bazel
+    - x86 Linux
+license:
+  spdx: Apache-2.0
+  name: Apache License 2.0
+  notes: null
+status:
+  lifecycle: experimental
+  archived: false
+  latest_release: null
+  latest_release_at: null
+strengths:
+  - The repository includes examples, a proof assistant and a processor model alongside the compiler.
+caveats:
+  - The authors explicitly do not maintain this research preview or accept contributions. It is not security audited and should not be used for deployment or untrusted code.
+  - Proofs start at the intermediate representation and trust the source translation. Unproved builds carry no safety guarantees.
+  - The retained GitHub release feed is empty.
+sources:
+  - https://raw.githubusercontent.com/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/README.md
+  - https://raw.githubusercontent.com/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/README.md
+  - https://raw.githubusercontent.com/anthropics/rattle/3237c1496bb7566637d2bacf51c67d8c984d4e56/LICENSE
+  - https://github.com/anthropics/rattle/releases.atom

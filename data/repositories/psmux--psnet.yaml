@@ -39,7 +39,7 @@ import:
     default_branch: master
     description: A beautiful real-time TUI network monitor for Windows PowerShell — built in Rust
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
     forks: 10
     homepage: null
@@ -51,9 +51,9 @@ import:
     open_issues: 3
     primary_language: Rust
     pushed_at: 2026-11-08T02:37:47Z
-    stars: 152
+    stars: 161
     topics: []
-    updated_at: 2026-11-07T20:46:15Z
+    updated_at: 2026-12-19T08:02:14Z
   sources:
     - observed_at: 2026-07-20T19:13:10Z
       relation: starred

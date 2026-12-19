@@ -46,18 +46,18 @@ import:
     default_branch: main
     description: The agent skills I actually use to build software with coding agents. The PIV loop, planning, worktrees, and the meta-skills for building your own AI Layer.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 199
+    forks: 212
     homepage: null
     latest_release: null
     license_spdx: MIT
-    open_issues: 10
+    open_issues: 13
     primary_language: Python
-    pushed_at: 2026-11-21T23:20:21Z
-    stars: 780
+    pushed_at: 2026-12-16T22:32:38Z
+    stars: 831
     topics: []
-    updated_at: 2026-11-22T07:56:47Z
+    updated_at: 2026-12-19T09:35:36Z
   sources:
     - observed_at: 2026-09-06T09:31:38Z
       relation: starred

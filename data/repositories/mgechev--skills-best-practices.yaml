@@ -40,18 +40,18 @@ import:
     default_branch: main
     description: Write professional-grade skills for agents, validate them using LLMs, and maintain a lean context window.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 168
+    forks: 169
     homepage: null
     latest_release: null
     license_spdx: null
     open_issues: 0
     primary_language: Python
     pushed_at: 2026-07-27T16:27:51Z
-    stars: 2298
+    stars: 2335
     topics: []
-    updated_at: 2026-11-22T09:47:32Z
+    updated_at: 2026-12-19T07:16:02Z
   sources:
     - observed_at: 2026-02-28T12:30:08Z
       relation: starred

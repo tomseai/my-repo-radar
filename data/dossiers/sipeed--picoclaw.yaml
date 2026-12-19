@@ -15,8 +15,11 @@ classification:
     - mcp
     - multimodal
     - model-routing
+    - local-models
+    - multi-provider
     - self-hosted
-  ecosystems: []
+  ecosystems:
+    - ollama
 project:
   name: PicoClaw
   kind: application
@@ -65,7 +68,7 @@ strengths:
   - Provides binary, source, Docker, desktop WebUI, and chat-gateway entry points
 caveats:
   - The feed also includes a newer nightly build; v0.3.1 is the stable release
-  - Agent operation requires configuring an LLM provider and suitable credentials
+  - Configure a model provider before use. Cloud services may require credentials; local Ollama does not require an API key.
   - Building the WebUI launcher from source adds Node.js and pnpm requirements beyond Go
   - Remote gateway and Docker deployments need deliberate host-binding and access-control configuration
   - Published footprint and startup figures are project benchmarks and may vary with build and workload

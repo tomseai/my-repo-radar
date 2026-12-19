@@ -39,16 +39,16 @@ import:
     default_branch: main
     description: FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 34647
+    forks: 34550
     homepage: ""
     latest_release: null
     license_spdx: GPL-3.0
-    open_issues: 161
+    open_issues: 157
     primary_language: null
     pushed_at: 2026-10-12T15:19:01Z
-    stars: 144810
+    stars: 145225
     topics:
       - ai
       - bolt
@@ -70,7 +70,7 @@ import:
       - vscode
       - windsurf
       - windsurf-ai
-    updated_at: 2026-11-22T11:23:00Z
+    updated_at: 2026-12-19T09:03:52Z
   sources:
     - observed_at: 2025-03-15T20:44:49Z
       relation: starred

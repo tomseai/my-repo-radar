@@ -46,19 +46,19 @@ import:
     default_branch: main
     description: Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1969
+    forks: 2054
     homepage: https://www.comet.com/docs/opik/
     latest_release:
-      tag: 2.2.152
-      published_at: 2026-11-20T09:08:51Z
-      url: https://github.com/comet-ml/opik/releases/tag/2.2.152
+      tag: 2.5.7
+      url: https://github.com/comet-ml/opik/releases/tag/2.5.7
+      published_at: 2026-12-18T17:14:09Z
     license_spdx: Apache-2.0
-    open_issues: 233
+    open_issues: 203
     primary_language: Java
-    pushed_at: 2026-11-22T11:22:06Z
-    stars: 23485
+    pushed_at: 2026-12-18T21:42:36Z
+    stars: 23662
     topics:
       - evaluation
       - langchain
@@ -71,7 +71,7 @@ import:
       - openai
       - playground
       - prompt-engineering
-    updated_at: 2026-11-22T10:25:03Z
+    updated_at: 2026-12-19T10:09:21Z
   sources:
     - observed_at: 2026-06-27T13:33:06Z
       relation: starred

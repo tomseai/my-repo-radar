@@ -30,7 +30,7 @@ A practical, beginner-oriented course that teaches AI-agent fundamentals, then i
 - **Languages:** Markdown
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 552
+- **GitHub stars:** 604
 
 **Key features**
 
@@ -45,15 +45,15 @@ A practical, beginner-oriented course that teaches AI-agent fundamentals, then i
 A weekly live-coding and Q&A series with a repository of episode notes and selected code, focused on taking AI applications from demos toward production through practical engineering topics.
 
 - **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-ai-that-works--ai-that-works)
-- **Topics:** [Learning](../topics/learning.md#repo-ai-that-works--ai-that-works) | [Tutorials](../topics/tutorials.md#repo-ai-that-works--ai-that-works) | [AI Agents](../topics/ai-agents.md#repo-ai-that-works--ai-that-works) | [LLMs](../topics/llms.md#repo-ai-that-works--ai-that-works) | [Context Engineering](../topics/context-engineering.md#repo-ai-that-works--ai-that-works) | [Evaluation](../topics/evaluation.md#repo-ai-that-works--ai-that-works) | [Documentation](../topics/documentation.md#repo-ai-that-works--ai-that-works)
+- **Topics:** [Learning](../topics/learning.md#repo-ai-that-works--ai-that-works) | [Tutorials](../topics/tutorials.md#repo-ai-that-works--ai-that-works) | [AI Agents](../topics/ai-agents.md#repo-ai-that-works--ai-that-works) | [Coding Agents](../topics/coding-agents.md#repo-ai-that-works--ai-that-works) | [LLMs](../topics/llms.md#repo-ai-that-works--ai-that-works) | [Context Engineering](../topics/context-engineering.md#repo-ai-that-works--ai-that-works) | [Evaluation](../topics/evaluation.md#repo-ai-that-works--ai-that-works) | [Documentation](../topics/documentation.md#repo-ai-that-works--ai-that-works)
 - **Kind:** Guide
 - **Interfaces:** None established
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code
 - **Best for:** Engineers learning production-oriented AI techniques from episode-based examples; Participants who want live discussion alongside selected Python and TypeScript materials
 - **Languages:** Python, TypeScript, Go, Markdown
 - **License:** No license file found in retained source bundle
 - **Lifecycle:** Active
-- **GitHub stars:** 2,016
+- **GitHub stars:** 2,019
 
 **Key features**
 
@@ -92,14 +92,14 @@ A repository-organized reference collection of extracted and published system pr
 
 - **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-asgeirtj--system_prompts_leaks)
 - **Topics:** [LLMs](../topics/llms.md#repo-asgeirtj--system_prompts_leaks) | [Prompt Engineering](../topics/prompt-engineering.md#repo-asgeirtj--system_prompts_leaks) | [Documentation](../topics/documentation.md#repo-asgeirtj--system_prompts_leaks) | [Reference](../topics/reference.md#repo-asgeirtj--system_prompts_leaks)
-- **Kind:** Curated List
+- **Kind:** Reference
 - **Interfaces:** None established
-- **Ecosystems:** Claude Code
+- **Ecosystems:** Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot
 - **Best for:** Comparing documented or captured instructions across AI products; Studying historical prompt variants, agent roles, and tool guidance
 - **Languages:** Markdown
 - **License:** CC0-1.0
 - **Lifecycle:** Active
-- **GitHub stars:** 72,369
+- **GitHub stars:** 74,887
 
 **Key features**
 
@@ -122,7 +122,7 @@ A learning-resource collection for low-level and object-oriented design, combini
 - **Languages:** Java, JavaScript, Go, Rust, TypeScript
 - **License:** GPL-3.0
 - **Lifecycle:** Active
-- **GitHub stars:** 28,211
+- **GitHub stars:** 28,560
 
 **Key features**
 
@@ -140,12 +140,12 @@ A hands-on notebook course for learning retrieval-augmented generation (RAG), pr
 - **Topics:** [Learning](../topics/learning.md#repo-bragai--brag-langchain) | [LLMs](../topics/llms.md#repo-bragai--brag-langchain) | [Machine Learning](../topics/machine-learning.md#repo-bragai--brag-langchain) | [Document Processing](../topics/document-processing.md#repo-bragai--brag-langchain) | [Tutorials](../topics/tutorials.md#repo-bragai--brag-langchain) | [Documentation](../topics/documentation.md#repo-bragai--brag-langchain)
 - **Kind:** Guide
 - **Interfaces:** None established
-- **Ecosystems:** None established
+- **Ecosystems:** LangChain
 - **Best for:** Developers learning how RAG pipelines fit together through runnable notebooks; Practitioners adapting examples for a LangChain-based RAG prototype
 - **Languages:** Python, Jupyter Notebook
 - **License:** MIT License with an additional attribution condition
 - **Lifecycle:** Unknown
-- **GitHub stars:** 4,203
+- **GitHub stars:** 4,210
 
 **Key features**
 
@@ -168,7 +168,7 @@ A compact interview-preparation guide that combines a suggested design discussio
 - **Languages:** Markdown
 - **License:** No license file found in retained source bundle
 - **Lifecycle:** Unknown
-- **GitHub stars:** 23,896
+- **GitHub stars:** 23,931
 
 **Key features**
 
@@ -191,7 +191,7 @@ A TypeScript library that combines Markdown and React for technical content site
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 5,400
+- **GitHub stars:** 5,409
 
 **Key features**
 
@@ -209,17 +209,17 @@ A codebase-analysis tool that combines static analysis and LLM reasoning to prod
 - **Topics:** [Developer Productivity](../topics/developer-productivity.md#repo-codeboarding--codeboarding) | [Visualization](../topics/visualization.md#repo-codeboarding--codeboarding) | [Documentation](../topics/documentation.md#repo-codeboarding--codeboarding) | [LLMs](../topics/llms.md#repo-codeboarding--codeboarding) | [Multi Provider](../topics/multi-provider.md#repo-codeboarding--codeboarding)
 - **Kind:** Application
 - **Interfaces:** CLI, Web, IDE
-- **Ecosystems:** None established
+- **Ecosystems:** Ollama, LangChain
 - **Best for:** Developers and coding agents building a shared map of a codebase; Teams that want architecture diagrams and documentation in local, IDE, or CI workflows
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 2,694
+- **GitHub stars:** 2,724
 
 **Key features**
 
   - Generates high-level and component-level Mermaid architecture diagrams
-  - Writes Markdown documentation and analysis output under .codeboarding
+  - Stores analysis in .codeboarding and optionally renders Markdown with Mermaid diagrams, HTML, MDX, or reStructuredText
   - Uses static analysis, language servers, and LLM interpretation for architectural insights
 
 <a id="repo-codecrafters-io--build-your-own-x"></a>
@@ -237,7 +237,7 @@ A Markdown index of external, step-by-step guides for recreating software techno
 - **Languages:** Markdown
 - **License:** CC0-1.0
 - **Lifecycle:** Active
-- **GitHub stars:** 564,608
+- **GitHub stars:** 569,976
 
 **Key features**
 
@@ -260,7 +260,7 @@ A Claude Code-centered starter template for supplying AI coding assistants with 
 - **Languages:** Markdown, Python, TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 13,923
+- **GitHub stars:** 13,936
 
 **Key features**
 
@@ -278,12 +278,12 @@ A conceptual guide and set of examples that compares controlled, declarative, an
 - **Topics:** [Learning](../topics/learning.md#repo-copilotkit--generative-ui) | [AI Agents](../topics/ai-agents.md#repo-copilotkit--generative-ui) | [Generative UI](../topics/generative-ui.md#repo-copilotkit--generative-ui) | [Agent Protocols](../topics/agent-protocols.md#repo-copilotkit--generative-ui) | [MCP](../topics/mcp.md#repo-copilotkit--generative-ui) | [Documentation](../topics/documentation.md#repo-copilotkit--generative-ui) | [Reference](../topics/reference.md#repo-copilotkit--generative-ui) | [Web](../topics/web.md#repo-copilotkit--generative-ui)
 - **Kind:** Guide
 - **Interfaces:** None established
-- **Ecosystems:** None established
+- **Ecosystems:** LangGraph
 - **Best for:** Developers choosing a generative UI pattern or agent-to-application protocol; Learners who want implementation-oriented examples for CopilotKit-based generative UI
 - **Languages:** Unknown
 - **License:** No license terms established
 - **Lifecycle:** Deprecated
-- **GitHub stars:** 900
+- **GitHub stars:** 923
 
 **Key features**
 
@@ -306,7 +306,7 @@ A beginner-oriented, iterative guide to applying domain-driven design from under
 - **Languages:** Unknown
 - **License:** Conflicting CC BY-SA 4.0 and CC BY 4.0 declarations
 - **Lifecycle:** Active
-- **GitHub stars:** 6,098
+- **GitHub stars:** 6,112
 
 **Key features**
 
@@ -329,7 +329,7 @@ An open learning reference for scalable-system design and interview preparation,
 - **Languages:** Markdown, Python
 - **License:** CC-BY-4.0
 - **Lifecycle:** Active
-- **GitHub stars:** 378,777
+- **GitHub stars:** 380,761
 
 **Key features**
 
@@ -347,12 +347,12 @@ A Markdown guide and repository collection that examines captured system prompts
 - **Topics:** [Learning](../topics/learning.md#repo-dontriskit--awesome-ai-system-prompts) | [AI Agents](../topics/ai-agents.md#repo-dontriskit--awesome-ai-system-prompts) | [LLMs](../topics/llms.md#repo-dontriskit--awesome-ai-system-prompts) | [Prompt Engineering](../topics/prompt-engineering.md#repo-dontriskit--awesome-ai-system-prompts) | [Documentation](../topics/documentation.md#repo-dontriskit--awesome-ai-system-prompts) | [Reference](../topics/reference.md#repo-dontriskit--awesome-ai-system-prompts)
 - **Kind:** Reference
 - **Interfaces:** None established
-- **Ecosystems:** None established
+- **Ecosystems:** Cline, Claude Code
 - **Best for:** Studying patterns in public or captured AI-system prompts before designing an agent; Comparing prompt structure, tool instructions, and workflow conventions across products
 - **Languages:** Markdown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 6,300
+- **GitHub stars:** 6,341
 
 **Key features**
 
@@ -370,12 +370,12 @@ A compact TypeScript research assistant that iteratively queries search and scra
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-dzhng--deep-research) | [Web Search](../topics/web-search.md#repo-dzhng--deep-research) | [Web Scraping](../topics/web-scraping.md#repo-dzhng--deep-research) | [LLMs](../topics/llms.md#repo-dzhng--deep-research) | [Self Hosted](../topics/self-hosted.md#repo-dzhng--deep-research) | [Documentation](../topics/documentation.md#repo-dzhng--deep-research)
 - **Kind:** Application
 - **Interfaces:** CLI, API
-- **Ecosystems:** None established
+- **Ecosystems:** Vercel AI SDK
 - **Best for:** Studying a small, configurable implementation of iterative deep research; Running guided research from a local Node.js environment with supported provider credentials
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Unknown
-- **GitHub stars:** 19,912
+- **GitHub stars:** 19,997
 
 **Key features**
 
@@ -398,7 +398,7 @@ A curated, topic-organized reading list of accessible papers for software engine
 - **Languages:** Markdown, Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 6,636
+- **GitHub stars:** 6,642
 
 **Key features**
 
@@ -421,7 +421,7 @@ A moldable development environment for understanding systems by creating context
 - **Languages:** Smalltalk
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 1,599
+- **GitHub stars:** 1,612
 
 **Key features**
 
@@ -436,15 +436,15 @@ A moldable development environment for understanding systems by creating context
 A CLI and coding-agent workflow for keeping Markdown specifications and change artifacts alongside code before and during implementation.
 
 - **Category:** [Agent Workflows](../categories/agent-workflows.md#repo-fission-ai--openspec)
-- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-fission-ai--openspec) | [Spec Driven Development](../topics/spec-driven-development.md#repo-fission-ai--openspec) | [Task Planning](../topics/task-planning.md#repo-fission-ai--openspec) | [Context Engineering](../topics/context-engineering.md#repo-fission-ai--openspec) | [Documentation](../topics/documentation.md#repo-fission-ai--openspec) | [Developer Productivity](../topics/developer-productivity.md#repo-fission-ai--openspec)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-fission-ai--openspec) | [Agent Skills](../topics/agent-skills.md#repo-fission-ai--openspec) | [Spec Driven Development](../topics/spec-driven-development.md#repo-fission-ai--openspec) | [Task Planning](../topics/task-planning.md#repo-fission-ai--openspec) | [Context Engineering](../topics/context-engineering.md#repo-fission-ai--openspec) | [Documentation](../topics/documentation.md#repo-fission-ai--openspec) | [Developer Productivity](../topics/developer-productivity.md#repo-fission-ai--openspec)
 - **Kind:** Application
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Cline, Codex, Cursor, Gemini CLI, GitHub Copilot, Hermes Agent, OpenCode, Pi
 - **Best for:** Teams using coding agents for changes that need shared, reviewable requirements; Existing repositories that need focused specification deltas instead of a rewrite
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 75,443
+- **GitHub stars:** 77,407
 
 **Key features**
 
@@ -459,15 +459,15 @@ A CLI and coding-agent workflow for keeping Markdown specifications and change a
 A Python CLI and template toolkit that initializes a repeatable spec-driven-development workflow for AI coding agents, taking projects from governing principles and specifications through planning, tasks, implementation, and review.
 
 - **Category:** [Agent Workflows](../categories/agent-workflows.md#repo-github--spec-kit)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-github--spec-kit) | [Coding Agents](../topics/coding-agents.md#repo-github--spec-kit) | [Spec Driven Development](../topics/spec-driven-development.md#repo-github--spec-kit) | [Task Planning](../topics/task-planning.md#repo-github--spec-kit) | [Documentation](../topics/documentation.md#repo-github--spec-kit) | [Developer Productivity](../topics/developer-productivity.md#repo-github--spec-kit)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-github--spec-kit) | [Agent Skills](../topics/agent-skills.md#repo-github--spec-kit) | [Coding Agents](../topics/coding-agents.md#repo-github--spec-kit) | [Spec Driven Development](../topics/spec-driven-development.md#repo-github--spec-kit) | [Task Planning](../topics/task-planning.md#repo-github--spec-kit) | [Documentation](../topics/documentation.md#repo-github--spec-kit) | [Developer Productivity](../topics/developer-productivity.md#repo-github--spec-kit)
 - **Kind:** Application
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** Claude Code, Codex, GitHub Copilot, Cursor
+- **Ecosystems:** Cline, Claude Code, Codex, GitHub Copilot, Cursor
 - **Best for:** Teams that want agent-assisted development to start with explicit requirements and plans; Projects that need reusable workflow templates across supported coding-agent integrations
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 150,985
+- **GitHub stars:** 156,236
 
 **Key features**
 
@@ -485,12 +485,12 @@ A zero-configuration Node.js CLI that turns a folder of Markdown or MDX files in
 - **Topics:** [Web](../topics/web.md#repo-haydenbleasel--blume) | [Documentation](../topics/documentation.md#repo-haydenbleasel--blume) | [Frontend Development](../topics/frontend-development.md#repo-haydenbleasel--blume) | [MCP](../topics/mcp.md#repo-haydenbleasel--blume) | [Agent Skills](../topics/agent-skills.md#repo-haydenbleasel--blume)
 - **Kind:** Application
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex
 - **Best for:** Teams that want a docs site without maintaining an Astro application scaffold; Documentation authors who need Markdown or MDX content, local search, and static-host deployment
 - **Languages:** TypeScript, MDX
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 1,846
+- **GitHub stars:** 1,879
 
 **Key features**
 
@@ -513,7 +513,7 @@ A public principles guide for building production-oriented LLM applications from
 - **Languages:** TypeScript, Python
 - **License:** Apache-2.0 AND CC-BY-SA-4.0
 - **Lifecycle:** Unknown
-- **GitHub stars:** 27,368
+- **GitHub stars:** 27,751
 
 **Key features**
 
@@ -536,7 +536,7 @@ A collection of installable coding-agent skills for research-to-implementation w
 - **Languages:** Markdown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 5,982
+- **GitHub stars:** 6,143
 
 **Key features**
 
@@ -559,7 +559,7 @@ A free online guide that teaches TLA+ specifications and model checking so reade
 - **Languages:** TLA+
 - **License:** CC-BY-4.0
 - **Lifecycle:** Active
-- **GitHub stars:** 281
+- **GitHub stars:** 285
 
 **Key features**
 
@@ -571,24 +571,24 @@ A free online guide that teaches TLA+ specifications and model checking so reade
 
 ## [brooks-lint](https://github.com/hyhmrright/brooks-lint)
 
-A portable agent-skill and Claude Code plugin for reviewing production code, architecture, technical debt, and tests against risk dimensions synthesized from twelve software-engineering books.
+A portable agent-skill and Claude Code plugin for reviewing production code, architecture, technical debt, and tests against risk dimensions synthesized from software engineering literature.
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-hyhmrright--brooks-lint)
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-hyhmrright--brooks-lint) | [Agent Skills](../topics/agent-skills.md#repo-hyhmrright--brooks-lint) | [Code Review](../topics/code-review.md#repo-hyhmrright--brooks-lint) | [Testing](../topics/testing.md#repo-hyhmrright--brooks-lint) | [Evaluation](../topics/evaluation.md#repo-hyhmrright--brooks-lint) | [Visualization](../topics/visualization.md#repo-hyhmrright--brooks-lint) | [Documentation](../topics/documentation.md#repo-hyhmrright--brooks-lint) | [Automation](../topics/automation.md#repo-hyhmrright--brooks-lint) | [Developer Productivity](../topics/developer-productivity.md#repo-hyhmrright--brooks-lint)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** Agent integration
-- **Ecosystems:** Claude Code, Codex
+- **Ecosystems:** Claude Code, Codex, OpenCode, Cursor, Pi, GitHub Copilot
 - **Best for:** Developers who want structured AI-assisted code and architecture reviews; Teams auditing technical debt and test quality across several agent platforms
 - **Languages:** JavaScript, Markdown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 1,585
+- **GitHub stars:** 1,623
 
 **Key features**
 
   - Produces symptom, source, consequence, and remedy chains with book citations and severity
   - Covers production-code decay, test-suite decay, architecture, debt, health, and sweep modes
-  - Generates Mermaid dependency graphs, health scores, SARIF output, and CI gates
+  - Produces a health dashboard and offers a separate GitHub Action for diff-only reviews
 
 <a id="repo-innowhyte--gen-ai-patterns"></a>
 
@@ -617,18 +617,18 @@ A practitioner-oriented Markdown collection of reusable generative-AI system pat
 
 ## [Awesome AI-Powered Developer Tools](https://github.com/jamesmurdza/awesome-ai-devtools)
 
-A GitHub-curated reference of AI-powered developer tools, organized by development environment, terminal, web, desktop, workflow, agent infrastructure, specialized-tool, and resource categories.
+A curated directory groups AI developer tools by environment and task, from editor extensions to automated code review.
 
 - **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-jamesmurdza--awesome-ai-devtools)
-- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-jamesmurdza--awesome-ai-devtools) | [Code Generation](../topics/code-generation.md#repo-jamesmurdza--awesome-ai-devtools) | [Developer Productivity](../topics/developer-productivity.md#repo-jamesmurdza--awesome-ai-devtools) | [Documentation](../topics/documentation.md#repo-jamesmurdza--awesome-ai-devtools)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-jamesmurdza--awesome-ai-devtools) | [Code Generation](../topics/code-generation.md#repo-jamesmurdza--awesome-ai-devtools) | [Developer Productivity](../topics/developer-productivity.md#repo-jamesmurdza--awesome-ai-devtools) | [Documentation](../topics/documentation.md#repo-jamesmurdza--awesome-ai-devtools) | [Reference](../topics/reference.md#repo-jamesmurdza--awesome-ai-devtools)
 - **Kind:** Curated List
 - **Interfaces:** None established
 - **Ecosystems:** None established
 - **Best for:** Developers comparing AI-assisted development tools across several interface types; Researchers who need a broad starting index for developer-focused AI tools
 - **Languages:** Markdown, YAML
-- **License:** No license file or SPDX identifier found in the retained source bundle
+- **License:** CC0-1.0
 - **Lifecycle:** Active
-- **GitHub stars:** 3,999
+- **GitHub stars:** 4,008
 
 **Key features**
 
@@ -651,7 +651,7 @@ A Markdown record of discussions between John Ousterhout and Robert C. Martin, h
 - **Languages:** Markdown
 - **License:** No license file or SPDX identifier found in the retained source bundle
 - **Lifecycle:** Unknown
-- **GitHub stars:** 2,012
+- **GitHub stars:** 2,039
 
 **Key features**
 
@@ -666,7 +666,7 @@ A Markdown record of discussions between John Ousterhout and Robert C. Martin, h
 A documentation assistant for LangChain, LangGraph, and LangSmith that combines managed agent deployment, documentation and support-base search, on-topic guardrails, URL validation, and a Next.js public chat interface.
 
 - **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-langchain-ai--chat-langchain)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-langchain-ai--chat-langchain) | [Chat UI](../topics/chat-ui.md#repo-langchain-ai--chat-langchain) | [Documentation](../topics/documentation.md#repo-langchain-ai--chat-langchain) | [Search](../topics/search.md#repo-langchain-ai--chat-langchain) | [Tool Use](../topics/tool-use.md#repo-langchain-ai--chat-langchain) | [Deployment](../topics/deployment.md#repo-langchain-ai--chat-langchain)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-langchain-ai--chat-langchain) | [MCP](../topics/mcp.md#repo-langchain-ai--chat-langchain) | [Chat UI](../topics/chat-ui.md#repo-langchain-ai--chat-langchain) | [Documentation](../topics/documentation.md#repo-langchain-ai--chat-langchain) | [Search](../topics/search.md#repo-langchain-ai--chat-langchain) | [Tool Use](../topics/tool-use.md#repo-langchain-ai--chat-langchain) | [Deployment](../topics/deployment.md#repo-langchain-ai--chat-langchain)
 - **Kind:** Application
 - **Interfaces:** Web
 - **Ecosystems:** LangChain, LangGraph
@@ -674,7 +674,7 @@ A documentation assistant for LangChain, LangGraph, and LangSmith that combines 
 - **Languages:** Python, TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 6,479
+- **GitHub stars:** 6,483
 
 **Key features**
 
@@ -697,7 +697,7 @@ A Chinese-language collection of copy-ready prompts and linked agent-skill workf
 - **Languages:** Markdown
 - **License:** No license identified
 - **Lifecycle:** Active
-- **GitHub stars:** 36,232
+- **GitHub stars:** 36,830
 
 **Key features**
 
@@ -720,7 +720,7 @@ The Hugo source repository for staffeng.com, a collection of stories about reach
 - **Languages:** HTML, Markdown
 - **License:** No license identified
 - **Lifecycle:** Unknown
-- **GitHub stars:** 258
+- **GitHub stars:** 259
 
 **Key features**
 
@@ -735,15 +735,15 @@ The Hugo source repository for staffeng.com, a collection of stories about reach
 A modeling language and toolchain for generating software architecture diagrams from a textual model.
 
 - **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-likec4--likec4)
-- **Topics:** [Visualization](../topics/visualization.md#repo-likec4--likec4) | [Documentation](../topics/documentation.md#repo-likec4--likec4) | [Developer Productivity](../topics/developer-productivity.md#repo-likec4--likec4)
+- **Topics:** [Visualization](../topics/visualization.md#repo-likec4--likec4) | [MCP](../topics/mcp.md#repo-likec4--likec4) | [Documentation](../topics/documentation.md#repo-likec4--likec4) | [Developer Productivity](../topics/developer-productivity.md#repo-likec4--likec4)
 - **Kind:** Language
-- **Interfaces:** CLI, Web, IDE
+- **Interfaces:** Agent integration, SDK, CLI, Web, IDE
 - **Ecosystems:** None established
 - **Best for:** Teams documenting and evolving software architecture as code
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 6,136
+- **GitHub stars:** 6,595
 
 **Key features**
 
@@ -766,7 +766,7 @@ Work-in-progress chapter notes and architecture diagrams based on both volumes o
 - **Languages:** Markdown
 - **License:** No repository license grant
 - **Lifecycle:** Active
-- **GitHub stars:** 29,025
+- **GitHub stars:** 29,950
 
 **Key features**
 
@@ -789,7 +789,7 @@ A set of tools and libraries that turn Markdown headings and lists into interact
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 13,309
+- **GitHub stars:** 13,388
 
 **Key features**
 
@@ -806,13 +806,13 @@ A beginner-friendly, 12-week curriculum of AI lessons, executable notebooks, qui
 - **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-microsoft--ai-for-beginners)
 - **Topics:** [Learning](../topics/learning.md#repo-microsoft--ai-for-beginners) | [Tutorials](../topics/tutorials.md#repo-microsoft--ai-for-beginners) | [Machine Learning](../topics/machine-learning.md#repo-microsoft--ai-for-beginners) | [Documentation](../topics/documentation.md#repo-microsoft--ai-for-beginners) | [Open Source](../topics/open-source.md#repo-microsoft--ai-for-beginners)
 - **Kind:** Guide
-- **Interfaces:** None established
+- **Interfaces:** Web
 - **Ecosystems:** None established
 - **Best for:** Learners seeking a structured introduction to AI concepts and neural networks; Educators adapting an open curriculum with hands-on notebook material
 - **Languages:** Jupyter Notebook, Python, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 71,153
+- **GitHub stars:** 72,024
 
 **Key features**
 
@@ -830,12 +830,12 @@ A hands-on, multilingual curriculum for learning the Model Context Protocol, pro
 - **Topics:** [Learning](../topics/learning.md#repo-microsoft--mcp-for-beginners) | [MCP](../topics/mcp.md#repo-microsoft--mcp-for-beginners) | [Tutorials](../topics/tutorials.md#repo-microsoft--mcp-for-beginners) | [AI Agents](../topics/ai-agents.md#repo-microsoft--mcp-for-beginners) | [Security](../topics/security.md#repo-microsoft--mcp-for-beginners) | [Documentation](../topics/documentation.md#repo-microsoft--mcp-for-beginners) | [Open Source](../topics/open-source.md#repo-microsoft--mcp-for-beginners)
 - **Kind:** Guide
 - **Interfaces:** None established
-- **Ecosystems:** None established
+- **Ecosystems:** Cursor, Cline
 - **Best for:** Developers learning to build and integrate MCP clients and servers; Teams that want guided examples in C#, Java, JavaScript, Rust, Python, or TypeScript
 - **Languages:** C#, Java, JavaScript, Python, Rust, TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 17,697
+- **GitHub stars:** 17,905
 
 **Key features**
 
@@ -850,7 +850,7 @@ A hands-on, multilingual curriculum for learning the Model Context Protocol, pro
 An independent, agentskills.io-format library of cybersecurity workflows for AI agents, spanning defensive, investigative, governance, and authorized offensive-security work.
 
 - **Category:** [Security and Safety](../categories/security-and-safety.md#repo-mukul975--anthropic-cybersecurity-skills)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-mukul975--anthropic-cybersecurity-skills) | [Agent Skills](../topics/agent-skills.md#repo-mukul975--anthropic-cybersecurity-skills) | [Security](../topics/security.md#repo-mukul975--anthropic-cybersecurity-skills) | [Policy Enforcement](../topics/policy-enforcement.md#repo-mukul975--anthropic-cybersecurity-skills) | [Documentation](../topics/documentation.md#repo-mukul975--anthropic-cybersecurity-skills) | [Open Source](../topics/open-source.md#repo-mukul975--anthropic-cybersecurity-skills)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-mukul975--anthropic-cybersecurity-skills) | [Agent Skills](../topics/agent-skills.md#repo-mukul975--anthropic-cybersecurity-skills) | [Security](../topics/security.md#repo-mukul975--anthropic-cybersecurity-skills) | [Documentation](../topics/documentation.md#repo-mukul975--anthropic-cybersecurity-skills) | [Open Source](../topics/open-source.md#repo-mukul975--anthropic-cybersecurity-skills)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** Agent integration
 - **Ecosystems:** None established
@@ -858,7 +858,7 @@ An independent, agentskills.io-format library of cybersecurity workflows for AI 
 - **Languages:** Python, Markdown
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 36,537
+- **GitHub stars:** 37,768
 
 **Key features**
 
@@ -876,12 +876,12 @@ An agent skill and plugin for producing recent, cited research briefs by searchi
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-mvanhorn--last30days-skill) | [Agent Skills](../topics/agent-skills.md#repo-mvanhorn--last30days-skill) | [Web Search](../topics/web-search.md#repo-mvanhorn--last30days-skill) | [MCP](../topics/mcp.md#repo-mvanhorn--last30days-skill) | [Documentation](../topics/documentation.md#repo-mvanhorn--last30days-skill) | [Developer Productivity](../topics/developer-productivity.md#repo-mvanhorn--last30days-skill)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, OpenClaw
 - **Best for:** Developers and researchers investigating people, companies, products, or trends; Agent hosts that can load an Agent Skills plugin or an MCP bundle
 - **Languages:** Python, Go, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 72,347
+- **GitHub stars:** 85,761
 
 **Key features**
 
@@ -904,7 +904,7 @@ An OpenAI-maintained collection of example code and guides for common OpenAI API
 - **Languages:** Python, Jupyter Notebook
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 77,302
+- **GitHub stars:** 78,483
 
 **Key features**
 
@@ -927,7 +927,7 @@ A curated collection of Markdown-based Cursor Project Rules (`.mdc`) that provid
 - **Languages:** JavaScript, Markdown
 - **License:** CC0-1.0
 - **Lifecycle:** Active
-- **GitHub stars:** 41,181
+- **GitHub stars:** 41,256
 
 **Key features**
 
@@ -962,7 +962,7 @@ An AsciiDoc compilation of Tudor Girba and Simon Wardley's Rewilding Software En
 
 ## [claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts)
 
-A versioned, Markdown-based reference that extracts and tracks Claude Code system prompts, tool descriptions, agent prompts, and their token counts from the current Claude Code npm release.
+A versioned Markdown catalog of Claude Code prompts, tool descriptions, and token counts. The 2.1.350 catalog reconstructs material from the Linux x64 build.
 
 - **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-piebald-ai--claude-code-system-prompts)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-piebald-ai--claude-code-system-prompts) | [Coding Agents](../topics/coding-agents.md#repo-piebald-ai--claude-code-system-prompts) | [Prompt Engineering](../topics/prompt-engineering.md#repo-piebald-ai--claude-code-system-prompts) | [Documentation](../topics/documentation.md#repo-piebald-ai--claude-code-system-prompts) | [Reference](../topics/reference.md#repo-piebald-ai--claude-code-system-prompts)
@@ -970,39 +970,16 @@ A versioned, Markdown-based reference that extracts and tracks Claude Code syste
 - **Interfaces:** None established
 - **Ecosystems:** Claude Code
 - **Best for:** Inspecting the documented prompt material and built-in instructions used by Claude Code; Comparing prompt changes across Claude Code releases for research or tooling work
-- **Languages:** Markdown, JavaScript
+- **Languages:** Markdown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 13,209
+- **GitHub stars:** 13,358
 
 **Key features**
 
-  - Lists over 500 extracted prompt strings, including system, tool, agent, utility, and skill prompts
+  - Groups system, tool, agent, and utility prompts by purpose
   - Records prompt token counts and notes that environment-specific interpolation can change counts in a live session
-  - Maintains a changelog spanning Claude Code prompt changes from version 2.0.14 onward
-
-<a id="repo-reorx--awesome-chatgpt-api"></a>
-
-## [Awesome ChatGPT API](https://github.com/reorx/awesome-chatgpt-api)
-
-A curated Markdown directory of applications, extensions, command-line tools, chatbots, and development resources built around the ChatGPT API.
-
-- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-reorx--awesome-chatgpt-api)
-- **Topics:** [LLMs](../topics/llms.md#repo-reorx--awesome-chatgpt-api) | [Documentation](../topics/documentation.md#repo-reorx--awesome-chatgpt-api)
-- **Kind:** Curated List
-- **Interfaces:** None established
-- **Ecosystems:** None established
-- **Best for:** Finding self-hosted or client-side ChatGPT API project examples; Browsing categorized implementation references and developer tools
-- **Languages:** Markdown
-- **License:** No license declared
-- **Lifecycle:** Unknown
-- **GitHub stars:** 6,450
-
-**Key features**
-
-  - Sections for browser plugins and extensions, web applications, and desktop and mobile applications
-  - A command-line section covering interactive clients, translation utilities, and API-oriented tools
-  - Chatbot entries plus a development section with projects, tools, and articles
+  - Links the last JavaScript extraction at 2.1.337 and selected changes since then
 
 <a id="repo-thedaviddias--front-end-checklist"></a>
 
@@ -1011,7 +988,7 @@ A curated Markdown directory of applications, extensions, command-line tools, ch
 A front-end quality system containing 386 prioritized rules across eleven categories, delivered as a browsable website, a README checklist, reusable skills, and hosted or local MCP tooling for review and audit workflows.
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-thedaviddias--front-end-checklist)
-- **Topics:** [Web](../topics/web.md#repo-thedaviddias--front-end-checklist) | [Frontend Development](../topics/frontend-development.md#repo-thedaviddias--front-end-checklist) | [Accessibility](../topics/accessibility.md#repo-thedaviddias--front-end-checklist) | [Security](../topics/security.md#repo-thedaviddias--front-end-checklist) | [Testing](../topics/testing.md#repo-thedaviddias--front-end-checklist) | [Performance](../topics/performance.md#repo-thedaviddias--front-end-checklist) | [MCP](../topics/mcp.md#repo-thedaviddias--front-end-checklist) | [AI Agents](../topics/ai-agents.md#repo-thedaviddias--front-end-checklist) | [Documentation](../topics/documentation.md#repo-thedaviddias--front-end-checklist)
+- **Topics:** [Web](../topics/web.md#repo-thedaviddias--front-end-checklist) | [Agent Skills](../topics/agent-skills.md#repo-thedaviddias--front-end-checklist) | [Frontend Development](../topics/frontend-development.md#repo-thedaviddias--front-end-checklist) | [Accessibility](../topics/accessibility.md#repo-thedaviddias--front-end-checklist) | [Security](../topics/security.md#repo-thedaviddias--front-end-checklist) | [Testing](../topics/testing.md#repo-thedaviddias--front-end-checklist) | [Performance](../topics/performance.md#repo-thedaviddias--front-end-checklist) | [MCP](../topics/mcp.md#repo-thedaviddias--front-end-checklist) | [AI Agents](../topics/ai-agents.md#repo-thedaviddias--front-end-checklist) | [Documentation](../topics/documentation.md#repo-thedaviddias--front-end-checklist)
 - **Kind:** Reference
 - **Interfaces:** Web, Agent integration
 - **Ecosystems:** None established
@@ -1019,7 +996,7 @@ A front-end quality system containing 386 prioritized rules across eleven catego
 - **Languages:** TypeScript, MDX
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 74,793
+- **GitHub stars:** 75,051
 
 **Key features**
 
@@ -1042,7 +1019,7 @@ A Node.js command-line tool that inserts or updates tables of contents in Markdo
 - **Languages:** JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 4,476
+- **GitHub stars:** 4,477
 
 **Key features**
 
@@ -1057,7 +1034,7 @@ A Node.js command-line tool that inserts or updates tables of contents in Markdo
 A curated reference to official and community Claude Skills, skill-authoring guidance, related tools, and documentation for customizing Claude workflows.
 
 - **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-travisvn--awesome-claude-skills)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-travisvn--awesome-claude-skills) | [Agent Skills](../topics/agent-skills.md#repo-travisvn--awesome-claude-skills) | [LLMs](../topics/llms.md#repo-travisvn--awesome-claude-skills) | [MCP](../topics/mcp.md#repo-travisvn--awesome-claude-skills) | [Documentation](../topics/documentation.md#repo-travisvn--awesome-claude-skills)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-travisvn--awesome-claude-skills) | [Learning](../topics/learning.md#repo-travisvn--awesome-claude-skills) | [Agent Skills](../topics/agent-skills.md#repo-travisvn--awesome-claude-skills) | [LLMs](../topics/llms.md#repo-travisvn--awesome-claude-skills) | [MCP](../topics/mcp.md#repo-travisvn--awesome-claude-skills) | [Documentation](../topics/documentation.md#repo-travisvn--awesome-claude-skills)
 - **Kind:** Curated List
 - **Interfaces:** None established
 - **Ecosystems:** Claude Code
@@ -1065,7 +1042,7 @@ A curated reference to official and community Claude Skills, skill-authoring gui
 - **Languages:** Unknown
 - **License:** NOASSERTION
 - **Lifecycle:** Active
-- **GitHub stars:** 15,904
+- **GitHub stars:** 16,137
 
 **Key features**
 
@@ -1088,7 +1065,7 @@ A broad technical reference of tools, manuals, cheatsheets, links, and shell exa
 - **Languages:** Unknown
 - **License:** MIT
 - **Lifecycle:** Maintenance
-- **GitHub stars:** 260,417
+- **GitHub stars:** 267,111
 
 **Key features**
 
@@ -1111,13 +1088,36 @@ A documentation resource for using React with TypeScript effectively, combining 
 - **Languages:** TypeScript, Markdown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 47,089
+- **GitHub stars:** 47,085
 
 **Key features**
 
   - Covers TypeScript setup, basic type examples, React component patterns, hooks, forms, events, refs, and portals
   - Includes advanced guidance for generic types, reusable utilities, React and TypeScript libraries, and DefinitelyTyped contributions
   - Publishes its content both as the repository README and as a searchable documentation website
+
+<a id="repo-vercel-labs--open-agents"></a>
+
+## [Open Agents](https://github.com/vercel-labs/open-agents)
+
+A migration reference and website for the former Open Agents coding-agent template, directing developers to Vercel’s eve framework.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-vercel-labs--open-agents)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-vercel-labs--open-agents) | [Reference](../topics/reference.md#repo-vercel-labs--open-agents) | [Documentation](../topics/documentation.md#repo-vercel-labs--open-agents)
+- **Kind:** Reference
+- **Interfaces:** Web
+- **Ecosystems:** None established
+- **Best for:** Developers migrating an Open Agents project to eve; Readers looking for the legacy background coding agent source
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Deprecated
+- **GitHub stars:** 5,942
+
+**Key features**
+
+  - Compares chat sessions, sandbox execution and pull requests with their eve equivalents
+  - Links to coding, knowledge assistant and issue automation templates maintained outside this repository
+  - Identifies the legacy implementation at commit cf865e94
 
 <a id="repo-zakirullin--cognitive-load"></a>
 
@@ -1134,7 +1134,7 @@ A living software-design guide that argues for reducing extraneous cognitive loa
 - **Languages:** Unknown
 - **License:** CC-BY-4.0
 - **Lifecycle:** Active
-- **GitHub stars:** 12,545
+- **GitHub stars:** 12,574
 
 **Key features**
 
@@ -1149,7 +1149,7 @@ A living software-design guide that argues for reducing extraneous cognitive loa
 A curated README-based collection of AI reading links, books, papers, research organizations, training environments, and selected notebooks.
 
 - **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-zslucky--awesome-ai-books)
-- **Topics:** [Documentation](../topics/documentation.md#repo-zslucky--awesome-ai-books) | [Reference](../topics/reference.md#repo-zslucky--awesome-ai-books) | [Tutorials](../topics/tutorials.md#repo-zslucky--awesome-ai-books) | [Machine Learning](../topics/machine-learning.md#repo-zslucky--awesome-ai-books) | [LLMs](../topics/llms.md#repo-zslucky--awesome-ai-books)
+- **Topics:** [Documentation](../topics/documentation.md#repo-zslucky--awesome-ai-books) | [Learning](../topics/learning.md#repo-zslucky--awesome-ai-books) | [Reference](../topics/reference.md#repo-zslucky--awesome-ai-books) | [Tutorials](../topics/tutorials.md#repo-zslucky--awesome-ai-books) | [Machine Learning](../topics/machine-learning.md#repo-zslucky--awesome-ai-books) | [LLMs](../topics/llms.md#repo-zslucky--awesome-ai-books)
 - **Kind:** Curated List
 - **Interfaces:** None established
 - **Ecosystems:** None established
@@ -1157,7 +1157,7 @@ A curated README-based collection of AI reading links, books, papers, research o
 - **Languages:** Jupyter Notebook
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 1,842
+- **GitHub stars:** 1,854
 
 **Key features**
 

@@ -49,24 +49,24 @@ import:
     default_branch: main
     description: Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.
     disabled: false
-    fetched_at: 2026-12-12T09:05:32.297Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 3142
+    forks: 3151
     homepage: ""
     latest_release: null
     license_spdx: NOASSERTION
-    open_issues: 359
+    open_issues: 362
     primary_language: Python
     pushed_at: 2026-04-14T15:29:57Z
-    stars: 19875
+    stars: 19949
     topics: []
-    updated_at: 2026-12-12T08:33:29Z
+    updated_at: 2026-12-19T04:52:05Z
   sources:
     - observed_at: 2026-12-03T19:58:41Z
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: imported
+  state: refreshed
 repository:
   aliases: []
   github_node_id: R_kgDOI1Cqzg

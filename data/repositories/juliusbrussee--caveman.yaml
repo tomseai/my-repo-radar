@@ -3,7 +3,9 @@ analysis:
   classification:
     primary_category: "context-and-memory"
     state: "provisional"
-    technologies: []
+    technologies:
+      - go
+      - javascript
     topics:
       - ai-agents
       - llms
@@ -38,19 +40,19 @@ import:
     default_branch: main
     description: "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable."
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 7118
+    forks: 7482
     homepage: https://docs.caveman.so/caveman
     latest_release:
-      tag: v4.2.0
-      published_at: 2026-11-22T07:10:51Z
-      url: https://github.com/JuliusBrussee/caveman/releases/tag/v4.2.0
+      tag: v5.1.0
+      url: https://github.com/JuliusBrussee/caveman/releases/tag/v5.1.0
+      published_at: 2026-11-30T05:32:43Z
     license_spdx: Apache-2.0
-    open_issues: 110
+    open_issues: 184
     primary_language: Go
-    pushed_at: 2026-11-22T06:55:27Z
-    stars: 122069
+    pushed_at: 2026-12-16T05:14:27Z
+    stars: 127552
     topics:
       - ai
       - anthropic
@@ -62,7 +64,7 @@ import:
       - prompt-engineering
       - skill
       - tokens
-    updated_at: 2026-11-22T11:59:59Z
+    updated_at: 2026-12-19T10:00:18Z
   sources:
     - observed_at: 2026-04-12T17:11:43Z
       relation: starred

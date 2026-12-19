@@ -22,8 +22,8 @@ analysis:
       confidence: "medium"
   state: "researched"
   summary:
-    one_line: "An agent-harness extension suite for OpenCode and Codex CLI workflows."
-    why_useful: "It packages agents, rules, skills, hooks, and MCP integrations for the documented OpenCode and Codex CLI editions."
+    one_line: "A senpi-based coding agent with persistent Markdown memory and model routing."
+    why_useful: "It carries project context across sessions and can import settings from earlier OpenCode and Codex editions."
 curation:
   confidence: null
   evidence: []
@@ -41,19 +41,19 @@ import:
     default_branch: dev
     description: 'OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.'
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 5834
+    forks: 5868
     homepage: https://omo.dev
     latest_release:
-      tag: v5.1.81
-      published_at: 2026-11-21T21:53:04Z
-      url: https://github.com/code-yeongyu/oh-my-openagent/releases/tag/v5.1.81
+      tag: v5.1.154
+      url: https://github.com/code-yeongyu/oh-my-openagent/releases/tag/v5.1.154
+      published_at: 2026-12-18T14:01:50Z
     license_spdx: NOASSERTION
-    open_issues: 3002
+    open_issues: 2414
     primary_language: TypeScript
-    pushed_at: 2026-11-22T12:06:53Z
-    stars: 71053
+    pushed_at: 2026-12-19T09:59:08Z
+    stars: 71580
     topics:
       - ai
       - ai-agents
@@ -70,7 +70,7 @@ import:
       - orchestration
       - tui
       - typescript
-    updated_at: 2026-11-22T11:11:56Z
+    updated_at: 2026-12-19T08:54:07Z
   sources:
     - observed_at: 2026-01-27T16:39:47Z
       relation: starred

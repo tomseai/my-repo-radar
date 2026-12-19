@@ -52,16 +52,19 @@ import:
     default_branch: develop
     description: The world's most flexible commerce platform for agents and developers
     disabled: false
-    fetched_at: 2026-12-12T09:05:32.297Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 5622
+    forks: 5646
     homepage: https://medusajs.com
-    latest_release: null
+    latest_release:
+      tag: v2.25.0
+      url: https://github.com/medusajs/medusa/releases/tag/v2.25.0
+      published_at: 2026-12-18T10:03:11Z
     license_spdx: NOASSERTION
-    open_issues: 153
+    open_issues: 115
     primary_language: TypeScript
-    pushed_at: 2026-12-11T20:25:46Z
-    stars: 37685
+    pushed_at: 2026-12-19T00:57:34Z
+    stars: 37768
     topics:
       - ai-coding
       - ai-tools
@@ -74,13 +77,13 @@ import:
       - nodejs
       - react
       - typescript
-    updated_at: 2026-12-12T08:54:28Z
+    updated_at: 2026-12-19T08:21:19Z
   sources:
     - observed_at: 2026-12-05T21:23:44Z
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: imported
+  state: refreshed
 repository:
   aliases: []
   github_node_id: MDEwOlJlcG9zaXRvcnkyMzQ3Mzk5NzY=

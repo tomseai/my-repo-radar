@@ -36,16 +36,16 @@ import:
     default_branch: main
     description: The Generative AI Landscape - A Collection of Awesome Generative AI Applications
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1039
+    forks: 1052
     homepage: https://www.thataicollection.com/
     latest_release: null
     license_spdx: MIT
-    open_issues: 30
+    open_issues: 33
     primary_language: null
-    pushed_at: 2026-11-20T22:51:04Z
-    stars: 9289
+    pushed_at: 2026-12-18T05:53:35Z
+    stars: 9319
     topics:
       - ai
       - artificial-intelligence
@@ -60,7 +60,7 @@ import:
       - generative-testing
       - generative-text
       - software-development
-    updated_at: 2026-11-22T05:31:26Z
+    updated_at: 2026-12-19T09:32:21Z
   sources:
     - observed_at: 2026-04-03T15:44:27Z
       relation: starred

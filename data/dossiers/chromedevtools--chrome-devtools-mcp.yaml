@@ -2,9 +2,9 @@ schema_version: 3
 repository_id: github:ChromeDevTools/chrome-devtools-mcp
 research:
   state: complete
-  source_commit: ab911a6dd71ed4960c1c679f831c7b5607bc5505
-  bundle_collected_at: 2026-11-22T12:09:15.922Z
-  researched_at: 2026-11-22T12:22:56.258Z
+  source_commit: a14ac44b81cbfbdd98be13913bcfa86859a15a2c
+  bundle_collected_at: 2026-12-19T10:13:18.351Z
+  researched_at: 2026-12-19T10:19:07.711Z
   confidence: high
 classification:
   primary_category: "automation-and-tools"
@@ -14,11 +14,16 @@ classification:
     - browser-automation
     - debugging
     - performance
-  ecosystems: []
+    - accessibility
+  ecosystems:
+    - claude-code
+    - gemini-cli
+    - github-copilot
+    - pi
 project:
   name: Chrome DevTools for agents
   kind: mcp-server
-  summary: An MCP server and command-line tool that lets coding agents control and inspect a live Chrome browser for automation, debugging, and performance analysis.
+  summary: Chrome DevTools for agents provides an MCP server and CLI for automating Chrome, debugging pages and profiling performance.
   best_for:
     - Coding-agent workflows that need browser inspection and debugging
     - Developers investigating browser network, console, and performance issues
@@ -28,50 +33,54 @@ key_features:
   - Inspects network requests, console messages, and screenshots
   - Offers a three-tool slim mode for navigation, script evaluation, and screenshots
   - Can connect to an existing Chrome instance through a debugging URL or WebSocket endpoint
-  - Packages agent skills for the MCP server, CLI, and specialized debugging workflows
+  - Includes skills for accessibility audits, cookie debugging, memory leaks and Largest Contentful Paint
 usage:
   interfaces:
     - cli
     - agent-integration
   installation:
-    - run with npx as chrome-devtools-mcp
-    - install the CLI package globally with npm
-    - build from source with npm
+    - Use Node.js LTS, npm and current Chrome; configure the MCP client to launch npx -y chrome-devtools-mcp@latest
+    - Install chrome-devtools-mcp globally with npm to run the chrome-devtools CLI
+    - Install the server and skills together via Claude Code, Codex or Copilot plugins or the Gemini CLI extension
   setup: moderate
 technology:
   languages:
     - TypeScript
     - JavaScript
   notable_components:
-    - Model Context Protocol SDK
+    - Node.js
     - Puppeteer
     - Chrome DevTools
-    - Lighthouse
 license:
-  spdx: Apache-2.0
-  name: Apache License 2.0
-  notes: Permissive license that requires preservation of license and notice files; it includes an express patent grant and excludes warranty and liability.
+  spdx: BSD-3-Clause
+  name: BSD 3-Clause License
+  notes: >-
+    Source and binary redistributions must retain or reproduce the copyright notice, conditions and disclaimer.
+    Using Google or contributor names for endorsement requires prior written permission.
 status:
   lifecycle: active
   archived: false
-  latest_release: chrome-devtools-mcp-v1.13.0
-  latest_release_at: 2026-11-11
+  latest_release: chrome-devtools-mcp-v1.17.0
+  latest_release_at: 2026-12-17
 strengths:
   - Uses Chrome DevTools capabilities directly instead of a page-only automation API
   - Provides both a broad tool set and a constrained slim mode
   - Documents integration with numerous MCP clients and direct CLI use
 caveats:
+  - GitHub is a read-only mirror; development and issue tracking take place in Chromium
+  - Manually installed skills need refreshing when tool versions change
   - MCP clients can inspect, modify, and receive browser content, so sensitive sessions should not be exposed to untrusted clients
   - Usage statistics and npm update checks are enabled by default but have documented opt-outs
   - Official support is limited to Google Chrome and Chrome for Testing; other Chromium browsers are not guaranteed
   - Performance tooling can send trace URLs to the CrUX API unless disabled
 sources:
-  - https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/ab911a6dd71ed4960c1c679f831c7b5607bc5505/README.md
-  - https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/ab911a6dd71ed4960c1c679f831c7b5607bc5505/docs/tool-reference.md
-  - https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/ab911a6dd71ed4960c1c679f831c7b5607bc5505/docs/cli.md
-  - https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/ab911a6dd71ed4960c1c679f831c7b5607bc5505/package.json
-  - https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/ab911a6dd71ed4960c1c679f831c7b5607bc5505/LICENSE
-  - https://github.com/ChromeDevTools/chrome-devtools-mcp/releases.atom
-  - https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.13.0
-  - https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/ab911a6dd71ed4960c1c679f831c7b5607bc5505/docs/configuration.md
-  - https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/ab911a6dd71ed4960c1c679f831c7b5607bc5505/docs/client-configurations.md
+  - https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/a14ac44b81cbfbdd98be13913bcfa86859a15a2c/README.md
+  - https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/a14ac44b81cbfbdd98be13913bcfa86859a15a2c/LICENSE
+  - https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/a14ac44b81cbfbdd98be13913bcfa86859a15a2c/CHANGELOG.md
+  - https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/a14ac44b81cbfbdd98be13913bcfa86859a15a2c/package.json
+  - https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/a14ac44b81cbfbdd98be13913bcfa86859a15a2c/docs/client-configurations.md
+  - https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/a14ac44b81cbfbdd98be13913bcfa86859a15a2c/docs/configuration.md
+  - https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/a14ac44b81cbfbdd98be13913bcfa86859a15a2c/docs/cli.md
+  - https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/a14ac44b81cbfbdd98be13913bcfa86859a15a2c/docs/slim-tool-reference.md
+  - https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/a14ac44b81cbfbdd98be13913bcfa86859a15a2c/docs/tool-reference.md
+  - https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.17.0

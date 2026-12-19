@@ -67,7 +67,7 @@ strengths:
 
 caveats:
   - Requires both the LLM tool and an installed, authenticated OpenAI Codex CLI
-  - The retained release feed contains only the initial prerelease, 0.1a0
+  - The release feed contains only alpha builds, most recently 0.1a1 (2026-12-18)
   - The bundle does not establish a current maintenance or support policy
 
 sources:

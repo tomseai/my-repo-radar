@@ -2,7 +2,7 @@
 
 # Developer Productivity
 
-[Back to the main catalog](../README.md) | **87 repositories**
+[Back to the main catalog](../README.md) | **89 repositories**
 
 ## Primary categories represented
 
@@ -12,7 +12,7 @@
 - [Backend and Services](../categories/backend-and-services.md) (1)
 - [Coding Agents](../categories/coding-agents.md) (8)
 - [Context and Memory](../categories/context-and-memory.md) (7)
-- [Developer Tooling](../categories/developer-tooling.md) (18)
+- [Developer Tooling](../categories/developer-tooling.md) (20)
 - [Frontend and UI](../categories/frontend-and-ui.md) (2)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (3)
 - [Learning and Reference](../categories/learning-and-reference.md) (11)
@@ -31,12 +31,12 @@ An MIT-licensed engineering workflow pack with 26 reusable agent skills, special
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-addyosmani--agent-skills) | [Coding Agents](../topics/coding-agents.md#repo-addyosmani--agent-skills) | [Agent Skills](../topics/agent-skills.md#repo-addyosmani--agent-skills) | [Agent Governance](../topics/agent-governance.md#repo-addyosmani--agent-skills) | [Spec Driven Development](../topics/spec-driven-development.md#repo-addyosmani--agent-skills) | [Testing](../topics/testing.md#repo-addyosmani--agent-skills) | [Code Review](../topics/code-review.md#repo-addyosmani--agent-skills) | [Developer Productivity](../topics/developer-productivity.md#repo-addyosmani--agent-skills)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** Claude Code, Gemini CLI
+- **Ecosystems:** Claude Code, Gemini CLI, Codex, OpenCode, GitHub Copilot, Cursor
 - **Best for:** Adding reusable, verification-oriented development workflows to compatible coding agents; Selecting focused skills for specification, planning, implementation, testing, review, and shipping
 - **Languages:** JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 119,672
+- **GitHub stars:** 125,686
 
 **Key features**
 
@@ -59,7 +59,7 @@ A reference software-factory template and installer that adds a repository-owned
 - **Languages:** Shell, Markdown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 374
+- **GitHub stars:** 466
 
 **Key features**
 
@@ -74,15 +74,15 @@ A reference software-factory template and installer that adds a repository-owned
 A reusable workflow layer of skills, rules, hooks, MCP configuration, and installers for AI-agent development harnesses.
 
 - **Category:** [Agent Workflows](../categories/agent-workflows.md#repo-affaan-m--ecc)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-affaan-m--ecc) | [Agent Harnesses](../topics/agent-harnesses.md#repo-affaan-m--ecc) | [Agent Skills](../topics/agent-skills.md#repo-affaan-m--ecc) | [MCP](../topics/mcp.md#repo-affaan-m--ecc) | [Security](../topics/security.md#repo-affaan-m--ecc) | [Developer Productivity](../topics/developer-productivity.md#repo-affaan-m--ecc)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-affaan-m--ecc) | [Agent Harnesses](../topics/agent-harnesses.md#repo-affaan-m--ecc) | [Agent Skills](../topics/agent-skills.md#repo-affaan-m--ecc) | [Agent Memory](../topics/agent-memory.md#repo-affaan-m--ecc) | [MCP](../topics/mcp.md#repo-affaan-m--ecc) | [Security](../topics/security.md#repo-affaan-m--ecc) | [Developer Productivity](../topics/developer-productivity.md#repo-affaan-m--ecc)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** Claude Code, Codex, OpenCode, GitHub Copilot, Cursor
+- **Ecosystems:** Claude Code, Codex, OpenCode, GitHub Copilot, Cursor, Gemini CLI, Hermes Agent, OpenClaw, Pi
 - **Best for:** Teams standardizing agent-assisted software-development workflows across more than one supported harness.
 - **Languages:** JavaScript, Python, Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 308,632
+- **GitHub stars:** 324,850
 
 **Key features**
 
@@ -94,10 +94,10 @@ A reusable workflow layer of skills, rules, hooks, MCP configuration, and instal
 
 ## [Alchemy](https://github.com/alchemy-run/alchemy)
 
-A TypeScript infrastructure-as-code framework built on Effect that combines cloud resources and application logic in one type-safe executable program.
+Alchemy is a TypeScript framework built on Effect that combines cloud infrastructure, verifiable domain models and AI processes.
 
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-alchemy-run--alchemy)
-- **Topics:** [Cloud](../topics/cloud.md#repo-alchemy-run--alchemy) | [Deployment](../topics/deployment.md#repo-alchemy-run--alchemy) | [DevOps](../topics/devops.md#repo-alchemy-run--alchemy) | [Automation](../topics/automation.md#repo-alchemy-run--alchemy) | [Developer Productivity](../topics/developer-productivity.md#repo-alchemy-run--alchemy)
+- **Topics:** [Cloud](../topics/cloud.md#repo-alchemy-run--alchemy) | [Deployment](../topics/deployment.md#repo-alchemy-run--alchemy) | [Formal Verification](../topics/formal-verification.md#repo-alchemy-run--alchemy) | [Testing](../topics/testing.md#repo-alchemy-run--alchemy) | [DevOps](../topics/devops.md#repo-alchemy-run--alchemy) | [Automation](../topics/automation.md#repo-alchemy-run--alchemy) | [Developer Productivity](../topics/developer-productivity.md#repo-alchemy-run--alchemy)
 - **Kind:** Framework
 - **Interfaces:** CLI, SDK
 - **Ecosystems:** None established
@@ -105,13 +105,13 @@ A TypeScript infrastructure-as-code framework built on Effect that combines clou
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Experimental
-- **GitHub stars:** 2,041
+- **GitHub stars:** 2,449
 
 **Key features**
 
-  - Models infrastructure resources and application logic in one Effect program
-  - Provides typed bindings, errors, planning, deployment, and local development
-  - Supports AWS services, Cloudflare resources, IAM, SDKs, and smoke tests
+  - Defines domain commands, events and rules alongside infrastructure in TypeScript
+  - Tests scenarios in memory and checks invariants with counterexample search
+  - Describes AI processes in terms of permitted queries and commands
 
 <a id="repo-alexgreensh--token-optimizer"></a>
 
@@ -122,13 +122,13 @@ A plugin suite for supported AI coding assistants that audits context and token 
 - **Category:** [Context and Memory](../categories/context-and-memory.md#repo-alexgreensh--token-optimizer)
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-alexgreensh--token-optimizer) | [Context Engineering](../topics/context-engineering.md#repo-alexgreensh--token-optimizer) | [Token Usage](../topics/token-usage.md#repo-alexgreensh--token-optimizer) | [Developer Productivity](../topics/developer-productivity.md#repo-alexgreensh--token-optimizer)
 - **Kind:** Skill Or Plugin
-- **Interfaces:** CLI, Web, IDE, Agent integration
-- **Ecosystems:** Claude Code, Codex, OpenCode, GitHub Copilot, OpenClaw, Hermes Agent
+- **Interfaces:** CLI, Web, IDE, Desktop, Agent integration
+- **Ecosystems:** Claude Code, Codex, OpenCode, GitHub Copilot, OpenClaw, Hermes Agent, Pi, Cursor
 - **Best for:** Users of supported coding assistants who want to inspect and reduce context waste; Developers who want automatic session checkpoints and token-use diagnostics
 - **Languages:** Python, TypeScript
 - **License:** PolyForm-Noncommercial-1.0.0
 - **Lifecycle:** Active
-- **GitHub stars:** 3,043
+- **GitHub stars:** 3,364
 
 **Key features**
 
@@ -143,21 +143,44 @@ A plugin suite for supported AI coding assistants that audits context and token 
 An Anthropic agentic coding tool that works with a codebase through natural-language commands in the terminal, IDEs, and GitHub.
 
 - **Category:** [Coding Agents](../categories/coding-agents.md#repo-anthropics--claude-code)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-anthropics--claude-code) | [Coding Agents](../topics/coding-agents.md#repo-anthropics--claude-code) | [Git](../topics/git.md#repo-anthropics--claude-code) | [Code Generation](../topics/code-generation.md#repo-anthropics--claude-code) | [Developer Productivity](../topics/developer-productivity.md#repo-anthropics--claude-code) | [Agent Skills](../topics/agent-skills.md#repo-anthropics--claude-code)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-anthropics--claude-code) | [Coding Agents](../topics/coding-agents.md#repo-anthropics--claude-code) | [Git](../topics/git.md#repo-anthropics--claude-code) | [Code Generation](../topics/code-generation.md#repo-anthropics--claude-code) | [Developer Productivity](../topics/developer-productivity.md#repo-anthropics--claude-code) | [Agent Skills](../topics/agent-skills.md#repo-anthropics--claude-code) | [MCP](../topics/mcp.md#repo-anthropics--claude-code) | [GitHub](../topics/github.md#repo-anthropics--claude-code)
 - **Kind:** Application
-- **Interfaces:** CLI, IDE, Agent integration
+- **Interfaces:** CLI, TUI, IDE, Agent integration
 - **Ecosystems:** Claude Code
 - **Best for:** Developers who want an interactive coding agent in their existing workflow; Teams that need managed Claude Code settings and plugin extensions
 - **Languages:** Unknown
 - **License:** Proprietary; Anthropic Commercial Terms of Service
 - **Lifecycle:** Active
-- **GitHub stars:** 156,640
+- **GitHub stars:** 159,680
 
 **Key features**
 
   - Executes routine coding tasks and explains complex code
   - Handles Git workflows through natural-language commands
   - Works from the terminal, supported IDEs, or GitHub mentions
+
+<a id="repo-anthropics--rattle"></a>
+
+## [Rattle](https://github.com/anthropics/rattle)
+
+Rust-like systems language and research compiler that turns function contracts into proof obligations and targets x86 Linux executables.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-anthropics--rattle)
+- **Topics:** [Formal Verification](../topics/formal-verification.md#repo-anthropics--rattle) | [Testing](../topics/testing.md#repo-anthropics--rattle) | [Developer Productivity](../topics/developer-productivity.md#repo-anthropics--rattle)
+- **Kind:** Language
+- **Interfaces:** CLI
+- **Ecosystems:** None established
+- **Best for:** Language researchers studying how compiler proofs connect program contracts to machine code
+- **Languages:** Rattle, Rust, Lean
+- **License:** Apache-2.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 14,465
+
+**Key features**
+
+  - Express preconditions and postconditions in AnTT
+  - Discharge routine obligations with the borrow checker
+  - Check backend refinements against an x86 process model
 
 <a id="repo-arunalabs--mode"></a>
 
@@ -197,7 +220,7 @@ A hand-picked directory of tools and references for AI-assisted software develop
 - **Languages:** Markdown
 - **License:** CC0-1.0
 - **Lifecycle:** Active
-- **GitHub stars:** 899
+- **GitHub stars:** 916
 
 **Key features**
 
@@ -212,7 +235,7 @@ A hand-picked directory of tools and references for AI-assisted software develop
 A dependent-type programming language and compiler for parallel computation and mechanically checked program laws.
 
 - **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-bendlang--bend)
-- **Topics:** [Performance](../topics/performance.md#repo-bendlang--bend) | [Developer Productivity](../topics/developer-productivity.md#repo-bendlang--bend)
+- **Topics:** [Performance](../topics/performance.md#repo-bendlang--bend) | [Formal Verification](../topics/formal-verification.md#repo-bendlang--bend) | [Developer Productivity](../topics/developer-productivity.md#repo-bendlang--bend)
 - **Kind:** Language
 - **Interfaces:** CLI
 - **Ecosystems:** None established
@@ -220,7 +243,7 @@ A dependent-type programming language and compiler for parallel computation and 
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Experimental
-- **GitHub stars:** 25,751
+- **GitHub stars:** 26,386
 
 **Key features**
 
@@ -235,15 +258,15 @@ A dependent-type programming language and compiler for parallel computation and 
 An agent skill for revising formulaic AI-written prose while preserving its claims and adapting to a writer's voice.
 
 - **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-blader--humanizer)
-- **Topics:** [LLMs](../topics/llms.md#repo-blader--humanizer) | [Developer Productivity](../topics/developer-productivity.md#repo-blader--humanizer)
+- **Topics:** [LLMs](../topics/llms.md#repo-blader--humanizer) | [Agent Skills](../topics/agent-skills.md#repo-blader--humanizer) | [Developer Productivity](../topics/developer-productivity.md#repo-blader--humanizer)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** Agent integration
-- **Ecosystems:** Claude Code
+- **Ecosystems:** Codex, Pi, Claude Code
 - **Best for:** Writers editing AI-assisted drafts in compatible agents
 - **Languages:** Unknown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 72,133
+- **GitHub stars:** 82,318
 
 **Key features**
 
@@ -261,17 +284,17 @@ An AI-assisted software development method with agent skills and workflows for p
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-bmad-code-org--bmad-method) | [Agent Skills](../topics/agent-skills.md#repo-bmad-code-org--bmad-method) | [Task Planning](../topics/task-planning.md#repo-bmad-code-org--bmad-method) | [Spec Driven Development](../topics/spec-driven-development.md#repo-bmad-code-org--bmad-method) | [Multi Agent](../topics/multi-agent.md#repo-bmad-code-org--bmad-method) | [Developer Productivity](../topics/developer-productivity.md#repo-bmad-code-org--bmad-method)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex, GitHub Copilot, Cursor
 - **Best for:** Teams wanting a structured, scale-adaptive workflow for AI-assisted development; Developers using a compatible AI-powered IDE for planning and implementation work
 - **Languages:** JavaScript, Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 55,620
+- **GitHub stars:** 57,007
 
 **Key features**
 
   - Guided workflows for planning requirements, user experience, architecture, and implementation
-  - Specialized agent skills with context-sensitive help
+  - The bmad agent coordinates setup, updates and task selection across specialist agents
   - Modular installation with official domain-specific extensions
 
 <a id="repo-boundaryml--baml"></a>
@@ -289,7 +312,7 @@ A statically typed programming language and toolchain for defining reliable agen
 - **Languages:** Rust, TypeScript, Go
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 9,531
+- **GitHub stars:** 9,702
 
 **Key features**
 
@@ -312,7 +335,7 @@ A Rust command-line search tool that recursively searches files with regular exp
 - **Languages:** Rust
 - **License:** Unlicense OR MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 70,137
+- **GitHub stars:** 71,126
 
 **Key features**
 
@@ -327,15 +350,15 @@ A Rust command-line search tool that recursively searches files with regular exp
 A Claude Code starter-configuration repository that combines CLAUDE.md memory templates, hooks, subagents, slash commands, MCP guidance, and Git-worktree recipes for customizable AI-assisted project workflows.
 
 - **Category:** [Agent Workflows](../categories/agent-workflows.md#repo-centminmod--my-claude-code-setup)
-- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-centminmod--my-claude-code-setup) | [Agent Skills](../topics/agent-skills.md#repo-centminmod--my-claude-code-setup) | [MCP](../topics/mcp.md#repo-centminmod--my-claude-code-setup) | [Git](../topics/git.md#repo-centminmod--my-claude-code-setup) | [Worktrees](../topics/worktrees.md#repo-centminmod--my-claude-code-setup) | [Developer Productivity](../topics/developer-productivity.md#repo-centminmod--my-claude-code-setup)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-centminmod--my-claude-code-setup) | [Parallel Agents](../topics/parallel-agents.md#repo-centminmod--my-claude-code-setup) | [Agent Skills](../topics/agent-skills.md#repo-centminmod--my-claude-code-setup) | [MCP](../topics/mcp.md#repo-centminmod--my-claude-code-setup) | [Git](../topics/git.md#repo-centminmod--my-claude-code-setup) | [Worktrees](../topics/worktrees.md#repo-centminmod--my-claude-code-setup) | [Developer Productivity](../topics/developer-productivity.md#repo-centminmod--my-claude-code-setup)
 - **Kind:** Template
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** Claude Code
+- **Ecosystems:** Codex, Claude Code
 - **Best for:** Adapting a documented Claude Code configuration instead of starting from an empty project setup; Running isolated parallel Claude Code or Codex sessions with Git worktrees
 - **Languages:** Python, Shell, PowerShell
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 2,744
+- **GitHub stars:** 2,775
 
 **Key features**
 
@@ -358,7 +381,7 @@ An opinionated collection of books, articles, talks, and practical references fo
 - **Languages:** Markdown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 51,707
+- **GitHub stars:** 51,743
 
 **Key features**
 
@@ -376,17 +399,17 @@ A codebase-analysis tool that combines static analysis and LLM reasoning to prod
 - **Topics:** [Developer Productivity](../topics/developer-productivity.md#repo-codeboarding--codeboarding) | [Visualization](../topics/visualization.md#repo-codeboarding--codeboarding) | [Documentation](../topics/documentation.md#repo-codeboarding--codeboarding) | [LLMs](../topics/llms.md#repo-codeboarding--codeboarding) | [Multi Provider](../topics/multi-provider.md#repo-codeboarding--codeboarding)
 - **Kind:** Application
 - **Interfaces:** CLI, Web, IDE
-- **Ecosystems:** None established
+- **Ecosystems:** Ollama, LangChain
 - **Best for:** Developers and coding agents building a shared map of a codebase; Teams that want architecture diagrams and documentation in local, IDE, or CI workflows
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 2,694
+- **GitHub stars:** 2,724
 
 **Key features**
 
   - Generates high-level and component-level Mermaid architecture diagrams
-  - Writes Markdown documentation and analysis output under .codeboarding
+  - Stores analysis in .codeboarding and optionally renders Markdown with Mermaid diagrams, HTML, MDX, or reStructuredText
   - Uses static analysis, language servers, and LLM interpretation for architectural insights
 
 <a id="repo-codewebchat--cwc"></a>
@@ -396,15 +419,15 @@ A codebase-analysis tool that combines static analysis and LLM reasoning to prod
 An editor extension that turns selected workspace files into structured Markdown prompts for browser chatbots, configured model APIs, or agentic CLIs and helps apply the resulting edits.
 
 - **Category:** [Context and Memory](../categories/context-and-memory.md#repo-codewebchat--cwc)
-- **Topics:** [Code Generation](../topics/code-generation.md#repo-codewebchat--cwc) | [LLMs](../topics/llms.md#repo-codewebchat--cwc) | [Developer Productivity](../topics/developer-productivity.md#repo-codewebchat--cwc) | [Multi Provider](../topics/multi-provider.md#repo-codewebchat--cwc) | [Local First](../topics/local-first.md#repo-codewebchat--cwc)
+- **Topics:** [Code Generation](../topics/code-generation.md#repo-codewebchat--cwc) | [Context Engineering](../topics/context-engineering.md#repo-codewebchat--cwc) | [Codebase Search](../topics/codebase-search.md#repo-codewebchat--cwc) | [LLMs](../topics/llms.md#repo-codewebchat--cwc) | [Developer Productivity](../topics/developer-productivity.md#repo-codewebchat--cwc) | [Multi Provider](../topics/multi-provider.md#repo-codewebchat--cwc) | [Local First](../topics/local-first.md#repo-codewebchat--cwc)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** Web, IDE
-- **Ecosystems:** None established
+- **Ecosystems:** Codex, Claude Code, OpenCode
 - **Best for:** VS Code users who want file-aware prompts for hosted chats or their own model APIs; Developers who want to move selected code context between the editor and web chat tools
 - **Languages:** TypeScript
 - **License:** NOASSERTION
 - **Lifecycle:** Active
-- **GitHub stars:** 1,408
+- **GitHub stars:** 1,409
 
 **Key features**
 
@@ -422,12 +445,12 @@ A coding-agent skill for generating editable Excalidraw diagrams from natural-la
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-coleam00--excalidraw-diagram-skill) | [Agent Skills](../topics/agent-skills.md#repo-coleam00--excalidraw-diagram-skill) | [Visualization](../topics/visualization.md#repo-coleam00--excalidraw-diagram-skill) | [Developer Productivity](../topics/developer-productivity.md#repo-coleam00--excalidraw-diagram-skill)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, OpenCode
 - **Best for:** Coding-agent users creating and visually checking technical diagrams
 - **Languages:** Python
 - **License:** No license declaration found
 - **Lifecycle:** Unknown
-- **GitHub stars:** 5,323
+- **GitHub stars:** 5,459
 
 **Key features**
 
@@ -442,7 +465,7 @@ A coding-agent skill for generating editable Excalidraw diagrams from natural-la
 A browser-based, VS Code-style interface for browsing GitHub repositories by replacing github.com with github1s.com in a repository URL.
 
 - **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-conwnet--github1s)
-- **Topics:** [GitHub](../topics/github.md#repo-conwnet--github1s) | [Web](../topics/web.md#repo-conwnet--github1s) | [Codebase Search](../topics/codebase-search.md#repo-conwnet--github1s) | [Developer Productivity](../topics/developer-productivity.md#repo-conwnet--github1s)
+- **Topics:** [GitHub](../topics/github.md#repo-conwnet--github1s) | [Chat UI](../topics/chat-ui.md#repo-conwnet--github1s) | [MCP](../topics/mcp.md#repo-conwnet--github1s) | [Web](../topics/web.md#repo-conwnet--github1s) | [Codebase Search](../topics/codebase-search.md#repo-conwnet--github1s) | [Developer Productivity](../topics/developer-productivity.md#repo-conwnet--github1s)
 - **Kind:** Application
 - **Interfaces:** Web
 - **Ecosystems:** None established
@@ -450,7 +473,7 @@ A browser-based, VS Code-style interface for browsing GitHub repositories by rep
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 23,307
+- **GitHub stars:** 23,320
 
 **Key features**
 
@@ -473,13 +496,36 @@ An opinionated TypeScript configuration and extension collection for the Pi codi
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 1,099
+- **GitHub stars:** 1,109
 
 **Key features**
 
   - Firecrawl-powered tools for web search and scraping
   - Background terminals with a user interface for managing them
   - Subagents and workflows for Pi
+
+<a id="repo-devolutions--unigetui"></a>
+
+## [UniGetUI](https://github.com/Devolutions/UniGetUI)
+
+A desktop interface for finding, installing and updating software across multiple package managers, including WinGet, Scoop and Homebrew.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-devolutions--unigetui)
+- **Topics:** [Agent Skills](../topics/agent-skills.md#repo-devolutions--unigetui) | [Developer Productivity](../topics/developer-productivity.md#repo-devolutions--unigetui) | [Automation](../topics/automation.md#repo-devolutions--unigetui)
+- **Kind:** Application
+- **Interfaces:** TUI, Desktop, CLI, API
+- **Ecosystems:** Claude Code, Codex, Cursor
+- **Best for:** People managing software from multiple package sources on one machine
+- **Languages:** C#
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 27,863
+
+**Key features**
+
+  - Search and manage packages in a bundled terminal UI without opening the desktop window
+  - Manage Claude Code and Codex plugins and local Cursor imports through the optional Agent Skills extension
+  - Search for packages across managers
 
 <a id="repo-dmmulroy--anti-slop"></a>
 
@@ -496,7 +542,7 @@ An opinionated, source-vendored Oxlint plugin and agent skill that enforces evid
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Maintenance
-- **GitHub stars:** 6,257
+- **GitHub stars:** 6,784
 
 **Key features**
 
@@ -519,7 +565,7 @@ An agent skill offering short interactive exercises grounded in a developer's AI
 - **Languages:** Shell
 - **License:** CC-BY-4.0
 - **Lifecycle:** Active
-- **GitHub stars:** 2,573
+- **GitHub stars:** 2,644
 
 **Key features**
 
@@ -537,12 +583,12 @@ A cross-harness plugin of coding-agent skills that structures engineering work a
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-everyinc--compound-engineering-plugin) | [Agent Skills](../topics/agent-skills.md#repo-everyinc--compound-engineering-plugin) | [Task Planning](../topics/task-planning.md#repo-everyinc--compound-engineering-plugin) | [Code Review](../topics/code-review.md#repo-everyinc--compound-engineering-plugin) | [Worktrees](../topics/worktrees.md#repo-everyinc--compound-engineering-plugin) | [Git](../topics/git.md#repo-everyinc--compound-engineering-plugin) | [Pull Requests](../topics/pull-requests.md#repo-everyinc--compound-engineering-plugin) | [Testing](../topics/testing.md#repo-everyinc--compound-engineering-plugin) | [Developer Productivity](../topics/developer-productivity.md#repo-everyinc--compound-engineering-plugin)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Cursor, Codex, Cline, GitHub Copilot, OpenCode, Pi
 - **Best for:** Teams that want repeatable, agent-assisted feature and bug-fix workflows; Coding-agent users who want repository learnings to inform later work
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 26,185
+- **GitHub stars:** 26,512
 
 **Key features**
 
@@ -565,7 +611,7 @@ A curated, topic-organized reading list of accessible papers for software engine
 - **Languages:** Markdown, Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 6,636
+- **GitHub stars:** 6,642
 
 **Key features**
 
@@ -588,7 +634,7 @@ A moldable development environment for understanding systems by creating context
 - **Languages:** Smalltalk
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 1,599
+- **GitHub stars:** 1,612
 
 **Key features**
 
@@ -603,15 +649,15 @@ A moldable development environment for understanding systems by creating context
 A CLI and coding-agent workflow for keeping Markdown specifications and change artifacts alongside code before and during implementation.
 
 - **Category:** [Agent Workflows](../categories/agent-workflows.md#repo-fission-ai--openspec)
-- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-fission-ai--openspec) | [Spec Driven Development](../topics/spec-driven-development.md#repo-fission-ai--openspec) | [Task Planning](../topics/task-planning.md#repo-fission-ai--openspec) | [Context Engineering](../topics/context-engineering.md#repo-fission-ai--openspec) | [Documentation](../topics/documentation.md#repo-fission-ai--openspec) | [Developer Productivity](../topics/developer-productivity.md#repo-fission-ai--openspec)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-fission-ai--openspec) | [Agent Skills](../topics/agent-skills.md#repo-fission-ai--openspec) | [Spec Driven Development](../topics/spec-driven-development.md#repo-fission-ai--openspec) | [Task Planning](../topics/task-planning.md#repo-fission-ai--openspec) | [Context Engineering](../topics/context-engineering.md#repo-fission-ai--openspec) | [Documentation](../topics/documentation.md#repo-fission-ai--openspec) | [Developer Productivity](../topics/developer-productivity.md#repo-fission-ai--openspec)
 - **Kind:** Application
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Cline, Codex, Cursor, Gemini CLI, GitHub Copilot, Hermes Agent, OpenCode, Pi
 - **Best for:** Teams using coding agents for changes that need shared, reviewable requirements; Existing repositories that need focused specification deltas instead of a rewrite
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 75,443
+- **GitHub stars:** 77,407
 
 **Key features**
 
@@ -630,17 +676,17 @@ A TypeScript frontend framework built on Effect and Elm-style architecture, with
 - **Kind:** Framework
 - **Interfaces:** Agent integration, SDK
 - **Ecosystems:** None established
-- **Best for:** Teams prioritizing explicit state transitions and testable frontend behavior; Effect users who want an Elm-like architecture with TypeScript tooling
+- **Best for:** Teams maintaining Foldkit 0.x applications with explicit state transitions and testable frontend behavior; Developers studying Elm-style architecture with Effect and TypeScript
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Experimental
-- **GitHub stars:** 1,302
+- **GitHub stars:** 1,348
 
 **Key features**
 
   - Centralizes state in a model and pure update function without hooks or hidden mutation
   - Represents commands, subscriptions, routing, and managed resources as explicit effects
-  - Includes accessible UI components, virtual DOM rendering, and React embedding
+  - Includes UI components, routing, server rendering and embedded apps
 
 <a id="repo-garciaalan186--squeaky-clean"></a>
 
@@ -675,12 +721,12 @@ An MIT-licensed collection of skills and command-line tools that adds structured
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-garrytan--gstack) | [Agent Skills](../topics/agent-skills.md#repo-garrytan--gstack) | [Code Review](../topics/code-review.md#repo-garrytan--gstack) | [Browser Automation](../topics/browser-automation.md#repo-garrytan--gstack) | [Testing](../topics/testing.md#repo-garrytan--gstack) | [Security](../topics/security.md#repo-garrytan--gstack) | [Developer Productivity](../topics/developer-productivity.md#repo-garrytan--gstack)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** CLI, Web, Agent integration
-- **Ecosystems:** Claude Code, Codex, OpenCode, Cursor
+- **Ecosystems:** GitHub Copilot, Gemini CLI, OpenClaw, Hermes Agent, Claude Code, Codex, OpenCode, Cursor
 - **Best for:** Developers who want opinionated software-delivery workflows in an AI coding agent; Technical leads who want repeatable review, QA, security, and release steps
 - **Languages:** TypeScript, Markdown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 142,327
+- **GitHub stars:** 144,919
 
 **Key features**
 
@@ -703,7 +749,7 @@ A distributed, dependency-aware issue tracker and persistent memory system for c
 - **Languages:** Go
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 28,915
+- **GitHub stars:** 29,720
 
 **Key features**
 
@@ -726,7 +772,7 @@ An embedded Stripe billing framework for TypeScript that keeps billing state in 
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 1,074
+- **GitHub stars:** 1,081
 
 **Key features**
 
@@ -741,15 +787,15 @@ An embedded Stripe billing framework for TypeScript that keeps billing state in 
 A desktop Git client and CLI for stacked and parallel branches, direct commit editing, conflict handling, undo, forge integration, and agent-assisted development.
 
 - **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-gitbutlerapp--gitbutler)
-- **Topics:** [Git](../topics/git.md#repo-gitbutlerapp--gitbutler) | [Developer Productivity](../topics/developer-productivity.md#repo-gitbutlerapp--gitbutler) | [Code Review](../topics/code-review.md#repo-gitbutlerapp--gitbutler) | [Pull Requests](../topics/pull-requests.md#repo-gitbutlerapp--gitbutler)
+- **Topics:** [Git](../topics/git.md#repo-gitbutlerapp--gitbutler) | [Agent Skills](../topics/agent-skills.md#repo-gitbutlerapp--gitbutler) | [Developer Productivity](../topics/developer-productivity.md#repo-gitbutlerapp--gitbutler) | [Code Review](../topics/code-review.md#repo-gitbutlerapp--gitbutler) | [Pull Requests](../topics/pull-requests.md#repo-gitbutlerapp--gitbutler)
 - **Kind:** Application
-- **Interfaces:** CLI, Desktop
+- **Interfaces:** Agent integration, CLI, Desktop
 - **Ecosystems:** None established
 - **Best for:** Developers working with stacked pull requests; Managing several simultaneous branches or agent-produced changes
 - **Languages:** Rust, TypeScript, Svelte
 - **License:** FSL-1.1-MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 22,002
+- **GitHub stars:** 22,106
 
 **Key features**
 
@@ -772,7 +818,7 @@ A community-created collection of GitHub Copilot agents, instructions, skills, h
 - **Languages:** Unknown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 41,437
+- **GitHub stars:** 42,264
 
 **Key features**
 
@@ -789,13 +835,13 @@ A terminal-native GitHub Copilot coding agent that uses natural-language convers
 - **Category:** [Coding Agents](../categories/coding-agents.md#repo-github--copilot-cli)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-github--copilot-cli) | [Coding Agents](../topics/coding-agents.md#repo-github--copilot-cli) | [Code Generation](../topics/code-generation.md#repo-github--copilot-cli) | [Debugging](../topics/debugging.md#repo-github--copilot-cli) | [Automation](../topics/automation.md#repo-github--copilot-cli) | [GitHub](../topics/github.md#repo-github--copilot-cli) | [MCP](../topics/mcp.md#repo-github--copilot-cli) | [Developer Productivity](../topics/developer-productivity.md#repo-github--copilot-cli)
 - **Kind:** Application
-- **Interfaces:** CLI
+- **Interfaces:** API, CLI
 - **Ecosystems:** GitHub Copilot
 - **Best for:** Developers who want a synchronous Copilot agent in the terminal; GitHub workflows that benefit from repository, issue, and pull-request context
 - **Languages:** Unknown
 - **License:** GitHub Copilot CLI License
 - **Lifecycle:** Active
-- **GitHub stars:** 11,451
+- **GitHub stars:** 11,595
 
 **Key features**
 
@@ -818,7 +864,7 @@ A hands-on beginner course for GitHub Copilot CLI that uses a Python book collec
 - **Languages:** Python, JavaScript, C#
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 2,922
+- **GitHub stars:** 2,938
 
 **Key features**
 
@@ -833,15 +879,15 @@ A hands-on beginner course for GitHub Copilot CLI that uses a Python book collec
 A Python CLI and template toolkit that initializes a repeatable spec-driven-development workflow for AI coding agents, taking projects from governing principles and specifications through planning, tasks, implementation, and review.
 
 - **Category:** [Agent Workflows](../categories/agent-workflows.md#repo-github--spec-kit)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-github--spec-kit) | [Coding Agents](../topics/coding-agents.md#repo-github--spec-kit) | [Spec Driven Development](../topics/spec-driven-development.md#repo-github--spec-kit) | [Task Planning](../topics/task-planning.md#repo-github--spec-kit) | [Documentation](../topics/documentation.md#repo-github--spec-kit) | [Developer Productivity](../topics/developer-productivity.md#repo-github--spec-kit)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-github--spec-kit) | [Agent Skills](../topics/agent-skills.md#repo-github--spec-kit) | [Coding Agents](../topics/coding-agents.md#repo-github--spec-kit) | [Spec Driven Development](../topics/spec-driven-development.md#repo-github--spec-kit) | [Task Planning](../topics/task-planning.md#repo-github--spec-kit) | [Documentation](../topics/documentation.md#repo-github--spec-kit) | [Developer Productivity](../topics/developer-productivity.md#repo-github--spec-kit)
 - **Kind:** Application
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** Claude Code, Codex, GitHub Copilot, Cursor
+- **Ecosystems:** Cline, Claude Code, Codex, GitHub Copilot, Cursor
 - **Best for:** Teams that want agent-assisted development to start with explicit requirements and plans; Projects that need reusable workflow templates across supported coding-agent integrations
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 150,985
+- **GitHub stars:** 156,236
 
 **Key features**
 
@@ -881,13 +927,13 @@ A Rust terminal workspace and runtime for coding agents that preserves real proc
 - **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-herdrdev--herdr)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-herdrdev--herdr) | [Coding Agents](../topics/coding-agents.md#repo-herdrdev--herdr) | [Agent Orchestration](../topics/agent-orchestration.md#repo-herdrdev--herdr) | [Remote Control](../topics/remote-control.md#repo-herdrdev--herdr) | [Developer Productivity](../topics/developer-productivity.md#repo-herdrdev--herdr)
 - **Kind:** Application
-- **Interfaces:** CLI, TUI, API
-- **Ecosystems:** None established
+- **Interfaces:** CLI, TUI, Agent integration, API
+- **Ecosystems:** Claude Code, Codex, OpenCode, Pi, Hermes Agent
 - **Best for:** Developers supervising multiple coding-agent sessions in terminal workspaces; Users who need persistent agent terminals that can be reattached locally or over SSH
 - **Languages:** Rust
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 52,270
+- **GitHub stars:** 55,890
 
 **Key features**
 
@@ -910,7 +956,7 @@ A community-maintained Markdown collection of tested real-world OpenClaw use cas
 - **Languages:** Markdown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 31,635
+- **GitHub stars:** 31,619
 
 **Key features**
 
@@ -933,7 +979,7 @@ A maintained Markdown directory of Claude Code learning resources, extensions, a
 - **Languages:** Python, Markdown
 - **License:** CC-BY-NC-ND-4.0
 - **Lifecycle:** Active
-- **GitHub stars:** 58,565
+- **GitHub stars:** 60,333
 
 **Key features**
 
@@ -956,7 +1002,7 @@ A workspace for teams to run coding agents on their own machines and coordinate 
 - **Languages:** TypeScript, Rust
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 12,928
+- **GitHub stars:** 13,060
 
 **Key features**
 
@@ -968,24 +1014,24 @@ A workspace for teams to run coding agents on their own machines and coordinate 
 
 ## [brooks-lint](https://github.com/hyhmrright/brooks-lint)
 
-A portable agent-skill and Claude Code plugin for reviewing production code, architecture, technical debt, and tests against risk dimensions synthesized from twelve software-engineering books.
+A portable agent-skill and Claude Code plugin for reviewing production code, architecture, technical debt, and tests against risk dimensions synthesized from software engineering literature.
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-hyhmrright--brooks-lint)
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-hyhmrright--brooks-lint) | [Agent Skills](../topics/agent-skills.md#repo-hyhmrright--brooks-lint) | [Code Review](../topics/code-review.md#repo-hyhmrright--brooks-lint) | [Testing](../topics/testing.md#repo-hyhmrright--brooks-lint) | [Evaluation](../topics/evaluation.md#repo-hyhmrright--brooks-lint) | [Visualization](../topics/visualization.md#repo-hyhmrright--brooks-lint) | [Documentation](../topics/documentation.md#repo-hyhmrright--brooks-lint) | [Automation](../topics/automation.md#repo-hyhmrright--brooks-lint) | [Developer Productivity](../topics/developer-productivity.md#repo-hyhmrright--brooks-lint)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** Agent integration
-- **Ecosystems:** Claude Code, Codex
+- **Ecosystems:** Claude Code, Codex, OpenCode, Cursor, Pi, GitHub Copilot
 - **Best for:** Developers who want structured AI-assisted code and architecture reviews; Teams auditing technical debt and test quality across several agent platforms
 - **Languages:** JavaScript, Markdown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 1,585
+- **GitHub stars:** 1,623
 
 **Key features**
 
   - Produces symptom, source, consequence, and remedy chains with book citations and severity
   - Covers production-code decay, test-suite decay, architecture, debt, health, and sweep modes
-  - Generates Mermaid dependency graphs, health scores, SARIF output, and CI gates
+  - Produces a health dashboard and offers a separate GitHub Action for diff-only reviews
 
 <a id="repo-jackwener--opencli"></a>
 
@@ -996,13 +1042,13 @@ A Node.js CLI that turns supported websites, logged-in Chrome sessions, Electron
 - **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-jackwener--opencli)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-jackwener--opencli) | [Browser Automation](../topics/browser-automation.md#repo-jackwener--opencli) | [Computer Use](../topics/computer-use.md#repo-jackwener--opencli) | [Tool Use](../topics/tool-use.md#repo-jackwener--opencli) | [Web](../topics/web.md#repo-jackwener--opencli) | [Automation](../topics/automation.md#repo-jackwener--opencli) | [Developer Productivity](../topics/developer-productivity.md#repo-jackwener--opencli) | [Open Source](../topics/open-source.md#repo-jackwener--opencli)
 - **Kind:** Application
-- **Interfaces:** CLI, Web, Agent integration
+- **Interfaces:** CLI, Desktop, Web, Agent integration
 - **Ecosystems:** None established
 - **Best for:** Developers and agents automating websites through an existing authenticated Chrome profile; Authors building reusable site adapters or consolidating local tools behind one CLI
 - **Languages:** JavaScript, TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 31,223
+- **GitHub stars:** 33,617
 
 **Key features**
 
@@ -1014,18 +1060,18 @@ A Node.js CLI that turns supported websites, logged-in Chrome sessions, Electron
 
 ## [Awesome AI-Powered Developer Tools](https://github.com/jamesmurdza/awesome-ai-devtools)
 
-A GitHub-curated reference of AI-powered developer tools, organized by development environment, terminal, web, desktop, workflow, agent infrastructure, specialized-tool, and resource categories.
+A curated directory groups AI developer tools by environment and task, from editor extensions to automated code review.
 
 - **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-jamesmurdza--awesome-ai-devtools)
-- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-jamesmurdza--awesome-ai-devtools) | [Code Generation](../topics/code-generation.md#repo-jamesmurdza--awesome-ai-devtools) | [Developer Productivity](../topics/developer-productivity.md#repo-jamesmurdza--awesome-ai-devtools) | [Documentation](../topics/documentation.md#repo-jamesmurdza--awesome-ai-devtools)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-jamesmurdza--awesome-ai-devtools) | [Code Generation](../topics/code-generation.md#repo-jamesmurdza--awesome-ai-devtools) | [Developer Productivity](../topics/developer-productivity.md#repo-jamesmurdza--awesome-ai-devtools) | [Documentation](../topics/documentation.md#repo-jamesmurdza--awesome-ai-devtools) | [Reference](../topics/reference.md#repo-jamesmurdza--awesome-ai-devtools)
 - **Kind:** Curated List
 - **Interfaces:** None established
 - **Ecosystems:** None established
 - **Best for:** Developers comparing AI-assisted development tools across several interface types; Researchers who need a broad starting index for developer-focused AI tools
 - **Languages:** Markdown, YAML
-- **License:** No license file or SPDX identifier found in the retained source bundle
+- **License:** CC0-1.0
 - **Lifecycle:** Active
-- **GitHub stars:** 3,999
+- **GitHub stars:** 4,008
 
 **Key features**
 
@@ -1048,7 +1094,7 @@ A Markdown record of discussions between John Ousterhout and Robert C. Martin, h
 - **Languages:** Markdown
 - **License:** No license file or SPDX identifier found in the retained source bundle
 - **Lifecycle:** Unknown
-- **GitHub stars:** 2,012
+- **GitHub stars:** 2,039
 
 **Key features**
 
@@ -1071,7 +1117,7 @@ An Agent Skill that inspects a repository's code, workflows, documentation, and 
 - **Languages:** Unknown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 237
+- **GitHub stars:** 239
 
 **Key features**
 
@@ -1086,15 +1132,15 @@ An Agent Skill that inspects a repository's code, workflows, documentation, and 
 A local proxy and trace viewer for inspecting coding-agent API traffic, including agent context, tool calls, streaming responses, token use, and request differences.
 
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-liaohch3--claude-tap)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-liaohch3--claude-tap) | [Coding Agents](../topics/coding-agents.md#repo-liaohch3--claude-tap) | [LLMs](../topics/llms.md#repo-liaohch3--claude-tap) | [Observability](../topics/observability.md#repo-liaohch3--claude-tap) | [Tracing](../topics/tracing.md#repo-liaohch3--claude-tap) | [Developer Productivity](../topics/developer-productivity.md#repo-liaohch3--claude-tap)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-liaohch3--claude-tap) | [Token Usage](../topics/token-usage.md#repo-liaohch3--claude-tap) | [Coding Agents](../topics/coding-agents.md#repo-liaohch3--claude-tap) | [LLMs](../topics/llms.md#repo-liaohch3--claude-tap) | [Observability](../topics/observability.md#repo-liaohch3--claude-tap) | [Tracing](../topics/tracing.md#repo-liaohch3--claude-tap) | [Developer Productivity](../topics/developer-productivity.md#repo-liaohch3--claude-tap)
 - **Kind:** Application
 - **Interfaces:** CLI, Web
-- **Ecosystems:** Claude Code, Codex, OpenCode, Gemini CLI, Pi
+- **Ecosystems:** Cursor, OpenClaw, Hermes Agent, Claude Code, Codex, OpenCode, Gemini CLI, Pi
 - **Best for:** Developers debugging the prompts, tools, and context sent by coding agents; Reviewing or exporting local traces from supported agent CLIs and the Codex App
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 3,358
+- **GitHub stars:** 3,392
 
 **Key features**
 
@@ -1109,15 +1155,15 @@ A local proxy and trace viewer for inspecting coding-agent API traffic, includin
 A modeling language and toolchain for generating software architecture diagrams from a textual model.
 
 - **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-likec4--likec4)
-- **Topics:** [Visualization](../topics/visualization.md#repo-likec4--likec4) | [Documentation](../topics/documentation.md#repo-likec4--likec4) | [Developer Productivity](../topics/developer-productivity.md#repo-likec4--likec4)
+- **Topics:** [Visualization](../topics/visualization.md#repo-likec4--likec4) | [MCP](../topics/mcp.md#repo-likec4--likec4) | [Documentation](../topics/documentation.md#repo-likec4--likec4) | [Developer Productivity](../topics/developer-productivity.md#repo-likec4--likec4)
 - **Kind:** Language
-- **Interfaces:** CLI, Web, IDE
+- **Interfaces:** Agent integration, SDK, CLI, Web, IDE
 - **Ecosystems:** None established
 - **Best for:** Teams documenting and evolving software architecture as code
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 6,136
+- **GitHub stars:** 6,595
 
 **Key features**
 
@@ -1132,7 +1178,7 @@ A modeling language and toolchain for generating software architecture diagrams 
 A TLA+ model checker that explores specified system states and reports property violations with TLC-style output, without requiring Java.
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-mattzcarey--everystate)
-- **Topics:** [Formal Verification](../topics/formal-verification.md#repo-mattzcarey--everystate) | [Testing](../topics/testing.md#repo-mattzcarey--everystate) | [Debugging](../topics/debugging.md#repo-mattzcarey--everystate) | [Developer Productivity](../topics/developer-productivity.md#repo-mattzcarey--everystate)
+- **Topics:** [Formal Verification](../topics/formal-verification.md#repo-mattzcarey--everystate) | [Agent Skills](../topics/agent-skills.md#repo-mattzcarey--everystate) | [Testing](../topics/testing.md#repo-mattzcarey--everystate) | [Debugging](../topics/debugging.md#repo-mattzcarey--everystate) | [Developer Productivity](../topics/developer-productivity.md#repo-mattzcarey--everystate)
 - **Kind:** Application
 - **Interfaces:** CLI, SDK, Agent integration
 - **Ecosystems:** None established
@@ -1140,7 +1186,7 @@ A TLA+ model checker that explores specified system states and reports property 
 - **Languages:** Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 634
+- **GitHub stars:** 1,287
 
 **Key features**
 
@@ -1180,13 +1226,13 @@ A multi-language, code-first toolchain for defining, running, observing, and dep
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-microsoft--aspire)
 - **Topics:** [Observability](../topics/observability.md#repo-microsoft--aspire) | [Deployment](../topics/deployment.md#repo-microsoft--aspire) | [Cloud](../topics/cloud.md#repo-microsoft--aspire) | [Containers](../topics/containers.md#repo-microsoft--aspire) | [Developer Productivity](../topics/developer-productivity.md#repo-microsoft--aspire)
 - **Kind:** Framework
-- **Interfaces:** CLI, Web, IDE
+- **Interfaces:** CLI, Web, IDE, SDK
 - **Ecosystems:** None established
 - **Best for:** Teams developing distributed applications with services and dependent resources; Workflows that need local orchestration and OpenTelemetry-based observability
 - **Languages:** C#, TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 6,445
+- **GitHub stars:** 6,497
 
 **Key features**
 
@@ -1209,7 +1255,7 @@ The MIT-licensed Code - OSS source repository used to develop Visual Studio Code
 - **Languages:** TypeScript, JavaScript, Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 195,736
+- **GitHub stars:** 194,547
 
 **Key features**
 
@@ -1232,7 +1278,7 @@ A Rust CLI and library for measuring cognitive and cyclomatic complexity across 
 - **Languages:** Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 614
+- **GitHub stars:** 643
 
 **Key features**
 
@@ -1250,12 +1296,12 @@ An agent skill and plugin for producing recent, cited research briefs by searchi
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-mvanhorn--last30days-skill) | [Agent Skills](../topics/agent-skills.md#repo-mvanhorn--last30days-skill) | [Web Search](../topics/web-search.md#repo-mvanhorn--last30days-skill) | [MCP](../topics/mcp.md#repo-mvanhorn--last30days-skill) | [Documentation](../topics/documentation.md#repo-mvanhorn--last30days-skill) | [Developer Productivity](../topics/developer-productivity.md#repo-mvanhorn--last30days-skill)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, OpenClaw
 - **Best for:** Developers and researchers investigating people, companies, products, or trends; Agent hosts that can load an Agent Skills plugin or an MCP bundle
 - **Languages:** Python, Go, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 72,347
+- **GitHub stars:** 85,761
 
 **Key features**
 
@@ -1270,15 +1316,15 @@ An agent skill and plugin for producing recent, cited research briefs by searchi
 A coding-agent plugin and methodology built from composable skills and bootstrap instructions. It guides a workflow from requirements discovery and design through plans, test-driven implementation, review, worktree use, and branch completion.
 
 - **Category:** [Agent Workflows](../categories/agent-workflows.md#repo-obra--superpowers)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-obra--superpowers) | [Coding Agents](../topics/coding-agents.md#repo-obra--superpowers) | [Agent Skills](../topics/agent-skills.md#repo-obra--superpowers) | [Task Planning](../topics/task-planning.md#repo-obra--superpowers) | [Testing](../topics/testing.md#repo-obra--superpowers) | [Code Review](../topics/code-review.md#repo-obra--superpowers) | [Worktrees](../topics/worktrees.md#repo-obra--superpowers) | [Developer Productivity](../topics/developer-productivity.md#repo-obra--superpowers)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-obra--superpowers) | [Coding Agents](../topics/coding-agents.md#repo-obra--superpowers) | [Agent Skills](../topics/agent-skills.md#repo-obra--superpowers) | [Task Planning](../topics/task-planning.md#repo-obra--superpowers) | [Testing](../topics/testing.md#repo-obra--superpowers) | [Code Review](../topics/code-review.md#repo-obra--superpowers) | [Worktrees](../topics/worktrees.md#repo-obra--superpowers) | [Debugging](../topics/debugging.md#repo-obra--superpowers) | [Developer Productivity](../topics/developer-productivity.md#repo-obra--superpowers)
 - **Kind:** Skill Or Plugin
-- **Interfaces:** CLI, Agent integration
-- **Ecosystems:** Claude Code, Codex, OpenCode, Gemini CLI, Cursor, Pi, Hermes Agent
+- **Interfaces:** Agent integration
+- **Ecosystems:** Claude Code, Codex, OpenCode, Gemini CLI, Cursor, GitHub Copilot, Pi, Hermes Agent
 - **Best for:** Teams adopting a prescriptive, skill-triggered workflow for supported coding agents; Developers who want reusable guidance for planning, testing, debugging, and review
 - **Languages:** Shell, JavaScript, TypeScript, Markdown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 323,805
+- **GitHub stars:** 340,636
 
 **Key features**
 
@@ -1296,12 +1342,12 @@ A multi-runtime context-engineering and spec-driven development framework that g
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-open-gsd--gsd-core) | [Agent Frameworks](../topics/agent-frameworks.md#repo-open-gsd--gsd-core) | [Agent Orchestration](../topics/agent-orchestration.md#repo-open-gsd--gsd-core) | [Multi Agent](../topics/multi-agent.md#repo-open-gsd--gsd-core) | [Parallel Agents](../topics/parallel-agents.md#repo-open-gsd--gsd-core) | [Agent Skills](../topics/agent-skills.md#repo-open-gsd--gsd-core) | [Spec Driven Development](../topics/spec-driven-development.md#repo-open-gsd--gsd-core) | [Context Engineering](../topics/context-engineering.md#repo-open-gsd--gsd-core) | [Task Planning](../topics/task-planning.md#repo-open-gsd--gsd-core) | [Code Review](../topics/code-review.md#repo-open-gsd--gsd-core) | [Testing](../topics/testing.md#repo-open-gsd--gsd-core) | [MCP](../topics/mcp.md#repo-open-gsd--gsd-core) | [Pull Requests](../topics/pull-requests.md#repo-open-gsd--gsd-core) | [Developer Productivity](../topics/developer-productivity.md#repo-open-gsd--gsd-core)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** CLI, IDE, Agent integration
-- **Ecosystems:** Claude Code, Codex, OpenCode, GitHub Copilot, Cursor
+- **Ecosystems:** Claude Code, Codex, OpenCode, GitHub Copilot, Cursor, Cline, Hermes Agent
 - **Best for:** Developers running multi-phase software projects with coding agents; Teams that need durable project state and repeatable planning, execution, and verification loops
 - **Languages:** JavaScript, TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 11,768
+- **GitHub stars:** 12,402
 
 **Key features**
 
@@ -1318,13 +1364,13 @@ An OpenAI coding agent that runs locally, with a terminal CLI as its primary int
 - **Category:** [Coding Agents](../categories/coding-agents.md#repo-openai--codex)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-openai--codex) | [Coding Agents](../topics/coding-agents.md#repo-openai--codex) | [Code Generation](../topics/code-generation.md#repo-openai--codex) | [Developer Productivity](../topics/developer-productivity.md#repo-openai--codex)
 - **Kind:** Application
-- **Interfaces:** CLI, Desktop, IDE
+- **Interfaces:** CLI, TUI, Desktop, IDE
 - **Ecosystems:** Codex, Cursor
 - **Best for:** Developers who want to run an OpenAI coding agent from a terminal; Teams using supported IDE integrations or the Codex desktop app
 - **Languages:** Rust, JavaScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 136,111
+- **GitHub stars:** 139,127
 
 **Key features**
 
@@ -1347,7 +1393,7 @@ A Claude Code plugin that runs Codex reviews, delegates implementation or invest
 - **Languages:** JavaScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 35,345
+- **GitHub stars:** 36,024
 
 **Key features**
 
@@ -1365,12 +1411,12 @@ A local MCP coding toolkit that gives AI clients symbol-aware code search, navig
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-oraios--serena) | [Coding Agents](../topics/coding-agents.md#repo-oraios--serena) | [MCP](../topics/mcp.md#repo-oraios--serena) | [Tool Use](../topics/tool-use.md#repo-oraios--serena) | [Codebase Search](../topics/codebase-search.md#repo-oraios--serena) | [Code Generation](../topics/code-generation.md#repo-oraios--serena) | [Agent Memory](../topics/agent-memory.md#repo-oraios--serena) | [Developer Productivity](../topics/developer-productivity.md#repo-oraios--serena) | [Self Hosted](../topics/self-hosted.md#repo-oraios--serena)
 - **Kind:** MCP Server
 - **Interfaces:** CLI, Web, Agent integration, API
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex
 - **Best for:** Coding agents working in medium or large repositories; Reusing semantic code tools across different MCP clients and models
 - **Languages:** Python
 - **License:** GPL-3.0-or-later
 - **Lifecycle:** Active
-- **GitHub stars:** 31,598
+- **GitHub stars:** 32,365
 
 **Key features**
 
@@ -1393,7 +1439,7 @@ A Rust workspace for high-performance JavaScript and TypeScript tooling. It prov
 - **Languages:** Rust, JavaScript, TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 23,538
+- **GitHub stars:** 23,919
 
 **Key features**
 
@@ -1408,15 +1454,15 @@ A Rust workspace for high-performance JavaScript and TypeScript tooling. It prov
 A real-time visualizer for Claude Code and Codex execution that displays detected sessions, branching, tool calls, timelines, transcripts, and file-attention data in a browser or VS Code webview.
 
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-patoles--agent-flow)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-patoles--agent-flow) | [Agent Orchestration](../topics/agent-orchestration.md#repo-patoles--agent-flow) | [Observability](../topics/observability.md#repo-patoles--agent-flow) | [Developer Productivity](../topics/developer-productivity.md#repo-patoles--agent-flow)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-patoles--agent-flow) | [Agent Orchestration](../topics/agent-orchestration.md#repo-patoles--agent-flow) | [Observability](../topics/observability.md#repo-patoles--agent-flow) | [Visualization](../topics/visualization.md#repo-patoles--agent-flow) | [Token Usage](../topics/token-usage.md#repo-patoles--agent-flow) | [Developer Productivity](../topics/developer-productivity.md#repo-patoles--agent-flow)
 - **Kind:** Application
-- **Interfaces:** CLI, Web, IDE
+- **Interfaces:** CLI, Web, IDE, Agent integration
 - **Ecosystems:** Claude Code, Codex
 - **Best for:** Debugging and understanding active Claude Code or Codex sessions; Comparing concurrent agent sessions and tool-call sequences
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 1,806
+- **GitHub stars:** 1,852
 
 **Key features**
 
@@ -1439,7 +1485,7 @@ A curated collection of Markdown-based Cursor Project Rules (`.mdc`) that provid
 - **Languages:** JavaScript, Markdown
 - **License:** CC0-1.0
 - **Lifecycle:** Active
-- **GitHub stars:** 41,181
+- **GitHub stars:** 41,256
 
 **Key features**
 
@@ -1485,7 +1531,7 @@ A hosted developer integration platform for building event-driven workflows with
 - **Languages:** JavaScript, TypeScript, Python, Go, Bash
 - **License:** Pipedream Source Available License Version 1.0
 - **Lifecycle:** Active
-- **GitHub stars:** 11,796
+- **GitHub stars:** 11,815
 
 **Key features**
 
@@ -1508,7 +1554,7 @@ A native Rust terminal multiplexer for Windows that uses ConPTY directly, implem
 - **Languages:** Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 3,893
+- **GitHub stars:** 4,006
 
 **Key features**
 
@@ -1526,12 +1572,12 @@ A Rust command-line tool that compresses coding-agent command output and tracks 
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-rtk-ai--rtk) | [Context Engineering](../topics/context-engineering.md#repo-rtk-ai--rtk) | [Token Usage](../topics/token-usage.md#repo-rtk-ai--rtk) | [Developer Productivity](../topics/developer-productivity.md#repo-rtk-ai--rtk) | [Git](../topics/git.md#repo-rtk-ai--rtk) | [Testing](../topics/testing.md#repo-rtk-ai--rtk)
 - **Kind:** Application
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** Claude Code, Codex
+- **Ecosystems:** Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI, OpenCode, OpenClaw, Pi, Hermes Agent, Cline
 - **Best for:** Coding-agent users who want more compact shell-command context without changing their normal developer commands; Teams that want local token-savings analytics and configurable command-output filtering
 - **Languages:** Rust
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 87,463
+- **GitHub stars:** 90,343
 
 **Key features**
 
@@ -1546,15 +1592,15 @@ A Rust command-line tool that compresses coding-agent command output and tracks 
 A terminal coding-agent harness that assigns planning, delegated coding work, and context compression to separately configurable language-model tiers.
 
 - **Category:** [Coding Agents](../categories/coding-agents.md#repo-samuelfaj--distill)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-samuelfaj--distill) | [Coding Agents](../topics/coding-agents.md#repo-samuelfaj--distill) | [LLMs](../topics/llms.md#repo-samuelfaj--distill) | [Developer Productivity](../topics/developer-productivity.md#repo-samuelfaj--distill)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-samuelfaj--distill) | [Coding Agents](../topics/coding-agents.md#repo-samuelfaj--distill) | [Agent Harnesses](../topics/agent-harnesses.md#repo-samuelfaj--distill) | [LLMs](../topics/llms.md#repo-samuelfaj--distill) | [Developer Productivity](../topics/developer-productivity.md#repo-samuelfaj--distill) | [Context Engineering](../topics/context-engineering.md#repo-samuelfaj--distill) | [Multi Provider](../topics/multi-provider.md#repo-samuelfaj--distill)
 - **Kind:** Application
 - **Interfaces:** CLI, TUI
-- **Ecosystems:** None established
+- **Ecosystems:** Codex
 - **Best for:** Developers who want a terminal agent with separate models for planning and delegated work; Teams evaluating different coding-agent execution modes with their own provider accounts
 - **Languages:** Rust
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 780
+- **GitHub stars:** 792
 
 **Key features**
 
@@ -1577,7 +1623,7 @@ A Python plugin for Simon Willison's LLM command-line tool that exposes OpenAI m
 - **Languages:** Python
 - **License:** Apache-2.0
 - **Lifecycle:** Unknown
-- **GitHub stars:** 117
+- **GitHub stars:** 118
 
 **Key features**
 
@@ -1600,7 +1646,7 @@ An ESM package of essential and utility TypeScript definitions for composing str
 - **Languages:** TypeScript
 - **License:** (MIT OR CC0-1.0)
 - **Lifecycle:** Active
-- **GitHub stars:** 17,551
+- **GitHub stars:** 17,582
 
 **Key features**
 
@@ -1623,7 +1669,7 @@ A compact collection of reusable SKILL.md prompts for everyday agent work, inclu
 - **Languages:** Markdown
 - **License:** MIT
 - **Lifecycle:** Experimental
-- **GitHub stars:** 88
+- **GitHub stars:** 89
 
 **Key features**
 
@@ -1638,21 +1684,21 @@ A compact collection of reusable SKILL.md prompts for everyday agent work, inclu
 A command-line tool that bundles a prompt and selected files for a contextual AI consultation through provider APIs, browser automation, or a manual copy-and-paste fallback.
 
 - **Category:** [Context and Memory](../categories/context-and-memory.md#repo-steipete--oracle)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-steipete--oracle) | [LLMs](../topics/llms.md#repo-steipete--oracle) | [Multi Provider](../topics/multi-provider.md#repo-steipete--oracle) | [MCP](../topics/mcp.md#repo-steipete--oracle) | [Browser Automation](../topics/browser-automation.md#repo-steipete--oracle) | [Code Review](../topics/code-review.md#repo-steipete--oracle) | [Developer Productivity](../topics/developer-productivity.md#repo-steipete--oracle)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-steipete--oracle) | [Agent Skills](../topics/agent-skills.md#repo-steipete--oracle) | [LLMs](../topics/llms.md#repo-steipete--oracle) | [Multi Provider](../topics/multi-provider.md#repo-steipete--oracle) | [MCP](../topics/mcp.md#repo-steipete--oracle) | [Browser Automation](../topics/browser-automation.md#repo-steipete--oracle) | [Code Review](../topics/code-review.md#repo-steipete--oracle) | [Developer Productivity](../topics/developer-productivity.md#repo-steipete--oracle)
 - **Kind:** Application
 - **Interfaces:** CLI, TUI, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex, Cursor
 - **Best for:** Developers seeking a second opinion on code, bugs, or architecture with selected file context; Coding-agent workflows that need a local MCP consultation tool
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 4,074
+- **GitHub stars:** 4,083
 
 **Key features**
 
   - Sends prompts and glob-selected files to one or multiple configured models
   - Supports OpenAI, Azure OpenAI, Anthropic, Gemini, xAI, OpenRouter, and compatible API endpoints
-  - Offers Chrome-based ChatGPT and Gemini workflows and a credential-free render mode
+  - Offers Chrome automation for ChatGPT, a cookie-based client for Gemini, and a credential-free render mode
 
 <a id="repo-t3-oss--create-t3-app"></a>
 
@@ -1669,7 +1715,7 @@ An interactive CLI that scaffolds modular, type-safe full-stack Next.js applicat
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Maintenance
-- **GitHub stars:** 29,248
+- **GitHub stars:** 29,265
 
 **Key features**
 
@@ -1687,12 +1733,12 @@ A collection of reusable coding-agent skills for reviewing changes and managing 
 - **Topics:** [Agent Skills](../topics/agent-skills.md#repo-t3dotgg--tstack) | [Coding Agents](../topics/coding-agents.md#repo-t3dotgg--tstack) | [Code Review](../topics/code-review.md#repo-t3dotgg--tstack) | [Pull Requests](../topics/pull-requests.md#repo-t3dotgg--tstack) | [GitHub](../topics/github.md#repo-t3dotgg--tstack) | [Developer Productivity](../topics/developer-productivity.md#repo-t3dotgg--tstack)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex
 - **Best for:** Claude Code or Codex users automating pull request workflows
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 4,286
+- **GitHub stars:** 5,181
 
 **Key features**
 
@@ -1707,7 +1753,7 @@ A collection of reusable coding-agent skills for reviewing changes and managing 
 A Rust terminal coding agent that combines an interactive TUI, one-shot commands, and a Zsh prompt plugin with provider login, workspace search, Git worktrees, MCP server configuration, and persistent conversations.
 
 - **Category:** [Coding Agents](../categories/coding-agents.md#repo-tailcallhq--forgecode)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-tailcallhq--forgecode) | [Coding Agents](../topics/coding-agents.md#repo-tailcallhq--forgecode) | [Worktrees](../topics/worktrees.md#repo-tailcallhq--forgecode) | [Codebase Search](../topics/codebase-search.md#repo-tailcallhq--forgecode) | [Multi Provider](../topics/multi-provider.md#repo-tailcallhq--forgecode) | [MCP](../topics/mcp.md#repo-tailcallhq--forgecode) | [Developer Productivity](../topics/developer-productivity.md#repo-tailcallhq--forgecode)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-tailcallhq--forgecode) | [Codebase Indexing](../topics/codebase-indexing.md#repo-tailcallhq--forgecode) | [Coding Agents](../topics/coding-agents.md#repo-tailcallhq--forgecode) | [Worktrees](../topics/worktrees.md#repo-tailcallhq--forgecode) | [Codebase Search](../topics/codebase-search.md#repo-tailcallhq--forgecode) | [Multi Provider](../topics/multi-provider.md#repo-tailcallhq--forgecode) | [MCP](../topics/mcp.md#repo-tailcallhq--forgecode) | [Developer Productivity](../topics/developer-productivity.md#repo-tailcallhq--forgecode)
 - **Kind:** Application
 - **Interfaces:** CLI, TUI
 - **Ecosystems:** None established
@@ -1715,7 +1761,7 @@ A Rust terminal coding agent that combines an interactive TUI, one-shot commands
 - **Languages:** Rust
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 7,635
+- **GitHub stars:** 7,641
 
 **Key features**
 
@@ -1733,12 +1779,12 @@ An agent writing skill and standalone scanners for identifying formulaic prose, 
 - **Topics:** [Agent Skills](../topics/agent-skills.md#repo-theclaymethod--unslop) | [LLMs](../topics/llms.md#repo-theclaymethod--unslop) | [Developer Productivity](../topics/developer-productivity.md#repo-theclaymethod--unslop)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Cursor, Codex, OpenCode, Cline
 - **Best for:** Writers reviewing English AI-assisted prose
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Experimental
-- **GitHub stars:** 1,202
+- **GitHub stars:** 1,367
 
 **Key features**
 
@@ -1755,13 +1801,13 @@ A persistent-memory plugin for coding agents that captures session activity, cre
 - **Category:** [Context and Memory](../categories/context-and-memory.md#repo-thedotmack--claude-mem)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-thedotmack--claude-mem) | [Agent Memory](../topics/agent-memory.md#repo-thedotmack--claude-mem) | [Coding Agents](../topics/coding-agents.md#repo-thedotmack--claude-mem) | [Context Engineering](../topics/context-engineering.md#repo-thedotmack--claude-mem) | [MCP](../topics/mcp.md#repo-thedotmack--claude-mem) | [Local First](../topics/local-first.md#repo-thedotmack--claude-mem) | [Search](../topics/search.md#repo-thedotmack--claude-mem) | [Developer Productivity](../topics/developer-productivity.md#repo-thedotmack--claude-mem)
 - **Kind:** Skill Or Plugin
-- **Interfaces:** CLI, Web, Agent integration, API
-- **Ecosystems:** Claude Code, OpenClaw
+- **Interfaces:** SDK, CLI, Web, Agent integration, API
+- **Ecosystems:** Claude Code, OpenClaw, Codex, OpenCode, Cursor, Pi, GitHub Copilot
 - **Best for:** Coding-agent users who want searchable continuity across sessions with a supported host; Supported coding-agent users who need local project-memory retrieval
 - **Languages:** TypeScript, JavaScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 118,943
+- **GitHub stars:** 123,392
 
 **Key features**
 
@@ -1784,7 +1830,7 @@ A Node.js command-line tool that inserts or updates tables of contents in Markdo
 - **Languages:** JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 4,476
+- **GitHub stars:** 4,477
 
 **Key features**
 
@@ -1801,13 +1847,13 @@ A local-first application that wraps supported coding-agent CLIs, persists their
 - **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-tiann--hapi)
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-tiann--hapi) | [Remote Control](../topics/remote-control.md#repo-tiann--hapi) | [Cross Device](../topics/cross-device.md#repo-tiann--hapi) | [Local First](../topics/local-first.md#repo-tiann--hapi) | [Self Hosted](../topics/self-hosted.md#repo-tiann--hapi) | [MCP](../topics/mcp.md#repo-tiann--hapi) | [Developer Productivity](../topics/developer-productivity.md#repo-tiann--hapi)
 - **Kind:** Application
-- **Interfaces:** CLI, Web, Mobile
-- **Ecosystems:** Claude Code, Codex, OpenCode, Cursor
+- **Interfaces:** Agent integration, CLI, Web, Mobile
+- **Ecosystems:** Claude Code, Codex, OpenCode, Cursor, Pi, GitHub Copilot
 - **Best for:** Developers who need to continue or supervise local coding-agent sessions from another device; Teams or individuals willing to run a local or self-hosted hub for remote session access
 - **Languages:** TypeScript
 - **License:** AGPL-3.0-only
 - **Lifecycle:** Active
-- **GitHub stars:** 5,442
+- **GitHub stars:** 5,657
 
 **Key features**
 
@@ -1822,10 +1868,10 @@ A local-first application that wraps supported coding-agent CLIs, persists their
 A local-first observability service for LLM agents that records their activity, presents it in a dashboard, and returns operational context through hooks and MCP.
 
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-tma1-ai--tma1)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-tma1-ai--tma1) | [Coding Agents](../topics/coding-agents.md#repo-tma1-ai--tma1) | [Observability](../topics/observability.md#repo-tma1-ai--tma1) | [Tracing](../topics/tracing.md#repo-tma1-ai--tma1) | [MCP](../topics/mcp.md#repo-tma1-ai--tma1) | [Local First](../topics/local-first.md#repo-tma1-ai--tma1) | [Self Hosted](../topics/self-hosted.md#repo-tma1-ai--tma1) | [Developer Productivity](../topics/developer-productivity.md#repo-tma1-ai--tma1)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-tma1-ai--tma1) | [Token Usage](../topics/token-usage.md#repo-tma1-ai--tma1) | [Coding Agents](../topics/coding-agents.md#repo-tma1-ai--tma1) | [Observability](../topics/observability.md#repo-tma1-ai--tma1) | [Tracing](../topics/tracing.md#repo-tma1-ai--tma1) | [MCP](../topics/mcp.md#repo-tma1-ai--tma1) | [Local First](../topics/local-first.md#repo-tma1-ai--tma1) | [Self Hosted](../topics/self-hosted.md#repo-tma1-ai--tma1) | [Developer Productivity](../topics/developer-productivity.md#repo-tma1-ai--tma1)
 - **Kind:** Application
 - **Interfaces:** CLI, Web, Agent integration, API
-- **Ecosystems:** Claude Code, Codex, GitHub Copilot
+- **Ecosystems:** Claude Code, Codex, GitHub Copilot, OpenCode
 - **Best for:** Developers running Claude Code or Codex who want local agent-loop visibility; Teams or individuals who want failures and session context fed back to coding agents
 - **Languages:** Go, JavaScript
 - **License:** Apache-2.0
@@ -1853,7 +1899,7 @@ A terminal multiplexer that creates, accesses, and controls multiple terminals f
 - **Languages:** C
 - **License:** ISC
 - **Lifecycle:** Active
-- **GitHub stars:** 50,541
+- **GitHub stars:** 50,970
 
 **Key features**
 
@@ -1868,15 +1914,15 @@ A terminal multiplexer that creates, accesses, and controls multiple terminals f
 A build-from-source Rust implementation of the claw CLI agent harness, explicitly maintained as an agent-managed public exhibit rather than a serious production project.
 
 - **Category:** [Coding Agents](../categories/coding-agents.md#repo-ultraworkers--claw-code)
-- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-ultraworkers--claw-code) | [Agent Harnesses](../topics/agent-harnesses.md#repo-ultraworkers--claw-code) | [LLMs](../topics/llms.md#repo-ultraworkers--claw-code) | [Multi Provider](../topics/multi-provider.md#repo-ultraworkers--claw-code) | [MCP](../topics/mcp.md#repo-ultraworkers--claw-code) | [Containers](../topics/containers.md#repo-ultraworkers--claw-code) | [Developer Productivity](../topics/developer-productivity.md#repo-ultraworkers--claw-code) | [Open Source](../topics/open-source.md#repo-ultraworkers--claw-code)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-ultraworkers--claw-code) | [Local Models](../topics/local-models.md#repo-ultraworkers--claw-code) | [Agent Harnesses](../topics/agent-harnesses.md#repo-ultraworkers--claw-code) | [LLMs](../topics/llms.md#repo-ultraworkers--claw-code) | [Multi Provider](../topics/multi-provider.md#repo-ultraworkers--claw-code) | [MCP](../topics/mcp.md#repo-ultraworkers--claw-code) | [Containers](../topics/containers.md#repo-ultraworkers--claw-code) | [Developer Productivity](../topics/developer-productivity.md#repo-ultraworkers--claw-code) | [Open Source](../topics/open-source.md#repo-ultraworkers--claw-code)
 - **Kind:** Application
 - **Interfaces:** CLI, API
-- **Ecosystems:** None established
+- **Ecosystems:** Ollama
 - **Best for:** Inspecting an agent-managed Rust CLI harness and its implementation; Experimenting with prompt, interactive-session, provider, plugin, and RAG workflows
 - **Languages:** Rust, Python
 - **License:** MIT
 - **Lifecycle:** Experimental
-- **GitHub stars:** 194,743
+- **GitHub stars:** 194,307
 
 **Key features**
 
@@ -1894,12 +1940,12 @@ An agent skill prescribing disciplined software engineering practices and compan
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-unclebob--ub-mode) | [Agent Skills](../topics/agent-skills.md#repo-unclebob--ub-mode) | [Testing](../topics/testing.md#repo-unclebob--ub-mode) | [Developer Productivity](../topics/developer-productivity.md#repo-unclebob--ub-mode)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Cursor
 - **Best for:** Coding-agent users who want a prescriptive test-driven workflow
 - **Languages:** Unknown
 - **License:** MIT
 - **Lifecycle:** Unknown
-- **GitHub stars:** 8,313
+- **GitHub stars:** 9,576
 
 **Key features**
 
@@ -1916,13 +1962,13 @@ A declarative toolkit for compiling TypeScript-authored desktop interfaces to na
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-vercel-labs--native)
 - **Topics:** [Desktop Development](../topics/desktop-development.md#repo-vercel-labs--native) | [UI Components](../topics/ui-components.md#repo-vercel-labs--native) | [Design Systems](../topics/design-systems.md#repo-vercel-labs--native) | [Testing](../topics/testing.md#repo-vercel-labs--native) | [Agent Skills](../topics/agent-skills.md#repo-vercel-labs--native) | [Automation](../topics/automation.md#repo-vercel-labs--native) | [Developer Productivity](../topics/developer-productivity.md#repo-vercel-labs--native)
 - **Kind:** Framework
-- **Interfaces:** CLI, SDK, API
+- **Interfaces:** Agent integration, CLI, SDK, API
 - **Ecosystems:** None established
 - **Best for:** Developers building lightweight native desktop applications from TypeScript; Agent-driven UI workflows that benefit from deterministic record and replay
 - **Languages:** Zig, TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Experimental
-- **GitHub stars:** 7,852
+- **GitHub stars:** 7,893
 
 **Key features**
 
@@ -1937,21 +1983,21 @@ A declarative toolkit for compiling TypeScript-authored desktop interfaces to na
 A local-development CLI that replaces per-app port numbers with stable, named URLs by running a local reverse proxy around existing development commands, with configurable TLS, routing, aliases, and sharing modes.
 
 - **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-vercel-labs--portless)
-- **Topics:** [Web](../topics/web.md#repo-vercel-labs--portless) | [Developer Productivity](../topics/developer-productivity.md#repo-vercel-labs--portless) | [Worktrees](../topics/worktrees.md#repo-vercel-labs--portless) | [Open Source](../topics/open-source.md#repo-vercel-labs--portless)
+- **Topics:** [Web](../topics/web.md#repo-vercel-labs--portless) | [Agent Skills](../topics/agent-skills.md#repo-vercel-labs--portless) | [MCP](../topics/mcp.md#repo-vercel-labs--portless) | [Developer Productivity](../topics/developer-productivity.md#repo-vercel-labs--portless) | [Worktrees](../topics/worktrees.md#repo-vercel-labs--portless) | [Open Source](../topics/open-source.md#repo-vercel-labs--portless)
 - **Kind:** Application
-- **Interfaces:** CLI, API
+- **Interfaces:** Agent integration, CLI, API
 - **Ecosystems:** None established
 - **Best for:** Developers who run several local web services and want stable browser URLs; Teams or agents whose local commands need predictable URLs without manually managing ports
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 12,945
+- **GitHub stars:** 13,062
 
 **Key features**
 
+  - Provides a development skill and an MCP server for route discovery and alias management.
   - Runs an existing development command behind a named local URL such as https://myapp.localhost
   - Assigns an available application port and injects compatible port and host flags for supported frameworks
-  - Provides local HTTPS and HTTP/2 with a generated, system-trusted certificate authority by default
 
 <a id="repo-vitejs--vite"></a>
 
@@ -1968,7 +2014,7 @@ A frontend development server and production build tool that provides fast itera
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 84,029
+- **GitHub stars:** 84,546
 
 **Key features**
 
@@ -1983,21 +2029,21 @@ A frontend development server and production build tool that provides fast itera
 A command-line tool that packages a local or remote repository into a single AI-friendly context file for use with LLMs and other tools.
 
 - **Category:** [Context and Memory](../categories/context-and-memory.md#repo-yamadashy--repomix)
-- **Topics:** [LLMs](../topics/llms.md#repo-yamadashy--repomix) | [MCP](../topics/mcp.md#repo-yamadashy--repomix) | [Developer Productivity](../topics/developer-productivity.md#repo-yamadashy--repomix) | [Codebase Search](../topics/codebase-search.md#repo-yamadashy--repomix)
+- **Topics:** [LLMs](../topics/llms.md#repo-yamadashy--repomix) | [Agent Skills](../topics/agent-skills.md#repo-yamadashy--repomix) | [Context Engineering](../topics/context-engineering.md#repo-yamadashy--repomix) | [MCP](../topics/mcp.md#repo-yamadashy--repomix) | [Developer Productivity](../topics/developer-productivity.md#repo-yamadashy--repomix) | [Codebase Search](../topics/codebase-search.md#repo-yamadashy--repomix)
 - **Kind:** Application
 - **Interfaces:** CLI, Web, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Cursor, Cline
 - **Best for:** Preparing a selected codebase for LLM analysis, review, or generation; Keeping repository context within an AI tool's token or file-size limits
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 29,380
+- **GitHub stars:** 30,013
 
 **Key features**
 
+  - Provides Claude Code plugins and can generate reusable agent skills from repository contents.
   - Packages local directories or remote repositories into XML, Markdown, JSON, or plain-text output
   - Counts tokens per file and across the repository, with token budgets and a token-count tree
-  - Respects Git, ignore, and Repomix ignore rules while allowing explicit include and exclude patterns
 
 <a id="repo-zakirullin--cognitive-load"></a>
 
@@ -2014,7 +2060,7 @@ A living software-design guide that argues for reducing extraneous cognitive loa
 - **Languages:** Unknown
 - **License:** CC-BY-4.0
 - **Lifecycle:** Active
-- **GitHub stars:** 12,545
+- **GitHub stars:** 12,574
 
 **Key features**
 

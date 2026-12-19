@@ -18,7 +18,9 @@ classification:
     - sandboxing
     - mcp
     - self-hosted
-  ecosystems: []
+  ecosystems:
+    - langchain
+    - langgraph
 project:
   name: DeerFlow
   kind: application

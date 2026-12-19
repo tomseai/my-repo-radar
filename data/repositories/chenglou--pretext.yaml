@@ -39,19 +39,19 @@ import:
     default_branch: main
     description: Fast, accurate & comprehensive text measurement & layout
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2760
+    forks: 2751
     homepage: https://chenglou.me/pretext/
     latest_release:
       tag: v1.0.0
       published_at: 2026-10-14T12:33:34Z
       url: https://github.com/chenglou/pretext/releases/tag/v1.0.0
     license_spdx: NOASSERTION
-    open_issues: 65
+    open_issues: 69
     primary_language: TypeScript
-    pushed_at: 2026-11-19T01:45:50Z
-    stars: 51087
+    pushed_at: 2026-11-25T07:02:18Z
+    stars: 51217
     topics:
       - canvas
       - javascript
@@ -62,7 +62,7 @@ import:
       - typescript
       - typography
       - virtualization
-    updated_at: 2026-11-22T10:06:01Z
+    updated_at: 2026-12-19T05:39:12Z
   sources:
     - observed_at: 2026-03-28T13:47:39Z
       relation: starred

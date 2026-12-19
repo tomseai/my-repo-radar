@@ -18,6 +18,7 @@ classification:
     - testing
     - code-review
     - worktrees
+    - debugging
     - developer-productivity
   ecosystems:
     - claude-code
@@ -25,6 +26,7 @@ classification:
     - opencode
     - gemini-cli
     - cursor
+    - github-copilot
     - pi
     - hermes-agent
 
@@ -41,11 +43,10 @@ key_features:
   - Provides skills for brainstorming, planning, test-driven development, debugging, review, and Git worktrees
   - Defines a staged workflow from approved design through implementation and branch completion
   - Documents installation for Claude Code, Codex, Cursor, Devin CLI, Gemini CLI, Grok Build CLI, Hermes Agent, OpenCode, Pi, and other agent harnesses
-  - Documents a subagent-driven development flow with specification and code-quality review stages
+  - Uses subagents to implement tasks and checks their work for specification compliance and code quality
 
 usage:
   interfaces:
-    - cli
     - agent-integration
   installation:
     - official or third-party plugin marketplace
@@ -73,8 +74,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v7.0.2
-  latest_release_at: 2026-11-03
+  latest_release: v7.1.0
+  latest_release_at: 2026-12-12
 
 strengths:
   - Covers the full delivery loop rather than offering isolated prompt snippets
@@ -91,4 +92,4 @@ sources:
   - https://raw.githubusercontent.com/obra/superpowers/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE
   - https://raw.githubusercontent.com/obra/superpowers/22f0b463e7a5e579904dd6211a520321035526f7/package.json
   - https://github.com/obra/superpowers/releases.atom
-  - https://github.com/obra/superpowers/releases/tag/v7.0.2
+  - https://github.com/obra/superpowers/releases/tag/v7.1.0

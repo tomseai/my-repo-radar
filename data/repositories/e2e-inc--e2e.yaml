@@ -7,6 +7,7 @@ analysis:
       - typescript
     topics:
       - testing
+      - agent-protocols
       - automation
       - ai-agents
       - browser-automation
@@ -40,21 +41,21 @@ import:
     archived: false
     created_at: 2026-07-22T09:29:04Z
     default_branch: main
-    description: Next generation e2e testing framework for web and mobile apps.
+    description: e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 788
+    forks: 891
     homepage: https://e2e.com
     latest_release:
       tag: "@e2e-dev/testmu@0.0.6"
       published_at: 2026-11-19T14:40:12Z
       url: https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/testmu%400.0.6
     license_spdx: Apache-2.0
-    open_issues: 126
+    open_issues: 150
     primary_language: TypeScript
-    pushed_at: 2026-11-22T10:40:49Z
-    stars: 14113
+    pushed_at: 2026-12-19T10:06:27Z
+    stars: 15221
     topics:
       - agentic-testing
       - ai-testing
@@ -72,7 +73,7 @@ import:
       - testing-tools
       - ui-testing
       - web
-    updated_at: 2026-11-22T11:20:22Z
+    updated_at: 2026-12-19T10:08:41Z
   sources:
     - observed_at: 2026-10-19T17:20:47Z
       relation: starred

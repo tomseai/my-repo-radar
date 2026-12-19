@@ -9,11 +9,13 @@ analysis:
       - "nextjs"
     topics:
       - ai-agents
+      - mcp
       - chat-ui
       - search
     use_cases:
       - "learn-and-reference"
   evidence:
+    - {"claim":"The documentation search tool uses a managed MCP connection.","source_type":"repository-file","url":"https://raw.githubusercontent.com/langchain-ai/chat-langchain/c749660383669548b356dfdf6eeb5f2ee6ac9838/README.md","checked_at":"2026-12-19","confidence":"high"}
     - { "claim": "Primary purpose for the learning-and-reference category: A documentation assistant for LangChain, LangGraph, and LangSmith that combines managed agent deployment, documentation and support-base search, on-topic guardrails, URL validation, and a Next.js public chat interface.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/langchain-ai/chat-langchain/c749660383669548b356dfdf6eeb5f2ee6ac9838/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: "Chat LangChain is a managed documentation assistant agent for answering questions about LangChain, LangGraph, and LangSmith; it searches official documentation and a support knowledge base and includes a Next.js public chat frontend."
       source_type: "repository-file"
@@ -41,18 +43,18 @@ import:
     default_branch: master
     description: null
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1491
+    forks: 1493
     homepage: https://chat.langchain.com
     latest_release: null
     license_spdx: MIT
-    open_issues: 16
+    open_issues: 51
     primary_language: Python
-    pushed_at: 2026-11-22T04:46:43Z
-    stars: 6479
+    pushed_at: 2026-12-19T01:05:30Z
+    stars: 6483
     topics: []
-    updated_at: 2026-11-22T00:19:19Z
+    updated_at: 2026-12-19T10:03:11Z
   sources:
     - observed_at: 2026-05-12T16:12:13Z
       relation: starred

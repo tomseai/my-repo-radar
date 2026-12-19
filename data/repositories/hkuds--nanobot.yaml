@@ -39,48 +39,51 @@ id: "github:HKUDS/nanobot"
 import:
   github_snapshot:
     archived: false
-    created_at: "2026-02-01T07:16:15Z"
-    default_branch: "main"
-    description: "Your lightweight open-source personal agent."
+    created_at: 2026-02-01T07:16:15Z
+    default_branch: main
+    description: Your lightweight open-source personal agent.
     disabled: false
-    fetched_at: "2026-11-28T16:27:57.775Z"
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 8781
-    homepage: "https://nanobot.wiki"
-    latest_release: null
-    license_spdx: "MIT"
-    open_issues: 863
-    primary_language: "Python"
-    pushed_at: "2026-11-28T13:02:15Z"
-    stars: 50409
+    forks: 8831
+    homepage: https://nanobot.wiki
+    latest_release:
+      tag: v0.5.1
+      url: https://github.com/HKUDS/nanobot/releases/tag/v0.5.1
+      published_at: 2026-12-14T19:35:53Z
+    license_spdx: MIT
+    open_issues: 654
+    primary_language: Python
+    pushed_at: 2026-12-19T10:04:37Z
+    stars: 50863
     topics:
-      - "agent-framework"
-      - "ai-agent"
-      - "ai-agents"
-      - "chatbot"
-      - "chatops"
-      - "discord-bot"
-      - "llm-agents"
-      - "llms"
-      - "local-llm"
-      - "mcp"
-      - "model-context-protocol"
-      - "multi-agent"
-      - "openai-compatible"
-      - "openclaw"
-      - "personal-ai-assistant"
-      - "python"
-      - "self-hosted"
-      - "telegram-bot-ai-assistant"
-      - "webui"
-      - "workflow-automation"
-    updated_at: "2026-11-28T15:29:18Z"
+      - agent-framework
+      - ai-agent
+      - ai-agents
+      - chatbot
+      - chatops
+      - discord-bot
+      - llm-agents
+      - llms
+      - local-llm
+      - mcp
+      - model-context-protocol
+      - multi-agent
+      - openai-compatible
+      - openclaw
+      - personal-ai-assistant
+      - python
+      - self-hosted
+      - telegram-bot-ai-assistant
+      - webui
+      - workflow-automation
+    updated_at: 2026-12-19T08:59:27Z
   sources:
-    - observed_at: "2026-11-26T23:02:49Z"
-      relation: "starred"
-      source_id: "github:user:tomseai:stars"
-      source_url: "https://github.com/tomseai?tab=stars"
-  state: "imported"
+    - observed_at: 2026-11-26T23:02:49Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: refreshed
 repository:
   aliases: []
   github_node_id: "R_kgDORF9GhA"

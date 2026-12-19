@@ -5,18 +5,20 @@ research:
   source_commit: a26ef0a115db4d5822fbeab4fde36715b76bce41
   bundle_collected_at: 2026-11-22T12:10:16.054Z
   researched_at: 2026-11-22T12:24:13Z
-  confidence: high
+  confidence: medium
 
 classification:
   primary_category: "model-access"
   topics:
     - llms
     - tool-use
+    - multimodal
     - web-search
     - self-hosted
     - local-first
     - open-source
-  ecosystems: []
+  ecosystems:
+    - codex
 
 project:
   name: ChatMock
@@ -72,6 +74,7 @@ strengths:
   - Exposes Codex-specific capabilities without requiring each client to implement them
 
 caveats:
+  - GitHub marks v1.35 as Latest, while the feed contains newer tags through v1.41. Check the target version before relying on documented features.
   - The current README no longer describes a GUI download, although GUI dependencies remain declared in the package manifest
   - Requires signing in with a ChatGPT account before the local server can be used
   - The project states that it is not affiliated with OpenAI

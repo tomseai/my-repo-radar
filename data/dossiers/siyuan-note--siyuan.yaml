@@ -28,13 +28,14 @@ project:
 key_features:
   - Block references, two-way links, custom attributes, and embedded SQL queries
   - Markdown WYSIWYG editing, large-document editing, and outline views
-  - Full-text and asset-content search through the built-in CLI
+  - Full-text and asset-content search through the built-in CLI (excluding encrypted notebooks)
   - Exports to Markdown, PDF, Word, and HTML
   - Desktop, Android, iOS, and HarmonyOS clients
   - Self-hosting through Docker with a workspace volume and access authentication, or through Kubernetes
 
 usage:
   interfaces:
+    - api
     - cli
     - web
     - desktop
@@ -62,8 +63,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v3.8.11
-  latest_release_at: "2026-11-19"
+  latest_release: v3.9.0
+  latest_release_at: 2026-12-10
 
 strengths:
   - Combines structured block knowledge management with familiar Markdown workflows
@@ -78,6 +79,8 @@ caveats:
 
 sources:
   - https://raw.githubusercontent.com/siyuan-note/siyuan/e6794a0c44976269591c2e1633c29dc44ca379e4/README.md
+  - https://raw.githubusercontent.com/siyuan-note/siyuan/e6794a0c44976269591c2e1633c29dc44ca379e4/docs/API.md
   - https://raw.githubusercontent.com/siyuan-note/siyuan/e6794a0c44976269591c2e1633c29dc44ca379e4/LICENSE
   - https://raw.githubusercontent.com/siyuan-note/siyuan/e6794a0c44976269591c2e1633c29dc44ca379e4/app/package.json
   - https://github.com/siyuan-note/siyuan/releases.atom
+  - https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0

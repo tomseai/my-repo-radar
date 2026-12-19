@@ -17,7 +17,9 @@ classification:
     - prompt-engineering
     - documentation
     - reference
-  ecosystems: []
+  ecosystems:
+    - cline
+    - claude-code
 
 project:
   name: awesome-ai-system-prompts

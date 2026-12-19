@@ -54,8 +54,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.3.1
-  latest_release_at: 2026-11-19
+  latest_release: v1.3.11
+  latest_release_at: 2026-12-08
 strengths:
   - Brings agent sessions and worktree isolation into one desktop workflow rather than leaving coordination to terminal tabs.
   - Supports three named coding-agent backends while retaining visual Git and code-inspection tools.
@@ -70,4 +70,4 @@ sources:
   - https://raw.githubusercontent.com/morapelker/hive/560c0de715516b46dedc779da4ae558eef632329/LICENSE
   - https://raw.githubusercontent.com/morapelker/hive/560c0de715516b46dedc779da4ae558eef632329/docs/distribution-audit.md
   - https://github.com/morapelker/hive/releases.atom
-  - https://github.com/morapelker/hive/releases/tag/v1.3.1
+  - https://github.com/morapelker/hive/releases/tag/v1.3.11

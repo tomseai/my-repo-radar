@@ -32,6 +32,9 @@ key_features:
   - Optional QuickJS/WASM runtime for executing Arrow templates outside the host window realm
 usage:
   interfaces:
+    - cli
+    - ide
+    - agent-integration
     - sdk
   installation:
     - npm core package

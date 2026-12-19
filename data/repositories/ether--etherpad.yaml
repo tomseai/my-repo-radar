@@ -44,19 +44,19 @@ import:
     default_branch: develop
     description: "Etherpad: A modern really-real-time collaborative document editor."
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 3060
+    forks: 3068
     homepage: https://etherpad.org
     latest_release:
-      tag: v3.3.21
-      published_at: 2026-11-20T20:51:22Z
-      url: https://github.com/ether/etherpad/releases/tag/v3.3.21
+      tag: v3.3.28
+      url: https://github.com/ether/etherpad/releases/tag/v3.3.28
+      published_at: 2026-12-18T09:37:03Z
     license_spdx: Apache-2.0
-    open_issues: 13
+    open_issues: 7
     primary_language: TypeScript
-    pushed_at: 2026-11-21T13:41:17Z
-    stars: 18628
+    pushed_at: 2026-12-18T16:20:16Z
+    stars: 18671
     topics:
       - collaboration
       - collaborative
@@ -73,7 +73,7 @@ import:
       - video-conference
       - video-conferencing
       - web-editor
-    updated_at: 2026-11-22T03:12:39Z
+    updated_at: 2026-12-19T04:42:19Z
   sources:
     - observed_at: 2026-07-26T19:04:03Z
       relation: starred

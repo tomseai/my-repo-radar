@@ -44,9 +44,9 @@ import:
     default_branch: master
     description: Windows 11 in React 💻🌈⚡
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1271
+    forks: 1279
     homepage: https://win11.blueedge.me
     latest_release:
       tag: 0.2.9
@@ -56,7 +56,7 @@ import:
     open_issues: 15
     primary_language: JavaScript
     pushed_at: 2024-08-11T11:17:19Z
-    stars: 9661
+    stars: 9645
     topics:
       - css
       - hacktoberfest
@@ -68,7 +68,7 @@ import:
       - website
       - windows
       - windows-11
-    updated_at: 2026-11-22T03:22:14Z
+    updated_at: 2026-12-19T00:57:19Z
   sources:
     - observed_at: 2024-04-24T16:21:35Z
       relation: starred

@@ -40,19 +40,19 @@ import:
     default_branch: main
     description: The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 8246
+    forks: 8471
     homepage: https://mem0.ai
     latest_release:
       tag: ts-v3.3.1
       published_at: 2026-09-25T17:36:35Z
       url: https://github.com/mem0ai/mem0/releases/tag/ts-v3.3.1
     license_spdx: Apache-2.0
-    open_issues: 978
+    open_issues: 1224
     primary_language: Python
-    pushed_at: 2026-11-18T07:24:33Z
-    stars: 69331
+    pushed_at: 2026-12-16T11:30:24Z
+    stars: 70707
     topics:
       - agentic-memory
       - agentic-memory-system
@@ -68,7 +68,7 @@ import:
       - python
       - rag
       - state-management
-    updated_at: 2026-11-22T11:47:07Z
+    updated_at: 2026-12-19T09:58:11Z
   sources:
     - observed_at: 2026-07-19T18:35:53Z
       relation: starred

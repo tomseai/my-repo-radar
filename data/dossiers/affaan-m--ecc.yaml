@@ -12,6 +12,7 @@ classification:
     - ai-agents
     - agent-harnesses
     - agent-skills
+    - agent-memory
     - mcp
     - security
     - developer-productivity
@@ -21,6 +22,10 @@ classification:
     - opencode
     - github-copilot
     - cursor
+    - gemini-cli
+    - hermes-agent
+    - openclaw
+    - pi
 project:
   name: ECC
   kind: skill-or-plugin
@@ -66,10 +71,9 @@ strengths:
   - Selective installation records ECC-managed operations, enabling inspection and safer repair or removal.
   - Documents official distribution channels and explicit guidance for secrets and MCP configuration.
 caveats:
-  - Codex native hooks require an explicit trust decision. GitHub Copilot has limited adapter coverage, and several other harnesses remain experimental.
+  - Codex native hooks require an explicit trust decision. GitHub Copilot has limited adapter coverage, and the Pi adapter is thin. Gemini CLI, Hermes and OpenClaw have experimental or minimal adapters.
   - The separately versioned ecc2 control plane remains alpha. Some optional workflows require Bash, Python, or provider-specific tools.
   - Review generated harness and MCP configuration before use; template secrets must be supplied through environment variables or a secrets manager.
-  - The 2026-07-19 GitHub snapshot reports 231,183 stars and 35,276 forks for a repository created in January 2026; this unusually rapid popularity growth is not explained by the retained sources and should not be treated as quality evidence.
 sources:
   - https://raw.githubusercontent.com/affaan-m/ECC/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/README.md
   - https://raw.githubusercontent.com/affaan-m/ECC/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/LICENSE

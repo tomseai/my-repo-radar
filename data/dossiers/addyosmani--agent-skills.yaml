@@ -20,6 +20,10 @@ classification:
   ecosystems:
     - claude-code
     - gemini-cli
+    - codex
+    - opencode
+    - github-copilot
+    - cursor
 project:
   name: Agent Skills
   kind: skill-or-plugin
@@ -58,8 +62,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: 0.6.17
-  latest_release_at: "2026-11-18"
+  latest_release: 0.6.19
+  latest_release_at: 2026-12-03
 strengths:
   - Covers the development lifecycle with explicit workflows and verification gates rather than generic prompts
   - Supports both broad installation through the Skills CLI and documented integrations for several coding agents
@@ -70,10 +74,11 @@ caveats:
   - Selective installs may omit the shared review material carried by whole-repository installs
 sources:
   - https://raw.githubusercontent.com/addyosmani/agent-skills/8c99fa36d90068c82d547f7c12a9d67a3e95f4ee/README.md
+  - https://raw.githubusercontent.com/addyosmani/agent-skills/8c99fa36d90068c82d547f7c12a9d67a3e95f4ee/docs/codex-setup.md
   - https://raw.githubusercontent.com/addyosmani/agent-skills/8c99fa36d90068c82d547f7c12a9d67a3e95f4ee/LICENSE
   - https://raw.githubusercontent.com/addyosmani/agent-skills/8c99fa36d90068c82d547f7c12a9d67a3e95f4ee/docs/getting-started.md
   - https://raw.githubusercontent.com/addyosmani/agent-skills/8c99fa36d90068c82d547f7c12a9d67a3e95f4ee/docs/opencode-setup.md
   - https://raw.githubusercontent.com/addyosmani/agent-skills/8c99fa36d90068c82d547f7c12a9d67a3e95f4ee/docs/skill-anatomy.md
   - https://github.com/addyosmani/agent-skills/releases.atom
-  - https://github.com/addyosmani/agent-skills/releases/tag/0.6.17
   - https://raw.githubusercontent.com/addyosmani/agent-skills/8c99fa36d90068c82d547f7c12a9d67a3e95f4ee/docs/antigravity-setup.md
+  - https://github.com/addyosmani/agent-skills/releases/tag/0.6.19

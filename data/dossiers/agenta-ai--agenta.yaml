@@ -47,8 +47,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.133.3
-  latest_release_at: 2026-12-07
+  latest_release: v0.133.7
+  latest_release_at: 2026-12-17
 strengths:
   - Teams can share an agent and use it from Slack, WhatsApp or Telegram.
 caveats:
@@ -57,4 +57,4 @@ sources:
   - https://raw.githubusercontent.com/Agenta-AI/agenta/d6b1b149b27b9146ded5497623cc9236a9473be9/README.md
   - https://raw.githubusercontent.com/Agenta-AI/agenta/d6b1b149b27b9146ded5497623cc9236a9473be9/LICENSE
   - https://github.com/Agenta-AI/agenta/releases.atom
-  - https://github.com/Agenta-AI/agenta/releases/tag/v0.133.3
+  - https://github.com/Agenta-AI/agenta/releases/tag/v0.133.7

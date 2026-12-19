@@ -40,16 +40,16 @@ import:
     default_branch: main
     description: 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 8781
+    forks: 8840
     homepage: https://www.promptingguide.ai/
     latest_release: null
     license_spdx: MIT
-    open_issues: 299
+    open_issues: 301
     primary_language: MDX
     pushed_at: 2026-03-11T20:09:13Z
-    stars: 80288
+    stars: 80917
     topics:
       - agent
       - agents
@@ -62,7 +62,7 @@ import:
       - openai
       - prompt-engineering
       - rag
-    updated_at: 2026-11-22T10:01:40Z
+    updated_at: 2026-12-19T09:06:14Z
   sources:
     - observed_at: 2026-07-19T16:06:06Z
       relation: starred

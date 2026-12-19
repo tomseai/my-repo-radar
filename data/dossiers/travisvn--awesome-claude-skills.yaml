@@ -5,12 +5,13 @@ research:
   source_commit: 1da55aa810f206d3fe2005e7e3989b15a275d942
   bundle_collected_at: 2026-07-19T20:45:40.150Z
   researched_at: 2026-07-20T16:11:19.267Z
-  confidence: high
+  confidence: medium
 
 classification:
   primary_category: "learning-and-reference"
   topics:
     - ai-agents
+    - learning
     - agent-skills
     - llms
     - mcp

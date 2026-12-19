@@ -14,7 +14,16 @@ classification:
     - coding-agents
     - mcp
     - local-first
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
+    - cursor
+    - github-copilot
+    - opencode
+    - openclaw
+    - cline
+    - pi
+    - hermes-agent
 project:
   name: Open Design
   kind: application
@@ -57,8 +66,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: open-design-v0.27.2
-  latest_release_at: 2026-11-19
+  latest_release: open-design-v0.27.4
+  latest_release_at: 2026-12-09
 strengths:
   - Turns agent-produced design artifacts into runnable HTML and common deliverables
   - Supports both an interactive desktop workflow and native MCP access from coding agents
@@ -72,4 +81,4 @@ sources:
   - https://raw.githubusercontent.com/nexu-io/open-design/e033aad1d15a9d4084316e5223f2c6597fd32619/LICENSE
   - https://raw.githubusercontent.com/nexu-io/open-design/e033aad1d15a9d4084316e5223f2c6597fd32619/package.json
   - https://github.com/nexu-io/open-design/releases.atom
-  - https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.2
+  - https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.4

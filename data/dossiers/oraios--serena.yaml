@@ -18,7 +18,9 @@ classification:
     - agent-memory
     - developer-productivity
     - self-hosted
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
 project:
   name: Serena
   kind: mcp-server
@@ -73,6 +75,7 @@ caveats:
   - HTTP deployments should not be exposed without suitable access controls
 sources:
   - https://raw.githubusercontent.com/oraios/serena/7f7d6245bf96b60fdf4e752a779917372fd1ee6e/README.md
+  - https://raw.githubusercontent.com/oraios/serena/7f7d6245bf96b60fdf4e752a779917372fd1ee6e/docs/02-usage/050_configuration.md
   - https://raw.githubusercontent.com/oraios/serena/7f7d6245bf96b60fdf4e752a779917372fd1ee6e/LICENSE
   - https://raw.githubusercontent.com/oraios/serena/7f7d6245bf96b60fdf4e752a779917372fd1ee6e/docs/02-usage/070_security.md
   - https://github.com/oraios/serena/releases.atom

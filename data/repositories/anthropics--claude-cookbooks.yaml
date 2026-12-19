@@ -41,18 +41,18 @@ import:
     default_branch: main
     description: A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 6689
+    forks: 6946
     homepage: null
     latest_release: null
     license_spdx: MIT
-    open_issues: 397
+    open_issues: 447
     primary_language: Jupyter Notebook
-    pushed_at: 2026-11-20T22:16:45Z
-    stars: 55016
+    pushed_at: 2026-12-15T18:39:55Z
+    stars: 56493
     topics: []
-    updated_at: 2026-11-22T12:04:01Z
+    updated_at: 2026-12-19T10:02:16Z
   sources:
     - observed_at: 2025-01-03T09:42:22Z
       relation: starred

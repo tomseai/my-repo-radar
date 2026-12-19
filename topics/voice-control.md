@@ -2,11 +2,12 @@
 
 # Voice Control
 
-[Back to the main catalog](../README.md) | **1 repositories**
+[Back to the main catalog](../README.md) | **2 repositories**
 
 ## Primary categories represented
 
 - [Agent Workspaces](../categories/agent-workspaces.md) (1)
+- [Automation and Tools](../categories/automation-and-tools.md) (1)
 
 <a id="repo-getpaseo--paseo"></a>
 
@@ -15,18 +16,41 @@
 A self-hosted, cross-device control surface for running, monitoring, and coordinating coding agents on a machine that you operate.
 
 - **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-getpaseo--paseo)
-- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-getpaseo--paseo) | [Agent Orchestration](../topics/agent-orchestration.md#repo-getpaseo--paseo) | [Parallel Agents](../topics/parallel-agents.md#repo-getpaseo--paseo) | [Multi Provider](../topics/multi-provider.md#repo-getpaseo--paseo) | [Self Hosted](../topics/self-hosted.md#repo-getpaseo--paseo) | [Cross Device](../topics/cross-device.md#repo-getpaseo--paseo) | [Voice Control](../topics/voice-control.md#repo-getpaseo--paseo)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-getpaseo--paseo) | [Agent Skills](../topics/agent-skills.md#repo-getpaseo--paseo) | [MCP](../topics/mcp.md#repo-getpaseo--paseo) | [Remote Control](../topics/remote-control.md#repo-getpaseo--paseo) | [Agent Orchestration](../topics/agent-orchestration.md#repo-getpaseo--paseo) | [Parallel Agents](../topics/parallel-agents.md#repo-getpaseo--paseo) | [Multi Provider](../topics/multi-provider.md#repo-getpaseo--paseo) | [Self Hosted](../topics/self-hosted.md#repo-getpaseo--paseo) | [Cross Device](../topics/cross-device.md#repo-getpaseo--paseo) | [Voice Control](../topics/voice-control.md#repo-getpaseo--paseo)
 - **Kind:** Application
-- **Interfaces:** CLI, Web, Desktop, Mobile
-- **Ecosystems:** Claude Code, Codex, OpenCode, GitHub Copilot, Pi
+- **Interfaces:** Agent integration, CLI, Web, Desktop, Mobile
+- **Ecosystems:** Cursor, Gemini CLI, Claude Code, Codex, OpenCode, GitHub Copilot, Pi
 - **Best for:** Developers coordinating several coding-agent tasks from desktop, mobile, or terminal; Running supported agent CLIs on a workstation or remote machine under local control
 - **Languages:** TypeScript, Ruby
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 24,660
+- **GitHub stars:** 28,418
 
 **Key features**
 
   - One interface for Claude Code, Codex, Copilot, OpenCode, Pi, Antigravity, and Muse Code
   - Parallel agent execution with live terminal attachment and follow-up prompts
   - Desktop, mobile, web, and CLI clients connected to a local daemon
+
+<a id="repo-walidboulanouar--freefall"></a>
+
+## [Freefall](https://github.com/walidboulanouar/freefall)
+
+A voice-controlled desktop agent that uses screen context to plan and perform mouse and keyboard actions with hosted or local models.
+
+- **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-walidboulanouar--freefall)
+- **Topics:** [MCP](../topics/mcp.md#repo-walidboulanouar--freefall) | [Computer Use](../topics/computer-use.md#repo-walidboulanouar--freefall) | [Voice Control](../topics/voice-control.md#repo-walidboulanouar--freefall) | [Multimodal](../topics/multimodal.md#repo-walidboulanouar--freefall) | [Multi Provider](../topics/multi-provider.md#repo-walidboulanouar--freefall) | [Local Models](../topics/local-models.md#repo-walidboulanouar--freefall) | [AI Agents](../topics/ai-agents.md#repo-walidboulanouar--freefall)
+- **Kind:** Application
+- **Interfaces:** Agent integration, API, Desktop, CLI
+- **Ecosystems:** Claude Code, Cursor, Ollama, Codex
+- **Best for:** People directing desktop tasks by voice while retaining the ability to interrupt execution
+- **Languages:** Python, Rust, Swift
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 31,977
+
+**Key features**
+
+  - Exposes screen observation and task control through an MCP server over stdio or authenticated HTTP.
+  - Stream voice and screen context to a selected model
+  - Limit visual context to one application in private mode

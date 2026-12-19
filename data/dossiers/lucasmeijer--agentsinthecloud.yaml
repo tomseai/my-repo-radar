@@ -14,7 +14,10 @@ classification:
     - self-hosted
     - multi-provider
     - code-review
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
+    - pi
 project:
   name: AgentsInTheCloud
   kind: application

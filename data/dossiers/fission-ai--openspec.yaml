@@ -10,12 +10,22 @@ classification:
   primary_category: "agent-workflows"
   topics:
     - coding-agents
+    - agent-skills
     - spec-driven-development
     - task-planning
     - context-engineering
     - documentation
     - developer-productivity
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - cline
+    - codex
+    - cursor
+    - gemini-cli
+    - github-copilot
+    - hermes-agent
+    - opencode
+    - pi
 project:
   name: OpenSpec
   kind: application
@@ -56,8 +66,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v2.1.1
-  latest_release_at: 2026-11-19
+  latest_release: v2.4.1
+  latest_release_at: 2026-12-12
 strengths:
   - Keeps change intent and scenarios in version-controlled, agent-readable files
   - Supports iterative planning rather than imposing a rigid waterfall gate
@@ -69,9 +79,10 @@ caveats:
   - Teams still need to review and maintain specifications as behavior changes
   - The cross-repository Stores feature is in beta
 sources:
+  - https://raw.githubusercontent.com/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/docs/cli.md
   - https://raw.githubusercontent.com/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/README.md
   - https://raw.githubusercontent.com/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/docs/overview.md
   - https://raw.githubusercontent.com/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/docs/installation.md
   - https://raw.githubusercontent.com/Fission-AI/OpenSpec/0c737dc1b543249b38b0f4716816fcf493d894dd/LICENSE
   - https://github.com/Fission-AI/OpenSpec/releases.atom
-  - https://github.com/Fission-AI/OpenSpec/releases/tag/v2.1.1
+  - https://github.com/Fission-AI/OpenSpec/releases/tag/v2.4.1

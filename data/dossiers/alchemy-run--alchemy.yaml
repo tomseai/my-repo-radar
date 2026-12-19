@@ -2,15 +2,17 @@ schema_version: 3
 repository_id: github:alchemy-run/alchemy
 research:
   state: complete
-  source_commit: 8555cbce637eccd2c792ee54c141d82341275c1c
-  bundle_collected_at: 2026-11-22T12:09:02.746Z
-  researched_at: 2026-11-22T12:23:16.620074+00:00
+  source_commit: ef9da983e8e3802d90c41c3d3dd6cedb5182d835
+  bundle_collected_at: 2026-12-19T10:18:43.277Z
+  researched_at: 2026-12-19T10:19:00.233Z
   confidence: high
 classification:
   primary_category: "infrastructure-and-ops"
   topics:
     - cloud
     - deployment
+    - formal-verification
+    - testing
     - devops
     - automation
     - developer-productivity
@@ -19,21 +21,22 @@ project:
   name: Alchemy
   kind: framework
   summary: >-
-    A TypeScript infrastructure-as-code framework built on Effect that combines cloud resources and application logic in one type-safe executable program.
+    Alchemy is a TypeScript framework built on Effect that combines cloud infrastructure, verifiable domain models and AI processes.
   best_for:
     - TypeScript teams defining application code and cloud infrastructure together
     - Effect users deploying to AWS or Cloudflare with typed resource bindings
 key_features:
-  - Models infrastructure resources and application logic in one Effect program
-  - Provides typed bindings, errors, planning, deployment, and local development
-  - Supports AWS services, Cloudflare resources, IAM, SDKs, and smoke tests
-  - Includes CI workflows and a GitHub Action for deployment
+  - Defines domain commands, events and rules alongside infrastructure in TypeScript
+  - Tests scenarios in memory and checks invariants with counterexample search
+  - Describes AI processes in terms of permitted queries and commands
+  - Connects models to cloud services through Effect layers, including Cloudflare Workers and AWS Lambda
+  - Provides local emulation, CLI deployment and OpenTelemetry tracing
 usage:
   interfaces:
     - cli
     - sdk
   installation:
-    - bun add alchemy@next effect@next
+    - pnpm add alchemy@latest @alchemy.run/cloudflare@latest effect @effect/platform-bun @effect/platform-node
     - source checkout
   setup: moderate
 technology:
@@ -54,12 +57,12 @@ status:
   latest_release_at: null
 strengths:
   - Preserves TypeScript types across infrastructure definitions and resource bindings
-  - Unifies local development, planning, deployment, and application tests
+  - Lets developers test domain logic independently of the deployment platform
 caveats:
   - The project describes v2 as beta and warns of breaking changes
-  - The newest retained primary-project release is v2.0.0-beta.87, dated 2026-11-12; stable release fields remain null, and installation uses next-tag dependencies
+  - The release feed lists v2.0.0-beta.88 (2026-12-03); no stable v2 release was identified
 sources:
-  - https://raw.githubusercontent.com/alchemy-run/alchemy/8555cbce637eccd2c792ee54c141d82341275c1c/README.md
-  - https://raw.githubusercontent.com/alchemy-run/alchemy/8555cbce637eccd2c792ee54c141d82341275c1c/LICENSE
+  - https://raw.githubusercontent.com/alchemy-run/alchemy/ef9da983e8e3802d90c41c3d3dd6cedb5182d835/README.md
+  - https://raw.githubusercontent.com/alchemy-run/alchemy/ef9da983e8e3802d90c41c3d3dd6cedb5182d835/LICENSE
   - https://github.com/alchemy-run/alchemy/releases.atom
-  - https://github.com/alchemy-run/alchemy/releases/tag/v2.0.0-beta.87
+  - https://github.com/alchemy-run/alchemy/releases/tag/v2.0.0-beta.88

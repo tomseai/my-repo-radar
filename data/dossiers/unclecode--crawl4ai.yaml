@@ -11,13 +11,14 @@ classification:
   primary_category: "automation-and-tools"
   topics:
     - web-scraping
+    - mcp
     - llms
     - web
     - browser-automation
     - document-processing
     - self-hosted
     - open-source
-  ecosystems: []
+  ecosystems: [claude-code, ollama]
 
 project:
   name: Crawl4AI
@@ -38,6 +39,8 @@ key_features:
 
 usage:
   interfaces:
+    - web
+    - agent-integration
     - cli
     - sdk
     - api

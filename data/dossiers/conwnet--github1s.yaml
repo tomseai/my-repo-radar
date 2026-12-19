@@ -10,6 +10,8 @@ classification:
   primary_category: "developer-tooling"
   topics:
     - github
+    - chat-ui
+    - mcp
     - web
     - codebase-search
     - developer-productivity

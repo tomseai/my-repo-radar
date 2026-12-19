@@ -15,7 +15,8 @@ classification:
     - design-systems
     - frontend-development
     - open-source
-  ecosystems: []
+  ecosystems:
+    - vercel-ai-sdk
 project:
   name: AI Elements
   kind: library

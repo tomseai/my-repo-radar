@@ -16,7 +16,10 @@ classification:
     - multi-provider
     - local-models
     - self-hosted
-  ecosystems: []
+  ecosystems:
+    - codex
+    - github-copilot
+    - ollama
 project:
   name: "nanobot"
   kind: "application"
@@ -29,7 +32,7 @@ key_features:
   - "Messaging integrations including Telegram, Discord, Slack, and others"
   - "File and document tools, MCP servers, and plugins"
   - "Persistent memory plus scheduled tasks and local triggers"
-  - "Cloud model providers and compatible local model servers"
+  - "Cloud providers, Codex and GitHub Copilot OAuth, and local Ollama models"
 usage:
   interfaces:
     - cli
@@ -57,8 +60,8 @@ license:
 status:
   lifecycle: "experimental"
   archived: false
-  latest_release: "v0.4.2"
-  latest_release_at: "2026-11-21"
+  latest_release: v0.5.1
+  latest_release_at: 2026-12-14
 strengths:
   - "Multiple interfaces share a self-hosted personal-agent runtime"
   - "Provider choice and optional local models avoid a single mandatory model vendor"
@@ -67,9 +70,10 @@ caveats:
   - "README tracks development and may describe features beyond the installed stable release"
   - "Model credentials or a local model server are required; shell tools need isolation and channel access controls"
 sources:
-  - "https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/README.md"
-  - "https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/LICENSE"
-  - "https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/SECURITY.md"
-  - "https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/pyproject.toml"
-  - "https://github.com/HKUDS/nanobot/releases/tag/v0.4.2"
-  - "https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/tui/package.json"
+  - https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/README.md
+  - https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/docs/configuration.md
+  - https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/LICENSE
+  - https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/SECURITY.md
+  - https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/pyproject.toml
+  - https://raw.githubusercontent.com/HKUDS/nanobot/a46217fbacb1e904a126192553a36bebc313cd17/tui/package.json
+  - https://github.com/HKUDS/nanobot/releases/tag/v0.5.1

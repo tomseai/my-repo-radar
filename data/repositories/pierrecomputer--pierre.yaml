@@ -37,24 +37,24 @@ import:
     default_branch: main
     description: pierre’s open source code
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 295
+    forks: 315
     homepage: https://pierre.computer
     latest_release:
-      tag: diffs-v1.6.4
-      published_at: 2026-11-03T23:45:15Z
-      url: https://github.com/pierrecomputer/pierre/releases/tag/diffs-v1.6.4
+      tag: diffs-v1.7.3
+      url: https://github.com/pierrecomputer/pierre/releases/tag/diffs-v1.7.3
+      published_at: 2026-12-08T01:03:42Z
     license_spdx: Apache-2.0
-    open_issues: 88
+    open_issues: 66
     primary_language: TypeScript
-    pushed_at: 2026-11-21T01:55:45Z
-    stars: 6638
+    pushed_at: 2026-12-18T07:05:57Z
+    stars: 6773
     topics:
       - diffs
       - memescale
       - trees
-    updated_at: 2026-11-22T10:12:21Z
+    updated_at: 2026-12-19T07:22:02Z
   sources:
     - observed_at: 2026-07-19T20:05:24Z
       relation: starred

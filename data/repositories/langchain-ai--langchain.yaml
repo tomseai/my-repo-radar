@@ -38,19 +38,19 @@ import:
     default_branch: master
     description: The agent engineering platform.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 25153
+    forks: 25331
     homepage: https://docs.langchain.com/langchain/
     latest_release:
-      tag: langchain-core==1.8.4
-      published_at: 2026-11-19T22:35:57Z
-      url: https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.4
+      tag: langchain==1.7.0
+      url: https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0
+      published_at: 2026-12-15T00:01:25Z
     license_spdx: MIT
-    open_issues: 785
+    open_issues: 850
     primary_language: Python
-    pushed_at: 2026-11-22T08:30:04Z
-    stars: 149975
+    pushed_at: 2026-12-19T09:11:22Z
+    stars: 150934
     topics:
       - agents
       - ai
@@ -72,7 +72,7 @@ import:
       - python
       - rag
       - typescript
-    updated_at: 2026-11-22T11:54:12Z
+    updated_at: 2026-12-19T09:53:59Z
   sources:
     - observed_at: 2025-01-04T17:08:22Z
       relation: starred

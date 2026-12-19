@@ -10,13 +10,17 @@ classification:
   primary_category: "context-and-memory"
   topics:
     - ai-agents
+    - agent-skills
     - llms
     - multi-provider
     - mcp
     - browser-automation
     - code-review
     - developer-productivity
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
+    - cursor
 project:
   name: Oracle
   kind: application
@@ -27,7 +31,7 @@ project:
 key_features:
   - Sends prompts and glob-selected files to one or multiple configured models
   - Supports OpenAI, Azure OpenAI, Anthropic, Gemini, xAI, OpenRouter, and compatible API endpoints
-  - Offers Chrome-based ChatGPT and Gemini workflows and a credential-free render mode
+  - Offers Chrome automation for ChatGPT, a cookie-based client for Gemini, and a credential-free render mode
   - Stores sessions for status inspection, replay, and follow-up consultations
   - Provides a stdio MCP server with consultation, session, and project-source tools
   - Can trace performance and preview resolved requests with dry runs
@@ -56,8 +60,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.23.1
-  latest_release_at: 2026-11-16
+  latest_release: v0.27.0
+  latest_release_at: 2026-12-12
 strengths:
   - Combines targeted file context, multi-model consultation, and session continuity
   - Works as both a human CLI and an MCP tool for other coding-agent clients
@@ -65,13 +69,14 @@ strengths:
 caveats:
   - Node.js 24 or later is required by the pinned package metadata
   - API use requires the appropriate provider credentials and can incur provider costs
-  - Browser automation requires Chrome and a signed-in ChatGPT or Gemini session. API mode sends the selected prompt and files to the configured provider.
+  - ChatGPT browser automation requires a signed-in Chrome session; Gemini uses session cookies. API mode sends the selected prompt and files to the configured provider.
   - Browser support is most established on macOS; Linux and Windows can need explicit browser configuration
 sources:
   - https://raw.githubusercontent.com/steipete/oracle/370a0a93da640ad08fc1b9f63dc3d74e1979915b/README.md
+  - https://raw.githubusercontent.com/steipete/oracle/370a0a93da640ad08fc1b9f63dc3d74e1979915b/docs/agents.md
   - https://raw.githubusercontent.com/steipete/oracle/370a0a93da640ad08fc1b9f63dc3d74e1979915b/LICENSE
   - https://raw.githubusercontent.com/steipete/oracle/370a0a93da640ad08fc1b9f63dc3d74e1979915b/package.json
   - https://raw.githubusercontent.com/steipete/oracle/370a0a93da640ad08fc1b9f63dc3d74e1979915b/docs/mcp.md
   - https://github.com/steipete/oracle/releases.atom
-  - https://github.com/steipete/oracle/releases/tag/v0.23.1
   - https://raw.githubusercontent.com/steipete/oracle/370a0a93da640ad08fc1b9f63dc3d74e1979915b/docs/browser-mode.md
+  - https://github.com/steipete/oracle/releases/tag/v0.27.0

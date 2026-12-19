@@ -19,11 +19,12 @@ classification:
     - claude-code
     - codex
     - github-copilot
+    - gemini-cli
 project:
   name: Skills For Real Engineers
   kind: skill-or-plugin
   summary: >-
-    A composable collection of coding-agent skills and Markdown guidance for structured engineering workflows, available through skills.sh and as a managed plugins for multiple coding agents.
+    A composable collection of coding-agent skills and Markdown guidance for structured engineering workflows, available through skills.sh and as managed plugins for multiple coding agents.
   best_for:
     - Teams wanting reusable agent instructions for planning, implementation, testing, debugging, and review
     - Developers who want to adapt installed skill files to their own project workflow
@@ -40,7 +41,7 @@ usage:
   installation:
     - npx skills@latest add mattpocock/skills
     - Select /setup-matt-pocock-skills and run it once per repository
-    - Alternatively install mattpocock-skills from the Matt Pocock Claude Code marketplace
+    - Alternatively install mattpocock-skills from claude-plugins-official in Claude Code
   setup: moderate
 technology:
   languages:

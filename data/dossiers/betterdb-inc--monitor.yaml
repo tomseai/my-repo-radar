@@ -10,6 +10,7 @@ classification:
   primary_category: "infrastructure-and-ops"
   topics:
     - observability
+    - mcp
     - databases
     - self-hosted
   ecosystems: []
@@ -31,6 +32,7 @@ usage:
     - cli
     - web
     - api
+    - agent-integration
   installation:
     - npx or global npm package
     - pnpm monorepo development setup
@@ -54,15 +56,16 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.56.0
-  latest_release_at: "2026-11-17"
+  latest_release: v0.61.0
+  latest_release_at: 2026-12-18
 strengths:
   - Covers operational monitoring, slowlog analysis, audit trails, and metrics for Valkey and Redis
   - Offers both a guided CLI route and containerized deployment options
   - Documents the backend, frontend, and workspace structure for self-hosted operation
 caveats:
   - It requires access to a Valkey or Redis instance and Node.js 20 or newer for the CLI path
-  - The Docker image supports PostgreSQL or in-memory storage. SQLite is available through the CLI with better-sqlite3.
+  - Docker supports PostgreSQL, in-memory storage and remote Turso. Native SQLite requires the CLI with better-sqlite3.
+  - Monitor releases use plain v-prefixed versions; the feed also publishes independently versioned AI, cache and MCP components.
   - Pro and Enterprise features require an online key or a signed offline license token
 sources:
   - https://raw.githubusercontent.com/BetterDB-inc/monitor/7440ec491c0fb4525cdc2a02576578efb5748767/README.md
@@ -70,3 +73,4 @@ sources:
   - https://raw.githubusercontent.com/BetterDB-inc/monitor/7440ec491c0fb4525cdc2a02576578efb5748767/package.json
   - https://raw.githubusercontent.com/BetterDB-inc/monitor/7440ec491c0fb4525cdc2a02576578efb5748767/docker-compose.yml
   - https://github.com/BetterDB-inc/monitor/releases.atom
+  - https://github.com/BetterDB-inc/monitor/releases/tag/v0.61.0

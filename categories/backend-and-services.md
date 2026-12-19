@@ -2,20 +2,21 @@
 
 # Backend and Services
 
-[Back to the main catalog](../README.md) | **12 repositories**
+[Back to the main catalog](../README.md) | **11 repositories**
 
 ## Topics in this category
 
 - [API Development](../topics/api-development.md) (8)
 - [Authentication](../topics/authentication.md) (2)
 - [Backend Development](../topics/backend-development.md) (8)
-- [Cloud](../topics/cloud.md) (1)
 - [CMS](../topics/cms.md) (1)
-- [Deployment](../topics/deployment.md) (1)
+- [Databases](../topics/databases.md) (1)
 - [Developer Productivity](../topics/developer-productivity.md) (1)
 - [Ecommerce](../topics/ecommerce.md) (2)
+- [Formal Verification](../topics/formal-verification.md) (1)
 - [Frontend Development](../topics/frontend-development.md) (1)
-- [Observability](../topics/observability.md) (3)
+- [MCP](../topics/mcp.md) (1)
+- [Observability](../topics/observability.md) (2)
 - [Open Source](../topics/open-source.md) (3)
 - [Payments](../topics/payments.md) (3)
 - [Performance](../topics/performance.md) (1)
@@ -39,7 +40,7 @@ The TypeScript-first, full-stack MVC framework core for Node.js web applications
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 19,192
+- **GitHub stars:** 19,204
 
 **Key features**
 
@@ -62,7 +63,7 @@ A TypeScript library for deploying or embedding a self-hosted, OAuth 2.0 authori
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Experimental
-- **GitHub stars:** 7,453
+- **GitHub stars:** 7,475
 
 **Key features**
 
@@ -77,7 +78,7 @@ A TypeScript library for deploying or embedding a self-hosted, OAuth 2.0 authori
 An experimental Rust async runtime that uses region-owned tasks, explicit cancellation protocols, capability-gated effects, and deterministic replay testing.
 
 - **Category:** [Backend and Services](../categories/backend-and-services.md#repo-dicklesworthstone--asupersync)
-- **Topics:** [Testing](../topics/testing.md#repo-dicklesworthstone--asupersync) | [Observability](../topics/observability.md#repo-dicklesworthstone--asupersync) | [Security](../topics/security.md#repo-dicklesworthstone--asupersync)
+- **Topics:** [Testing](../topics/testing.md#repo-dicklesworthstone--asupersync) | [Formal Verification](../topics/formal-verification.md#repo-dicklesworthstone--asupersync) | [Observability](../topics/observability.md#repo-dicklesworthstone--asupersync) | [Security](../topics/security.md#repo-dicklesworthstone--asupersync)
 - **Kind:** Framework
 - **Interfaces:** CLI, SDK
 - **Ecosystems:** None established
@@ -85,7 +86,7 @@ An experimental Rust async runtime that uses region-owned tasks, explicit cancel
 - **Languages:** Rust, JavaScript, TypeScript
 - **License:** LicenseRef-MIT-OpenAI-Anthropic-Rider
 - **Lifecycle:** Experimental
-- **GitHub stars:** 296
+- **GitHub stars:** 295
 
 **Key features**
 
@@ -100,7 +101,7 @@ An experimental Rust async runtime that uses region-owned tasks, explicit cancel
 A TypeScript library and package monorepo for building type-safe, production-grade applications, centered on the Effect package and companion packages for platform, testing, observability, SQL, AI, and UI integrations.
 
 - **Category:** [Backend and Services](../categories/backend-and-services.md#repo-effect-ts--effect)
-- **Topics:** [Testing](../topics/testing.md#repo-effect-ts--effect) | [Observability](../topics/observability.md#repo-effect-ts--effect)
+- **Topics:** [Testing](../topics/testing.md#repo-effect-ts--effect) | [Backend Development](../topics/backend-development.md#repo-effect-ts--effect) | [API Development](../topics/api-development.md#repo-effect-ts--effect) | [Databases](../topics/databases.md#repo-effect-ts--effect) | [Observability](../topics/observability.md#repo-effect-ts--effect)
 - **Kind:** Library
 - **Interfaces:** SDK
 - **Ecosystems:** None established
@@ -108,36 +109,13 @@ A TypeScript library and package monorepo for building type-safe, production-gra
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 17,650
+- **GitHub stars:** 17,987
 
 **Key features**
 
   - The primary effect package is presented as a TypeScript standard-library foundation for production software
   - A dedicated testing module is exported from the primary package
   - Primary-package exports cover AI, CLI, cluster, HTTP, observability, persistence, RPC, schema, SQL, workflow, and workers
-
-<a id="repo-encoredev--encore"></a>
-
-## [Encore](https://github.com/encoredev/encore)
-
-A Go and TypeScript backend framework with local infrastructure orchestration and an optional managed cloud deployment platform.
-
-- **Category:** [Backend and Services](../categories/backend-and-services.md#repo-encoredev--encore)
-- **Topics:** [Backend Development](../topics/backend-development.md#repo-encoredev--encore) | [API Development](../topics/api-development.md#repo-encoredev--encore) | [Cloud](../topics/cloud.md#repo-encoredev--encore) | [Deployment](../topics/deployment.md#repo-encoredev--encore) | [Observability](../topics/observability.md#repo-encoredev--encore)
-- **Kind:** Framework
-- **Interfaces:** CLI, Web, Agent integration, SDK
-- **Ecosystems:** None established
-- **Best for:** Teams building backend services with consistent local and cloud infrastructure
-- **Languages:** Go, TypeScript, Rust
-- **License:** MPL-2.0
-- **Lifecycle:** Active
-- **GitHub stars:** 12,733
-
-**Key features**
-
-  - Declare services, databases, messaging, storage, and other infrastructure in application code
-  - Run local infrastructure with a dashboard and distributed traces
-  - Provision and deploy to AWS or Google Cloud through the optional platform
 
 <a id="repo-fastify--fastify"></a>
 
@@ -154,7 +132,7 @@ A Node.js web framework for building HTTP servers and APIs with route schemas, s
 - **Languages:** JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 37,453
+- **GitHub stars:** 37,525
 
 **Key features**
 
@@ -177,7 +155,7 @@ An embedded Stripe billing framework for TypeScript that keeps billing state in 
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 1,074
+- **GitHub stars:** 1,081
 
 **Key features**
 
@@ -200,7 +178,7 @@ A small TypeScript web framework built on Web Standards for defining HTTP applic
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 33,013
+- **GitHub stars:** 33,450
 
 **Key features**
 
@@ -223,7 +201,7 @@ A modular commerce backend and framework for custom stores, marketplaces and ord
 - **Languages:** TypeScript
 - **License:** MIT core with Enterprise Edition exclusions
 - **Lifecycle:** Active
-- **GitHub stars:** 37,685
+- **GitHub stars:** 37,768
 
 **Key features**
 
@@ -246,7 +224,7 @@ A self-hosted, JavaScript and TypeScript headless CMS for visually modeling cont
 - **Languages:** JavaScript, TypeScript
 - **License:** NOASSERTION
 - **Lifecycle:** Active
-- **GitHub stars:** 73,533
+- **GitHub stars:** 73,625
 
 **Key features**
 
@@ -269,7 +247,7 @@ A type-safe application stack for building lightweight end-to-end Next.js applic
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Unknown
-- **GitHub stars:** 3,737
+- **GitHub stars:** 3,738
 
 **Key features**
 
@@ -284,18 +262,18 @@ A type-safe application stack for building lightweight end-to-end Next.js applic
 A plugin-first headless commerce platform for B2B and other storefronts, built around a TypeScript GraphQL backend and React admin dashboard.
 
 - **Category:** [Backend and Services](../categories/backend-and-services.md#repo-vendurehq--vendure)
-- **Topics:** [Ecommerce](../topics/ecommerce.md#repo-vendurehq--vendure) | [Payments](../topics/payments.md#repo-vendurehq--vendure) | [Open Source](../topics/open-source.md#repo-vendurehq--vendure) | [Backend Development](../topics/backend-development.md#repo-vendurehq--vendure) | [API Development](../topics/api-development.md#repo-vendurehq--vendure)
+- **Topics:** [Ecommerce](../topics/ecommerce.md#repo-vendurehq--vendure) | [MCP](../topics/mcp.md#repo-vendurehq--vendure) | [Payments](../topics/payments.md#repo-vendurehq--vendure) | [Open Source](../topics/open-source.md#repo-vendurehq--vendure) | [Backend Development](../topics/backend-development.md#repo-vendurehq--vendure) | [API Development](../topics/api-development.md#repo-vendurehq--vendure)
 - **Kind:** Service
-- **Interfaces:** CLI, Web, SDK, API
+- **Interfaces:** Agent integration, CLI, Web, SDK, API
 - **Ecosystems:** None established
 - **Best for:** Teams building configurable D2C, B2B, marketplace, or omnichannel commerce services.; Projects needing catalogs, orders, customers, promotions, tax, shipping, payments, and stock on one backend.
 - **Languages:** TypeScript
 - **License:** GPL-3.0-or-later
 - **Lifecycle:** Active
-- **GitHub stars:** 8,611
+- **GitHub stars:** 8,662
 
 **Key features**
 
+  - Includes an optional MCP plugin alongside the commerce APIs.
   - Serves commerce functionality through an extensible GraphQL API.
   - Provides stable plugin contracts, service overrides, and custom-entity extension points.
-  - Includes the @vendure/core framework, CLI, official plugins, admin dashboard, and e2e harness.

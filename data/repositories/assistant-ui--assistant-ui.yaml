@@ -42,19 +42,19 @@ import:
     default_branch: main
     description: Typescript/React Library for AI Chat 💬🚀
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1359
+    forks: 1412
     homepage: https://www.assistant-ui.com
     latest_release:
-      tag: "@assistant-ui/core@0.3.37"
-      published_at: 2026-11-18T07:59:57Z
-      url: https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/core%400.3.37
+      tag: assistant-ui@0.0.141
+      url: https://github.com/assistant-ui/assistant-ui/releases/tag/assistant-ui%400.0.141
+      published_at: 2026-12-19T08:26:58Z
     license_spdx: MIT
-    open_issues: 38
+    open_issues: 35
     primary_language: TypeScript
-    pushed_at: 2026-11-22T07:54:34Z
-    stars: 13371
+    pushed_at: 2026-12-19T10:09:06Z
+    stars: 13688
     topics:
       - ai-chatbot
       - base-ui
@@ -66,7 +66,7 @@ import:
       - shadcn
       - ui-components
       - vercel-ai-sdk
-    updated_at: 2026-11-22T06:22:46Z
+    updated_at: 2026-12-19T07:47:18Z
   sources:
     - observed_at: 2026-02-05T15:45:36Z
       relation: starred

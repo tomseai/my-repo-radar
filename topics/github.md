@@ -27,7 +27,7 @@ A reference software-factory template and installer that adds a repository-owned
 - **Languages:** Shell, Markdown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 374
+- **GitHub stars:** 466
 
 **Key features**
 
@@ -42,15 +42,15 @@ A reference software-factory template and installer that adds a repository-owned
 A web application that turns public or authorized private GitHub repositories into validated, interactive system-level architecture diagrams and Mermaid exports.
 
 - **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-ahmedkhaleel2004--gitdiagram)
-- **Topics:** [GitHub](../topics/github.md#repo-ahmedkhaleel2004--gitdiagram) | [LLMs](../topics/llms.md#repo-ahmedkhaleel2004--gitdiagram) | [Visualization](../topics/visualization.md#repo-ahmedkhaleel2004--gitdiagram)
+- **Topics:** [GitHub](../topics/github.md#repo-ahmedkhaleel2004--gitdiagram) | [LLMs](../topics/llms.md#repo-ahmedkhaleel2004--gitdiagram) | [Visualization](../topics/visualization.md#repo-ahmedkhaleel2004--gitdiagram) | [MCP](../topics/mcp.md#repo-ahmedkhaleel2004--gitdiagram)
 - **Kind:** Application
 - **Interfaces:** Web, Agent integration, API
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Gemini CLI, Cursor
 - **Best for:** Exploring an unfamiliar GitHub repository through a linked architecture view; Sharing a generated system diagram before reading a codebase in depth
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 19,071
+- **GitHub stars:** 20,317
 
 **Key features**
 
@@ -73,13 +73,36 @@ A file-backed, spec-driven workflow overlay for building existing software proje
 - **Languages:** JavaScript, Markdown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 516
+- **GitHub stars:** 538
 
 **Key features**
 
   - Generates project context and feature specifications from user-owned planning documents
   - Keeps one active work item and archives completed features, fixes, and rollbacks
   - Provides skills for planning, implementation, checks, audits, completion, CI, and releases
+
+<a id="repo-anthropics--claude-code"></a>
+
+## [Claude Code](https://github.com/anthropics/claude-code)
+
+An Anthropic agentic coding tool that works with a codebase through natural-language commands in the terminal, IDEs, and GitHub.
+
+- **Category:** [Coding Agents](../categories/coding-agents.md#repo-anthropics--claude-code)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-anthropics--claude-code) | [Coding Agents](../topics/coding-agents.md#repo-anthropics--claude-code) | [Git](../topics/git.md#repo-anthropics--claude-code) | [Code Generation](../topics/code-generation.md#repo-anthropics--claude-code) | [Developer Productivity](../topics/developer-productivity.md#repo-anthropics--claude-code) | [Agent Skills](../topics/agent-skills.md#repo-anthropics--claude-code) | [MCP](../topics/mcp.md#repo-anthropics--claude-code) | [GitHub](../topics/github.md#repo-anthropics--claude-code)
+- **Kind:** Application
+- **Interfaces:** CLI, TUI, IDE, Agent integration
+- **Ecosystems:** Claude Code
+- **Best for:** Developers who want an interactive coding agent in their existing workflow; Teams that need managed Claude Code settings and plugin extensions
+- **Languages:** Unknown
+- **License:** Proprietary; Anthropic Commercial Terms of Service
+- **Lifecycle:** Active
+- **GitHub stars:** 159,680
+
+**Key features**
+
+  - Executes routine coding tasks and explains complex code
+  - Handles Git workflows through natural-language commands
+  - Works from the terminal, supported IDEs, or GitHub mentions
 
 <a id="repo-conwnet--github1s"></a>
 
@@ -88,7 +111,7 @@ A file-backed, spec-driven workflow overlay for building existing software proje
 A browser-based, VS Code-style interface for browsing GitHub repositories by replacing github.com with github1s.com in a repository URL.
 
 - **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-conwnet--github1s)
-- **Topics:** [GitHub](../topics/github.md#repo-conwnet--github1s) | [Web](../topics/web.md#repo-conwnet--github1s) | [Codebase Search](../topics/codebase-search.md#repo-conwnet--github1s) | [Developer Productivity](../topics/developer-productivity.md#repo-conwnet--github1s)
+- **Topics:** [GitHub](../topics/github.md#repo-conwnet--github1s) | [Chat UI](../topics/chat-ui.md#repo-conwnet--github1s) | [MCP](../topics/mcp.md#repo-conwnet--github1s) | [Web](../topics/web.md#repo-conwnet--github1s) | [Codebase Search](../topics/codebase-search.md#repo-conwnet--github1s) | [Developer Productivity](../topics/developer-productivity.md#repo-conwnet--github1s)
 - **Kind:** Application
 - **Interfaces:** Web
 - **Ecosystems:** None established
@@ -96,7 +119,7 @@ A browser-based, VS Code-style interface for browsing GitHub repositories by rep
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 23,307
+- **GitHub stars:** 23,320
 
 **Key features**
 
@@ -113,13 +136,13 @@ A terminal-native GitHub Copilot coding agent that uses natural-language convers
 - **Category:** [Coding Agents](../categories/coding-agents.md#repo-github--copilot-cli)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-github--copilot-cli) | [Coding Agents](../topics/coding-agents.md#repo-github--copilot-cli) | [Code Generation](../topics/code-generation.md#repo-github--copilot-cli) | [Debugging](../topics/debugging.md#repo-github--copilot-cli) | [Automation](../topics/automation.md#repo-github--copilot-cli) | [GitHub](../topics/github.md#repo-github--copilot-cli) | [MCP](../topics/mcp.md#repo-github--copilot-cli) | [Developer Productivity](../topics/developer-productivity.md#repo-github--copilot-cli)
 - **Kind:** Application
-- **Interfaces:** CLI
+- **Interfaces:** API, CLI
 - **Ecosystems:** GitHub Copilot
 - **Best for:** Developers who want a synchronous Copilot agent in the terminal; GitHub workflows that benefit from repository, issue, and pull-request context
 - **Languages:** Unknown
 - **License:** GitHub Copilot CLI License
 - **Lifecycle:** Active
-- **GitHub stars:** 11,451
+- **GitHub stars:** 11,595
 
 **Key features**
 
@@ -142,7 +165,7 @@ An Agent Skill that inspects a repository's code, workflows, documentation, and 
 - **Languages:** Unknown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 237
+- **GitHub stars:** 239
 
 **Key features**
 
@@ -165,7 +188,7 @@ OpenAI’s defensive code-security tooling for scanning repositories, reviewing 
 - **Languages:** TypeScript, Python
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 14,266
+- **GitHub stars:** 14,795
 
 **Key features**
 
@@ -188,7 +211,7 @@ A curated, categorized index of Awesome lists that links to resource collections
 - **Languages:** Markdown
 - **License:** CC0-1.0
 - **Lifecycle:** Active
-- **GitHub stars:** 540,795
+- **GitHub stars:** 554,982
 
 **Key features**
 
@@ -206,38 +229,15 @@ A collection of reusable coding-agent skills for reviewing changes and managing 
 - **Topics:** [Agent Skills](../topics/agent-skills.md#repo-t3dotgg--tstack) | [Coding Agents](../topics/coding-agents.md#repo-t3dotgg--tstack) | [Code Review](../topics/code-review.md#repo-t3dotgg--tstack) | [Pull Requests](../topics/pull-requests.md#repo-t3dotgg--tstack) | [GitHub](../topics/github.md#repo-t3dotgg--tstack) | [Developer Productivity](../topics/developer-productivity.md#repo-t3dotgg--tstack)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex
 - **Best for:** Claude Code or Codex users automating pull request workflows
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 4,286
+- **GitHub stars:** 5,181
 
 **Key features**
 
   - Skills for filing and monitoring pull requests and addressing review findings
   - Full-send and full-stop workflows for completing changes with different merge boundaries
   - Multi-model review loops and a three-model council
-
-<a id="repo-vercel-labs--open-agents"></a>
-
-## [Open Agents](https://github.com/vercel-labs/open-agents)
-
-A Vercel-deployable reference application for background coding agents, combining a web interface, durable agent workflows, isolated sandbox VMs, and GitHub-based code-change workflows.
-
-- **Category:** [Coding Agents](../categories/coding-agents.md#repo-vercel-labs--open-agents)
-- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-vercel-labs--open-agents) | [Agent Harnesses](../topics/agent-harnesses.md#repo-vercel-labs--open-agents) | [Agent Skills](../topics/agent-skills.md#repo-vercel-labs--open-agents) | [Sandboxing](../topics/sandboxing.md#repo-vercel-labs--open-agents) | [GitHub](../topics/github.md#repo-vercel-labs--open-agents) | [Pull Requests](../topics/pull-requests.md#repo-vercel-labs--open-agents) | [Open Source](../topics/open-source.md#repo-vercel-labs--open-agents)
-- **Kind:** Template
-- **Interfaces:** Web
-- **Ecosystems:** None established
-- **Best for:** Teams that want to fork and adapt a cloud-hosted coding-agent application; Developers needing durable agent runs that can continue independently of a browser session
-- **Languages:** TypeScript
-- **License:** MIT
-- **Lifecycle:** Active
-- **GitHub stars:** 5,912
-
-**Key features**
-
-  - Chat-driven coding agent with file, search, shell, task, skill, and web tools
-  - Durable Workflow SDK runs with streaming, cancellation, and reconnectable execution
-  - Isolated Vercel Sandboxes with repository cloning, branch work, and snapshot-based resume

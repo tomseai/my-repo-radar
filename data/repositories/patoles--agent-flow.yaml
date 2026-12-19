@@ -2,10 +2,12 @@ analysis:
   analyzed_at: "2026-07-19T19:46:10.149Z"
   classification:
     primary_category: "llm-observability"
-    state: "provisional"
+    state: "confirmed"
     technologies:
       - "typescript"
     topics:
+      - visualization
+      - token-usage
       - ai-agents
       - observability
       - web
@@ -14,13 +16,18 @@ analysis:
       - "improve-developer-workflow"
       - "learn-and-reference"
   evidence:
+    - claim: Agent Flow visualizes tool activity and reports token counts from Codex rollouts.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/patoles/agent-flow/adc019c95a10320aba739954da097adedebe1952/README.md
+      checked_at: 2026-12-19
+      confidence: high
     - { "claim": "Primary purpose for the llm-observability category: A real-time visualizer for Claude Code and Codex execution that displays detected sessions, branching, tool calls, timelines, transcripts, and file-attention data in a browser or VS Code webview.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/patoles/agent-flow/adc019c95a10320aba739954da097adedebe1952/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: "Agent Flow visualizes Claude Code and Codex agent orchestration in real time, showing tool calls, branching, return flows, and sessions in a web application or VS Code extension."
       source_type: "repository-file"
       url: "https://github.com/patoles/agent-flow/blob/main/README.md"
       checked_at: "2026-07-19"
       confidence: "high"
-  state: "researched"
+  state: "complete"
   summary:
     one_line: "A real-time visualizer for Claude Code and Codex agent execution."
     why_useful: "It makes agent decisions and tool-call flows inspectable for debugging, optimization, and prompt-learning workflows."
@@ -41,19 +48,19 @@ import:
     default_branch: main
     description: Real-time visualization of Claude Code agent orchestration — see your agents think, branch, and coordinate as they work.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 221
+    forks: 226
     homepage: https://marketplace.visualstudio.com/items?itemName=simon-p.agent-flow
     latest_release:
-      tag: v0.9.6
-      published_at: 2026-11-20T15:47:30Z
-      url: https://github.com/patoles/agent-flow/releases/tag/v0.9.6
+      tag: v0.9.7
+      url: https://github.com/patoles/agent-flow/releases/tag/v0.9.7
+      published_at: 2026-12-16T14:41:03Z
     license_spdx: Apache-2.0
-    open_issues: 17
+    open_issues: 18
     primary_language: TypeScript
-    pushed_at: 2026-11-20T15:59:08Z
-    stars: 1806
+    pushed_at: 2026-12-16T14:41:02Z
+    stars: 1852
     topics:
       - agent-visualization
       - ai-agents
@@ -61,7 +68,7 @@ import:
       - developer-tools
       - llm
       - vscode-extension
-    updated_at: 2026-11-21T22:40:31Z
+    updated_at: 2026-12-18T01:28:13Z
   sources:
     - observed_at: 2026-07-19T12:51:10Z
       relation: starred

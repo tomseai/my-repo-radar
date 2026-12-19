@@ -11,6 +11,7 @@ analysis:
       - "docker"
     topics:
       - llms
+      - local-models
       - chat-ui
       - search
       - self-hosted
@@ -18,6 +19,7 @@ analysis:
       - "build-ai-products"
       - "run-personal-or-team-tools"
   evidence:
+    - {"claim":"Open Notebook supports running local models through Ollama.","source_type":"repository-file","url":"https://raw.githubusercontent.com/lfnovo/open-notebook/0c1e7abbd77411057d8feef02fc4588ec9a556d6/README.md","checked_at":"2026-12-19","confidence":"high"}
     - { "claim": "Primary purpose for the ai-assistants category: A self-hosted research-notebook application for organizing multimodal sources, searching them, and using configurable AI models for source-grounded chat, notes, and podcast generation.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/lfnovo/open-notebook/0c1e7abbd77411057d8feef02fc4588ec9a556d6/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: "Open Notebook is a privacy-focused, local alternative to NotebookLM that organizes multimodal research content, supports multiple AI providers, provides context-aware chat, and offers full-text and vector search."
       source_type: "repository-file"
@@ -50,19 +52,19 @@ import:
     default_branch: main
     description: An Open Source implementation of Notebook LM with more flexibility and features
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 4835
+    forks: 4959
     homepage: https://www.open-notebook.ai
     latest_release:
-      tag: v1.15.1
-      published_at: 2026-11-04T14:19:57Z
-      url: https://github.com/lfnovo/open-notebook/releases/tag/v1.15.1
+      tag: v1.16.0
+      url: https://github.com/lfnovo/open-notebook/releases/tag/v1.16.0
+      published_at: 2026-11-29T21:15:08Z
     license_spdx: MIT
-    open_issues: 127
+    open_issues: 146
     primary_language: TypeScript
-    pushed_at: 2026-11-18T12:36:53Z
-    stars: 42126
+    pushed_at: 2026-12-18T12:52:32Z
+    stars: 43004
     topics:
       - assistant
       - learning
@@ -70,7 +72,7 @@ import:
       - notebook
       - notes-app
       - self-learning
-    updated_at: 2026-11-22T10:18:40Z
+    updated_at: 2026-12-19T09:38:21Z
   sources:
     - observed_at: 2026-06-13T15:45:10Z
       relation: starred

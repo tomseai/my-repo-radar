@@ -16,7 +16,8 @@ classification:
     - evaluation
     - mcp
     - agent-protocols
-  ecosystems: []
+  ecosystems:
+    - langgraph
 project:
   name: AI System Design Guide
   kind: guide

@@ -2,10 +2,11 @@
 
 # Accessibility
 
-[Back to the main catalog](../README.md) | **8 repositories**
+[Back to the main catalog](../README.md) | **9 repositories**
 
 ## Primary categories represented
 
+- [Automation and Tools](../categories/automation-and-tools.md) (1)
 - [Frontend and UI](../categories/frontend-and-ui.md) (4)
 - [Learning and Reference](../categories/learning-and-reference.md) (1)
 - [Productivity and Content](../categories/productivity-and-content.md) (1)
@@ -18,7 +19,7 @@
 A stack-agnostic collection of six agent skills for reviewing and improving web performance, Core Web Vitals, accessibility, SEO, and best practices.
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-addyosmani--web-quality-skills)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-addyosmani--web-quality-skills) | [Agent Skills](../topics/agent-skills.md#repo-addyosmani--web-quality-skills) | [Automation](../topics/automation.md#repo-addyosmani--web-quality-skills) | [Testing](../topics/testing.md#repo-addyosmani--web-quality-skills) | [Performance](../topics/performance.md#repo-addyosmani--web-quality-skills) | [Accessibility](../topics/accessibility.md#repo-addyosmani--web-quality-skills) | [Web](../topics/web.md#repo-addyosmani--web-quality-skills)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-addyosmani--web-quality-skills) | [Agent Skills](../topics/agent-skills.md#repo-addyosmani--web-quality-skills) | [Automation](../topics/automation.md#repo-addyosmani--web-quality-skills) | [Testing](../topics/testing.md#repo-addyosmani--web-quality-skills) | [Performance](../topics/performance.md#repo-addyosmani--web-quality-skills) | [Accessibility](../topics/accessibility.md#repo-addyosmani--web-quality-skills) | [MCP](../topics/mcp.md#repo-addyosmani--web-quality-skills) | [Web](../topics/web.md#repo-addyosmani--web-quality-skills)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** Agent integration
 - **Ecosystems:** Claude Code, Codex, Gemini CLI
@@ -26,7 +27,7 @@ A stack-agnostic collection of six agent skills for reviewing and improving web 
 - **Languages:** Shell
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 3,117
+- **GitHub stars:** 3,332
 
 **Key features**
 
@@ -38,7 +39,7 @@ A stack-agnostic collection of six agent skills for reviewing and improving web 
 
 ## [UI Design Brain](https://github.com/carmahhawwari/ui-design-brain)
 
-A Cursor skill and Markdown knowledge pack for AI-assisted UI development, supplying component-specific best practices, layout patterns, aliases, accessibility guidance, design directions, and anti-patterns for more than 60 interface components.
+A Cursor skill and Markdown knowledge pack for AI-assisted UI development, supplying component-specific best practices, layout patterns, aliases, accessibility guidance, design directions, and anti-patterns for about 60 interface components.
 
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-carmahhawwari--ui-design-brain)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-carmahhawwari--ui-design-brain) | [Agent Skills](../topics/agent-skills.md#repo-carmahhawwari--ui-design-brain) | [Code Generation](../topics/code-generation.md#repo-carmahhawwari--ui-design-brain) | [Design Systems](../topics/design-systems.md#repo-carmahhawwari--ui-design-brain) | [Accessibility](../topics/accessibility.md#repo-carmahhawwari--ui-design-brain) | [Frontend Development](../topics/frontend-development.md#repo-carmahhawwari--ui-design-brain)
@@ -49,13 +50,36 @@ A Cursor skill and Markdown knowledge pack for AI-assisted UI development, suppl
 - **Languages:** Unknown
 - **License:** MIT
 - **Lifecycle:** Unknown
-- **GitHub stars:** 910
+- **GitHub stars:** 920
 
 **Key features**
 
-  - Guidance for more than 60 common interface components
+  - Guidance for about 60 common interface components
   - Component best practices, common layouts, aliases, and anti-patterns
   - Accessibility guidance including focus, ARIA, and keyboard-navigation considerations
+
+<a id="repo-chromedevtools--chrome-devtools-mcp"></a>
+
+## [Chrome DevTools for agents](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+
+Chrome DevTools for agents provides an MCP server and CLI for automating Chrome, debugging pages and profiling performance.
+
+- **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-chromedevtools--chrome-devtools-mcp)
+- **Topics:** [MCP](../topics/mcp.md#repo-chromedevtools--chrome-devtools-mcp) | [Coding Agents](../topics/coding-agents.md#repo-chromedevtools--chrome-devtools-mcp) | [Browser Automation](../topics/browser-automation.md#repo-chromedevtools--chrome-devtools-mcp) | [Debugging](../topics/debugging.md#repo-chromedevtools--chrome-devtools-mcp) | [Performance](../topics/performance.md#repo-chromedevtools--chrome-devtools-mcp) | [Accessibility](../topics/accessibility.md#repo-chromedevtools--chrome-devtools-mcp)
+- **Kind:** MCP Server
+- **Interfaces:** CLI, Agent integration
+- **Ecosystems:** Claude Code, Gemini CLI, GitHub Copilot, Pi
+- **Best for:** Coding-agent workflows that need browser inspection and debugging; Developers investigating browser network, console, and performance issues
+- **Languages:** TypeScript, JavaScript
+- **License:** BSD-3-Clause
+- **Lifecycle:** Active
+- **GitHub stars:** 63,948
+
+**Key features**
+
+  - Records Chrome traces and extracts performance insights
+  - Automates Chrome actions with Puppeteer and waits for action results
+  - Inspects network requests, console messages, and screenshots
 
 <a id="repo-googlechrome--modern-web-guidance"></a>
 
@@ -72,7 +96,7 @@ A distribution of coding-agent skills and searchable guides for modern web APIs,
 - **Languages:** JavaScript
 - **License:** Apache License 2.0 and CC BY 4.0
 - **Lifecycle:** Active
-- **GitHub stars:** 27,561
+- **GitHub stars:** 31,168
 
 **Key features**
 
@@ -95,7 +119,7 @@ An HTML presentation framework for authoring and presenting browser-based slide 
 - **Languages:** JavaScript, TypeScript, HTML, CSS
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 72,615
+- **GitHub stars:** 72,798
 
 **Key features**
 
@@ -112,17 +136,17 @@ A design skill and command suite for AI coding tools, paired with browser iterat
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-pbakaus--impeccable)
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-pbakaus--impeccable) | [Agent Skills](../topics/agent-skills.md#repo-pbakaus--impeccable) | [Frontend Development](../topics/frontend-development.md#repo-pbakaus--impeccable) | [Design Systems](../topics/design-systems.md#repo-pbakaus--impeccable) | [Accessibility](../topics/accessibility.md#repo-pbakaus--impeccable)
 - **Kind:** Skill Or Plugin
-- **Interfaces:** CLI, Agent integration
-- **Ecosystems:** Claude Code, Codex, OpenCode, Gemini CLI, GitHub Copilot, Cursor, Pi, Hermes Agent
+- **Interfaces:** CLI, Agent integration, IDE, Web
+- **Ecosystems:** Claude Code, Codex, OpenCode, Gemini CLI, GitHub Copilot, Pi, Hermes Agent
 - **Best for:** Teams guiding AI coding agents toward an established frontend design language; Reviewing generated interface code for repeatable design and accessibility issues
-- **Languages:** JavaScript
+- **Languages:** Rust, JavaScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 114,759
+- **GitHub stars:** 128,282
 
 **Key features**
 
-  - One skill with 24 design commands, including setup, critique, audit, and live iteration
+  - Design commands, including setup, critique, audit, and live iteration
   - Project design context through PRODUCT.md and optional DESIGN.md
   - Standalone CLI detector for directories, HTML files, URLs, and JSON output
 
@@ -135,13 +159,13 @@ An Angular monorepo for accessible headless UI primitives, copy-paste shadcn-sty
 - **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-spartan-ng--spartan)
 - **Topics:** [Frontend Development](../topics/frontend-development.md#repo-spartan-ng--spartan) | [UI Components](../topics/ui-components.md#repo-spartan-ng--spartan) | [Design Systems](../topics/design-systems.md#repo-spartan-ng--spartan) | [Accessibility](../topics/accessibility.md#repo-spartan-ng--spartan) | [MCP](../topics/mcp.md#repo-spartan-ng--spartan)
 - **Kind:** Library
-- **Interfaces:** Agent integration, SDK
+- **Interfaces:** CLI, Agent integration, SDK
 - **Ecosystems:** None established
 - **Best for:** Angular teams building accessible, customizable component interfaces; Nx or Angular workspaces that want generated spartan UI integration
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 3,007
+- **GitHub stars:** 3,029
 
 **Key features**
 
@@ -164,7 +188,7 @@ A large, hand-curated README index of resources for adding visual flair, usabili
 - **Languages:** Markdown
 - **License:** MIT
 - **Lifecycle:** Archived
-- **GitHub stars:** 9,775
+- **GitHub stars:** 9,768
 
 **Key features**
 
@@ -179,7 +203,7 @@ A large, hand-curated README index of resources for adding visual flair, usabili
 A front-end quality system containing 386 prioritized rules across eleven categories, delivered as a browsable website, a README checklist, reusable skills, and hosted or local MCP tooling for review and audit workflows.
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-thedaviddias--front-end-checklist)
-- **Topics:** [Web](../topics/web.md#repo-thedaviddias--front-end-checklist) | [Frontend Development](../topics/frontend-development.md#repo-thedaviddias--front-end-checklist) | [Accessibility](../topics/accessibility.md#repo-thedaviddias--front-end-checklist) | [Security](../topics/security.md#repo-thedaviddias--front-end-checklist) | [Testing](../topics/testing.md#repo-thedaviddias--front-end-checklist) | [Performance](../topics/performance.md#repo-thedaviddias--front-end-checklist) | [MCP](../topics/mcp.md#repo-thedaviddias--front-end-checklist) | [AI Agents](../topics/ai-agents.md#repo-thedaviddias--front-end-checklist) | [Documentation](../topics/documentation.md#repo-thedaviddias--front-end-checklist)
+- **Topics:** [Web](../topics/web.md#repo-thedaviddias--front-end-checklist) | [Agent Skills](../topics/agent-skills.md#repo-thedaviddias--front-end-checklist) | [Frontend Development](../topics/frontend-development.md#repo-thedaviddias--front-end-checklist) | [Accessibility](../topics/accessibility.md#repo-thedaviddias--front-end-checklist) | [Security](../topics/security.md#repo-thedaviddias--front-end-checklist) | [Testing](../topics/testing.md#repo-thedaviddias--front-end-checklist) | [Performance](../topics/performance.md#repo-thedaviddias--front-end-checklist) | [MCP](../topics/mcp.md#repo-thedaviddias--front-end-checklist) | [AI Agents](../topics/ai-agents.md#repo-thedaviddias--front-end-checklist) | [Documentation](../topics/documentation.md#repo-thedaviddias--front-end-checklist)
 - **Kind:** Reference
 - **Interfaces:** Web, Agent integration
 - **Ecosystems:** None established
@@ -187,7 +211,7 @@ A front-end quality system containing 386 prioritized rules across eleven catego
 - **Languages:** TypeScript, MDX
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 74,793
+- **GitHub stars:** 75,051
 
 **Key features**
 

@@ -55,8 +55,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: rust-v0.0.61
-  latest_release_at: 2026-11-11
+  latest_release: rust-v0.0.71
+  latest_release_at: 2026-12-07
 strengths:
   - Combines harness selection, sandboxes, and computer-use QA in one local agent
   - Supports both ACP clients and Codex-SDK-compatible integrations
@@ -71,4 +71,4 @@ sources:
   - https://raw.githubusercontent.com/openinterpreter/openinterpreter/bb3f575d8badc136eb5808bbbb707a04eb5daa3f/LICENSE
   - https://raw.githubusercontent.com/openinterpreter/openinterpreter/bb3f575d8badc136eb5808bbbb707a04eb5daa3f/codex-rs/Cargo.toml
   - https://github.com/openinterpreter/openinterpreter/releases.atom
-  - https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.61
+  - https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71

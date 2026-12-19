@@ -5,7 +5,7 @@ research:
   source_commit: 7660ef0c38e7cef602a45a9a60eba864b35843c9
   bundle_collected_at: 2026-12-12T09:06:18.407Z
   researched_at: 2026-12-12T09:10:37.493Z
-  confidence: high
+  confidence: medium
 classification:
   primary_category: testing-and-quality
   topics:
@@ -29,10 +29,11 @@ key_features:
 usage:
   interfaces:
     - web
+    - desktop
     - cli
     - sdk
   installation:
-    - Hosted app or local npx package
+    - Hosted app, Mac or Windows installer, or local npx package
   setup: moderate
 technology:
   languages:
@@ -43,12 +44,12 @@ technology:
 license:
   spdx: null
   name: Apache 2.0 with evaluation-service exclusions
-  notes: The root license excludes server/services and server/routes/mcp/evals.ts under separate evaluation terms.
+  notes: The root license excludes server/services and server/routes/mcp/evals.ts under separate evaluation terms. The retained bundle omits server/evals/LICENSE, so those terms remain unverified.
 status:
   lifecycle: active
   archived: false
-  latest_release: v3.30.0
-  latest_release_at: 2026-12-09
+  latest_release: v3.33.0
+  latest_release_at: 2026-12-19
 strengths:
   - The playground and automated checks cover both interactive debugging and regressions.
 caveats:
@@ -58,4 +59,4 @@ sources:
   - https://raw.githubusercontent.com/MCPJam/inspector/7660ef0c38e7cef602a45a9a60eba864b35843c9/LICENSE
   - https://raw.githubusercontent.com/MCPJam/inspector/7660ef0c38e7cef602a45a9a60eba864b35843c9/package.json
   - https://github.com/MCPJam/inspector/releases.atom
-  - https://github.com/MCPJam/inspector/releases/tag/v3.30.0
+  - https://github.com/MCPJam/inspector/releases/tag/v3.33.0

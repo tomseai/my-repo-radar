@@ -40,19 +40,19 @@ import:
     default_branch: main
     description: Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 11657
+    forks: 11834
     homepage: https://www.paddleocr.com
     latest_release:
-      tag: v3.7.0
-      published_at: 2026-06-11T12:09:14Z
-      url: https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.7.0
+      tag: v3.8.0
+      url: https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0
+      published_at: 2026-12-03T06:06:06Z
     license_spdx: Apache-2.0
-    open_issues: 277
+    open_issues: 334
     primary_language: Python
-    pushed_at: 2026-09-16T03:31:50Z
-    stars: 92998
+    pushed_at: 2026-12-03T07:14:18Z
+    stars: 94683
     topics:
       - ai4science
       - chineseocr
@@ -67,7 +67,7 @@ import:
       - pp-ocr
       - pp-structure
       - rag
-    updated_at: 2026-11-22T11:55:14Z
+    updated_at: 2026-12-19T10:07:22Z
   sources:
     - observed_at: 2025-03-21T19:52:39Z
       relation: starred

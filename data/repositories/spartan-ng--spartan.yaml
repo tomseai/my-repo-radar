@@ -40,26 +40,26 @@ import:
     default_branch: main
     description: Cutting-edge tools powering Angular full-stack development.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 341
+    forks: 352
     homepage: https://spartan.ng
     latest_release:
-      tag: v1.10.0
-      published_at: 2026-11-20T12:29:06Z
-      url: https://github.com/spartan-ng/spartan/releases/tag/v1.10.0
+      tag: v1.11.3
+      url: https://github.com/spartan-ng/spartan/releases/tag/v1.11.3
+      published_at: 2026-12-07T12:44:27Z
     license_spdx: MIT
-    open_issues: 92
+    open_issues: 124
     primary_language: TypeScript
-    pushed_at: 2026-11-20T22:06:59Z
-    stars: 3007
+    pushed_at: 2026-12-07T12:45:29Z
+    stars: 3029
     topics:
       - accessibility
       - analogjs
       - angular
       - trpc
       - ui-components
-    updated_at: 2026-11-21T12:21:14Z
+    updated_at: 2026-12-18T23:04:03Z
   sources:
     - observed_at: 2024-12-31T16:03:49Z
       relation: starred

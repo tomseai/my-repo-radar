@@ -44,16 +44,19 @@ import:
     default_branch: dev
     description: Local voice dictation for mac, windows and linux
     disabled: false
-    fetched_at: 2026-12-12T09:05:32.297Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 783
+    forks: 861
     homepage: https://anoma.ly/hex
-    latest_release: null
+    latest_release:
+      tag: v3.9.1
+      url: https://github.com/anomalyco/hex/releases/tag/v3.9.1
+      published_at: 2026-12-19T02:27:07Z
     license_spdx: MIT
-    open_issues: 640
+    open_issues: 727
     primary_language: Rust
-    pushed_at: 2026-12-12T09:02:12Z
-    stars: 10422
+    pushed_at: 2026-12-19T09:55:15Z
+    stars: 11138
     topics:
       - dictation
       - linux
@@ -70,13 +73,13 @@ import:
       - voice-control
       - voice-dictation
       - whisper
-    updated_at: 2026-12-12T08:50:42Z
+    updated_at: 2026-12-19T09:59:13Z
   sources:
     - observed_at: 2026-12-02T22:42:40Z
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: imported
+  state: refreshed
 repository:
   aliases: []
   github_node_id: R_kgDOTcCg9w

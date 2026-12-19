@@ -16,6 +16,7 @@ classification:
     - cost-management
     - observability
     - self-hosted
+    - mcp
   ecosystems:
     - claude-code
     - codex
@@ -23,6 +24,8 @@ classification:
     - cursor
     - pi
     - openclaw
+    - gemini-cli
+    - hermes-agent
 project:
   name: Paperclip
   kind: application
@@ -41,6 +44,8 @@ usage:
   interfaces:
     - cli
     - web
+    - api
+    - agent-integration
   installation:
     - npx paperclipai@latest onboard --yes
     - source checkout with pnpm
@@ -51,7 +56,7 @@ technology:
     - TypeScript
     - JavaScript
   notable_components:
-    - Node.js 20 or newer
+    - Node.js 24.11 or newer
     - React 19
     - Express
     - PostgreSQL, including embedded local development storage
@@ -70,12 +75,13 @@ strengths:
   - Supports a broad adapter surface while letting operators bring their own agents and runtimes
   - Provides a low-friction local onboarding path with embedded PostgreSQL, plus an explicit Docker and external-PostgreSQL route
 caveats:
-  - Experimental agent chat and messaging connectors require instance settings to enable
+  - The pinned README describes agent chat and messaging connectors as experimental, with instance-level settings.
   - Operating it still requires configuring projects, agents, goals, and the credentials or costs of the connected runtimes
   - Docker Compose requires an authenticated deployment configuration and BETTER_AUTH_SECRET, unlike the trusted local quickstart mode
   - The quickstart requires Node.js 24.11 or newer. Newer Atom entries are nightlies and canaries
 sources:
   - https://raw.githubusercontent.com/paperclipai/paperclip/7671e0cf0d718351f3b0c4d6a7d33df9867ffb8a/README.md
+  - https://raw.githubusercontent.com/paperclipai/paperclip/7671e0cf0d718351f3b0c4d6a7d33df9867ffb8a/packages/mcp-server/package.json
   - https://raw.githubusercontent.com/paperclipai/paperclip/7671e0cf0d718351f3b0c4d6a7d33df9867ffb8a/package.json
   - https://raw.githubusercontent.com/paperclipai/paperclip/7671e0cf0d718351f3b0c4d6a7d33df9867ffb8a/server/package.json
   - https://raw.githubusercontent.com/paperclipai/paperclip/7671e0cf0d718351f3b0c4d6a7d33df9867ffb8a/cli/package.json

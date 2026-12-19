@@ -13,10 +13,14 @@ classification:
     - ai-agents
     - agent-memory
     - mcp
+    - agent-skills
     - local-first
     - self-hosted
     - databases
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
+    - cursor
 
 project:
   name: MemPalace

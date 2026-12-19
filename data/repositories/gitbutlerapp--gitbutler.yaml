@@ -9,9 +9,11 @@ analysis:
       - "svelte"
     topics:
       - git
+      - agent-skills
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"GitButler supports installation of Git management hooks and skills for agents.","source_type":"repository-file","url":"https://raw.githubusercontent.com/gitbutlerapp/gitbutler/9939b47318d59d91c482d44974d26b186c319d16/README.md","checked_at":"2026-12-19","confidence":"high"}
     - { "claim": "Primary purpose for the developer-tooling category: A desktop Git client and CLI for stacked and parallel branches, direct commit editing, conflict handling, undo, forge integration, and agent-assisted development.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/gitbutlerapp/gitbutler/9939b47318d59d91c482d44974d26b186c319d16/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: "GitButler is a Git-based version-control interface with GUI and CLI clients; its desktop UI uses Svelte and TypeScript, while its backend and CLI use Rust."
       source_type: "repository-file"
@@ -39,24 +41,24 @@ import:
     default_branch: master
     description: The GitButler version control client, backed by Git, powered by Tauri/Rust/Svelte
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1056
+    forks: 1068
     homepage: https://gitbutler.com
     latest_release:
-      tag: release/0.23.5
-      published_at: 2026-11-20T13:44:18Z
-      url: https://github.com/gitbutlerapp/gitbutler/releases/tag/release/0.23.5
+      tag: release/0.23.6
+      url: https://github.com/gitbutlerapp/gitbutler/releases/tag/release%2F0.23.6
+      published_at: 2026-12-18T16:42:18Z
     license_spdx: NOASSERTION
-    open_issues: 456
+    open_issues: 473
     primary_language: Rust
-    pushed_at: 2026-11-22T10:44:47Z
-    stars: 22002
+    pushed_at: 2026-12-19T10:03:02Z
+    stars: 22106
     topics:
       - git
       - github
       - tauri
-    updated_at: 2026-11-22T07:43:24Z
+    updated_at: 2026-12-19T09:48:41Z
   sources:
     - observed_at: 2026-03-21T19:47:02Z
       relation: starred

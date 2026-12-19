@@ -45,19 +45,19 @@ import:
     default_branch: develop
     description: 🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 9963
+    forks: 9970
     homepage: https://strapi.io
     latest_release:
-      tag: v5.63.0
-      published_at: 2026-11-18T09:11:35Z
-      url: https://github.com/strapi/strapi/releases/tag/v5.63.0
+      tag: v5.67.0
+      url: https://github.com/strapi/strapi/releases/tag/v5.67.0
+      published_at: 2026-12-16T13:11:00Z
     license_spdx: NOASSERTION
-    open_issues: 619
+    open_issues: 541
     primary_language: TypeScript
-    pushed_at: 2026-11-22T12:04:56Z
-    stars: 73533
+    pushed_at: 2026-12-18T18:15:51Z
+    stars: 73625
     topics:
       - api
       - cms
@@ -78,7 +78,7 @@ import:
       - rest
       - strapi
       - typescript
-    updated_at: 2026-11-22T05:56:22Z
+    updated_at: 2026-12-19T03:16:54Z
   sources:
     - observed_at: 2024-12-31T20:34:56Z
       relation: starred

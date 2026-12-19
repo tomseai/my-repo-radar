@@ -17,6 +17,7 @@ classification:
     - agent-skills
   ecosystems:
     - vercel-ai-sdk
+    - langgraph
 project:
   name: Mem0
   kind: library
@@ -36,6 +37,7 @@ usage:
     - cli
     - web
     - sdk
+    - agent-integration
     - api
   installation:
     - pip install mem0ai

@@ -8,12 +8,22 @@ analysis:
       - "rust"
     topics:
       - ai-agents
+      - mcp
+      - local-models
+      - model-routing
+      - agent-protocols
+      - sandboxing
       - automation
       - chat-ui
       - self-hosted
     use_cases:
       - "run-personal-or-team-tools"
   evidence:
+    - claim: The runtime supports local models, provider routing, MCP tools, ACP editor integration and OS sandboxes.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/zeroclaw-labs/zeroclaw/e02b7fb6f61b2872e45e876b9f2de0faeb825f20/README.md
+      checked_at: 2026-12-19
+      confidence: high
     - { "claim": "Primary purpose for the ai-assistants category: A self-hosted Rust agent runtime for operating a personal AI assistant through chat channels, a CLI, a gateway, and an optional web dashboard.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/zeroclaw-labs/zeroclaw/e02b7fb6f61b2872e45e876b9f2de0faeb825f20/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: "ZeroClaw is a local-first Rust personal AI assistant that operates through messaging channels, a web dashboard, CLI, tools, memory, automation, hardware integrations, and configurable security controls."
       source_type: "repository-file"
@@ -41,29 +51,34 @@ import:
     default_branch: master
     description: Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 5044
+    forks: 5099
     homepage: https://www.zeroclaw.com/
     latest_release:
-      tag: v0.9.0
-      published_at: 2026-11-12T02:02:49Z
-      url: https://github.com/zeroclaw-labs/zeroclaw/releases/tag/v0.9.0
+      tag: v0.9.1
+      url: https://github.com/zeroclaw-labs/zeroclaw/releases/tag/v0.9.1
+      published_at: 2026-12-13T19:39:31Z
     license_spdx: Apache-2.0
-    open_issues: 1358
+    open_issues: 1268
     primary_language: Rust
-    pushed_at: 2026-11-22T10:03:27Z
-    stars: 33564
+    pushed_at: 2026-12-19T10:03:16Z
+    stars: 33821
     topics:
       - agent
       - agentic
       - ai
+      - ai-assistant
+      - hermes-agent
       - infra
+      - llm
       - ml
       - openclaw
       - os
+      - rust
+      - self-hosted
       - zeroclaw
-    updated_at: 2026-11-22T10:52:33Z
+    updated_at: 2026-12-19T09:11:59Z
   sources:
     - observed_at: 2026-02-15T15:20:34Z
       relation: starred

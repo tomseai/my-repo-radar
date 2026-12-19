@@ -10,6 +10,7 @@ classification:
   primary_category: "coding-agents"
   topics:
     - ai-agents
+    - agent-skills
     - coding-agents
     - agent-harnesses
     - tool-use
@@ -66,8 +67,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.6.0
-  latest_release_at: 2026-11-20
+  latest_release: v1.10.0
+  latest_release_at: 2026-12-11
 
 strengths:
   - Separates reusable LLM, agent-runtime, TUI, and coding-agent components in one maintained project
@@ -77,8 +78,8 @@ strengths:
 caveats:
   - Pi has no built-in permission system for filesystem, process, network, or credential access
   - Safe deployment boundaries require an external container or sandbox, which adds operational setup
-  - The coding-agent package requires Node.js 22.19 or newer
-  - v1.6.0 is the matching coding-agent package and project release. The private root package has its own version, 0.0.3.
+  - The pinned coding-agent package requires Node.js 22.19 or newer
+  - The private workspace root has a separate version from the published coding-agent package.
 
 sources:
   - https://raw.githubusercontent.com/earendil-works/pi/9c4652688590abb836b40ebd1e4725ecf9a7c7d1/README.md
@@ -87,4 +88,4 @@ sources:
   - https://raw.githubusercontent.com/earendil-works/pi/9c4652688590abb836b40ebd1e4725ecf9a7c7d1/packages/ai/package.json
   - https://raw.githubusercontent.com/earendil-works/pi/9c4652688590abb836b40ebd1e4725ecf9a7c7d1/LICENSE
   - https://github.com/earendil-works/pi/releases.atom
-  - https://github.com/earendil-works/pi/releases/tag/v1.6.0
+  - https://github.com/earendil-works/pi/releases/tag/v1.10.0

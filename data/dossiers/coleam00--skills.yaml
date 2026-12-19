@@ -18,6 +18,8 @@ classification:
     - testing
     - code-review
     - automation
+    - browser-automation
+    - computer-use
   ecosystems:
     - claude-code
     - codex
@@ -39,7 +41,6 @@ key_features:
   - Installation as an updating Claude Code plugin or editable project/global files for Codex and many other agents
 usage:
   interfaces:
-    - cli
     - agent-integration
   installation:
     - Add coleam00/skills as a Claude Code plugin marketplace and install skills@cole-medin

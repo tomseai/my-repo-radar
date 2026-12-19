@@ -40,25 +40,25 @@ import:
     default_branch: main
     description: "Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly extract of a codebase "
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1218
+    forks: 1235
     homepage: https://gitingest.com
     latest_release:
       tag: v0.3.1
       published_at: 2025-07-31T13:55:15Z
       url: https://github.com/coderamp-labs/gitingest/releases/tag/v0.3.1
     license_spdx: MIT
-    open_issues: 20
+    open_issues: 18
     primary_language: Python
-    pushed_at: 2026-11-20T11:24:27Z
-    stars: 16168
+    pushed_at: 2026-12-19T08:58:28Z
+    stars: 16378
     topics:
       - ai
       - code
       - developer-tool
       - ingestion
-    updated_at: 2026-11-22T11:01:37Z
+    updated_at: 2026-12-19T09:01:04Z
   sources:
     - observed_at: 2025-01-05T11:44:10Z
       relation: starred

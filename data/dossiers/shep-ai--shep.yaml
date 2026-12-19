@@ -71,8 +71,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.253.1
-  latest_release_at: "2026-10-31"
+  latest_release: v1.253.4
+  latest_release_at: 2026-12-11
 
 strengths:
   - Keeps concurrent agent work out of the developer's active working directory
@@ -91,3 +91,4 @@ sources:
   - https://raw.githubusercontent.com/shep-ai/shep/56301d59a0d5faa4cb98ab487ea8726353237ab9/ARCHITECTURE.md
   - https://raw.githubusercontent.com/shep-ai/shep/56301d59a0d5faa4cb98ab487ea8726353237ab9/LICENSE
   - https://github.com/shep-ai/shep/releases.atom
+  - https://github.com/shep-ai/shep/releases/tag/v1.253.4

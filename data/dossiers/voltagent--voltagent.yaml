@@ -20,7 +20,8 @@ classification:
     - observability
     - evaluation
     - open-source
-  ecosystems: []
+  ecosystems:
+    - vercel-ai-sdk
 project:
   name: voltagent
   kind: framework
@@ -30,6 +31,7 @@ project:
     - TypeScript teams that want code-first agent and workflow primitives with provider flexibility
     - Teams that want to pair an agent runtime with optional tracing, evaluation, and operations tooling
 key_features:
+  - Offers an MCP documentation server and accepts AI SDK providers in agent definitions.
   - Defines typed agents with roles, tools, memory, model providers, and server integration through @voltagent/core
   - Builds declarative multi-step workflows, including supervisor-managed teams of specialized sub-agents
   - Connects Zod-typed tools and Model Context Protocol servers with lifecycle hooks and cancellation
@@ -37,6 +39,7 @@ key_features:
   - Scaffolds projects with create-voltagent-app and offers VoltOps features for traces, logs, dashboards, prompts, deployment, and monitoring
 usage:
   interfaces:
+    - agent-integration
     - cli
     - web
     - sdk

@@ -44,9 +44,9 @@ import:
     default_branch: main
     description: Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2904
+    forks: 2926
     homepage: https://openai.com/index/open-source-codex-orchestration-symphony/
     latest_release:
       tag: v0.0.3
@@ -56,9 +56,9 @@ import:
     open_issues: 0
     primary_language: Elixir
     pushed_at: 2026-09-15T22:14:59Z
-    stars: 28124
+    stars: 28531
     topics: []
-    updated_at: 2026-11-22T08:41:36Z
+    updated_at: 2026-12-19T08:52:57Z
   sources:
     - observed_at: 2026-04-26T20:21:24Z
       relation: starred

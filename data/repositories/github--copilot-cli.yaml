@@ -38,21 +38,21 @@ import:
     default_branch: main
     description: "GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal. "
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
     forks: 1984
     homepage: ""
     latest_release:
-      tag: v1.0.114
-      published_at: 2026-11-18T05:59:26Z
-      url: https://github.com/github/copilot-cli/releases/tag/v1.0.114
+      tag: v1.0.129
+      url: https://github.com/github/copilot-cli/releases/tag/v1.0.129
+      published_at: 2026-12-18T16:21:21Z
     license_spdx: NOASSERTION
-    open_issues: 2173
+    open_issues: 2243
     primary_language: Python
-    pushed_at: 2026-11-22T11:40:48Z
-    stars: 11451
+    pushed_at: 2026-12-18T16:21:25Z
+    stars: 11595
     topics: []
-    updated_at: 2026-11-22T11:10:13Z
+    updated_at: 2026-12-19T08:47:20Z
   sources:
     - observed_at: 2026-02-01T19:56:22Z
       relation: starred

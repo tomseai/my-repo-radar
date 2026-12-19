@@ -42,23 +42,23 @@ import:
     archived: false
     created_at: 2025-04-13T05:37:54Z
     default_branch: main
-    description: Lightweight coding agent that runs in your terminal
+    description: Coding agent that runs in your terminal
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 21587
+    forks: 22014
     homepage: ""
     latest_release:
-      tag: rust-v0.171.0
-      published_at: 2026-11-20T00:44:47Z
-      url: https://github.com/openai/codex/releases/tag/rust-v0.171.0
+      tag: rust-v0.179.0
+      url: https://github.com/openai/codex/releases/tag/rust-v0.179.0
+      published_at: 2026-12-17T22:51:58Z
     license_spdx: Apache-2.0
-    open_issues: 28235
+    open_issues: 31699
     primary_language: Rust
-    pushed_at: 2026-11-22T08:28:01Z
-    stars: 136111
+    pushed_at: 2026-12-19T06:57:10Z
+    stars: 139127
     topics: []
-    updated_at: 2026-11-22T11:44:12Z
+    updated_at: 2026-12-19T10:07:32Z
   sources:
     - observed_at: 2026-02-01T19:53:28Z
       relation: starred

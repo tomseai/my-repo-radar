@@ -29,6 +29,7 @@ key_features:
   - Provides workspace-root file controls, configurable browser origins, and optional redaction of selected URL parameters
 usage:
   interfaces:
+    - sdk
     - agent-integration
     - api
   installation:
@@ -43,7 +44,7 @@ technology:
   notable_components:
     - Playwright
     - Model Context Protocol SDK
-    - Node.js 18 or newer
+    - Node.js 20 or newer
 license:
   spdx: Apache-2.0
   name: Apache License 2.0
@@ -52,8 +53,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.0.86
-  latest_release_at: "2026-11-18"
+  latest_release: v0.0.88
+  latest_release_at: 2026-12-17
 strengths:
   - Gives clients structured, deterministic page interaction without requiring a vision model
   - Documents direct configuration paths for a broad range of MCP-capable clients
@@ -69,4 +70,4 @@ sources:
   - https://raw.githubusercontent.com/microsoft/playwright-mcp/2337aff0213d28db41d3e3daf48cee19b3d0bd82/package.json
   - https://raw.githubusercontent.com/microsoft/playwright-mcp/2337aff0213d28db41d3e3daf48cee19b3d0bd82/Dockerfile
   - https://github.com/microsoft/playwright-mcp/releases.atom
-  - https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.86
+  - https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.88

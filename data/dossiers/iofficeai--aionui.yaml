@@ -51,6 +51,7 @@ usage:
   interfaces:
     - web
     - desktop
+    - cli
   installation:
     - platform installer from GitHub Releases
     - Homebrew on macOS
@@ -88,6 +89,8 @@ caveats:
   - Local development spans this Electron frontend and a separate AionCore backend repository
 
 sources:
+  - https://raw.githubusercontent.com/iOfficeAI/AionUi/e108b6b56b1a6eb99a00904878d0582f657b2908/docs/architecture/overview.md
+  - https://raw.githubusercontent.com/iOfficeAI/AionUi/e108b6b56b1a6eb99a00904878d0582f657b2908/packages/web-cli/package.json
   - https://raw.githubusercontent.com/iOfficeAI/AionUi/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md
   - https://raw.githubusercontent.com/iOfficeAI/AionUi/e108b6b56b1a6eb99a00904878d0582f657b2908/LICENSE
   - https://raw.githubusercontent.com/iOfficeAI/AionUi/e108b6b56b1a6eb99a00904878d0582f657b2908/package.json

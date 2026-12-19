@@ -36,16 +36,16 @@ import:
     default_branch: master
     description: Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 59336
+    forks: 59547
     homepage: ""
     latest_release: null
     license_spdx: NOASSERTION
-    open_issues: 646
+    open_issues: 659
     primary_language: Python
     pushed_at: 2026-09-15T01:10:09Z
-    stars: 378777
+    stars: 380761
     topics:
       - design
       - design-patterns
@@ -60,7 +60,7 @@ import:
       - web
       - web-application
       - webapp
-    updated_at: 2026-11-22T11:46:15Z
+    updated_at: 2026-12-19T09:58:39Z
   sources:
     - observed_at: 2025-04-06T12:44:38Z
       relation: starred

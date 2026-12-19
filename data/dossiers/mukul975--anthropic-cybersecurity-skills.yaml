@@ -12,7 +12,6 @@ classification:
     - ai-agents
     - agent-skills
     - security
-    - policy-enforcement
     - documentation
     - open-source
   ecosystems: []

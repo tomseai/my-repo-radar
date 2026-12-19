@@ -18,7 +18,14 @@ classification:
     - pull-requests
     - testing
     - developer-productivity
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - cursor
+    - codex
+    - cline
+    - github-copilot
+    - opencode
+    - pi
 project:
   name: Compound Engineering
   kind: skill-or-plugin
@@ -54,8 +61,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: compound-engineering-v3.38.2
-  latest_release_at: 2026-11-18
+  latest_release: compound-engineering-v3.41.0
+  latest_release_at: 2026-12-15
 strengths:
   - Covers the full change lifecycle rather than only implementation prompts
   - Supports native plugin or skill installation across several coding-agent hosts
@@ -70,4 +77,4 @@ sources:
   - https://raw.githubusercontent.com/EveryInc/compound-engineering-plugin/58d1a83d9207c96c9fb4934589b8b5967849dfdb/LICENSE
   - https://raw.githubusercontent.com/EveryInc/compound-engineering-plugin/58d1a83d9207c96c9fb4934589b8b5967849dfdb/package.json
   - https://github.com/EveryInc/compound-engineering-plugin/releases.atom
-  - https://github.com/EveryInc/compound-engineering-plugin/releases/tag/compound-engineering-v3.38.2
+  - https://github.com/EveryInc/compound-engineering-plugin/releases/tag/compound-engineering-v3.41.0

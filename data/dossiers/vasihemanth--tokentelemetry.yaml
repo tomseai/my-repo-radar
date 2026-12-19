@@ -10,12 +10,21 @@ classification:
   primary_category: "llm-observability"
   topics:
     - ai-agents
+    - tracing
     - observability
     - token-usage
     - cost-management
     - local-first
     - self-hosted
   ecosystems:
+    - claude-code
+    - codex
+    - gemini-cli
+    - cursor
+    - github-copilot
+    - opencode
+    - cline
+    - pi
     - hermes-agent
 project:
   name: TokenTelemetry

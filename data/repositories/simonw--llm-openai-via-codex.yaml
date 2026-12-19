@@ -39,18 +39,18 @@ import:
     default_branch: main
     description: Access OpenAI models via an existing Codex subscription
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
     forks: 9
     homepage: ""
     latest_release: null
     license_spdx: Apache-2.0
-    open_issues: 5
+    open_issues: 7
     primary_language: Python
-    pushed_at: 2026-04-23T20:07:14Z
-    stars: 117
+    pushed_at: 2026-12-18T07:10:12Z
+    stars: 118
     topics: []
-    updated_at: 2026-11-11T20:28:31Z
+    updated_at: 2026-12-14T20:02:09Z
   sources:
     - observed_at: 2026-04-26T09:34:41Z
       relation: starred

@@ -17,7 +17,8 @@ classification:
     - documentation
     - reference
     - web
-  ecosystems: []
+  ecosystems:
+    - langgraph
 project:
   name: generative-ui
   kind: guide

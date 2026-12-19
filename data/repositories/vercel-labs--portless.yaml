@@ -8,11 +8,18 @@ analysis:
       - "nodejs"
     topics:
       - web
+      - agent-skills
+      - mcp
       - open-source
     use_cases:
       - "improve-developer-workflow"
       - "build-web-applications"
   evidence:
+    - claim: Provides a development skill and an MCP server for route discovery and alias management.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/vercel-labs/portless/6784e585a786a23b557d1291dfc86647587c4ea6/README.md
+      checked_at: 2026-12-19
+      confidence: high
     - { "claim": "Primary purpose for the developer-tooling category: A local-development CLI that replaces per-app port numbers with stable, named URLs by running a local reverse proxy around existing development commands, with configurable TLS, routing, aliases, and sharing modes.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/vercel-labs/portless/6784e585a786a23b557d1291dfc86647587c4ea6/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: "Portless replaces local development port numbers with stable named URLs, providing CLI commands to proxy development scripts, register aliases, inspect routes, manage HTTPS trust, and handle startup services."
       source_type: "repository-file"
@@ -40,21 +47,21 @@ import:
     default_branch: main
     description: Replace port numbers with stable, named local URLs. For humans and agents.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 451
+    forks: 459
     homepage: https://portless.sh
     latest_release:
-      tag: v0.18.1
-      published_at: 2026-11-18T01:43:02Z
-      url: https://github.com/vercel-labs/portless/releases/tag/v0.18.1
+      tag: v0.19.0
+      url: https://github.com/vercel-labs/portless/releases/tag/v0.19.0
+      published_at: 2026-12-02T14:27:41Z
     license_spdx: Apache-2.0
-    open_issues: 126
+    open_issues: 19
     primary_language: TypeScript
-    pushed_at: 2026-11-19T23:17:08Z
-    stars: 12945
+    pushed_at: 2026-12-19T08:14:40Z
+    stars: 13062
     topics: []
-    updated_at: 2026-11-22T10:06:25Z
+    updated_at: 2026-12-19T10:03:59Z
   sources:
     - observed_at: 2026-04-14T21:53:58Z
       relation: starred

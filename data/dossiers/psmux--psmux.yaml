@@ -64,9 +64,10 @@ caveats:
   - The current feed contains archive and test releases; the primary v3.4.0 release is retained based on the package version and previously verified release.
   - Windows 10 or 11 is required; it is not a cross-platform tmux replacement
   - tmux compatibility is broad but not necessarily complete for every plugin, command, or format expression
-  - Claude Code agent-team behavior depends on Claude's experimental team capability and its environment conventions
+  - Claude Code agent-team behavior requires PowerShell 7 or later and depends on Claude's experimental team capability and its environment conventions
 sources:
   - https://raw.githubusercontent.com/psmux/psmux/e443b183d3c556b56c8732c6c2bf1da8dd398f6d/README.md
+  - https://raw.githubusercontent.com/psmux/psmux/e443b183d3c556b56c8732c6c2bf1da8dd398f6d/docs/claude-code.md
   - https://raw.githubusercontent.com/psmux/psmux/e443b183d3c556b56c8732c6c2bf1da8dd398f6d/LICENSE
   - https://raw.githubusercontent.com/psmux/psmux/e443b183d3c556b56c8732c6c2bf1da8dd398f6d/Cargo.toml
   - https://raw.githubusercontent.com/psmux/psmux/e443b183d3c556b56c8732c6c2bf1da8dd398f6d/docs/features.md

@@ -1,0 +1,84 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-19T10:07:12.820Z
+  classification:
+    primary_category: llm-observability
+    state: confirmed
+    topics:
+      - evaluation
+      - ai-agents
+      - coding-agents
+      - sandboxing
+      - testing
+      - containers
+    technologies:
+      - python
+      - docker
+    use_cases:
+      - test-software
+      - build-ai-products
+  summary:
+    one_line: A Python framework for running agent benchmarks in isolated environments, comparing agent and model combinations and generating training rollouts.
+    why_useful: A common runner can vary the agent, model and environment while keeping the benchmark version fixed.
+  evidence:
+    - claim: A Python framework for running agent benchmarks in isolated environments, comparing agent and model combinations and generating training rollouts.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/harbor-framework/harbor/3e5af0ba5fa57b180c8b1b088aac24e4f3501958/README.md
+      checked_at: 2026-12-19
+      confidence: high
+    - claim: Build and share benchmark datasets and environments; Run concurrent trials locally in Docker or through cloud providers; Generate rollouts for reinforcement learning
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/harbor-framework/harbor/3e5af0ba5fa57b180c8b1b088aac24e4f3501958/README.md
+      checked_at: 2026-12-19
+      confidence: high
+    - claim: "Product-specific integration or skills: claude-code, codex."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/harbor-framework/harbor/3e5af0ba5fa57b180c8b1b088aac24e4f3501958/README.md
+      checked_at: 2026-12-19
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:harbor-framework/harbor
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2025-08-04T23:28:26Z
+    default_branch: main
+    description: "Framework for evaluating and improving agents "
+    disabled: false
+    fetched_at: 2026-12-19T10:09:28.681Z
+    fork: false
+    forks: 2473
+    homepage: https://harborframework.com/
+    latest_release: null
+    license_spdx: Apache-2.0
+    open_issues: 1202
+    primary_language: Python
+    pushed_at: 2026-12-19T03:50:00Z
+    stars: 8212
+    topics:
+      - evals
+      - rl-environments
+      - terminal-bench
+    updated_at: 2026-12-19T09:35:45Z
+  sources:
+    - observed_at: 2026-12-16T20:06:25Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: refreshed
+repository:
+  aliases: []
+  github_node_id: R_kgDOPYWqYw
+  host: github.com
+  name: harbor
+  owner: harbor-framework
+  url: https://github.com/harbor-framework/harbor
+version: 1

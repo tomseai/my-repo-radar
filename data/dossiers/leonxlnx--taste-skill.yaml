@@ -26,7 +26,7 @@ project:
     - Developers directing coding agents to build or redesign web interfaces
     - Teams that want design guidance and repeatable checks for finished websites
 key_features:
-  - Ships design-taste-frontend as the single skill in the main repository
+  - Provides the design-taste-frontend skill for planning and implementing websites
   - Supplies layout, typography, illustration, and motion assets for website design
   - Checks responsive layout, visual consistency, and performance in headless Chrome
   - Provides a quality gate for iterating on failures before delivery
@@ -37,7 +37,7 @@ usage:
   installation:
     - Run npx skills add against the repository
     - Install one named skill with the --skill option
-    - Copy a SKILL.md into a project or paste it into a conversation
+    - Install the Claude Code or Codex plugin, or link a local clone with install.sh
   setup: low
 technology:
   languages:
@@ -55,18 +55,18 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v2.5.1
-  latest_release_at: 2026-11-07
+  latest_release: v2.6.0
+  latest_release_at: 2026-12-17
 strengths:
   - Pairs design guidance with scripts for checking generated pages
   - Documents both skill CLI and linked installations
 caveats:
   - Original versions and several specialized skills moved to the separate taste-skill-classics repository
-  - Browser-based checks require serving the built page over HTTP and running Chrome
+  - Browser checks require Node.js 22 or later and Chrome, Edge, or Chromium
   - The guidance is framework-agnostic, so it does not provide framework-specific integration guarantees
 sources:
   - https://raw.githubusercontent.com/Leonxlnx/taste-skill/f6b76575f949707b4e3c37cd86cb44b0b98643e8/README.md
   - https://raw.githubusercontent.com/Leonxlnx/taste-skill/f6b76575f949707b4e3c37cd86cb44b0b98643e8/CHANGELOG.md
   - https://raw.githubusercontent.com/Leonxlnx/taste-skill/f6b76575f949707b4e3c37cd86cb44b0b98643e8/LICENSE
   - https://github.com/Leonxlnx/taste-skill/releases.atom
-  - https://github.com/Leonxlnx/taste-skill/releases/tag/v2.5.1
+  - https://github.com/Leonxlnx/taste-skill/releases/tag/v2.6.0

@@ -1,29 +1,34 @@
 analysis:
-  analyzed_at: "2026-07-19T19:25:35.208Z"
+  analyzed_at: "2026-12-19T10:20:25.842Z"
   classification:
     primary_category: "agent-frameworks"
-    state: "provisional"
+    state: "confirmed"
     technologies:
       - "typescript"
     topics:
       - ai-agents
-      - automation
-      - observability
+      - agent-frameworks
+      - mcp
+      - agent-protocols
     use_cases:
       - "build-ai-products"
       - "build-web-applications"
       - "build-backend-services"
   evidence:
-    - { "claim": "Primary purpose for the agent-frameworks category: A TypeScript framework for building agent-centric applications whose actions can be exposed through UI, agent, HTTP, MCP, A2A, and CLI surfaces.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/BuilderIO/agent-native/6d92e0a879d1bda55e2325e4f6fb6577bbb9b623/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
-    - claim: "Agent-Native is an open-source TypeScript framework for agentic applications, with reusable actions exposed to UI, agents, HTTP, MCP, A2A, and CLI, plus an agent runtime for tools, skills, memory, jobs, observability, and handoffs."
-      source_type: "repository-file"
-      url: "https://github.com/BuilderIO/agent-native/blob/main/README.md"
-      checked_at: "2026-07-19"
-      confidence: "high"
-  state: "researched"
+    - claim: "A TypeScript framework for apps where people and agents share tools and data, paired with a Mac app store and community modifications."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/BuilderIO/agent-native/f4c7a30420645343dae207efe6ea7ab0f7b5c609/README.md
+      checked_at: 2026-12-19
+      confidence: high
+    - claim: "The actions package exposes typed UI hooks, HTTP endpoints, a CLI, an MCP server and AI SDK tools."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/BuilderIO/agent-native/f4c7a30420645343dae207efe6ea7ab0f7b5c609/packages/actions/package.json
+      checked_at: 2026-12-19
+      confidence: high
+  state: researched
   summary:
-    one_line: "A TypeScript framework for building applications with agents at their core."
-    why_useful: "It lets teams define actions once and expose them across user interfaces, agent runtimes, APIs, protocols, and command lines."
+    one_line: "A TypeScript framework for apps where people and agents share tools and data, paired with a Mac app store and community modifications."
+    why_useful: "Developers can share operations across interfaces while Mac users can modify existing apps."
 curation:
   confidence: null
   evidence: []
@@ -41,19 +46,19 @@ import:
     default_branch: main
     description: A framework for building agentic apps
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 712
+    forks: 743
     homepage: https://www.agent-native.com
     latest_release:
       tag: v0.1.299
       published_at: 2026-11-18T13:32:55Z
       url: https://github.com/BuilderIO/agent-native/releases/tag/v0.1.299
     license_spdx: MIT
-    open_issues: 278
+    open_issues: 316
     primary_language: TypeScript
-    pushed_at: 2026-11-22T12:04:52Z
-    stars: 7738
+    pushed_at: 2026-12-19T10:01:39Z
+    stars: 7886
     topics:
       - agent-framework
       - agent-native
@@ -67,7 +72,7 @@ import:
       - open-source
       - react
       - typescript
-    updated_at: 2026-11-22T10:43:20Z
+    updated_at: 2026-12-19T05:04:31Z
   sources:
     - observed_at: 2026-06-25T19:42:49Z
       relation: starred

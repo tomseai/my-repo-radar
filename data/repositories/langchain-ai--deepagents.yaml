@@ -7,12 +7,14 @@ analysis:
       - "python"
     topics:
       - ai-agents
+      - task-planning
       - agent-frameworks
       - multi-agent
     use_cases:
       - "build-ai-products"
       - "improve-developer-workflow"
   evidence:
+    - {"claim":"The harness builds on LangChain create_agent and plans tasks; Deep Agents Code runs in the terminal.","source_type":"repository-file","url":"https://raw.githubusercontent.com/langchain-ai/deepagents/278a34d4a9358a4b461d4eb13c39df4a620191ae/README.md","checked_at":"2026-12-19","confidence":"high"}
     - { "claim": "Primary purpose for the agent-frameworks category: An opinionated, extensible Python agent harness built on LangGraph that bundles planning, subagents, filesystem and shell tools, context management, persistent memory, human approval, skills, and pluggable model or sandbox backends.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/langchain-ai/deepagents/278a34d4a9358a4b461d4eb13c39df4a620191ae/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: "Deep Agents is an opinionated LangGraph-based agent harness with subagents, filesystem and shell tools, context management, memory, approvals, skills, and MCP support."
       source_type: "repository-file"
@@ -40,19 +42,19 @@ import:
     default_branch: main
     description: The batteries-included agent harness.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 4460
+    forks: 4568
     homepage: https://docs.langchain.com/deepagents
     latest_release:
-      tag: deepagents==0.7.41
-      published_at: 2026-11-20T02:07:20Z
-      url: https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.41
+      tag: deepagents==0.7.53
+      url: https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.53
+      published_at: 2026-12-14T23:58:55Z
     license_spdx: MIT
-    open_issues: 258
+    open_issues: 254
     primary_language: Python
-    pushed_at: 2026-11-22T09:08:55Z
-    stars: 31514
+    pushed_at: 2026-12-19T09:22:14Z
+    stars: 32097
     topics:
       - ai
       - deepagents
@@ -62,7 +64,7 @@ import:
       - langgraph
       - python
       - typescript
-    updated_at: 2026-11-22T11:54:32Z
+    updated_at: 2026-12-19T09:28:29Z
   sources:
     - observed_at: 2026-07-20T18:31:03Z
       relation: starred

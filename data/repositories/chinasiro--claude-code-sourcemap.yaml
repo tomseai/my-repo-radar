@@ -36,18 +36,18 @@ import:
     default_branch: main
     description: null
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 14475
+    forks: 14406
     homepage: https://linux.do/u/huo0
     latest_release: null
     license_spdx: null
     open_issues: 16
     primary_language: TypeScript
     pushed_at: 2026-03-31T08:30:55Z
-    stars: 9759
+    stars: 9775
     topics: []
-    updated_at: 2026-11-22T07:17:54Z
+    updated_at: 2026-12-18T12:53:16Z
   sources:
     - observed_at: 2026-04-25T21:40:02Z
       relation: starred

@@ -7,8 +7,8 @@ analysis:
       - "python"
     topics:
       - ai-agents
+      - evaluation
       - automation
-      - open-source
     use_cases:
       - "build-ai-products"
       - "test-software"
@@ -41,19 +41,19 @@ import:
     default_branch: main
     description: Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2484
+    forks: 2749
     homepage: https://cua.ai
     latest_release:
-      tag: cua-spaces-v0.41.3
-      published_at: 2026-11-22T06:21:39Z
-      url: https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.3
+      tag: cua-spaces-v0.41.78
+      url: https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.78
+      published_at: 2026-12-19T05:27:51Z
     license_spdx: MIT
-    open_issues: 1557
+    open_issues: 1749
     primary_language: Rust
-    pushed_at: 2026-11-22T12:00:47Z
-    stars: 32769
+    pushed_at: 2026-12-19T10:08:40Z
+    stars: 36381
     topics:
       - agent
       - ai-agent
@@ -73,7 +73,7 @@ import:
       - virtualization-framework
       - windows
       - windows-sandbox
-    updated_at: 2026-11-22T12:03:28Z
+    updated_at: 2026-12-19T09:56:09Z
   sources:
     - observed_at: 2026-07-19T15:07:03Z
       relation: starred

@@ -47,19 +47,19 @@ import:
     default_branch: main
     description: "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages"
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 8034
+    forks: 8903
     homepage: https://tasteskill.dev
     latest_release:
-      tag: v2.5.1
-      published_at: 2026-11-07T12:34:31Z
-      url: https://github.com/Leonxlnx/taste-skill/releases/tag/v2.5.1
+      tag: v2.6.0
+      url: https://github.com/Leonxlnx/taste-skill/releases/tag/v2.6.0
+      published_at: 2026-12-17T20:32:50Z
     license_spdx: MIT
-    open_issues: 17
+    open_issues: 32
     primary_language: JavaScript
-    pushed_at: 2026-11-22T10:31:51Z
-    stars: 119906
+    pushed_at: 2026-12-19T06:18:59Z
+    stars: 131156
     topics:
       - agent-skills
       - ai-agents
@@ -72,7 +72,7 @@ import:
       - landing-page
       - ui-design
       - web-design
-    updated_at: 2026-11-22T12:05:39Z
+    updated_at: 2026-12-19T10:08:52Z
   sources:
     - observed_at: 2026-06-28T09:17:09Z
       relation: starred

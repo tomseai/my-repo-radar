@@ -38,8 +38,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.1.699
-  latest_release_at: 2026-11-20
+  latest_release: v1.1.768
+  latest_release_at: 2026-12-18
 strengths:
   - Context-specific tools make system exploration adaptable to the problem
   - Self-contained distribution includes extensive examples and learning material
@@ -50,3 +50,4 @@ sources:
   - https://raw.githubusercontent.com/feenkcom/gtoolkit/3b3ef41731f2a0a9c7379f1655a146ccbaa867e1/README.md
   - https://raw.githubusercontent.com/feenkcom/gtoolkit/3b3ef41731f2a0a9c7379f1655a146ccbaa867e1/LICENSE
   - https://github.com/feenkcom/gtoolkit/releases.atom
+  - https://github.com/feenkcom/gtoolkit/releases/tag/v1.1.768

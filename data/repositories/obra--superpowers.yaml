@@ -44,19 +44,19 @@ import:
     default_branch: main
     description: An agentic skills framework & software development methodology that works.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 28732
+    forks: 30316
     homepage: ""
     latest_release:
-      tag: v7.0.2
-      published_at: 2026-11-03T22:17:54Z
-      url: https://github.com/obra/superpowers/releases/tag/v7.0.2
+      tag: v7.1.0
+      url: https://github.com/obra/superpowers/releases/tag/v7.1.0
+      published_at: 2026-12-12T00:03:32Z
     license_spdx: MIT
-    open_issues: 361
+    open_issues: 242
     primary_language: Shell
-    pushed_at: 2026-11-03T23:24:58Z
-    stars: 323805
+    pushed_at: 2026-12-18T17:52:18Z
+    stars: 340636
     topics:
       - ai
       - brainstorming
@@ -66,7 +66,7 @@ import:
       - skills
       - subagent-driven-development
       - superpowers
-    updated_at: 2026-11-22T12:06:10Z
+    updated_at: 2026-12-19T10:07:55Z
   sources:
     - observed_at: 2026-02-12T15:55:15Z
       relation: starred

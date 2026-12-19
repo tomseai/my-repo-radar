@@ -24,7 +24,7 @@ analysis:
       confidence: "high"
   state: "researched"
   summary:
-    one_line: "An open-source coding agent delivered through IDE, terminal, web, and SDK interfaces."
+    one_line: "An open-source coding agent available through IDE extensions, terminal, desktop, and SDK interfaces."
     why_useful: "It supports supervised or autonomous code changes, command execution, and multi-agent development workflows."
 curation:
   confidence: null
@@ -43,21 +43,21 @@ import:
     default_branch: main
     description: Autonomous coding agent as an SDK, IDE extension, or CLI assistant.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 7944
+    forks: 8174
     homepage: https://cline.bot
     latest_release:
-      tag: v4.1.27
-      published_at: 2026-11-21T06:05:04Z
-      url: https://github.com/cline/cline/releases/tag/v4.1.27
+      tag: cli-v3.0.77
+      url: https://github.com/cline/cline/releases/tag/cli-v3.0.77
+      published_at: 2026-12-16T16:42:05Z
     license_spdx: Apache-2.0
-    open_issues: 1810
+    open_issues: 1916
     primary_language: TypeScript
-    pushed_at: 2026-11-21T06:05:03Z
-    stars: 71816
+    pushed_at: 2026-12-18T12:41:03Z
+    stars: 72238
     topics: []
-    updated_at: 2026-11-22T11:14:48Z
+    updated_at: 2026-12-19T09:58:06Z
   sources:
     - observed_at: 2024-12-24T12:44:10Z
       relation: starred

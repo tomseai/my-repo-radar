@@ -14,7 +14,7 @@ classification:
     - frontend-development
     - mobile-development
     - llms
-  ecosystems: []
+  ecosystems: [langchain, langgraph]
 project:
   name: OpenUI
   kind: framework

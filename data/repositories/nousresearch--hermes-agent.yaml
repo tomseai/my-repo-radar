@@ -1,35 +1,51 @@
 analysis:
-  analyzed_at: "2026-07-19T19:42:45.408Z"
+  analyzed_at: 2026-12-19T10:19:22.5929339Z
   classification:
     primary_category: "ai-assistants"
     state: "provisional"
     technologies:
-      - "python"
-      - "docker"
+      - python
+      - typescript
+      - docker
+      - sqlite
     topics:
       - ai-agents
-      - llms
+      - agent-skills
+      - agent-memory
+      - agent-orchestration
+      - parallel-agents
+      - multi-provider
+      - mcp
       - automation
       - self-hosted
     use_cases:
       - "run-personal-or-team-tools"
       - "build-ai-products"
   evidence:
-    - { "claim": "Primary purpose for the ai-assistants category: A self-improving, multi-provider AI agent with a terminal UI, messaging gateway, persistent skills and memory, automations, and remote execution backends.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/0f602c5f6f18615632535251d62a2db74ce93b69/README.md", "checked_at": "2026-11-28", "confidence": "high" }
-    - claim: "Hermes Agent is a self-improving AI agent with skills, persistent memory, messaging gateways, scheduled automations, subagents, and configurable model providers."
-      source_type: "repository-file"
-      url: "https://github.com/NousResearch/hermes-agent/blob/main/README.md"
-      checked_at: "2026-07-19"
-      confidence: "high"
-    - claim: "The README documents local, Docker, SSH, Singularity, Modal, and Daytona terminal backends."
-      source_type: "repository-file"
-      url: "https://github.com/NousResearch/hermes-agent/blob/main/README.md"
-      checked_at: "2026-07-19"
-      confidence: "high"
-  state: "researched"
+    - claim: "Hermes combines terminal and messaging access with persistent memory, FTS5 session search, reusable skills, cron jobs, parallel subagents, configurable model providers, MCP and local, Docker or remote terminal backends. Its import plugin supports OpenClaw, Claude Code, Codex CLI and Cursor."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/NousResearch/hermes-agent/4b4cee27694b834b6625b768877dd77c387038d0/README.md
+      checked_at: 2026-12-19
+      confidence: high
+    - claim: "The Python project packages Hermes Agent."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/NousResearch/hermes-agent/4b4cee27694b834b6625b768877dd77c387038d0/pyproject.toml
+      checked_at: 2026-12-19
+      confidence: high
+    - claim: "The desktop application uses Electron and TypeScript."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/NousResearch/hermes-agent/4b4cee27694b834b6625b768877dd77c387038d0/apps/desktop/package.json
+      checked_at: 2026-12-19
+      confidence: high
+    - claim: "A remote or container terminal backend confines shell and file operations but does not isolate the Python agent process, plugins or MCP subprocesses."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/NousResearch/hermes-agent/4b4cee27694b834b6625b768877dd77c387038d0/SECURITY.md
+      checked_at: 2026-12-19
+      confidence: high
+  state: researched
   summary:
-    one_line: "Self-improving AI agent with skills, memory, automation, and messaging interfaces."
-    why_useful: "It can run long-lived, model-configurable agent workflows across local and remote execution environments."
+    one_line: "A personal AI assistant with persistent memory, reusable skills, scheduled tasks and a messaging gateway."
+    why_useful: "Users can recall past sessions, delegate parallel tasks and receive scheduled results through their preferred messaging service."
 curation:
   confidence: null
   evidence: []
@@ -47,19 +63,19 @@ import:
     default_branch: main
     description: The agent that grows with you
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 59972
-    homepage: https://hermes-agent.nousresearch.com
+    forks: 62692
+    homepage: https://hermesagent.com
     latest_release:
-      tag: v0.23.3
-      published_at: 2026-11-20T00:34:38Z
-      url: https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.3
-    license_spdx: MIT
-    open_issues: 54200
+      tag: v1.0.7
+      url: https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7
+      published_at: 2026-12-18T07:05:25Z
+    license_spdx: NOASSERTION
+    open_issues: 57748
     primary_language: Python
-    pushed_at: 2026-11-22T11:21:37Z
-    stars: 265303
+    pushed_at: 2026-12-19T10:09:18Z
+    stars: 274382
     topics:
       - ai
       - ai-agent
@@ -74,7 +90,7 @@ import:
       - llm
       - nous-research
       - openai
-    updated_at: 2026-11-22T12:07:00Z
+    updated_at: 2026-12-19T10:07:32Z
   sources:
     - observed_at: 2026-03-28T19:50:11Z
       relation: starred

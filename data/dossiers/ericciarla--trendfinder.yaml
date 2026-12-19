@@ -11,6 +11,7 @@ classification:
   primary_category: "productivity-and-content"
   topics:
     - llms
+    - multi-provider
     - automation
     - web
     - web-scraping
@@ -29,7 +30,7 @@ project:
 key_features:
   - Scheduled collection of selected X posts through the X API
   - Website release and news extraction through Firecrawl
-  - Together AI-based analysis of trends, releases, sentiment, and relevance
+  - Trend and sentiment analysis with Together AI; configuration also lists DeepSeek and OpenAI keys
   - Slack or Discord webhook notifications with trend context and sources
   - Node.js development workflow and Docker Compose deployment option
 

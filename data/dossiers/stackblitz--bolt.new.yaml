@@ -13,19 +13,20 @@ classification:
     - agent-development-environments
     - code-generation
     - web
-  ecosystems: []
+  ecosystems:
+    - vercel-ai-sdk
 project:
   name: Bolt.new
   kind: application
   summary: >-
-    An AI-powered browser development agent that prompts, runs, edits, and deploys full-stack JavaScript applications in an in-browser WebContainers environment without requiring a local development setup.
+    An open-source example of a browser coding agent using WebContainers and the Vercel AI SDK, built from core components of the commercial Bolt.new service.
   best_for:
     - Developers, product managers, and designers prototyping full-stack JavaScript applications in a browser
     - Teams building an AI-powered development experience on top of the open-source Bolt codebase
 key_features:
   - Gives an AI model control of the project filesystem, Node.js server, package manager, terminal, and browser console
   - Uses WebContainers to install npm packages and run Node.js-based development stacks in the browser
-  - Supports prompting, editing, running, sharing, and deploying full-stack applications from the web interface
+  - The hosted service supports prompting, editing, running, sharing, and deploying full-stack applications from the web interface
   - Includes prompt-enhancement guidance and stack-specific prompting recommendations
 usage:
   interfaces:
@@ -33,7 +34,7 @@ usage:
   installation:
     - use the hosted Bolt.new browser application with no local setup
     - clone the open-source codebase and follow CONTRIBUTING.md to build a custom agent
-  setup: low
+  setup: moderate
 technology:
   languages:
     - TypeScript
@@ -47,7 +48,7 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive license that requires retention of copyright and license notices and disclaims warranty.
+  notes: Permissive license that requires retention of copyright and license notices and disclaims warranty. Commercial use of the WebContainer API has separate pricing.
 status:
   lifecycle: experimental
   archived: false
@@ -58,7 +59,7 @@ strengths:
   - Allows package installation, backend execution, third-party API work, and deployment rather than code generation alone
   - Offers a hosted, no-local-setup workflow and an open-source codebase for customization
 caveats:
-  - The repository README labels Bolt.new as beta, so behavior and supported workflows may change
+  - The example needs an Anthropic API key for local setup and is not the full hosted product
   - The cached release feed has no published release entry, making an official release version unavailable
   - The documented compatibility target is popular JavaScript frameworks that run on StackBlitz, not arbitrary language stacks
   - Hosted AI interactions are subject to free daily limits or a paid token plan

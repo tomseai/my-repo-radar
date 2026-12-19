@@ -11,11 +11,14 @@ classification:
   primary_category: "agent-workspaces"
   topics:
     - coding-agents
+    - cross-device
+    - realtime-collaboration
     - remote-control
     - realtime
     - security
     - open-source
   ecosystems:
+    - opencode
     - claude-code
     - codex
 
@@ -69,8 +72,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: cli-1.2.5
-  latest_release_at: 2026-09-22
+  latest_release: cli-1.2.8
+  latest_release_at: 2026-12-07
 
 strengths:
   - Makes coding sessions accessible across desktop and mobile
@@ -82,7 +85,7 @@ caveats:
   - The legacy CLI wraps Claude Code or Codex. Multi-model and multiplayer workflows use the desktop and harness stack
   - The documentation describes end-to-end encryption for session data
   - The documented Node backend uses Postgres, Redis, and S3-compatible storage. The Rust backend has a different deployment profile
-  - The release feed mixes native app builds and CLI releases. cli-1.2.5 is the latest verified stable CLI release, and the feed also contains 1.2.6 beta builds
+  - The release feed mixes native app builds and CLI releases. The selected version refers only to the legacy CLI, not to the native apps
 
 sources:
   - https://raw.githubusercontent.com/slopus/happy/42d90b4c786b3bcff6111b363ff8fe3fbc42b4f2/README.md
@@ -90,4 +93,4 @@ sources:
   - https://raw.githubusercontent.com/slopus/happy/42d90b4c786b3bcff6111b363ff8fe3fbc42b4f2/packages/happy-cli/package.json
   - https://raw.githubusercontent.com/slopus/happy/42d90b4c786b3bcff6111b363ff8fe3fbc42b4f2/docs/deployment.md
   - https://github.com/slopus/happy/releases.atom
-  - https://github.com/slopus/happy/releases/tag/cli-1.2.5
+  - https://github.com/slopus/happy/releases/tag/cli-1.2.8

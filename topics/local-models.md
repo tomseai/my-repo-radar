@@ -2,20 +2,23 @@
 
 # Local Models
 
-[Back to the main catalog](../README.md) | **17 repositories**
+[Back to the main catalog](../README.md) | **37 repositories**
 
 ## Primary categories represented
 
-- [Agent Frameworks](../categories/agent-frameworks.md) (1)
+- [Agent Frameworks](../categories/agent-frameworks.md) (2)
 - [Agent Workspaces](../categories/agent-workspaces.md) (3)
-- [AI Assistants](../categories/ai-assistants.md) (4)
-- [Automation and Tools](../categories/automation-and-tools.md) (1)
-- [Coding Agents](../categories/coding-agents.md) (2)
-- [Context and Memory](../categories/context-and-memory.md) (1)
+- [AI Assistants](../categories/ai-assistants.md) (11)
+- [Automation and Tools](../categories/automation-and-tools.md) (3)
+- [Coding Agents](../categories/coding-agents.md) (5)
+- [Context and Memory](../categories/context-and-memory.md) (4)
+- [Document and Media](../categories/document-and-media.md) (1)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (2)
-- [Learning and Reference](../categories/learning-and-reference.md) (1)
+- [Learning and Reference](../categories/learning-and-reference.md) (2)
 - [LLM Observability](../categories/llm-observability.md) (1)
+- [Model Access](../categories/model-access.md) (1)
 - [Productivity and Content](../categories/productivity-and-content.md) (1)
+- [Security and Safety](../categories/security-and-safety.md) (1)
 
 <a id="repo-agenta-ai--agenta"></a>
 
@@ -32,13 +35,36 @@ A shared workspace for building specialized agents through conversation and runn
 - **Languages:** TypeScript, Python
 - **License:** MIT core with separate terms
 - **Lifecycle:** Active
-- **GitHub stars:** 4,992
+- **GitHub stars:** 5,002
 
 **Key features**
 
   - Connect apps and refine instructions through feedback
   - Trigger runs on schedules or app events
   - Inspect run history and resume a session
+
+<a id="repo-alibaba--page-agent"></a>
+
+## [Page Agent](https://github.com/alibaba/page-agent)
+
+A TypeScript library for embedding an AI GUI agent into a web page, where a configured language model performs text-based DOM interactions through the in-page PageAgent API rather than a headless browser or backend service.
+
+- **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-alibaba--page-agent)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-alibaba--page-agent) | [Browser Automation](../topics/browser-automation.md#repo-alibaba--page-agent) | [Local Models](../topics/local-models.md#repo-alibaba--page-agent) | [Web](../topics/web.md#repo-alibaba--page-agent) | [Tool Use](../topics/tool-use.md#repo-alibaba--page-agent) | [MCP](../topics/mcp.md#repo-alibaba--page-agent)
+- **Kind:** Library
+- **Interfaces:** Web, Agent integration, SDK
+- **Ecosystems:** None established
+- **Best for:** Web applications adding an in-page natural-language copilot or form-filling flow; Developers who need DOM-based interaction with their own configured language-model provider
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 29,802
+
+**Key features**
+
+  - Adds an agent with a script tag or the published page-agent npm package
+  - Executes natural-language tasks through text-based DOM manipulation without screenshots
+  - Supports configured mainstream or locally deployed language models
 
 <a id="repo-anomalyco--hex"></a>
 
@@ -49,13 +75,13 @@ A local dictation app that transcribes speech on the device and inserts text int
 - **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-anomalyco--hex)
 - **Topics:** [Speech to Text](../topics/speech-to-text.md#repo-anomalyco--hex) | [Local First](../topics/local-first.md#repo-anomalyco--hex) | [Local Models](../topics/local-models.md#repo-anomalyco--hex) | [MCP](../topics/mcp.md#repo-anomalyco--hex)
 - **Kind:** Application
-- **Interfaces:** Desktop, CLI, Agent integration
-- **Ecosystems:** None established
+- **Interfaces:** Desktop, CLI, Agent integration, SDK
+- **Ecosystems:** OpenCode
 - **Best for:** People dictating across desktop apps without a hosted transcription service
 - **Languages:** Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 10,422
+- **GitHub stars:** 11,138
 
 **Key features**
 
@@ -86,6 +112,98 @@ A Visual Studio Code extension that provides chat, autonomous coding, contextual
   - Supports autonomous coding and applies suggested code changes through Auto Merge
   - Configures hosted providers and local models such as Ollama and LM Studio
 
+<a id="repo-camel-ai--owl"></a>
+
+## [OWL](https://github.com/camel-ai/owl)
+
+A Python framework, built on CAMEL-AI, for composing collaborating agents that automate real-world tasks using configurable models and a broad set of search, browser, document, code-execution, multimodal, and MCP toolkits.
+
+- **Category:** [Agent Frameworks](../categories/agent-frameworks.md#repo-camel-ai--owl)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-camel-ai--owl) | [Local Models](../topics/local-models.md#repo-camel-ai--owl) | [Agent Frameworks](../topics/agent-frameworks.md#repo-camel-ai--owl) | [Multi Agent](../topics/multi-agent.md#repo-camel-ai--owl) | [Agent Orchestration](../topics/agent-orchestration.md#repo-camel-ai--owl) | [Tool Use](../topics/tool-use.md#repo-camel-ai--owl) | [Web Search](../topics/web-search.md#repo-camel-ai--owl) | [Browser Automation](../topics/browser-automation.md#repo-camel-ai--owl) | [Document Processing](../topics/document-processing.md#repo-camel-ai--owl) | [Multimodal](../topics/multimodal.md#repo-camel-ai--owl) | [MCP](../topics/mcp.md#repo-camel-ai--owl)
+- **Kind:** Framework
+- **Interfaces:** Web, SDK
+- **Ecosystems:** Ollama
+- **Best for:** Developers prototyping multi-agent task-automation workflows in Python; Users who need configurable toolkits and a local Gradio interface for OWL agent runs
+- **Languages:** Python
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 20,203
+
+**Key features**
+
+  - Coordinates multi-agent collaboration on task-automation workflows atop the CAMEL-AI framework
+  - Supports online search through several engines and Playwright-based browser interaction
+  - Processes local or online audio, images, and video, and extracts documents into text or Markdown
+
+<a id="repo-can1357--oh-my-pi"></a>
+
+## [oh-my-pi](https://github.com/can1357/oh-my-pi)
+
+A cross-platform terminal coding agent that combines model-provider access, code-editing tools, code intelligence, debugging, browser control, and isolated subagents.
+
+- **Category:** [Coding Agents](../categories/coding-agents.md#repo-can1357--oh-my-pi)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-can1357--oh-my-pi) | [Agent Protocols](../topics/agent-protocols.md#repo-can1357--oh-my-pi) | [Local Models](../topics/local-models.md#repo-can1357--oh-my-pi) | [Computer Use](../topics/computer-use.md#repo-can1357--oh-my-pi) | [Browser Automation](../topics/browser-automation.md#repo-can1357--oh-my-pi) | [Debugging](../topics/debugging.md#repo-can1357--oh-my-pi) | [Coding Agents](../topics/coding-agents.md#repo-can1357--oh-my-pi) | [Multi Provider](../topics/multi-provider.md#repo-can1357--oh-my-pi) | [Tool Use](../topics/tool-use.md#repo-can1357--oh-my-pi) | [Codebase Search](../topics/codebase-search.md#repo-can1357--oh-my-pi) | [Worktrees](../topics/worktrees.md#repo-can1357--oh-my-pi)
+- **Kind:** Application
+- **Interfaces:** CLI, TUI, Web, IDE, Agent integration
+- **Ecosystems:** Cursor, Cline, Codex, GitHub Copilot, Ollama
+- **Best for:** Developers who want a feature-rich coding agent in a terminal interface; Workflows that need LSP or debugger access alongside agent-driven edits and commands
+- **Languages:** TypeScript, Rust
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 41,438
+
+**Key features**
+
+  - Provides read, write, search, hash-anchored edit, structural-edit, and shell tools
+  - Exposes LSP diagnostics, navigation, rename, code actions, and raw requests to the agent
+  - Drives Debug Adapter Protocol sessions for breakpoints, stepping, stacks, variables, and evaluation
+
+<a id="repo-chatboxai--chatbox"></a>
+
+## [Chatbox Community Edition](https://github.com/chatboxai/chatbox)
+
+A GPL-3.0 desktop-first AI chat client for Windows, macOS, and Linux that also provides web and mobile clients for conversations with hosted and locally served language-model providers.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-chatboxai--chatbox)
+- **Topics:** [Chat UI](../topics/chat-ui.md#repo-chatboxai--chatbox) | [Local Models](../topics/local-models.md#repo-chatboxai--chatbox) | [Web Search](../topics/web-search.md#repo-chatboxai--chatbox) | [MCP](../topics/mcp.md#repo-chatboxai--chatbox) | [LLMs](../topics/llms.md#repo-chatboxai--chatbox) | [Local First](../topics/local-first.md#repo-chatboxai--chatbox) | [Multi Provider](../topics/multi-provider.md#repo-chatboxai--chatbox)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop, Mobile
+- **Ecosystems:** Ollama
+- **Best for:** Individuals who want an installable, local-data AI chat client across desktop and mobile devices; Users connecting their own accounts or endpoints for several hosted or local model providers
+- **Languages:** TypeScript
+- **License:** GPL-3.0
+- **Lifecycle:** Active
+- **GitHub stars:** 42,814
+
+**Key features**
+
+  - Connects to OpenAI, Azure OpenAI, Claude, Gemini, Ollama, and ChatGLM providers
+  - Stores chat data locally and supports streaming replies, a prompt library, and message quoting
+  - Renders Markdown, LaTeX, and syntax-highlighted code in conversations
+
+<a id="repo-cline--cline"></a>
+
+## [Cline](https://github.com/cline/cline)
+
+An open-source coding-agent suite offering an IDE extension, terminal CLI, desktop app, Node.js SDK, and supported integrations for supervised or automated development workflows.
+
+- **Category:** [Coding Agents](../categories/coding-agents.md#repo-cline--cline)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-cline--cline) | [Coding Agents](../topics/coding-agents.md#repo-cline--cline) | [Agent Frameworks](../topics/agent-frameworks.md#repo-cline--cline) | [MCP](../topics/mcp.md#repo-cline--cline) | [Multi Agent](../topics/multi-agent.md#repo-cline--cline) | [Multi Provider](../topics/multi-provider.md#repo-cline--cline) | [Local Models](../topics/local-models.md#repo-cline--cline) | [Agent Skills](../topics/agent-skills.md#repo-cline--cline)
+- **Kind:** Application
+- **Interfaces:** CLI, TUI, Desktop, IDE, SDK
+- **Ecosystems:** Cline, Ollama
+- **Best for:** Developers who want to use the same coding-agent engine from an IDE or terminal; Teams building custom agent integrations, multi-agent workflows, or scheduled automations with the SDK
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 72,238
+
+**Key features**
+
+  - Offers a terminal CLI with interactive, headless, JSON-output, and CI/CD-oriented operation
+  - Provides IDE workflows for coordinated code changes, terminal commands, checkpoints, and reviewable diffs
+  - Supports plan and act modes, with approvals by default and optional auto-approval
+
 <a id="repo-coleam00--local-ai-packaged"></a>
 
 ## [local-ai-packaged](https://github.com/coleam00/local-ai-packaged)
@@ -101,7 +219,7 @@ A Docker Compose starter template for assembling a self-hosted local-AI and low-
 - **Languages:** Python, YAML
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 3,789
+- **GitHub stars:** 3,792
 
 **Key features**
 
@@ -118,19 +236,88 @@ A self-hostable workspace for AI coworkers that connects built-in or external AG
 - **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-copilotkit--openbot)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-copilotkit--openbot) | [Agent Governance](../topics/agent-governance.md#repo-copilotkit--openbot) | [Agent Protocols](../topics/agent-protocols.md#repo-copilotkit--openbot) | [Computer Use](../topics/computer-use.md#repo-copilotkit--openbot) | [Browser Automation](../topics/browser-automation.md#repo-copilotkit--openbot) | [Tool Use](../topics/tool-use.md#repo-copilotkit--openbot) | [MCP](../topics/mcp.md#repo-copilotkit--openbot) | [Agent Skills](../topics/agent-skills.md#repo-copilotkit--openbot) | [Generative UI](../topics/generative-ui.md#repo-copilotkit--openbot) | [Chat UI](../topics/chat-ui.md#repo-copilotkit--openbot) | [Self Hosted](../topics/self-hosted.md#repo-copilotkit--openbot) | [Sandboxing](../topics/sandboxing.md#repo-copilotkit--openbot) | [Automation](../topics/automation.md#repo-copilotkit--openbot) | [Local Models](../topics/local-models.md#repo-copilotkit--openbot)
 - **Kind:** Template
-- **Interfaces:** Web, Desktop, API
-- **Ecosystems:** None established
+- **Interfaces:** Mobile, Web, Desktop, API
+- **Ecosystems:** LangGraph
 - **Best for:** Teams building self-hosted AI coworkers that operate browsers, files, and external tools; Developers bringing AG-UI agents into a governed multi-user web workspace
 - **Languages:** TypeScript, Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 13,167
+- **GitHub stars:** 16,413
 
 **Key features**
 
+  - Connects web, desktop, iOS and Android clients to the same workspace; the pinned README links to early access for web and mobile
   - Supports one computer per person and optional per-Bot containers, depending on deployment configuration
   - Evaluates policy and records an audit event before the action gateway executes an approved computer action
-  - Supports human takeover for login and two-factor authentication
+
+<a id="repo-ed-donner--agents"></a>
+
+## [agents](https://github.com/ed-donner/agents)
+
+A six-week course repository for coding and deploying AI agents with several agent SDKs, frameworks, and Model Context Protocol material.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-ed-donner--agents)
+- **Topics:** [Learning](../topics/learning.md#repo-ed-donner--agents) | [Local Models](../topics/local-models.md#repo-ed-donner--agents) | [AI Agents](../topics/ai-agents.md#repo-ed-donner--agents) | [LLMs](../topics/llms.md#repo-ed-donner--agents) | [MCP](../topics/mcp.md#repo-ed-donner--agents) | [Tutorials](../topics/tutorials.md#repo-ed-donner--agents)
+- **Kind:** Guide
+- **Interfaces:** None established
+- **Ecosystems:** Ollama, LangGraph
+- **Best for:** Learners who want a structured introduction to agentic AI engineering; Comparing several agent SDKs and frameworks through course exercises
+- **Languages:** Jupyter Notebook, Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 6,802
+
+**Key features**
+
+  - Six-week agentic AI engineering course
+  - Material for OpenAI Agents SDK, CrewAI, LangGraph, Google ADK, Pydantic AI, and MCP
+  - Platform-specific setup instructions for Windows, macOS, and Linux
+
+<a id="repo-graphify-labs--graphify"></a>
+
+## [graphify](https://github.com/Graphify-Labs/graphify)
+
+A Python CLI and coding-assistant skill that maps code and selected project materials into a traversable knowledge graph, then supports focused query, path, explanation, report, and visual-graph workflows over that output.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-graphify-labs--graphify)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-graphify-labs--graphify) | [MCP](../topics/mcp.md#repo-graphify-labs--graphify) | [Local Models](../topics/local-models.md#repo-graphify-labs--graphify) | [Agent Skills](../topics/agent-skills.md#repo-graphify-labs--graphify) | [Codebase Indexing](../topics/codebase-indexing.md#repo-graphify-labs--graphify) | [Codebase Search](../topics/codebase-search.md#repo-graphify-labs--graphify) | [Visualization](../topics/visualization.md#repo-graphify-labs--graphify) | [Local First](../topics/local-first.md#repo-graphify-labs--graphify)
+- **Kind:** Application
+- **Interfaces:** CLI, Web, Agent integration
+- **Ecosystems:** Claude Code, Codex, OpenCode, Gemini CLI, GitHub Copilot, Cursor, Pi, OpenClaw, Hermes Agent, Ollama
+- **Best for:** Developers orienting coding agents in a medium or large codebase; Teams that need code, schema, and supporting-document relationships in one graph
+- **Languages:** Python
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 162,574
+
+**Key features**
+
+  - Parses code structure and cross-file relationships locally with tree-sitter
+  - Produces graph.json, GRAPH_REPORT.md, and an interactive graph.html view
+  - Queries, explains, and traces shortest paths between graph concepts
+
+<a id="repo-hkuds--lightrag"></a>
+
+## [LightRAG](https://github.com/HKUDS/LightRAG)
+
+A retrieval-augmented generation framework combining knowledge graphs and vector search, with document ingestion, a Python SDK, REST API, and web interface.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-hkuds--lightrag)
+- **Topics:** [LLMs](../topics/llms.md#repo-hkuds--lightrag) | [Local Models](../topics/local-models.md#repo-hkuds--lightrag) | [Document Processing](../topics/document-processing.md#repo-hkuds--lightrag) | [Search](../topics/search.md#repo-hkuds--lightrag) | [Multimodal](../topics/multimodal.md#repo-hkuds--lightrag) | [API Development](../topics/api-development.md#repo-hkuds--lightrag) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--lightrag) | [Data Processing](../topics/data-processing.md#repo-hkuds--lightrag)
+- **Kind:** Framework
+- **Interfaces:** CLI, Web, SDK, API
+- **Ecosystems:** Ollama
+- **Best for:** Developers building document-grounded question-answering systems; Exploring graph-based retrieval with configurable models and storage
+- **Languages:** Python, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 41,227
+
+**Key features**
+
+  - Combines entity relationships and vector embeddings for retrieval
+  - Incremental document ingestion and selective deletion with graph updates
+  - Supports multiple parsers and chunking strategies for text and multimodal documents
 
 <a id="repo-hkuds--nanobot"></a>
 
@@ -142,12 +329,12 @@ A self-hosted personal AI agent with browser, terminal, and chat-app interfaces,
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-hkuds--nanobot) | [Agent Memory](../topics/agent-memory.md#repo-hkuds--nanobot) | [MCP](../topics/mcp.md#repo-hkuds--nanobot) | [Automation](../topics/automation.md#repo-hkuds--nanobot) | [Multi Provider](../topics/multi-provider.md#repo-hkuds--nanobot) | [Local Models](../topics/local-models.md#repo-hkuds--nanobot) | [Self Hosted](../topics/self-hosted.md#repo-hkuds--nanobot)
 - **Kind:** Application
 - **Interfaces:** CLI, TUI, Web, SDK
-- **Ecosystems:** None established
+- **Ecosystems:** Codex, GitHub Copilot, Ollama
 - **Best for:** Running a configurable personal assistant on a laptop or server; Connecting the same assistant to chat channels and local tools
 - **Languages:** Python, TypeScript
 - **License:** MIT
 - **Lifecycle:** Experimental
-- **GitHub stars:** 50,409
+- **GitHub stars:** 50,863
 
 **Key features**
 
@@ -164,13 +351,13 @@ An open-source, cross-platform cowork application that supplies a built-in AI ag
 - **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-iofficeai--aionui)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-iofficeai--aionui) | [Multi Agent](../topics/multi-agent.md#repo-iofficeai--aionui) | [MCP](../topics/mcp.md#repo-iofficeai--aionui) | [Chat UI](../topics/chat-ui.md#repo-iofficeai--aionui) | [Remote Control](../topics/remote-control.md#repo-iofficeai--aionui) | [Multi Provider](../topics/multi-provider.md#repo-iofficeai--aionui) | [Local Models](../topics/local-models.md#repo-iofficeai--aionui) | [Self Hosted](../topics/self-hosted.md#repo-iofficeai--aionui) | [Automation](../topics/automation.md#repo-iofficeai--aionui)
 - **Kind:** Application
-- **Interfaces:** Web, Desktop
+- **Interfaces:** Web, Desktop, CLI
 - **Ecosystems:** Claude Code, Codex, OpenCode, Gemini CLI, GitHub Copilot, Cursor, Pi, OpenClaw, Hermes Agent, Ollama
 - **Best for:** Individuals who want a desktop workspace for supervised AI-agent tasks; Teams coordinating supported coding agents on a shared local folder
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 34,431
+- **GitHub stars:** 34,932
 
 **Key features**
 
@@ -188,12 +375,12 @@ A self-hostable personal AI application that combines LLM chat, semantic search 
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-khoj-ai--khoj) | [LLMs](../topics/llms.md#repo-khoj-ai--khoj) | [Chat UI](../topics/chat-ui.md#repo-khoj-ai--khoj) | [Search](../topics/search.md#repo-khoj-ai--khoj) | [Web Search](../topics/web-search.md#repo-khoj-ai--khoj) | [Document Processing](../topics/document-processing.md#repo-khoj-ai--khoj) | [Self Hosted](../topics/self-hosted.md#repo-khoj-ai--khoj) | [Local Models](../topics/local-models.md#repo-khoj-ai--khoj)
 - **Kind:** Application
 - **Interfaces:** Web, Desktop, Mobile
-- **Ecosystems:** None established
+- **Ecosystems:** Ollama
 - **Best for:** Individuals or teams wanting a private, self-hosted AI assistant for documents and web research; Users who need one personal knowledge interface across local or hosted LLM providers and clients
 - **Languages:** Python, TypeScript
 - **License:** AGPL-3.0-or-later
 - **Lifecycle:** Active
-- **GitHub stars:** 38,206
+- **GitHub stars:** 38,488
 
 **Key features**
 
@@ -210,19 +397,65 @@ A Python framework for building LLM applications through first-class agents and 
 - **Category:** [Agent Frameworks](../categories/agent-frameworks.md#repo-langroid--langroid)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-langroid--langroid) | [LLMs](../topics/llms.md#repo-langroid--langroid) | [Agent Frameworks](../topics/agent-frameworks.md#repo-langroid--langroid) | [Agent Orchestration](../topics/agent-orchestration.md#repo-langroid--langroid) | [Multi Agent](../topics/multi-agent.md#repo-langroid--langroid) | [Agent Memory](../topics/agent-memory.md#repo-langroid--langroid) | [Tool Use](../topics/tool-use.md#repo-langroid--langroid) | [MCP](../topics/mcp.md#repo-langroid--langroid) | [Document Processing](../topics/document-processing.md#repo-langroid--langroid) | [Local Models](../topics/local-models.md#repo-langroid--langroid)
 - **Kind:** Framework
-- **Interfaces:** SDK
-- **Ecosystems:** None established
+- **Interfaces:** Agent integration, SDK
+- **Ecosystems:** Ollama, Claude Code
 - **Best for:** Python developers who want explicit Agent and Task abstractions for collaborative LLM workflows; Applications combining LLMs with typed tools, document retrieval, vector stores, or MCP servers
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 4,153
+- **GitHub stars:** 4,158
 
 **Key features**
 
   - Agent and Task abstractions that coordinate hierarchical, recursive sub-task delegation
   - Message-based multi-agent orchestration inspired by the actor model
   - Pydantic-based typed tools and function calling with validation feedback
+
+<a id="repo-lfnovo--open-notebook"></a>
+
+## [open-notebook](https://github.com/lfnovo/open-notebook)
+
+A self-hosted research-notebook application for organizing multimodal sources, searching them, and using configurable AI models for source-grounded chat, notes, and podcast generation.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-lfnovo--open-notebook)
+- **Topics:** [LLMs](../topics/llms.md#repo-lfnovo--open-notebook) | [Local Models](../topics/local-models.md#repo-lfnovo--open-notebook) | [Chat UI](../topics/chat-ui.md#repo-lfnovo--open-notebook) | [Search](../topics/search.md#repo-lfnovo--open-notebook) | [Self Hosted](../topics/self-hosted.md#repo-lfnovo--open-notebook) | [Document Processing](../topics/document-processing.md#repo-lfnovo--open-notebook) | [Multi Provider](../topics/multi-provider.md#repo-lfnovo--open-notebook)
+- **Kind:** Application
+- **Interfaces:** Web, API
+- **Ecosystems:** LangChain, LangGraph, Ollama
+- **Best for:** Individuals or teams that want a private research workspace they can host; Research workflows that combine documents, media, web sources, and AI chat
+- **Languages:** TypeScript, Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 43,004
+
+**Key features**
+
+  - Multiple notebooks for separate research projects
+  - Ingestion of PDFs, videos, audio, web pages, and office documents
+  - Full-text and vector search across stored content
+
+<a id="repo-librechat-ai--librechat"></a>
+
+## [LibreChat](https://github.com/LibreChat-AI/LibreChat)
+
+A self-hosted, multi-user AI chat platform that unifies hosted, custom, and local model endpoints with configurable agents, MCP tools, file workflows, web search, and Docker-based deployment.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-librechat-ai--librechat)
+- **Topics:** [Chat UI](../topics/chat-ui.md#repo-librechat-ai--librechat) | [Local Models](../topics/local-models.md#repo-librechat-ai--librechat) | [AI Agents](../topics/ai-agents.md#repo-librechat-ai--librechat) | [Agent Skills](../topics/agent-skills.md#repo-librechat-ai--librechat) | [MCP](../topics/mcp.md#repo-librechat-ai--librechat) | [Multi Provider](../topics/multi-provider.md#repo-librechat-ai--librechat) | [Self Hosted](../topics/self-hosted.md#repo-librechat-ai--librechat) | [Web Search](../topics/web-search.md#repo-librechat-ai--librechat) | [Authentication](../topics/authentication.md#repo-librechat-ai--librechat) | [Document Processing](../topics/document-processing.md#repo-librechat-ai--librechat)
+- **Kind:** Application
+- **Interfaces:** API, Web
+- **Ecosystems:** Ollama
+- **Best for:** Teams operating a configurable shared AI chat service on their own infrastructure; Users who need one interface for multiple model providers, agents, tools, and conversation controls
+- **Languages:** TypeScript, JavaScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 48,374
+
+**Key features**
+
+  - Connects to major hosted providers, custom OpenAI-compatible endpoints, and local or remote model providers
+  - Supports custom agents with skills, subagents, MCP servers, tools, file search, and code execution
+  - Exposes an Agent Management API for deployment-bound OIDC clients
 
 <a id="repo-linshenkx--prompt-optimizer"></a>
 
@@ -231,21 +464,44 @@ A Python framework for building LLM applications through first-class agents and 
 A prompt editor for iterating on instructions and comparing model responses side by side across multiple providers and settings.
 
 - **Category:** [LLM Observability](../categories/llm-observability.md#repo-linshenkx--prompt-optimizer)
-- **Topics:** [Prompt Engineering](../topics/prompt-engineering.md#repo-linshenkx--prompt-optimizer) | [Evaluation](../topics/evaluation.md#repo-linshenkx--prompt-optimizer) | [Multi Provider](../topics/multi-provider.md#repo-linshenkx--prompt-optimizer) | [Local Models](../topics/local-models.md#repo-linshenkx--prompt-optimizer) | [Self Hosted](../topics/self-hosted.md#repo-linshenkx--prompt-optimizer)
+- **Topics:** [Prompt Engineering](../topics/prompt-engineering.md#repo-linshenkx--prompt-optimizer) | [MCP](../topics/mcp.md#repo-linshenkx--prompt-optimizer) | [Evaluation](../topics/evaluation.md#repo-linshenkx--prompt-optimizer) | [Multi Provider](../topics/multi-provider.md#repo-linshenkx--prompt-optimizer) | [Local Models](../topics/local-models.md#repo-linshenkx--prompt-optimizer) | [Self Hosted](../topics/self-hosted.md#repo-linshenkx--prompt-optimizer)
 - **Kind:** Application
-- **Interfaces:** Web, Desktop
+- **Interfaces:** Agent integration, Web, Desktop
 - **Ecosystems:** Ollama
 - **Best for:** People testing different prompts or model settings on one task
 - **Languages:** TypeScript
 - **License:** AGPL-3.0-only
 - **Lifecycle:** Active
-- **GitHub stars:** 43,563
+- **GitHub stars:** 43,845
 
 **Key features**
 
   - Refine prompts over multiple rounds
   - Edit variable templates and message context
   - Compare outputs in an arena
+
+<a id="repo-mnfst--llm-gateway"></a>
+
+## [Manifest LLM Gateway](https://github.com/mnfst/llm-gateway)
+
+An open-source service for routing AI-agent and application requests through one OpenAI-compatible endpoint while connecting provider keys, subscriptions, local models, fallbacks, and usage tracking.
+
+- **Category:** [Model Access](../categories/model-access.md#repo-mnfst--llm-gateway)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-mnfst--llm-gateway) | [LLMs](../topics/llms.md#repo-mnfst--llm-gateway) | [Model Routing](../topics/model-routing.md#repo-mnfst--llm-gateway) | [LLM Gateways](../topics/llm-gateways.md#repo-mnfst--llm-gateway) | [Local Models](../topics/local-models.md#repo-mnfst--llm-gateway) | [Cost Management](../topics/cost-management.md#repo-mnfst--llm-gateway) | [Multi Provider](../topics/multi-provider.md#repo-mnfst--llm-gateway) | [Observability](../topics/observability.md#repo-mnfst--llm-gateway) | [Self Hosted](../topics/self-hosted.md#repo-mnfst--llm-gateway)
+- **Kind:** Service
+- **Interfaces:** Web, API
+- **Ecosystems:** GitHub Copilot, Ollama
+- **Best for:** Teams centralizing provider access and model routing for AI applications; Self-hosted deployments that need model fallbacks and spend or token visibility
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 7,713
+
+**Key features**
+
+  - Routes requests according to complexity, specificity, and custom HTTP headers
+  - Mixes API-key providers, subscription flows, local models, and custom compatible endpoints
+  - Provides fallback routing when a model query fails
 
 <a id="repo-n8n-io--self-hosted-ai-starter-kit"></a>
 
@@ -262,7 +518,7 @@ Docker Compose template for a self-hosted n8n environment with Ollama, Qdrant, a
 - **Languages:** YAML
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 15,383
+- **GitHub stars:** 15,447
 
 **Key features**
 
@@ -285,7 +541,7 @@ A browser extension that carries out natural-language tasks in the current signe
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 14,534
+- **GitHub stars:** 14,608
 
 **Key features**
 
@@ -303,12 +559,12 @@ A desktop application and Python client for downloading and running local large 
 - **Topics:** [LLMs](../topics/llms.md#repo-nomic-ai--gpt4all) | [Local Models](../topics/local-models.md#repo-nomic-ai--gpt4all) | [Chat UI](../topics/chat-ui.md#repo-nomic-ai--gpt4all) | [Self Hosted](../topics/self-hosted.md#repo-nomic-ai--gpt4all) | [Local First](../topics/local-first.md#repo-nomic-ai--gpt4all)
 - **Kind:** Application
 - **Interfaces:** Desktop, SDK, API
-- **Ecosystems:** None established
+- **Ecosystems:** LangChain
 - **Best for:** Private local LLM chat on supported desktop operating systems; Python applications that need to load and generate with local models
 - **Languages:** C++, Python
 - **License:** MIT
 - **Lifecycle:** Unknown
-- **GitHub stars:** 77,328
+- **GitHub stars:** 77,331
 
 **Key features**
 
@@ -316,28 +572,74 @@ A desktop application and Python client for downloading and running local large 
   - Python package for loading a model, starting a chat session, and generating text
   - Local model execution without API calls or a GPU requirement
 
+<a id="repo-nvidia--nemoclaw"></a>
+
+## [NVIDIA NemoClaw](https://github.com/NVIDIA/NemoClaw)
+
+NemoClaw deploys OpenClaw and Hermes in NVIDIA OpenShell sandboxes from YAML, with separate network policies and model choices for each agent.
+
+- **Category:** [Security and Safety](../categories/security-and-safety.md#repo-nvidia--nemoclaw)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-nvidia--nemoclaw) | [Sandboxing](../topics/sandboxing.md#repo-nvidia--nemoclaw) | [Security](../topics/security.md#repo-nvidia--nemoclaw) | [Policy Enforcement](../topics/policy-enforcement.md#repo-nvidia--nemoclaw) | [Secrets Management](../topics/secrets-management.md#repo-nvidia--nemoclaw) | [Self Hosted](../topics/self-hosted.md#repo-nvidia--nemoclaw) | [Deployment](../topics/deployment.md#repo-nvidia--nemoclaw) | [Containers](../topics/containers.md#repo-nvidia--nemoclaw) | [Local Models](../topics/local-models.md#repo-nvidia--nemoclaw) | [Multi Provider](../topics/multi-provider.md#repo-nvidia--nemoclaw) | [MCP](../topics/mcp.md#repo-nvidia--nemoclaw) | [Agent Skills](../topics/agent-skills.md#repo-nvidia--nemoclaw)
+- **Kind:** Application
+- **Interfaces:** CLI, SDK
+- **Ecosystems:** OpenClaw, Hermes Agent, Ollama
+- **Best for:** Operators reviewing changes to sandboxed agent deployments before rollout; Teams sharing a deployment configuration across multiple agents
+- **Languages:** Rust
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 23,233
+
+**Key features**
+
+  - Previews changes with nemoclaw plan and applies them with nemoclaw apply
+  - Declares network access per sandbox and routes API credentials through OpenShell
+  - Connects hosted endpoints or managed vLLM, Ollama and llama.cpp services
+
 <a id="repo-open-webui--open-webui"></a>
 
 ## [Open WebUI](https://github.com/open-webui/open-webui)
 
-A self-hosted, offline-capable AI platform and web interface for local Ollama models and OpenAI-compatible APIs, with RAG, plugins and tools, role-based access control, persistent storage, and multiple deployment paths.
+A self-hosted chat interface that can run offline with local Ollama models or connect to OpenAI-compatible APIs. It includes document retrieval, web search, and tools.
 
 - **Category:** [AI Assistants](../categories/ai-assistants.md#repo-open-webui--open-webui)
 - **Topics:** [Chat UI](../topics/chat-ui.md#repo-open-webui--open-webui) | [LLMs](../topics/llms.md#repo-open-webui--open-webui) | [Self Hosted](../topics/self-hosted.md#repo-open-webui--open-webui) | [Local Models](../topics/local-models.md#repo-open-webui--open-webui) | [MCP](../topics/mcp.md#repo-open-webui--open-webui) | [Document Processing](../topics/document-processing.md#repo-open-webui--open-webui) | [Web Search](../topics/web-search.md#repo-open-webui--open-webui)
 - **Kind:** Application
 - **Interfaces:** Web, API
 - **Ecosystems:** Ollama
-- **Best for:** Individuals or teams hosting a configurable chat interface for local or API-based models; Administrators who need RAG, access controls, and extensibility in one self-hosted application
+- **Best for:** Individuals or teams hosting a configurable chat interface for local or API-based models; Administrators comparing Python and container deployment options
 - **Languages:** Python, TypeScript, Svelte
 - **License:** Open WebUI License and prior original licenses
 - **Lifecycle:** Active
-- **GitHub stars:** 159,254
+- **GitHub stars:** 161,475
 
 **Key features**
 
   - Connects Ollama and OpenAI-compatible model APIs
-  - Provides RAG with document extraction, vector stores, hybrid search, and reranking
-  - Extends chats with filters, actions, pipes, tools, skills, MCP, MCPO, and OpenAPI servers
+  - Includes document extraction, vector retrieval, web search, and reranking components
+  - Includes MCP client support and skills
+
+<a id="repo-openclaw--openclaw"></a>
+
+## [OpenClaw](https://github.com/openclaw/openclaw)
+
+A self-hosted, personal AI assistant with a local-first gateway that connects to existing messaging channels and companion apps across desktop and mobile devices.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-openclaw--openclaw)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-openclaw--openclaw) | [Chat UI](../topics/chat-ui.md#repo-openclaw--openclaw) | [Self Hosted](../topics/self-hosted.md#repo-openclaw--openclaw) | [Automation](../topics/automation.md#repo-openclaw--openclaw) | [Agent Skills](../topics/agent-skills.md#repo-openclaw--openclaw) | [Local Models](../topics/local-models.md#repo-openclaw--openclaw) | [Cross Device](../topics/cross-device.md#repo-openclaw--openclaw) | [Local First](../topics/local-first.md#repo-openclaw--openclaw) | [Open Source](../topics/open-source.md#repo-openclaw--openclaw)
+- **Kind:** Application
+- **Interfaces:** CLI, TUI, Web, Desktop, Mobile
+- **Ecosystems:** OpenClaw, Codex
+- **Best for:** Individuals operating an always-on personal assistant on their own devices; Users who want to interact with one assistant through messaging channels, voice, and a live canvas
+- **Languages:** TypeScript, Kotlin, Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 396,430
+
+**Key features**
+
+  - Connects a personal assistant to messaging channels including WhatsApp, Telegram, Slack, Discord, and Signal
+  - Uses a local-first gateway as the control plane for sessions, channels, tools, and events
+  - Verifies model access and sets up the workspace and gateway during onboarding
 
 <a id="repo-patchy631--ai-engineering-hub"></a>
 
@@ -349,18 +651,41 @@ A collection of practical AI tutorials and example projects covering retrieval, 
 - **Topics:** [Learning](../topics/learning.md#repo-patchy631--ai-engineering-hub) | [Tutorials](../topics/tutorials.md#repo-patchy631--ai-engineering-hub) | [LLMs](../topics/llms.md#repo-patchy631--ai-engineering-hub) | [AI Agents](../topics/ai-agents.md#repo-patchy631--ai-engineering-hub) | [MCP](../topics/mcp.md#repo-patchy631--ai-engineering-hub) | [Local Models](../topics/local-models.md#repo-patchy631--ai-engineering-hub) | [Machine Learning](../topics/machine-learning.md#repo-patchy631--ai-engineering-hub)
 - **Kind:** Guide
 - **Interfaces:** None established
-- **Ecosystems:** Ollama
+- **Ecosystems:** Ollama, Cursor
 - **Best for:** Developers learning by adapting runnable examples
 - **Languages:** Python, Jupyter Notebook
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 42,366
+- **GitHub stars:** 42,462
 
 **Key features**
 
   - Browse projects by difficulty
   - Study retrieval with LlamaIndex and Ollama
   - Explore fine-tuning and MCP examples
+
+<a id="repo-sipeed--picoclaw"></a>
+
+## [PicoClaw](https://github.com/sipeed/picoclaw)
+
+A Go-based AI-agent application distributed as a small cross-architecture binary, with a command-line interface, browser-based launcher, chat gateway, MCP tools, skills, schedules, and configurable LLM providers.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-sipeed--picoclaw)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-sipeed--picoclaw) | [Agent Skills](../topics/agent-skills.md#repo-sipeed--picoclaw) | [Automation](../topics/automation.md#repo-sipeed--picoclaw) | [MCP](../topics/mcp.md#repo-sipeed--picoclaw) | [Multimodal](../topics/multimodal.md#repo-sipeed--picoclaw) | [Model Routing](../topics/model-routing.md#repo-sipeed--picoclaw) | [Local Models](../topics/local-models.md#repo-sipeed--picoclaw) | [Multi Provider](../topics/multi-provider.md#repo-sipeed--picoclaw) | [Self Hosted](../topics/self-hosted.md#repo-sipeed--picoclaw)
+- **Kind:** Application
+- **Interfaces:** CLI, Web
+- **Ecosystems:** Ollama
+- **Best for:** Running an AI assistant on resource-constrained Linux, ARM, RISC-V, MIPS, or x86 hardware; Self-hosted personal automation that needs MCP tools, skills, schedules, or chat-channel access
+- **Languages:** Go, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 30,218
+
+**Key features**
+
+  - Single-binary deployment for several CPU architectures
+  - CLI, interactive mode, and a browser-based WebUI launcher
+  - Native MCP server configuration and management commands
 
 <a id="repo-stackblitz-labs--bolt.diy"></a>
 
@@ -369,7 +694,7 @@ A collection of practical AI tutorials and example projects covering retrieval, 
 An open-source, self-hostable version of Bolt.new for AI-assisted web development, with selectable cloud and local model providers plus browser, Docker, and Electron desktop deployment paths.
 
 - **Category:** [Coding Agents](../categories/coding-agents.md#repo-stackblitz-labs--bolt.diy)
-- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-stackblitz-labs--bolt.diy) | [Agent Development Environments](../topics/agent-development-environments.md#repo-stackblitz-labs--bolt.diy) | [Code Generation](../topics/code-generation.md#repo-stackblitz-labs--bolt.diy) | [Multi Provider](../topics/multi-provider.md#repo-stackblitz-labs--bolt.diy) | [Local Models](../topics/local-models.md#repo-stackblitz-labs--bolt.diy) | [Self Hosted](../topics/self-hosted.md#repo-stackblitz-labs--bolt.diy)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-stackblitz-labs--bolt.diy) | [MCP](../topics/mcp.md#repo-stackblitz-labs--bolt.diy) | [Codebase Search](../topics/codebase-search.md#repo-stackblitz-labs--bolt.diy) | [Git](../topics/git.md#repo-stackblitz-labs--bolt.diy) | [Agent Development Environments](../topics/agent-development-environments.md#repo-stackblitz-labs--bolt.diy) | [Code Generation](../topics/code-generation.md#repo-stackblitz-labs--bolt.diy) | [Multi Provider](../topics/multi-provider.md#repo-stackblitz-labs--bolt.diy) | [Local Models](../topics/local-models.md#repo-stackblitz-labs--bolt.diy) | [Self Hosted](../topics/self-hosted.md#repo-stackblitz-labs--bolt.diy)
 - **Kind:** Application
 - **Interfaces:** Web, Desktop
 - **Ecosystems:** Ollama, Vercel AI SDK
@@ -377,11 +702,11 @@ An open-source, self-hostable version of Bolt.new for AI-assisted web developmen
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 20,117
+- **GitHub stars:** 20,220
 
 **Key features**
 
-  - Supports more than 22 documented cloud and local model providers through the Vercel AI SDK
+  - Supports 22+ documented cloud and local model providers through the Vercel AI SDK
   - Provides web, Docker, and Electron desktop deployment options
   - Includes settings for cloud keys, Ollama, LM Studio, and OpenAI-compatible base URLs
 
@@ -394,16 +719,154 @@ An AI memory and context platform repository containing a hosted API, client int
 - **Category:** [Context and Memory](../categories/context-and-memory.md#repo-supermemoryai--supermemory)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-supermemoryai--supermemory) | [Agent Memory](../topics/agent-memory.md#repo-supermemoryai--supermemory) | [LLMs](../topics/llms.md#repo-supermemoryai--supermemory) | [MCP](../topics/mcp.md#repo-supermemoryai--supermemory) | [Search](../topics/search.md#repo-supermemoryai--supermemory) | [Self Hosted](../topics/self-hosted.md#repo-supermemoryai--supermemory) | [Local Models](../topics/local-models.md#repo-supermemoryai--supermemory) | [Open Source](../topics/open-source.md#repo-supermemoryai--supermemory)
 - **Kind:** Service
-- **Interfaces:** CLI, Agent integration, API
-- **Ecosystems:** Claude Code, Codex, OpenCode, Cursor, OpenClaw, Hermes Agent, Ollama
+- **Interfaces:** SDK, CLI, Agent integration, API
+- **Ecosystems:** Vercel AI SDK, LangChain, LangGraph, Claude Code, Codex, OpenCode, Cursor, OpenClaw, Hermes Agent, Ollama
 - **Best for:** AI-product developers adding persistent user context and retrieval to agents or applications; Users who want an MCP-connected memory layer or a local deployment with compatible models
 - **Languages:** TypeScript, Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 31,686
+- **GitHub stars:** 32,246
 
 **Key features**
 
   - Extracts facts from conversations and maintains user profiles over time
   - Hybrid search combines document retrieval with stored memories
   - Processes text, files, images, videos, and code for searchable context
+
+<a id="repo-tinyhumansai--openhuman"></a>
+
+## [OpenHuman](https://github.com/tinyhumansai/openhuman)
+
+An early-beta agent harness for desktop, terminal, headless, and embedded Rust use, with persistent memory, workflow graphs, tools, and integrations.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-tinyhumansai--openhuman)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-tinyhumansai--openhuman) | [Local Models](../topics/local-models.md#repo-tinyhumansai--openhuman) | [Multi Provider](../topics/multi-provider.md#repo-tinyhumansai--openhuman) | [Agent Harnesses](../topics/agent-harnesses.md#repo-tinyhumansai--openhuman) | [Agent Memory](../topics/agent-memory.md#repo-tinyhumansai--openhuman) | [Agent Orchestration](../topics/agent-orchestration.md#repo-tinyhumansai--openhuman) | [Multi Agent](../topics/multi-agent.md#repo-tinyhumansai--openhuman) | [LLMs](../topics/llms.md#repo-tinyhumansai--openhuman) | [MCP](../topics/mcp.md#repo-tinyhumansai--openhuman) | [Local First](../topics/local-first.md#repo-tinyhumansai--openhuman) | [Automation](../topics/automation.md#repo-tinyhumansai--openhuman)
+- **Kind:** Application
+- **Interfaces:** TUI, Desktop, SDK, API
+- **Ecosystems:** Ollama
+- **Best for:** Individuals who want a local desktop agent with durable personal context; Users who want to review agent-proposed workflows and multi-agent runs
+- **Languages:** Rust, TypeScript, JavaScript
+- **License:** GPL-3.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 43,231
+
+**Key features**
+
+  - Recalls relevant context from files, repositories, feeds, and apps through a configurable memory engine
+  - Embeds a Rust agent runtime directly in an application without a separate daemon
+  - Runs durable workflow graphs with cron, event, or manual triggers and approval steps
+
+<a id="repo-topoteretes--cognee"></a>
+
+## [Cognee](https://github.com/topoteretes/cognee)
+
+An open-source AI-memory platform that ingests data into a self-hosted knowledge graph and combines graph and vector retrieval for persistent agent context.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-topoteretes--cognee)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-topoteretes--cognee) | [Local Models](../topics/local-models.md#repo-topoteretes--cognee) | [Agent Memory](../topics/agent-memory.md#repo-topoteretes--cognee) | [Agent Skills](../topics/agent-skills.md#repo-topoteretes--cognee) | [LLMs](../topics/llms.md#repo-topoteretes--cognee) | [Search](../topics/search.md#repo-topoteretes--cognee) | [Self Hosted](../topics/self-hosted.md#repo-topoteretes--cognee) | [MCP](../topics/mcp.md#repo-topoteretes--cognee) | [Codebase Indexing](../topics/codebase-indexing.md#repo-topoteretes--cognee) | [Open Source](../topics/open-source.md#repo-topoteretes--cognee)
+- **Kind:** Framework
+- **Interfaces:** CLI, Web, Agent integration, SDK, API
+- **Ecosystems:** Claude Code, OpenClaw, Codex, Ollama
+- **Best for:** Adding long-term memory and retrieval to AI agents; Self-hosting an agent knowledge layer with a Python API, CLI, or MCP service
+- **Languages:** Python, TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 34,080
+
+**Key features**
+
+  - Ingests data and builds an evolving knowledge graph with vector embeddings
+  - Provides remember, recall, forget, and improve operations for persistent and session memory
+  - Routes retrieval across graph, vector, and session-memory search strategies
+
+<a id="repo-ultraworkers--claw-code"></a>
+
+## [Claw Code](https://github.com/ultraworkers/claw-code)
+
+A build-from-source Rust implementation of the claw CLI agent harness, explicitly maintained as an agent-managed public exhibit rather than a serious production project.
+
+- **Category:** [Coding Agents](../categories/coding-agents.md#repo-ultraworkers--claw-code)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-ultraworkers--claw-code) | [Local Models](../topics/local-models.md#repo-ultraworkers--claw-code) | [Agent Harnesses](../topics/agent-harnesses.md#repo-ultraworkers--claw-code) | [LLMs](../topics/llms.md#repo-ultraworkers--claw-code) | [Multi Provider](../topics/multi-provider.md#repo-ultraworkers--claw-code) | [MCP](../topics/mcp.md#repo-ultraworkers--claw-code) | [Containers](../topics/containers.md#repo-ultraworkers--claw-code) | [Developer Productivity](../topics/developer-productivity.md#repo-ultraworkers--claw-code) | [Open Source](../topics/open-source.md#repo-ultraworkers--claw-code)
+- **Kind:** Application
+- **Interfaces:** CLI, API
+- **Ecosystems:** Ollama
+- **Best for:** Inspecting an agent-managed Rust CLI harness and its implementation; Experimenting with prompt, interactive-session, provider, plugin, and RAG workflows
+- **Languages:** Rust, Python
+- **License:** MIT
+- **Lifecycle:** Experimental
+- **GitHub stars:** 194,307
+
+**Key features**
+
+  - Builds a claw command-line binary for one-shot prompts and interactive sessions
+  - Provides doctor and status commands for configuration and health checks
+  - Supports Anthropic and OpenAI-compatible provider configuration
+
+<a id="repo-walidboulanouar--freefall"></a>
+
+## [Freefall](https://github.com/walidboulanouar/freefall)
+
+A voice-controlled desktop agent that uses screen context to plan and perform mouse and keyboard actions with hosted or local models.
+
+- **Category:** [Automation and Tools](../categories/automation-and-tools.md#repo-walidboulanouar--freefall)
+- **Topics:** [MCP](../topics/mcp.md#repo-walidboulanouar--freefall) | [Computer Use](../topics/computer-use.md#repo-walidboulanouar--freefall) | [Voice Control](../topics/voice-control.md#repo-walidboulanouar--freefall) | [Multimodal](../topics/multimodal.md#repo-walidboulanouar--freefall) | [Multi Provider](../topics/multi-provider.md#repo-walidboulanouar--freefall) | [Local Models](../topics/local-models.md#repo-walidboulanouar--freefall) | [AI Agents](../topics/ai-agents.md#repo-walidboulanouar--freefall)
+- **Kind:** Application
+- **Interfaces:** Agent integration, API, Desktop, CLI
+- **Ecosystems:** Claude Code, Cursor, Ollama, Codex
+- **Best for:** People directing desktop tasks by voice while retaining the ability to interrupt execution
+- **Languages:** Python, Rust, Swift
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 31,977
+
+**Key features**
+
+  - Exposes screen observation and task control through an MCP server over stdio or authenticated HTTP.
+  - Stream voice and screen context to a selected model
+  - Limit visual context to one application in private mode
+
+<a id="repo-zeroclaw-labs--zeroclaw"></a>
+
+## [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw)
+
+A self-hosted Rust agent runtime for operating a personal AI assistant through chat channels, a CLI, a gateway, and an optional web dashboard.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-zeroclaw-labs--zeroclaw)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-zeroclaw-labs--zeroclaw) | [MCP](../topics/mcp.md#repo-zeroclaw-labs--zeroclaw) | [Local Models](../topics/local-models.md#repo-zeroclaw-labs--zeroclaw) | [Model Routing](../topics/model-routing.md#repo-zeroclaw-labs--zeroclaw) | [Agent Protocols](../topics/agent-protocols.md#repo-zeroclaw-labs--zeroclaw) | [Sandboxing](../topics/sandboxing.md#repo-zeroclaw-labs--zeroclaw) | [Agent Harnesses](../topics/agent-harnesses.md#repo-zeroclaw-labs--zeroclaw) | [Automation](../topics/automation.md#repo-zeroclaw-labs--zeroclaw) | [Multi Provider](../topics/multi-provider.md#repo-zeroclaw-labs--zeroclaw) | [Tool Use](../topics/tool-use.md#repo-zeroclaw-labs--zeroclaw) | [Security](../topics/security.md#repo-zeroclaw-labs--zeroclaw) | [Self Hosted](../topics/self-hosted.md#repo-zeroclaw-labs--zeroclaw)
+- **Kind:** Application
+- **Interfaces:** IDE, Desktop, CLI, Web, Agent integration, API
+- **Ecosystems:** Codex, Ollama
+- **Best for:** Running a configurable personal agent on your own machine and workspace; Connecting one agent to multiple messaging channels, tools, and model providers
+- **Languages:** Rust, TypeScript
+- **License:** MIT OR Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 33,821
+
+**Key features**
+
+  - Supports ACP editor sessions and includes a Tauri desktop tray app in the source tree.
+  - Pluggable LLM providers, including Anthropic, OpenAI, Ollama, and compatible endpoints
+  - More than 30 configurable channel adapters, including CLI, email, webhooks, and chat platforms
+
+<a id="repo-zipstack--unstract"></a>
+
+## [Unstract](https://github.com/Zipstack/unstract)
+
+A self-hostable LLM document-processing platform that turns documents into structured JSON through natural-language extraction prompts, APIs, and ETL workflows.
+
+- **Category:** [Document and Media](../categories/document-and-media.md#repo-zipstack--unstract)
+- **Topics:** [Document Processing](../topics/document-processing.md#repo-zipstack--unstract) | [Multi Provider](../topics/multi-provider.md#repo-zipstack--unstract) | [Local Models](../topics/local-models.md#repo-zipstack--unstract) | [LLMs](../topics/llms.md#repo-zipstack--unstract) | [Automation](../topics/automation.md#repo-zipstack--unstract) | [API Development](../topics/api-development.md#repo-zipstack--unstract) | [Data Processing](../topics/data-processing.md#repo-zipstack--unstract) | [MCP](../topics/mcp.md#repo-zipstack--unstract) | [Self Hosted](../topics/self-hosted.md#repo-zipstack--unstract)
+- **Kind:** Application
+- **Interfaces:** Web, Agent integration, API
+- **Ecosystems:** Ollama
+- **Best for:** Building document-extraction APIs without writing a custom LLM pipeline; Automating ingestion of business documents into data warehouses or other systems
+- **Languages:** Python, TypeScript
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 7,516
+
+**Key features**
+
+  - Prompt Studio for defining extraction schemas in natural language
+  - REST API deployments that accept documents and return JSON
+  - ETL pipelines for loading processed documents into downstream destinations

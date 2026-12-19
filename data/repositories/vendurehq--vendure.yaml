@@ -9,12 +9,18 @@ analysis:
       - "react"
     topics:
       - ecommerce
+      - mcp
       - payments
       - open-source
     use_cases:
       - "build-backend-services"
       - "build-web-applications"
   evidence:
+    - claim: Includes an optional MCP plugin alongside the commerce APIs.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/vendurehq/vendure/e5009d69f9062184eb7bafa1765b2c38997b71b8/packages/mcp-plugin/package.json
+      checked_at: 2026-12-19
+      confidence: high
     - { "claim": "Primary purpose for the backend-and-services category: A plugin-first headless commerce platform for B2B and other storefronts, built around a TypeScript GraphQL backend and React admin dashboard.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/vendurehq/vendure/e5009d69f9062184eb7bafa1765b2c38997b71b8/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: "Vendure is an open-source headless commerce platform for modeling catalogs, orders, pricing, promotions, and customers through a configurable backend that supports direct-to-consumer, B2B, marketplace, and omnichannel commerce."
       source_type: "repository-file"
@@ -42,19 +48,19 @@ import:
     default_branch: master
     description: Open-source headless commerce platform built with TypeScript, NestJS, React, and GraphQL
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1559
+    forks: 1588
     homepage: https://www.vendure.io
     latest_release:
-      tag: v3.8.2
-      published_at: 2026-11-12T14:21:54Z
-      url: https://github.com/vendurehq/vendure/releases/tag/v3.8.2
+      tag: v3.9.0
+      url: https://github.com/vendurehq/vendure/releases/tag/v3.9.0
+      published_at: 2026-12-18T11:00:59Z
     license_spdx: NOASSERTION
-    open_issues: 220
+    open_issues: 239
     primary_language: TypeScript
-    pushed_at: 2026-11-22T12:01:32Z
-    stars: 8611
+    pushed_at: 2026-12-19T10:03:06Z
+    stars: 8662
     topics:
       - ecommerce
       - ecommerce-api
@@ -69,7 +75,7 @@ import:
       - nodejs-ecommerce
       - react
       - shopping-cart
-    updated_at: 2026-11-22T04:23:41Z
+    updated_at: 2026-12-18T21:13:06Z
   sources:
     - observed_at: 2025-01-02T21:58:54Z
       relation: starred

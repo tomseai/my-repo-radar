@@ -15,7 +15,9 @@ classification:
     - mcp
     - documentation
     - developer-productivity
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - openclaw
 project:
   name: last30days
   kind: skill-or-plugin
@@ -57,8 +59,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v4.6.0
-  latest_release_at: "2026-11-22"
+  latest_release: v5.0.1
+  latest_release_at: 2026-12-18
 strengths:
   - Combines multiple independent sources into one scored and cited brief
   - Offers several agent-host installation paths instead of only a standalone script
@@ -75,4 +77,4 @@ sources:
   - https://raw.githubusercontent.com/mvanhorn/last30days-skill/64b1f006f800640022ce07f51de5ce56aad34b76/mcp/go.mod
   - https://raw.githubusercontent.com/mvanhorn/last30days-skill/64b1f006f800640022ce07f51de5ce56aad34b76/docs/how-search-works.md
   - https://github.com/mvanhorn/last30days-skill/releases.atom
-  - https://github.com/mvanhorn/last30days-skill/releases/tag/v4.6.0
+  - https://github.com/mvanhorn/last30days-skill/releases/tag/v5.0.1

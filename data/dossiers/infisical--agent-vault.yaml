@@ -17,7 +17,12 @@ classification:
     - self-hosted
     - containers
     - observability
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
+    - cursor
+    - hermes-agent
+    - openclaw
 project:
   name: Agent Vault
   kind: service
@@ -40,6 +45,7 @@ usage:
     - web
     - sdk
     - api
+    - agent-integration
   installation:
     - install script for macOS and Linux
     - Docker image
@@ -60,7 +66,7 @@ technology:
 license:
   spdx: MIT
   name: MIT Expat License
-  notes: Repository content outside any ee/ directory is MIT; any ee/ directory is governed by its own license.
+  notes: MIT applies outside ee/ directories and third-party components, which retain their own licenses.
 
 status:
   lifecycle: experimental
@@ -76,11 +82,16 @@ strengths:
 caveats:
   - The maintainers no longer recommend the standalone project for new setups; they direct users to Agent Vault in Infisical
   - Its security model requires deployment on a separate host from agents and keeping the credential-injecting proxy private
-  - The convenient vault run wrapper is explicitly not a sandbox; a child process can bypass its proxy settings
+  - Agent-specific setup can install skills or persist proxy settings. The run wrapper is not a sandbox and processes can bypass proxy settings
   - MITM proxy operation requires managing the Agent Vault CA trust chain in agent environments
   - Enterprise code, if present under ee/, is not licensed under the repository's MIT terms
 
 sources:
+  - https://raw.githubusercontent.com/Infisical/agent-vault/16ec8d5a5db38be9d2c77fe9c19c7fd7125246ba/docs/quickstart/claude-code.mdx
+  - https://raw.githubusercontent.com/Infisical/agent-vault/16ec8d5a5db38be9d2c77fe9c19c7fd7125246ba/docs/quickstart/codex.mdx
+  - https://raw.githubusercontent.com/Infisical/agent-vault/16ec8d5a5db38be9d2c77fe9c19c7fd7125246ba/docs/quickstart/cursor.mdx
+  - https://raw.githubusercontent.com/Infisical/agent-vault/16ec8d5a5db38be9d2c77fe9c19c7fd7125246ba/docs/quickstart/hermes-agent.mdx
+  - https://raw.githubusercontent.com/Infisical/agent-vault/16ec8d5a5db38be9d2c77fe9c19c7fd7125246ba/docs/quickstart/openclaw.mdx
   - https://raw.githubusercontent.com/Infisical/agent-vault/16ec8d5a5db38be9d2c77fe9c19c7fd7125246ba/README.md
   - https://raw.githubusercontent.com/Infisical/agent-vault/16ec8d5a5db38be9d2c77fe9c19c7fd7125246ba/LICENSE
   - https://raw.githubusercontent.com/Infisical/agent-vault/16ec8d5a5db38be9d2c77fe9c19c7fd7125246ba/docs/installation.mdx

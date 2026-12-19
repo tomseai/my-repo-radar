@@ -58,8 +58,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: 1.147.0
-  latest_release_at: 2026-11-18
+  latest_release: 1.151.1
+  latest_release_at: 2026-12-19
 
 strengths:
   - Covers the core edit-build-debug workflow in a single extensible editor
@@ -76,5 +76,5 @@ sources:
   - https://raw.githubusercontent.com/microsoft/vscode/aeda48593263735daaaf7b85b5f77c3d7ff4a48a/LICENSE.txt
   - https://raw.githubusercontent.com/microsoft/vscode/aeda48593263735daaaf7b85b5f77c3d7ff4a48a/package.json
   - https://github.com/microsoft/vscode/releases.atom
-  - https://github.com/microsoft/vscode/releases/tag/1.147.0
   - https://github.com/microsoft/vscode/commit/aeda48593263735daaaf7b85b5f77c3d7ff4a48a
+  - https://github.com/microsoft/vscode/releases/tag/1.151.1

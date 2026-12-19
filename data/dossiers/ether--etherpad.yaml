@@ -50,8 +50,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v3.3.21
-  latest_release_at: 2026-11-20
+  latest_release: v3.3.28
+  latest_release_at: 2026-12-18
 strengths:
   - Mature collaborative editing with self-hosting and extensive plugin support
   - Keeps full revision history and does not require telemetry
@@ -62,4 +62,4 @@ sources:
   - https://raw.githubusercontent.com/ether/etherpad/63c417d4f93799bc22228f9028ed8835a9e1ad48/README.md
   - https://raw.githubusercontent.com/ether/etherpad/63c417d4f93799bc22228f9028ed8835a9e1ad48/LICENSE
   - https://github.com/ether/etherpad/releases.atom
-  - https://github.com/ether/etherpad/releases/tag/v3.3.21
+  - https://github.com/ether/etherpad/releases/tag/v3.3.28

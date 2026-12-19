@@ -49,8 +49,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v4.1.0
-  latest_release_at: "2026-11-11"
+  latest_release: v4.3.0
+  latest_release_at: 2026-12-13
 strengths:
   - Combines downloads, playlists, subtitles, range selection, and compression in one GUI
   - Offers several native distribution channels across Windows, Linux, and macOS
@@ -66,4 +66,4 @@ sources:
   - https://raw.githubusercontent.com/aandrew-me/ytDownloader/6653f719c8fae81fefa8fa9a1c78bcf3d5f1f532/LICENSE
   - https://raw.githubusercontent.com/aandrew-me/ytDownloader/6653f719c8fae81fefa8fa9a1c78bcf3d5f1f532/.github/workflows/main.yml
   - https://github.com/aandrew-me/ytDownloader/releases.atom
-  - https://github.com/aandrew-me/ytDownloader/releases/tag/v4.1.0
+  - https://github.com/aandrew-me/ytDownloader/releases/tag/v4.3.0

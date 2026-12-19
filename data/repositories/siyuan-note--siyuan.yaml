@@ -42,21 +42,20 @@ import:
     default_branch: master
     description: An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 3130
+    forks: 3169
     homepage: https://b3log.org/siyuan
     latest_release:
-      tag: v3.8.11
-      published_at: 2026-11-19T15:00:54Z
-      url: https://github.com/siyuan-note/siyuan/releases/tag/v3.8.11
+      tag: v3.9.0
+      url: https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0
+      published_at: 2026-12-10T02:52:48Z
     license_spdx: AGPL-3.0
-    open_issues: 6
+    open_issues: 7
     primary_language: TypeScript
-    pushed_at: 2026-11-22T11:52:13Z
-    stars: 47338
+    pushed_at: 2026-12-19T09:49:03Z
+    stars: 47743
     topics:
-      - agentic-ai
       - ai-agent
       - knowledge-base
       - local-first
@@ -67,7 +66,7 @@ import:
       - self-hosted
       - siyuan
       - workspace
-    updated_at: 2026-11-22T10:51:21Z
+    updated_at: 2026-12-19T10:04:18Z
   sources:
     - observed_at: 2026-07-19T14:57:58Z
       relation: starred

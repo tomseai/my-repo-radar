@@ -15,7 +15,14 @@ classification:
     - policy-enforcement
     - security
   ecosystems:
+    - claude-code
     - codex
+    - gemini-cli
+    - github-copilot
+    - cursor
+    - hermes-agent
+    - opencode
+    - pi
 project:
   name: Destructive Command Guard (dcg)
   kind: application
@@ -51,13 +58,14 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.17.0
-  latest_release_at: 2026-11-21
+  latest_release: v0.18.1
+  latest_release_at: 2026-12-06
 strengths:
   - Blocks commands before execution instead of only reporting risks afterward
   - Covers agent hooks, direct CLI use, and CI-oriented scanning
   - Provides explicit rule explanations and scoped configuration mechanisms
 caveats:
+  - Codex requires CLI 0.125.0 or later. Pi integration uses a separate extension recipe.
   - The custom rider makes the project unsuitable where its Restricted-Party terms apply
   - Scanning coverage depends on the configured checks and supported command formats.
   - Malformed hook input is allowed with an audit warning by default unless fail-closed mode is configured
@@ -66,4 +74,4 @@ sources:
   - https://raw.githubusercontent.com/Dicklesworthstone/destructive_command_guard/3459216e9f8893be0909933756619e677289a167/LICENSE
   - https://raw.githubusercontent.com/Dicklesworthstone/destructive_command_guard/3459216e9f8893be0909933756619e677289a167/docs/configuration.md
   - https://github.com/Dicklesworthstone/destructive_command_guard/releases.atom
-  - https://github.com/Dicklesworthstone/destructive_command_guard/releases/tag/v0.17.0
+  - https://github.com/Dicklesworthstone/destructive_command_guard/releases/tag/v0.18.1

@@ -19,6 +19,9 @@ classification:
     - local-models
     - open-source
   ecosystems:
+    - vercel-ai-sdk
+    - langchain
+    - langgraph
     - claude-code
     - codex
     - opencode
@@ -46,6 +49,7 @@ key_features:
 
 usage:
   interfaces:
+    - sdk
     - cli
     - agent-integration
     - api

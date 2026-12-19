@@ -39,6 +39,7 @@ usage:
     - cli
     - web
     - ide
+    - sdk
   installation:
     - official Windows PowerShell installer
     - official Linux and macOS shell installer
@@ -62,8 +63,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v17.0.0
-  latest_release_at: 2026-11-18
+  latest_release: v17.0.2
+  latest_release_at: 2026-12-16
 
 strengths:
   - A single code definition connects local development, observability, and deployment
@@ -80,4 +81,4 @@ sources:
   - https://raw.githubusercontent.com/microsoft/aspire/2183e1634278e3701b95cbd6099c5de8edef77e0/LICENSE.TXT
   - https://raw.githubusercontent.com/microsoft/aspire/2183e1634278e3701b95cbd6099c5de8edef77e0/extension/package.json
   - https://github.com/microsoft/aspire/releases.atom
-  - https://github.com/microsoft/aspire/releases/tag/v17.0.0
+  - https://github.com/microsoft/aspire/releases/tag/v17.0.2

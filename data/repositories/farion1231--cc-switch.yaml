@@ -6,6 +6,7 @@ analysis:
     state: confirmed
     topics:
       - multi-provider
+      - llm-gateways
       - model-routing
       - mcp
       - agent-skills
@@ -51,16 +52,19 @@ import:
     default_branch: main
     description: "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io"
     disabled: false
-    fetched_at: 2026-12-12T09:05:32.297Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 10452
+    forks: 10544
     homepage: https://ccswitch.io
-    latest_release: null
+    latest_release:
+      tag: v4.0.58
+      url: https://github.com/farion1231/cc-switch/releases/tag/v4.0.58
+      published_at: 2026-12-18T14:45:53Z
     license_spdx: MIT
-    open_issues: 742
+    open_issues: 818
     primary_language: Rust
-    pushed_at: 2026-12-12T08:13:04Z
-    stars: 160634
+    pushed_at: 2026-12-19T01:32:27Z
+    stars: 162482
     topics:
       - ai-tools
       - claude-code
@@ -81,13 +85,13 @@ import:
       - skills-management
       - tauri
       - wsl-support
-    updated_at: 2026-12-12T09:04:31Z
+    updated_at: 2026-12-19T10:08:37Z
   sources:
     - observed_at: 2026-12-04T23:37:15Z
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: imported
+  state: refreshed
 repository:
   aliases: []
   github_node_id: R_kgDOPYG9FA

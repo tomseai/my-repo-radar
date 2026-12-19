@@ -10,6 +10,7 @@ classification:
   primary_category: "developer-tooling"
   topics:
     - visualization
+    - mcp
     - documentation
     - developer-productivity
   ecosystems: []
@@ -26,6 +27,8 @@ key_features:
   - CLI preview and editor extension
 usage:
   interfaces:
+    - agent-integration
+    - sdk
     - cli
     - web
     - ide
@@ -41,8 +44,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.61.0
-  latest_release_at: 2026-11-14
+  latest_release: v1.62.0
+  latest_release_at: 2026-12-16
 strengths:
   - Architecture models and diagrams can be maintained alongside code
   - Custom notation and nesting support varied architecture models
@@ -50,7 +53,9 @@ caveats:
   - Teams must learn and maintain a separate modeling language.
   - The repository is a monorepo; the release shown matches the primary likec4 package.
 sources:
+  - https://raw.githubusercontent.com/likec4/likec4/f3362dac2ba35f36a89df05d22a786fd9aa90706/CHANGELOG.md
   - https://raw.githubusercontent.com/likec4/likec4/f3362dac2ba35f36a89df05d22a786fd9aa90706/README.md
   - https://raw.githubusercontent.com/likec4/likec4/f3362dac2ba35f36a89df05d22a786fd9aa90706/LICENSE
   - https://raw.githubusercontent.com/likec4/likec4/f3362dac2ba35f36a89df05d22a786fd9aa90706/packages/likec4/package.json
   - https://github.com/likec4/likec4/releases.atom
+  - https://github.com/likec4/likec4/releases/tag/v1.62.0

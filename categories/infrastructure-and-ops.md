@@ -2,30 +2,33 @@
 
 # Infrastructure and Ops
 
-[Back to the main catalog](../README.md) | **11 repositories**
+[Back to the main catalog](../README.md) | **12 repositories**
 
 ## Topics in this category
 
+- [Agent Skills](../topics/agent-skills.md) (2)
 - [AI Agents](../topics/ai-agents.md) (3)
 - [API Development](../topics/api-development.md) (2)
 - [Automation](../topics/automation.md) (6)
-- [Backend Development](../topics/backend-development.md) (1)
-- [Cloud](../topics/cloud.md) (6)
+- [Backend Development](../topics/backend-development.md) (2)
+- [Cloud](../topics/cloud.md) (7)
 - [Containers](../topics/containers.md) (5)
 - [Databases](../topics/databases.md) (1)
-- [Deployment](../topics/deployment.md) (5)
+- [Deployment](../topics/deployment.md) (6)
 - [Developer Productivity](../topics/developer-productivity.md) (3)
-- [DevOps](../topics/devops.md) (4)
+- [DevOps](../topics/devops.md) (5)
+- [Formal Verification](../topics/formal-verification.md) (1)
 - [Frontend Development](../topics/frontend-development.md) (1)
 - [LLMs](../topics/llms.md) (2)
 - [Local First](../topics/local-first.md) (1)
 - [Local Models](../topics/local-models.md) (2)
-- [MCP](../topics/mcp.md) (1)
-- [Observability](../topics/observability.md) (7)
+- [MCP](../topics/mcp.md) (4)
+- [Observability](../topics/observability.md) (8)
 - [Performance](../topics/performance.md) (1)
 - [Realtime](../topics/realtime.md) (1)
 - [Security](../topics/security.md) (1)
 - [Self Hosted](../topics/self-hosted.md) (6)
+- [Testing](../topics/testing.md) (2)
 - [Tracing](../topics/tracing.md) (2)
 - [Visualization](../topics/visualization.md) (1)
 
@@ -33,10 +36,10 @@
 
 ## [Alchemy](https://github.com/alchemy-run/alchemy)
 
-A TypeScript infrastructure-as-code framework built on Effect that combines cloud resources and application logic in one type-safe executable program.
+Alchemy is a TypeScript framework built on Effect that combines cloud infrastructure, verifiable domain models and AI processes.
 
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-alchemy-run--alchemy)
-- **Topics:** [Cloud](../topics/cloud.md#repo-alchemy-run--alchemy) | [Deployment](../topics/deployment.md#repo-alchemy-run--alchemy) | [DevOps](../topics/devops.md#repo-alchemy-run--alchemy) | [Automation](../topics/automation.md#repo-alchemy-run--alchemy) | [Developer Productivity](../topics/developer-productivity.md#repo-alchemy-run--alchemy)
+- **Topics:** [Cloud](../topics/cloud.md#repo-alchemy-run--alchemy) | [Deployment](../topics/deployment.md#repo-alchemy-run--alchemy) | [Formal Verification](../topics/formal-verification.md#repo-alchemy-run--alchemy) | [Testing](../topics/testing.md#repo-alchemy-run--alchemy) | [DevOps](../topics/devops.md#repo-alchemy-run--alchemy) | [Automation](../topics/automation.md#repo-alchemy-run--alchemy) | [Developer Productivity](../topics/developer-productivity.md#repo-alchemy-run--alchemy)
 - **Kind:** Framework
 - **Interfaces:** CLI, SDK
 - **Ecosystems:** None established
@@ -44,13 +47,13 @@ A TypeScript infrastructure-as-code framework built on Effect that combines clou
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Experimental
-- **GitHub stars:** 2,041
+- **GitHub stars:** 2,449
 
 **Key features**
 
-  - Models infrastructure resources and application logic in one Effect program
-  - Provides typed bindings, errors, planning, deployment, and local development
-  - Supports AWS services, Cloudflare resources, IAM, SDKs, and smoke tests
+  - Defines domain commands, events and rules alongside infrastructure in TypeScript
+  - Tests scenarios in memory and checks invariants with counterexample search
+  - Describes AI processes in terms of permitted queries and commands
 
 <a id="repo-betterdb-inc--monitor"></a>
 
@@ -59,15 +62,15 @@ A TypeScript infrastructure-as-code framework built on Effect that combines clou
 A self-hosted monitoring application for Valkey and Redis that presents real-time activity, slowlog analysis, audit trails, and database metrics.
 
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-betterdb-inc--monitor)
-- **Topics:** [Observability](../topics/observability.md#repo-betterdb-inc--monitor) | [Databases](../topics/databases.md#repo-betterdb-inc--monitor) | [Self Hosted](../topics/self-hosted.md#repo-betterdb-inc--monitor)
+- **Topics:** [Observability](../topics/observability.md#repo-betterdb-inc--monitor) | [MCP](../topics/mcp.md#repo-betterdb-inc--monitor) | [Databases](../topics/databases.md#repo-betterdb-inc--monitor) | [Self Hosted](../topics/self-hosted.md#repo-betterdb-inc--monitor)
 - **Kind:** Application
-- **Interfaces:** CLI, Web, API
+- **Interfaces:** CLI, Web, API, Agent integration
 - **Ecosystems:** None established
 - **Best for:** Operators who need a web interface for a Valkey or Redis instance; Teams that want either an interactive CLI setup or a Docker deployment
 - **Languages:** TypeScript, Python
 - **License:** MIT Expat outside separately licensed paths
 - **Lifecycle:** Active
-- **GitHub stars:** 1,308
+- **GitHub stars:** 2,008
 
 **Key features**
 
@@ -90,13 +93,36 @@ A Docker Compose starter template for assembling a self-hosted local-AI and low-
 - **Languages:** Python, YAML
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 3,789
+- **GitHub stars:** 3,792
 
 **Key features**
 
   - Combines Ollama, n8n, Open WebUI, Supabase, Qdrant, Neo4j, Flowise, SearXNG, Caddy, and Langfuse in one Compose configuration
   - Includes pre-built n8n RAG-agent workflows and instructions for connecting them to Open WebUI
   - Offers CPU, NVIDIA GPU, and AMD GPU Compose profiles for the Ollama service
+
+<a id="repo-encoredev--encore"></a>
+
+## [Encore](https://github.com/encoredev/encore)
+
+A Cloud SDK and CLI for declaring infrastructure in backend code, running it locally and optionally provisioning it in your own AWS or Google Cloud account.
+
+- **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-encoredev--encore)
+- **Topics:** [Backend Development](../topics/backend-development.md#repo-encoredev--encore) | [Cloud](../topics/cloud.md#repo-encoredev--encore) | [Deployment](../topics/deployment.md#repo-encoredev--encore) | [DevOps](../topics/devops.md#repo-encoredev--encore) | [Observability](../topics/observability.md#repo-encoredev--encore) | [Testing](../topics/testing.md#repo-encoredev--encore) | [MCP](../topics/mcp.md#repo-encoredev--encore) | [Agent Skills](../topics/agent-skills.md#repo-encoredev--encore)
+- **Kind:** Framework
+- **Interfaces:** CLI, Web, Agent integration, SDK
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Teams managing infrastructure for distributed backend services
+- **Languages:** Go, TypeScript, Python, Rust
+- **License:** MPL-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 12,861
+
+**Key features**
+
+  - Declare resources such as PostgreSQL, queues, Redis and object storage alongside application code
+  - Mix TypeScript, Go, Python and Rust services and keep existing HTTP frameworks
+  - Run local services and native test suites with isolated infrastructure for each test run
 
 <a id="repo-grafana--docker-otel-lgtm"></a>
 
@@ -105,15 +131,15 @@ A Docker Compose starter template for assembling a self-hosted local-AI and low-
 A single Docker image that runs an OpenTelemetry backend for local metrics, traces, logs, and profiles by bundling the OpenTelemetry Collector, Prometheus, Tempo, Loki, Pyroscope, and Grafana.
 
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-grafana--docker-otel-lgtm)
-- **Topics:** [Observability](../topics/observability.md#repo-grafana--docker-otel-lgtm) | [Tracing](../topics/tracing.md#repo-grafana--docker-otel-lgtm) | [Self Hosted](../topics/self-hosted.md#repo-grafana--docker-otel-lgtm) | [Containers](../topics/containers.md#repo-grafana--docker-otel-lgtm) | [DevOps](../topics/devops.md#repo-grafana--docker-otel-lgtm) | [MCP](../topics/mcp.md#repo-grafana--docker-otel-lgtm)
+- **Topics:** [Observability](../topics/observability.md#repo-grafana--docker-otel-lgtm) | [Tracing](../topics/tracing.md#repo-grafana--docker-otel-lgtm) | [Self Hosted](../topics/self-hosted.md#repo-grafana--docker-otel-lgtm) | [Containers](../topics/containers.md#repo-grafana--docker-otel-lgtm) | [DevOps](../topics/devops.md#repo-grafana--docker-otel-lgtm)
 - **Kind:** Service
-- **Interfaces:** Web, Agent integration, API
+- **Interfaces:** Web, API
 - **Ecosystems:** None established
 - **Best for:** Developers who need a local OpenTelemetry stack for demos, tests, or experimentation; Trying Grafana observability components without configuring each backend separately
 - **Languages:** Shell, Go
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 2,168
+- **GitHub stars:** 2,188
 
 **Key features**
 
@@ -128,15 +154,15 @@ A single Docker image that runs an OpenTelemetry backend for local metrics, trac
 An open-source, event-driven orchestration platform for declarative YAML workflows across data, AI, infrastructure, and process automation, with a web UI, APIs, scheduling, event triggers, and a plugin ecosystem.
 
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-kestra-io--kestra)
-- **Topics:** [Automation](../topics/automation.md#repo-kestra-io--kestra) | [DevOps](../topics/devops.md#repo-kestra-io--kestra) | [Cloud](../topics/cloud.md#repo-kestra-io--kestra) | [Self Hosted](../topics/self-hosted.md#repo-kestra-io--kestra) | [Deployment](../topics/deployment.md#repo-kestra-io--kestra) | [Containers](../topics/containers.md#repo-kestra-io--kestra) | [Observability](../topics/observability.md#repo-kestra-io--kestra)
+- **Topics:** [Automation](../topics/automation.md#repo-kestra-io--kestra) | [DevOps](../topics/devops.md#repo-kestra-io--kestra) | [Cloud](../topics/cloud.md#repo-kestra-io--kestra) | [Self Hosted](../topics/self-hosted.md#repo-kestra-io--kestra) | [Deployment](../topics/deployment.md#repo-kestra-io--kestra) | [Containers](../topics/containers.md#repo-kestra-io--kestra) | [Observability](../topics/observability.md#repo-kestra-io--kestra) | [MCP](../topics/mcp.md#repo-kestra-io--kestra)
 - **Kind:** Service
-- **Interfaces:** CLI, Web, API
+- **Interfaces:** CLI, Web, API, Agent integration
 - **Ecosystems:** None established
 - **Best for:** Teams operating scheduled or event-driven data, infrastructure, or AI workflows; Developers who want workflows defined as code but editable and observable in a UI
 - **Languages:** Java
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 30,310
+- **GitHub stars:** 30,551
 
 **Key features**
 
@@ -153,13 +179,13 @@ A multi-language, code-first toolchain for defining, running, observing, and dep
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-microsoft--aspire)
 - **Topics:** [Observability](../topics/observability.md#repo-microsoft--aspire) | [Deployment](../topics/deployment.md#repo-microsoft--aspire) | [Cloud](../topics/cloud.md#repo-microsoft--aspire) | [Containers](../topics/containers.md#repo-microsoft--aspire) | [Developer Productivity](../topics/developer-productivity.md#repo-microsoft--aspire)
 - **Kind:** Framework
-- **Interfaces:** CLI, Web, IDE
+- **Interfaces:** CLI, Web, IDE, SDK
 - **Ecosystems:** None established
 - **Best for:** Teams developing distributed applications with services and dependent resources; Workflows that need local orchestration and OpenTelemetry-based observability
 - **Languages:** C#, TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 6,445
+- **GitHub stars:** 6,497
 
 **Key features**
 
@@ -182,7 +208,7 @@ Docker Compose template for a self-hosted n8n environment with Ollama, Qdrant, a
 - **Languages:** YAML
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 15,383
+- **GitHub stars:** 15,447
 
 **Key features**
 
@@ -205,7 +231,7 @@ A hosted developer integration platform for building event-driven workflows with
 - **Languages:** JavaScript, TypeScript, Python, Go, Bash
 - **License:** Pipedream Source Available License Version 1.0
 - **Lifecycle:** Active
-- **GitHub stars:** 11,796
+- **GitHub stars:** 11,815
 
 **Key features**
 
@@ -228,7 +254,7 @@ A native Rust TUI network monitor for Windows that combines connection and bandw
 - **Languages:** Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 152
+- **GitHub stars:** 161
 
 **Key features**
 
@@ -243,7 +269,7 @@ A native Rust TUI network monitor for Windows that combines connection and bandw
 An open-source durable execution platform for TypeScript AI agents and workflows, available as a managed cloud service or a self-hosted deployment.
 
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-triggerdotdev--trigger.dev)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-triggerdotdev--trigger.dev) | [Automation](../topics/automation.md#repo-triggerdotdev--trigger.dev) | [Deployment](../topics/deployment.md#repo-triggerdotdev--trigger.dev) | [Cloud](../topics/cloud.md#repo-triggerdotdev--trigger.dev) | [Self Hosted](../topics/self-hosted.md#repo-triggerdotdev--trigger.dev) | [Observability](../topics/observability.md#repo-triggerdotdev--trigger.dev) | [Tracing](../topics/tracing.md#repo-triggerdotdev--trigger.dev) | [Realtime](../topics/realtime.md#repo-triggerdotdev--trigger.dev) | [API Development](../topics/api-development.md#repo-triggerdotdev--trigger.dev)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-triggerdotdev--trigger.dev) | [MCP](../topics/mcp.md#repo-triggerdotdev--trigger.dev) | [Automation](../topics/automation.md#repo-triggerdotdev--trigger.dev) | [Deployment](../topics/deployment.md#repo-triggerdotdev--trigger.dev) | [Cloud](../topics/cloud.md#repo-triggerdotdev--trigger.dev) | [Self Hosted](../topics/self-hosted.md#repo-triggerdotdev--trigger.dev) | [Observability](../topics/observability.md#repo-triggerdotdev--trigger.dev) | [Tracing](../topics/tracing.md#repo-triggerdotdev--trigger.dev) | [Realtime](../topics/realtime.md#repo-triggerdotdev--trigger.dev) | [API Development](../topics/api-development.md#repo-triggerdotdev--trigger.dev)
 - **Kind:** Service
 - **Interfaces:** CLI, Web, Agent integration, SDK
 - **Ecosystems:** Vercel AI SDK
@@ -251,7 +277,7 @@ An open-source durable execution platform for TypeScript AI agents and workflows
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 16,802
+- **GitHub stars:** 16,983
 
 **Key features**
 
@@ -266,18 +292,18 @@ An open-source durable execution platform for TypeScript AI agents and workflows
 A Vite-based SDK and deployment toolkit for building full-stack applications on Cloudflare Workers with resource provisioning and rollback support.
 
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-voidzero-dev--void)
-- **Topics:** [Deployment](../topics/deployment.md#repo-voidzero-dev--void) | [Cloud](../topics/cloud.md#repo-voidzero-dev--void) | [Backend Development](../topics/backend-development.md#repo-voidzero-dev--void) | [Frontend Development](../topics/frontend-development.md#repo-voidzero-dev--void) | [DevOps](../topics/devops.md#repo-voidzero-dev--void)
+- **Topics:** [Deployment](../topics/deployment.md#repo-voidzero-dev--void) | [Agent Skills](../topics/agent-skills.md#repo-voidzero-dev--void) | [Cloud](../topics/cloud.md#repo-voidzero-dev--void) | [Backend Development](../topics/backend-development.md#repo-voidzero-dev--void) | [Frontend Development](../topics/frontend-development.md#repo-voidzero-dev--void) | [DevOps](../topics/devops.md#repo-voidzero-dev--void)
 - **Kind:** Framework
-- **Interfaces:** CLI, SDK, Web
+- **Interfaces:** Agent integration, CLI, SDK, Web
 - **Ecosystems:** None established
 - **Best for:** Teams deploying typed web applications and managing shared Cloudflare environments
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 770
+- **GitHub stars:** 812
 
 **Key features**
 
+  - Links bundled skills for detected coding agents during project initialization.
   - Define file-based API routes
   - Provision resources and apply migrations
-  - Inspect logs and roll back deployments

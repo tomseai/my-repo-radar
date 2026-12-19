@@ -11,14 +11,13 @@ classification:
   topics:
     - chat-ui
     - realtime-collaboration
-    - local-first
     - realtime
   ecosystems: []
 project:
   name: Hazel Chat
   kind: application
   summary: >-
-    A team chat application with channels and direct messages, a Foldkit web interface, and real-time synchronization from Cloudflare Durable Objects into TanStack DB.
+    A team chat application with channels and direct messages, a web interface, and real-time synchronization from Cloudflare Durable Objects into TanStack DB.
   best_for:
     - Teams looking for an inspectable, real-time team chat application
     - Developers studying an Effect and Cloudflare Durable Objects application
@@ -32,6 +31,7 @@ usage:
   interfaces:
     - cli
     - web
+    - desktop
   installation:
     - source checkout with Bun and Docker
     - interactive setup and local Alchemy development stack
@@ -40,7 +40,7 @@ technology:
   languages:
     - TypeScript
   notable_components:
-    - Foldkit
+    - Tauri
     - Effect
     - Cloudflare Workers and Durable Objects
     - TanStack DB
@@ -63,6 +63,7 @@ strengths:
   - Groups message, channel, and organization state into separate Durable Objects
   - Documents local development and an interactive setup workflow
 caveats:
+  - The recorded version tracks the desktop app; the web client and backend share the repository.
   - Local development uses Bun, Docker, MinIO, and the Alchemy runtime.
   - Sign-in and integrations require the corresponding provider credentials when enabled.
   - The Functional Source License restricts competing use for its initial period before conversion to Apache-2.0.

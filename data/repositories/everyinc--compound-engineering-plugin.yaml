@@ -40,23 +40,23 @@ import:
     default_branch: main
     description: Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2065
+    forks: 2033
     homepage: https://every.to/compound-engineering
     latest_release:
-      tag: compound-engineering-v3.38.2
-      published_at: 2026-11-18T07:55:47Z
-      url: https://github.com/EveryInc/compound-engineering-plugin/releases/tag/compound-engineering-v3.38.2
+      tag: compound-engineering-v3.41.0
+      url: https://github.com/EveryInc/compound-engineering-plugin/releases/tag/compound-engineering-v3.41.0
+      published_at: 2026-12-15T15:00:45Z
     license_spdx: MIT
-    open_issues: 81
+    open_issues: 93
     primary_language: TypeScript
-    pushed_at: 2026-11-20T19:47:07Z
-    stars: 26185
+    pushed_at: 2026-12-18T05:29:18Z
+    stars: 26512
     topics:
       - compound
       - engineering
-    updated_at: 2026-11-22T09:59:44Z
+    updated_at: 2026-12-19T09:28:58Z
   sources:
     - observed_at: 2026-05-01T10:40:28Z
       relation: starred

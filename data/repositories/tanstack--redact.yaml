@@ -45,15 +45,15 @@ import:
     default_branch: main
     description: An alternative logical projection of React with 100% API compliancy but simpler implementation resulting in smaller bundle size and better performance.
     disabled: false
-    fetched_at: 2026-12-12T09:05:32.297Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
     forks: 32
     homepage: tanstack.com/redact
     latest_release: null
     license_spdx: MIT
-    open_issues: 77
+    open_issues: 78
     primary_language: TypeScript
-    pushed_at: 2026-12-05T14:00:21Z
+    pushed_at: 2026-12-18T14:53:48Z
     stars: 646
     topics: []
     updated_at: 2026-12-11T23:36:56Z
@@ -62,7 +62,7 @@ import:
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: imported
+  state: refreshed
 repository:
   aliases: []
   github_node_id: R_kgDOSHOh3A

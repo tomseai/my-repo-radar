@@ -2,9 +2,9 @@ schema_version: 3
 repository_id: github:pingdotgg/t3code
 research:
   state: complete
-  source_commit: 9f19a6ddf57d5d764c9d36eb58f07a4bb196ff05
-  bundle_collected_at: 2026-11-22T12:10:17.801Z
-  researched_at: 2026-11-22T12:24:03.838Z
+  source_commit: 6bd2189cd34d4b24867e490b548e183f9062a9aa
+  bundle_collected_at: 2026-12-19T10:18:49.414Z
+  researched_at: 2026-12-19T10:20:04.121Z
   confidence: high
 classification:
   primary_category: "agent-workspaces"
@@ -12,11 +12,16 @@ classification:
     - coding-agents
     - ai-agents
     - multi-provider
+    - cross-device
+    - remote-control
+    - worktrees
+    - agent-protocols
+    - mcp
   ecosystems:
     - claude-code
     - codex
     - opencode
-    - cursor
+    - pi
 project:
   name: T3 Code
   kind: application
@@ -25,7 +30,8 @@ project:
     - Developers who already use a supported coding-agent CLI and want one GUI
     - Trying several supported coding-agent providers without changing interfaces
 key_features:
-  - Runs Claude Code, Codex, Cursor, OpenCode, and other installed providers, including agents supporting ACP
+  - Runs Claude Code, Codex, Pi, OpenCode, and other installed providers, including agents supporting ACP
+  - Supports per-thread Git worktrees, diff review, pull requests, and connections to outside agents over MCP
   - Browser launch without a global install through npx t3@latest
   - Desktop distribution through GitHub Releases, winget, Homebrew Cask, and the Arch AUR
   - Separate web and Electron desktop applications in the TypeScript monorepo
@@ -36,6 +42,7 @@ usage:
     - web
     - desktop
     - mobile
+    - agent-integration
   installation:
     - npx t3@latest
     - Desktop release download
@@ -53,24 +60,24 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Permissive reuse, modification, distribution, sublicensing, and sale are allowed with notice inclusion; it is provided without warranty.
+  notes: MIT covers source code, not trademarks or trade dress. The project requires separate branding and clear unofficial status for public forks and redistributed builds.
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.1.11
-  latest_release_at: 2026-11-20
+  latest_release: v0.1.17
+  latest_release_at: 2026-12-19
 strengths:
-  - Provides one intentionally minimal interface across four named coding-agent providers
+  - Combines remote approvals and local Git review in one interface
   - Offers both no-install browser launch and native desktop distribution options
   - The MIT license permits broad reuse and modification
 caveats:
-  - The retained feed also includes newer nightlies
+  - Use the stable desktop release rather than nightly or mobile build tags.
   - A supported provider CLI must already be installed and authenticated before use
   - Available agent capabilities vary with the configured provider
 sources:
-  - https://raw.githubusercontent.com/pingdotgg/t3code/9f19a6ddf57d5d764c9d36eb58f07a4bb196ff05/README.md
-  - https://raw.githubusercontent.com/pingdotgg/t3code/9f19a6ddf57d5d764c9d36eb58f07a4bb196ff05/LICENSE
-  - https://raw.githubusercontent.com/pingdotgg/t3code/9f19a6ddf57d5d764c9d36eb58f07a4bb196ff05/package.json
-  - https://raw.githubusercontent.com/pingdotgg/t3code/9f19a6ddf57d5d764c9d36eb58f07a4bb196ff05/apps/desktop/package.json
+  - https://raw.githubusercontent.com/pingdotgg/t3code/6bd2189cd34d4b24867e490b548e183f9062a9aa/README.md
+  - https://raw.githubusercontent.com/pingdotgg/t3code/6bd2189cd34d4b24867e490b548e183f9062a9aa/LICENSE
+  - https://raw.githubusercontent.com/pingdotgg/t3code/6bd2189cd34d4b24867e490b548e183f9062a9aa/package.json
+  - https://raw.githubusercontent.com/pingdotgg/t3code/6bd2189cd34d4b24867e490b548e183f9062a9aa/apps/desktop/package.json
   - https://github.com/pingdotgg/t3code/releases.atom
-  - https://github.com/pingdotgg/t3code/releases/tag/v0.1.11
+  - https://github.com/pingdotgg/t3code/releases/tag/v0.1.17

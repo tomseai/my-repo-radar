@@ -2,7 +2,7 @@
 
 # Document and Media
 
-[Back to the main catalog](../README.md) | **10 repositories**
+[Back to the main catalog](../README.md) | **11 repositories**
 
 ## Topics in this category
 
@@ -13,14 +13,39 @@
 - [Document Processing](../topics/document-processing.md) (6)
 - [Generative UI](../topics/generative-ui.md) (1)
 - [LLMs](../topics/llms.md) (4)
-- [Local First](../topics/local-first.md) (1)
+- [Local First](../topics/local-first.md) (2)
+- [Local Models](../topics/local-models.md) (1)
 - [Machine Learning](../topics/machine-learning.md) (5)
 - [MCP](../topics/mcp.md) (3)
+- [Multi Provider](../topics/multi-provider.md) (1)
 - [Multimodal](../topics/multimodal.md) (4)
 - [Open Source](../topics/open-source.md) (6)
 - [Self Hosted](../topics/self-hosted.md) (1)
 - [Speech to Text](../topics/speech-to-text.md) (3)
-- [Web](../topics/web.md) (1)
+- [Web](../topics/web.md) (2)
+
+<a id="repo-addyosmani--recorder"></a>
+
+## [Record](https://github.com/addyosmani/recorder)
+
+A browser-hosted screen and camera recorder that captures a tab, window, or screen locally and downloads recordings as WEBM or optionally converted MP4.
+
+- **Category:** [Document and Media](../categories/document-and-media.md#repo-addyosmani--recorder)
+- **Topics:** [Web](../topics/web.md#repo-addyosmani--recorder) | [Local First](../topics/local-first.md#repo-addyosmani--recorder)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** None established
+- **Best for:** Creating screen-and-camera recordings in Chrome or Chromium; Recording scripted browser demonstrations without installing an application
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Unknown
+- **GitHub stars:** 534
+
+**Key features**
+
+  - Screen-only, screen-and-camera, and camera-only recording modes
+  - Tab, window, and full-screen capture options
+  - Picture-in-picture camera view with circular or square camera shapes
 
 <a id="repo-datalab-to--marker"></a>
 
@@ -37,19 +62,19 @@ A Python document-intelligence library and command-line converter that turns PDF
 - **Languages:** Python
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 41,016
+- **GitHub stars:** 41,292
 
 **Key features**
 
   - Converts PDF, image, PPTX, DOCX, XLSX, HTML, and EPUB inputs across languages
   - Preserves or formats tables, forms, equations, math, links, references, code blocks, and extracted images
-  - Provides CLI commands for individual files, directories, chunks, a Streamlit UI, and a small API server
+  - Includes single-file and batch CLI commands, an interactive browser viewer, a legacy Streamlit option and a small API server
 
 <a id="repo-datalab-to--surya"></a>
 
 ## [surya](https://github.com/datalab-to/surya)
 
-A Python-distributed multilingual document-understanding model suite for OCR, layout analysis and reading order, table recognition, text-line detection, and OCR-error detection on images and PDFs.
+A multilingual vision-language model with a Python client for OCR, layout analysis, reading order and table recognition in images and PDFs.
 
 - **Category:** [Document and Media](../categories/document-and-media.md#repo-datalab-to--surya)
 - **Topics:** [Document Processing](../topics/document-processing.md#repo-datalab-to--surya) | [Machine Learning](../topics/machine-learning.md#repo-datalab-to--surya) | [Multimodal](../topics/multimodal.md#repo-datalab-to--surya)
@@ -60,12 +85,12 @@ A Python-distributed multilingual document-understanding model suite for OCR, la
 - **Languages:** Python
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 21,610
+- **GitHub stars:** 21,689
 
 **Key features**
 
   - Runs OCR, layout, reading-order, and table-recognition tasks through one shared VLM server
-  - Provides separate models for text-line detection and OCR-error detection
+  - Returns recognized text as HTML with block labels and positions, including merged cells in tables
   - Accepts images, PDFs, and directories through task-specific CLI commands and writes structured JSON
 
 <a id="repo-heygen-com--hyperframes"></a>
@@ -77,19 +102,19 @@ A deterministic HTML and CSS video framework with a local CLI, preview and rende
 - **Category:** [Document and Media](../categories/document-and-media.md#repo-heygen-com--hyperframes)
 - **Topics:** [Multimodal](../topics/multimodal.md#repo-heygen-com--hyperframes) | [Agent Skills](../topics/agent-skills.md#repo-heygen-com--hyperframes) | [Web](../topics/web.md#repo-heygen-com--hyperframes) | [Automation](../topics/automation.md#repo-heygen-com--hyperframes) | [Generative UI](../topics/generative-ui.md#repo-heygen-com--hyperframes)
 - **Kind:** Framework
-- **Interfaces:** CLI, Web, Agent integration, SDK
-- **Ecosystems:** None established
+- **Interfaces:** CLI, Web, Desktop, Agent integration, SDK
+- **Ecosystems:** Claude Code, Codex, OpenCode, Cursor, Gemini CLI, GitHub Copilot
 - **Best for:** Developers generating videos from familiar web technologies; Agents automating repeatable product, explainer, caption, and motion-graphics videos
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 88,021
+- **GitHub stars:** 110,322
 
 **Key features**
 
   - Renders HTML, CSS, media, and seekable animations to MP4 deterministically
   - Provides init, preview, and render commands plus SDK and studio workflows
-  - Bundles reusable agent skills for common video-production tasks
+  - Studio offers a downloadable video editor with agent-assisted editing
 
 <a id="repo-m-bain--whisperx"></a>
 
@@ -106,7 +131,7 @@ A Python automatic speech-recognition tool that adds batched Whisper transcripti
 - **Languages:** Python
 - **License:** BSD-2-Clause
 - **Lifecycle:** Active
-- **GitHub stars:** 25,591
+- **GitHub stars:** 26,936
 
 **Key features**
 
@@ -129,7 +154,7 @@ A Python document-to-Markdown converter for text-analysis and LLM workflows, wit
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 197,762
+- **GitHub stars:** 202,704
 
 **Key features**
 
@@ -152,7 +177,7 @@ A general-purpose Transformer speech-recognition model with Python and CLI tooli
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Unknown
-- **GitHub stars:** 113,305
+- **GitHub stars:** 115,110
 
 **Key features**
 
@@ -170,12 +195,12 @@ A Python-centered OCR and document-understanding toolkit that converts images an
 - **Topics:** [Document Processing](../topics/document-processing.md#repo-paddlepaddle--paddleocr) | [Machine Learning](../topics/machine-learning.md#repo-paddlepaddle--paddleocr) | [Multimodal](../topics/multimodal.md#repo-paddlepaddle--paddleocr) | [MCP](../topics/mcp.md#repo-paddlepaddle--paddleocr) | [Data Processing](../topics/data-processing.md#repo-paddlepaddle--paddleocr) | [API Development](../topics/api-development.md#repo-paddlepaddle--paddleocr) | [Open Source](../topics/open-source.md#repo-paddlepaddle--paddleocr)
 - **Kind:** Framework
 - **Interfaces:** CLI, Agent integration, SDK, API
-- **Ecosystems:** None established
+- **Ecosystems:** LangChain
 - **Best for:** Developers extracting text and structure from images or PDF documents for downstream applications; Teams preparing document data for RAG, LLM, or agent workflows with local or hosted inference options
 - **Languages:** Python, TypeScript, Go, Java, Kotlin
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 92,998
+- **GitHub stars:** 94,683
 
 **Key features**
 
@@ -198,7 +223,7 @@ A local PDF and document parsing library and CLI that performs spatial text extr
 - **Languages:** Rust, TypeScript, Python
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 13,076
+- **GitHub stars:** 13,753
 
 **Key features**
 
@@ -221,7 +246,7 @@ A TypeScript CLI and package that uses Google Gemini models to analyze meeting a
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Unknown
-- **GitHub stars:** 568
+- **GitHub stars:** 569
 
 **Key features**
 
@@ -236,15 +261,15 @@ A TypeScript CLI and package that uses Google Gemini models to analyze meeting a
 A self-hostable LLM document-processing platform that turns documents into structured JSON through natural-language extraction prompts, APIs, and ETL workflows.
 
 - **Category:** [Document and Media](../categories/document-and-media.md#repo-zipstack--unstract)
-- **Topics:** [Document Processing](../topics/document-processing.md#repo-zipstack--unstract) | [LLMs](../topics/llms.md#repo-zipstack--unstract) | [Automation](../topics/automation.md#repo-zipstack--unstract) | [API Development](../topics/api-development.md#repo-zipstack--unstract) | [Data Processing](../topics/data-processing.md#repo-zipstack--unstract) | [MCP](../topics/mcp.md#repo-zipstack--unstract) | [Self Hosted](../topics/self-hosted.md#repo-zipstack--unstract)
+- **Topics:** [Document Processing](../topics/document-processing.md#repo-zipstack--unstract) | [Multi Provider](../topics/multi-provider.md#repo-zipstack--unstract) | [Local Models](../topics/local-models.md#repo-zipstack--unstract) | [LLMs](../topics/llms.md#repo-zipstack--unstract) | [Automation](../topics/automation.md#repo-zipstack--unstract) | [API Development](../topics/api-development.md#repo-zipstack--unstract) | [Data Processing](../topics/data-processing.md#repo-zipstack--unstract) | [MCP](../topics/mcp.md#repo-zipstack--unstract) | [Self Hosted](../topics/self-hosted.md#repo-zipstack--unstract)
 - **Kind:** Application
 - **Interfaces:** Web, Agent integration, API
-- **Ecosystems:** None established
+- **Ecosystems:** Ollama
 - **Best for:** Building document-extraction APIs without writing a custom LLM pipeline; Automating ingestion of business documents into data warehouses or other systems
 - **Languages:** Python, TypeScript
 - **License:** AGPL-3.0-only
 - **Lifecycle:** Active
-- **GitHub stars:** 7,463
+- **GitHub stars:** 7,516
 
 **Key features**
 

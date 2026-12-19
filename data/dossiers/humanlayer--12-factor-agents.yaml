@@ -60,7 +60,7 @@ license:
 
 status:
   lifecycle: unknown
-  archived: null
+  archived: false
   latest_release: null
   latest_release_at: null
 
@@ -72,7 +72,7 @@ strengths:
 caveats:
   - It is guidance and examples, not a runtime framework or hosted agent service
   - Code and editorial content carry different licenses, so reuse must respect the applicable scope
-  - The locally cached releases feed has no release entries; lifecycle and archival state are therefore left unknown rather than inferred
+  - The release feed has no entries; maintenance activity is unclear
 
 sources:
   - https://raw.githubusercontent.com/humanlayer/12-factor-agents/d20c728368bf9c189d6d7aab704744decb6ec0cc/README.md

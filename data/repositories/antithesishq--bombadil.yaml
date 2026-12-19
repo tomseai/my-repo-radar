@@ -9,6 +9,7 @@ analysis:
     topics:
       - testing
       - automation
+      - browser-automation
     use_cases:
       - test-software
   evidence:
@@ -39,19 +40,19 @@ import:
     default_branch: main
     description: Property-based testing for web and terminal UIs
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 111
+    forks: 139
     homepage: https://antithesishq.github.io/bombadil/
     latest_release:
-      tag: v0.8.0
-      published_at: 2026-11-19T11:39:03Z
-      url: https://github.com/antithesishq/bombadil/releases/tag/v0.8.0
+      tag: v0.9.0
+      url: https://github.com/antithesishq/bombadil/releases/tag/v0.9.0
+      published_at: 2026-12-17T15:49:22Z
     license_spdx: MIT
-    open_issues: 45
+    open_issues: 33
     primary_language: Rust
-    pushed_at: 2026-11-21T17:26:28Z
-    stars: 3020
+    pushed_at: 2026-12-18T13:30:05Z
+    stars: 4173
     topics:
       - antithesis
       - pbt
@@ -60,7 +61,7 @@ import:
       - testing
       - ui
       - web
-    updated_at: 2026-11-22T11:40:01Z
+    updated_at: 2026-12-19T08:39:00Z
   sources:
     - observed_at: 2026-09-24T17:25:14Z
       relation: starred

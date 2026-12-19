@@ -39,9 +39,9 @@ import:
     default_branch: main
     description: A Claude Skill to create an evidence review to inform specific health questions
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 8
+    forks: 10
     homepage: null
     latest_release:
       tag: v16
@@ -51,9 +51,9 @@ import:
     open_issues: 2
     primary_language: null
     pushed_at: 2026-10-04T14:30:42Z
-    stars: 196
+    stars: 201
     topics: []
-    updated_at: 2026-11-17T09:38:06Z
+    updated_at: 2026-12-15T00:34:27Z
   sources:
     - observed_at: 2026-10-17T08:55:07Z
       relation: starred

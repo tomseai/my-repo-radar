@@ -16,7 +16,9 @@ classification:
     - security
     - documentation
     - open-source
-  ecosystems: []
+  ecosystems:
+    - cursor
+    - cline
 project:
   name: MCP for Beginners
   kind: guide
@@ -76,7 +78,7 @@ strengths:
 caveats:
   - The cached GitHub release feed has no release entries, so there is no established project release version or date
   - The repository is primarily curriculum and examples, not a production MCP server or client library
-  - The curriculum covers the 2026-07-28 specification, while some examples remain on the 2025-11-25 version as SDK support catches up
+  - The curriculum targets MCP 2026-07-28; check the protocol versions supported by external hosts and SDKs
   - Some advanced guides and integrations depend on external MCP hosts, cloud services, or SDKs
 
 sources:

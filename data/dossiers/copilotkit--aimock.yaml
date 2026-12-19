@@ -10,11 +10,13 @@ classification:
   primary_category: testing-and-quality
   topics:
     - ai-agents
+    - testing
     - llms
     - mcp
     - agent-protocols
     - automation
-  ecosystems: []
+  ecosystems:
+    - ollama
 project:
   name: aimock
   kind: library
@@ -31,6 +33,7 @@ key_features:
   - Publishes a pytest plugin for Python test suites
 usage:
   interfaces:
+    - api
     - cli
     - sdk
   installation:
@@ -52,8 +55,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.48.1
-  latest_release_at: 2026-11-20
+  latest_release: v1.59.2
+  latest_release_at: 2026-12-16
 strengths:
   - Consolidates several AI-facing mock types in one package and server
   - Offers both fixture replay and optional recording from real upstream APIs
@@ -69,4 +72,4 @@ sources:
   - https://raw.githubusercontent.com/CopilotKit/aimock/53521a2dce814d27fc67818a63f557da4f64e64f/package.json
   - https://raw.githubusercontent.com/CopilotKit/aimock/53521a2dce814d27fc67818a63f557da4f64e64f/packages/aimock-pytest/pyproject.toml
   - https://github.com/CopilotKit/aimock/releases.atom
-  - https://github.com/CopilotKit/aimock/releases/tag/v1.48.1
+  - https://github.com/CopilotKit/aimock/releases/tag/v1.59.2

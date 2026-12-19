@@ -12,6 +12,9 @@ classification:
     - ai-agents
     - agent-frameworks
     - multi-agent
+    - agent-orchestration
+    - model-routing
+    - multi-provider
     - llms
     - tool-use
     - mcp
@@ -34,6 +37,7 @@ key_features:
 usage:
   interfaces:
     - sdk
+    - api
   installation:
     - PyPI package via uv or pip
     - Editable install from source
@@ -54,8 +58,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v2.0.12
-  latest_release_at: 2026-11-16
+  latest_release: v2.0.13
+  latest_release_at: 2026-12-08
 strengths:
   - Covers agent development and service deployment in one Python framework
   - Combines streaming events, permissions, tools, and workspace isolation
@@ -71,4 +75,4 @@ sources:
   - https://raw.githubusercontent.com/agentscope-ai/agentscope/ba9e9d04eb3788b3dc8d8148d27c0948a3b7f43e/pyproject.toml
   - https://raw.githubusercontent.com/agentscope-ai/agentscope/ba9e9d04eb3788b3dc8d8148d27c0948a3b7f43e/examples/agent_service/README.md
   - https://github.com/agentscope-ai/agentscope/releases.atom
-  - https://github.com/agentscope-ai/agentscope/releases/tag/v2.0.12
+  - https://github.com/agentscope-ai/agentscope/releases/tag/v2.0.13

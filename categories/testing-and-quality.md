@@ -7,12 +7,12 @@
 ## Topics in this category
 
 - [Accessibility](../topics/accessibility.md) (2)
-- [Agent Protocols](../topics/agent-protocols.md) (1)
-- [Agent Skills](../topics/agent-skills.md) (3)
+- [Agent Protocols](../topics/agent-protocols.md) (2)
+- [Agent Skills](../topics/agent-skills.md) (6)
 - [AI Agents](../topics/ai-agents.md) (4)
 - [Authentication](../topics/authentication.md) (1)
 - [Automation](../topics/automation.md) (7)
-- [Browser Automation](../topics/browser-automation.md) (1)
+- [Browser Automation](../topics/browser-automation.md) (2)
 - [Code Review](../topics/code-review.md) (2)
 - [Coding Agents](../topics/coding-agents.md) (2)
 - [Computer Use](../topics/computer-use.md) (1)
@@ -25,7 +25,7 @@
 - [Frontend Development](../topics/frontend-development.md) (1)
 - [Git](../topics/git.md) (1)
 - [LLMs](../topics/llms.md) (1)
-- [MCP](../topics/mcp.md) (5)
+- [MCP](../topics/mcp.md) (6)
 - [Mobile Development](../topics/mobile-development.md) (1)
 - [Open Source](../topics/open-source.md) (1)
 - [Performance](../topics/performance.md) (2)
@@ -33,7 +33,7 @@
 - [Reference](../topics/reference.md) (1)
 - [Sandboxing](../topics/sandboxing.md) (1)
 - [Security](../topics/security.md) (1)
-- [Testing](../topics/testing.md) (11)
+- [Testing](../topics/testing.md) (12)
 - [Visualization](../topics/visualization.md) (1)
 - [Web](../topics/web.md) (2)
 
@@ -44,7 +44,7 @@
 A stack-agnostic collection of six agent skills for reviewing and improving web performance, Core Web Vitals, accessibility, SEO, and best practices.
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-addyosmani--web-quality-skills)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-addyosmani--web-quality-skills) | [Agent Skills](../topics/agent-skills.md#repo-addyosmani--web-quality-skills) | [Automation](../topics/automation.md#repo-addyosmani--web-quality-skills) | [Testing](../topics/testing.md#repo-addyosmani--web-quality-skills) | [Performance](../topics/performance.md#repo-addyosmani--web-quality-skills) | [Accessibility](../topics/accessibility.md#repo-addyosmani--web-quality-skills) | [Web](../topics/web.md#repo-addyosmani--web-quality-skills)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-addyosmani--web-quality-skills) | [Agent Skills](../topics/agent-skills.md#repo-addyosmani--web-quality-skills) | [Automation](../topics/automation.md#repo-addyosmani--web-quality-skills) | [Testing](../topics/testing.md#repo-addyosmani--web-quality-skills) | [Performance](../topics/performance.md#repo-addyosmani--web-quality-skills) | [Accessibility](../topics/accessibility.md#repo-addyosmani--web-quality-skills) | [MCP](../topics/mcp.md#repo-addyosmani--web-quality-skills) | [Web](../topics/web.md#repo-addyosmani--web-quality-skills)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** Agent integration
 - **Ecosystems:** Claude Code, Codex, Gemini CLI
@@ -52,7 +52,7 @@ A stack-agnostic collection of six agent skills for reviewing and improving web 
 - **Languages:** Shell
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 3,117
+- **GitHub stars:** 3,332
 
 **Key features**
 
@@ -67,7 +67,7 @@ A stack-agnostic collection of six agent skills for reviewing and improving web 
 Property-based testing tool that autonomously explores web and terminal interfaces and checks correctness properties.
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-antithesishq--bombadil)
-- **Topics:** [Testing](../topics/testing.md#repo-antithesishq--bombadil) | [Automation](../topics/automation.md#repo-antithesishq--bombadil)
+- **Topics:** [Testing](../topics/testing.md#repo-antithesishq--bombadil) | [Automation](../topics/automation.md#repo-antithesishq--bombadil) | [Browser Automation](../topics/browser-automation.md#repo-antithesishq--bombadil)
 - **Kind:** Application
 - **Interfaces:** CLI
 - **Ecosystems:** None established
@@ -75,7 +75,7 @@ Property-based testing tool that autonomously explores web and terminal interfac
 - **Languages:** Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 3,020
+- **GitHub stars:** 4,173
 
 **Key features**
 
@@ -90,15 +90,15 @@ Property-based testing tool that autonomously explores web and terminal interfac
 A zero-dependency TypeScript mock server and library for exercising AI application integrations without calling their live dependencies.
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-copilotkit--aimock)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-copilotkit--aimock) | [LLMs](../topics/llms.md#repo-copilotkit--aimock) | [MCP](../topics/mcp.md#repo-copilotkit--aimock) | [Agent Protocols](../topics/agent-protocols.md#repo-copilotkit--aimock) | [Automation](../topics/automation.md#repo-copilotkit--aimock)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-copilotkit--aimock) | [Testing](../topics/testing.md#repo-copilotkit--aimock) | [LLMs](../topics/llms.md#repo-copilotkit--aimock) | [MCP](../topics/mcp.md#repo-copilotkit--aimock) | [Agent Protocols](../topics/agent-protocols.md#repo-copilotkit--aimock) | [Automation](../topics/automation.md#repo-copilotkit--aimock)
 - **Kind:** Library
-- **Interfaces:** CLI, SDK
-- **Ecosystems:** None established
+- **Interfaces:** API, CLI, SDK
+- **Ecosystems:** Ollama
 - **Best for:** Testing applications that call LLM, agent-protocol, tool, or vector-service APIs; Creating deterministic fixtures for local development and CI
 - **Languages:** TypeScript, Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 1,031
+- **GitHub stars:** 1,060
 
 **Key features**
 
@@ -121,7 +121,7 @@ An opinionated, source-vendored Oxlint plugin and agent skill that enforces evid
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Maintenance
-- **GitHub stars:** 6,257
+- **GitHub stars:** 6,784
 
 **Key features**
 
@@ -136,21 +136,21 @@ An opinionated, source-vendored Oxlint plugin and agent skill that enforces evid
 An end-to-end testing framework for web and mobile apps combining natural-language agent actions with conventional locators and assertions.
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-e2e-inc--e2e)
-- **Topics:** [Testing](../topics/testing.md#repo-e2e-inc--e2e) | [Automation](../topics/automation.md#repo-e2e-inc--e2e) | [AI Agents](../topics/ai-agents.md#repo-e2e-inc--e2e) | [Browser Automation](../topics/browser-automation.md#repo-e2e-inc--e2e) | [MCP](../topics/mcp.md#repo-e2e-inc--e2e) | [Mobile Development](../topics/mobile-development.md#repo-e2e-inc--e2e)
+- **Topics:** [Testing](../topics/testing.md#repo-e2e-inc--e2e) | [Agent Protocols](../topics/agent-protocols.md#repo-e2e-inc--e2e) | [Automation](../topics/automation.md#repo-e2e-inc--e2e) | [AI Agents](../topics/ai-agents.md#repo-e2e-inc--e2e) | [Browser Automation](../topics/browser-automation.md#repo-e2e-inc--e2e) | [MCP](../topics/mcp.md#repo-e2e-inc--e2e) | [Mobile Development](../topics/mobile-development.md#repo-e2e-inc--e2e)
 - **Kind:** Framework
 - **Interfaces:** CLI, Agent integration, SDK
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex
 - **Best for:** Teams automating application journeys across browsers and mobile devices
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 14,113
+- **GitHub stars:** 15,221
 
 **Key features**
 
   - Agent-driven actions and assertions alongside deterministic test assertions
-  - Replays verified agent actions without model calls until the app changes
-  - Browser engines via Playwright and mobile simulators and emulators
+  - Replays cached, verified agent actions without calling the model when the recording still matches the app
+  - Browser testing across Chromium, Firefox and WebKit, plus mobile simulators and emulators
 
 <a id="repo-hegeldev--hegel-typescript"></a>
 
@@ -167,7 +167,7 @@ The former home of Hegel for TypeScript, a property-based testing library now ma
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Deprecated
-- **GitHub stars:** 79
+- **GitHub stars:** 83
 
 **Key features**
 
@@ -179,24 +179,24 @@ The former home of Hegel for TypeScript, a property-based testing library now ma
 
 ## [brooks-lint](https://github.com/hyhmrright/brooks-lint)
 
-A portable agent-skill and Claude Code plugin for reviewing production code, architecture, technical debt, and tests against risk dimensions synthesized from twelve software-engineering books.
+A portable agent-skill and Claude Code plugin for reviewing production code, architecture, technical debt, and tests against risk dimensions synthesized from software engineering literature.
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-hyhmrright--brooks-lint)
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-hyhmrright--brooks-lint) | [Agent Skills](../topics/agent-skills.md#repo-hyhmrright--brooks-lint) | [Code Review](../topics/code-review.md#repo-hyhmrright--brooks-lint) | [Testing](../topics/testing.md#repo-hyhmrright--brooks-lint) | [Evaluation](../topics/evaluation.md#repo-hyhmrright--brooks-lint) | [Visualization](../topics/visualization.md#repo-hyhmrright--brooks-lint) | [Documentation](../topics/documentation.md#repo-hyhmrright--brooks-lint) | [Automation](../topics/automation.md#repo-hyhmrright--brooks-lint) | [Developer Productivity](../topics/developer-productivity.md#repo-hyhmrright--brooks-lint)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** Agent integration
-- **Ecosystems:** Claude Code, Codex
+- **Ecosystems:** Claude Code, Codex, OpenCode, Cursor, Pi, GitHub Copilot
 - **Best for:** Developers who want structured AI-assisted code and architecture reviews; Teams auditing technical debt and test quality across several agent platforms
 - **Languages:** JavaScript, Markdown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 1,585
+- **GitHub stars:** 1,623
 
 **Key features**
 
   - Produces symptom, source, consequence, and remedy chains with book citations and severity
   - Covers production-code decay, test-suite decay, architecture, debt, health, and sweep modes
-  - Generates Mermaid dependency graphs, health scores, SARIF output, and CI gates
+  - Produces a health dashboard and offers a separate GitHub Action for diff-only reviews
 
 <a id="repo-mattzcarey--everystate"></a>
 
@@ -205,7 +205,7 @@ A portable agent-skill and Claude Code plugin for reviewing production code, arc
 A TLA+ model checker that explores specified system states and reports property violations with TLC-style output, without requiring Java.
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-mattzcarey--everystate)
-- **Topics:** [Formal Verification](../topics/formal-verification.md#repo-mattzcarey--everystate) | [Testing](../topics/testing.md#repo-mattzcarey--everystate) | [Debugging](../topics/debugging.md#repo-mattzcarey--everystate) | [Developer Productivity](../topics/developer-productivity.md#repo-mattzcarey--everystate)
+- **Topics:** [Formal Verification](../topics/formal-verification.md#repo-mattzcarey--everystate) | [Agent Skills](../topics/agent-skills.md#repo-mattzcarey--everystate) | [Testing](../topics/testing.md#repo-mattzcarey--everystate) | [Debugging](../topics/debugging.md#repo-mattzcarey--everystate) | [Developer Productivity](../topics/developer-productivity.md#repo-mattzcarey--everystate)
 - **Kind:** Application
 - **Interfaces:** CLI, SDK, Agent integration
 - **Ecosystems:** None established
@@ -213,7 +213,7 @@ A TLA+ model checker that explores specified system states and reports property 
 - **Languages:** Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 634
+- **GitHub stars:** 1,287
 
 **Key features**
 
@@ -230,13 +230,13 @@ An interactive inspector and regression testing toolkit for MCP servers and appl
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-mcpjam--inspector)
 - **Topics:** [MCP](../topics/mcp.md#repo-mcpjam--inspector) | [Testing](../topics/testing.md#repo-mcpjam--inspector) | [Debugging](../topics/debugging.md#repo-mcpjam--inspector) | [Evaluation](../topics/evaluation.md#repo-mcpjam--inspector) | [Authentication](../topics/authentication.md#repo-mcpjam--inspector)
 - **Kind:** Application
-- **Interfaces:** Web, CLI, SDK
+- **Interfaces:** Web, Desktop, CLI, SDK
 - **Ecosystems:** Cursor
 - **Best for:** MCP developers checking tool behavior across client configurations
 - **Languages:** TypeScript
 - **License:** Apache 2.0 with evaluation-service exclusions
 - **Lifecycle:** Active
-- **GitHub stars:** 2,377
+- **GitHub stars:** 2,392
 
 **Key features**
 
@@ -259,7 +259,7 @@ A Rust CLI and library for measuring cognitive and cyclomatic complexity across 
 - **Languages:** Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 614
+- **GitHub stars:** 643
 
 **Key features**
 
@@ -277,12 +277,12 @@ An early command-line tool that maps a codebase into feature slices, reviews the
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-openclaw--clawpatch) | [Code Review](../topics/code-review.md#repo-openclaw--clawpatch) | [Git](../topics/git.md#repo-openclaw--clawpatch) | [Automation](../topics/automation.md#repo-openclaw--clawpatch) | [Testing](../topics/testing.md#repo-openclaw--clawpatch) | [Open Source](../topics/open-source.md#repo-openclaw--clawpatch)
 - **Kind:** Application
 - **Interfaces:** CLI
-- **Ecosystems:** None established
+- **Ecosystems:** Codex, Claude Code, OpenCode, Pi, Cursor
 - **Best for:** Teams wanting an agent-assisted review workflow with persisted, inspectable findings; Developers who want to review and manually approve generated fixes in Git repositories
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Experimental
-- **GitHub stars:** 820
+- **GitHub stars:** 825
 
 **Key features**
 
@@ -297,15 +297,15 @@ An early command-line tool that maps a codebase into feature slices, reviews the
 A Windows CLI and optional MCP server for deploying, driving, and inspecting applications in disposable Windows Sandbox machines.
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-shanselman--sandbox-mcp)
-- **Topics:** [Testing](../topics/testing.md#repo-shanselman--sandbox-mcp) | [Sandboxing](../topics/sandboxing.md#repo-shanselman--sandbox-mcp) | [Computer Use](../topics/computer-use.md#repo-shanselman--sandbox-mcp) | [MCP](../topics/mcp.md#repo-shanselman--sandbox-mcp) | [Desktop Development](../topics/desktop-development.md#repo-shanselman--sandbox-mcp) | [Automation](../topics/automation.md#repo-shanselman--sandbox-mcp)
+- **Topics:** [Testing](../topics/testing.md#repo-shanselman--sandbox-mcp) | [Sandboxing](../topics/sandboxing.md#repo-shanselman--sandbox-mcp) | [Computer Use](../topics/computer-use.md#repo-shanselman--sandbox-mcp) | [MCP](../topics/mcp.md#repo-shanselman--sandbox-mcp) | [Desktop Development](../topics/desktop-development.md#repo-shanselman--sandbox-mcp) | [Automation](../topics/automation.md#repo-shanselman--sandbox-mcp) | [Agent Skills](../topics/agent-skills.md#repo-shanselman--sandbox-mcp)
 - **Kind:** Application
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** GitHub Copilot
 - **Best for:** Testing Windows applications on a clean machine without development-machine prerequisites; Giving coding agents an isolated Windows desktop for GUI checks
 - **Languages:** JavaScript, PowerShell, C#
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 498
+- **GitHub stars:** 515
 
 **Key features**
 
@@ -320,7 +320,7 @@ A Windows CLI and optional MCP server for deploying, driving, and inspecting app
 A front-end quality system containing 386 prioritized rules across eleven categories, delivered as a browsable website, a README checklist, reusable skills, and hosted or local MCP tooling for review and audit workflows.
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-thedaviddias--front-end-checklist)
-- **Topics:** [Web](../topics/web.md#repo-thedaviddias--front-end-checklist) | [Frontend Development](../topics/frontend-development.md#repo-thedaviddias--front-end-checklist) | [Accessibility](../topics/accessibility.md#repo-thedaviddias--front-end-checklist) | [Security](../topics/security.md#repo-thedaviddias--front-end-checklist) | [Testing](../topics/testing.md#repo-thedaviddias--front-end-checklist) | [Performance](../topics/performance.md#repo-thedaviddias--front-end-checklist) | [MCP](../topics/mcp.md#repo-thedaviddias--front-end-checklist) | [AI Agents](../topics/ai-agents.md#repo-thedaviddias--front-end-checklist) | [Documentation](../topics/documentation.md#repo-thedaviddias--front-end-checklist)
+- **Topics:** [Web](../topics/web.md#repo-thedaviddias--front-end-checklist) | [Agent Skills](../topics/agent-skills.md#repo-thedaviddias--front-end-checklist) | [Frontend Development](../topics/frontend-development.md#repo-thedaviddias--front-end-checklist) | [Accessibility](../topics/accessibility.md#repo-thedaviddias--front-end-checklist) | [Security](../topics/security.md#repo-thedaviddias--front-end-checklist) | [Testing](../topics/testing.md#repo-thedaviddias--front-end-checklist) | [Performance](../topics/performance.md#repo-thedaviddias--front-end-checklist) | [MCP](../topics/mcp.md#repo-thedaviddias--front-end-checklist) | [AI Agents](../topics/ai-agents.md#repo-thedaviddias--front-end-checklist) | [Documentation](../topics/documentation.md#repo-thedaviddias--front-end-checklist)
 - **Kind:** Reference
 - **Interfaces:** Web, Agent integration
 - **Ecosystems:** None established
@@ -328,7 +328,7 @@ A front-end quality system containing 386 prioritized rules across eleven catego
 - **Languages:** TypeScript, MDX
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 74,793
+- **GitHub stars:** 75,051
 
 **Key features**
 

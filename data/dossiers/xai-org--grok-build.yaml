@@ -34,6 +34,7 @@ key_features:
   - MCP servers, skills, plugins, hooks, and sandboxing documented in the bundled user guide
 usage:
   interfaces:
+    - ide
     - cli
     - tui
     - agent-integration

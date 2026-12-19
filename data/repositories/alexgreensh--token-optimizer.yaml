@@ -38,19 +38,19 @@ import:
     default_branch: main
     description: "Find the ghost tokens. Fix them. Survive compaction. Avoid context quality decay. "
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 242
+    forks: 263
     homepage: https://token-optimizer.dev
     latest_release:
-      tag: v5.13.75
-      published_at: 2026-11-19T23:19:46Z
-      url: https://github.com/alexgreensh/token-optimizer/releases/tag/v5.13.75
+      tag: v5.13.88
+      url: https://github.com/alexgreensh/token-optimizer/releases/tag/v5.13.88
+      published_at: 2026-12-17T21:14:10Z
     license_spdx: NOASSERTION
-    open_issues: 9
+    open_issues: 5
     primary_language: Python
-    pushed_at: 2026-11-21T20:03:33Z
-    stars: 3043
+    pushed_at: 2026-12-18T13:09:40Z
+    stars: 3364
     topics:
       - claude-code
       - claude-code-mod
@@ -72,7 +72,7 @@ import:
       - token-usage
       - tokenomics
       - tokenoptimization
-    updated_at: 2026-11-22T05:28:20Z
+    updated_at: 2026-12-19T02:03:13Z
   sources:
     - observed_at: 2026-07-11T11:53:48Z
       relation: starred

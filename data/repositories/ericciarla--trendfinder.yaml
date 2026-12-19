@@ -9,6 +9,7 @@ analysis:
       - "docker"
     topics:
       - llms
+      - multi-provider
       - automation
       - web
     use_cases:
@@ -42,7 +43,7 @@ import:
     default_branch: main
     description: Stay on top of trending topics on social media and the web with AI
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
     forks: 448
     homepage: ""
@@ -51,9 +52,9 @@ import:
     open_issues: 17
     primary_language: TypeScript
     pushed_at: 2025-02-17T00:10:52Z
-    stars: 4130
+    stars: 4137
     topics: []
-    updated_at: 2026-11-21T22:36:00Z
+    updated_at: 2026-12-18T03:41:52Z
   sources:
     - observed_at: 2025-01-03T09:42:06Z
       relation: starred

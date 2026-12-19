@@ -14,6 +14,11 @@ analysis:
       - "run-personal-or-team-tools"
       - "build-ai-products"
   evidence:
+    - claim: The Integrations section links the dedicated GPT4All provider for LangChain.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/nomic-ai/gpt4all/b666d16db5aeab8b91aaf7963adcee9c643734d7/README.md
+      checked_at: 2026-12-19
+      confidence: high
     - { "claim": "Primary purpose for the ai-assistants category: A desktop application and Python client for downloading and running local large language models on personal computers without hosted API calls.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/nomic-ai/gpt4all/b666d16db5aeab8b91aaf7963adcee9c643734d7/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
     - claim: "GPT4All runs large language models privately on everyday desktops and laptops without requiring API calls or GPUs."
       source_type: "repository-file"
@@ -46,7 +51,7 @@ import:
     default_branch: main
     description: "GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use."
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
     forks: 8250
     homepage: https://nomic.ai/gpt4all
@@ -55,14 +60,14 @@ import:
       published_at: 2025-02-25T00:41:39Z
       url: https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0
     license_spdx: MIT
-    open_issues: 772
+    open_issues: 773
     primary_language: C++
     pushed_at: 2025-05-27T20:05:19Z
-    stars: 77328
+    stars: 77331
     topics:
       - ai-chat
       - llm-inference
-    updated_at: 2026-11-22T08:29:50Z
+    updated_at: 2026-12-19T08:46:57Z
   sources:
     - observed_at: 2024-04-24T16:26:29Z
       relation: starred

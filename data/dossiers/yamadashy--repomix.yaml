@@ -10,10 +10,15 @@ classification:
   primary_category: "context-and-memory"
   topics:
     - llms
+    - agent-skills
+    - context-engineering
     - mcp
     - developer-productivity
     - codebase-search
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - cursor
+    - cline
 project:
   name: Repomix
   kind: application
@@ -22,6 +27,7 @@ project:
     - Preparing a selected codebase for LLM analysis, review, or generation
     - Keeping repository context within an AI tool's token or file-size limits
 key_features:
+  - Provides Claude Code plugins and can generate reusable agent skills from repository contents.
   - Packages local directories or remote repositories into XML, Markdown, JSON, or plain-text output
   - Counts tokens per file and across the repository, with token budgets and a token-count tree
   - Respects Git, ignore, and Repomix ignore rules while allowing explicit include and exclude patterns

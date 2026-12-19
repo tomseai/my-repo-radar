@@ -12,10 +12,15 @@ classification:
     - ai-agents
     - llms
     - model-routing
+    - llm-gateways
+    - local-models
+    - cost-management
     - multi-provider
     - observability
     - self-hosted
-  ecosystems: []
+  ecosystems:
+    - github-copilot
+    - ollama
 project:
   name: Manifest LLM Gateway
   kind: service
@@ -54,8 +59,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: manifest@6.29.2
-  latest_release_at: 2026-11-17
+  latest_release: manifest@6.34.1
+  latest_release_at: 2026-12-18
 strengths:
   - Consolidates routing, fallback, provider connections, and usage tracking behind one documented endpoint
   - Supports cloud use, Docker self-hosting, and several platform-specific deployment guides
@@ -73,4 +78,4 @@ sources:
   - https://raw.githubusercontent.com/mnfst/llm-gateway/8f6330ee8decf0940e511c17a2378f8bd27c00fa/packages/manifest/package.json
   - https://raw.githubusercontent.com/mnfst/llm-gateway/8f6330ee8decf0940e511c17a2378f8bd27c00fa/docker/docker-compose.yml
   - https://github.com/mnfst/llm-gateway/releases.atom
-  - https://github.com/mnfst/llm-gateway/releases/tag/manifest%406.29.2
+  - https://github.com/mnfst/llm-gateway/releases/tag/manifest%406.34.1

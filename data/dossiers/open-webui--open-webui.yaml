@@ -22,18 +22,17 @@ project:
   name: Open WebUI
   kind: application
   summary: >-
-    A self-hosted, offline-capable AI platform and web interface for local Ollama models and OpenAI-compatible APIs, with RAG, plugins and tools, role-based access control, persistent storage, and multiple deployment paths.
+    A self-hosted chat interface that can run offline with local Ollama models or connect to OpenAI-compatible APIs. It includes document retrieval, web search, and tools.
   best_for:
     - Individuals or teams hosting a configurable chat interface for local or API-based models
-    - Administrators who need RAG, access controls, and extensibility in one self-hosted application
+    - Administrators comparing Python and container deployment options
 
 key_features:
   - Connects Ollama and OpenAI-compatible model APIs
-  - Provides RAG with document extraction, vector stores, hybrid search, and reranking
-  - Extends chats with filters, actions, pipes, tools, skills, MCP, MCPO, and OpenAPI servers
-  - Supports administrator-defined roles, groups, permissions, and user access
-  - Offers persistent memory, shared channels, notes, automations, and multi-model conversations
-  - Supports SQLite or PostgreSQL plus local, S3, Google Cloud Storage, or Azure Blob Storage
+  - Includes document extraction, vector retrieval, web search, and reranking components
+  - Includes MCP client support and skills
+  - Includes modules for memories, channels, notes, and automations
+  - Includes SQLite and PostgreSQL dependencies and clients for multiple cloud storage providers
 
 usage:
   interfaces:
@@ -43,7 +42,7 @@ usage:
     - Python pip package
     - uv
     - Docker or Docker Compose
-    - Kubernetes with kubectl, Kustomize, or Helm
+    - Kubernetes
   setup: moderate
 
 technology:
@@ -61,17 +60,17 @@ license:
   spdx: null
   name: Open WebUI License and prior original licenses
   notes: >-
-    The root license permits redistribution but prohibits changing, removing, obscuring, or replacing Open WebUI branding, except for deployments of at most 50 end users in 30 days or with written permission or an enterprise license.
+    Branding changes require specific prior written permission or an enterprise license expressly allowing them, unless the deployment or distribution has at most 50 individual end users with direct access in any rolling 30-day period.
 
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.13.4
-  latest_release_at: 2026-11-17
+  latest_release: v0.14.3
+  latest_release_at: 2026-12-18
 
 strengths:
   - Broad deployment and model-connection options cover local and API-backed use
-  - Combines chat, RAG, plugins, access control, and operational storage choices
+  - Combines chat with retrieval and tools in one application
   - The retained release feed and project files document a recently released Python/Svelte application
 
 caveats:
@@ -85,5 +84,5 @@ sources:
   - https://raw.githubusercontent.com/open-webui/open-webui/0666e59d26a4d056e0bacee41742486badd71cf8/pyproject.toml
   - https://raw.githubusercontent.com/open-webui/open-webui/0666e59d26a4d056e0bacee41742486badd71cf8/package.json
   - https://github.com/open-webui/open-webui/releases.atom
-  - https://github.com/open-webui/open-webui/releases/tag/v0.13.4
   - https://github.com/open-webui/open-webui/commit/0666e59d26a4d056e0bacee41742486badd71cf8
+  - https://github.com/open-webui/open-webui/releases/tag/v0.14.3

@@ -7,7 +7,7 @@ analysis:
     topics:
       - ai-agents
       - search
-      - code-generation
+      - codebase-search
     use_cases:
       - "improve-developer-workflow"
   evidence:
@@ -38,7 +38,7 @@ import:
     default_branch: main
     description: A better way to get up to date context on libraries/technologies in your projects
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
     forks: 79
     homepage: https://btca.dev
@@ -47,12 +47,12 @@ import:
     open_issues: 53
     primary_language: TypeScript
     pushed_at: 2026-04-12T03:16:58Z
-    stars: 1148
+    stars: 1147
     topics:
       - ai
       - context
       - docs
-    updated_at: 2026-11-16T22:16:44Z
+    updated_at: 2026-12-17T00:46:39Z
   sources:
     - observed_at: 2026-01-24T19:00:54Z
       relation: starred

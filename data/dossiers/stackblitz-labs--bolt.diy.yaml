@@ -10,6 +10,9 @@ classification:
   primary_category: "coding-agents"
   topics:
     - coding-agents
+    - mcp
+    - codebase-search
+    - git
     - agent-development-environments
     - code-generation
     - multi-provider
@@ -26,7 +29,7 @@ project:
     - Developers who want a self-hosted AI web-development environment with provider choice
     - Teams that need to connect local models or OpenAI-compatible endpoints to an agent workspace
 key_features:
-  - Supports more than 22 documented cloud and local model providers through the Vercel AI SDK
+  - Supports 22+ documented cloud and local model providers through the Vercel AI SDK
   - Provides web, Docker, and Electron desktop deployment options
   - Includes settings for cloud keys, Ollama, LM Studio, and OpenAI-compatible base URLs
   - Builds and runs through pnpm scripts with production and development Docker configurations

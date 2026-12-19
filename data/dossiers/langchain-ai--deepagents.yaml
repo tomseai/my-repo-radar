@@ -10,6 +10,7 @@ classification:
   primary_category: "agent-frameworks"
   topics:
     - ai-agents
+    - task-planning
     - agent-harnesses
     - agent-orchestration
     - multi-agent
@@ -20,6 +21,7 @@ classification:
     - sandboxing
     - llms
   ecosystems:
+    - langchain
     - langgraph
 project:
   name: Deep Agents
@@ -37,6 +39,7 @@ key_features:
   - Uses LangGraph for streaming, persistence, checkpointing, and production deployment paths
 usage:
   interfaces:
+    - cli
     - sdk
   installation:
     - Python package via uv or pip
@@ -60,8 +63,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: deepagents==0.7.41
-  latest_release_at: 2026-11-20
+  latest_release: deepagents==0.7.53
+  latest_release_at: 2026-12-14
 strengths:
   - Supplies the common infrastructure needed by long-horizon agents behind replaceable interfaces
   - Model-agnostic design supports hosted, open-weight, and local tool-calling models
@@ -77,5 +80,5 @@ sources:
   - https://raw.githubusercontent.com/langchain-ai/deepagents/278a34d4a9358a4b461d4eb13c39df4a620191ae/libs/deepagents/pyproject.toml
   - https://raw.githubusercontent.com/langchain-ai/deepagents/278a34d4a9358a4b461d4eb13c39df4a620191ae/libs/code/pyproject.toml
   - https://github.com/langchain-ai/deepagents/releases.atom
-  - https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.41
   - https://github.com/langchain-ai/deepagents/commit/278a34d4a9358a4b461d4eb13c39df4a620191ae
+  - https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.53

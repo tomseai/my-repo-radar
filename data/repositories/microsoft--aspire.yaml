@@ -40,19 +40,19 @@ import:
     default_branch: main
     description: Aspire is the tool for code-first, extensible, observable dev and deploy.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1041
+    forks: 1068
     homepage: https://aspire.dev
     latest_release:
-      tag: v17.0.0
-      published_at: 2026-11-18T06:50:03Z
-      url: https://github.com/microsoft/aspire/releases/tag/v17.0.0
+      tag: v17.0.2
+      url: https://github.com/microsoft/aspire/releases/tag/v17.0.2
+      published_at: 2026-12-16T07:04:20Z
     license_spdx: MIT
-    open_issues: 2630
+    open_issues: 2337
     primary_language: C#
-    pushed_at: 2026-11-22T11:36:22Z
-    stars: 6445
+    pushed_at: 2026-12-19T07:34:59Z
+    stars: 6497
     topics:
       - aspire
       - cloud
@@ -65,7 +65,7 @@ import:
       - python
       - rust-lang
       - typescript
-    updated_at: 2026-11-22T01:23:00Z
+    updated_at: 2026-12-19T00:42:41Z
   sources:
     - observed_at: 2026-02-13T12:50:04Z
       relation: starred

@@ -2,9 +2,9 @@ schema_version: 3
 repository_id: github:NousResearch/hermes-agent
 research:
   state: complete
-  source_commit: 0f602c5f6f18615632535251d62a2db74ce93b69
-  bundle_collected_at: 2026-11-22T12:10:06.153Z
-  researched_at: 2026-11-22T12:22:42.228603+00:00
+  source_commit: 4b4cee27694b834b6625b768877dd77c387038d0
+  bundle_collected_at: 2026-12-19T10:14:38.008Z
+  researched_at: 2026-12-19T10:19:22.5929339Z
   confidence: high
 classification:
   primary_category: "ai-assistants"
@@ -13,16 +13,22 @@ classification:
     - agent-skills
     - agent-memory
     - agent-orchestration
+    - parallel-agents
     - multi-provider
     - mcp
     - automation
+    - self-hosted
   ecosystems:
     - hermes-agent
+    - openclaw
+    - claude-code
+    - codex
+    - cursor
 project:
   name: Hermes Agent
   kind: application
   summary: >-
-    A self-improving, multi-provider AI agent with a terminal UI, messaging gateway, persistent skills and memory, automations, and remote execution backends.
+    A personal AI assistant with a terminal UI, messaging gateway, persistent skills and memory, automations, and remote execution backends.
   best_for:
     - Individuals who want a long-running personal agent across terminal and messaging interfaces
     - Developers who need skills, scheduled tasks, subagents, and configurable model or tool backends
@@ -32,6 +38,7 @@ key_features:
   - Creates and improves skills, retains memory, and searches past sessions with FTS5-based recall
   - Schedules unattended cron tasks and can delegate isolated subagents for parallel work
   - Supports MCP servers and terminal backends for local, Docker, SSH, Modal, Daytona, and Vercel Sandbox execution, plus plugin backends
+  - Imports settings, memories and skills from OpenClaw, Claude Code, Codex CLI and Cursor through the agent-importers plugin
 usage:
   interfaces:
     - cli
@@ -40,7 +47,7 @@ usage:
   installation:
     - official shell installer for Linux, macOS, and WSL2
     - official PowerShell installer for native Windows
-    - source checkout with uv
+    - MSIX package for Windows or signed APT packages for aarch64 Termux
   setup: moderate
 technology:
   languages:
@@ -52,16 +59,17 @@ technology:
     - Docker
     - Model Context Protocol
     - Electron desktop shell
+    - Rust and Tauri bootstrap installer
 license:
   spdx: MIT
   name: MIT License
   notes: >-
-    Permissive license; copies or substantial portions must retain the copyright and permission notice, and the software is provided without warranty.
+    MIT covers source code and requires retaining copyright and permission notices. Forks and redistributions must use their own Google Cloud OAuth client, not Nous Research’s client ID. Connect with Gemini requires Google approval for that client.
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.23.3
-  latest_release_at: 2026-11-20
+  latest_release: v1.0.7
+  latest_release_at: 2026-12-18
 strengths:
   - Pairs a full terminal interaction model with a single gateway for several messaging platforms
   - Integrates skills, persistent recall, automations, subagents, MCP, and multiple execution backends
@@ -69,12 +77,13 @@ strengths:
 caveats:
   - Model providers and optional tool backends may require separate credentials, services, or subscriptions
   - Messaging use requires gateway setup and the relevant platform configuration
-  - Remote execution backends such as Docker, SSH, Modal, and Daytona add their own operational dependencies
-  - The desktop package has its own version, while v0.23.3 is the matching primary Python-package and release-feed version
+  - A container or remote terminal backend isolates shell and file operations, not the agent process, plugins or MCP subprocesses
 sources:
-  - https://raw.githubusercontent.com/NousResearch/hermes-agent/0f602c5f6f18615632535251d62a2db74ce93b69/README.md
-  - https://raw.githubusercontent.com/NousResearch/hermes-agent/0f602c5f6f18615632535251d62a2db74ce93b69/LICENSE
-  - https://raw.githubusercontent.com/NousResearch/hermes-agent/0f602c5f6f18615632535251d62a2db74ce93b69/pyproject.toml
-  - https://raw.githubusercontent.com/NousResearch/hermes-agent/0f602c5f6f18615632535251d62a2db74ce93b69/apps/desktop/package.json
+  - https://raw.githubusercontent.com/NousResearch/hermes-agent/4b4cee27694b834b6625b768877dd77c387038d0/README.md
+  - https://raw.githubusercontent.com/NousResearch/hermes-agent/4b4cee27694b834b6625b768877dd77c387038d0/LICENSE
+  - https://raw.githubusercontent.com/NousResearch/hermes-agent/4b4cee27694b834b6625b768877dd77c387038d0/SECURITY.md
+  - https://raw.githubusercontent.com/NousResearch/hermes-agent/4b4cee27694b834b6625b768877dd77c387038d0/pyproject.toml
+  - https://raw.githubusercontent.com/NousResearch/hermes-agent/4b4cee27694b834b6625b768877dd77c387038d0/apps/desktop/package.json
+  - https://raw.githubusercontent.com/NousResearch/hermes-agent/4b4cee27694b834b6625b768877dd77c387038d0/apps/bootstrap-installer/src-tauri/Cargo.toml
   - https://github.com/NousResearch/hermes-agent/releases.atom
-  - https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.3
+  - https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7

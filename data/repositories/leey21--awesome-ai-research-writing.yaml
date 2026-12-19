@@ -37,18 +37,18 @@ import:
     default_branch: main
     description: "Elevate your AI research writing, no more tedious polishing ✨ "
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2544
+    forks: 2561
     homepage: ""
     latest_release: null
     license_spdx: null
-    open_issues: 18
+    open_issues: 20
     primary_language: null
     pushed_at: 2026-08-19T02:47:43Z
-    stars: 36232
+    stars: 36830
     topics: []
-    updated_at: 2026-11-22T11:25:44Z
+    updated_at: 2026-12-19T09:52:25Z
   sources:
     - observed_at: 2026-04-03T15:32:11Z
       relation: starred

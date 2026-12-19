@@ -16,7 +16,14 @@ classification:
     - self-hosted
     - mcp
     - multi-provider
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
+    - cursor
+    - opencode
+    - openclaw
+    - hermes-agent
+    - pi
 project:
   name: honcho
   kind: service
@@ -57,8 +64,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v3.6.1
-  latest_release_at: 2026-11-11
+  latest_release: v3.9.0
+  latest_release_at: 2026-12-15
 strengths:
   - Couples persistent interaction storage with asynchronous reasoning and multiple retrieval modes
   - Supports a managed service and a documented local Docker deployment from the same core project
@@ -66,7 +73,7 @@ strengths:
 caveats:
   - Background reasoning is asynchronous, so newly added messages may not immediately appear in insight or chat results
   - Self-hosting requires Docker or a Python environment, PostgreSQL with pgvector, configuration, and provider API keys for documented reasoning features
-  - The server, SDKs, and MCP server are independently versioned. The server changelog and feed include a v3.6.2 tag without a published GitHub release.
+  - The release field tracks the server. SDKs, agent plugins, and the MCP server have separate versions.
   - AGPL-3.0 network-copyleft obligations may be incompatible with some deployment or distribution plans
 sources:
   - https://raw.githubusercontent.com/plastic-labs/honcho/dcd320347313d495e539fd125c0529418c1741fb/README.md
@@ -75,6 +82,6 @@ sources:
   - https://raw.githubusercontent.com/plastic-labs/honcho/dcd320347313d495e539fd125c0529418c1741fb/sdks/typescript/package.json
   - https://raw.githubusercontent.com/plastic-labs/honcho/dcd320347313d495e539fd125c0529418c1741fb/mcp/package.json
   - https://github.com/plastic-labs/honcho/releases.atom
-  - https://github.com/plastic-labs/honcho/releases/tag/v3.6.1
   - https://raw.githubusercontent.com/plastic-labs/honcho/dcd320347313d495e539fd125c0529418c1741fb/honcho-cli/pyproject.toml
   - https://raw.githubusercontent.com/plastic-labs/honcho/dcd320347313d495e539fd125c0529418c1741fb/CHANGELOG.md
+  - https://github.com/plastic-labs/honcho/releases/tag/v3.9.0

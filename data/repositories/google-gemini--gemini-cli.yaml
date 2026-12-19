@@ -7,10 +7,14 @@ analysis:
       - "typescript"
       - "nodejs"
     topics:
+      - coding-agents
+      - web-search
       - ai-agents
       - llms
       - code-generation
       - automation
+      - tool-use
+      - mcp
     use_cases:
       - "improve-developer-workflow"
   evidence:
@@ -41,19 +45,19 @@ import:
     default_branch: main
     description: An open-source AI agent that brings the power of Gemini directly into your terminal.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 14971
+    forks: 15178
     homepage: https://geminicli.com
     latest_release:
-      tag: v0.70.0
-      published_at: 2026-11-19T21:08:05Z
-      url: https://github.com/google-gemini/gemini-cli/releases/tag/v0.70.0
+      tag: v0.74.1
+      url: https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1
+      published_at: 2026-12-17T20:49:21Z
     license_spdx: Apache-2.0
-    open_issues: 721
+    open_issues: 874
     primary_language: TypeScript
-    pushed_at: 2026-11-22T01:20:21Z
-    stars: 108993
+    pushed_at: 2026-12-19T01:09:12Z
+    stars: 110073
     topics:
       - ai
       - ai-agents
@@ -62,7 +66,7 @@ import:
       - gemini-api
       - mcp-client
       - mcp-server
-    updated_at: 2026-11-22T12:04:04Z
+    updated_at: 2026-12-19T09:52:56Z
   sources:
     - observed_at: 2026-02-01T19:53:47Z
       relation: starred

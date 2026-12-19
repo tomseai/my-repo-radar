@@ -1,0 +1,63 @@
+schema_version: 3
+repository_id: github:harbor-framework/harbor
+research:
+  state: complete
+  source_commit: 3e5af0ba5fa57b180c8b1b088aac24e4f3501958
+  bundle_collected_at: 2026-12-19T10:05:37.315Z
+  researched_at: 2026-12-19T10:07:12.820Z
+  confidence: high
+classification:
+  primary_category: llm-observability
+  topics:
+    - evaluation
+    - ai-agents
+    - coding-agents
+    - sandboxing
+    - testing
+    - containers
+  ecosystems:
+    - claude-code
+    - codex
+project:
+  name: Harbor
+  kind: framework
+  summary: A Python framework for running agent benchmarks in isolated environments, comparing agent and model combinations and generating training rollouts.
+  best_for:
+    - Teams evaluating coding agents on reproducible tasks such as Terminal-Bench
+key_features:
+  - Build and share benchmark datasets and environments
+  - Run concurrent trials locally in Docker or through cloud providers
+  - Generate rollouts for reinforcement learning
+usage:
+  interfaces:
+    - cli
+    - sdk
+  installation:
+    - Install harbor with uv tool or pip on Python 3.12 or later
+  setup: moderate
+technology:
+  languages:
+    - Python
+  notable_components:
+    - Docker
+    - Terminal-Bench
+    - Daytona
+license:
+  spdx: Apache-2.0
+  name: Apache License 2.0
+  notes: null
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v0.30.0
+  latest_release_at: 2026-12-18
+strengths:
+  - A common runner can vary the agent, model and environment while keeping the benchmark version fixed.
+caveats:
+  - Local Terminal-Bench runs require Docker. Hosted models and remote environments may require separate credentials and incur costs.
+sources:
+  - https://raw.githubusercontent.com/harbor-framework/harbor/3e5af0ba5fa57b180c8b1b088aac24e4f3501958/README.md
+  - https://raw.githubusercontent.com/harbor-framework/harbor/3e5af0ba5fa57b180c8b1b088aac24e4f3501958/pyproject.toml
+  - https://raw.githubusercontent.com/harbor-framework/harbor/3e5af0ba5fa57b180c8b1b088aac24e4f3501958/LICENSE
+  - https://github.com/harbor-framework/harbor/releases.atom
+  - https://github.com/harbor-framework/harbor/releases/tag/v0.30.0

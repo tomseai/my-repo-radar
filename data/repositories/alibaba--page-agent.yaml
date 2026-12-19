@@ -42,19 +42,19 @@ import:
     default_branch: main
     description: JavaScript in-page GUI agent. Control web interfaces with natural language.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2656
+    forks: 2639
     homepage: https://alibaba.github.io/page-agent/
     latest_release:
       tag: v1.12.4
       published_at: 2026-09-06T07:46:41Z
       url: https://github.com/alibaba/page-agent/releases/tag/v1.12.4
     license_spdx: MIT
-    open_issues: 101
+    open_issues: 112
     primary_language: TypeScript
-    pushed_at: 2026-11-18T12:13:03Z
-    stars: 29734
+    pushed_at: 2026-12-14T20:07:19Z
+    stars: 29802
     topics:
       - agent
       - ai
@@ -64,7 +64,7 @@ import:
       - mcp
       - typescript
       - web
-    updated_at: 2026-11-22T10:51:27Z
+    updated_at: 2026-12-19T05:05:21Z
   sources:
     - observed_at: 2026-07-19T16:01:30Z
       relation: starred

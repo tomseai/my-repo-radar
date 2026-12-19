@@ -39,7 +39,7 @@ import:
     default_branch: main
     description: Rspack plugin and loaders to build Angular applications
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
     forks: 9
     homepage: https://angular-rspack.dev

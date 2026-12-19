@@ -10,13 +10,16 @@ classification:
   primary_category: "document-and-media"
   topics:
     - document-processing
+    - multi-provider
+    - local-models
     - llms
     - automation
     - api-development
     - data-processing
     - mcp
     - self-hosted
-  ecosystems: []
+  ecosystems:
+    - ollama
 project:
   name: Unstract
   kind: application
@@ -59,8 +62,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.204.0
-  latest_release_at: 2026-11-10
+  latest_release: v0.207.0
+  latest_release_at: 2026-12-14
 strengths:
   - Covers the path from extraction definition through API and ETL delivery
   - Supports multiple LLM providers, text extractors, storage systems, and data destinations
@@ -70,9 +73,9 @@ caveats:
   - Default local credentials must be changed before exposing the platform
   - The AGPL-3.0-only license can impose obligations on modified network deployments
   - Managed-cloud and enterprise capabilities are described separately from the open-source platform
-  - The release feed mixes the core project with independently versioned enterprise releases. The selected v0.204.0 is the latest core release shown
+  - The release refers to the core project, not the independently versioned enterprise builds in the same feed.
 sources:
   - https://raw.githubusercontent.com/Zipstack/unstract/2bbe27eb4decff0d6e9fb3029efe3dd627ce4703/README.md
   - https://raw.githubusercontent.com/Zipstack/unstract/2bbe27eb4decff0d6e9fb3029efe3dd627ce4703/LICENSE
   - https://github.com/Zipstack/unstract/releases.atom
-  - https://github.com/Zipstack/unstract/releases/tag/v0.204.0
+  - https://github.com/Zipstack/unstract/releases/tag/v0.207.0

@@ -40,8 +40,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.10.0
-  latest_release_at: 2026-11-22
+  latest_release: v1.10.3
+  latest_release_at: 2026-12-10
 strengths:
   - A single CLI can analyze a mixed-language tree with consistent output
   - The scoring engine can be embedded independently of the CLI
@@ -52,3 +52,4 @@ sources:
   - https://raw.githubusercontent.com/moznion/cccc/118d362372f53c2c391b2b41a7a0f16c1e29dda7/README.md
   - https://raw.githubusercontent.com/moznion/cccc/118d362372f53c2c391b2b41a7a0f16c1e29dda7/LICENSE
   - https://github.com/moznion/cccc/releases.atom
+  - https://github.com/moznion/cccc/releases/tag/v1.10.3

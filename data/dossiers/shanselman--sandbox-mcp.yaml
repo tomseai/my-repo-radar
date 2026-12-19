@@ -15,7 +15,9 @@ classification:
     - mcp
     - desktop-development
     - automation
-  ecosystems: []
+    - agent-skills
+  ecosystems:
+    - github-copilot
 project:
   name: "sandbox-mcp"
   kind: "application"

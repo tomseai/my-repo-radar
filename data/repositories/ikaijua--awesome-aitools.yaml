@@ -40,19 +40,19 @@ import:
     default_branch: main
     description: This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1063
+    forks: 1338
     homepage: https://ikaijua.github.io/Awesome-AITools-Site/
     latest_release:
       tag: weekly-2026-W46
       published_at: 2026-11-14T16:54:07Z
       url: https://github.com/ikaijua/Awesome-AITools/releases/tag/weekly-2026-W46
     license_spdx: CC-BY-4.0
-    open_issues: 82
+    open_issues: 163
     primary_language: Python
-    pushed_at: 2026-11-22T05:18:47Z
-    stars: 6374
+    pushed_at: 2026-12-19T08:34:30Z
+    stars: 6452
     topics:
       - agent-skills
       - agents
@@ -74,7 +74,7 @@ import:
       - mcp
       - seedance
       - tools
-    updated_at: 2026-11-22T05:37:40Z
+    updated_at: 2026-12-19T09:04:31Z
   sources:
     - observed_at: 2026-04-03T15:40:52Z
       relation: starred

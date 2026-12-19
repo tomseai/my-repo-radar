@@ -10,6 +10,9 @@ classification:
   primary_category: "agent-workspaces"
   topics:
     - coding-agents
+    - agent-skills
+    - mcp
+    - remote-control
     - agent-orchestration
     - parallel-agents
     - multi-provider
@@ -17,6 +20,8 @@ classification:
     - cross-device
     - voice-control
   ecosystems:
+    - cursor
+    - gemini-cli
     - claude-code
     - codex
     - opencode
@@ -40,6 +45,7 @@ key_features:
 
 usage:
   interfaces:
+    - agent-integration
     - cli
     - web
     - desktop
@@ -69,8 +75,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.17.1
-  latest_release_at: 2026-11-21
+  latest_release: v0.22.0
+  latest_release_at: 2026-12-19
 
 strengths:
   - Provides a consistent surface across multiple established coding-agent CLIs
@@ -90,4 +96,4 @@ sources:
   - https://raw.githubusercontent.com/getpaseo/paseo/f596e3f7aaeec2854527cdc482273ddd03bfa334/SECURITY.md
   - https://raw.githubusercontent.com/getpaseo/paseo/f596e3f7aaeec2854527cdc482273ddd03bfa334/package.json
   - https://github.com/getpaseo/paseo/releases.atom
-  - https://github.com/getpaseo/paseo/releases/tag/v0.17.1
+  - https://github.com/getpaseo/paseo/releases/tag/v0.22.0

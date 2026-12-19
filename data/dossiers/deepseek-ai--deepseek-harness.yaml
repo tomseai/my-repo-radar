@@ -28,13 +28,14 @@ project:
     - Plugin authors experimenting with DeepSeek Harness services, tools, interfaces, and runtime extensions
 key_features:
   - Cordis-based plugin architecture used across the agent runtime, tools, interfaces, and configuration
-  - Local Web UI with session management, file previews, trajectories, and an integrated multi-tab terminal
-  - Headless operation that accepts tasks on standard input, resumes sessions, and streams JSON events
+  - Local Web UI with automatic browser launch for local sessions and a URL for SSH sessions
+  - Includes a headless CLI profile and an Electron shell for the bundled runtime and external plugins
   - Agent skills, subagents, MCP clients and resources, shell and filesystem tools, web search, and persistent session components
   - Experimental browser automation through Playwright MCP, Chrome DevTools MCP, or Stagehand
   - Experimental computer use through a CUA Driver MCP integration or native driver
 usage:
   interfaces:
+    - desktop
     - cli
     - web
     - agent-integration
@@ -64,7 +65,7 @@ status:
   latest_release_at: null
 strengths:
   - Plugin boundaries cover a broad set of agent concerns rather than limiting extensibility to tools alone
-  - Provides both an approachable local Web UI and scriptable headless execution with structured events
+  - Supports both browser-based and headless workflows
   - The repository exposes extensive build, test, documentation, packaging, and invariant-checking infrastructure
 caveats:
   - The project explicitly identifies itself as a developer preview with compatibility-breaking changes expected
@@ -74,6 +75,8 @@ caveats:
   - The latest versioned entries in the retained feed are previews, led by dsh-v0.2.3-alpha.2
 sources:
   - https://raw.githubusercontent.com/deepseek-ai/deepseek-harness/4b399c39a6d1479cd84ca591b4d7c88e24d38a96/README.md
+  - https://raw.githubusercontent.com/deepseek-ai/deepseek-harness/4b399c39a6d1479cd84ca591b4d7c88e24d38a96/apps/desktop/package.json
+  - https://raw.githubusercontent.com/deepseek-ai/deepseek-harness/4b399c39a6d1479cd84ca591b4d7c88e24d38a96/apps/cli/package.json
   - https://raw.githubusercontent.com/deepseek-ai/deepseek-harness/4b399c39a6d1479cd84ca591b4d7c88e24d38a96/package.json
   - https://raw.githubusercontent.com/deepseek-ai/deepseek-harness/4b399c39a6d1479cd84ca591b4d7c88e24d38a96/CONTRIBUTING.md
   - https://raw.githubusercontent.com/deepseek-ai/deepseek-harness/4b399c39a6d1479cd84ca591b4d7c88e24d38a96/LICENSE

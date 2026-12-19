@@ -16,7 +16,10 @@ classification:
     - ai-agents
     - mcp
     - multi-agent
-  ecosystems: []
+  ecosystems:
+    - codex
+    - claude-code
+    - cursor
 project:
   name: AI Engineering from Scratch
   kind: guide
@@ -59,8 +62,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v2026.11.4
-  latest_release_at: 2026-11-18
+  latest_release: v2026.12.2
+  latest_release_at: 2026-12-18
 strengths:
   - Connects foundational concepts to production-oriented systems rather than treating them as separate curricula
   - Provides both linear progression and clear entry points for experienced learners
@@ -75,4 +78,4 @@ sources:
   - https://raw.githubusercontent.com/rohitg00/ai-engineering-from-scratch/9712e323fde8cb2ec933310ac619e920e8e31017/requirements.txt
   - https://raw.githubusercontent.com/rohitg00/ai-engineering-from-scratch/9712e323fde8cb2ec933310ac619e920e8e31017/CHANGELOG.md
   - https://github.com/rohitg00/ai-engineering-from-scratch/releases.atom
-  - https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.11.4
+  - https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.12.2

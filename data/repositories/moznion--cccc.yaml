@@ -37,21 +37,21 @@ import:
     default_branch: main
     description: A tool/library for measurement of "C"ognitive "C"omplexity and "C"yclomatic "C"omplexity
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 18
+    forks: 19
     homepage: https://crates.io/crates/cccc-core
     latest_release:
-      tag: v1.10.0
-      published_at: 2026-11-22T01:45:30Z
-      url: https://github.com/moznion/cccc/releases/tag/v1.10.0
+      tag: v1.10.3
+      url: https://github.com/moznion/cccc/releases/tag/v1.10.3
+      published_at: 2026-12-10T11:26:37Z
     license_spdx: MIT
-    open_issues: 1
+    open_issues: 10
     primary_language: Rust
-    pushed_at: 2026-11-22T01:42:05Z
-    stars: 614
+    pushed_at: 2026-12-18T22:20:49Z
+    stars: 643
     topics: []
-    updated_at: 2026-11-22T03:55:36Z
+    updated_at: 2026-12-19T03:55:50Z
   sources:
     - observed_at: 2026-10-19T16:48:52Z
       relation: starred

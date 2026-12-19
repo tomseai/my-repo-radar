@@ -41,16 +41,16 @@ import:
     default_branch: main
     description: A curated list of Artificial Intelligence Top Tools
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2661
+    forks: 2965
     homepage: ""
     latest_release: null
     license_spdx: MIT
-    open_issues: 1823
+    open_issues: 2162
     primary_language: null
     pushed_at: 2025-12-31T14:46:19Z
-    stars: 6617
+    stars: 6729
     topics:
       - ai
       - ai-agent
@@ -72,7 +72,7 @@ import:
       - top-ai-tools
       - vibe-coding
       - workflow
-    updated_at: 2026-11-22T07:07:29Z
+    updated_at: 2026-12-19T09:46:46Z
   sources:
     - observed_at: 2026-04-03T15:38:23Z
       relation: starred

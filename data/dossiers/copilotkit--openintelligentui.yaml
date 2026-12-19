@@ -10,6 +10,7 @@ classification:
   primary_category: "frontend-and-ui"
   topics:
     - ai-agents
+    - chat-ui
     - generative-ui
     - mcp
     - tool-use

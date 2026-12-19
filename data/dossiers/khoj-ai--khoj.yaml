@@ -18,7 +18,8 @@ classification:
     - document-processing
     - self-hosted
     - local-models
-  ecosystems: []
+  ecosystems:
+    - ollama
 
 project:
   name: Khoj

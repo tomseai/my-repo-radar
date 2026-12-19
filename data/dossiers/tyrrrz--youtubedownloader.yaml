@@ -9,7 +9,6 @@ research:
 classification:
   primary_category: "productivity-and-content"
   topics:
-    - desktop-development
     - open-source
   ecosystems: []
 project:
@@ -45,12 +44,12 @@ license:
   spdx: MIT
   name: MIT License
   notes: >-
-    License.txt grants MIT terms to the software and documentation. The README also states separate project-use conditions in its introductory notice.
+    License.txt grants MIT terms. Separately, the README says use implies condemning Russia's war against Ukraine, recognizing Russia as a terrorist state and supporting Ukraine's territorial integrity.
 status:
   lifecycle: maintenance
   archived: false
-  latest_release: 1.17.1
-  latest_release_at: "2026-10-25"
+  latest_release: 1.17.2
+  latest_release_at: 2026-11-29
 strengths:
   - Combines URL, playlist, channel, and search-driven downloads in one cross-platform GUI
   - Provides media-selection features for quality, formats, alternate audio, subtitles, and tags
@@ -66,4 +65,4 @@ sources:
   - https://raw.githubusercontent.com/Tyrrrz/YoutubeDownloader/a419ef2be70392e57d31bd5103f1d6d0d20b3919/License.txt
   - https://raw.githubusercontent.com/Tyrrrz/YoutubeDownloader/a419ef2be70392e57d31bd5103f1d6d0d20b3919/.github/workflows/main.yml
   - https://github.com/Tyrrrz/YoutubeDownloader/releases.atom
-  - https://github.com/Tyrrrz/YoutubeDownloader/releases/tag/1.17.1
+  - https://github.com/Tyrrrz/YoutubeDownloader/releases/tag/1.17.2

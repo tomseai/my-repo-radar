@@ -40,19 +40,19 @@ import:
     default_branch: main
     description: An OpenTelemetry backend in a Docker container image
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 221
+    forks: 223
     homepage: ""
     latest_release:
-      tag: v0.41.1
-      published_at: 2026-11-20T09:04:06Z
-      url: https://github.com/grafana/docker-otel-lgtm/releases/tag/v0.41.1
+      tag: v0.44.0
+      url: https://github.com/grafana/docker-otel-lgtm/releases/tag/v0.44.0
+      published_at: 2026-12-18T09:03:44Z
     license_spdx: Apache-2.0
-    open_issues: 14
+    open_issues: 13
     primary_language: Shell
-    pushed_at: 2026-11-21T22:03:15Z
-    stars: 2168
+    pushed_at: 2026-12-18T09:03:43Z
+    stars: 2188
     topics:
       - grafana
       - loki
@@ -61,7 +61,7 @@ import:
       - prometheus
       - pyroscope
       - tempo
-    updated_at: 2026-11-22T04:44:06Z
+    updated_at: 2026-12-19T00:18:19Z
   sources:
     - observed_at: 2026-04-05T17:11:52Z
       relation: starred

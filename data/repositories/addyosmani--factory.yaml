@@ -49,22 +49,22 @@ import:
     default_branch: main
     description: A reference software factory for Claude Code and Codex
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 27
+    forks: 33
     homepage: null
     latest_release: null
     license_spdx: MIT
     open_issues: 4
     primary_language: Shell
     pushed_at: 2026-08-21T18:28:27Z
-    stars: 374
+    stars: 466
     topics:
       - agentic-engineering
       - claude-code
       - codex
       - software-factory
-    updated_at: 2026-11-20T06:59:27Z
+    updated_at: 2026-12-19T01:29:55Z
   sources:
     - observed_at: 2026-09-13T16:30:42Z
       relation: starred

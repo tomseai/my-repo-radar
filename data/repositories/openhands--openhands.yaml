@@ -42,19 +42,19 @@ import:
     default_branch: main
     description: "🙌 OpenHands: AI-Driven Development"
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 12584
+    forks: 12892
     homepage: https://openhands.dev
     latest_release:
-      tag: v1.43.0
-      published_at: 2026-11-20T18:51:00Z
-      url: https://github.com/OpenHands/OpenHands/releases/tag/v1.43.0
+      tag: v1.57.0
+      url: https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0
+      published_at: 2026-12-18T20:34:48Z
     license_spdx: MIT
-    open_issues: 1237
+    open_issues: 1450
     primary_language: TypeScript
-    pushed_at: 2026-11-22T12:02:40Z
-    stars: 94026
+    pushed_at: 2026-12-19T09:50:55Z
+    stars: 95862
     topics:
       - agent
       - artificial-intelligence
@@ -65,7 +65,7 @@ import:
       - gpt
       - llm
       - openai
-    updated_at: 2026-11-22T11:52:02Z
+    updated_at: 2026-12-19T10:08:59Z
   sources:
     - observed_at: 2026-04-03T15:27:20Z
       relation: starred

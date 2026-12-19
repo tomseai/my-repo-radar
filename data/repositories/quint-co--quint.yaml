@@ -1,0 +1,88 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-19T10:07:12.820Z
+  classification:
+    primary_category: developer-tooling
+    state: confirmed
+    topics:
+      - formal-verification
+      - testing
+      - agent-skills
+      - debugging
+    technologies:
+      - typescript
+      - nodejs
+    use_cases:
+      - test-software
+      - improve-developer-workflow
+  summary:
+    one_line: An executable specification language based on the Temporal Logic of Actions for modeling distributed systems and checking design properties before implementation.
+    why_useful: The language and editor tooling let developers investigate design assumptions before committing to an implementation.
+  evidence:
+    - claim: An executable specification language based on the Temporal Logic of Actions for modeling distributed systems and checking design properties before implementation.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/quint-co/quint/77d444b0a5f8a42079ada40359761dc81765d19f/quint/README.md
+      checked_at: 2026-12-19
+      confidence: high
+    - claim: Type-check executable specifications; Check system properties and test implementations against specifications; Install skills for writing, modeling and verifying Quint specifications
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/quint-co/quint/77d444b0a5f8a42079ada40359761dc81765d19f/quint/README.md
+      checked_at: 2026-12-19
+      confidence: high
+    - claim: "Product-specific integration or skills: claude-code."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/quint-co/quint/77d444b0a5f8a42079ada40359761dc81765d19f/quint/README.md
+      checked_at: 2026-12-19
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:quint-co/quint
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2021-05-28T14:01:41Z
+    default_branch: main
+    description: An executable specification language  with delightful tooling based on the temporal logic of actions (TLA)
+    disabled: false
+    fetched_at: 2026-12-19T10:09:28.681Z
+    fork: false
+    forks: 190
+    homepage: https://quint.sh
+    latest_release: null
+    license_spdx: Apache-2.0
+    open_issues: 283
+    primary_language: TypeScript
+    pushed_at: 2026-12-18T16:13:54Z
+    stars: 2398
+    topics:
+      - apalache
+      - formal-methods
+      - formal-verification
+      - language
+      - quint
+      - specification
+      - specification-language
+      - tlaplus
+      - verification
+    updated_at: 2026-12-19T07:56:13Z
+  sources:
+    - observed_at: 2026-12-12T17:11:36Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: refreshed
+repository:
+  aliases: []
+  github_node_id: MDEwOlJlcG9zaXRvcnkzNzE3MTkxMTI=
+  host: github.com
+  name: quint
+  owner: quint-co
+  url: https://github.com/quint-co/quint
+version: 1

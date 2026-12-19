@@ -55,29 +55,29 @@ import:
     default_branch: main
     description: Explore, evaluate, and improve GitHub Copilot customizations with repeatable evals and saved results.
     disabled: false
-    fetched_at: 2026-12-12T09:05:32.297Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2
+    forks: 5
     homepage: https://aka.ms/evals
     latest_release: null
     license_spdx: NOASSERTION
-    open_issues: 6
+    open_issues: 8
     primary_language: null
-    pushed_at: 2026-12-12T08:58:18Z
-    stars: 37
+    pushed_at: 2026-12-19T02:19:51Z
+    stars: 46
     topics:
       - agent-plugins
       - ai
       - copilot-plugins
       - evals
       - github-copilot
-    updated_at: 2026-12-11T17:36:12Z
+    updated_at: 2026-12-19T02:10:45Z
   sources:
     - observed_at: 2026-12-03T19:58:42Z
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: imported
+  state: refreshed
 repository:
   aliases: []
   github_node_id: R_kgDOVZKgQQ

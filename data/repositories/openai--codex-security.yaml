@@ -49,19 +49,19 @@ import:
     default_branch: main
     description: "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security"
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1127
+    forks: 1211
     homepage: https://developers.openai.com/codex/security
     latest_release:
-      tag: npm-v0.10.1
-      published_at: 2026-11-18T19:21:09Z
-      url: https://github.com/openai/codex-security/releases/tag/npm-v0.10.1
+      tag: npm-v0.14.1
+      url: https://github.com/openai/codex-security/releases/tag/npm-v0.14.1
+      published_at: 2026-12-16T23:04:16Z
     license_spdx: Apache-2.0
-    open_issues: 219
+    open_issues: 169
     primary_language: TypeScript
-    pushed_at: 2026-11-22T10:53:24Z
-    stars: 14266
+    pushed_at: 2026-12-19T09:05:59Z
+    stars: 14795
     topics:
       - ai-security
       - application-security
@@ -78,7 +78,7 @@ import:
       - security
       - typescript
       - vulnerability-scanning
-    updated_at: 2026-11-22T11:43:16Z
+    updated_at: 2026-12-19T09:35:13Z
   sources:
     - observed_at: 2026-08-15T12:33:53Z
       relation: starred

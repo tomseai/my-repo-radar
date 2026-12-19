@@ -40,19 +40,19 @@ import:
     default_branch: main
     description: Dolt – Git for Data
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 925
+    forks: 943
     homepage: https://www.dolthub.com
     latest_release:
-      tag: v2.7.6
-      published_at: 2026-11-21T03:47:44Z
-      url: https://github.com/dolthub/dolt/releases/tag/v2.7.6
+      tag: v2.8.6
+      url: https://github.com/dolthub/dolt/releases/tag/v2.8.6
+      published_at: 2026-12-19T00:38:05Z
     license_spdx: Apache-2.0
-    open_issues: 681
+    open_issues: 671
     primary_language: Go
-    pushed_at: 2026-11-21T03:47:44Z
-    stars: 24957
+    pushed_at: 2026-12-19T09:16:47Z
+    stars: 25163
     topics:
       - agent-memory
       - agent-memory-server
@@ -74,7 +74,7 @@ import:
       - mysql
       - sql
       - version-controlled-database
-    updated_at: 2026-11-22T10:03:16Z
+    updated_at: 2026-12-19T02:10:15Z
   sources:
     - observed_at: 2026-07-19T16:00:12Z
       relation: starred

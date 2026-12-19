@@ -14,7 +14,6 @@ classification:
     - self-hosted
     - containers
     - devops
-    - mcp
   ecosystems: []
 project:
   name: docker-otel-lgtm
@@ -34,7 +33,6 @@ key_features:
 usage:
   interfaces:
     - web
-    - agent-integration
     - api
   installation:
     - Docker image from Docker Hub
@@ -60,13 +58,14 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.41.1
-  latest_release_at: 2026-11-20
+  latest_release: v0.44.0
+  latest_release_at: 2026-12-18
 strengths:
   - Starts a useful multi-signal OpenTelemetry backend with a single container image
   - Makes it easy to inspect telemetry in Grafana while retaining familiar backend components
   - Supports customization and examples without requiring a separate production stack installation
 caveats:
+  - Agent-assisted troubleshooting uses a separate host-side gcx installation; the image no longer bootstraps MCP
   - The project explicitly targets development, demonstrations, and testing rather than production deployment
   - The default Grafana credentials are admin/admin and must not be left unchanged outside a disposable local environment
   - Enabling eBPF instrumentation requires Linux kernel 5.8+ with BTF and gives the container host PID access plus privileged Docker permissions
@@ -76,4 +75,4 @@ sources:
   - https://raw.githubusercontent.com/grafana/docker-otel-lgtm/9b30c772d3bc0a2d1d6fcf1892c7eb4f0274a88c/docker/Dockerfile
   - https://raw.githubusercontent.com/grafana/docker-otel-lgtm/9b30c772d3bc0a2d1d6fcf1892c7eb4f0274a88c/LICENSE
   - https://github.com/grafana/docker-otel-lgtm/releases.atom
-  - https://github.com/grafana/docker-otel-lgtm/releases/tag/v0.41.1
+  - https://github.com/grafana/docker-otel-lgtm/releases/tag/v0.44.0

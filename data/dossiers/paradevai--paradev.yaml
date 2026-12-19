@@ -17,6 +17,8 @@ classification:
     - worktrees
     - mcp
     - code-review
+    - remote-control
+    - cross-device
   ecosystems: []
 project:
   name: Paradev
@@ -62,8 +64,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: desktop-v2.0.11
-  latest_release_at: 2026-11-20
+  latest_release: desktop-v2.0.21
+  latest_release_at: 2026-12-18
 
 strengths:
   - Separates concurrent agent tasks with Git worktrees
@@ -73,8 +75,9 @@ strengths:
 caveats:
   - macOS is the primary desktop target; Linux is experimental and Windows is not yet available. Remote execution depends on the selected environment.
   - Worktrees separate files but do not sandbox agent processes.
-  - The project was previously named Superset; its CLI retains that name.
+  - The project was previously named Superset. Check the CLI name for your installed version.
   - Agents have separate authentication and installation requirements.
+  - The free plan covers local workspaces. Mobile access and cloud workspaces require paid plans.
   - The desktop, CLI, and canary builds follow separate release streams.
 
 sources:
@@ -83,4 +86,4 @@ sources:
   - https://raw.githubusercontent.com/ParadevAI/Paradev/fb2a331fc858a8bf98c4c60c43a330d4a821f6c2/package.json
   - https://raw.githubusercontent.com/ParadevAI/Paradev/fb2a331fc858a8bf98c4c60c43a330d4a821f6c2/apps/desktop/package.json
   - https://github.com/ParadevAI/Paradev/releases.atom
-  - https://github.com/ParadevAI/Paradev/releases/tag/desktop-v2.0.11
+  - https://github.com/ParadevAI/Paradev/releases/tag/desktop-v2.0.21

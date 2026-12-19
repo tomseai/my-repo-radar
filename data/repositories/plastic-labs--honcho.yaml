@@ -42,19 +42,19 @@ import:
     default_branch: main
     description: " Memory library for building stateful agents"
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1002
+    forks: 1028
     homepage: https://honcho.dev/docs
     latest_release:
-      tag: v3.6.1
-      published_at: 2026-11-11T16:21:35Z
-      url: https://github.com/plastic-labs/honcho/releases/tag/v3.6.1
+      tag: v3.9.0
+      url: https://github.com/plastic-labs/honcho/releases/tag/v3.9.0
+      published_at: 2026-12-15T18:14:38Z
     license_spdx: AGPL-3.0
-    open_issues: 202
+    open_issues: 181
     primary_language: Python
-    pushed_at: 2026-11-21T17:48:40Z
-    stars: 8226
+    pushed_at: 2026-12-18T21:54:50Z
+    stars: 8557
     topics:
       - agent-memory
       - agentic-rag
@@ -66,7 +66,7 @@ import:
       - dsh-plugin
       - llm
       - memory
-    updated_at: 2026-11-22T11:32:52Z
+    updated_at: 2026-12-19T08:39:40Z
   sources:
     - observed_at: 2026-05-23T13:17:49Z
       relation: starred

@@ -18,7 +18,10 @@ classification:
     - deployment
     - observability
     - api-development
-  ecosystems: []
+  ecosystems:
+    - hermes-agent
+    - langchain
+    - langgraph
 project:
   name: Bindu
   kind: framework
@@ -64,8 +67,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: 2026.22.4
-  latest_release_at: 2026-05-28
+  latest_release: 2026.48.4
+  latest_release_at: 2026-11-25
 
 strengths:
   - Combines communication, identity, authorization, payment, and operations concerns in one documented stack
@@ -76,7 +79,7 @@ caveats:
   - Basic use requires Python 3.12+ and uv; examples also require an API key for a supported LLM provider
   - Production deployment can require security and infrastructure services such as step-ca, Hydra, PostgreSQL, Redis, and payment infrastructure
   - Default-on mTLS is documented specifically for the inbox personal agent, not as a universal deployment guarantee
-  - The latest retained release documents payment-settlement edge cases that require manual reconciliation and do not have automatic refunds
+  - Release 2026.22.4 documented failed payment settlements requiring manual reconciliation and orphan payments without automatic refunds. Check the deployed version.
 
 sources:
   - https://raw.githubusercontent.com/GetBindu/Bindu/d4efe4816cbe48423e7e7fb707824a71344ca234/README.md
@@ -85,3 +88,4 @@ sources:
   - https://raw.githubusercontent.com/GetBindu/Bindu/d4efe4816cbe48423e7e7fb707824a71344ca234/docs/SECURITY_STACK.md
   - https://github.com/GetBindu/Bindu/releases.atom
   - https://github.com/GetBindu/Bindu/commit/d4efe4816cbe48423e7e7fb707824a71344ca234
+  - https://github.com/GetBindu/Bindu/releases/tag/2026.48.4

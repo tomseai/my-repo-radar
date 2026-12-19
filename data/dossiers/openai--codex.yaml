@@ -32,6 +32,7 @@ key_features:
 usage:
   interfaces:
     - cli
+    - tui
     - desktop
     - ide
   installation:
@@ -56,8 +57,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: rust-v0.171.0
-  latest_release_at: 2026-11-20
+  latest_release: rust-v0.179.0
+  latest_release_at: 2026-12-17
 strengths:
   - Multiple official installation paths reduce friction across platforms
   - The same product is documented for terminal, IDE, and desktop workflows
@@ -68,7 +69,8 @@ caveats:
   - The repository is a large Rust workspace, so source development has more dependencies than installing the CLI
 sources:
   - https://raw.githubusercontent.com/openai/codex/cf3ff1530d821ec2d26452da4971d8e3e7d18d25/README.md
+  - https://raw.githubusercontent.com/openai/codex/cf3ff1530d821ec2d26452da4971d8e3e7d18d25/codex-rs/Cargo.toml
   - https://raw.githubusercontent.com/openai/codex/cf3ff1530d821ec2d26452da4971d8e3e7d18d25/LICENSE
   - https://raw.githubusercontent.com/openai/codex/cf3ff1530d821ec2d26452da4971d8e3e7d18d25/codex-cli/package.json
   - https://github.com/openai/codex/releases.atom
-  - https://github.com/openai/codex/releases/tag/rust-v0.171.0
+  - https://github.com/openai/codex/releases/tag/rust-v0.179.0

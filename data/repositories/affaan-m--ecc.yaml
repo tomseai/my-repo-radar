@@ -38,19 +38,19 @@ import:
     default_branch: main
     description: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 45409
+    forks: 47497
     homepage: https://ecc.tools
     latest_release:
       tag: v2.2.3
       published_at: 2026-10-01T23:00:36Z
       url: https://github.com/affaan-m/ECC/releases/tag/v2.2.3
     license_spdx: MIT
-    open_issues: 168
+    open_issues: 198
     primary_language: JavaScript
-    pushed_at: 2026-11-20T01:13:45Z
-    stars: 308632
+    pushed_at: 2026-12-19T09:51:43Z
+    stars: 324850
     topics:
       - ai-agents
       - anthropic
@@ -60,7 +60,7 @@ import:
       - llm
       - mcp
       - productivity
-    updated_at: 2026-11-22T12:06:46Z
+    updated_at: 2026-12-19T10:08:38Z
   sources:
     - observed_at: 2026-04-03T15:18:58Z
       relation: starred

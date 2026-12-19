@@ -2,11 +2,11 @@
 
 # Realtime Collaboration
 
-[Back to the main catalog](../README.md) | **8 repositories**
+[Back to the main catalog](../README.md) | **10 repositories**
 
 ## Primary categories represented
 
-- [Agent Workspaces](../categories/agent-workspaces.md) (1)
+- [Agent Workspaces](../categories/agent-workspaces.md) (3)
 - [Data and Processing](../categories/data-and-processing.md) (2)
 - [Developer Tooling](../categories/developer-tooling.md) (1)
 - [Frontend and UI](../categories/frontend-and-ui.md) (1)
@@ -27,7 +27,7 @@ A self-hosted realtime collaborative text editor with authorship tracking, revis
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 18,628
+- **GitHub stars:** 18,671
 
 **Key features**
 
@@ -50,7 +50,7 @@ An open-source, hand-drawn-style virtual whiteboard for diagrams and wireframes,
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 136,103
+- **GitHub stars:** 137,670
 
 **Key features**
 
@@ -67,13 +67,13 @@ A collaboration SDK and hosted infrastructure for adding realtime synchronizatio
 - **Category:** [Data and Processing](../categories/data-and-processing.md#repo-liveblocks--liveblocks)
 - **Topics:** [Realtime Collaboration](../topics/realtime-collaboration.md#repo-liveblocks--liveblocks) | [Realtime](../topics/realtime.md#repo-liveblocks--liveblocks) | [AI Agents](../topics/ai-agents.md#repo-liveblocks--liveblocks) | [Frontend Development](../topics/frontend-development.md#repo-liveblocks--liveblocks) | [UI Components](../topics/ui-components.md#repo-liveblocks--liveblocks)
 - **Kind:** Library
-- **Interfaces:** Web, SDK, API
+- **Interfaces:** CLI, Web, SDK, API
 - **Ecosystems:** None established
 - **Best for:** Product teams adding realtime collaboration without building synchronization infrastructure; React and JavaScript teams building collaborative editors and shared workspaces
 - **Languages:** TypeScript, Python
 - **License:** Mixed Apache-2.0 and AGPL-3.0-or-later licensing
 - **Lifecycle:** Active
-- **GitHub stars:** 4,773
+- **GitHub stars:** 4,806
 
 **Key features**
 
@@ -85,18 +85,18 @@ A collaboration SDK and hosted infrastructure for adding realtime synchronizatio
 
 ## [Hazel Chat](https://github.com/MapleTechLabs/hazel)
 
-A team chat application with channels and direct messages, a Foldkit web interface, and real-time synchronization from Cloudflare Durable Objects into TanStack DB.
+A team chat application with channels and direct messages, a web interface, and real-time synchronization from Cloudflare Durable Objects into TanStack DB.
 
 - **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-mapletechlabs--hazel)
-- **Topics:** [Chat UI](../topics/chat-ui.md#repo-mapletechlabs--hazel) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-mapletechlabs--hazel) | [Local First](../topics/local-first.md#repo-mapletechlabs--hazel) | [Realtime](../topics/realtime.md#repo-mapletechlabs--hazel)
+- **Topics:** [Chat UI](../topics/chat-ui.md#repo-mapletechlabs--hazel) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-mapletechlabs--hazel) | [Realtime](../topics/realtime.md#repo-mapletechlabs--hazel)
 - **Kind:** Application
-- **Interfaces:** CLI, Web
+- **Interfaces:** CLI, Web, Desktop
 - **Ecosystems:** None established
 - **Best for:** Teams looking for an inspectable, real-time team chat application; Developers studying an Effect and Cloudflare Durable Objects application
 - **Languages:** TypeScript
 - **License:** FSL-1.1-ALv2
 - **Lifecycle:** Active
-- **GitHub stars:** 741
+- **GitHub stars:** 764
 
 **Key features**
 
@@ -111,21 +111,44 @@ A team chat application with channels and direct messages, a Foldkit web interfa
 An open-source visual desktop workspace for working with coding agents, files, sessions, tasks, and Git worktrees, with a companion mobile app.
 
 - **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-nimbalyst--nimbalyst)
-- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-nimbalyst--nimbalyst) | [Agent Development Environments](../topics/agent-development-environments.md#repo-nimbalyst--nimbalyst) | [Worktrees](../topics/worktrees.md#repo-nimbalyst--nimbalyst) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-nimbalyst--nimbalyst)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-nimbalyst--nimbalyst) | [Agent Development Environments](../topics/agent-development-environments.md#repo-nimbalyst--nimbalyst) | [Parallel Agents](../topics/parallel-agents.md#repo-nimbalyst--nimbalyst) | [Worktrees](../topics/worktrees.md#repo-nimbalyst--nimbalyst) | [Git](../topics/git.md#repo-nimbalyst--nimbalyst) | [MCP](../topics/mcp.md#repo-nimbalyst--nimbalyst) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-nimbalyst--nimbalyst)
 - **Kind:** Application
-- **Interfaces:** Desktop, Mobile
+- **Interfaces:** Desktop, Mobile, CLI, SDK, Agent integration
 - **Ecosystems:** Claude Code, Codex, OpenCode, GitHub Copilot
 - **Best for:** Developers who want to supervise several coding-agent sessions visually; Teams that need shared task, document, and session context around agent work
 - **Languages:** TypeScript, JavaScript, Swift
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 2,096
+- **GitHub stars:** 2,206
 
 **Key features**
 
   - Provides WYSIWYG editors and red/green approval flows for agent-authored file changes
   - Supports Markdown, mockups, Mermaid, Excalidraw, CSV, data models, and Monaco code editing
   - Organizes parallel sessions with file links, search and resume, and a Kanban board
+
+<a id="repo-omnigent-ai--omnigent"></a>
+
+## [Omnigent](https://github.com/omnigent-ai/omnigent)
+
+An alpha open-source meta-harness and agent runtime that provides a common orchestration layer across coding-agent harnesses and custom agents, with collaborative sessions, sandbox targets, and configurable action and spend policies.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-omnigent-ai--omnigent)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-omnigent-ai--omnigent) | [Agent Harnesses](../topics/agent-harnesses.md#repo-omnigent-ai--omnigent) | [Agent Orchestration](../topics/agent-orchestration.md#repo-omnigent-ai--omnigent) | [Multi Agent](../topics/multi-agent.md#repo-omnigent-ai--omnigent) | [Agent Governance](../topics/agent-governance.md#repo-omnigent-ai--omnigent) | [Sandboxing](../topics/sandboxing.md#repo-omnigent-ai--omnigent) | [Policy Enforcement](../topics/policy-enforcement.md#repo-omnigent-ai--omnigent) | [Self Hosted](../topics/self-hosted.md#repo-omnigent-ai--omnigent) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-omnigent-ai--omnigent)
+- **Kind:** Framework
+- **Interfaces:** CLI, Web, Desktop, IDE
+- **Ecosystems:** Claude Code, Codex, OpenCode, Cursor, GitHub Copilot, Pi, Hermes Agent
+- **Best for:** Developers who need to mix supported coding-agent harnesses and custom YAML agents; Teams that want shared agent sessions across terminal, browser, phone, or desktop interfaces
+- **Languages:** Python, TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 11,858
+
+**Key features**
+
+  - Runs Claude Code, Codex, Cursor, OpenCode, Hermes, Pi, and custom YAML-defined agents through one layer
+  - Synchronizes sessions, sub-agents, terminals, and files across terminal, browser, and phone access
+  - Offers cloud sandbox targets and server-provisioned managed hosts for sessions
 
 <a id="repo-psmux--psmux"></a>
 
@@ -142,13 +165,36 @@ A native Rust terminal multiplexer for Windows that uses ConPTY directly, implem
 - **Languages:** Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 3,893
+- **GitHub stars:** 4,006
 
 **Key features**
 
   - Native Windows ConPTY implementation with psmux, pmux, and tmux command aliases
   - Reads tmux configuration and supports themes, mouse input, layouts, and copy mode
   - Persists sessions across terminal crashes and SSH disconnects
+
+<a id="repo-slopus--happy"></a>
+
+## [Happy Engineering](https://github.com/slopus/happy)
+
+A multi-model coding workspace with desktop and agent runtime companion repositories, native mobile session access, and a CLI wrapper for existing Claude Code and Codex users.
+
+- **Category:** [Agent Workspaces](../categories/agent-workspaces.md#repo-slopus--happy)
+- **Topics:** [Coding Agents](../topics/coding-agents.md#repo-slopus--happy) | [Cross Device](../topics/cross-device.md#repo-slopus--happy) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-slopus--happy) | [Remote Control](../topics/remote-control.md#repo-slopus--happy) | [Realtime](../topics/realtime.md#repo-slopus--happy) | [Security](../topics/security.md#repo-slopus--happy) | [Open Source](../topics/open-source.md#repo-slopus--happy)
+- **Kind:** Application
+- **Interfaces:** CLI, Desktop, Mobile, API
+- **Ecosystems:** OpenCode, Claude Code, Codex
+- **Best for:** Developers who want to continue coding-agent sessions across desktop and mobile; Teams using the new desktop and harness stack to collaborate in shared sessions
+- **Languages:** TypeScript, Rust, Swift, Kotlin
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 25,125
+
+**Key features**
+
+  - Coordinates Claude, Codex, Grok, and additional models or harnesses through the desktop stack
+  - Supports multiplayer sessions that participants can observe and steer together
+  - Continues sessions on native iOS and Android apps with documented end-to-end encrypted sync
 
 <a id="repo-ueberdosis--tiptap"></a>
 
@@ -165,7 +211,7 @@ A headless rich-text editor framework built on ProseMirror, with extensible docu
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 39,157
+- **GitHub stars:** 39,336
 
 **Key features**
 
@@ -188,7 +234,7 @@ A high-performance CRDT framework with shared data types for building collaborat
 - **Languages:** JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 23,096
+- **GitHub stars:** 23,202
 
 **Key features**
 

@@ -29,6 +29,7 @@ key_features:
   - Connects SDKs to managed realtime infrastructure
 usage:
   interfaces:
+    - cli
     - web
     - sdk
     - api
@@ -51,18 +52,17 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v3.25.1
-  latest_release_at: 2026-11-13
+  latest_release: v3.25.3
+  latest_release_at: 2026-12-17
 strengths:
   - Covers both low-level collaboration primitives and ready-made product components
   - Maintains broad framework and editor integrations in one ecosystem
 caveats:
   - The main workflow depends on a Liveblocks hosted account and service
   - Licensing varies by package, so consumers should verify the component they use
-  - v3.25.2 appears as a Git tag, while v3.25.1 is the latest published GitHub release
 sources:
   - https://raw.githubusercontent.com/liveblocks/liveblocks/d91fcd75028788bd3e8b93df174df378a5a4d005/README.md
   - https://raw.githubusercontent.com/liveblocks/liveblocks/d91fcd75028788bd3e8b93df174df378a5a4d005/LICENSE
   - https://github.com/liveblocks/liveblocks/releases.atom
-  - https://github.com/liveblocks/liveblocks/releases/tag/v3.25.1
   - https://raw.githubusercontent.com/liveblocks/liveblocks/d91fcd75028788bd3e8b93df174df378a5a4d005/CHANGELOG.md
+  - https://github.com/liveblocks/liveblocks/releases/tag/v3.25.3

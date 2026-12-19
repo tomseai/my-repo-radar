@@ -38,7 +38,7 @@ import:
     default_branch: master
     description: useReducer + useEffect = useEffectReducer
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
     forks: 27
     homepage: ""
@@ -50,14 +50,14 @@ import:
     open_issues: 5
     primary_language: TypeScript
     pushed_at: 2026-10-28T16:01:28Z
-    stars: 865
+    stars: 866
     topics:
       - hacktoberfest
       - hook
       - react
       - reducer
       - state
-    updated_at: 2026-11-12T05:31:57Z
+    updated_at: 2026-11-29T17:01:42Z
   sources:
     - observed_at: 2026-11-01T14:42:17Z
       relation: starred

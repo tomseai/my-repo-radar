@@ -65,8 +65,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v2.0.1
-  latest_release_at: 2026-11-18
+  latest_release: v2.0.16
+  latest_release_at: 2026-12-18
 
 strengths:
   - Covers six mainstream application languages with a shared Copilot agent-runtime model
@@ -85,4 +85,4 @@ sources:
   - https://raw.githubusercontent.com/microsoft/copilot-sdk/5378d2d47d357cf2d88791f283ec2a6b5b330f82/docs/hooks/hooks-overview.md
   - https://raw.githubusercontent.com/microsoft/copilot-sdk/5378d2d47d357cf2d88791f283ec2a6b5b330f82/LICENSE
   - https://github.com/microsoft/copilot-sdk/releases.atom
-  - https://github.com/microsoft/copilot-sdk/releases/tag/v2.0.1
+  - https://github.com/microsoft/copilot-sdk/releases/tag/v2.0.16

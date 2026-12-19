@@ -39,19 +39,19 @@ import:
     default_branch: main
     description: Learn how to get started using the GitHub Copilot CLI!
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2635
+    forks: 2658
     homepage: https://gh.io/copilot-cli-course
     latest_release: null
     license_spdx: MIT
-    open_issues: 5
+    open_issues: 0
     primary_language: Tape
-    pushed_at: 2026-11-18T18:24:39Z
-    stars: 2922
+    pushed_at: 2026-12-16T22:08:45Z
+    stars: 2938
     topics:
       - ai-ready
-    updated_at: 2026-11-22T05:26:08Z
+    updated_at: 2026-12-18T07:06:42Z
   sources:
     - observed_at: 2026-03-22T15:44:51Z
       relation: starred

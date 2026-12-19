@@ -13,6 +13,8 @@ classification:
     - ai-agents
     - agent-orchestration
     - observability
+    - visualization
+    - token-usage
     - developer-productivity
   ecosystems:
     - claude-code
@@ -39,6 +41,7 @@ usage:
     - cli
     - web
     - ide
+    - agent-integration
   installation:
     - npx agent-flow-app
     - VS Code Marketplace extension
@@ -62,8 +65,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.9.6
-  latest_release_at: 2026-11-20
+  latest_release: v0.9.7
+  latest_release_at: 2026-12-16
 
 strengths:
   - Makes otherwise opaque coding-agent execution inspectable in real time
@@ -80,4 +83,4 @@ sources:
   - https://raw.githubusercontent.com/patoles/agent-flow/adc019c95a10320aba739954da097adedebe1952/LICENSE
   - https://raw.githubusercontent.com/patoles/agent-flow/adc019c95a10320aba739954da097adedebe1952/extension/package.json
   - https://github.com/patoles/agent-flow/releases.atom
-  - https://github.com/patoles/agent-flow/releases/tag/v0.9.6
+  - https://github.com/patoles/agent-flow/releases/tag/v0.9.7

@@ -17,11 +17,13 @@ classification:
     - sandboxing
     - policy-enforcement
     - self-hosted
+    - realtime-collaboration
   ecosystems:
     - claude-code
     - codex
     - opencode
     - cursor
+    - github-copilot
     - pi
     - hermes-agent
 project:
@@ -43,6 +45,7 @@ usage:
     - cli
     - web
     - desktop
+    - ide
   installation:
     - Bootstrap shell installer
     - Python package through uv or pip, Homebrew, or a source checkout
@@ -65,8 +68,8 @@ license:
 status:
   lifecycle: experimental
   archived: false
-  latest_release: v0.23.0
-  latest_release_at: 2026-11-19
+  latest_release: v0.26.0
+  latest_release_at: 2026-12-15
 strengths:
   - Presents one orchestration layer across several first-class and custom agent harnesses
   - Combines collaboration, sandbox deployment choices, and policy enforcement in the same runtime
@@ -75,11 +78,12 @@ caveats:
   - The README labels the project alpha
   - "Broad harness support brings substantial prerequisites: Python 3.12+, uv, git, and, for several harnesses, Node.js and tmux"
   - Windows support is explicitly degraded and lacks the native terminal wrappers and filesystem/network sandboxing
-  - The release feed includes newer v0.24.0 nightlies. The latest stable release shown is v0.23.0, and the source declares version 0.24.0.dev0.
+  - The feed includes development builds alongside stable releases; the listed release excludes those builds
 sources:
   - https://raw.githubusercontent.com/omnigent-ai/omnigent/2f5296a8b63908538a18becea91e2fbfe6db801d/README.md
+  - https://raw.githubusercontent.com/omnigent-ai/omnigent/2f5296a8b63908538a18becea91e2fbfe6db801d/editors/vscode/package.json
   - https://raw.githubusercontent.com/omnigent-ai/omnigent/2f5296a8b63908538a18becea91e2fbfe6db801d/pyproject.toml
   - https://raw.githubusercontent.com/omnigent-ai/omnigent/2f5296a8b63908538a18becea91e2fbfe6db801d/deploy/docker/docker-compose.yaml
   - https://raw.githubusercontent.com/omnigent-ai/omnigent/2f5296a8b63908538a18becea91e2fbfe6db801d/LICENSE
   - https://github.com/omnigent-ai/omnigent/releases.atom
-  - https://github.com/omnigent-ai/omnigent/releases/tag/v0.23.0
+  - https://github.com/omnigent-ai/omnigent/releases/tag/v0.26.0

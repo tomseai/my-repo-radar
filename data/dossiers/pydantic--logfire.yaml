@@ -14,7 +14,8 @@ classification:
     - llms
     - ai-agents
     - performance
-  ecosystems: []
+  ecosystems:
+    - codex
 project:
   name: Pydantic Logfire
   kind: library
@@ -52,6 +53,7 @@ caveats:
   - The repository contains the SDK and documentation, not the dashboard or backend. Self-hosting that platform requires an enterprise license.
 sources:
   - https://raw.githubusercontent.com/pydantic/logfire/d71a024fd0e97071cf52cec5252b62dee5a8c33f/README.md
+  - https://raw.githubusercontent.com/pydantic/logfire/d71a024fd0e97071cf52cec5252b62dee5a8c33f/docs/integrations/codex.md
   - https://raw.githubusercontent.com/pydantic/logfire/d71a024fd0e97071cf52cec5252b62dee5a8c33f/LICENSE
   - https://raw.githubusercontent.com/pydantic/logfire/d71a024fd0e97071cf52cec5252b62dee5a8c33f/pyproject.toml
   - https://github.com/pydantic/logfire/releases.atom

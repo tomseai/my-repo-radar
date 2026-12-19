@@ -65,8 +65,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: langchain==1.5.2
-  latest_release_at: 2026-11-18
+  latest_release: langchain==1.7.0
+  latest_release_at: 2026-12-15
 
 strengths:
   - Provides a common abstraction layer across LLM providers and application components
@@ -74,7 +74,7 @@ strengths:
   - Maintains first-party package boundaries for core functionality, integrations, and legacy APIs
 
 caveats:
-  - This monorepo publishes separately versioned packages; the recorded langchain package release is verified through PyPI
+  - The release shown is for the main langchain package, not langchain-core or an independently versioned provider package
   - Provider integrations and application features can introduce additional dependencies, credentials, and operational configuration
   - The current `langchain` package requires Python 3.11 or later and depends on LangGraph
   - Langchain-classic remains separately versioned for classic APIs, so users should confirm the package and API generation they need
@@ -87,3 +87,4 @@ sources:
   - https://github.com/langchain-ai/langchain/releases.atom
   - https://raw.githubusercontent.com/langchain-ai/langchain/8ff3cd30eebfe37712a91f11e3f4b61a545e7a37/libs/langchain_v1/pyproject.toml
   - https://pypi.org/project/langchain/1.5.2/
+  - https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0

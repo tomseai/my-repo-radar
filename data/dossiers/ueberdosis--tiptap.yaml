@@ -48,18 +48,18 @@ license:
 status:
   lifecycle: "active"
   archived: false
-  latest_release: "v3.35.1"
-  latest_release_at: "2026-11-27"
+  latest_release: v3.35.3
+  latest_release_at: 2026-12-18
 strengths:
   - "Custom editor UX without replacing the underlying editing engine"
   - "Extension model covers both basic formatting and richer document behavior"
 caveats:
   - "Headless core requires application-owned UI and integration work"
   - "Pro Extensions require a subscription; hosted services are separate offerings"
-  - "The pinned core manifest reports 3.30.3 while the latest project release is v3.35.1; distinguish source-branch metadata from published releases"
+  - The pinned core package manifest reports 3.30.3 and can lag published project releases
 sources:
-  - "https://raw.githubusercontent.com/ueberdosis/tiptap/018ab5478ccc7f3120486d0f94f3268732f5311b/README.md"
-  - "https://raw.githubusercontent.com/ueberdosis/tiptap/018ab5478ccc7f3120486d0f94f3268732f5311b/LICENSE.md"
-  - "https://raw.githubusercontent.com/ueberdosis/tiptap/018ab5478ccc7f3120486d0f94f3268732f5311b/packages/core/package.json"
-  - "https://raw.githubusercontent.com/ueberdosis/tiptap/018ab5478ccc7f3120486d0f94f3268732f5311b/packages/extension-collaboration/package.json"
-  - "https://github.com/ueberdosis/tiptap/releases/tag/v3.35.1"
+  - https://raw.githubusercontent.com/ueberdosis/tiptap/018ab5478ccc7f3120486d0f94f3268732f5311b/README.md
+  - https://raw.githubusercontent.com/ueberdosis/tiptap/018ab5478ccc7f3120486d0f94f3268732f5311b/LICENSE.md
+  - https://raw.githubusercontent.com/ueberdosis/tiptap/018ab5478ccc7f3120486d0f94f3268732f5311b/packages/core/package.json
+  - https://raw.githubusercontent.com/ueberdosis/tiptap/018ab5478ccc7f3120486d0f94f3268732f5311b/packages/extension-collaboration/package.json
+  - https://github.com/ueberdosis/tiptap/releases/tag/v3.35.3

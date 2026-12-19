@@ -1,30 +1,29 @@
 analysis:
-  analyzed_at: "2026-07-19T19:47:16.144Z"
+  analyzed_at: 2026-12-19T10:20:04.118Z
   classification:
     primary_category: "frontend-and-ui"
     state: "confirmed"
-    technologies: []
+    technologies:
+      - rust
+      - javascript
     topics:
-      - ai-agents
-      - code-generation
-      - web
+      - coding-agents
+      - agent-skills
+      - frontend-development
+      - design-systems
+      - accessibility
     use_cases:
       - "design-interfaces"
   evidence:
-    - claim: "Primary purpose for the frontend-and-ui category: A design skill and command suite for AI coding tools, paired with browser iteration and a standalone CLI that detects deterministic frontend anti-patterns in source files, directories, and URLs."
+    - claim: Impeccable combines design skills, live browser iteration, and CLI checks for accessibility and common design problems.
       source_type: repository-file
-      url: https://raw.githubusercontent.com/pbakaus/impeccable/b49177d32788f2dc585c42831d845dacf1ebed2c/README.md
-      checked_at: 2026-11-28
+      url: https://raw.githubusercontent.com/pbakaus/impeccable/46fe6de8d5e75961bf8c950f2b6126ca9044c7a6/README.md
+      checked_at: 2026-12-19
       confidence: high
-    - claim: Impeccable provides design guidance, commands, browser iteration, and deterministic detector rules for AI coding agents creating frontend interfaces.
-      confidence: high
+    - claim: The skill runs a standalone Rust engine built from the Cargo workspace.
       source_type: repository-file
-      url: https://github.com/pbakaus/impeccable/blob/main/README.md
-      checked_at: 2026-07-19
-    - claim: "Ecosystem backfill: claude-code, codex, cursor, github-copilot, gemini-cli, opencode, pi, hermes-agent. Product-specific support is documented in the pinned primary source."
-      source_type: repository-file
-      url: https://raw.githubusercontent.com/pbakaus/impeccable/b49177d32788f2dc585c42831d845dacf1ebed2c/README.md
-      checked_at: 2026-11-28
+      url: https://raw.githubusercontent.com/pbakaus/impeccable/46fe6de8d5e75961bf8c950f2b6126ca9044c7a6/Cargo.toml
+      checked_at: 2026-12-19
       confidence: high
   state: "complete"
   summary:
@@ -47,26 +46,26 @@ import:
     default_branch: main
     description: The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 6838
+    forks: 7834
     homepage: https://impeccable.style
     latest_release:
       tag: engine-v0.1.28
       published_at: 2026-11-19T18:16:28Z
       url: https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.28
     license_spdx: Apache-2.0
-    open_issues: 75
+    open_issues: 76
     primary_language: Rust
-    pushed_at: 2026-11-22T11:59:53Z
-    stars: 114759
+    pushed_at: 2026-12-19T08:40:59Z
+    stars: 128282
     topics:
       - agent-skills
       - ai
       - anti-slop
       - design
       - slop
-    updated_at: 2026-11-22T12:05:18Z
+    updated_at: 2026-12-19T10:07:25Z
   sources:
     - observed_at: 2026-06-28T09:12:54Z
       relation: starred

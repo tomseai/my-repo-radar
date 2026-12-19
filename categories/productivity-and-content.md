@@ -2,26 +2,26 @@
 
 # Productivity and Content
 
-[Back to the main catalog](../README.md) | **19 repositories**
+[Back to the main catalog](../README.md) | **18 repositories**
 
 ## Topics in this category
 
 - [Accessibility](../topics/accessibility.md) (1)
-- [Agent Skills](../topics/agent-skills.md) (5)
+- [Agent Skills](../topics/agent-skills.md) (6)
 - [AI Agents](../topics/ai-agents.md) (1)
 - [Automation](../topics/automation.md) (2)
 - [Chat UI](../topics/chat-ui.md) (1)
 - [Coding Agents](../topics/coding-agents.md) (1)
 - [Containers](../topics/containers.md) (1)
-- [Desktop Development](../topics/desktop-development.md) (1)
 - [Developer Productivity](../topics/developer-productivity.md) (4)
 - [Document Processing](../topics/document-processing.md) (2)
 - [Documentation](../topics/documentation.md) (3)
 - [Frontend Development](../topics/frontend-development.md) (1)
 - [LLMs](../topics/llms.md) (5)
-- [Local First](../topics/local-first.md) (5)
+- [Local First](../topics/local-first.md) (3)
 - [Local Models](../topics/local-models.md) (1)
 - [MCP](../topics/mcp.md) (2)
+- [Multi Provider](../topics/multi-provider.md) (1)
 - [Open Source](../topics/open-source.md) (7)
 - [Prompt Engineering](../topics/prompt-engineering.md) (1)
 - [Realtime](../topics/realtime.md) (2)
@@ -30,7 +30,7 @@
 - [Self Hosted](../topics/self-hosted.md) (3)
 - [Speech to Text](../topics/speech-to-text.md) (1)
 - [Visualization](../topics/visualization.md) (3)
-- [Web](../topics/web.md) (4)
+- [Web](../topics/web.md) (3)
 - [Web Scraping](../topics/web-scraping.md) (1)
 - [Web Search](../topics/web-search.md) (2)
 
@@ -49,36 +49,13 @@ An Electron desktop application for downloading video or audio from hundreds of 
 - **Languages:** JavaScript, TypeScript
 - **License:** GPL-3.0
 - **Lifecycle:** Active
-- **GitHub stars:** 10,739
+- **GitHub stars:** 10,881
 
 **Key features**
 
   - Downloads video and audio from hundreds of yt-dlp-supported sites
   - Supports playlist downloads, subtitles, and range selection
   - Includes a hardware-accelerated video compressor
-
-<a id="repo-addyosmani--recorder"></a>
-
-## [Record](https://github.com/addyosmani/recorder)
-
-A browser-hosted screen and camera recorder that captures a tab, window, or screen locally and downloads recordings as WEBM or optionally converted MP4.
-
-- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-addyosmani--recorder)
-- **Topics:** [Web](../topics/web.md#repo-addyosmani--recorder) | [Local First](../topics/local-first.md#repo-addyosmani--recorder)
-- **Kind:** Application
-- **Interfaces:** Web
-- **Ecosystems:** None established
-- **Best for:** Creating screen-and-camera recordings in Chrome or Chromium; Recording scripted browser demonstrations without installing an application
-- **Languages:** TypeScript
-- **License:** MIT
-- **Lifecycle:** Unknown
-- **GitHub stars:** 534
-
-**Key features**
-
-  - Screen-only, screen-and-camera, and camera-only recording modes
-  - Tab, window, and full-screen capture options
-  - Picture-in-picture camera view with circular or square camera shapes
 
 <a id="repo-anomalyco--hex"></a>
 
@@ -89,13 +66,13 @@ A local dictation app that transcribes speech on the device and inserts text int
 - **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-anomalyco--hex)
 - **Topics:** [Speech to Text](../topics/speech-to-text.md#repo-anomalyco--hex) | [Local First](../topics/local-first.md#repo-anomalyco--hex) | [Local Models](../topics/local-models.md#repo-anomalyco--hex) | [MCP](../topics/mcp.md#repo-anomalyco--hex)
 - **Kind:** Application
-- **Interfaces:** Desktop, CLI, Agent integration
-- **Ecosystems:** None established
+- **Interfaces:** Desktop, CLI, Agent integration, SDK
+- **Ecosystems:** OpenCode
 - **Best for:** People dictating across desktop apps without a hosted transcription service
 - **Languages:** Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 10,422
+- **GitHub stars:** 11,138
 
 **Key features**
 
@@ -110,15 +87,15 @@ A local dictation app that transcribes speech on the device and inserts text int
 An agent skill for revising formulaic AI-written prose while preserving its claims and adapting to a writer's voice.
 
 - **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-blader--humanizer)
-- **Topics:** [LLMs](../topics/llms.md#repo-blader--humanizer) | [Developer Productivity](../topics/developer-productivity.md#repo-blader--humanizer)
+- **Topics:** [LLMs](../topics/llms.md#repo-blader--humanizer) | [Agent Skills](../topics/agent-skills.md#repo-blader--humanizer) | [Developer Productivity](../topics/developer-productivity.md#repo-blader--humanizer)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** Agent integration
-- **Ecosystems:** Claude Code
+- **Ecosystems:** Codex, Pi, Claude Code
 - **Best for:** Writers editing AI-assisted drafts in compatible agents
 - **Languages:** Unknown
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 72,133
+- **GitHub stars:** 82,318
 
 **Key features**
 
@@ -136,12 +113,12 @@ A coding-agent skill for generating editable Excalidraw diagrams from natural-la
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-coleam00--excalidraw-diagram-skill) | [Agent Skills](../topics/agent-skills.md#repo-coleam00--excalidraw-diagram-skill) | [Visualization](../topics/visualization.md#repo-coleam00--excalidraw-diagram-skill) | [Developer Productivity](../topics/developer-productivity.md#repo-coleam00--excalidraw-diagram-skill)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, OpenCode
 - **Best for:** Coding-agent users creating and visually checking technical diagrams
 - **Languages:** Python
 - **License:** No license declaration found
 - **Lifecycle:** Unknown
-- **GitHub stars:** 5,323
+- **GitHub stars:** 5,459
 
 **Key features**
 
@@ -164,7 +141,7 @@ A Claude skill that structures research and an evidence review around a person's
 - **Languages:** Unknown
 - **License:** CC-BY-4.0
 - **Lifecycle:** Active
-- **GitHub stars:** 196
+- **GitHub stars:** 201
 
 **Key features**
 
@@ -179,7 +156,7 @@ A Claude skill that structures research and an evidence review around a person's
 A scheduled TypeScript application that collects selected X posts and web pages, uses an AI provider to identify trends, and sends Slack or Discord notifications.
 
 - **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-ericciarla--trendfinder)
-- **Topics:** [LLMs](../topics/llms.md#repo-ericciarla--trendfinder) | [Automation](../topics/automation.md#repo-ericciarla--trendfinder) | [Web](../topics/web.md#repo-ericciarla--trendfinder) | [Web Scraping](../topics/web-scraping.md#repo-ericciarla--trendfinder) | [Containers](../topics/containers.md#repo-ericciarla--trendfinder)
+- **Topics:** [LLMs](../topics/llms.md#repo-ericciarla--trendfinder) | [Multi Provider](../topics/multi-provider.md#repo-ericciarla--trendfinder) | [Automation](../topics/automation.md#repo-ericciarla--trendfinder) | [Web](../topics/web.md#repo-ericciarla--trendfinder) | [Web Scraping](../topics/web-scraping.md#repo-ericciarla--trendfinder) | [Containers](../topics/containers.md#repo-ericciarla--trendfinder)
 - **Kind:** Application
 - **Interfaces:** None established
 - **Ecosystems:** None established
@@ -187,13 +164,13 @@ A scheduled TypeScript application that collects selected X posts and web pages,
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Unknown
-- **GitHub stars:** 4,130
+- **GitHub stars:** 4,137
 
 **Key features**
 
   - Scheduled collection of selected X posts through the X API
   - Website release and news extraction through Firecrawl
-  - Together AI-based analysis of trends, releases, sentiment, and relevance
+  - Trend and sentiment analysis with Together AI; configuration also lists DeepSeek and OpenAI keys
 
 <a id="repo-ether--etherpad"></a>
 
@@ -210,7 +187,7 @@ A self-hosted realtime collaborative text editor with authorship tracking, revis
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 18,628
+- **GitHub stars:** 18,671
 
 **Key features**
 
@@ -233,7 +210,7 @@ An open-source, hand-drawn-style virtual whiteboard for diagrams and wireframes,
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 136,103
+- **GitHub stars:** 137,670
 
 **Key features**
 
@@ -256,7 +233,7 @@ An open-source CRM application for sales teams, built on the Frappe Framework, w
 - **Languages:** Vue, Python
 - **License:** AGPL-3.0
 - **Lifecycle:** Active
-- **GitHub stars:** 4,025
+- **GitHub stars:** 4,153
 
 **Key features**
 
@@ -279,7 +256,7 @@ An HTML presentation framework for authoring and presenting browser-based slide 
 - **Languages:** JavaScript, TypeScript, HTML, CSS
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 72,615
+- **GitHub stars:** 72,798
 
 **Key features**
 
@@ -302,7 +279,7 @@ A cross-platform desktop GUI, also known as youtube-dl-gui, that uses yt-dlp to 
 - **Languages:** Rust, TypeScript
 - **License:** AGPL-3.0-or-later
 - **Lifecycle:** Active
-- **GitHub stars:** 9,760
+- **GitHub stars:** 9,894
 
 **Key features**
 
@@ -325,7 +302,7 @@ A Chinese-language collection of copy-ready prompts and linked agent-skill workf
 - **Languages:** Markdown
 - **License:** No license identified
 - **Lifecycle:** Active
-- **GitHub stars:** 36,232
+- **GitHub stars:** 36,830
 
 **Key features**
 
@@ -337,18 +314,18 @@ A Chinese-language collection of copy-ready prompts and linked agent-skill workf
 
 ## [Hazel Chat](https://github.com/MapleTechLabs/hazel)
 
-A team chat application with channels and direct messages, a Foldkit web interface, and real-time synchronization from Cloudflare Durable Objects into TanStack DB.
+A team chat application with channels and direct messages, a web interface, and real-time synchronization from Cloudflare Durable Objects into TanStack DB.
 
 - **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-mapletechlabs--hazel)
-- **Topics:** [Chat UI](../topics/chat-ui.md#repo-mapletechlabs--hazel) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-mapletechlabs--hazel) | [Local First](../topics/local-first.md#repo-mapletechlabs--hazel) | [Realtime](../topics/realtime.md#repo-mapletechlabs--hazel)
+- **Topics:** [Chat UI](../topics/chat-ui.md#repo-mapletechlabs--hazel) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-mapletechlabs--hazel) | [Realtime](../topics/realtime.md#repo-mapletechlabs--hazel)
 - **Kind:** Application
-- **Interfaces:** CLI, Web
+- **Interfaces:** CLI, Web, Desktop
 - **Ecosystems:** None established
 - **Best for:** Teams looking for an inspectable, real-time team chat application; Developers studying an Effect and Cloudflare Durable Objects application
 - **Languages:** TypeScript
 - **License:** FSL-1.1-ALv2
 - **Lifecycle:** Active
-- **GitHub stars:** 741
+- **GitHub stars:** 764
 
 **Key features**
 
@@ -371,7 +348,7 @@ A set of tools and libraries that turn Markdown headings and lists into interact
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 13,309
+- **GitHub stars:** 13,388
 
 **Key features**
 
@@ -389,12 +366,12 @@ An agent skill and plugin for producing recent, cited research briefs by searchi
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-mvanhorn--last30days-skill) | [Agent Skills](../topics/agent-skills.md#repo-mvanhorn--last30days-skill) | [Web Search](../topics/web-search.md#repo-mvanhorn--last30days-skill) | [MCP](../topics/mcp.md#repo-mvanhorn--last30days-skill) | [Documentation](../topics/documentation.md#repo-mvanhorn--last30days-skill) | [Developer Productivity](../topics/developer-productivity.md#repo-mvanhorn--last30days-skill)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, OpenClaw
 - **Best for:** Developers and researchers investigating people, companies, products, or trends; Agent hosts that can load an Agent Skills plugin or an MCP bundle
 - **Languages:** Python, Go, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 72,347
+- **GitHub stars:** 85,761
 
 **Key features**
 
@@ -411,19 +388,19 @@ A privacy-first personal knowledge-management application with a block-based Mar
 - **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-siyuan-note--siyuan)
 - **Topics:** [Self Hosted](../topics/self-hosted.md#repo-siyuan-note--siyuan) | [Local First](../topics/local-first.md#repo-siyuan-note--siyuan) | [Search](../topics/search.md#repo-siyuan-note--siyuan) | [Open Source](../topics/open-source.md#repo-siyuan-note--siyuan)
 - **Kind:** Application
-- **Interfaces:** CLI, Web, Desktop, Mobile
+- **Interfaces:** API, CLI, Web, Desktop, Mobile
 - **Ecosystems:** None established
 - **Best for:** Individuals who want a block-oriented personal knowledge base; Self-hosters who want local workspace data with a browser interface
 - **Languages:** TypeScript, Go
 - **License:** AGPL-3.0
 - **Lifecycle:** Active
-- **GitHub stars:** 47,338
+- **GitHub stars:** 47,743
 
 **Key features**
 
   - Block references, two-way links, custom attributes, and embedded SQL queries
   - Markdown WYSIWYG editing, large-document editing, and outline views
-  - Full-text and asset-content search through the built-in CLI
+  - Full-text and asset-content search through the built-in CLI (excluding encrypted notebooks)
 
 <a id="repo-theclaymethod--unslop"></a>
 
@@ -435,12 +412,12 @@ An agent writing skill and standalone scanners for identifying formulaic prose, 
 - **Topics:** [Agent Skills](../topics/agent-skills.md#repo-theclaymethod--unslop) | [LLMs](../topics/llms.md#repo-theclaymethod--unslop) | [Developer Productivity](../topics/developer-productivity.md#repo-theclaymethod--unslop)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Cursor, Codex, OpenCode, Cline
 - **Best for:** Writers reviewing English AI-assisted prose
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Experimental
-- **GitHub stars:** 1,202
+- **GitHub stars:** 1,367
 
 **Key features**
 
@@ -455,7 +432,7 @@ An agent writing skill and standalone scanners for identifying formulaic prose, 
 A cross-platform graphical application for downloading YouTube videos, playlists, and channels from URLs or search queries, with selectable media formats, languages, subtitles, tags, and account access for private content.
 
 - **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-tyrrrz--youtubedownloader)
-- **Topics:** [Desktop Development](../topics/desktop-development.md#repo-tyrrrz--youtubedownloader) | [Open Source](../topics/open-source.md#repo-tyrrrz--youtubedownloader)
+- **Topics:** [Open Source](../topics/open-source.md#repo-tyrrrz--youtubedownloader)
 - **Kind:** Application
 - **Interfaces:** Desktop
 - **Ecosystems:** None established
@@ -463,7 +440,7 @@ A cross-platform graphical application for downloading YouTube videos, playlists
 - **Languages:** C#
 - **License:** MIT
 - **Lifecycle:** Maintenance
-- **GitHub stars:** 16,781
+- **GitHub stars:** 16,942
 
 **Key features**
 

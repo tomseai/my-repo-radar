@@ -11,9 +11,13 @@ classification:
   topics:
     - ai-agents
     - coding-agents
+    - agent-harnesses
     - llms
     - developer-productivity
-  ecosystems: []
+    - context-engineering
+    - multi-provider
+  ecosystems:
+    - codex
 project:
   name: Distill
   kind: application
@@ -47,8 +51,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v2.0.83
-  latest_release_at: 2026-11-20
+  latest_release: v2.0.95
+  latest_release_at: 2026-12-14
 strengths:
   - Lets users choose different models for planning, implementation, and context handling
   - Publishes installers for macOS, Linux, and Windows
@@ -63,4 +67,4 @@ sources:
   - https://raw.githubusercontent.com/samuelfaj/distill/4da0b4ed81d6db75327b1e005acaa4026a5c0f6b/Cargo.toml
   - https://raw.githubusercontent.com/samuelfaj/distill/4da0b4ed81d6db75327b1e005acaa4026a5c0f6b/install.sh
   - https://raw.githubusercontent.com/samuelfaj/distill/4da0b4ed81d6db75327b1e005acaa4026a5c0f6b/install.ps1
-  - https://github.com/samuelfaj/distill/releases/tag/v2.0.83
+  - https://github.com/samuelfaj/distill/releases/tag/v2.0.95

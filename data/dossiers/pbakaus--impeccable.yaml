@@ -2,9 +2,9 @@ schema_version: 3
 repository_id: github:pbakaus/impeccable
 research:
   state: complete
-  source_commit: b49177d32788f2dc585c42831d845dacf1ebed2c
-  bundle_collected_at: 2026-11-22T12:10:14.604Z
-  researched_at: 2026-11-22T12:22:44Z
+  source_commit: 46fe6de8d5e75961bf8c950f2b6126ca9044c7a6
+  bundle_collected_at: 2026-12-19T10:18:47.977Z
+  researched_at: 2026-12-19T10:20:04.118Z
   confidence: high
 
 classification:
@@ -21,7 +21,6 @@ classification:
     - opencode
     - gemini-cli
     - github-copilot
-    - cursor
     - pi
     - hermes-agent
 
@@ -35,16 +34,18 @@ project:
     - Reviewing generated interface code for repeatable design and accessibility issues
 
 key_features:
-  - One skill with 24 design commands, including setup, critique, audit, and live iteration
+  - Design commands, including setup, critique, audit, and live iteration
   - Project design context through PRODUCT.md and optional DESIGN.md
   - Standalone CLI detector for directories, HTML files, URLs, and JSON output
-  - 62 deterministic rules for AI-design tells and general frontend-quality issues
+  - 63 deterministic rules for AI-design tells and general frontend-quality issues
   - Provider-native hooks that return detector findings to agent workflows
 
 usage:
   interfaces:
     - cli
     - agent-integration
+    - ide
+    - web
   installation:
     - npx impeccable install
     - Git submodule and link command
@@ -53,11 +54,12 @@ usage:
 
 technology:
   languages:
+    - Rust
     - JavaScript
   notable_components:
     - Node.js
     - Puppeteer
-    - Astro
+    - Standalone detector engine
     - provider-native hooks
 
 license:
@@ -77,14 +79,15 @@ strengths:
   - Supports multiple coding-agent harnesses and standalone CLI use
 
 caveats:
-  - Live copy Apply can launch a local coding agent with approvals and sandboxing disabled unless configured otherwise
+  - Live mode sends copy edits only to an active chat agent. Applying them may run the project’s optional validation script with your permissions.
   - The npm installer requires Node.js 18.19 or later according to the package manifest
   - Codex users must approve the project hook after install or update
-  - The retained release feed contains independent Skill and CLI versions, not a single repository-wide release
+  - The feed lists Skill and CLI 4.13.19 as betas. Extension, Loop, and engine releases are separate; no stable skill version is established by this feed.
 
 sources:
-  - https://raw.githubusercontent.com/pbakaus/impeccable/b49177d32788f2dc585c42831d845dacf1ebed2c/README.md
-  - https://raw.githubusercontent.com/pbakaus/impeccable/b49177d32788f2dc585c42831d845dacf1ebed2c/LICENSE
-  - https://raw.githubusercontent.com/pbakaus/impeccable/b49177d32788f2dc585c42831d845dacf1ebed2c/package.json
+  - https://raw.githubusercontent.com/pbakaus/impeccable/46fe6de8d5e75961bf8c950f2b6126ca9044c7a6/README.md
+  - https://raw.githubusercontent.com/pbakaus/impeccable/46fe6de8d5e75961bf8c950f2b6126ca9044c7a6/Cargo.toml
+  - https://raw.githubusercontent.com/pbakaus/impeccable/46fe6de8d5e75961bf8c950f2b6126ca9044c7a6/LICENSE
+  - https://raw.githubusercontent.com/pbakaus/impeccable/46fe6de8d5e75961bf8c950f2b6126ca9044c7a6/package.json
   - https://github.com/pbakaus/impeccable/releases.atom
-  - https://github.com/pbakaus/impeccable/commit/b49177d32788f2dc585c42831d845dacf1ebed2c
+  - https://github.com/pbakaus/impeccable/commit/46fe6de8d5e75961bf8c950f2b6126ca9044c7a6

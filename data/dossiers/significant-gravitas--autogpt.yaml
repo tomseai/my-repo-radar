@@ -67,7 +67,7 @@ caveats:
   - Self-hosting requires Docker, configuration, model API keys, and ongoing operations
   - The managed platform is paid and charges for agent usage
   - License obligations differ by repository path; platform code is not generally permissive
-  - The latest published primary-project entry in the retained evidence is autogpt-platform-beta-v0.12.0 (2026-11-19). The stable release fields are unset.
+  - The project feed includes autogpt-platform-beta-v0.12.4 (2026-12-16) and a rolling preview fixture, neither a stable platform release.
   - AutoGPT Classic is a separate legacy surface within the monorepo and should be evaluated separately
 sources:
   - https://raw.githubusercontent.com/Significant-Gravitas/AutoGPT/dd0b5f73266ea5f3dfab37ebccd93049af58e106/README.md
@@ -75,4 +75,4 @@ sources:
   - https://raw.githubusercontent.com/Significant-Gravitas/AutoGPT/dd0b5f73266ea5f3dfab37ebccd93049af58e106/autogpt_platform/docker-compose.yml
   - https://raw.githubusercontent.com/Significant-Gravitas/AutoGPT/dd0b5f73266ea5f3dfab37ebccd93049af58e106/autogpt_platform/frontend/package.json
   - https://raw.githubusercontent.com/Significant-Gravitas/AutoGPT/dd0b5f73266ea5f3dfab37ebccd93049af58e106/autogpt_platform/backend/pyproject.toml
-  - https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.0
+  - https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.4

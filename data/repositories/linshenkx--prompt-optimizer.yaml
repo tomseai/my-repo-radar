@@ -6,6 +6,7 @@ analysis:
     state: confirmed
     topics:
       - prompt-engineering
+      - mcp
       - evaluation
       - multi-provider
       - local-models
@@ -20,6 +21,7 @@ analysis:
     one_line: A prompt editor for iterating on instructions and comparing model responses side by side across multiple providers and settings.
     why_useful: The desktop client supports local Ollama models as well as remote providers.
   evidence:
+    - {"claim":"The stdio MCP server lets agents optimize prompts and run A/B tests.","source_type":"repository-file","url":"https://raw.githubusercontent.com/linshenkx/prompt-optimizer/878f6fda44dc09fa094f89329fa2d55e5c818248/README.md","checked_at":"2026-12-19","confidence":"high"}
     - claim: A prompt editor for iterating on instructions and comparing model responses side by side across multiple providers and settings.
       source_type: repository-file
       url: https://raw.githubusercontent.com/linshenkx/prompt-optimizer/878f6fda44dc09fa094f89329fa2d55e5c818248/README.md
@@ -57,16 +59,19 @@ import:
     default_branch: develop
     description: An AI prompt optimizer for writing better prompts and getting better AI results.
     disabled: false
-    fetched_at: 2026-12-12T09:05:32.297Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 4878
+    forks: 4908
     homepage: https://prompt.always200.com
-    latest_release: null
+    latest_release:
+      tag: v2.19.1
+      url: https://github.com/linshenkx/prompt-optimizer/releases/tag/v2.19.1
+      published_at: 2026-12-16T13:22:46Z
     license_spdx: NOASSERTION
-    open_issues: 6
+    open_issues: 3
     primary_language: TypeScript
-    pushed_at: 2026-12-08T15:23:43Z
-    stars: 43563
+    pushed_at: 2026-12-16T10:43:01Z
+    stars: 43845
     topics:
       - ai-prompts
       - ai-tools
@@ -78,13 +83,13 @@ import:
       - prompt-testing
       - prompt-toolkit
       - prompt-tuning
-    updated_at: 2026-12-12T09:01:44Z
+    updated_at: 2026-12-19T09:46:04Z
   sources:
     - observed_at: 2026-12-04T23:39:07Z
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: imported
+  state: refreshed
 repository:
   aliases: []
   github_node_id: R_kgDON4NRDQ

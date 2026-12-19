@@ -11,11 +11,13 @@ classification:
   primary_category: "learning-and-reference"
   topics:
     - learning
+    - local-models
     - ai-agents
     - llms
     - mcp
     - tutorials
   ecosystems:
+    - ollama
     - langgraph
 
 project:

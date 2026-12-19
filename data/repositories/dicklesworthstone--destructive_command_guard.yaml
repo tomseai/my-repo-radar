@@ -40,19 +40,19 @@ import:
     default_branch: main
     description: A fast Rust safety hook that blocks destructive shell, git, and filesystem commands before AI coding agents run them. 50+ security packs (databases, Kubernetes, Docker, cloud, Terraform), heredoc/inline-script scanning, CI scan mode, and explain mode; works with Claude Code, Codex, Gemini, Copilot, Cursor, and more.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 271
-    homepage: ""
+    forks: 277
+    homepage: https://dcg-tool.com
     latest_release:
-      tag: v0.17.0
-      published_at: 2026-11-21T23:35:38Z
-      url: https://github.com/Dicklesworthstone/destructive_command_guard/releases/tag/v0.17.0
+      tag: v0.18.1
+      url: https://github.com/Dicklesworthstone/destructive_command_guard/releases/tag/v0.18.1
+      published_at: 2026-12-06T01:11:48Z
     license_spdx: NOASSERTION
-    open_issues: 24
+    open_issues: 29
     primary_language: Rust
-    pushed_at: 2026-11-22T07:40:02Z
-    stars: 6373
+    pushed_at: 2026-12-19T07:04:37Z
+    stars: 6448
     topics:
       - ai-agents
       - cli
@@ -60,7 +60,7 @@ import:
       - git
       - rust
       - safety
-    updated_at: 2026-11-22T07:57:39Z
+    updated_at: 2026-12-18T18:02:43Z
   sources:
     - observed_at: 2026-07-11T17:44:03Z
       relation: starred

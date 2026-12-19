@@ -17,11 +17,17 @@ classification:
     - tool-use
     - code-generation
     - reference
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - cursor
+    - cline
+    - codex
+    - gemini-cli
+    - opencode
 
 project:
   name: System Prompts and Models of AI Tools
-  kind: curated-list
+  kind: reference
   summary: >-
     A file collection of system prompts, tool descriptions, and model-related artifacts from a range of AI assistants and coding tools.
   best_for:

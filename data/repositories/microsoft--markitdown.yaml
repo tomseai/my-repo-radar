@@ -40,19 +40,19 @@ import:
     default_branch: main
     description: Python tool for converting files and office documents to Markdown.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 14972
+    forks: 15568
     homepage: ""
     latest_release:
-      tag: v0.1.9
-      published_at: 2026-10-21T19:40:32Z
-      url: https://github.com/microsoft/markitdown/releases/tag/v0.1.9
+      tag: v0.1.10
+      url: https://github.com/microsoft/markitdown/releases/tag/v0.1.10
+      published_at: 2026-12-03T05:00:58Z
     license_spdx: MIT
-    open_issues: 830
+    open_issues: 963
     primary_language: Python
-    pushed_at: 2026-11-07T00:14:01Z
-    stars: 197762
+    pushed_at: 2026-12-14T08:12:46Z
+    stars: 202704
     topics:
       - autogen
       - autogen-extension
@@ -61,7 +61,7 @@ import:
       - microsoft-office
       - openai
       - pdf
-    updated_at: 2026-11-22T12:05:37Z
+    updated_at: 2026-12-19T10:09:30Z
   sources:
     - observed_at: 2025-03-15T10:52:26Z
       relation: starred

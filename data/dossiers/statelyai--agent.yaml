@@ -17,7 +17,8 @@ classification:
     - observability
     - evaluation
     - testing
-  ecosystems: []
+  ecosystems:
+    - vercel-ai-sdk
 project:
   name: Stately Agent
   kind: framework
@@ -35,7 +36,7 @@ usage:
   interfaces:
     - sdk
   installation:
-    - pnpm add @statelyai/agent@alpha xstate@alpha zod ai
+    - pnpm add @statelyai/agent@2.0.0-alpha.41 xstate@6.0.0-beta.2 zod
     - source checkout
   setup: moderate
 technology:
@@ -60,7 +61,7 @@ strengths:
   - Keeps model and hosting providers replaceable behind executor interfaces
 caveats:
   - Stately Agent 2 is in alpha. The source package is 2.0.0-alpha.42, and v1.1.6 is a stable release of the previous major version.
-  - Current installation requires Node.js 22.18+, XState v6 alpha, and aligned AI SDK package versions
+  - The pinned source requires Node.js 22+ and XState 6.0.0-beta.4. The README installation example targets alpha.41 with a different XState peer. The Vercel AI SDK executor is optional.
   - Applications still own model selection, request execution, state storage, tools, and security boundaries
 sources:
   - https://raw.githubusercontent.com/statelyai/agent/9ed97df3b7728f2b4894426943c7c2f1c4565f86/readme.md

@@ -38,18 +38,18 @@ import:
     default_branch: main
     description: Context engineering is the new vibe coding - it's the way to actually make AI coding assistants work. Claude Code is the best for this so that's what this repo is centered around, but you can apply this strategy with any AI coding assistant!
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2702
+    forks: 2689
     homepage: null
     latest_release: null
     license_spdx: MIT
     open_issues: 33
     primary_language: Python
     pushed_at: 2026-03-16T12:13:59Z
-    stars: 13923
+    stars: 13936
     topics: []
-    updated_at: 2026-11-21T16:41:29Z
+    updated_at: 2026-12-18T21:55:08Z
   sources:
     - observed_at: 2026-02-01T18:39:21Z
       relation: starred

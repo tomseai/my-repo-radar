@@ -24,6 +24,8 @@ classification:
     - github-copilot
     - cursor
     - pi
+    - openclaw
+    - hermes-agent
 project:
   name: agentmemory
   kind: service
@@ -70,8 +72,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.9.33
-  latest_release_at: 2026-11-09
+  latest_release: v0.9.37
+  latest_release_at: 2026-12-16
 strengths:
   - Combines automatic capture, retrieval, consolidation, and integrations instead of only supplying a memory API
   - Lets compatible agent clients share one memory service while retaining project, agent, team, and user scoping
@@ -87,4 +89,4 @@ sources:
   - https://raw.githubusercontent.com/rohitg00/agentmemory/5c9e2e698bda138dcb7de50ee4dd3260ee4fb8eb/docker-compose.yml
   - https://raw.githubusercontent.com/rohitg00/agentmemory/5c9e2e698bda138dcb7de50ee4dd3260ee4fb8eb/LICENSE
   - https://github.com/rohitg00/agentmemory/releases.atom
-  - https://github.com/rohitg00/agentmemory/releases/tag/v0.9.33
+  - https://github.com/rohitg00/agentmemory/releases/tag/v0.9.37

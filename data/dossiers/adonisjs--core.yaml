@@ -53,8 +53,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v7.7.0
-  latest_release_at: "2026-11-19"
+  latest_release: v7.7.2
+  latest_release_at: 2026-11-30
 strengths:
   - A cohesive core consolidates common server concerns behind a stable framework API
   - Current release activity and automated CI indicate ongoing maintenance
@@ -69,3 +69,4 @@ sources:
   - https://raw.githubusercontent.com/adonisjs/core/0e9e88fea0fc93f20ee6a65a27a795a666be43e8/package.json
   - https://raw.githubusercontent.com/adonisjs/core/0e9e88fea0fc93f20ee6a65a27a795a666be43e8/.github/workflows/test.yml
   - https://github.com/adonisjs/core/releases.atom
+  - https://github.com/adonisjs/core/releases/tag/v7.7.2

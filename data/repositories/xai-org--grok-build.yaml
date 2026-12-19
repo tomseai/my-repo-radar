@@ -39,18 +39,18 @@ import:
     default_branch: main
     description: SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 5261
+    forks: 5304
     homepage: null
     latest_release: null
     license_spdx: Apache-2.0
     open_issues: 0
     primary_language: Rust
     pushed_at: 2026-09-29T16:57:13Z
-    stars: 27825
+    stars: 28327
     topics: []
-    updated_at: 2026-11-22T11:11:51Z
+    updated_at: 2026-12-19T09:23:07Z
   sources:
     - observed_at: 2026-07-15T21:21:22Z
       relation: starred

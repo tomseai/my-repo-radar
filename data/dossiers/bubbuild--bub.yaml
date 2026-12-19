@@ -25,15 +25,15 @@ project:
     A Python agent kernel and customizable application with model and tool configuration, conversation storage, plugins, and channel integrations.
   best_for:
     - Developers building extensible agents that share conversations with people
-    - Teams that want explicit, replayable context rather than hidden session state
+    - Teams customizing conversation storage and channel integrations
 
 key_features:
   - Python agent kernel with configurable model, tools, instructions, and storage
   - Optional application layer with pluggy hooks and channel integrations
-  - Append-only tape context that can be inspected, replayed, and handed off
+  - Embeddable BubAgent for reusing application settings and plugin hooks
   - Application supports CLI, Telegram, and channel adapters
   - Built-in tools, skills, model execution, and plugin dependency management
-  - CLI modes for chat, one-shot tasks, and channel-listener operation
+  - Interactive chat through the bub chat command
 
 usage:
   interfaces:
@@ -63,8 +63,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: 0.6.1
-  latest_release_at: 2026-11-04
+  latest_release: 0.6.2
+  latest_release_at: 2026-11-27
 
 strengths:
   - Makes message processing and extension points visible instead of framework-private
@@ -82,5 +82,6 @@ sources:
   - https://raw.githubusercontent.com/bubbuild/bub/ccf467857afb261fabee7e46ec9620dc5b55ee5b/pyproject.toml
   - https://raw.githubusercontent.com/bubbuild/bub/ccf467857afb261fabee7e46ec9620dc5b55ee5b/Dockerfile
   - https://raw.githubusercontent.com/bubbuild/bub/ccf467857afb261fabee7e46ec9620dc5b55ee5b/LICENSE
+  - https://raw.githubusercontent.com/bubbuild/bub/ccf467857afb261fabee7e46ec9620dc5b55ee5b/docker-compose.yml
   - https://github.com/bubbuild/bub/releases.atom
-  - https://github.com/bubbuild/bub/releases/tag/0.6.1
+  - https://github.com/bubbuild/bub/releases/tag/0.6.2

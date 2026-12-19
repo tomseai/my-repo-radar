@@ -12,7 +12,11 @@ classification:
     - github
     - llms
     - visualization
-  ecosystems: []
+    - mcp
+  ecosystems:
+    - claude-code
+    - gemini-cli
+    - cursor
 project:
   name: GitDiagram
   kind: application
@@ -65,7 +69,7 @@ caveats:
   - Local use requires R2, Upstash, and credentials for one supported AI provider
   - Private-repository generation requires GitHub authorization
   - The Docker and Railway path is documented as disaster recovery, not the normal hosted runtime
-  - The cached GitHub release feed has no entries, so no project release can be established
+  - The release feed lists pre-e6 (2026-12-10), but no stable project release was confirmed
 sources:
   - https://raw.githubusercontent.com/ahmedkhaleel2004/gitdiagram/39847f550220c5b547696277fdea89b9ba9eaff5/README.md
   - https://raw.githubusercontent.com/ahmedkhaleel2004/gitdiagram/39847f550220c5b547696277fdea89b9ba9eaff5/LICENSE

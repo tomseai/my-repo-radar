@@ -39,19 +39,19 @@ import:
     default_branch: main
     description: Agent Skill that analyzes your repo and generates the AI-ready configuration coding agents need — AGENTS.md, copilot-instructions, CI, issue templates, and more. Works in Claude Code, GitHub Copilot, Codex, and Cursor.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
     forks: 24
     homepage: ""
     latest_release:
-      tag: v1.3.0
-      published_at: 2026-09-05T17:00:24Z
-      url: https://github.com/johnpapa/ai-ready/releases/tag/v1.3.0
+      tag: v1.5.0
+      url: https://github.com/johnpapa/ai-ready/releases/tag/v1.5.0
+      published_at: 2026-12-11T05:51:47Z
     license_spdx: MIT
     open_issues: 2
     primary_language: Python
-    pushed_at: 2026-09-27T21:08:09Z
-    stars: 237
+    pushed_at: 2026-12-11T05:51:46Z
+    stars: 239
     topics:
       - agent-skills
       - agents
@@ -65,7 +65,7 @@ import:
       - cursor
       - developer-experience
       - skills
-    updated_at: 2026-11-21T21:02:36Z
+    updated_at: 2026-11-29T00:52:57Z
   sources:
     - observed_at: 2026-05-23T13:18:53Z
       relation: starred

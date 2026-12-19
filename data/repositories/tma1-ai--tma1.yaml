@@ -6,6 +6,7 @@ analysis:
     technologies:
       - "go"
     topics:
+      - token-usage
       - ai-agents
       - llms
       - observability
@@ -14,6 +15,11 @@ analysis:
       - "ship-and-operate-software"
       - "improve-developer-workflow"
   evidence:
+    - claim: The session comparison includes reported token usage and cache read share.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/tma1-ai/tma1/b53071e46465e285d1c4dea4ed1f3106ab3d7c4f/README.md
+      checked_at: 2026-12-19
+      confidence: high
     - { "claim": "Primary purpose for the llm-observability category: A local-first observability service for LLM agents that records their activity, presents it in a dashboard, and returns operational context through hooks and MCP.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/tma1-ai/tma1/b53071e46465e285d1c4dea4ed1f3106ab3d7c4f/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: "TMA1 is a local-first observability tool for LLM agents that records calls locally, provides a dashboard for usage and traces, and supplies context back to agents through hooks and MCP tools."
       source_type: "repository-file"
@@ -41,7 +47,7 @@ import:
     default_branch: main
     description: Local-first observability your agent reads back. TMA1 records every LLM call, then routes what it sees into the agent's next turn via hooks and MCP.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
     forks: 16
     homepage: https://tma1.ai/
@@ -49,7 +55,7 @@ import:
     license_spdx: Apache-2.0
     open_issues: 13
     primary_language: Go
-    pushed_at: 2026-11-14T00:56:27Z
+    pushed_at: 2026-12-14T15:05:54Z
     stars: 125
     topics:
       - agent-loop

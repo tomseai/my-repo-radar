@@ -38,19 +38,19 @@ import:
     default_branch: main
     description: Repro of "The Tunnel Bear" login page
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 81
+    forks: 80
     homepage: https://bear.addy.ie
     latest_release: null
     license_spdx: null
     open_issues: 6
     primary_language: TypeScript
     pushed_at: 2025-02-16T21:31:08Z
-    stars: 407
+    stars: 406
     topics:
       - login
-    updated_at: 2026-11-17T03:28:18Z
+    updated_at: 2026-12-10T15:57:51Z
   sources:
     - observed_at: 2025-03-06T15:23:57Z
       relation: starred

@@ -63,8 +63,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.16.1
-  latest_release_at: 2026-11-13
+  latest_release: v1.19.1
+  latest_release_at: 2026-12-18
 strengths:
   - Preserves plans, current work, findings, and history across agent context resets
   - Makes specification and diff review explicit stops before code and merge actions
@@ -79,4 +79,4 @@ sources:
   - https://raw.githubusercontent.com/aiblueprinthq/ai-blueprint/2ac6d59a4c57a9d69ce652adca1976d8ef8f182c/packages/create-ai-blueprint/package.json
   - https://raw.githubusercontent.com/aiblueprinthq/ai-blueprint/2ac6d59a4c57a9d69ce652adca1976d8ef8f182c/LICENSE
   - https://github.com/aiblueprinthq/ai-blueprint/releases.atom
-  - https://github.com/aiblueprinthq/ai-blueprint/releases/tag/v1.16.1
+  - https://github.com/aiblueprinthq/ai-blueprint/releases/tag/v1.19.1

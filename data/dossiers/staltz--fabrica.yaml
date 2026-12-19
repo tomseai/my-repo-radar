@@ -16,6 +16,7 @@ classification:
     - automation
     - observability
   ecosystems:
+    - claude-code
     - cursor
 project:
   name: Fabrica

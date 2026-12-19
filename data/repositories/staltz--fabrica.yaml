@@ -42,9 +42,9 @@ import:
     default_branch: main
     description: A software factory framework
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1
+    forks: 2
     homepage: https://staltz.github.io/fabrica/
     latest_release:
       tag: v1.7.0
@@ -54,9 +54,9 @@ import:
     open_issues: 0
     primary_language: Go
     pushed_at: 2026-11-12T08:41:31Z
-    stars: 32
+    stars: 37
     topics: []
-    updated_at: 2026-11-17T20:22:00Z
+    updated_at: 2026-12-05T21:08:22Z
   sources:
     - observed_at: 2026-10-19T16:23:18Z
       relation: starred

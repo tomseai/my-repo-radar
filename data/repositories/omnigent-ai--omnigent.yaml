@@ -50,19 +50,19 @@ import:
     default_branch: main
     description: "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device."
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1933
+    forks: 2032
     homepage: https://omnigent.ai
     latest_release:
-      tag: v0.23.0
-      published_at: 2026-11-19T03:07:04Z
-      url: https://github.com/omnigent-ai/omnigent/releases/tag/v0.23.0
+      tag: v0.26.0
+      url: https://github.com/omnigent-ai/omnigent/releases/tag/v0.26.0
+      published_at: 2026-12-15T09:33:19Z
     license_spdx: Apache-2.0
-    open_issues: 2515
+    open_issues: 2877
     primary_language: Python
-    pushed_at: 2026-11-22T12:01:26Z
-    stars: 11489
+    pushed_at: 2026-12-19T10:02:50Z
+    stars: 11858
     topics:
       - agent-framework
       - agent-governance
@@ -80,7 +80,7 @@ import:
       - multi-agent
       - python
       - sandbox
-    updated_at: 2026-11-22T10:25:01Z
+    updated_at: 2026-12-19T10:04:48Z
   sources:
     - observed_at: 2026-06-15T21:16:07Z
       relation: starred

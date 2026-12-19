@@ -15,6 +15,10 @@ classification:
     - observability
     - tracing
   ecosystems:
+    - github-copilot
+    - opencode
+    - pi
+    - langchain
     - claude-code
     - codex
     - cursor
@@ -35,6 +39,7 @@ usage:
     - cli
     - agent-integration
     - web
+    - sdk
   installation:
     - npm CLI and harness connection
   setup: moderate
@@ -46,20 +51,21 @@ technology:
 license:
   spdx: null
   name: MIT with Commons Clause
-  notes: The additional condition restricts selling the software; not plain MIT.
+  notes: The Commons Clause bars selling products or services whose value derives substantially or entirely from the software, including qualifying paid hosting or support. Required notices must include the clause.
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.0.20
-  latest_release_at: 2026-12-03
+  latest_release: v1.0.23
+  latest_release_at: 2026-12-15
 strengths:
   - One policy model spans several coding-agent hosts.
 caveats:
   - The documented onboarding connects to Failproof Cloud. Review the Commons Clause before offering it commercially.
 sources:
   - https://raw.githubusercontent.com/FailproofAI/failproofai/0bd37dea0aa377249c8b6f16d50210cb93ea66fd/README.md
+  - https://raw.githubusercontent.com/FailproofAI/failproofai/0bd37dea0aa377249c8b6f16d50210cb93ea66fd/sdk/typescript/package.json
   - https://raw.githubusercontent.com/FailproofAI/failproofai/0bd37dea0aa377249c8b6f16d50210cb93ea66fd/LICENSE
   - https://raw.githubusercontent.com/FailproofAI/failproofai/0bd37dea0aa377249c8b6f16d50210cb93ea66fd/Cargo.toml
   - https://raw.githubusercontent.com/FailproofAI/failproofai/0bd37dea0aa377249c8b6f16d50210cb93ea66fd/package.json
   - https://github.com/FailproofAI/failproofai/releases.atom
-  - https://github.com/FailproofAI/failproofai/releases/tag/v1.0.20
+  - https://github.com/FailproofAI/failproofai/releases/tag/v1.0.23

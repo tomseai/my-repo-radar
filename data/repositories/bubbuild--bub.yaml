@@ -40,19 +40,19 @@ import:
     default_branch: main
     description: Bub it. Build it. A tiny agent runtime, composable with plugins.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 171
+    forks: 174
     homepage: https://bub.build/
     latest_release:
-      tag: 0.6.1
-      published_at: 2026-11-04T04:02:20Z
-      url: https://github.com/bubbuild/bub/releases/tag/0.6.1
+      tag: 0.6.2
+      url: https://github.com/bubbuild/bub/releases/tag/0.6.2
+      published_at: 2026-11-27T02:01:31Z
     license_spdx: Apache-2.0
-    open_issues: 3
+    open_issues: 8
     primary_language: Python
-    pushed_at: 2026-11-22T06:10:44Z
-    stars: 1704
+    pushed_at: 2026-12-17T11:18:55Z
+    stars: 1712
     topics:
       - agent-framework
       - agent-skills
@@ -63,7 +63,7 @@ import:
       - plugins
       - python
       - self-hosted
-    updated_at: 2026-11-17T10:38:44Z
+    updated_at: 2026-12-19T08:28:09Z
   sources:
     - observed_at: 2026-04-24T18:49:41Z
       relation: starred

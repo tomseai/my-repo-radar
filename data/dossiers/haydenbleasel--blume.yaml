@@ -14,7 +14,9 @@ classification:
     - frontend-development
     - mcp
     - agent-skills
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
 project:
   name: Blume
   kind: application
@@ -57,8 +59,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: blume@2.2.7
-  latest_release_at: 2026-11-08
+  latest_release: blume@2.3.2
+  latest_release_at: 2026-12-19
 strengths:
   - Avoids a starter scaffold while retaining an explicit eject path when site-level control becomes necessary
   - Covers authoring, local and external search, API references, SEO, and static deployment in one package
@@ -75,4 +77,4 @@ sources:
   - https://raw.githubusercontent.com/haydenbleasel/blume/6eadd23d1926449617731b47c4ba461f9915d51b/packages/blume/package.json
   - https://raw.githubusercontent.com/haydenbleasel/blume/6eadd23d1926449617731b47c4ba461f9915d51b/.github/workflows/release.yml
   - https://github.com/haydenbleasel/blume/releases.atom
-  - https://github.com/haydenbleasel/blume/releases/tag/blume%402.2.7
+  - https://github.com/haydenbleasel/blume/releases/tag/blume%402.3.2

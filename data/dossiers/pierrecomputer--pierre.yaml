@@ -51,8 +51,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: diffs-v1.6.4
-  latest_release_at: "2026-11-03"
+  latest_release: diffs-v1.7.3
+  latest_release_at: 2026-12-08
 strengths:
   - Offers focused, reusable primitives for two difficult developer-interface problems
   - Supports client, server-rendered, worker, and web-component integration patterns
@@ -61,7 +61,6 @@ caveats:
   - This is a component monorepo, not a complete code-review or repository-browser application
   - Diffs and Trees have distinct public entry points and independent version numbers
   - The recorded stable release applies to Diffs. The cached Trees package declares 1.0.0.
-  - The feed also contains newer Diffs prereleases in the 1.7.0 beta series
 sources:
   - https://raw.githubusercontent.com/pierrecomputer/pierre/4100176d8a3fe58f7c8e5fddf27dde64dc688ea1/README
   - https://raw.githubusercontent.com/pierrecomputer/pierre/4100176d8a3fe58f7c8e5fddf27dde64dc688ea1/package.json
@@ -69,3 +68,4 @@ sources:
   - https://raw.githubusercontent.com/pierrecomputer/pierre/4100176d8a3fe58f7c8e5fddf27dde64dc688ea1/packages/trees/package.json
   - https://github.com/pierrecomputer/pierre/releases.atom
   - https://raw.githubusercontent.com/pierrecomputer/pierre/4100176d8a3fe58f7c8e5fddf27dde64dc688ea1/LICENSE.md
+  - https://github.com/pierrecomputer/pierre/releases/tag/diffs-v1.7.3

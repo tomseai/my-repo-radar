@@ -10,6 +10,8 @@ classification:
   primary_category: "developer-tooling"
   topics:
     - web
+    - agent-skills
+    - mcp
     - developer-productivity
     - worktrees
     - open-source
@@ -22,6 +24,7 @@ project:
     - Developers who run several local web services and want stable browser URLs
     - Teams or agents whose local commands need predictable URLs without manually managing ports
 key_features:
+  - Provides a development skill and an MCP server for route discovery and alias management.
   - Runs an existing development command behind a named local URL such as https://myapp.localhost
   - Assigns an available application port and injects compatible port and host flags for supported frameworks
   - Provides local HTTPS and HTTP/2 with a generated, system-trusted certificate authority by default
@@ -29,6 +32,7 @@ key_features:
   - Can install the proxy as a startup service and optionally enable LAN sharing or a Tailscale, ngrok, or Cloudflare tunnel
 usage:
   interfaces:
+    - agent-integration
     - cli
     - api
   installation:
@@ -46,8 +50,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.18.1
-  latest_release_at: 2026-11-18
+  latest_release: v0.19.0
+  latest_release_at: 2026-12-02
 strengths:
   - Gives each development service a readable URL while retaining its existing dev command
   - Covers local TLS, framework port handling, worktrees, and proxy lifecycle in one CLI
@@ -63,4 +67,4 @@ sources:
   - https://raw.githubusercontent.com/vercel-labs/portless/6784e585a786a23b557d1291dfc86647587c4ea6/package.json
   - https://raw.githubusercontent.com/vercel-labs/portless/6784e585a786a23b557d1291dfc86647587c4ea6/CHANGELOG.md
   - https://github.com/vercel-labs/portless/releases.atom
-  - https://github.com/vercel-labs/portless/releases/tag/v0.18.1
+  - https://github.com/vercel-labs/portless/releases/tag/v0.19.0

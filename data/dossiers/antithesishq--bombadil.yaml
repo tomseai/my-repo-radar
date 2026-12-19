@@ -11,6 +11,7 @@ classification:
   topics:
     - testing
     - automation
+    - browser-automation
   ecosystems: []
 project:
   name: bombadil
@@ -33,17 +34,19 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: null
+  notes: GitHub metadata identifies MIT; the repository tree lists LICENCE but the bundle does not retain its text.
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.8.0
-  latest_release_at: 2026-11-19
+  latest_release: v0.9.0
+  latest_release_at: 2026-12-17
 strengths: [ Combines automated exploration with explicit correctness properties ]
-caveats: [ Retained README provides limited setup details; consult the manual before adoption, License text was not retained in the research bundle ]
+caveats:
+  - The README links to an external installation manual and provides little setup detail.
 sources:
   - https://raw.githubusercontent.com/antithesishq/bombadil/c7bd61f3ec83761634804c50845cd96c521a45f0/README.md
   - https://raw.githubusercontent.com/antithesishq/bombadil/c7bd61f3ec83761634804c50845cd96c521a45f0/Cargo.toml
   - https://raw.githubusercontent.com/antithesishq/bombadil/c7bd61f3ec83761634804c50845cd96c521a45f0/CHANGELOG.md
   - https://raw.githubusercontent.com/antithesishq/bombadil/c7bd61f3ec83761634804c50845cd96c521a45f0/lib/antithesis-fuzzer/Cargo.toml
   - https://github.com/antithesishq/bombadil/releases.atom
+  - https://github.com/antithesishq/bombadil/releases/tag/v0.9.0

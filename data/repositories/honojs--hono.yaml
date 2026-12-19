@@ -40,19 +40,19 @@ import:
     default_branch: main
     description: Web framework built on Web Standards
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1492
+    forks: 1621
     homepage: https://hono.dev
     latest_release:
-      tag: v4.13.20
-      published_at: 2026-11-22T06:39:39Z
-      url: https://github.com/honojs/hono/releases/tag/v4.13.20
+      tag: v5.0.3
+      url: https://github.com/honojs/hono/releases/tag/v5.0.3
+      published_at: 2026-12-14T08:28:52Z
     license_spdx: MIT
-    open_issues: 371
+    open_issues: 407
     primary_language: TypeScript
-    pushed_at: 2026-11-22T06:36:20Z
-    stars: 33013
+    pushed_at: 2026-12-19T04:55:00Z
+    stars: 33450
     topics:
       - aws-lambda
       - bun
@@ -63,7 +63,7 @@ import:
       - router
       - typescript
       - web-framework
-    updated_at: 2026-11-22T11:01:10Z
+    updated_at: 2026-12-19T10:07:56Z
   sources:
     - observed_at: 2025-02-08T11:19:00Z
       relation: starred

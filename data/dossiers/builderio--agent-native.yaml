@@ -2,9 +2,9 @@ schema_version: 3
 repository_id: github:BuilderIO/agent-native
 research:
   state: complete
-  source_commit: 6d92e0a879d1bda55e2325e4f6fb6577bbb9b623
-  bundle_collected_at: 2026-11-22T12:09:11.014Z
-  researched_at: 2026-11-22T12:23:57.997Z
+  source_commit: f4c7a30420645343dae207efe6ea7ab0f7b5c609
+  bundle_collected_at: 2026-12-19T10:20:07.340Z
+  researched_at: 2026-12-19T10:20:25.842Z
   confidence: medium
 classification:
   primary_category: "agent-frameworks"
@@ -17,33 +17,34 @@ classification:
 project:
   name: Agent-Native
   kind: framework
-  summary: A TypeScript framework for building agent-centric applications whose actions can be exposed through UI, agent, HTTP, MCP, A2A, and CLI surfaces.
+  summary: A TypeScript framework for apps where people and agents share tools and data, paired with a Mac app store and community modifications.
   best_for:
-    - Teams building a customizable agent application rather than a standalone coding agent
-    - Projects that want one action definition shared by application and agent interfaces
+    - Developers exposing shared operations to application interfaces and agents
+    - Mac users customizing existing apps through source editing or community mods
 key_features:
-  - Defines reusable actions with a schema and run function for multiple application surfaces
-  - Includes an agent runtime with chat, tools, skills, memory, jobs, observability, and handoffs
-  - Supports Drizzle-compatible SQL databases and Nitro-compatible hosting
-  - Provides reusable toolkit building blocks for collaboration, sharing, settings, teams, and observability
-  - Includes templates and a create command for starting a local application
+  - Scaffolds a standalone chat application with the core CLI
+  - Exposes a single action definition through typed UI hooks, HTTP, CLI, MCP and AI SDK tools
+  - Includes a provider-neutral AgentKit protocol, headless client and transports
+  - Supports previewing agent-requested source edits and combining removable community mods
 usage:
   interfaces:
     - cli
+    - desktop
     - web
     - agent-integration
     - api
+    - sdk
   installation:
-    - npx @agent-native/core@latest create my-app
-    - pnpm install and pnpm dev in the generated application
+    - npx --yes @agent-native/core@latest create my-agent --standalone --template chat
+    - Mac desktop download for browsing and modifying existing apps
   setup: moderate
 technology:
   languages:
     - TypeScript
   notable_components:
     - "@agent-native/core"
-    - Drizzle-supported SQL databases
-    - Nitro-compatible hosts
+    - "@agent-native/actions"
+    - "@agent-native/agentkit"
     - pnpm workspaces
 license:
   spdx: MIT
@@ -56,15 +57,16 @@ status:
   latest_release_at: null
 strengths:
   - Shares one action model across human-facing and agent-facing application surfaces
-  - Combines agent-runtime facilities with scaffolding and reusable application toolkits
-  - Documents a direct local starter workflow rather than requiring manual framework assembly
+  - Allows trying community mods without connecting an AI account
 caveats:
-  - This is a framework and template collection, so teams still own the application's model, authentication, data, and deployment choices
-  - The retained release feed contains desktop and Clips nightlies, including Agent-Native Nightly v0.1.150-nightly.458; the core package manifest reports 0.231.0, but this does not establish a published stable framework release
-  - The retained root package requires Node.js 22.22 or newer and pnpm, while project setup needs additional application-specific configuration
+  - Source editing is a preview on Apple silicon Macs; Windows and Linux are waitlisted
+  - The cross-app workflow is shown as a concept demo, not an established shipping feature
+  - The feed includes clips-v0.1.369 and @agent-native/toolkit@0.245.1 but does not establish a stable release of the framework as a whole
+  - The root development workspace requires Node.js 22.22 or newer and pnpm
 sources:
-  - https://raw.githubusercontent.com/BuilderIO/agent-native/6d92e0a879d1bda55e2325e4f6fb6577bbb9b623/README.md
-  - https://raw.githubusercontent.com/BuilderIO/agent-native/6d92e0a879d1bda55e2325e4f6fb6577bbb9b623/package.json
-  - https://raw.githubusercontent.com/BuilderIO/agent-native/6d92e0a879d1bda55e2325e4f6fb6577bbb9b623/packages/core/package.json
+  - https://raw.githubusercontent.com/BuilderIO/agent-native/f4c7a30420645343dae207efe6ea7ab0f7b5c609/README.md
+  - https://raw.githubusercontent.com/BuilderIO/agent-native/f4c7a30420645343dae207efe6ea7ab0f7b5c609/package.json
+  - https://raw.githubusercontent.com/BuilderIO/agent-native/f4c7a30420645343dae207efe6ea7ab0f7b5c609/packages/actions/package.json
+  - https://raw.githubusercontent.com/BuilderIO/agent-native/f4c7a30420645343dae207efe6ea7ab0f7b5c609/packages/agentkit/package.json
   - https://github.com/BuilderIO/agent-native/releases.atom
-  - https://raw.githubusercontent.com/BuilderIO/agent-native/6d92e0a879d1bda55e2325e4f6fb6577bbb9b623/LICENSE
+  - https://raw.githubusercontent.com/BuilderIO/agent-native/f4c7a30420645343dae207efe6ea7ab0f7b5c609/LICENSE

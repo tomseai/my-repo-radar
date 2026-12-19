@@ -2,32 +2,34 @@
 
 # Developer Tooling
 
-[Back to the main catalog](../README.md) | **23 repositories**
+[Back to the main catalog](../README.md) | **26 repositories**
 
 ## Topics in this category
 
-- [Agent Skills](../topics/agent-skills.md) (1)
+- [Agent Skills](../topics/agent-skills.md) (5)
 - [AI Agents](../topics/ai-agents.md) (2)
 - [API Development](../topics/api-development.md) (1)
 - [Authentication](../topics/authentication.md) (1)
-- [Automation](../topics/automation.md) (2)
+- [Automation](../topics/automation.md) (3)
 - [Backend Development](../topics/backend-development.md) (1)
+- [Chat UI](../topics/chat-ui.md) (1)
 - [Code Generation](../topics/code-generation.md) (1)
 - [Code Review](../topics/code-review.md) (1)
 - [Codebase Indexing](../topics/codebase-indexing.md) (1)
 - [Codebase Search](../topics/codebase-search.md) (2)
 - [Data Processing](../topics/data-processing.md) (1)
 - [Databases](../topics/databases.md) (1)
-- [Debugging](../topics/debugging.md) (1)
-- [Developer Productivity](../topics/developer-productivity.md) (18)
+- [Debugging](../topics/debugging.md) (2)
+- [Developer Productivity](../topics/developer-productivity.md) (20)
 - [Documentation](../topics/documentation.md) (4)
+- [Formal Verification](../topics/formal-verification.md) (3)
 - [Frontend Development](../topics/frontend-development.md) (5)
 - [Git](../topics/git.md) (4)
 - [GitHub](../topics/github.md) (2)
 - [LLMs](../topics/llms.md) (4)
 - [Local First](../topics/local-first.md) (1)
 - [Machine Learning](../topics/machine-learning.md) (1)
-- [MCP](../topics/mcp.md) (1)
+- [MCP](../topics/mcp.md) (5)
 - [Multi Provider](../topics/multi-provider.md) (1)
 - [Observability](../topics/observability.md) (1)
 - [Open Source](../topics/open-source.md) (5)
@@ -37,6 +39,7 @@
 - [Realtime Collaboration](../topics/realtime-collaboration.md) (1)
 - [Search](../topics/search.md) (1)
 - [Security](../topics/security.md) (2)
+- [Testing](../topics/testing.md) (2)
 - [Visualization](../topics/visualization.md) (5)
 - [Web](../topics/web.md) (4)
 - [Worktrees](../topics/worktrees.md) (1)
@@ -56,7 +59,7 @@ A web application for exploring GitHub repositories through dependency graphs, c
 - **Languages:** TypeScript, Python
 - **License:** Component-specific AGPL-3.0 and Apache-2.0/MIT declarations
 - **Lifecycle:** Active
-- **GitHub stars:** 466
+- **GitHub stars:** 469
 
 **Key features**
 
@@ -71,21 +74,44 @@ A web application for exploring GitHub repositories through dependency graphs, c
 A web application that turns public or authorized private GitHub repositories into validated, interactive system-level architecture diagrams and Mermaid exports.
 
 - **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-ahmedkhaleel2004--gitdiagram)
-- **Topics:** [GitHub](../topics/github.md#repo-ahmedkhaleel2004--gitdiagram) | [LLMs](../topics/llms.md#repo-ahmedkhaleel2004--gitdiagram) | [Visualization](../topics/visualization.md#repo-ahmedkhaleel2004--gitdiagram)
+- **Topics:** [GitHub](../topics/github.md#repo-ahmedkhaleel2004--gitdiagram) | [LLMs](../topics/llms.md#repo-ahmedkhaleel2004--gitdiagram) | [Visualization](../topics/visualization.md#repo-ahmedkhaleel2004--gitdiagram) | [MCP](../topics/mcp.md#repo-ahmedkhaleel2004--gitdiagram)
 - **Kind:** Application
 - **Interfaces:** Web, Agent integration, API
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Gemini CLI, Cursor
 - **Best for:** Exploring an unfamiliar GitHub repository through a linked architecture view; Sharing a generated system diagram before reading a codebase in depth
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 19,071
+- **GitHub stars:** 20,317
 
 **Key features**
 
   - Builds a system-level graph from a repository tree and README
   - Links rendered components to their corresponding GitHub files or directories
   - Streams an architecture explanation and graph-generation progress
+
+<a id="repo-anthropics--rattle"></a>
+
+## [Rattle](https://github.com/anthropics/rattle)
+
+Rust-like systems language and research compiler that turns function contracts into proof obligations and targets x86 Linux executables.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-anthropics--rattle)
+- **Topics:** [Formal Verification](../topics/formal-verification.md#repo-anthropics--rattle) | [Testing](../topics/testing.md#repo-anthropics--rattle) | [Developer Productivity](../topics/developer-productivity.md#repo-anthropics--rattle)
+- **Kind:** Language
+- **Interfaces:** CLI
+- **Ecosystems:** None established
+- **Best for:** Language researchers studying how compiler proofs connect program contracts to machine code
+- **Languages:** Rattle, Rust, Lean
+- **License:** Apache-2.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 14,465
+
+**Key features**
+
+  - Express preconditions and postconditions in AnTT
+  - Discharge routine obligations with the borrow checker
+  - Check backend refinements against an x86 process model
 
 <a id="repo-bendlang--bend"></a>
 
@@ -94,7 +120,7 @@ A web application that turns public or authorized private GitHub repositories in
 A dependent-type programming language and compiler for parallel computation and mechanically checked program laws.
 
 - **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-bendlang--bend)
-- **Topics:** [Performance](../topics/performance.md#repo-bendlang--bend) | [Developer Productivity](../topics/developer-productivity.md#repo-bendlang--bend)
+- **Topics:** [Performance](../topics/performance.md#repo-bendlang--bend) | [Formal Verification](../topics/formal-verification.md#repo-bendlang--bend) | [Developer Productivity](../topics/developer-productivity.md#repo-bendlang--bend)
 - **Kind:** Language
 - **Interfaces:** CLI
 - **Ecosystems:** None established
@@ -102,7 +128,7 @@ A dependent-type programming language and compiler for parallel computation and 
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Experimental
-- **GitHub stars:** 25,751
+- **GitHub stars:** 26,386
 
 **Key features**
 
@@ -125,7 +151,7 @@ A statically typed programming language and toolchain for defining reliable agen
 - **Languages:** Rust, TypeScript, Go
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 9,531
+- **GitHub stars:** 9,702
 
 **Key features**
 
@@ -148,7 +174,7 @@ A Rust command-line search tool that recursively searches files with regular exp
 - **Languages:** Rust
 - **License:** Unlicense OR MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 70,137
+- **GitHub stars:** 71,126
 
 **Key features**
 
@@ -166,17 +192,17 @@ A codebase-analysis tool that combines static analysis and LLM reasoning to prod
 - **Topics:** [Developer Productivity](../topics/developer-productivity.md#repo-codeboarding--codeboarding) | [Visualization](../topics/visualization.md#repo-codeboarding--codeboarding) | [Documentation](../topics/documentation.md#repo-codeboarding--codeboarding) | [LLMs](../topics/llms.md#repo-codeboarding--codeboarding) | [Multi Provider](../topics/multi-provider.md#repo-codeboarding--codeboarding)
 - **Kind:** Application
 - **Interfaces:** CLI, Web, IDE
-- **Ecosystems:** None established
+- **Ecosystems:** Ollama, LangChain
 - **Best for:** Developers and coding agents building a shared map of a codebase; Teams that want architecture diagrams and documentation in local, IDE, or CI workflows
 - **Languages:** Python
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 2,694
+- **GitHub stars:** 2,724
 
 **Key features**
 
   - Generates high-level and component-level Mermaid architecture diagrams
-  - Writes Markdown documentation and analysis output under .codeboarding
+  - Stores analysis in .codeboarding and optionally renders Markdown with Mermaid diagrams, HTML, MDX, or reStructuredText
   - Uses static analysis, language servers, and LLM interpretation for architectural insights
 
 <a id="repo-coly010--ng-rspack-build"></a>
@@ -209,7 +235,7 @@ A moved monorepo of Angular build packages that integrate Rsbuild and Rspack, in
 A browser-based, VS Code-style interface for browsing GitHub repositories by replacing github.com with github1s.com in a repository URL.
 
 - **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-conwnet--github1s)
-- **Topics:** [GitHub](../topics/github.md#repo-conwnet--github1s) | [Web](../topics/web.md#repo-conwnet--github1s) | [Codebase Search](../topics/codebase-search.md#repo-conwnet--github1s) | [Developer Productivity](../topics/developer-productivity.md#repo-conwnet--github1s)
+- **Topics:** [GitHub](../topics/github.md#repo-conwnet--github1s) | [Chat UI](../topics/chat-ui.md#repo-conwnet--github1s) | [MCP](../topics/mcp.md#repo-conwnet--github1s) | [Web](../topics/web.md#repo-conwnet--github1s) | [Codebase Search](../topics/codebase-search.md#repo-conwnet--github1s) | [Developer Productivity](../topics/developer-productivity.md#repo-conwnet--github1s)
 - **Kind:** Application
 - **Interfaces:** Web
 - **Ecosystems:** None established
@@ -217,13 +243,36 @@ A browser-based, VS Code-style interface for browsing GitHub repositories by rep
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 23,307
+- **GitHub stars:** 23,320
 
 **Key features**
 
   - Opens GitHub repositories through a URL substitution workflow
   - Uses a VS Code web build and a FileSystemProvider backed by GitHub APIs
   - Supports GitHub, GitLab, and npmjs URL variants
+
+<a id="repo-devolutions--unigetui"></a>
+
+## [UniGetUI](https://github.com/Devolutions/UniGetUI)
+
+A desktop interface for finding, installing and updating software across multiple package managers, including WinGet, Scoop and Homebrew.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-devolutions--unigetui)
+- **Topics:** [Agent Skills](../topics/agent-skills.md#repo-devolutions--unigetui) | [Developer Productivity](../topics/developer-productivity.md#repo-devolutions--unigetui) | [Automation](../topics/automation.md#repo-devolutions--unigetui)
+- **Kind:** Application
+- **Interfaces:** TUI, Desktop, CLI, API
+- **Ecosystems:** Claude Code, Codex, Cursor
+- **Best for:** People managing software from multiple package sources on one machine
+- **Languages:** C#
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 27,863
+
+**Key features**
+
+  - Search and manage packages in a bundled terminal UI without opening the desktop window
+  - Manage Claude Code and Codex plugins and local Cursor imports through the optional Agent Skills extension
+  - Search for packages across managers
 
 <a id="repo-feenkcom--gtoolkit"></a>
 
@@ -240,7 +289,7 @@ A moldable development environment for understanding systems by creating context
 - **Languages:** Smalltalk
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 1,599
+- **GitHub stars:** 1,612
 
 **Key features**
 
@@ -255,15 +304,15 @@ A moldable development environment for understanding systems by creating context
 A desktop Git client and CLI for stacked and parallel branches, direct commit editing, conflict handling, undo, forge integration, and agent-assisted development.
 
 - **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-gitbutlerapp--gitbutler)
-- **Topics:** [Git](../topics/git.md#repo-gitbutlerapp--gitbutler) | [Developer Productivity](../topics/developer-productivity.md#repo-gitbutlerapp--gitbutler) | [Code Review](../topics/code-review.md#repo-gitbutlerapp--gitbutler) | [Pull Requests](../topics/pull-requests.md#repo-gitbutlerapp--gitbutler)
+- **Topics:** [Git](../topics/git.md#repo-gitbutlerapp--gitbutler) | [Agent Skills](../topics/agent-skills.md#repo-gitbutlerapp--gitbutler) | [Developer Productivity](../topics/developer-productivity.md#repo-gitbutlerapp--gitbutler) | [Code Review](../topics/code-review.md#repo-gitbutlerapp--gitbutler) | [Pull Requests](../topics/pull-requests.md#repo-gitbutlerapp--gitbutler)
 - **Kind:** Application
-- **Interfaces:** CLI, Desktop
+- **Interfaces:** Agent integration, CLI, Desktop
 - **Ecosystems:** None established
 - **Best for:** Developers working with stacked pull requests; Managing several simultaneous branches or agent-produced changes
 - **Languages:** Rust, TypeScript, Svelte
 - **License:** FSL-1.1-MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 22,002
+- **GitHub stars:** 22,106
 
 **Key features**
 
@@ -309,7 +358,7 @@ A deep-learning file-content detector available as a Rust command-line tool and 
 - **Languages:** Rust, Python, TypeScript, Go
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 18,853
+- **GitHub stars:** 18,934
 
 **Key features**
 
@@ -324,15 +373,15 @@ A deep-learning file-content detector available as a Rust command-line tool and 
 A modeling language and toolchain for generating software architecture diagrams from a textual model.
 
 - **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-likec4--likec4)
-- **Topics:** [Visualization](../topics/visualization.md#repo-likec4--likec4) | [Documentation](../topics/documentation.md#repo-likec4--likec4) | [Developer Productivity](../topics/developer-productivity.md#repo-likec4--likec4)
+- **Topics:** [Visualization](../topics/visualization.md#repo-likec4--likec4) | [MCP](../topics/mcp.md#repo-likec4--likec4) | [Documentation](../topics/documentation.md#repo-likec4--likec4) | [Developer Productivity](../topics/developer-productivity.md#repo-likec4--likec4)
 - **Kind:** Language
-- **Interfaces:** CLI, Web, IDE
+- **Interfaces:** Agent integration, SDK, CLI, Web, IDE
 - **Ecosystems:** None established
 - **Best for:** Teams documenting and evolving software architecture as code
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 6,136
+- **GitHub stars:** 6,595
 
 **Key features**
 
@@ -355,7 +404,7 @@ The MIT-licensed Code - OSS source repository used to develop Visual Studio Code
 - **Languages:** TypeScript, JavaScript, Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 195,736
+- **GitHub stars:** 194,547
 
 **Key features**
 
@@ -378,7 +427,7 @@ A local software analysis toolkit exposing application and binary analysis to AI
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 473,417
+- **GitHub stars:** 504,326
 
 **Key features**
 
@@ -401,7 +450,7 @@ A Rust workspace for high-performance JavaScript and TypeScript tooling. It prov
 - **Languages:** Rust, JavaScript, TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 23,538
+- **GitHub stars:** 23,919
 
 **Key features**
 
@@ -424,13 +473,36 @@ A native Rust terminal multiplexer for Windows that uses ConPTY directly, implem
 - **Languages:** Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 3,893
+- **GitHub stars:** 4,006
 
 **Key features**
 
   - Native Windows ConPTY implementation with psmux, pmux, and tmux command aliases
   - Reads tmux configuration and supports themes, mouse input, layouts, and copy mode
   - Persists sessions across terminal crashes and SSH disconnects
+
+<a id="repo-quint-co--quint"></a>
+
+## [Quint](https://github.com/quint-co/quint)
+
+An executable specification language based on the Temporal Logic of Actions for modeling distributed systems and checking design properties before implementation.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-quint-co--quint)
+- **Topics:** [Formal Verification](../topics/formal-verification.md#repo-quint-co--quint) | [Testing](../topics/testing.md#repo-quint-co--quint) | [Agent Skills](../topics/agent-skills.md#repo-quint-co--quint) | [Debugging](../topics/debugging.md#repo-quint-co--quint)
+- **Kind:** Language
+- **Interfaces:** CLI, IDE, Agent integration
+- **Ecosystems:** Claude Code
+- **Best for:** Engineers exploring possible behaviors of distributed protocols and databases
+- **Languages:** TypeScript, Rust
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 2,398
+
+**Key features**
+
+  - Type-check executable specifications
+  - Check system properties and test implementations against specifications
+  - Install skills for writing, modeling and verifying Quint specifications
 
 <a id="repo-sindresorhus--type-fest"></a>
 
@@ -447,7 +519,7 @@ An ESM package of essential and utility TypeScript definitions for composing str
 - **Languages:** TypeScript
 - **License:** (MIT OR CC0-1.0)
 - **Lifecycle:** Active
-- **GitHub stars:** 17,551
+- **GitHub stars:** 17,582
 
 **Key features**
 
@@ -470,7 +542,7 @@ An interactive CLI that scaffolds modular, type-safe full-stack Next.js applicat
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Maintenance
-- **GitHub stars:** 29,248
+- **GitHub stars:** 29,265
 
 **Key features**
 
@@ -493,7 +565,7 @@ A Node.js command-line tool that inserts or updates tables of contents in Markdo
 - **Languages:** JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 4,476
+- **GitHub stars:** 4,477
 
 **Key features**
 
@@ -516,7 +588,7 @@ A terminal multiplexer that creates, accesses, and controls multiple terminals f
 - **Languages:** C
 - **License:** ISC
 - **Lifecycle:** Active
-- **GitHub stars:** 50,541
+- **GitHub stars:** 50,970
 
 **Key features**
 
@@ -531,21 +603,21 @@ A terminal multiplexer that creates, accesses, and controls multiple terminals f
 A local-development CLI that replaces per-app port numbers with stable, named URLs by running a local reverse proxy around existing development commands, with configurable TLS, routing, aliases, and sharing modes.
 
 - **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-vercel-labs--portless)
-- **Topics:** [Web](../topics/web.md#repo-vercel-labs--portless) | [Developer Productivity](../topics/developer-productivity.md#repo-vercel-labs--portless) | [Worktrees](../topics/worktrees.md#repo-vercel-labs--portless) | [Open Source](../topics/open-source.md#repo-vercel-labs--portless)
+- **Topics:** [Web](../topics/web.md#repo-vercel-labs--portless) | [Agent Skills](../topics/agent-skills.md#repo-vercel-labs--portless) | [MCP](../topics/mcp.md#repo-vercel-labs--portless) | [Developer Productivity](../topics/developer-productivity.md#repo-vercel-labs--portless) | [Worktrees](../topics/worktrees.md#repo-vercel-labs--portless) | [Open Source](../topics/open-source.md#repo-vercel-labs--portless)
 - **Kind:** Application
-- **Interfaces:** CLI, API
+- **Interfaces:** Agent integration, CLI, API
 - **Ecosystems:** None established
 - **Best for:** Developers who run several local web services and want stable browser URLs; Teams or agents whose local commands need predictable URLs without manually managing ports
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 12,945
+- **GitHub stars:** 13,062
 
 **Key features**
 
+  - Provides a development skill and an MCP server for route discovery and alias management.
   - Runs an existing development command behind a named local URL such as https://myapp.localhost
   - Assigns an available application port and injects compatible port and host flags for supported frameworks
-  - Provides local HTTPS and HTTP/2 with a generated, system-trusted certificate authority by default
 
 <a id="repo-vitejs--vite"></a>
 
@@ -562,7 +634,7 @@ A frontend development server and production build tool that provides fast itera
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 84,029
+- **GitHub stars:** 84,546
 
 **Key features**
 

@@ -6,6 +6,7 @@ analysis:
     state: confirmed
     topics:
       - deployment
+      - agent-skills
       - cloud
       - backend-development
       - frontend-development
@@ -20,6 +21,11 @@ analysis:
     one_line: A Vite-based SDK and deployment toolkit for building full-stack applications on Cloudflare Workers with resource provisioning and rollback support.
     why_useful: Typed application APIs and resource deployment share a toolchain.
   evidence:
+    - claim: Links bundled skills for detected coding agents during project initialization.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/voidzero-dev/void/b4314e2a3748263403af8c4731a922a73aa301de/README.md
+      checked_at: 2026-12-19
+      confidence: high
     - claim: A Vite-based SDK and deployment toolkit for building full-stack applications on Cloudflare Workers with resource provisioning and rollback support.
       source_type: repository-file
       url: https://raw.githubusercontent.com/voidzero-dev/void/b4314e2a3748263403af8c4731a922a73aa301de/README.md
@@ -47,24 +53,27 @@ import:
     default_branch: main
     description: Build with Vite. Deploy with Void.
     disabled: false
-    fetched_at: 2026-12-12T09:05:32.297Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 92
+    forks: 97
     homepage: https://void.cloud
-    latest_release: null
+    latest_release:
+      tag: v1.18.1
+      url: https://github.com/voidzero-dev/void/releases/tag/v1.18.1
+      published_at: 2026-12-18T01:02:26Z
     license_spdx: MIT
-    open_issues: 59
+    open_issues: 65
     primary_language: TypeScript
-    pushed_at: 2026-12-12T08:48:39Z
-    stars: 770
+    pushed_at: 2026-12-19T10:03:54Z
+    stars: 812
     topics: []
-    updated_at: 2026-12-12T05:20:28Z
+    updated_at: 2026-12-19T03:57:35Z
   sources:
     - observed_at: 2026-12-04T23:09:11Z
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: imported
+  state: refreshed
 repository:
   aliases: []
   github_node_id: R_kgDORWfmWA

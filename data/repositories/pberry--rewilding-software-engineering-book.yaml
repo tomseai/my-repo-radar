@@ -35,28 +35,28 @@ id: "github:pberry/rewilding-software-engineering-book"
 import:
   github_snapshot:
     archived: false
-    created_at: "2025-11-14T23:00:13Z"
-    default_branch: "main"
-    description: "Converting Medium posts into asciidoc."
+    created_at: 2025-11-14T23:00:13Z
+    default_branch: main
+    description: Converting Medium posts into asciidoc.
     disabled: false
-    fetched_at: "2026-11-28T16:27:57.775Z"
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
     forks: 1
     homepage: null
     latest_release: null
-    license_spdx: "CC-BY-SA-4.0"
+    license_spdx: CC-BY-SA-4.0
     open_issues: 4
     primary_language: null
-    pushed_at: "2026-01-18T00:23:35Z"
+    pushed_at: 2026-01-18T00:23:35Z
     stars: 3
     topics: []
-    updated_at: "2026-11-22T17:09:26Z"
+    updated_at: 2026-11-22T17:09:26Z
   sources:
-    - observed_at: "2026-11-22T17:09:26Z"
-      relation: "starred"
-      source_id: "github:user:tomseai:stars"
-      source_url: "https://github.com/tomseai?tab=stars"
-  state: "imported"
+    - observed_at: 2026-11-22T17:09:26Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: refreshed
 repository:
   aliases: []
   github_node_id: "R_kgDOQV9Gtg"

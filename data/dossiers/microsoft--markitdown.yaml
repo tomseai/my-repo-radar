@@ -64,8 +64,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.1.9
-  latest_release_at: 2026-10-21
+  latest_release: v0.1.10
+  latest_release_at: 2026-12-03
 
 strengths:
   - Broad conversion coverage is available behind one Python package and CLI
@@ -83,4 +83,4 @@ sources:
   - https://raw.githubusercontent.com/microsoft/markitdown/ed178952a6672abdfd35b5f9e76a80b6cefc086e/packages/markitdown/pyproject.toml
   - https://raw.githubusercontent.com/microsoft/markitdown/ed178952a6672abdfd35b5f9e76a80b6cefc086e/packages/markitdown-mcp/pyproject.toml
   - https://github.com/microsoft/markitdown/releases.atom
-  - https://github.com/microsoft/markitdown/releases/tag/v0.1.9
+  - https://github.com/microsoft/markitdown/releases/tag/v0.1.10

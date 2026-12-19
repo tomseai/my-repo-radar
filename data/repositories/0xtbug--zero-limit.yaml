@@ -38,9 +38,9 @@ import:
     default_branch: main
     description: ZeroLimit is a cross-platform desktop application for monitoring AI coding assistant quotas using CLIProxyAPI.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 18
+    forks: 19
     homepage: ""
     latest_release:
       tag: v1.1.3
@@ -50,7 +50,7 @@ import:
     open_issues: 2
     primary_language: TypeScript
     pushed_at: 2026-02-27T04:25:53Z
-    stars: 238
+    stars: 239
     topics:
       - agent-tracker
       - antigravity-tools
@@ -59,7 +59,7 @@ import:
       - quotio-alternative
       - tauri-apps
       - zero-limit
-    updated_at: 2026-11-18T16:53:43Z
+    updated_at: 2026-12-02T13:57:03Z
   sources:
     - observed_at: 2026-04-03T20:52:37Z
       relation: starred

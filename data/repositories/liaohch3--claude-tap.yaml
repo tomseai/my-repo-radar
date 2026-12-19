@@ -6,6 +6,7 @@ analysis:
     technologies:
       - "python"
     topics:
+      - token-usage
       - ai-agents
       - llms
       - observability
@@ -13,6 +14,7 @@ analysis:
       - "improve-developer-workflow"
       - "build-ai-products"
   evidence:
+    - {"claim":"The viewer displays token usage and supports Cursor, OpenClaw and Hermes Agent sessions.","source_type":"repository-file","url":"https://raw.githubusercontent.com/liaohch3/claude-tap/b21d17157b674a0562e0ed08f4c4c607e8e5a56f/README.md","checked_at":"2026-12-19","confidence":"high"}
     - { "claim": "Primary purpose for the llm-observability category: A local proxy and trace viewer for inspecting coding-agent API traffic, including agent context, tool calls, streaming responses, token use, and request differences.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/liaohch3/claude-tap/b21d17157b674a0562e0ed08f4c4c607e8e5a56f/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: "claude-tap is a local proxy and trace viewer for AI coding agents that records API traffic and context including prompts, tool calls, streaming responses, token usage, and request differences."
       source_type: "repository-file"
@@ -45,19 +47,19 @@ import:
     default_branch: main
     description: Intercept and inspect Coding Agent API traffic from Claude Code, Codex CLI, Gemini CLI, Cursor CLI, OpenCode, Kimi/Kimi Code, Pi, and Hermes in a local trace viewer.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 293
+    forks: 303
     homepage: null
     latest_release:
-      tag: v0.1.146
-      published_at: 2026-10-17T15:22:24Z
-      url: https://github.com/liaohch3/claude-tap/releases/tag/v0.1.146
+      tag: v0.1.147
+      url: https://github.com/liaohch3/claude-tap/releases/tag/v0.1.147
+      published_at: 2026-11-25T03:49:38Z
     license_spdx: MIT
-    open_issues: 44
+    open_issues: 48
     primary_language: Python
-    pushed_at: 2026-11-21T23:44:16Z
-    stars: 3358
+    pushed_at: 2026-12-18T22:40:47Z
+    stars: 3392
     topics:
       - agent-debugging
       - agent-observability
@@ -79,7 +81,7 @@ import:
       - proxy
       - trace
       - trace-viewer
-    updated_at: 2026-11-22T07:49:28Z
+    updated_at: 2026-12-18T14:07:42Z
   sources:
     - observed_at: 2026-07-18T11:08:51Z
       relation: starred

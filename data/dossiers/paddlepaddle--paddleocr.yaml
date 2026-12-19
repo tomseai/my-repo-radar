@@ -17,7 +17,8 @@ classification:
     - data-processing
     - api-development
     - open-source
-  ecosystems: []
+  ecosystems:
+    - langchain
 
 project:
   name: PaddleOCR
@@ -68,8 +69,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v3.7.0
-  latest_release_at: 2026-06-11
+  latest_release: v3.8.0
+  latest_release_at: 2026-12-03
 
 strengths:
   - Covers both scene OCR and structured document parsing in one maintained project
@@ -83,7 +84,9 @@ caveats:
 
 sources:
   - https://raw.githubusercontent.com/PaddlePaddle/PaddleOCR/dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf/README.md
+  - https://raw.githubusercontent.com/PaddlePaddle/PaddleOCR/dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf/langchain-paddleocr/pyproject.toml
   - https://raw.githubusercontent.com/PaddlePaddle/PaddleOCR/dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf/pyproject.toml
   - https://raw.githubusercontent.com/PaddlePaddle/PaddleOCR/dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf/mcp_server/pyproject.toml
   - https://raw.githubusercontent.com/PaddlePaddle/PaddleOCR/dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf/LICENSE
   - https://github.com/PaddlePaddle/PaddleOCR/releases.atom
+  - https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0

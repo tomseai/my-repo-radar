@@ -38,6 +38,7 @@ usage:
     - desktop
     - mobile
     - api
+    - agent-integration
   installation: [ official desktop download, mobile app store, build from source ]
   setup: moderate
 technology:

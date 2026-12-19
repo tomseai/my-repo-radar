@@ -17,7 +17,9 @@ classification:
     - cost-management
     - mcp
     - authentication
-  ecosystems: []
+  ecosystems:
+    - ollama
+    - langchain
 project:
   name: Bifrost
   kind: service
@@ -27,7 +29,7 @@ project:
     - Backend teams centralizing access to multiple AI providers behind a compatible API
     - Production AI services that need routing reliability, usage governance, and request observability
 key_features:
-  - Unifies more than 23 providers through an OpenAI-compatible HTTP API
+  - Unifies at least 23 providers through an OpenAI-compatible HTTP API
   - Provides automatic fallback and load balancing across providers, models, and API keys
   - Adds semantic caching, multimodal and streaming support, plus a plugin architecture
   - Supports MCP tool use, configurable governance, rate limiting, budgets, and access control
@@ -60,18 +62,19 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: transports/v2.6.0
-  latest_release_at: 2026-11-19
+  latest_release: transports/v2.9.2
+  latest_release_at: 2026-12-18
 strengths:
   - Presents one compatible gateway boundary for multi-provider AI backends
   - Combines reliability controls, semantic caching, governance, and observability in a modular service
   - Supports low-friction local startup as well as Docker deployment and direct Go integration
 caveats:
-  - Release tags are component-scoped. The retained feed lists Bifrost HTTP transports/v2.6.0 and a separately versioned Helm chart.
+  - The README lists adaptive load balancing, clustering, guardrails, and the MCP gateway as enterprise features.
+  - Release tags are component-scoped. The retained feed lists Bifrost HTTP transports/v2.9.2 and a separately versioned Helm chart.
   - Advanced persistent or semantic-cache deployments can require separately configured stores and infrastructure
 sources:
   - https://raw.githubusercontent.com/maximhq/bifrost/cae639c53141785bf0f21c32c135941c86e1026a/README.md
   - https://raw.githubusercontent.com/maximhq/bifrost/cae639c53141785bf0f21c32c135941c86e1026a/LICENSE
   - https://raw.githubusercontent.com/maximhq/bifrost/cae639c53141785bf0f21c32c135941c86e1026a/framework/docker-compose.yml
   - https://github.com/maximhq/bifrost/releases.atom
-  - https://github.com/maximhq/bifrost/releases/tag/transports%2Fv2.6.0
+  - https://github.com/maximhq/bifrost/releases/tag/transports%2Fv2.9.2

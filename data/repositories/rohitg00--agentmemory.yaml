@@ -43,19 +43,19 @@ import:
     default_branch: main
     description: "#1 Persistent memory for AI coding agents based on real-world benchmarks"
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2718
-    homepage: https://www.agent-memory.dev/docs
+    forks: 2772
+    homepage: https://www.agent-memory.dev
     latest_release:
-      tag: v0.9.33
-      published_at: 2026-11-09T12:21:23Z
-      url: https://github.com/rohitg00/agentmemory/releases/tag/v0.9.33
+      tag: v0.9.37
+      url: https://github.com/rohitg00/agentmemory/releases/tag/v0.9.37
+      published_at: 2026-12-16T17:12:37Z
     license_spdx: Apache-2.0
-    open_issues: 464
+    open_issues: 320
     primary_language: TypeScript
-    pushed_at: 2026-11-18T12:15:33Z
-    stars: 30530
+    pushed_at: 2026-12-19T00:08:59Z
+    stars: 31002
     topics:
       - agentmemory
       - agents
@@ -65,6 +65,7 @@ import:
       - codex
       - copilot
       - cursor
+      - dsh-plugin
       - genai
       - harness
       - hermes
@@ -73,7 +74,7 @@ import:
       - openclaw
       - opencode
       - pi
-    updated_at: 2026-11-22T11:51:10Z
+    updated_at: 2026-12-19T09:25:53Z
   sources:
     - observed_at: 2026-07-19T15:10:28Z
       relation: starred

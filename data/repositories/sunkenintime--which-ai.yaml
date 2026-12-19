@@ -37,31 +37,31 @@ id: "github:SunkenInTime/which-ai"
 import:
   github_snapshot:
     archived: false
-    created_at: "2026-03-21T19:51:17Z"
-    default_branch: "master"
+    created_at: 2026-03-21T19:51:17Z
+    default_branch: master
     description: null
     disabled: false
-    fetched_at: "2026-11-28T16:27:57.775Z"
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 16
-    homepage: "https://www.whichai.dev/"
+    forks: 17
+    homepage: https://www.whichai.dev/
     latest_release: null
     license_spdx: null
-    open_issues: 9
-    primary_language: "TypeScript"
-    pushed_at: "2026-11-25T19:41:00Z"
-    stars: 152
+    open_issues: 10
+    primary_language: CSS
+    pushed_at: 2026-12-15T21:33:36Z
+    stars: 160
     topics:
-      - "benchmark"
-      - "design"
-      - "ui"
-    updated_at: "2026-11-28T09:13:22Z"
+      - benchmark
+      - design
+      - ui
+    updated_at: 2026-12-15T14:26:14Z
   sources:
-    - observed_at: "2026-11-22T18:05:34Z"
-      relation: "starred"
-      source_id: "github:user:tomseai:stars"
-      source_url: "https://github.com/tomseai?tab=stars"
-  state: "imported"
+    - observed_at: 2026-11-22T18:05:34Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: refreshed
 repository:
   aliases: []
   github_node_id: "R_kgDORtMAPw"

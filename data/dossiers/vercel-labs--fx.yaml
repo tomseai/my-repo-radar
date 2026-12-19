@@ -10,6 +10,9 @@ classification:
   primary_category: coding-agents
   topics:
     - coding-agents
+    - mcp
+    - agent-skills
+    - multi-provider
     - agent-protocols
     - context-engineering
     - automation
@@ -21,11 +24,14 @@ project:
   best_for:
     - Developers embedding coding tasks into command-line and editor workflows
 key_features:
+  - Loads skills and connects to MCP servers from an interactive terminal interface.
   - Run one-shot requests from scripts
   - Resume sessions and compact older context
   - Connect editors over ACP or embed libfx
 usage:
   interfaces:
+    - agent-integration
+    - tui
     - cli
     - sdk
     - ide
@@ -45,14 +51,15 @@ license:
 status:
   lifecycle: experimental
   archived: false
-  latest_release: v0.0.20
-  latest_release_at: 2026-12-09
+  latest_release: v0.0.21
+  latest_release_at: 2026-12-18
 strengths:
   - A native binary supports interactive and scripted use without a separate language runtime.
 caveats:
   - The project is experimental. The documented native installer targets macOS and Linux on x86_64 or arm64.
 sources:
   - https://raw.githubusercontent.com/vercel-labs/fx/eb5c907290e89eb0cde3a203da6301bd7c9c5283/README.md
+  - https://raw.githubusercontent.com/vercel-labs/fx/eb5c907290e89eb0cde3a203da6301bd7c9c5283/CHANGELOG.md
   - https://raw.githubusercontent.com/vercel-labs/fx/eb5c907290e89eb0cde3a203da6301bd7c9c5283/LICENSE
   - https://github.com/vercel-labs/fx/releases.atom
-  - https://github.com/vercel-labs/fx/releases/tag/v0.0.20
+  - https://github.com/vercel-labs/fx/releases/tag/v0.0.21

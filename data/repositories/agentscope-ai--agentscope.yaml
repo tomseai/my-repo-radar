@@ -41,19 +41,19 @@ import:
     default_branch: main
     description: Build and run agents you can see, understand and trust.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 3902
+    forks: 4078
     homepage: https://docs.agentscope.io/
     latest_release:
-      tag: v2.0.12
-      published_at: 2026-11-16T07:00:31Z
-      url: https://github.com/agentscope-ai/agentscope/releases/tag/v2.0.12
+      tag: v2.0.13
+      url: https://github.com/agentscope-ai/agentscope/releases/tag/v2.0.13
+      published_at: 2026-12-08T03:49:20Z
     license_spdx: Apache-2.0
-    open_issues: 848
+    open_issues: 937
     primary_language: Python
-    pushed_at: 2026-11-20T08:23:27Z
-    stars: 36464
+    pushed_at: 2026-12-18T04:20:21Z
+    stars: 37754
     topics:
       - agent
       - chatbot
@@ -67,7 +67,7 @@ import:
       - realtime-agent
       - voice-agent
       - voice-assistant
-    updated_at: 2026-11-22T12:03:42Z
+    updated_at: 2026-12-19T08:46:02Z
   sources:
     - observed_at: 2026-05-18T17:11:21Z
       relation: starred

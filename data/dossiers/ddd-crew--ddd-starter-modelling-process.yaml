@@ -50,7 +50,7 @@ technology:
 license:
   spdx: null
   name: Conflicting CC BY-SA 4.0 and CC BY 4.0 declarations
-  notes: The root LICENCE.md has stated CC BY-SA 4.0 since the initial commit on 2020-05-07. The same author added a CC BY 4.0 notice to the README later that day. Both notices remain in the current repository. The scope of each notice and whether ShareAlike applies when distributing adaptations require upstream clarification.
+  notes: The root LICENCE.md specifies CC BY-SA 4.0, but the README specifies CC BY 4.0. The scope of each notice is unclear.
 
 status:
   lifecycle: active

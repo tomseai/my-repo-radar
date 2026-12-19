@@ -10,6 +10,7 @@ classification:
   primary_category: "llm-observability"
   topics:
     - ai-agents
+    - token-usage
     - coding-agents
     - observability
     - tracing
@@ -21,6 +22,7 @@ classification:
     - claude-code
     - codex
     - github-copilot
+    - opencode
 project:
   name: TMA1
   kind: application
@@ -70,7 +72,7 @@ strengths:
   - Ships as one local server that manages its embedded dashboard and database dependency
   - Supports both automatic context injection and on-demand MCP queries
 caveats:
-  - The release feed contains only prereleases; the newest observed is v0.3.0-beta5
+  - The release feed lists beta builds, not a confirmed stable release.
   - The service has no authentication and is documented as a local-only tool
   - First start downloads and manages a GreptimeDB binary in the user's data directory
   - Hook and MCP installation modifies agent configuration outside the target project
@@ -79,5 +81,6 @@ sources:
   - https://raw.githubusercontent.com/tma1-ai/tma1/b53071e46465e285d1c4dea4ed1f3106ab3d7c4f/LICENSE
   - https://raw.githubusercontent.com/tma1-ai/tma1/b53071e46465e285d1c4dea4ed1f3106ab3d7c4f/docs/architecture.md
   - https://raw.githubusercontent.com/tma1-ai/tma1/b53071e46465e285d1c4dea4ed1f3106ab3d7c4f/docs/mcp-tools.md
+  - https://raw.githubusercontent.com/tma1-ai/tma1/b53071e46465e285d1c4dea4ed1f3106ab3d7c4f/docs/opencode.md
   - https://github.com/tma1-ai/tma1/releases.atom
   - https://github.com/tma1-ai/tma1/commit/b53071e46465e285d1c4dea4ed1f3106ab3d7c4f

@@ -39,21 +39,21 @@ import:
     default_branch: main
     description: "OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more."
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2549
+    forks: 2546
     homepage: https://oh-my-codex.dev
     latest_release:
-      tag: v0.22.15
-      published_at: 2026-11-22T07:12:51Z
-      url: https://github.com/Yeachan-Heo/oh-my-codex/releases/tag/v0.22.15
+      tag: v0.25.1
+      url: https://github.com/Yeachan-Heo/oh-my-codex/releases/tag/v0.25.1
+      published_at: 2026-12-19T07:49:55Z
     license_spdx: MIT
-    open_issues: 3
+    open_issues: 9
     primary_language: TypeScript
-    pushed_at: 2026-11-22T07:57:57Z
-    stars: 33833
+    pushed_at: 2026-12-19T10:03:15Z
+    stars: 33963
     topics: []
-    updated_at: 2026-11-22T11:25:18Z
+    updated_at: 2026-12-19T08:25:58Z
   sources:
     - observed_at: 2026-04-03T15:17:34Z
       relation: starred

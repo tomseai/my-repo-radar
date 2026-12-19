@@ -16,6 +16,11 @@ analysis:
       - "build-ai-products"
       - "ship-and-operate-software"
   evidence:
+    - claim: Manifest routes model requests, tracks spending and lists GitHub Copilot subscriptions and local Ollama among its provider options.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/mnfst/llm-gateway/8f6330ee8decf0940e511c17a2378f8bd27c00fa/README.md
+      checked_at: 2026-12-19
+      confidence: high
     - { "claim": "Primary purpose for the model-access category: An open-source service for routing AI-agent and application requests through one OpenAI-compatible endpoint while connecting provider keys, subscriptions, local models, fallbacks, and usage tracking.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/mnfst/llm-gateway/8f6330ee8decf0940e511c17a2378f8bd27c00fa/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: An OpenAI-compatible model gateway for AI agents and applications. It connects API keys, subscriptions, and local models while centralizing model routing.
       source_type: repository-file
@@ -43,42 +48,46 @@ import:
     default_branch: main
     description: Open Source LLM Gateway 🦚
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 533
+    forks: 545
     homepage: https://manifest.build
     latest_release:
-      tag: manifest@6.29.2
-      published_at: 2026-11-17T08:48:49Z
-      url: https://github.com/mnfst/llm-gateway/releases/tag/manifest%406.29.2
+      tag: manifest@6.34.1
+      url: https://github.com/mnfst/llm-gateway/releases/tag/manifest%406.34.1
+      published_at: 2026-12-18T16:35:41Z
     license_spdx: MIT
-    open_issues: 55
+    open_issues: 77
     primary_language: TypeScript
-    pushed_at: 2026-11-17T08:48:48Z
-    stars: 7651
+    pushed_at: 2026-12-18T16:35:39Z
+    stars: 7713
     topics:
       - ai
-      - ai-
+      - ai-gateway
       - ai-sdk
       - anthropic
       - byok
       - cost-tracking
       - gateway
       - hermes-agent
+      - llm-gateway
       - llm-observability
+      - llm-proxy
       - llm-router
       - open-source
       - openai-api
+      - openai-compatible
       - openclaw
+      - self-hosted
       - subscription
       - token-tracking
-    updated_at: 2026-11-21T12:44:04Z
+    updated_at: 2026-12-19T07:01:46Z
   sources:
     - observed_at: 2026-07-18T10:26:29Z
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: renamed
+  state: refreshed
 repository:
   aliases:
     - github:mnfst/manifest

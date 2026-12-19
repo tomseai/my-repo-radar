@@ -39,16 +39,16 @@ import:
     default_branch: main
     description: What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2061
+    forks: 2089
     homepage: ""
     latest_release: null
     license_spdx: NOASSERTION
-    open_issues: 28
+    open_issues: 29
     primary_language: TypeScript
     pushed_at: 2025-09-21T14:37:40Z
-    stars: 27368
+    stars: 27751
     topics:
       - 12-factor
       - 12-factor-agents
@@ -61,7 +61,7 @@ import:
       - orchestration
       - prompt-engineering
       - rag
-    updated_at: 2026-11-22T11:54:02Z
+    updated_at: 2026-12-19T06:58:36Z
   sources:
     - observed_at: 2026-05-01T12:20:50Z
       relation: starred

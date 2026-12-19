@@ -18,6 +18,8 @@ classification:
     - mcp
     - local-first
   ecosystems:
+    - langchain
+    - langgraph
     - claude-code
     - codex
     - opencode
@@ -72,9 +74,9 @@ license:
 
 status:
   lifecycle: active
-  archived: null
-  latest_release: v0.45.0
-  latest_release_at: 2026-11-22
+  archived: false
+  latest_release: v0.46.0
+  latest_release_at: 2026-12-09
 
 strengths:
   - Multiple integration modes let an existing app or coding agent adopt compression incrementally
@@ -84,7 +86,6 @@ strengths:
 caveats:
   - Optional features have substantial dependency and platform considerations, including a Rust build fallback and selected native assets
   - The npm SDK sends messages to a separately installed Python proxy; the headroom CLI is supplied by the Python package, which requires Python 3.11 or later
-  - The status and release are based on the locally cached release feed; archival state is not asserted from commit-pinned source files
 
 sources:
   - https://raw.githubusercontent.com/headroomlabs-ai/headroom/ce0460cfa8598dc939243dbc7aec4b2d35f4e44a/README.md
@@ -92,4 +93,4 @@ sources:
   - https://raw.githubusercontent.com/headroomlabs-ai/headroom/ce0460cfa8598dc939243dbc7aec4b2d35f4e44a/Cargo.toml
   - https://raw.githubusercontent.com/headroomlabs-ai/headroom/ce0460cfa8598dc939243dbc7aec4b2d35f4e44a/LICENSE
   - https://github.com/headroomlabs-ai/headroom/releases.atom
-  - https://github.com/headroomlabs-ai/headroom/releases/tag/v0.45.0
+  - https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0

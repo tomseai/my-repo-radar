@@ -10,12 +10,22 @@ classification:
   primary_category: "coding-agents"
   topics:
     - ai-agents
+    - agent-protocols
+    - local-models
+    - computer-use
+    - browser-automation
+    - debugging
     - coding-agents
     - multi-provider
     - tool-use
     - codebase-search
     - worktrees
-  ecosystems: []
+  ecosystems:
+    - cursor
+    - cline
+    - codex
+    - github-copilot
+    - ollama
 project:
   name: oh-my-pi
   kind: application
@@ -62,8 +72,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v19.1.0
-  latest_release_at: "2026-11-21"
+  latest_release: v19.8.4
+  latest_release_at: 2026-12-19
 strengths:
   - Brings editing, code intelligence, debugging, execution, and agent coordination into one terminal tool surface
   - Supports multiple install paths across macOS, Linux, and Windows
@@ -71,7 +81,7 @@ strengths:
 caveats:
   - Provider access, credentials, availability, and usage costs remain the user's responsibility
   - Many advanced features depend on external services or locally available language servers, debuggers, browsers, and toolchains
-  - The project is a monorepo; v19.1.0 is the release matching the pi-coding-agent package rather than an auxiliary package version
+  - The project is a monorepo; the relevant package is pi-coding-agent, not an auxiliary package
   - Collaboration links and external tools can expose project context, so their permissions and sharing settings need review
 sources:
   - https://raw.githubusercontent.com/can1357/oh-my-pi/69e007c45651ebde0f73e441ac815f58c4720d1a/README.md
@@ -79,3 +89,4 @@ sources:
   - https://raw.githubusercontent.com/can1357/oh-my-pi/69e007c45651ebde0f73e441ac815f58c4720d1a/package.json
   - https://raw.githubusercontent.com/can1357/oh-my-pi/69e007c45651ebde0f73e441ac815f58c4720d1a/packages/coding-agent/package.json
   - https://github.com/can1357/oh-my-pi/releases.atom
+  - https://github.com/can1357/oh-my-pi/releases/tag/v19.8.4

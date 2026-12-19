@@ -37,23 +37,23 @@ import:
     default_branch: main
     description: 😎 Awesome list of tools and projects with the awesome LangChain framework
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1000
+    forks: 1029
     homepage: ""
     latest_release: null
     license_spdx: CC0-1.0
-    open_issues: 1
+    open_issues: 4
     primary_language: null
-    pushed_at: 2026-11-11T06:16:25Z
-    stars: 9601
+    pushed_at: 2026-12-03T03:56:58Z
+    stars: 9614
     topics:
       - ai
       - awesome
       - awesome-list
       - langchain
       - llm
-    updated_at: 2026-11-22T05:30:56Z
+    updated_at: 2026-12-19T09:32:07Z
   sources:
     - observed_at: 2026-04-03T15:43:22Z
       relation: starred

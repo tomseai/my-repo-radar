@@ -38,26 +38,26 @@ import:
     default_branch: main
     description: "WhisperX:  Automatic Speech Recognition with Word-level Timestamps (& Diarization)"
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2592
+    forks: 2792
     homepage: ""
     latest_release:
       tag: v3.8.6
       published_at: 2026-05-25T12:35:47Z
       url: https://github.com/m-bain/whisperX/releases/tag/v3.8.6
     license_spdx: BSD-2-Clause
-    open_issues: 223
+    open_issues: 246
     primary_language: Python
     pushed_at: 2026-11-21T12:32:21Z
-    stars: 25591
+    stars: 26936
     topics:
       - asr
       - speech
       - speech-recognition
       - speech-to-text
       - whisper
-    updated_at: 2026-11-22T12:02:22Z
+    updated_at: 2026-12-19T08:23:56Z
   sources:
     - observed_at: 2026-04-25T20:32:19Z
       relation: starred

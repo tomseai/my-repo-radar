@@ -56,8 +56,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v5.12.8
-  latest_release_at: 2026-11-02
+  latest_release: v5.12.10
+  latest_release_at: 2026-12-18
 
 strengths:
   - Plugin encapsulation and loading order provide a documented composition model for larger services
@@ -77,4 +77,4 @@ sources:
   - https://raw.githubusercontent.com/fastify/fastify/6de5abedb24424f0e8fa3612035d212d580f8d90/package.json
   - https://raw.githubusercontent.com/fastify/fastify/6de5abedb24424f0e8fa3612035d212d580f8d90/LICENSE
   - https://github.com/fastify/fastify/releases.atom
-  - https://github.com/fastify/fastify/releases/tag/v5.12.8
+  - https://github.com/fastify/fastify/releases/tag/v5.12.10

@@ -15,7 +15,12 @@ classification:
     - multi-provider
     - self-hosted
     - token-usage
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
+    - github-copilot
+    - cursor
+    - openclaw
 project:
   name: 9Router
   kind: service
@@ -66,7 +71,7 @@ caveats:
   - Tool-result compression and output-shaping features can change content sent to or returned from models
   - The documented initial dashboard password and default secrets must be changed for real or internet-exposed deployments
   - Cloud sync is optional but introduces an external sync endpoint beyond a purely local installation
-  - The candidate CLI manifest and newest repository tag are v0.5.119. The release field records the verified GitHub publication v0.5.35.
+  - The pinned CLI manifest lists v0.5.119. Repository tags and the release marked latest on GitHub can differ.
 sources:
   - https://raw.githubusercontent.com/decolua/9router/1855aa44473e88feac9d3f131b9c0c5fc9706b68/README.md
   - https://raw.githubusercontent.com/decolua/9router/1855aa44473e88feac9d3f131b9c0c5fc9706b68/LICENSE

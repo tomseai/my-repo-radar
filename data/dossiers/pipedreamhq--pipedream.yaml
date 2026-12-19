@@ -58,7 +58,7 @@ license:
   spdx: null
   name: Pipedream Source Available License Version 1.0
   notes: >-
-    The repository license permits use, modification, reproduction, and distribution subject to its terms, but excludes commercial use that competes with Pipedream products or services; it is source-available rather than an OSI-style open-source license.
+    The repository license permits use, modification, reproduction, and distribution subject to its terms, but excludes all commercial use, including competing online services; it is source-available rather than an OSI-style open-source license.
 
 status:
   lifecycle: active

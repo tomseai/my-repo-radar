@@ -8,6 +8,7 @@ analysis:
       - "nodejs"
       - "typescript"
     topics:
+      - multi-provider
       - ai-agents
       - authentication
       - llms
@@ -18,6 +19,11 @@ analysis:
       - "secure-software"
       - "ship-and-operate-software"
   evidence:
+    - claim: Portkey routes requests to multiple model providers.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/Portkey-AI/gateway/669825cbe89ee51569918b8f78a9db486fd69dd4/README.md
+      checked_at: 2026-12-19
+      confidence: high
     - { "claim": "Primary purpose for the model-access category: An MIT-licensed AI gateway that presents one API for routing language and multimodal-model requests, with configurable reliability, security, and operational controls for applications that use multiple providers.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/Portkey-AI/gateway/669825cbe89ee51569918b8f78a9db486fd69dd4/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: "Portkey AI Gateway routes requests to language and multimodal models and provides retries, fallbacks, load balancing, guardrails, authentication, observability, and self-hosting options."
       confidence: "high"
@@ -45,19 +51,19 @@ import:
     default_branch: main
     description: A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1393
+    forks: 1447
     homepage: https://portkey.ai/features/ai-gateway
     latest_release:
       tag: v1.15.2
       published_at: 2026-01-12T08:46:07Z
       url: https://github.com/Portkey-AI/gateway/releases/tag/v1.15.2
     license_spdx: MIT
-    open_issues: 349
+    open_issues: 397
     primary_language: TypeScript
     pushed_at: 2026-11-20T03:19:48Z
-    stars: 13427
+    stars: 13527
     topics:
       - ai-gateway
       - gateway
@@ -74,7 +80,7 @@ import:
       - mcp-servers
       - model-router
       - openai
-    updated_at: 2026-11-22T11:47:37Z
+    updated_at: 2026-12-18T23:32:00Z
   sources:
     - observed_at: 2026-05-18T17:33:49Z
       relation: starred

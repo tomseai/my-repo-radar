@@ -66,8 +66,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.3.4
-  latest_release_at: 2026-11-04
+  latest_release: v1.4.0
+  latest_release_at: 2026-12-10
 
 strengths:
   - Replaces ephemeral plans with queryable, dependency-aware work state for people and agents
@@ -86,4 +86,4 @@ sources:
   - https://raw.githubusercontent.com/gastownhall/beads/78624109904655d7a4609f27d34eb0982cd8963f/docs/architecture/index.md
   - https://raw.githubusercontent.com/gastownhall/beads/78624109904655d7a4609f27d34eb0982cd8963f/LICENSE
   - https://github.com/gastownhall/beads/releases.atom
-  - https://github.com/gastownhall/beads/releases/tag/v1.3.4
+  - https://github.com/gastownhall/beads/releases/tag/v1.4.0

@@ -41,16 +41,16 @@ import:
     default_branch: master
     description: A comprehensive Domain-Driven Design example with problem space strategic analysis and various tactical patterns.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 849
+    forks: 852
     homepage: null
     latest_release: null
     license_spdx: MIT
     open_issues: 18
     primary_language: Java
     pushed_at: 2026-09-17T12:33:08Z
-    stars: 6071
+    stars: 6089
     topics:
       - aggregate
       - aggregate-root
@@ -67,7 +67,7 @@ import:
       - ports-and-adapters
       - spring
       - vavr
-    updated_at: 2026-11-21T19:55:18Z
+    updated_at: 2026-12-18T06:26:33Z
   sources:
     - observed_at: 2026-11-15T21:09:06Z
       relation: starred

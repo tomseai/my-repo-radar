@@ -53,16 +53,16 @@ import:
     default_branch: main
     description: In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
     disabled: false
-    fetched_at: 2026-12-12T09:05:32.297Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 6767
+    forks: 6780
     homepage: https://join.dailydoseofds.com
     latest_release: null
     license_spdx: MIT
-    open_issues: 148
+    open_issues: 147
     primary_language: Jupyter Notebook
     pushed_at: 2026-11-01T04:39:16Z
-    stars: 42366
+    stars: 42462
     topics:
       - agents
       - ai
@@ -70,13 +70,13 @@ import:
       - machine-learning
       - mcp
       - rag
-    updated_at: 2026-12-12T08:36:02Z
+    updated_at: 2026-12-19T06:12:48Z
   sources:
     - observed_at: 2026-12-01T13:49:46Z
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: imported
+  state: refreshed
 repository:
   aliases: []
   github_node_id: R_kgDONDewpg

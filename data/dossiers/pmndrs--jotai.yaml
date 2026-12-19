@@ -45,15 +45,15 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v3.0.2
-  latest_release_at: "2026-11-09"
+  latest_release: v3.1.0
+  latest_release_at: 2026-12-01
 strengths:
   - Models state as small composable units rather than requiring one global store
   - Documents both React hook usage and explicit provider or store APIs
   - Provides examples and focused core documentation for atom composition
 caveats:
   - Its core concepts are atom composition and derived state, so teams need conventions for organizing a larger state graph
-  - The documented asynchronous-atom Suspense behavior is described as needing further experimentation
+  - Components reading an unresolved async atom need a Suspense boundary or another loading strategy.
   - The package declares React as a peer dependency, making React the central supported UI integration
 sources:
   - https://raw.githubusercontent.com/pmndrs/jotai/5fe0e825f9674b16162e6952c0a1afea01c1485f/README.md
@@ -62,4 +62,4 @@ sources:
   - https://raw.githubusercontent.com/pmndrs/jotai/5fe0e825f9674b16162e6952c0a1afea01c1485f/docs/basics/concepts.mdx
   - https://raw.githubusercontent.com/pmndrs/jotai/5fe0e825f9674b16162e6952c0a1afea01c1485f/docs/core/atom.mdx
   - https://github.com/pmndrs/jotai/releases.atom
-  - https://github.com/pmndrs/jotai/releases/tag/v3.0.2
+  - https://github.com/pmndrs/jotai/releases/tag/v3.1.0

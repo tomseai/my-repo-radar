@@ -40,19 +40,19 @@ import:
     default_branch: main
     description: ⚓ A collection of high-performance JavaScript tools.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1477
+    forks: 1546
     homepage: https://oxc.rs
     latest_release:
-      tag: oxlint_v1.94.0
-      published_at: 2026-11-16T12:26:24Z
-      url: https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.94.0
+      tag: crates_v0.163.0
+      url: https://github.com/oxc-project/oxc/releases/tag/crates_v0.163.0
+      published_at: 2026-12-14T11:48:52Z
     license_spdx: MIT
-    open_issues: 1280
+    open_issues: 1351
     primary_language: Rust
-    pushed_at: 2026-11-21T20:41:08Z
-    stars: 23538
+    pushed_at: 2026-12-19T09:46:47Z
+    stars: 23919
     topics:
       - compiler
       - javascript
@@ -61,7 +61,7 @@ import:
       - parser
       - transpiler
       - typescript
-    updated_at: 2026-11-22T11:42:14Z
+    updated_at: 2026-12-19T10:04:02Z
   sources:
     - observed_at: 2024-12-17T16:56:18Z
       relation: starred

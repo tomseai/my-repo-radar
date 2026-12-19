@@ -58,8 +58,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: npm-v0.10.1
-  latest_release_at: 2026-11-18
+  latest_release: npm-v0.14.1
+  latest_release_at: 2026-12-16
 strengths:
   - Combines vulnerability discovery, validation, history, comparison, and remediation workflows
   - Supports interactive use, automation, parallel deep scans, and reproducible bulk scanning
@@ -75,4 +75,4 @@ sources:
   - https://raw.githubusercontent.com/openai/codex-security/dcb270ceb2eebb85285609ee5f5107c638d7191a/SECURITY.md
   - https://raw.githubusercontent.com/openai/codex-security/dcb270ceb2eebb85285609ee5f5107c638d7191a/LICENSE
   - https://github.com/openai/codex-security/releases.atom
-  - https://github.com/openai/codex-security/releases/tag/npm-v0.10.1
+  - https://github.com/openai/codex-security/releases/tag/npm-v0.14.1

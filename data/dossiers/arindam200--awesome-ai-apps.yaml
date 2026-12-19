@@ -13,12 +13,15 @@ classification:
   topics:
     - learning
     - ai-agents
+    - multi-agent
     - llms
     - mcp
     - agent-memory
     - multimodal
     - tutorials
-  ecosystems: []
+  ecosystems:
+    - langchain
+    - langgraph
 
 project:
   name: Awesome AI Apps

@@ -17,6 +17,7 @@ classification:
     - worktrees
     - mcp
   ecosystems:
+    - openclaw
     - codex
 project:
   name: oh-my-codex
@@ -58,8 +59,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.22.15
-  latest_release_at: 2026-11-22
+  latest_release: v0.25.1
+  latest_release_at: 2026-12-19
 strengths:
   - Creates a coherent workflow from scope clarification through durable execution
   - Provides explicit state, worktree isolation, and team coordination for larger coding tasks
@@ -71,9 +72,10 @@ caveats:
   - The --madmax convenience mode bypasses approvals and sandboxing and is only suitable for trusted environments
 sources:
   - https://raw.githubusercontent.com/Yeachan-Heo/oh-my-codex/40eeea2166b9f528a77b4722fe4f710455dda35e/README.md
+  - https://raw.githubusercontent.com/Yeachan-Heo/oh-my-codex/40eeea2166b9f528a77b4722fe4f710455dda35e/docs/integrations.html
   - https://raw.githubusercontent.com/Yeachan-Heo/oh-my-codex/40eeea2166b9f528a77b4722fe4f710455dda35e/docs/architecture/cli-first-mcp-taxonomy.md
   - https://raw.githubusercontent.com/Yeachan-Heo/oh-my-codex/40eeea2166b9f528a77b4722fe4f710455dda35e/package.json
   - https://raw.githubusercontent.com/Yeachan-Heo/oh-my-codex/40eeea2166b9f528a77b4722fe4f710455dda35e/Cargo.toml
   - https://github.com/Yeachan-Heo/oh-my-codex/releases.atom
   - https://raw.githubusercontent.com/Yeachan-Heo/oh-my-codex/40eeea2166b9f528a77b4722fe4f710455dda35e/LICENSE
-  - https://github.com/Yeachan-Heo/oh-my-codex/releases/tag/v0.22.15
+  - https://github.com/Yeachan-Heo/oh-my-codex/releases/tag/v0.25.1

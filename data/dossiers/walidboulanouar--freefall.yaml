@@ -1,0 +1,73 @@
+schema_version: 3
+repository_id: github:walidboulanouar/freefall
+research:
+  state: complete
+  source_commit: 67d375713405aab12cea4bc5eadab121d822af71
+  bundle_collected_at: 2026-12-19T10:05:34.570Z
+  researched_at: 2026-12-19T10:07:12.820Z
+  confidence: high
+classification:
+  primary_category: automation-and-tools
+  topics:
+    - mcp
+    - computer-use
+    - voice-control
+    - multimodal
+    - multi-provider
+    - local-models
+    - ai-agents
+  ecosystems:
+    - claude-code
+    - cursor
+    - ollama
+    - codex
+project:
+  name: Freefall
+  kind: application
+  summary: A voice-controlled desktop agent that uses screen context to plan and perform mouse and keyboard actions with hosted or local models.
+  best_for:
+    - People directing desktop tasks by voice while retaining the ability to interrupt execution
+key_features:
+  - Exposes screen observation and task control through an MCP server over stdio or authenticated HTTP.
+  - Stream voice and screen context to a selected model
+  - Limit visual context to one application in private mode
+  - Pause on manual input or stop with a double Escape
+usage:
+  interfaces:
+    - agent-integration
+    - api
+    - desktop
+    - cli
+  installation:
+    - Desktop release or source build with model configuration and OS permissions
+  setup: moderate
+technology:
+  languages:
+    - Python
+    - Rust
+    - Swift
+  notable_components:
+    - Ollama
+    - Codex CLI
+license:
+  spdx: MIT
+  name: MIT License
+  notes: null
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v0.3.0
+  latest_release_at: 2026-12-17
+strengths:
+  - The app supports local Ollama inference as well as a Codex CLI connection and hosted providers.
+caveats:
+  - By default the selected model receives the entire screen after consent. Review sensitive content and provider settings before use.
+  - The Mac build requires Apple silicon and macOS 14 or later. Windows and Linux builds are previews; the Mac and Windows installers are unsigned.
+sources:
+  - https://raw.githubusercontent.com/walidboulanouar/freefall/67d375713405aab12cea4bc5eadab121d822af71/README.md
+  - https://raw.githubusercontent.com/walidboulanouar/freefall/67d375713405aab12cea4bc5eadab121d822af71/SECURITY.md
+  - https://raw.githubusercontent.com/walidboulanouar/freefall/67d375713405aab12cea4bc5eadab121d822af71/pyproject.toml
+  - https://raw.githubusercontent.com/walidboulanouar/freefall/67d375713405aab12cea4bc5eadab121d822af71/clients/Cargo.toml
+  - https://raw.githubusercontent.com/walidboulanouar/freefall/67d375713405aab12cea4bc5eadab121d822af71/LICENSE
+  - https://github.com/walidboulanouar/freefall/releases.atom
+  - https://github.com/walidboulanouar/freefall/releases/tag/v0.3.0

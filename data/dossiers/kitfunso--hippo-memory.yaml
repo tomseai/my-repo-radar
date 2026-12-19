@@ -19,6 +19,11 @@ classification:
   ecosystems:
     - codex
     - openclaw
+    - claude-code
+    - cursor
+    - opencode
+    - pi
+    - github-copilot
 project:
   name: Hippo
   kind: service
@@ -40,6 +45,7 @@ usage:
     - web
     - agent-integration
     - api
+    - sdk
   installation:
     - npm global package
     - Python SDK
@@ -63,8 +69,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v3.14.0
-  latest_release_at: 2026-11-22
+  latest_release: v3.25.1
+  latest_release_at: 2026-12-15
 
 strengths:
   - Offers one local memory layer across several agent clients and projects
@@ -73,16 +79,15 @@ strengths:
 
 caveats:
   - Requires Node.js 22.5 or later for the primary npm package
-  - Hippo init can create project stores, patch agent instruction files, alter a detected Codex launcher, and install a daily runner unless disabled
+  - Initialization can patch instructions, install hooks and schedule a daily job. Wrapping the Codex launcher for session capture requires a separate opt-in
   - Embedding-backed retrieval is optional; without its optional packages it falls back to BM25
-  - Published evaluation claims need careful reading because the repository retracts a prior sequential-learning magnitude claim and reports no detected goal-stack effect on its tested workloads
+  - The README retracts an earlier result and reports mixed recall effects from sleep consolidation. The optional hosted Jev reranker sends queries and candidate text to a third party
   - The bundled Python SDK is a separate alpha-classified package that wraps the HTTP API
 
 sources:
   - https://raw.githubusercontent.com/kitfunso/hippo-memory/cd5c89a3c4221049d1d9e603a77a65e16c3e9d4d/README.md
   - https://raw.githubusercontent.com/kitfunso/hippo-memory/cd5c89a3c4221049d1d9e603a77a65e16c3e9d4d/package.json
   - https://raw.githubusercontent.com/kitfunso/hippo-memory/cd5c89a3c4221049d1d9e603a77a65e16c3e9d4d/python/pyproject.toml
-  - https://raw.githubusercontent.com/kitfunso/hippo-memory/3dab4b5f4398d99e0404284099b374fda461d470/docs/RETRACTION.md
   - https://raw.githubusercontent.com/kitfunso/hippo-memory/cd5c89a3c4221049d1d9e603a77a65e16c3e9d4d/LICENSE
   - https://github.com/kitfunso/hippo-memory/releases.atom
-  - https://github.com/kitfunso/hippo-memory/releases/tag/v3.14.0
+  - https://github.com/kitfunso/hippo-memory/releases/tag/v3.25.1

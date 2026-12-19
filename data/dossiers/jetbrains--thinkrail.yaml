@@ -29,6 +29,7 @@ key_features:
 usage:
   interfaces:
     - desktop
+    - web
     - cli
     - ide
   installation:

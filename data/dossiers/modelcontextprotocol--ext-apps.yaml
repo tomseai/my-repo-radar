@@ -12,7 +12,9 @@ classification:
     - mcp
     - chat-ui
     - ui-components
-  ecosystems: []
+    - agent-skills
+  ecosystems:
+    - claude-code
 project:
   name: MCP Apps
   kind: specification
@@ -51,8 +53,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v2.1.0
-  latest_release_at: "2026-11-10"
+  latest_release: v2.2.0
+  latest_release_at: 2026-12-16
 strengths:
   - Standardizes the UI-resource, host-rendering, and bidirectional-communication flow for interactive MCP tools
   - "Covers the three key implementation roles: MCP server, interactive view, and host embedding"
@@ -68,4 +70,4 @@ sources:
   - https://raw.githubusercontent.com/modelcontextprotocol/ext-apps/ea3e9d0e624a20bc1c51310292f09d9b8ed17161/LICENSE
   - https://raw.githubusercontent.com/modelcontextprotocol/ext-apps/ea3e9d0e624a20bc1c51310292f09d9b8ed17161/package.json
   - https://github.com/modelcontextprotocol/ext-apps/releases.atom
-  - https://github.com/modelcontextprotocol/ext-apps/releases/tag/v2.1.0
+  - https://github.com/modelcontextprotocol/ext-apps/releases/tag/v2.2.0

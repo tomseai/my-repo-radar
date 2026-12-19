@@ -56,8 +56,8 @@ strengths:
 caveats:
   - Most documentation and prompts are written in Chinese, which may limit direct use for non-Chinese readers
   - The skill section primarily documents installing skills from other repositories rather than shipping those skills here
-  - The optional OpenSkills workflow requires Node.js 20.6 or newer and Git according
-  - The README’s model recommendations reflect its authors’ editorial judgment and may change as model versions and access change to the README
+  - The optional OpenSkills workflow requires Node.js 20.6 or newer and Git
+  - Model recommendations reflect the authors’ judgment and may change as new models become available
   - No license file is present in the retained tree, so adoption should not assume permission to reuse the material
   - The retained release feed has no entries, so no project release can be established
 sources:

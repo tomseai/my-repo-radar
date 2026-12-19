@@ -19,6 +19,7 @@ classification:
     - sandboxing
     - containers
   ecosystems:
+    - claude-code
     - codex
     - opencode
     - cursor

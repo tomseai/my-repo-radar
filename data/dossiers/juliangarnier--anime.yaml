@@ -25,8 +25,7 @@ key_features:
   - Core animate API with easing, stagger, loop, alternate, and timeline modules
   - ESM, CommonJS, UMD, and TypeScript declaration package outputs
   - Modules for SVG, text, layout, scroll, draggable interactions, and the Web Animations API
-  - Optional Three.js adapter for supported Three.js targets
-  - Release 4.5 adds an adapter registration API and three-dimensional stagger layouts
+  - The reviewed v4 package includes an optional adapter for Three.js targets
 usage:
   interfaces:
     - web
@@ -52,16 +51,16 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v4.5.0
-  latest_release_at: "2026-06-22"
+  latest_release: v5.1.0
+  latest_release_at: 2026-12-16
 strengths:
   - Targets CSS, SVG, DOM attributes, and JavaScript objects through a single library
   - Offers modular imports and multiple package formats for different integration styles
   - Provides advanced composition tools such as timelines, easings, staggering, and adapters
 caveats:
   - It supplies animation primitives, not a ready-made component or visual design system
-  - The optional Three.js adapter requires compatible Three.js peer dependencies
-  - Version 4 includes migration guidance, and the 4.4 release documents behavior and callback-signature changes
+  - The v4 Three.js adapter requires compatible Three.js peer dependencies
+  - Package details here describe the pinned v4 sources; check migration notes before adopting a new major version
   - Animation choices still need application-specific accessibility and performance review
 sources:
   - https://raw.githubusercontent.com/juliangarnier/anime/01b81be1df6843ccfe0a71c0699a746bf740dd77/README.md
@@ -70,3 +69,4 @@ sources:
   - https://raw.githubusercontent.com/juliangarnier/anime/01b81be1df6843ccfe0a71c0699a746bf740dd77/LICENSE.md
   - https://github.com/juliangarnier/anime/releases.atom
   - https://github.com/juliangarnier/anime/commit/01b81be1df6843ccfe0a71c0699a746bf740dd77
+  - https://github.com/juliangarnier/anime/releases/tag/v5.1.0

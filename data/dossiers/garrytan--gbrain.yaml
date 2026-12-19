@@ -19,7 +19,13 @@ classification:
     - local-first
     - authentication
     - llms
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
+    - hermes-agent
+    - openclaw
+    - opencode
+    - cursor
 
 project:
   name: GBrain
@@ -45,6 +51,7 @@ usage:
     - agent-integration
     - api
   installation:
+    - Hosted GBrain
     - Bun package from GitHub
     - agent-guided installation protocol
   setup: moderate
@@ -67,8 +74,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.60.759.0
-  latest_release_at: 2026-11-21
+  latest_release: v0.60.862.0
+  latest_release_at: 2026-12-18
 
 strengths:
   - Provides both inexpensive raw retrieval and answer synthesis with source citations
@@ -76,7 +83,7 @@ strengths:
   - Exposes a broad agent-facing surface without tying users to one agent host or model provider
 
 caveats:
-  - Remote access and shared deployments require careful configuration
+  - The default stable install channel can lag newly published tags. Remote access and shared deployments require careful configuration.
   - Keyword search works without an embedding key; semantic retrieval requires an embedding configuration and ongoing source hygiene
   - Remote deployments require careful token, OAuth, registration, binding, and CORS configuration
 
@@ -85,5 +92,5 @@ sources:
   - https://raw.githubusercontent.com/garrytan/gbrain/2f9406ac38459e2f17df76c1b240e837b36c4e0a/SECURITY.md
   - https://raw.githubusercontent.com/garrytan/gbrain/2f9406ac38459e2f17df76c1b240e837b36c4e0a/LICENSE
   - https://github.com/garrytan/gbrain/releases.atom
-  - https://github.com/garrytan/gbrain/releases/tag/v0.60.759.0
   - https://github.com/garrytan/gbrain/commit/2f9406ac38459e2f17df76c1b240e837b36c4e0a
+  - https://github.com/garrytan/gbrain/releases/tag/v0.60.862.0

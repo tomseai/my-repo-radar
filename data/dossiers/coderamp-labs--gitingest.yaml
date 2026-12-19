@@ -10,6 +10,7 @@ classification:
   primary_category: "context-and-memory"
   topics:
     - llms
+    - context-engineering
     - git
     - document-processing
     - self-hosted

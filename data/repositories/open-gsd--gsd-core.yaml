@@ -63,25 +63,25 @@ import:
     default_branch: next
     description: Git. Ship. Done - Core
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 852
+    forks: 904
     homepage: https://opengsd.net
     latest_release:
-      tag: v1.22.0
-      published_at: 2026-11-19T04:04:25Z
-      url: https://github.com/open-gsd/gsd-core/releases/tag/v1.22.0
+      tag: v1.25.0
+      url: https://github.com/open-gsd/gsd-core/releases/tag/v1.25.0
+      published_at: 2026-12-12T15:03:03Z
     license_spdx: MIT
-    open_issues: 409
+    open_issues: 464
     primary_language: JavaScript
-    pushed_at: 2026-11-22T12:06:44Z
-    stars: 11768
+    pushed_at: 2026-12-19T07:45:25Z
+    stars: 12402
     topics:
       - claude-code
       - context-engineering
       - meta-prompting
       - spec-driven-development
-    updated_at: 2026-11-22T11:44:05Z
+    updated_at: 2026-12-19T08:33:42Z
   sources:
     - observed_at: 2026-08-16T09:21:03Z
       relation: starred

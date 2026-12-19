@@ -42,26 +42,26 @@ import:
     default_branch: master
     description: "Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!"
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2855
+    forks: 2896
     homepage: https://get-hermes.ai/setup
     latest_release:
-      tag: v0.52.727
-      published_at: 2026-11-22T09:32:35Z
-      url: https://github.com/nesquena/hermes-webui/releases/tag/v0.52.727
+      tag: v0.52.797
+      url: https://github.com/nesquena/hermes-webui/releases/tag/v0.52.797
+      published_at: 2026-12-13T21:04:04Z
     license_spdx: MIT
-    open_issues: 1023
+    open_issues: 1194
     primary_language: Python
-    pushed_at: 2026-11-22T11:07:33Z
-    stars: 19605
+    pushed_at: 2026-12-19T06:00:45Z
+    stars: 19866
     topics:
       - agent
       - ai-agents
       - hermes
       - hermes-agent
       - nous-research
-    updated_at: 2026-11-22T10:58:03Z
+    updated_at: 2026-12-19T10:09:24Z
   sources:
     - observed_at: 2026-07-19T15:12:26Z
       relation: starred

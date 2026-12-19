@@ -20,6 +20,8 @@ classification:
     - opencode
     - openclaw
     - hermes-agent
+    - cursor
+    - github-copilot
 project:
   name: TypeUI
   kind: skill-or-plugin

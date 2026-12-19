@@ -38,24 +38,24 @@ import:
     default_branch: master
     description: The HTML Presentation Framework
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 17014
+    forks: 17001
     homepage: https://revealjs.com
     latest_release:
       tag: 6.0.2
       published_at: 2026-09-10T15:41:21Z
       url: https://github.com/hakimel/reveal.js/releases/tag/6.0.2
     license_spdx: MIT
-    open_issues: 932
+    open_issues: 953
     primary_language: JavaScript
     pushed_at: 2026-09-30T19:38:13Z
-    stars: 72615
+    stars: 72798
     topics:
       - presentations
       - slides
       - slideshow
-    updated_at: 2026-11-21T20:26:40Z
+    updated_at: 2026-12-19T04:43:17Z
   sources:
     - observed_at: 2026-06-29T17:36:01Z
       relation: starred

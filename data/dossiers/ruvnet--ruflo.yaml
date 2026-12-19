@@ -64,15 +64,14 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v3.80.0
-  latest_release_at: 2026-11-21
+  latest_release: v3.88.0
+  latest_release_at: 2026-12-14
 strengths:
   - Broad integration surface, from lightweight Claude Code plugins to a full CLI and MCP installation
   - Combines agent roles, coordination, memory, and model routing in one project
   - Supports both local workflows and self-hostable web components
 caveats:
   - Plugin capabilities vary; ruflo-core registers an MCP server, while most plugins do not supply the full CLI hooks and daemon
-  - The included web UI is explicitly labeled beta
   - The repository packages several products and plugins, so capabilities and setup vary by installation path
   - Federation and multi-provider features introduce credentials and operational configuration beyond a basic CLI install
 sources:
@@ -81,4 +80,4 @@ sources:
   - https://raw.githubusercontent.com/ruvnet/ruflo/87f612cef121b50c2e31e2d3f88e46d88963a377/Cargo.toml
   - https://raw.githubusercontent.com/ruvnet/ruflo/87f612cef121b50c2e31e2d3f88e46d88963a377/LICENSE
   - https://github.com/ruvnet/ruflo/releases.atom
-  - https://github.com/ruvnet/ruflo/releases/tag/v3.80.0
+  - https://github.com/ruvnet/ruflo/releases/tag/v3.88.0

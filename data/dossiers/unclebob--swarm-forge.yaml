@@ -22,7 +22,7 @@ classification:
 
 project:
   name: SwarmForge
-  kind: framework
+  kind: application
   summary: >-
     A local, tmux-based multi-agent orchestration framework that gives agents dedicated Git worktrees, role prompts, and file-based handoffs.
   best_for:

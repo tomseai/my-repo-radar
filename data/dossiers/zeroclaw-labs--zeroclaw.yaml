@@ -10,6 +10,11 @@ classification:
   primary_category: "ai-assistants"
   topics:
     - ai-agents
+    - mcp
+    - local-models
+    - model-routing
+    - agent-protocols
+    - sandboxing
     - agent-harnesses
     - automation
     - multi-provider
@@ -17,6 +22,7 @@ classification:
     - security
     - self-hosted
   ecosystems:
+    - codex
     - ollama
 project:
   name: ZeroClaw
@@ -26,6 +32,7 @@ project:
     - Running a configurable personal agent on your own machine and workspace
     - Connecting one agent to multiple messaging channels, tools, and model providers
 key_features:
+  - Supports ACP editor sessions and includes a Tauri desktop tray app in the source tree.
   - Pluggable LLM providers, including Anthropic, OpenAI, Ollama, and compatible endpoints
   - More than 30 configurable channel adapters, including CLI, email, webhooks, and chat platforms
   - Shell, browser, HTTP, hardware, and custom MCP-server tool integrations
@@ -34,6 +41,8 @@ key_features:
   - Supervised autonomy defaults with workspace controls, command policy, sandboxes, and tool receipts
 usage:
   interfaces:
+    - ide
+    - desktop
     - cli
     - web
     - agent-integration
@@ -58,8 +67,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.9.0
-  latest_release_at: 2026-11-12
+  latest_release: v0.9.1
+  latest_release_at: 2026-12-13
 strengths:
   - Runs locally with provider choice and ownership of the runtime configuration
   - Combines channels, tool use, scheduled procedures, and a control-plane UI in one project
@@ -70,7 +79,8 @@ caveats:
   - Optional functionality and source builds use feature flags, so the installed surface can differ by setup
 sources:
   - https://raw.githubusercontent.com/zeroclaw-labs/zeroclaw/e02b7fb6f61b2872e45e876b9f2de0faeb825f20/README.md
+  - https://raw.githubusercontent.com/zeroclaw-labs/zeroclaw/e02b7fb6f61b2872e45e876b9f2de0faeb825f20/apps/tauri/Cargo.toml
   - https://raw.githubusercontent.com/zeroclaw-labs/zeroclaw/e02b7fb6f61b2872e45e876b9f2de0faeb825f20/Cargo.toml
   - https://raw.githubusercontent.com/zeroclaw-labs/zeroclaw/e02b7fb6f61b2872e45e876b9f2de0faeb825f20/SECURITY.md
   - https://github.com/zeroclaw-labs/zeroclaw/releases.atom
-  - https://github.com/zeroclaw-labs/zeroclaw/releases/tag/v0.9.0
+  - https://github.com/zeroclaw-labs/zeroclaw/releases/tag/v0.9.1

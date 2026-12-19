@@ -16,7 +16,8 @@ classification:
     - llms
     - self-hosted
     - documentation
-  ecosystems: []
+  ecosystems:
+    - vercel-ai-sdk
 
 project:
   name: Open Deep Research

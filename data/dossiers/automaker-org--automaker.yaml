@@ -18,7 +18,12 @@ classification:
     - task-planning
     - worktrees
     - git
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
+    - cursor
+    - github-copilot
+    - opencode
 
 project:
   name: Automaker
@@ -80,6 +85,7 @@ caveats:
   - Docker use can require deliberate host-project and credential mounts
 
 sources:
+  - https://raw.githubusercontent.com/AutoMaker-Org/automaker/5888d2e6f3618e06762803687ea7b181c10edcbd/apps/server/package.json
   - https://raw.githubusercontent.com/AutoMaker-Org/automaker/5888d2e6f3618e06762803687ea7b181c10edcbd/README.md
   - https://raw.githubusercontent.com/AutoMaker-Org/automaker/5888d2e6f3618e06762803687ea7b181c10edcbd/LICENSE
   - https://raw.githubusercontent.com/AutoMaker-Org/automaker/5888d2e6f3618e06762803687ea7b181c10edcbd/package.json

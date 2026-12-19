@@ -7,27 +7,30 @@
 ## Topics in this category
 
 - [Agent Governance](../topics/agent-governance.md) (2)
-- [Agent Harnesses](../topics/agent-harnesses.md) (3)
+- [Agent Harnesses](../topics/agent-harnesses.md) (2)
 - [Agent Orchestration](../topics/agent-orchestration.md) (1)
-- [Agent Skills](../topics/agent-skills.md) (2)
+- [Agent Skills](../topics/agent-skills.md) (3)
 - [AI Agents](../topics/ai-agents.md) (5)
 - [Authentication](../topics/authentication.md) (1)
 - [Automation](../topics/automation.md) (1)
 - [Code Review](../topics/code-review.md) (3)
 - [Codebase Search](../topics/codebase-search.md) (1)
 - [Coding Agents](../topics/coding-agents.md) (4)
-- [Containers](../topics/containers.md) (2)
+- [Containers](../topics/containers.md) (3)
+- [Deployment](../topics/deployment.md) (1)
 - [Documentation](../topics/documentation.md) (1)
 - [Git](../topics/git.md) (2)
 - [GitHub](../topics/github.md) (1)
+- [Local Models](../topics/local-models.md) (1)
+- [MCP](../topics/mcp.md) (2)
 - [Multi Agent](../topics/multi-agent.md) (1)
-- [Multi Provider](../topics/multi-provider.md) (1)
+- [Multi Provider](../topics/multi-provider.md) (2)
 - [Observability](../topics/observability.md) (2)
 - [Open Source](../topics/open-source.md) (1)
 - [Parallel Agents](../topics/parallel-agents.md) (1)
-- [Policy Enforcement](../topics/policy-enforcement.md) (5)
+- [Policy Enforcement](../topics/policy-enforcement.md) (4)
 - [Sandboxing](../topics/sandboxing.md) (3)
-- [Secrets Management](../topics/secrets-management.md) (1)
+- [Secrets Management](../topics/secrets-management.md) (2)
 - [Security](../topics/security.md) (8)
 - [Self Hosted](../topics/self-hosted.md) (2)
 - [Tool Use](../topics/tool-use.md) (1)
@@ -49,7 +52,7 @@ A coding-agent skill for multi-phase security audits, using isolated agents to i
 - **Languages:** JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 79,500
+- **GitHub stars:** 88,881
 
 **Key features**
 
@@ -64,21 +67,21 @@ A coding-agent skill for multi-phase security audits, using isolated agents to i
 An agent audit toolkit that checks tool calls against policy and records signed evidence of execution.
 
 - **Category:** [Security and Safety](../categories/security-and-safety.md#repo-cygnux-labs--tracekit)
-- **Topics:** [Agent Governance](../topics/agent-governance.md#repo-cygnux-labs--tracekit) | [Policy Enforcement](../topics/policy-enforcement.md#repo-cygnux-labs--tracekit) | [Tracing](../topics/tracing.md#repo-cygnux-labs--tracekit) | [Security](../topics/security.md#repo-cygnux-labs--tracekit) | [AI Agents](../topics/ai-agents.md#repo-cygnux-labs--tracekit)
+- **Topics:** [Agent Governance](../topics/agent-governance.md#repo-cygnux-labs--tracekit) | [MCP](../topics/mcp.md#repo-cygnux-labs--tracekit) | [Policy Enforcement](../topics/policy-enforcement.md#repo-cygnux-labs--tracekit) | [Tracing](../topics/tracing.md#repo-cygnux-labs--tracekit) | [Security](../topics/security.md#repo-cygnux-labs--tracekit) | [AI Agents](../topics/ai-agents.md#repo-cygnux-labs--tracekit)
 - **Kind:** Application
-- **Interfaces:** CLI, Agent integration, SDK
-- **Ecosystems:** Claude Code, Codex
+- **Interfaces:** Web, CLI, Agent integration, SDK
+- **Ecosystems:** Claude Code, Codex, LangChain, LangGraph, Cursor, Gemini CLI, OpenCode, Cline, GitHub Copilot, Hermes Agent, Vercel AI SDK
 - **Best for:** Teams needing reviewable records of agent actions
-- **Languages:** Python
+- **Languages:** Python, TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 1,014
+- **GitHub stars:** 1,013
 
 **Key features**
 
   - Review coding-agent sessions
   - Request approval for flagged calls
-  - Verify signed records offline
+  - Verify signed records offline with the CLI or browser verifier
 
 <a id="repo-dicklesworthstone--destructive_command_guard"></a>
 
@@ -90,12 +93,12 @@ A Rust command-line guard and pre-execution hook for AI coding agents that detec
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-dicklesworthstone--destructive_command_guard) | [Coding Agents](../topics/coding-agents.md#repo-dicklesworthstone--destructive_command_guard) | [Git](../topics/git.md#repo-dicklesworthstone--destructive_command_guard) | [Policy Enforcement](../topics/policy-enforcement.md#repo-dicklesworthstone--destructive_command_guard) | [Security](../topics/security.md#repo-dicklesworthstone--destructive_command_guard)
 - **Kind:** Application
 - **Interfaces:** CLI, Agent integration
-- **Ecosystems:** Codex
+- **Ecosystems:** Claude Code, Codex, Gemini CLI, GitHub Copilot, Cursor, Hermes Agent, OpenCode, Pi
 - **Best for:** Adding configurable command-safety checks to supported AI coding agents; Preventing accidental destructive Git or shell operations in local repositories
 - **Languages:** Rust
 - **License:** MIT License with OpenAI/Anthropic Rider
 - **Lifecycle:** Active
-- **GitHub stars:** 6,373
+- **GitHub stars:** 6,448
 
 **Key features**
 
@@ -112,13 +115,13 @@ A runtime policy and observability tool for finding agent failures and enforcing
 - **Category:** [Security and Safety](../categories/security-and-safety.md#repo-failproofai--failproofai)
 - **Topics:** [Policy Enforcement](../topics/policy-enforcement.md#repo-failproofai--failproofai) | [Agent Governance](../topics/agent-governance.md#repo-failproofai--failproofai) | [Agent Harnesses](../topics/agent-harnesses.md#repo-failproofai--failproofai) | [Observability](../topics/observability.md#repo-failproofai--failproofai) | [Tracing](../topics/tracing.md#repo-failproofai--failproofai)
 - **Kind:** Application
-- **Interfaces:** CLI, Agent integration, Web
-- **Ecosystems:** Claude Code, Codex, Cursor, OpenClaw, Hermes Agent
+- **Interfaces:** CLI, Agent integration, Web, SDK
+- **Ecosystems:** GitHub Copilot, OpenCode, Pi, LangChain, Claude Code, Codex, Cursor, OpenClaw, Hermes Agent
 - **Best for:** Teams applying common controls to unattended agents
 - **Languages:** TypeScript
 - **License:** MIT with Commons Clause
 - **Lifecycle:** Active
-- **GitHub stars:** 10,554
+- **GitHub stars:** 10,573
 
 **Key features**
 
@@ -135,13 +138,13 @@ A self-hostable HTTP credential proxy and vault that lets AI agents call externa
 - **Category:** [Security and Safety](../categories/security-and-safety.md#repo-infisical--agent-vault)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-infisical--agent-vault) | [Tool Use](../topics/tool-use.md#repo-infisical--agent-vault) | [Security](../topics/security.md#repo-infisical--agent-vault) | [Secrets Management](../topics/secrets-management.md#repo-infisical--agent-vault) | [Authentication](../topics/authentication.md#repo-infisical--agent-vault) | [Self Hosted](../topics/self-hosted.md#repo-infisical--agent-vault) | [Containers](../topics/containers.md#repo-infisical--agent-vault) | [Observability](../topics/observability.md#repo-infisical--agent-vault)
 - **Kind:** Service
-- **Interfaces:** CLI, Web, SDK, API
-- **Ecosystems:** None established
+- **Interfaces:** CLI, Web, SDK, API, Agent integration
+- **Ecosystems:** Claude Code, Codex, Cursor, Hermes Agent, OpenClaw
 - **Best for:** Operators giving coding or custom agents controlled access to authenticated APIs; Remote or ephemeral agent environments that need brokered, scoped credentials
 - **Languages:** Go, TypeScript
 - **License:** MIT
 - **Lifecycle:** Experimental
-- **GitHub stars:** 2,521
+- **GitHub stars:** 2,652
 
 **Key features**
 
@@ -159,12 +162,12 @@ A TypeScript library and CLI for running coding agents in configurable sandboxed
 - **Topics:** [Coding Agents](../topics/coding-agents.md#repo-mattpocock--sandcastle) | [Agent Orchestration](../topics/agent-orchestration.md#repo-mattpocock--sandcastle) | [Sandboxing](../topics/sandboxing.md#repo-mattpocock--sandcastle) | [Worktrees](../topics/worktrees.md#repo-mattpocock--sandcastle) | [Git](../topics/git.md#repo-mattpocock--sandcastle)
 - **Kind:** Library
 - **Interfaces:** CLI, SDK
-- **Ecosystems:** None established
+- **Ecosystems:** Claude Code, Codex, OpenCode, Pi
 - **Best for:** Automating isolated coding-agent runs from TypeScript, scripts, or CI; Building parallel agent or review workflows with explicit Git branch handling
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 9,223
+- **GitHub stars:** 9,584
 
 **Key features**
 
@@ -179,7 +182,7 @@ A TypeScript library and CLI for running coding agents in configurable sandboxed
 An independent, agentskills.io-format library of cybersecurity workflows for AI agents, spanning defensive, investigative, governance, and authorized offensive-security work.
 
 - **Category:** [Security and Safety](../categories/security-and-safety.md#repo-mukul975--anthropic-cybersecurity-skills)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-mukul975--anthropic-cybersecurity-skills) | [Agent Skills](../topics/agent-skills.md#repo-mukul975--anthropic-cybersecurity-skills) | [Security](../topics/security.md#repo-mukul975--anthropic-cybersecurity-skills) | [Policy Enforcement](../topics/policy-enforcement.md#repo-mukul975--anthropic-cybersecurity-skills) | [Documentation](../topics/documentation.md#repo-mukul975--anthropic-cybersecurity-skills) | [Open Source](../topics/open-source.md#repo-mukul975--anthropic-cybersecurity-skills)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-mukul975--anthropic-cybersecurity-skills) | [Agent Skills](../topics/agent-skills.md#repo-mukul975--anthropic-cybersecurity-skills) | [Security](../topics/security.md#repo-mukul975--anthropic-cybersecurity-skills) | [Documentation](../topics/documentation.md#repo-mukul975--anthropic-cybersecurity-skills) | [Open Source](../topics/open-source.md#repo-mukul975--anthropic-cybersecurity-skills)
 - **Kind:** Skill Or Plugin
 - **Interfaces:** Agent integration
 - **Ecosystems:** None established
@@ -187,7 +190,7 @@ An independent, agentskills.io-format library of cybersecurity workflows for AI 
 - **Languages:** Python, Markdown
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 36,537
+- **GitHub stars:** 37,768
 
 **Key features**
 
@@ -199,24 +202,24 @@ An independent, agentskills.io-format library of cybersecurity workflows for AI 
 
 ## [NVIDIA NemoClaw](https://github.com/NVIDIA/NemoClaw)
 
-An alpha reference stack and CLI for running supported AI agents in NVIDIA OpenShell sandboxes, with guided onboarding, managed inference and network policy, and sandbox lifecycle tools.
+NemoClaw deploys OpenClaw and Hermes in NVIDIA OpenShell sandboxes from YAML, with separate network policies and model choices for each agent.
 
 - **Category:** [Security and Safety](../categories/security-and-safety.md#repo-nvidia--nemoclaw)
-- **Topics:** [AI Agents](../topics/ai-agents.md#repo-nvidia--nemoclaw) | [Agent Harnesses](../topics/agent-harnesses.md#repo-nvidia--nemoclaw) | [Sandboxing](../topics/sandboxing.md#repo-nvidia--nemoclaw) | [Security](../topics/security.md#repo-nvidia--nemoclaw) | [Policy Enforcement](../topics/policy-enforcement.md#repo-nvidia--nemoclaw) | [Self Hosted](../topics/self-hosted.md#repo-nvidia--nemoclaw)
-- **Kind:** Framework
-- **Interfaces:** CLI
-- **Ecosystems:** OpenClaw, Hermes Agent
-- **Best for:** Teams that need a reference deployment pattern for constrained always-on agents; Operators running supported agents with OpenShell sandbox and egress controls
-- **Languages:** TypeScript, Python
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-nvidia--nemoclaw) | [Sandboxing](../topics/sandboxing.md#repo-nvidia--nemoclaw) | [Security](../topics/security.md#repo-nvidia--nemoclaw) | [Policy Enforcement](../topics/policy-enforcement.md#repo-nvidia--nemoclaw) | [Secrets Management](../topics/secrets-management.md#repo-nvidia--nemoclaw) | [Self Hosted](../topics/self-hosted.md#repo-nvidia--nemoclaw) | [Deployment](../topics/deployment.md#repo-nvidia--nemoclaw) | [Containers](../topics/containers.md#repo-nvidia--nemoclaw) | [Local Models](../topics/local-models.md#repo-nvidia--nemoclaw) | [Multi Provider](../topics/multi-provider.md#repo-nvidia--nemoclaw) | [MCP](../topics/mcp.md#repo-nvidia--nemoclaw) | [Agent Skills](../topics/agent-skills.md#repo-nvidia--nemoclaw)
+- **Kind:** Application
+- **Interfaces:** CLI, SDK
+- **Ecosystems:** OpenClaw, Hermes Agent, Ollama
+- **Best for:** Operators reviewing changes to sandboxed agent deployments before rollout; Teams sharing a deployment configuration across multiple agents
+- **Languages:** Rust
 - **License:** Apache-2.0
-- **Lifecycle:** Experimental
-- **GitHub stars:** 23,066
+- **Lifecycle:** Active
+- **GitHub stars:** 23,233
 
 **Key features**
 
-  - Creates an OpenShell sandbox configured for the selected supported agent
-  - Routes model traffic through OpenShell while keeping credentials on the host
-  - Applies declarative egress rules and asks the operator to approve unknown hosts
+  - Previews changes with nemoclaw plan and applies them with nemoclaw apply
+  - Declares network access per sandbox and routes API credentials through OpenShell
+  - Connects hosted endpoints or managed vLLM, Ollama and llama.cpp services
 
 <a id="repo-openai--codex-security"></a>
 
@@ -233,7 +236,7 @@ OpenAI’s defensive code-security tooling for scanning repositories, reviewing 
 - **Languages:** TypeScript, Python
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 14,266
+- **GitHub stars:** 14,795
 
 **Key features**
 
@@ -256,7 +259,7 @@ An agent-powered vulnerability-scanning CLI that combines matcher-based candidat
 - **Languages:** TypeScript
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 8,508
+- **GitHub stars:** 8,749
 
 **Key features**
 

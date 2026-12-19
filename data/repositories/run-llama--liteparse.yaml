@@ -41,19 +41,19 @@ import:
     default_branch: main
     description: A fast, helpful, and open-source document parser
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 904
+    forks: 982
     homepage: https://developers.llamaindex.ai/liteparse/
     latest_release:
-      tag: node-v2.20.0
-      published_at: 2026-11-17T22:40:42Z
-      url: https://github.com/run-llama/liteparse/releases/tag/node-v2.20.0
+      tag: crates-v2.26.0
+      url: https://github.com/run-llama/liteparse/releases/tag/crates-v2.26.0
+      published_at: 2026-12-17T03:51:03Z
     license_spdx: Apache-2.0
-    open_issues: 68
+    open_issues: 62
     primary_language: Rust
-    pushed_at: 2026-11-20T14:54:44Z
-    stars: 13076
+    pushed_at: 2026-12-19T00:41:03Z
+    stars: 13753
     topics:
       - document-ocr
       - document-processing
@@ -62,7 +62,7 @@ import:
       - pdf
       - pdf-parser
       - text-extraction
-    updated_at: 2026-11-22T05:43:01Z
+    updated_at: 2026-12-19T06:34:08Z
   sources:
     - observed_at: 2026-03-28T19:18:25Z
       relation: starred

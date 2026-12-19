@@ -14,9 +14,13 @@ classification:
     - self-hosted
     - automation
     - agent-skills
+    - local-models
+    - cross-device
+    - local-first
     - open-source
   ecosystems:
     - openclaw
+    - codex
 project:
   name: OpenClaw
   kind: application
@@ -28,17 +32,18 @@ project:
 key_features:
   - Connects a personal assistant to messaging channels including WhatsApp, Telegram, Slack, Discord, and Signal
   - Uses a local-first gateway as the control plane for sessions, channels, tools, and events
-  - Provides onboarding that configures the gateway, workspace, channels, and skills
-  - Includes Windows, macOS, iOS, and Android companion experiences
-  - Supports multi-agent routing that isolates workspaces and sessions by inbound channel, account, or peer
+  - Verifies model access and sets up the workspace and gateway during onboarding
+  - Includes native apps for macOS, Linux, Windows, iOS, and Android
+  - Supports local and hosted models and pluggable agent harnesses such as Codex
 usage:
   interfaces:
     - cli
+    - tui
     - web
     - desktop
     - mobile
   installation:
-    - Install with npm install -g openclaw@latest --allow-scripts=openclaw
+    - Install the openclaw npm package, adding --allow-scripts=openclaw on npm 11.16+ or 12
     - Install with pnpm or bun, then run openclaw onboard --install-daemon
     - Use the included Docker configuration
   setup: moderate
@@ -59,8 +64,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v2026.11.6
-  latest_release_at: 2026-11-19
+  latest_release: v2026.12.16
+  latest_release_at: 2026-12-19
 strengths:
   - A single gateway centralizes sessions, channels, tools, and events for a personal assistant
   - The onboarding flow covers the core setup path across macOS, Linux, and Windows
@@ -68,7 +73,7 @@ strengths:
 caveats:
   - A shared multiplayer configuration is available; deployments require appropriate access controls for participating users
   - Remote exposure requires following the project's security and gateway-exposure guidance
-  - Tools run on the host for the main session unless sandboxing is configured; Docker is the default sandbox backend
+  - Tools run on the host for the main session unless sandboxing is configured
 sources:
   - https://raw.githubusercontent.com/openclaw/openclaw/450441b904031b886c5fff3238f25b424907dcfe/README.md
   - https://raw.githubusercontent.com/openclaw/openclaw/450441b904031b886c5fff3238f25b424907dcfe/LICENSE
@@ -76,4 +81,4 @@ sources:
   - https://raw.githubusercontent.com/openclaw/openclaw/450441b904031b886c5fff3238f25b424907dcfe/docker-compose.yml
   - https://raw.githubusercontent.com/openclaw/openclaw/450441b904031b886c5fff3238f25b424907dcfe/apps/android/build.gradle.kts
   - https://github.com/openclaw/openclaw/releases.atom
-  - https://github.com/openclaw/openclaw/releases/tag/v2026.11.6
+  - https://github.com/openclaw/openclaw/releases/tag/v2026.12.16

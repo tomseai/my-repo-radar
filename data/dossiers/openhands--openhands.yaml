@@ -19,6 +19,9 @@ classification:
   ecosystems:
     - claude-code
     - codex
+    - gemini-cli
+    - pi
+    - opencode
 project:
   name: OpenHands
   kind: application
@@ -60,8 +63,8 @@ license:
 status:
   lifecycle: experimental
   archived: false
-  latest_release: v1.43.0
-  latest_release_at: 2026-11-20
+  latest_release: v1.57.0
+  latest_release_at: 2026-12-18
 strengths:
   - Supports switching the same control UI among local, remote, and cloud agent backends
   - Gives users both an unsandboxed local path and a Docker-sandboxed installation path
@@ -69,12 +72,11 @@ strengths:
 caveats:
   - The unsandboxed local and source installation paths give the agent server full access to the host filesystem
   - Docker use requires a host projects directory that the agent can access
-  - Cloud-prefixed feed entries are component releases; v1.43.0 is selected because it matches the retained root and frontend package versions
+  - The release feed mixes Agent Canvas versions with separate cloud component releases; the listed release excludes cloud tags
 sources:
   - https://raw.githubusercontent.com/OpenHands/OpenHands/76e0e3eb6ac62245fa1981364a292ccb085f7f7b/README.md
+  - https://raw.githubusercontent.com/OpenHands/OpenHands/76e0e3eb6ac62245fa1981364a292ccb085f7f7b/package.json
+  - https://raw.githubusercontent.com/OpenHands/OpenHands/76e0e3eb6ac62245fa1981364a292ccb085f7f7b/docs/ACP_AGENTS.md
   - https://raw.githubusercontent.com/OpenHands/OpenHands/76e0e3eb6ac62245fa1981364a292ccb085f7f7b/LICENSE
-  - https://raw.githubusercontent.com/OpenHands/OpenHands/76e0e3eb6ac62245fa1981364a292ccb085f7f7b/pyproject.toml
-  - https://raw.githubusercontent.com/OpenHands/OpenHands/76e0e3eb6ac62245fa1981364a292ccb085f7f7b/frontend/package.json
-  - https://raw.githubusercontent.com/OpenHands/OpenHands/76e0e3eb6ac62245fa1981364a292ccb085f7f7b/docker-compose.yml
   - https://github.com/OpenHands/OpenHands/releases.atom
-  - https://github.com/OpenHands/OpenHands/releases/tag/v1.43.0
+  - https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0

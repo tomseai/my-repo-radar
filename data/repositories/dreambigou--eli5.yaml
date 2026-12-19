@@ -40,16 +40,16 @@ import:
     default_branch: main
     description: "ELI5 — A Claude Code skill that explains anything to anyone: kids, managers, engineers, parents. Adapts tone, vocabulary, and analogies to match the audience."
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 120
+    forks: 135
     homepage: https://andrewou.pages.dev/posts/building-an-eli5-skill-for-claude/
     latest_release: null
     license_spdx: MIT
     open_issues: 1
     primary_language: Python
     pushed_at: 2026-03-18T03:35:25Z
-    stars: 2049
+    stars: 2333
     topics:
       - ai-skill
       - anthropic
@@ -61,7 +61,7 @@ import:
       - explain-like-im-5
       - llm
       - prompt-engineering
-    updated_at: 2026-11-22T11:54:54Z
+    updated_at: 2026-12-19T10:05:57Z
   sources:
     - observed_at: 2026-10-17T08:58:10Z
       relation: starred

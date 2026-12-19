@@ -19,7 +19,9 @@ classification:
     - mcp
     - document-processing
     - local-models
-  ecosystems: []
+  ecosystems:
+    - ollama
+    - claude-code
 project:
   name: Langroid
   kind: framework
@@ -37,6 +39,7 @@ key_features:
   - Support for local, remote, and OpenAI-compatible LLMs plus multiple vector-store options
 usage:
   interfaces:
+    - agent-integration
     - sdk
   installation:
     - Python package via pip
@@ -60,8 +63,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: 0.70.3
-  latest_release_at: 2026-11-21
+  latest_release: 0.71.1
+  latest_release_at: 2026-12-07
 strengths:
   - Agent and Task are concrete, composable primitives for message-based multi-agent design
   - Typed tools, MCP adaptation, retrieval, and document workflows are integrated in the framework surface
@@ -77,4 +80,4 @@ sources:
   - https://raw.githubusercontent.com/langroid/langroid/7aa8490578aa2a6cfe5b07b2384f6dc09bc688fe/docs/index.md
   - https://raw.githubusercontent.com/langroid/langroid/7aa8490578aa2a6cfe5b07b2384f6dc09bc688fe/docs/quick-start/setup.md
   - https://github.com/langroid/langroid/releases.atom
-  - https://github.com/langroid/langroid/releases/tag/0.70.3
+  - https://github.com/langroid/langroid/releases/tag/0.71.1

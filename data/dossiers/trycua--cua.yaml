@@ -10,6 +10,7 @@ classification:
   primary_category: "automation-and-tools"
   topics:
     - ai-agents
+    - evaluation
     - computer-use
     - sandboxing
     - remote-control
@@ -17,7 +18,6 @@ classification:
     - mcp
     - containers
     - testing
-    - open-source
   ecosystems: []
 project:
   name: Cua
@@ -36,10 +36,13 @@ key_features:
   - Supports shell, screenshot, mouse, keyboard, and mobile-gesture actions
 usage:
   interfaces:
+    - desktop
+    - api
     - cli
     - agent-integration
     - sdk
   installation:
+    - Cua Spaces desktop installer
     - Python package via pip
     - platform-specific driver installer
     - build from source with uv
@@ -62,8 +65,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: cua-spaces-v0.41.3
-  latest_release_at: 2026-11-22
+  latest_release: cua-spaces-v0.41.78
+  latest_release_at: 2026-12-19
 strengths:
   - Covers drivers, environments, virtualization, and benchmarks in one repository
   - Supports multiple operating systems through a consistent sandbox API
@@ -77,5 +80,5 @@ sources:
   - https://raw.githubusercontent.com/trycua/cua/cee1e4e7b6382e59dc8bd7622863ba9e1099df78/LICENSE.md
   - https://raw.githubusercontent.com/trycua/cua/cee1e4e7b6382e59dc8bd7622863ba9e1099df78/pyproject.toml
   - https://github.com/trycua/cua/releases.atom
-  - https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.3
   - https://raw.githubusercontent.com/trycua/cua/cee1e4e7b6382e59dc8bd7622863ba9e1099df78/libs/cua-spacesd/Cargo.toml
+  - https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.78

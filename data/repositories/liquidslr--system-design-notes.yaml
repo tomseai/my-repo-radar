@@ -42,18 +42,18 @@ import:
     default_branch: main
     description: Notes of the book System Desgin Interview - An Insider's Guide
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 5442
+    forks: 5667
     homepage: https://pagefy-blush.vercel.app/system-design/system-design-interview-by-alex-xu
     latest_release: null
     license_spdx: null
-    open_issues: 15
+    open_issues: 12
     primary_language: null
     pushed_at: 2026-08-12T22:22:21Z
-    stars: 29025
+    stars: 29950
     topics: []
-    updated_at: 2026-11-22T11:47:08Z
+    updated_at: 2026-12-19T10:06:17Z
   sources:
     - observed_at: 2026-08-16T22:05:57Z
       relation: starred

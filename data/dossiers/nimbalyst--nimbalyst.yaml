@@ -2,16 +2,19 @@ schema_version: 3
 repository_id: github:nimbalyst/nimbalyst
 research:
   state: complete
-  source_commit: 813acfb4ce14e3432c263e2173c23c4a130f7441
-  bundle_collected_at: 2026-11-22T12:10:03.957Z
-  researched_at: 2026-11-22T12:25:58.729Z
+  source_commit: b7d617cac98d1ed84d534d445f6086cd3251a3fe
+  bundle_collected_at: 2026-12-19T10:18:57.657Z
+  researched_at: 2026-12-19T10:19:30.752Z
   confidence: high
 classification:
   primary_category: "agent-workspaces"
   topics:
     - coding-agents
     - agent-development-environments
+    - parallel-agents
     - worktrees
+    - git
+    - mcp
     - realtime-collaboration
   ecosystems:
     - claude-code
@@ -31,11 +34,16 @@ key_features:
   - Supports Markdown, mockups, Mermaid, Excalidraw, CSV, data models, and Monaco code editing
   - Organizes parallel sessions with file links, search and resume, and a Kanban board
   - Includes Git-state management, AI commits, an embedded terminal, and Git worktrees
-  - Supplies an extension system plus a mobile dashboard for monitoring and replying to sessions
+  - Provides an iOS companion for monitoring sessions, reviewing diffs and replying by voice or text
+  - Connects to MCP servers and displays tool results as visual widgets
+  - Includes an editor extension SDK and a companion nim CLI for trackers and agent interoperability
 usage:
   interfaces:
     - desktop
     - mobile
+    - cli
+    - sdk
+    - agent-integration
   installation:
     - macOS, Windows, or Linux release download
     - source build with pnpm workspaces and Electron
@@ -59,24 +67,26 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.83.0
-  latest_release_at: 2026-11-10
+  latest_release: v0.86.4
+  latest_release_at: 2026-12-14
 strengths:
   - Makes coding-agent output reviewable in the same visual workspace used for documents and tasks
   - Combines parallel-session management, Kanban tracking, Git worktrees, and an embedded terminal
   - Provides official desktop downloads for macOS, Windows, and Linux
 caveats:
+  - The feed includes v0.87.0, but GitHub identifies v0.86.4 as the latest promoted release. New installations default to the stable channel.
   - OpenCode and Copilot support are marked alpha in the retained README
   - Collaboration sync is handled by a separate project and service rather than this repository
-  - The app sends anonymous PostHog usage analytics by default, although the README documents an opt-out setting
+  - Usage telemetry links events with a random per-install ID; users can opt out in advanced settings
   - Source builds require Node 24, pnpm, and Electron development tooling
   - Current macOS releases require macOS 13 or later; macOS 12 users remain on 0.84.2
-  - GitHub marks v0.84.3 as a prerelease; v0.83.0 remains the verified stable release.
 sources:
-  - https://raw.githubusercontent.com/nimbalyst/nimbalyst/813acfb4ce14e3432c263e2173c23c4a130f7441/README.md
-  - https://raw.githubusercontent.com/nimbalyst/nimbalyst/813acfb4ce14e3432c263e2173c23c4a130f7441/LICENSE
-  - https://raw.githubusercontent.com/nimbalyst/nimbalyst/813acfb4ce14e3432c263e2173c23c4a130f7441/package.json
-  - https://raw.githubusercontent.com/nimbalyst/nimbalyst/813acfb4ce14e3432c263e2173c23c4a130f7441/packages/electron/package.json
+  - https://raw.githubusercontent.com/nimbalyst/nimbalyst/b7d617cac98d1ed84d534d445f6086cd3251a3fe/README.md
+  - https://raw.githubusercontent.com/nimbalyst/nimbalyst/b7d617cac98d1ed84d534d445f6086cd3251a3fe/LICENSE
+  - https://raw.githubusercontent.com/nimbalyst/nimbalyst/b7d617cac98d1ed84d534d445f6086cd3251a3fe/package.json
+  - https://raw.githubusercontent.com/nimbalyst/nimbalyst/b7d617cac98d1ed84d534d445f6086cd3251a3fe/packages/electron/package.json
+  - https://raw.githubusercontent.com/nimbalyst/nimbalyst/b7d617cac98d1ed84d534d445f6086cd3251a3fe/packages/cli/package.json
+  - https://raw.githubusercontent.com/nimbalyst/nimbalyst/b7d617cac98d1ed84d534d445f6086cd3251a3fe/packages/extension-sdk/package.json
   - https://github.com/nimbalyst/nimbalyst/releases.atom
-  - https://github.com/nimbalyst/nimbalyst/releases/tag/v0.84.3
-  - https://github.com/nimbalyst/nimbalyst/releases/tag/v0.83.0
+  - https://github.com/nimbalyst/nimbalyst/releases/tag/v0.87.0
+  - https://github.com/nimbalyst/nimbalyst/releases/tag/v0.86.4

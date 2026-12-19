@@ -48,19 +48,19 @@ import:
     default_branch: main
     description: Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2068
+    forks: 2176
     homepage: https://orchestrator.inc
     latest_release:
-      tag: v0.15.3
-      published_at: 2026-11-16T16:30:26Z
-      url: https://github.com/OrchestratorInc/agent-orchestrator/releases/tag/v0.15.3
+      tag: v0.16.1
+      url: https://github.com/OrchestratorInc/agent-orchestrator/releases/tag/v0.16.1
+      published_at: 2026-12-17T17:45:24Z
     license_spdx: Apache-2.0
-    open_issues: 1059
+    open_issues: 2307
     primary_language: TypeScript
-    pushed_at: 2026-11-22T12:06:46Z
-    stars: 15009
+    pushed_at: 2026-12-19T09:53:49Z
+    stars: 16005
     topics:
       - agent-fleet
       - agent-ide
@@ -82,13 +82,13 @@ import:
       - parallel-agents
       - parallel-coding
       - skills
-    updated_at: 2026-11-22T09:29:28Z
+    updated_at: 2026-12-19T09:36:56Z
   sources:
     - observed_at: 2026-07-19T14:19:31Z
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: transferred
+  state: refreshed
 repository:
   aliases:
     - github:AgentWrapper/agent-orchestrator

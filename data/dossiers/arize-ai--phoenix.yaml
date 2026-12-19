@@ -15,7 +15,11 @@ classification:
     - evaluation
     - self-hosted
     - mcp
-  ecosystems: []
+  ecosystems:
+    - langchain
+    - langgraph
+    - ollama
+    - vercel-ai-sdk
 project:
   name: Phoenix
   kind: application
@@ -56,8 +60,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: arize-phoenix-v22.0.1
-  latest_release_at: 2026-11-21
+  latest_release: arize-phoenix-v23.2.0
+  latest_release_at: 2026-12-19
 strengths:
   - Brings tracing, evaluation, datasets, experiments, and prompt iteration into one platform
   - Documents local, container, Kubernetes, and cloud deployment options
@@ -73,4 +77,4 @@ sources:
   - https://raw.githubusercontent.com/Arize-ai/phoenix/89f1c30117d52b9f572cad6547d5b4bf4a27d71c/pyproject.toml
   - https://raw.githubusercontent.com/Arize-ai/phoenix/89f1c30117d52b9f572cad6547d5b4bf4a27d71c/docker-compose.yml
   - https://raw.githubusercontent.com/Arize-ai/phoenix/89f1c30117d52b9f572cad6547d5b4bf4a27d71c/js/package.json
-  - https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.0.1
+  - https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.2.0

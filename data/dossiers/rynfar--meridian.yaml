@@ -15,7 +15,9 @@ classification:
     - local-first
     - observability
     - self-hosted
-  ecosystems: []
+  ecosystems:
+    - pi
+    - opencode
 project:
   name: Meridian
   kind: service
@@ -57,8 +59,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: meridian-v1.93.0
-  latest_release_at: 2026-11-17
+  latest_release: meridian-v1.98.0
+  latest_release_at: 2026-12-09
 strengths:
   - Lets tools using either of two common API formats connect to one local SDK-backed service
   - Documents direct SDK use rather than credential interception or binary patching
@@ -66,7 +68,7 @@ strengths:
 caveats:
   - Provider permissions, model availability, and subscription limits apply. Antigravity uses a signed-in Google agy CLI
   - Docker deployment requires bringing authenticated Claude credentials or an OAuth-token profile into the container
-  - The Antigravity preview has authenticated verification on macOS arm64. Linux and Windows verification was unfinished in the retained README
+  - The pinned README reports verified Pi use on Linux x64 and authenticated macOS arm64 tests, but also describes Linux and Windows acceptance as unfinished. Check the client and agy versions before deployment.
 sources:
   - https://raw.githubusercontent.com/rynfar/meridian/2025381a2bc5df9d2bf166d5764de2a475ad30b1/README.md
   - https://raw.githubusercontent.com/rynfar/meridian/2025381a2bc5df9d2bf166d5764de2a475ad30b1/package.json
@@ -74,4 +76,4 @@ sources:
   - https://raw.githubusercontent.com/rynfar/meridian/2025381a2bc5df9d2bf166d5764de2a475ad30b1/docs/deployment.md
   - https://github.com/rynfar/meridian/releases.atom
   - https://raw.githubusercontent.com/rynfar/meridian/2025381a2bc5df9d2bf166d5764de2a475ad30b1/LICENSE
-  - https://github.com/rynfar/meridian/releases/tag/meridian-v1.93.0
+  - https://github.com/rynfar/meridian/releases/tag/meridian-v1.98.0

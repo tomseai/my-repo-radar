@@ -2,9 +2,9 @@ schema_version: 3
 repository_id: github:bmad-code-org/BMAD-METHOD
 research:
   state: complete
-  source_commit: e435a22574fe55722841086e5566420178b98df3
-  bundle_collected_at: 2026-11-22T12:09:09.768Z
-  researched_at: 2026-11-22T12:23:57.995Z
+  source_commit: 466d3822ba28eeff215d08a52500b2aa4df06cf3
+  bundle_collected_at: 2026-12-19T10:20:08.101Z
+  researched_at: 2026-12-19T10:20:25.844Z
   confidence: high
 classification:
   primary_category: "agent-workflows"
@@ -15,7 +15,11 @@ classification:
     - spec-driven-development
     - multi-agent
     - developer-productivity
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
+    - github-copilot
+    - cursor
 project:
   name: BMad Method
   kind: skill-or-plugin
@@ -25,16 +29,16 @@ project:
     - Developers using a compatible AI-powered IDE for planning and implementation work
 key_features:
   - Guided workflows for planning requirements, user experience, architecture, and implementation
-  - Specialized agent skills with context-sensitive help
+  - The bmad agent coordinates setup, updates and task selection across specialist agents
   - Modular installation with official domain-specific extensions
-  - Stable v6.12 branch plus separately installed v7 preview modules
+  - Scales planning depth to the size of the change
 usage:
   interfaces:
     - cli
     - agent-integration
   installation:
-    - Stable npm installer via npx
-    - Separate v7 preview module installers
+    - npm installer via npx
+    - Native plugins through supported coding-tool marketplaces
   setup: moderate
 technology:
   languages:
@@ -47,25 +51,25 @@ technology:
 license:
   spdx: MIT
   name: MIT License
-  notes: Project trademarks are not licensed for uses beyond describing the software's origin.
+  notes: The license grants no additional rights to use the BMad trademarks.
 status:
   lifecycle: active
   archived: false
-  latest_release: v6.12.4
-  latest_release_at: 2026-10-14
+  latest_release: v7.2.1
+  latest_release_at: 2026-12-07
 strengths:
   - Connects planning artifacts and implementation steps in one explicit process
   - Offers guided entry points instead of requiring users to memorize every workflow
   - Supports both interactive and headless installation paths
 caveats:
-  - Stable v6.12 requires Node.js 20.12+, Python 3.10+, and a compatible AI coding tool
+  - The v7 npm installer requires Node.js 22+, npm, Git, uv and a coding tool with skill support
   - Workflow quality still depends on human review of generated outputs and tool permissions
-  - The default branch is the v7 preview alpha; its module installation, skills, and documentation are changing while v6.12 receives bug fixes
+  - Native plugin installation needs uv but not Node.js; install Core Tools before the Method module. The v6.12 installer is a separate legacy path.
 sources:
-  - https://raw.githubusercontent.com/bmad-code-org/BMAD-METHOD/e435a22574fe55722841086e5566420178b98df3/README.md
-  - https://raw.githubusercontent.com/bmad-code-org/BMAD-METHOD/e435a22574fe55722841086e5566420178b98df3/LICENSE
-  - https://raw.githubusercontent.com/bmad-code-org/BMAD-METHOD/e435a22574fe55722841086e5566420178b98df3/SECURITY.md
-  - https://raw.githubusercontent.com/bmad-code-org/BMAD-METHOD/e435a22574fe55722841086e5566420178b98df3/CONTRIBUTING.md
+  - https://raw.githubusercontent.com/bmad-code-org/BMAD-METHOD/466d3822ba28eeff215d08a52500b2aa4df06cf3/README.md
+  - https://raw.githubusercontent.com/bmad-code-org/BMAD-METHOD/466d3822ba28eeff215d08a52500b2aa4df06cf3/LICENSE
+  - https://raw.githubusercontent.com/bmad-code-org/BMAD-METHOD/466d3822ba28eeff215d08a52500b2aa4df06cf3/pyproject.toml
+  - https://raw.githubusercontent.com/bmad-code-org/BMAD-METHOD/466d3822ba28eeff215d08a52500b2aa4df06cf3/docs/agents/agents.md
   - https://github.com/bmad-code-org/BMAD-METHOD/releases.atom
-  - https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v6.12.4
-  - https://raw.githubusercontent.com/bmad-code-org/BMAD-METHOD/e435a22574fe55722841086e5566420178b98df3/CHANGELOG.md
+  - https://raw.githubusercontent.com/bmad-code-org/BMAD-METHOD/466d3822ba28eeff215d08a52500b2aa4df06cf3/CHANGELOG.md
+  - https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.2.1

@@ -39,23 +39,28 @@ import:
     archived: false
     created_at: 2026-03-11T21:22:45Z
     default_branch: main
-    description: "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA"
+    description: "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents."
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 21003
+    forks: 21476
     homepage: ""
     latest_release:
-      tag: v1.102.2.0
-      published_at: 2026-11-21T23:41:46Z
-      url: https://github.com/garrytan/gstack/releases/tag/v1.102.2.0
+      tag: v1.113.1.0
+      url: https://github.com/garrytan/gstack/releases/tag/v1.113.1.0
+      published_at: 2026-12-18T21:24:00Z
     license_spdx: MIT
     open_issues: 62
     primary_language: TypeScript
-    pushed_at: 2026-11-22T12:05:46Z
-    stars: 142327
-    topics: []
-    updated_at: 2026-11-22T11:47:08Z
+    pushed_at: 2026-12-19T09:43:44Z
+    stars: 144919
+    topics:
+      - agent-skills
+      - ai-agents
+      - claude-code
+      - code-review
+      - codex
+    updated_at: 2026-12-19T10:06:02Z
   sources:
     - observed_at: 2026-03-28T19:48:48Z
       relation: starred

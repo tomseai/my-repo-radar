@@ -39,21 +39,21 @@ import:
     default_branch: main
     description: Project/Worktree manager, deeply integrated with AI agents to increase productivity and multitask efficiently
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 57
+    forks: 59
     homepage: https://hive-ai.dev
     latest_release:
-      tag: v1.3.1
-      published_at: 2026-11-19T14:08:24Z
-      url: https://github.com/morapelker/hive/releases/tag/v1.3.1
+      tag: v1.3.11
+      url: https://github.com/morapelker/hive/releases/tag/v1.3.11
+      published_at: 2026-12-08T17:04:49Z
     license_spdx: MIT
-    open_issues: 7
+    open_issues: 9
     primary_language: TypeScript
-    pushed_at: 2026-11-19T15:22:26Z
-    stars: 477
+    pushed_at: 2026-12-08T16:36:52Z
+    stars: 481
     topics: []
-    updated_at: 2026-11-21T10:42:03Z
+    updated_at: 2026-12-05T10:10:11Z
   sources:
     - observed_at: 2026-05-01T13:27:11Z
       relation: starred

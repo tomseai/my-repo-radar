@@ -39,18 +39,18 @@ import:
     default_branch: main
     description: A curated catalogue of awesome agentic AI patterns
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 496
+    forks: 503
     homepage: https://agentic-patterns.com/
     latest_release: null
     license_spdx: Apache-2.0
-    open_issues: 4
+    open_issues: 2
     primary_language: HTML
-    pushed_at: 2026-11-16T21:59:13Z
-    stars: 5089
+    pushed_at: 2026-12-16T20:28:33Z
+    stars: 5129
     topics: []
-    updated_at: 2026-11-21T16:23:07Z
+    updated_at: 2026-12-19T07:33:09Z
   sources:
     - observed_at: 2026-04-03T15:52:36Z
       relation: starred

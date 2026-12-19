@@ -7,6 +7,7 @@ analysis:
       - typescript
     topics:
       - performance
+      - formal-verification
       - developer-productivity
     use_cases:
       - learn-and-reference
@@ -38,19 +39,19 @@ import:
     default_branch: main
     description: "Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh"
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 823
+    forks: 863
     homepage: https://bend-lang.com
     latest_release:
-      tag: v2.0.40
-      published_at: 2026-11-06T02:06:29Z
-      url: https://github.com/bendlang/bend/releases/tag/v2.0.40
+      tag: v2.0.41
+      url: https://github.com/bendlang/bend/releases/tag/v2.0.41
+      published_at: 2026-12-10T16:27:07Z
     license_spdx: Apache-2.0
-    open_issues: 165
+    open_issues: 292
     primary_language: TypeScript
-    pushed_at: 2026-11-18T18:05:38Z
-    stars: 25751
+    pushed_at: 2026-12-18T11:40:41Z
+    stars: 26386
     topics:
       - bend
       - cuda
@@ -61,7 +62,7 @@ import:
       - programming-language
       - proof
       - theorem-proving
-    updated_at: 2026-11-22T11:47:49Z
+    updated_at: 2026-12-19T08:16:00Z
   sources:
     - observed_at: 2026-09-25T12:16:26Z
       relation: starred

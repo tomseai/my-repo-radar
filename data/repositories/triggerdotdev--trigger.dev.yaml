@@ -10,6 +10,7 @@ analysis:
       - kubernetes
     topics:
       - ai-agents
+      - mcp
       - automation
       - deployment
       - cloud
@@ -22,6 +23,11 @@ analysis:
       - build-ai-products
       - ship-and-operate-software
   evidence:
+    - claim: Trigger.dev exposes an MCP server for AI assistants.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/triggerdotdev/trigger.dev/1483d021ebeb9152ae68f69bf7366290e42e609f/README.md
+      checked_at: 2026-12-19
+      confidence: high
     - { "claim": "Primary purpose for the infrastructure-and-ops category: An open-source durable execution platform for TypeScript AI agents and workflows, available as a managed cloud service or a self-hosted deployment.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/triggerdotdev/trigger.dev/1483d021ebeb9152ae68f69bf7366290e42e609f/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: A durable TypeScript execution platform for hosted or self-managed agents and workflows.
       source_type: repository-file
@@ -49,19 +55,19 @@ import:
     default_branch: main
     description: Trigger.dev – build and deploy durable AI agents and workflows
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1537
+    forks: 1577
     homepage: https://trigger.dev/changelog
     latest_release:
-      tag: v4.8.8
-      published_at: 2026-11-20T12:05:15Z
-      url: https://github.com/triggerdotdev/trigger.dev/releases/tag/v4.8.8
+      tag: v4.9.10
+      url: https://github.com/triggerdotdev/trigger.dev/releases/tag/v4.9.10
+      published_at: 2026-12-18T10:52:05Z
     license_spdx: Apache-2.0
-    open_issues: 270
+    open_issues: 300
     primary_language: TypeScript
-    pushed_at: 2026-11-21T20:29:07Z
-    stars: 16802
+    pushed_at: 2026-12-18T11:03:12Z
+    stars: 16983
     topics:
       - ai
       - ai-agent-framework
@@ -76,7 +82,7 @@ import:
       - serverless
       - workflow-automation
       - workflows
-    updated_at: 2026-11-22T11:28:05Z
+    updated_at: 2026-12-19T10:08:01Z
   sources:
     - observed_at: 2026-08-08T12:38:14Z
       relation: starred

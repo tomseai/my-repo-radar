@@ -45,24 +45,24 @@ import:
     default_branch: main
     description: A HTTP credential proxy and vault for AI agents like Claude Code, OpenClaw, Hermes, custom agents + harnesses, and more.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 190
+    forks: 204
     homepage: https://docs.agent-vault.dev
     latest_release:
       tag: v0.40.2
       published_at: 2026-10-22T20:14:13Z
       url: https://github.com/Infisical/agent-vault/releases/tag/v0.40.2
     license_spdx: NOASSERTION
-    open_issues: 102
+    open_issues: 107
     primary_language: Go
-    pushed_at: 2026-11-22T01:52:47Z
-    stars: 2521
+    pushed_at: 2026-12-15T22:49:10Z
+    stars: 2652
     topics:
       - agents
       - ai-agents
       - secrets-management
-    updated_at: 2026-11-21T06:51:12Z
+    updated_at: 2026-12-19T10:03:52Z
   sources:
     - observed_at: 2026-07-05T12:00:02Z
       relation: starred

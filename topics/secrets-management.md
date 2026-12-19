@@ -2,11 +2,12 @@
 
 # Secrets Management
 
-[Back to the main catalog](../README.md) | **1 repositories**
+[Back to the main catalog](../README.md) | **3 repositories**
 
 ## Primary categories represented
 
-- [Security and Safety](../categories/security-and-safety.md) (1)
+- [AI Assistants](../categories/ai-assistants.md) (1)
+- [Security and Safety](../categories/security-and-safety.md) (2)
 
 <a id="repo-infisical--agent-vault"></a>
 
@@ -17,16 +18,62 @@ A self-hostable HTTP credential proxy and vault that lets AI agents call externa
 - **Category:** [Security and Safety](../categories/security-and-safety.md#repo-infisical--agent-vault)
 - **Topics:** [AI Agents](../topics/ai-agents.md#repo-infisical--agent-vault) | [Tool Use](../topics/tool-use.md#repo-infisical--agent-vault) | [Security](../topics/security.md#repo-infisical--agent-vault) | [Secrets Management](../topics/secrets-management.md#repo-infisical--agent-vault) | [Authentication](../topics/authentication.md#repo-infisical--agent-vault) | [Self Hosted](../topics/self-hosted.md#repo-infisical--agent-vault) | [Containers](../topics/containers.md#repo-infisical--agent-vault) | [Observability](../topics/observability.md#repo-infisical--agent-vault)
 - **Kind:** Service
-- **Interfaces:** CLI, Web, SDK, API
-- **Ecosystems:** None established
+- **Interfaces:** CLI, Web, SDK, API, Agent integration
+- **Ecosystems:** Claude Code, Codex, Cursor, Hermes Agent, OpenClaw
 - **Best for:** Operators giving coding or custom agents controlled access to authenticated APIs; Remote or ephemeral agent environments that need brokered, scoped credentials
 - **Languages:** Go, TypeScript
 - **License:** MIT
 - **Lifecycle:** Experimental
-- **GitHub stars:** 2,521
+- **GitHub stars:** 2,652
 
 **Key features**
 
   - Substitutes dummy or absent authentication values with stored credentials at the proxy boundary
   - Applies service and endpoint access rules, including an optional strict deny policy
   - Logs authenticated requests for agent monitoring and diagnosis
+
+<a id="repo-nearai--ironclaw"></a>
+
+## [IronClaw](https://github.com/nearai/ironclaw)
+
+A Rust-based personal AI-assistant runtime that offers command-line, web, and messaging-channel operation with configurable model providers.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-nearai--ironclaw)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-nearai--ironclaw) | [Agent Memory](../topics/agent-memory.md#repo-nearai--ironclaw) | [Multi Provider](../topics/multi-provider.md#repo-nearai--ironclaw) | [MCP](../topics/mcp.md#repo-nearai--ironclaw) | [Security](../topics/security.md#repo-nearai--ironclaw) | [Sandboxing](../topics/sandboxing.md#repo-nearai--ironclaw) | [Secrets Management](../topics/secrets-management.md#repo-nearai--ironclaw)
+- **Kind:** Application
+- **Interfaces:** CLI, TUI, Web, API
+- **Ecosystems:** None established
+- **Best for:** Individuals who want to run a configurable, security-focused personal agent; Operators who need local or hosted agent services with persistent storage
+- **Languages:** Rust
+- **License:** MIT OR Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 12,724
+
+**Key features**
+
+  - Supports a REPL, HTTP webhooks, a browser gateway, and WASM-based messaging channels
+  - Configures built-in, OpenAI-compatible, and local model-provider routes
+  - Connects Model Context Protocol servers and loadable WASM tools or channels
+
+<a id="repo-nvidia--nemoclaw"></a>
+
+## [NVIDIA NemoClaw](https://github.com/NVIDIA/NemoClaw)
+
+NemoClaw deploys OpenClaw and Hermes in NVIDIA OpenShell sandboxes from YAML, with separate network policies and model choices for each agent.
+
+- **Category:** [Security and Safety](../categories/security-and-safety.md#repo-nvidia--nemoclaw)
+- **Topics:** [AI Agents](../topics/ai-agents.md#repo-nvidia--nemoclaw) | [Sandboxing](../topics/sandboxing.md#repo-nvidia--nemoclaw) | [Security](../topics/security.md#repo-nvidia--nemoclaw) | [Policy Enforcement](../topics/policy-enforcement.md#repo-nvidia--nemoclaw) | [Secrets Management](../topics/secrets-management.md#repo-nvidia--nemoclaw) | [Self Hosted](../topics/self-hosted.md#repo-nvidia--nemoclaw) | [Deployment](../topics/deployment.md#repo-nvidia--nemoclaw) | [Containers](../topics/containers.md#repo-nvidia--nemoclaw) | [Local Models](../topics/local-models.md#repo-nvidia--nemoclaw) | [Multi Provider](../topics/multi-provider.md#repo-nvidia--nemoclaw) | [MCP](../topics/mcp.md#repo-nvidia--nemoclaw) | [Agent Skills](../topics/agent-skills.md#repo-nvidia--nemoclaw)
+- **Kind:** Application
+- **Interfaces:** CLI, SDK
+- **Ecosystems:** OpenClaw, Hermes Agent, Ollama
+- **Best for:** Operators reviewing changes to sandboxed agent deployments before rollout; Teams sharing a deployment configuration across multiple agents
+- **Languages:** Rust
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 23,233
+
+**Key features**
+
+  - Previews changes with nemoclaw plan and applies them with nemoclaw apply
+  - Declares network access per sandbox and routes API credentials through OpenShell
+  - Connects hosted endpoints or managed vLLM, Ollama and llama.cpp services

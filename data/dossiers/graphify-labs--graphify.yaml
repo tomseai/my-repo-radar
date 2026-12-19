@@ -11,12 +11,24 @@ classification:
   primary_category: "context-and-memory"
   topics:
     - coding-agents
+    - mcp
+    - local-models
     - agent-skills
     - codebase-indexing
     - codebase-search
     - visualization
     - local-first
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
+    - opencode
+    - gemini-cli
+    - github-copilot
+    - cursor
+    - pi
+    - openclaw
+    - hermes-agent
+    - ollama
 
 project:
   name: graphify
@@ -61,9 +73,9 @@ license:
 
 status:
   lifecycle: active
-  archived: null
-  latest_release: v0.9.115
-  latest_release_at: 2026-11-21
+  archived: false
+  latest_release: v0.9.131
+  latest_release_at: 2026-12-18
 
 strengths:
   - Local AST extraction makes code-only graph construction possible without an LLM backend
@@ -73,7 +85,6 @@ strengths:
 caveats:
   - Documentation, papers, images, and transcripts use a semantic pass that can require a configured backend and consume tokens
   - Language coverage and some content formats depend on optional extras
-  - The status and release are based on the locally cached release feed; archival state is not asserted from commit-pinned source files
 
 sources:
   - https://raw.githubusercontent.com/Graphify-Labs/graphify/3671f31124fdb1de4ec4e485b1bcd7059726a5f3/README.md
@@ -82,4 +93,4 @@ sources:
   - https://raw.githubusercontent.com/Graphify-Labs/graphify/3671f31124fdb1de4ec4e485b1bcd7059726a5f3/pyproject.toml
   - https://raw.githubusercontent.com/Graphify-Labs/graphify/3671f31124fdb1de4ec4e485b1bcd7059726a5f3/LICENSE
   - https://github.com/Graphify-Labs/graphify/releases.atom
-  - https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.115
+  - https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.131

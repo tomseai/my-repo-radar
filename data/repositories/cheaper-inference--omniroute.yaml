@@ -36,22 +36,22 @@ import:
   github_snapshot:
     archived: false
     created_at: 2026-02-13T12:38:31Z
-    default_branch: release/v3.8.55
-    description: "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors"
+    default_branch: release/v3.8.56
+    description: ~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 13836
+    forks: 15148
     homepage: https://omniroute.online
     latest_release:
-      tag: v3.8.54
-      published_at: 2026-11-17T14:04:45Z
-      url: https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.54
+      tag: v3.8.55
+      url: https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.55
+      published_at: 2026-12-06T14:42:39Z
     license_spdx: MIT
-    open_issues: 803
+    open_issues: 761
     primary_language: TypeScript
-    pushed_at: 2026-11-22T11:37:32Z
-    stars: 89505
+    pushed_at: 2026-12-19T07:42:08Z
+    stars: 94936
     topics:
       - a2a
       - ai-agents
@@ -73,13 +73,13 @@ import:
       - openai-proxy
       - qwen
       - token-saver
-    updated_at: 2026-11-22T12:03:57Z
+    updated_at: 2026-12-19T10:06:28Z
   sources:
     - observed_at: 2026-04-25T20:46:37Z
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: transferred
+  state: refreshed
 repository:
   aliases:
     - github:diegosouzapw/OmniRoute

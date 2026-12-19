@@ -36,23 +36,23 @@ import:
     default_branch: main
     description: "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]"
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 38584
+    forks: 39165
     homepage: ""
     latest_release: null
     license_spdx: CC0-1.0
-    open_issues: 103
+    open_issues: 102
     primary_language: null
     pushed_at: 2026-09-02T02:10:47Z
-    stars: 540795
+    stars: 554982
     topics:
       - awesome
       - awesome-list
       - lists
       - resources
       - unicorns
-    updated_at: 2026-11-22T12:05:55Z
+    updated_at: 2026-12-19T10:09:26Z
   sources:
     - observed_at: 2026-04-25T14:46:57Z
       relation: starred

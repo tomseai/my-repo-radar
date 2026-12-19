@@ -9,6 +9,8 @@ analysis:
       - "terraform"
     topics:
       - llms
+      - cost-management
+      - mcp
       - ai-agents
       - authentication
       - observability
@@ -17,6 +19,11 @@ analysis:
       - "build-ai-products"
       - "ship-and-operate-software"
   evidence:
+    - claim: "The SDK supports named agent harnesses and Ollama; the gateway manages MCP tools and spend."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/BerriAI/litellm/90dce4b93bd2b090621a6b9083311294d3358bc6/README.md
+      checked_at: 2026-12-19
+      confidence: high
     - { "claim": "Primary purpose for the model-access category: A Python SDK and deployable AI gateway that presents a unified API for many LLM providers and adds centralized production controls.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/BerriAI/litellm/90dce4b93bd2b090621a6b9083311294d3358bc6/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
     - claim: "LiteLLM is a self-hosted AI gateway and Python SDK that unifies access to more than 100 LLM providers through the OpenAI format, with authentication, spend tracking, guardrails, load balancing, and observability features."
       source_type: "repository-file"
@@ -44,19 +51,19 @@ import:
     default_branch: main
     description: The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 13469
+    forks: 14211
     homepage: https://docs.litellm.ai/docs/
     latest_release:
-      tag: v1.110.2
-      published_at: 2026-11-20T04:06:19Z
-      url: https://github.com/BerriAI/litellm/releases/tag/v1.110.2
+      tag: v1.114.2
+      url: https://github.com/BerriAI/litellm/releases/tag/v1.114.2
+      published_at: 2026-12-19T02:37:14Z
     license_spdx: NOASSERTION
-    open_issues: 5386
+    open_issues: 6334
     primary_language: Python
-    pushed_at: 2026-11-22T11:37:01Z
-    stars: 63690
+    pushed_at: 2026-12-19T10:05:26Z
+    stars: 65310
     topics:
       - ai-gateway
       - anthropic
@@ -74,7 +81,7 @@ import:
       - rust
       - rust-ai
       - vertex-ai
-    updated_at: 2026-11-22T12:05:03Z
+    updated_at: 2026-12-19T09:54:03Z
   sources:
     - observed_at: 2025-04-13T12:21:33Z
       relation: starred

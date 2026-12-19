@@ -12,6 +12,11 @@ classification:
     - coding-agents
     - ai-agents
     - git
+    - cross-device
+    - remote-control
+    - parallel-agents
+    - worktrees
+    - pull-requests
   ecosystems:
     - opencode
 
@@ -19,16 +24,16 @@ project:
   name: OpenChamber
   kind: application
   summary: >-
-    A cross-device interface for OpenCode coding-agent sessions, with desktop, mobile-first web/PWA, CLI, and VS Code experiences plus Git-aware and multi-agent workflows.
+    A workspace for running and reviewing OpenCode sessions across desktop, web, mobile, CLI, and VS Code, with GitHub integration and parallel model runs.
   best_for:
     - Developers who want a visual, remote, or cross-device way to use OpenCode
     - Teams comparing parallel coding-agent runs in isolated Git worktrees
 
 key_features:
-  - Branchable chat timelines with undo, redo, and forks from earlier turns
-  - Multi-agent runs in isolated worktrees for side-by-side comparisons
+  - Continues work toward a session goal until completion, a blocker, or a configured limit
+  - Compares parallel model runs in separate sessions, optionally using isolated worktrees
   - In-app Git workflows for commits, pull requests, checks, and merge actions
-  - Desktop, mobile-first web/PWA, CLI, and VS Code interfaces
+  - Supports web/PWA, desktop, CLI, VS Code, iOS, and Android access
   - Remote connectivity through browser, SSH, and Cloudflare tunnel workflows
 
 usage:
@@ -36,6 +41,7 @@ usage:
     - cli
     - web
     - desktop
+    - mobile
     - ide
   installation:
     - GitHub desktop release
@@ -62,8 +68,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v2.8.0
-  latest_release_at: 2026-11-22
+  latest_release: v2.11.0
+  latest_release_at: 2026-12-18
 
 strengths:
   - Covers desktop, browser, mobile, editor, and terminal-oriented workflows
@@ -71,17 +77,18 @@ strengths:
   - Recent project-level releases document active work across its interfaces
 
 caveats:
-  - CLI, web, and VS Code modes require an installed OpenCode CLI; only desktop bundles one
+  - Desktop bundles OpenCode; VS Code uses a separately installed OpenCode CLI
   - Remote access can expose sensitive context such as terminal access, Git credentials, SSH keys, and files
   - LAN binding is documented for trusted networks only
-  - A native mobile app is a roadmap item; the documented phone experience is the mobile-first PWA
+  - Mobile distribution uses TestFlight for the iOS beta and a Canary APK for Android
   - Security fixes apply only to the latest release; no LTS or backport policy is documented
 
 sources:
   - https://raw.githubusercontent.com/openchamber/openchamber/30c70496a5ca0105e04e60a783964576973edc8f/README.md
+  - https://raw.githubusercontent.com/openchamber/openchamber/30c70496a5ca0105e04e60a783964576973edc8f/packages/mobile/package.json
   - https://raw.githubusercontent.com/openchamber/openchamber/30c70496a5ca0105e04e60a783964576973edc8f/LICENSE
   - https://raw.githubusercontent.com/openchamber/openchamber/30c70496a5ca0105e04e60a783964576973edc8f/package.json
   - https://raw.githubusercontent.com/openchamber/openchamber/30c70496a5ca0105e04e60a783964576973edc8f/packages/electron/package.json
   - https://raw.githubusercontent.com/openchamber/openchamber/30c70496a5ca0105e04e60a783964576973edc8f/SECURITY.md
   - https://github.com/openchamber/openchamber/releases.atom
-  - https://github.com/openchamber/openchamber/releases/tag/v2.8.0
+  - https://github.com/openchamber/openchamber/releases/tag/v2.11.0

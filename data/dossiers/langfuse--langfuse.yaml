@@ -10,9 +10,16 @@ classification:
   primary_category: "llm-observability"
   topics:
     - llms
+    - tracing
+    - evaluation
+    - llm-gateways
+    - cost-management
     - observability
     - self-hosted
-  ecosystems: []
+  ecosystems:
+    - langchain
+    - langgraph
+    - vercel-ai-sdk
 project:
   name: Langfuse
   kind: application
@@ -56,8 +63,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v4.83.0
-  latest_release_at: "2026-11-19"
+  latest_release: v4.101.0
+  latest_release_at: 2026-12-17
 strengths:
   - Connects tracing, prompt iteration, datasets, evaluations, and debugging in one platform
   - Supports Cloud as well as documented Docker Compose, VM, and Kubernetes self-hosting
@@ -72,4 +79,4 @@ sources:
   - https://raw.githubusercontent.com/langfuse/langfuse/a39972648160c6bb86f8e123d8e9981b023b06fc/package.json
   - https://raw.githubusercontent.com/langfuse/langfuse/a39972648160c6bb86f8e123d8e9981b023b06fc/docker-compose.yml
   - https://github.com/langfuse/langfuse/releases.atom
-  - https://github.com/langfuse/langfuse/releases/tag/v4.83.0
+  - https://github.com/langfuse/langfuse/releases/tag/v4.101.0

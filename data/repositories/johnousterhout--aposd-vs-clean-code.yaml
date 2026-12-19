@@ -36,18 +36,18 @@ import:
     default_branch: main
     description: A discussion between John Ousterhout and Robert Martin about differences between John's book "A Philosophy of Software Design" and Bob's book "Clean Code".
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 75
+    forks: 76
     homepage: null
     latest_release: null
     license_spdx: null
     open_issues: 2
     primary_language: null
     pushed_at: 2025-04-15T21:45:14Z
-    stars: 2012
+    stars: 2039
     topics: []
-    updated_at: 2026-11-21T20:39:03Z
+    updated_at: 2026-12-18T18:38:00Z
   sources:
     - observed_at: 2026-04-29T20:01:51Z
       relation: starred

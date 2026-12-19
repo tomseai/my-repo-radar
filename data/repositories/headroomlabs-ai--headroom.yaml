@@ -50,19 +50,19 @@ import:
     default_branch: main
     description: Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 6295
+    forks: 6530
     homepage: https://docs.headroomlabs.ai/docs
     latest_release:
-      tag: v0.45.0
-      published_at: 2026-11-22T01:25:35Z
-      url: https://github.com/headroomlabs-ai/headroom/releases/tag/v0.45.0
+      tag: v0.46.0
+      url: https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0
+      published_at: 2026-12-09T19:25:57Z
     license_spdx: Apache-2.0
-    open_issues: 327
+    open_issues: 388
     primary_language: Python
-    pushed_at: 2026-11-22T01:30:50Z
-    stars: 80358
+    pushed_at: 2026-12-19T06:32:11Z
+    stars: 82300
     topics:
       - agent
       - ai
@@ -84,7 +84,7 @@ import:
       - token-optimization
       - tokens
       - typescript
-    updated_at: 2026-11-22T12:02:55Z
+    updated_at: 2026-12-19T10:02:18Z
   sources:
     - observed_at: 2026-06-13T15:49:18Z
       relation: starred

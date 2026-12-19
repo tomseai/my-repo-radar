@@ -10,12 +10,15 @@ classification:
   primary_category: testing-and-quality
   topics:
     - testing
+    - agent-protocols
     - automation
     - ai-agents
     - browser-automation
     - mcp
     - mobile-development
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
 project:
   name: e2e
   kind: framework
@@ -25,8 +28,8 @@ project:
     - Teams automating application journeys across browsers and mobile devices
 key_features:
   - Agent-driven actions and assertions alongside deterministic test assertions
-  - Replays verified agent actions without model calls until the app changes
-  - Browser engines via Playwright and mobile simulators and emulators
+  - Replays cached, verified agent actions without calling the model when the recording still matches the app
+  - Browser testing across Chromium, Firefox and WebKit, plus mobile simulators and emulators
   - MCP server for coding agents to inspect apps and run suites
   - Optional hosted browser and device integrations and HTML reporting
 usage:

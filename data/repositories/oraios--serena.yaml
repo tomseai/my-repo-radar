@@ -41,19 +41,19 @@ import:
     default_branch: main
     description: A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2149
+    forks: 2240
     homepage: https://oraios.github.io/serena
     latest_release:
       tag: v2.1.0
       published_at: 2026-10-19T17:30:43Z
       url: https://github.com/oraios/serena/releases/tag/v2.1.0
     license_spdx: NOASSERTION
-    open_issues: 148
+    open_issues: 191
     primary_language: Python
-    pushed_at: 2026-11-19T20:37:51Z
-    stars: 31598
+    pushed_at: 2026-12-14T21:40:42Z
+    stars: 32365
     topics:
       - agent
       - ai
@@ -66,8 +66,7 @@ import:
       - language-server
       - mcp-server
       - programming
-      - vibe-coding
-    updated_at: 2026-11-22T11:23:29Z
+    updated_at: 2026-12-19T09:15:01Z
   sources:
     - observed_at: 2026-05-18T18:39:31Z
       relation: starred

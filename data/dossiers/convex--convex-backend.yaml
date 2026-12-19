@@ -13,7 +13,6 @@ classification:
     - backend-development
     - realtime
     - self-hosted
-    - open-source
     - deployment
   ecosystems: []
 project:
@@ -31,6 +30,7 @@ key_features:
   - Rust backend with public and internal TypeScript packages
 usage:
   interfaces:
+    - sdk
     - cli
     - web
     - api

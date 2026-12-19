@@ -11,6 +11,7 @@ classification:
   primary_category: "coding-agents"
   topics:
     - ai-agents
+    - codebase-indexing
     - coding-agents
     - worktrees
     - codebase-search

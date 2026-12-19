@@ -39,24 +39,24 @@ import:
     default_branch: main
     description: The open-source docs framework for humans and agents.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 121
+    forks: 128
     homepage: https://useblume.dev/
     latest_release:
-      tag: blume@2.2.7
-      published_at: 2026-11-08T08:13:34Z
-      url: https://github.com/haydenbleasel/blume/releases/tag/blume%402.2.7
+      tag: blume@2.3.2
+      url: https://github.com/haydenbleasel/blume/releases/tag/blume%402.3.2
+      published_at: 2026-12-19T06:35:23Z
     license_spdx: MIT
-    open_issues: 18
+    open_issues: 23
     primary_language: TypeScript
-    pushed_at: 2026-11-19T08:05:15Z
-    stars: 1846
+    pushed_at: 2026-12-19T06:35:23Z
+    stars: 1879
     topics:
       - docs
       - mdx
       - typescript
-    updated_at: 2026-11-22T04:05:11Z
+    updated_at: 2026-12-18T13:28:33Z
   sources:
     - observed_at: 2026-07-18T12:15:22Z
       relation: starred

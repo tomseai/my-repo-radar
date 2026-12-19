@@ -14,10 +14,13 @@ classification:
     - agent-orchestration
     - agent-memory
     - llms
+    - model-routing
+    - multi-provider
     - mcp
     - evaluation
     - observability
-  ecosystems: []
+  ecosystems:
+    - vercel-ai-sdk
 project:
   name: Mastra
   kind: framework
@@ -37,6 +40,7 @@ usage:
     - cli
     - web
     - sdk
+    - api
   installation:
     - npm create mastra@latest
     - npm packages
@@ -58,14 +62,14 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: mastra@1.40.1
-  latest_release_at: 2026-11-18
+  latest_release: mastra@1.44.1
+  latest_release_at: 2026-12-18
 strengths:
   - Combines agent, workflow, memory, MCP, evaluation, and observability capabilities in one TypeScript framework
   - Supports both application-framework integration and standalone-server deployment
   - Includes an official project generator and Studio interface for creation and management
 caveats:
-  - The recorded primary package release is verified on npm; the corresponding GitHub tag has no confirmed GitHub release publication date
+  - The release feed mixes Mastra with MastraCode and individual packages. The selected tag is for mastra.
   - "The repository is not uniformly Apache-2.0: all ee/ directories use separate enterprise terms"
   - The retained bundle does not contain ee/LICENSE, so those separate license terms cannot be characterized here
   - Production projects must configure a model provider and select the relevant storage, retrieval, and deployment integrations
@@ -74,4 +78,4 @@ sources:
   - https://raw.githubusercontent.com/mastra-ai/mastra/3b6d29c8ae20172a0d2be883686f3e9aec86ce25/LICENSE.md
   - https://raw.githubusercontent.com/mastra-ai/mastra/3b6d29c8ae20172a0d2be883686f3e9aec86ce25/package.json
   - https://github.com/mastra-ai/mastra/releases.atom
-  - https://www.npmjs.com/package/mastra/v/1.40.1
+  - https://github.com/mastra-ai/mastra/releases/tag/mastra%401.44.1

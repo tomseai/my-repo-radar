@@ -36,19 +36,19 @@ import:
     default_branch: master
     description: Convert PDF to markdown + JSON quickly with high accuracy
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2961
+    forks: 3008
     homepage: https://www.datalab.to
     latest_release:
-      tag: v2.2.0
-      published_at: 2026-11-12T17:45:53Z
-      url: https://github.com/datalab-to/marker/releases/tag/v2.2.0
+      tag: v2.2.1
+      url: https://github.com/datalab-to/marker/releases/tag/v2.2.1
+      published_at: 2026-12-07T18:08:32Z
     license_spdx: Apache-2.0
-    open_issues: 84
+    open_issues: 106
     primary_language: Python
-    pushed_at: 2026-11-20T11:39:38Z
-    stars: 41016
+    pushed_at: 2026-12-17T01:36:16Z
+    stars: 41292
     topics:
       - deep-learning
       - document-conversion
@@ -58,6 +58,7 @@ import:
       - llm
       - markdown
       - ocr
+      - optical-character-recognition
       - pdf
       - pdf-converter
       - pdf-parser
@@ -65,7 +66,7 @@ import:
       - pptx
       - python
       - table-extraction
-    updated_at: 2026-11-22T11:25:46Z
+    updated_at: 2026-12-19T01:53:18Z
   sources:
     - observed_at: 2025-05-01T16:58:18Z
       relation: starred

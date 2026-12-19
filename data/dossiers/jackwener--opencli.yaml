@@ -35,6 +35,7 @@ key_features:
 usage:
   interfaces:
     - cli
+    - desktop
     - web
     - agent-integration
   installation:
@@ -59,14 +60,14 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v2.0.3
-  latest_release_at: 2026-11-07
+  latest_release: v2.1.0
+  latest_release_at: 2026-12-09
 strengths:
   - Unifies browser, desktop, website-adapter, plugin, and local-CLI workflows
   - Uses an existing browser login rather than asking agents to handle site credentials directly
   - Provides structured output and explicit adapter-development tools for repeatable automation
 caveats:
-  - Browser-backed commands require Chrome, the Browser Bridge, and a logged-in target-site session
+  - Standard browser mode uses Chrome and the Browser Bridge; direct CDP is an alternative. Authenticated actions need an active site login
   - The README specifies Node.js 20.18.1 or later for npm use. The installation guide specifies Node.js 21 or later or Bun 1 or later.
   - Browser-backed adapters can break when target websites change their UI, APIs, or authentication behavior
   - Remote CDP use requires exposing or tunneling a debugging endpoint and should be secured accordingly
@@ -78,4 +79,4 @@ sources:
   - https://raw.githubusercontent.com/jackwener/OpenCLI/9bc5f5ca132ec4d4e48d7ee517d4303bf159e8e8/package.json
   - https://raw.githubusercontent.com/jackwener/OpenCLI/9bc5f5ca132ec4d4e48d7ee517d4303bf159e8e8/docs/guide/installation.md
   - https://raw.githubusercontent.com/jackwener/OpenCLI/9bc5f5ca132ec4d4e48d7ee517d4303bf159e8e8/docs/developer/architecture.md
-  - https://github.com/jackwener/OpenCLI/releases/tag/v2.0.3
+  - https://github.com/jackwener/OpenCLI/releases/tag/v2.1.0

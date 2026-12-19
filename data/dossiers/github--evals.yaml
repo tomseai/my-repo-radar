@@ -50,7 +50,7 @@ status:
 strengths:
   - Saved runs make changes in behavior easier to examine.
 caveats:
-  - Preview plugin 0.31.97 is marked prerelease, not a stable release. Runs may consume credits and standalone plugin telemetry defaults on.
+  - The feed lists plugin 0.31.163 as Preview, not an established stable release. Runs may consume credits and standalone plugin telemetry defaults on.
 sources:
   - https://raw.githubusercontent.com/github/evals/4ebee5fa8dd042f5c4d643b97f75e8022a0a062f/README.md
   - https://raw.githubusercontent.com/github/evals/4ebee5fa8dd042f5c4d643b97f75e8022a0a062f/LICENSE

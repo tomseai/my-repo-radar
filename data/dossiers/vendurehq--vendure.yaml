@@ -10,6 +10,7 @@ classification:
   primary_category: "backend-and-services"
   topics:
     - ecommerce
+    - mcp
     - payments
     - open-source
     - backend-development
@@ -23,12 +24,14 @@ project:
     - Teams building configurable D2C, B2B, marketplace, or omnichannel commerce services.
     - Projects needing catalogs, orders, customers, promotions, tax, shipping, payments, and stock on one backend.
 key_features:
+  - Includes an optional MCP plugin alongside the commerce APIs.
   - Serves commerce functionality through an extensible GraphQL API.
   - Provides stable plugin contracts, service overrides, and custom-entity extension points.
   - Includes the @vendure/core framework, CLI, official plugins, admin dashboard, and e2e harness.
   - Ships a React and TanStack-based administrative dashboard.
 usage:
   interfaces:
+    - agent-integration
     - cli
     - web
     - sdk
@@ -54,8 +57,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v3.8.2
-  latest_release_at: 2026-11-12
+  latest_release: v3.9.0
+  latest_release_at: 2026-12-18
 strengths:
   - Covers core commerce domain functions and multi-channel use cases in one backend.
   - Extension points permit business-specific behavior without patching the core.
@@ -67,6 +70,7 @@ caveats:
   - The paid plans add B2B capabilities such as company accounts, quotes, contract pricing, and approvals.
 sources:
   - https://raw.githubusercontent.com/vendurehq/vendure/e5009d69f9062184eb7bafa1765b2c38997b71b8/README.md
+  - https://raw.githubusercontent.com/vendurehq/vendure/e5009d69f9062184eb7bafa1765b2c38997b71b8/packages/mcp-plugin/package.json
   - https://raw.githubusercontent.com/vendurehq/vendure/e5009d69f9062184eb7bafa1765b2c38997b71b8/LICENSE.md
   - https://raw.githubusercontent.com/vendurehq/vendure/e5009d69f9062184eb7bafa1765b2c38997b71b8/SECURITY.md
   - https://raw.githubusercontent.com/vendurehq/vendure/e5009d69f9062184eb7bafa1765b2c38997b71b8/package.json
@@ -74,4 +78,4 @@ sources:
   - https://raw.githubusercontent.com/vendurehq/vendure/e5009d69f9062184eb7bafa1765b2c38997b71b8/packages/cli/package.json
   - https://raw.githubusercontent.com/vendurehq/vendure/e5009d69f9062184eb7bafa1765b2c38997b71b8/CHANGELOG.md
   - https://github.com/vendurehq/vendure/releases.atom
-  - https://github.com/vendurehq/vendure/releases/tag/v3.8.2
+  - https://github.com/vendurehq/vendure/releases/tag/v3.9.0

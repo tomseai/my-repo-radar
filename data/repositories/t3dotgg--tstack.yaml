@@ -42,18 +42,18 @@ import:
     default_branch: main
     description: The agent skills I use every day. Works with Claude Code and Codex.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 340
+    forks: 425
     homepage: null
     latest_release: null
     license_spdx: MIT
-    open_issues: 22
+    open_issues: 30
     primary_language: Python
-    pushed_at: 2026-11-11T11:33:03Z
-    stars: 4286
+    pushed_at: 2026-12-14T05:15:08Z
+    stars: 5181
     topics: []
-    updated_at: 2026-11-22T11:29:18Z
+    updated_at: 2026-12-19T09:55:48Z
   sources:
     - observed_at: 2026-11-01T14:38:22Z
       relation: starred

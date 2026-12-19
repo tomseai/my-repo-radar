@@ -41,21 +41,21 @@ import:
     default_branch: master
     description: ▦ Universal, standards-based auth provider.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 322
+    forks: 324
     homepage: https://openauth.js.org
     latest_release:
       tag: "@openauthjs/openauth@0.4.3"
       published_at: 2025-03-04T01:26:16Z
       url: https://github.com/anomalyco/openauth/releases/tag/%40openauthjs/openauth%400.4.3
     license_spdx: MIT
-    open_issues: 150
+    open_issues: 152
     primary_language: TypeScript
     pushed_at: 2026-11-14T03:47:34Z
-    stars: 7453
+    stars: 7475
     topics: []
-    updated_at: 2026-11-21T13:02:47Z
+    updated_at: 2026-12-19T09:14:52Z
   sources:
     - observed_at: 2025-04-12T17:41:31Z
       relation: starred

@@ -13,6 +13,10 @@ classification:
     - coding-agents
     - agent-orchestration
     - multi-agent
+    - parallel-agents
+    - code-review
+    - token-usage
+    - cost-management
     - multi-provider
     - mcp
     - worktrees
@@ -20,6 +24,8 @@ classification:
     - claude-code
     - codex
     - opencode
+    - cursor
+    - github-copilot
 project:
   name: Agent Teams AI
   kind: application
@@ -63,8 +69,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v2.18.7
-  latest_release_at: "2026-11-11"
+  latest_release: v2.19.0
+  latest_release_at: 2026-11-25
 strengths:
   - Combines agent-team coordination, human review, runtime diagnostics, and code-change review in one desktop workspace
   - Supports mixed agent runtimes and provider connections instead of locking teams to one coding agent
@@ -81,3 +87,4 @@ sources:
   - https://raw.githubusercontent.com/777genius/agent-teams-ai/ba1b357c466a6373b9cdd99467b16bea8c5e8467/package.json
   - https://raw.githubusercontent.com/777genius/agent-teams-ai/ba1b357c466a6373b9cdd99467b16bea8c5e8467/docker/docker-compose.yml
   - https://github.com/777genius/agent-teams-ai/releases.atom
+  - https://github.com/777genius/agent-teams-ai/releases/tag/v2.19.0

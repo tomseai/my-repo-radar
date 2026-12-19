@@ -2,12 +2,107 @@
 
 # Formal Verification
 
-[Back to the main catalog](../README.md) | **2 repositories**
+[Back to the main catalog](../README.md) | **7 repositories**
 
 ## Primary categories represented
 
+- [Backend and Services](../categories/backend-and-services.md) (1)
+- [Developer Tooling](../categories/developer-tooling.md) (3)
+- [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (1)
 - [Learning and Reference](../categories/learning-and-reference.md) (1)
 - [Testing and Quality](../categories/testing-and-quality.md) (1)
+
+<a id="repo-alchemy-run--alchemy"></a>
+
+## [Alchemy](https://github.com/alchemy-run/alchemy)
+
+Alchemy is a TypeScript framework built on Effect that combines cloud infrastructure, verifiable domain models and AI processes.
+
+- **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-alchemy-run--alchemy)
+- **Topics:** [Cloud](../topics/cloud.md#repo-alchemy-run--alchemy) | [Deployment](../topics/deployment.md#repo-alchemy-run--alchemy) | [Formal Verification](../topics/formal-verification.md#repo-alchemy-run--alchemy) | [Testing](../topics/testing.md#repo-alchemy-run--alchemy) | [DevOps](../topics/devops.md#repo-alchemy-run--alchemy) | [Automation](../topics/automation.md#repo-alchemy-run--alchemy) | [Developer Productivity](../topics/developer-productivity.md#repo-alchemy-run--alchemy)
+- **Kind:** Framework
+- **Interfaces:** CLI, SDK
+- **Ecosystems:** None established
+- **Best for:** TypeScript teams defining application code and cloud infrastructure together; Effect users deploying to AWS or Cloudflare with typed resource bindings
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 2,449
+
+**Key features**
+
+  - Defines domain commands, events and rules alongside infrastructure in TypeScript
+  - Tests scenarios in memory and checks invariants with counterexample search
+  - Describes AI processes in terms of permitted queries and commands
+
+<a id="repo-anthropics--rattle"></a>
+
+## [Rattle](https://github.com/anthropics/rattle)
+
+Rust-like systems language and research compiler that turns function contracts into proof obligations and targets x86 Linux executables.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-anthropics--rattle)
+- **Topics:** [Formal Verification](../topics/formal-verification.md#repo-anthropics--rattle) | [Testing](../topics/testing.md#repo-anthropics--rattle) | [Developer Productivity](../topics/developer-productivity.md#repo-anthropics--rattle)
+- **Kind:** Language
+- **Interfaces:** CLI
+- **Ecosystems:** None established
+- **Best for:** Language researchers studying how compiler proofs connect program contracts to machine code
+- **Languages:** Rattle, Rust, Lean
+- **License:** Apache-2.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 14,465
+
+**Key features**
+
+  - Express preconditions and postconditions in AnTT
+  - Discharge routine obligations with the borrow checker
+  - Check backend refinements against an x86 process model
+
+<a id="repo-bendlang--bend"></a>
+
+## [bend](https://github.com/bendlang/bend)
+
+A dependent-type programming language and compiler for parallel computation and mechanically checked program laws.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-bendlang--bend)
+- **Topics:** [Performance](../topics/performance.md#repo-bendlang--bend) | [Formal Verification](../topics/formal-verification.md#repo-bendlang--bend) | [Developer Productivity](../topics/developer-productivity.md#repo-bendlang--bend)
+- **Kind:** Language
+- **Interfaces:** CLI
+- **Ecosystems:** None established
+- **Best for:** Developers exploring proof-backed programs and parallel computation
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 26,386
+
+**Key features**
+
+  - Dependent types and mathematical proofs
+  - Declared program laws checked against proofs
+  - Parallel execution targeting CPU and GPU
+
+<a id="repo-dicklesworthstone--asupersync"></a>
+
+## [Asupersync](https://github.com/Dicklesworthstone/asupersync)
+
+An experimental Rust async runtime that uses region-owned tasks, explicit cancellation protocols, capability-gated effects, and deterministic replay testing.
+
+- **Category:** [Backend and Services](../categories/backend-and-services.md#repo-dicklesworthstone--asupersync)
+- **Topics:** [Testing](../topics/testing.md#repo-dicklesworthstone--asupersync) | [Formal Verification](../topics/formal-verification.md#repo-dicklesworthstone--asupersync) | [Observability](../topics/observability.md#repo-dicklesworthstone--asupersync) | [Security](../topics/security.md#repo-dicklesworthstone--asupersync)
+- **Kind:** Framework
+- **Interfaces:** CLI, SDK
+- **Ecosystems:** None established
+- **Best for:** Experimental Rust systems that can validate selected adapters and cancellation boundaries; Teams investigating structured shutdown and reproducible concurrency failures
+- **Languages:** Rust, JavaScript, TypeScript
+- **License:** LicenseRef-MIT-OpenAI-Anthropic-Rider
+- **Lifecycle:** Experimental
+- **GitHub stars:** 295
+
+**Key features**
+
+  - Region-owned tasks that close to quiescence instead of detaching children
+  - Request, drain, and finalize cancellation protocol for covered primitives
+  - Capability-gated runtime-managed effects and obligation tracking
 
 <a id="repo-hwayne--learntla-v2"></a>
 
@@ -24,7 +119,7 @@ A free online guide that teaches TLA+ specifications and model checking so reade
 - **Languages:** TLA+
 - **License:** CC-BY-4.0
 - **Lifecycle:** Active
-- **GitHub stars:** 281
+- **GitHub stars:** 285
 
 **Key features**
 
@@ -39,7 +134,7 @@ A free online guide that teaches TLA+ specifications and model checking so reade
 A TLA+ model checker that explores specified system states and reports property violations with TLC-style output, without requiring Java.
 
 - **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-mattzcarey--everystate)
-- **Topics:** [Formal Verification](../topics/formal-verification.md#repo-mattzcarey--everystate) | [Testing](../topics/testing.md#repo-mattzcarey--everystate) | [Debugging](../topics/debugging.md#repo-mattzcarey--everystate) | [Developer Productivity](../topics/developer-productivity.md#repo-mattzcarey--everystate)
+- **Topics:** [Formal Verification](../topics/formal-verification.md#repo-mattzcarey--everystate) | [Agent Skills](../topics/agent-skills.md#repo-mattzcarey--everystate) | [Testing](../topics/testing.md#repo-mattzcarey--everystate) | [Debugging](../topics/debugging.md#repo-mattzcarey--everystate) | [Developer Productivity](../topics/developer-productivity.md#repo-mattzcarey--everystate)
 - **Kind:** Application
 - **Interfaces:** CLI, SDK, Agent integration
 - **Ecosystems:** None established
@@ -47,10 +142,33 @@ A TLA+ model checker that explores specified system states and reports property 
 - **Languages:** Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 634
+- **GitHub stars:** 1,287
 
 **Key features**
 
   - Safety and liveness checks with counterexample traces
   - Parallel state exploration and seeded random simulation
   - Trace conformance checks against a specification
+
+<a id="repo-quint-co--quint"></a>
+
+## [Quint](https://github.com/quint-co/quint)
+
+An executable specification language based on the Temporal Logic of Actions for modeling distributed systems and checking design properties before implementation.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-quint-co--quint)
+- **Topics:** [Formal Verification](../topics/formal-verification.md#repo-quint-co--quint) | [Testing](../topics/testing.md#repo-quint-co--quint) | [Agent Skills](../topics/agent-skills.md#repo-quint-co--quint) | [Debugging](../topics/debugging.md#repo-quint-co--quint)
+- **Kind:** Language
+- **Interfaces:** CLI, IDE, Agent integration
+- **Ecosystems:** Claude Code
+- **Best for:** Engineers exploring possible behaviors of distributed protocols and databases
+- **Languages:** TypeScript, Rust
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 2,398
+
+**Key features**
+
+  - Type-check executable specifications
+  - Check system properties and test implementations against specifications
+  - Install skills for writing, modeling and verifying Quint specifications

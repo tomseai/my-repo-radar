@@ -10,9 +10,10 @@ classification:
   primary_category: "model-access"
   topics:
     - multi-provider
-    - token-usage
+    - observability
   ecosystems:
     - github-copilot
+    - codex
 project:
   name: ZeroLimit
   kind: application
@@ -58,6 +59,7 @@ strengths:
 caveats:
   - Quota monitoring and local proxy control depend on CLIProxyAPI rather than direct provider integrations
   - Each supported provider requires its own OAuth account and proxy configuration
+  - The setup guide identifies CLIProxyAPI Plus as the variant with GitHub Copilot and Kiro support
   - The macOS application is not code-signed, so users may need to remove the quarantine attribute
   - Source builds require Node.js 20 or newer, pnpm, Rust, and the Tauri toolchain
 sources:

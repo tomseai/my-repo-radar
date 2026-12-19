@@ -2,14 +2,14 @@
 
 # Backend Development
 
-[Back to the main catalog](../README.md) | **15 repositories**
+[Back to the main catalog](../README.md) | **16 repositories**
 
 ## Primary categories represented
 
 - [Backend and Services](../categories/backend-and-services.md) (8)
 - [Data and Processing](../categories/data-and-processing.md) (3)
 - [Developer Tooling](../categories/developer-tooling.md) (1)
-- [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (1)
+- [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (2)
 - [Learning and Reference](../categories/learning-and-reference.md) (2)
 
 <a id="repo-adonisjs--core"></a>
@@ -27,7 +27,7 @@ The TypeScript-first, full-stack MVC framework core for Node.js web applications
 - **Languages:** TypeScript, JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 19,192
+- **GitHub stars:** 19,204
 
 **Key features**
 
@@ -42,15 +42,15 @@ The TypeScript-first, full-stack MVC framework core for Node.js web applications
 A reactive database and application backend that combines strongly consistent TypeScript server functions with client libraries for dynamic, live-updating applications.
 
 - **Category:** [Data and Processing](../categories/data-and-processing.md#repo-convex--convex-backend)
-- **Topics:** [Databases](../topics/databases.md#repo-convex--convex-backend) | [Backend Development](../topics/backend-development.md#repo-convex--convex-backend) | [Realtime](../topics/realtime.md#repo-convex--convex-backend) | [Self Hosted](../topics/self-hosted.md#repo-convex--convex-backend) | [Open Source](../topics/open-source.md#repo-convex--convex-backend) | [Deployment](../topics/deployment.md#repo-convex--convex-backend)
+- **Topics:** [Databases](../topics/databases.md#repo-convex--convex-backend) | [Backend Development](../topics/backend-development.md#repo-convex--convex-backend) | [Realtime](../topics/realtime.md#repo-convex--convex-backend) | [Self Hosted](../topics/self-hosted.md#repo-convex--convex-backend) | [Deployment](../topics/deployment.md#repo-convex--convex-backend)
 - **Kind:** Service
-- **Interfaces:** CLI, Web, API
+- **Interfaces:** SDK, CLI, Web, API
 - **Ecosystems:** None established
 - **Best for:** Teams building a reactive web application with TypeScript server logic; Operators who need an available self-hosted Convex backend
 - **Languages:** Rust, TypeScript
 - **License:** FSL-1.1-Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 12,808
+- **GitHub stars:** 12,867
 
 **Key features**
 
@@ -73,7 +73,7 @@ An example public-library application illustrating domain-driven design from dis
 - **Languages:** Java, Groovy
 - **License:** MIT
 - **Lifecycle:** Unknown
-- **GitHub stars:** 6,071
+- **GitHub stars:** 6,089
 
 **Key features**
 
@@ -96,7 +96,7 @@ A Go SQL database that versions tables and schema with Git-like cloning, branchi
 - **Languages:** Go
 - **License:** Apache-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 24,957
+- **GitHub stars:** 25,163
 
 **Key features**
 
@@ -104,28 +104,51 @@ A Go SQL database that versions tables and schema with Git-like cloning, branchi
   - MySQL-compatible server and client interfaces for SQL data and schema access
   - SQL system tables, functions, and stored procedures for version-control operations
 
+<a id="repo-effect-ts--effect"></a>
+
+## [Effect](https://github.com/Effect-TS/effect)
+
+A TypeScript library and package monorepo for building type-safe, production-grade applications, centered on the Effect package and companion packages for platform, testing, observability, SQL, AI, and UI integrations.
+
+- **Category:** [Backend and Services](../categories/backend-and-services.md#repo-effect-ts--effect)
+- **Topics:** [Testing](../topics/testing.md#repo-effect-ts--effect) | [Backend Development](../topics/backend-development.md#repo-effect-ts--effect) | [API Development](../topics/api-development.md#repo-effect-ts--effect) | [Databases](../topics/databases.md#repo-effect-ts--effect) | [Observability](../topics/observability.md#repo-effect-ts--effect)
+- **Kind:** Library
+- **Interfaces:** SDK
+- **Ecosystems:** None established
+- **Best for:** TypeScript applications that need a shared foundation for typed application concerns; Teams adopting the Effect package ecosystem across Node.js, Bun, or browser targets
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 17,987
+
+**Key features**
+
+  - The primary effect package is presented as a TypeScript standard-library foundation for production software
+  - A dedicated testing module is exported from the primary package
+  - Primary-package exports cover AI, CLI, cluster, HTTP, observability, persistence, RPC, schema, SQL, workflow, and workers
+
 <a id="repo-encoredev--encore"></a>
 
 ## [Encore](https://github.com/encoredev/encore)
 
-A Go and TypeScript backend framework with local infrastructure orchestration and an optional managed cloud deployment platform.
+A Cloud SDK and CLI for declaring infrastructure in backend code, running it locally and optionally provisioning it in your own AWS or Google Cloud account.
 
-- **Category:** [Backend and Services](../categories/backend-and-services.md#repo-encoredev--encore)
-- **Topics:** [Backend Development](../topics/backend-development.md#repo-encoredev--encore) | [API Development](../topics/api-development.md#repo-encoredev--encore) | [Cloud](../topics/cloud.md#repo-encoredev--encore) | [Deployment](../topics/deployment.md#repo-encoredev--encore) | [Observability](../topics/observability.md#repo-encoredev--encore)
+- **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-encoredev--encore)
+- **Topics:** [Backend Development](../topics/backend-development.md#repo-encoredev--encore) | [Cloud](../topics/cloud.md#repo-encoredev--encore) | [Deployment](../topics/deployment.md#repo-encoredev--encore) | [DevOps](../topics/devops.md#repo-encoredev--encore) | [Observability](../topics/observability.md#repo-encoredev--encore) | [Testing](../topics/testing.md#repo-encoredev--encore) | [MCP](../topics/mcp.md#repo-encoredev--encore) | [Agent Skills](../topics/agent-skills.md#repo-encoredev--encore)
 - **Kind:** Framework
 - **Interfaces:** CLI, Web, Agent integration, SDK
-- **Ecosystems:** None established
-- **Best for:** Teams building backend services with consistent local and cloud infrastructure
-- **Languages:** Go, TypeScript, Rust
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Teams managing infrastructure for distributed backend services
+- **Languages:** Go, TypeScript, Python, Rust
 - **License:** MPL-2.0
 - **Lifecycle:** Active
-- **GitHub stars:** 12,733
+- **GitHub stars:** 12,861
 
 **Key features**
 
-  - Declare services, databases, messaging, storage, and other infrastructure in application code
-  - Run local infrastructure with a dashboard and distributed traces
-  - Provision and deploy to AWS or Google Cloud through the optional platform
+  - Declare resources such as PostgreSQL, queues, Redis and object storage alongside application code
+  - Mix TypeScript, Go, Python and Rust services and keep existing HTTP frameworks
+  - Run local services and native test suites with isolated infrastructure for each test run
 
 <a id="repo-fastify--fastify"></a>
 
@@ -142,7 +165,7 @@ A Node.js web framework for building HTTP servers and APIs with route schemas, s
 - **Languages:** JavaScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 37,453
+- **GitHub stars:** 37,525
 
 **Key features**
 
@@ -165,7 +188,7 @@ An embedded Stripe billing framework for TypeScript that keeps billing state in 
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 1,074
+- **GitHub stars:** 1,081
 
 **Key features**
 
@@ -188,7 +211,7 @@ A small TypeScript web framework built on Web Standards for defining HTTP applic
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 33,013
+- **GitHub stars:** 33,450
 
 **Key features**
 
@@ -211,7 +234,7 @@ Work-in-progress chapter notes and architecture diagrams based on both volumes o
 - **Languages:** Markdown
 - **License:** No repository license grant
 - **Lifecycle:** Active
-- **GitHub stars:** 29,025
+- **GitHub stars:** 29,950
 
 **Key features**
 
@@ -234,7 +257,7 @@ A modular commerce backend and framework for custom stores, marketplaces and ord
 - **Languages:** TypeScript
 - **License:** MIT core with Enterprise Edition exclusions
 - **Lifecycle:** Active
-- **GitHub stars:** 37,685
+- **GitHub stars:** 37,768
 
 **Key features**
 
@@ -257,7 +280,7 @@ An interactive CLI that scaffolds modular, type-safe full-stack Next.js applicat
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Maintenance
-- **GitHub stars:** 29,248
+- **GitHub stars:** 29,265
 
 **Key features**
 
@@ -280,7 +303,7 @@ An embedded Rust SQL database with a SQLite-compatible frontend and an experimen
 - **Languages:** Rust
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 25,536
+- **GitHub stars:** 25,617
 
 **Key features**
 
@@ -303,7 +326,7 @@ A type-safe application stack for building lightweight end-to-end Next.js applic
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Unknown
-- **GitHub stars:** 3,737
+- **GitHub stars:** 3,738
 
 **Key features**
 
@@ -318,21 +341,21 @@ A type-safe application stack for building lightweight end-to-end Next.js applic
 A plugin-first headless commerce platform for B2B and other storefronts, built around a TypeScript GraphQL backend and React admin dashboard.
 
 - **Category:** [Backend and Services](../categories/backend-and-services.md#repo-vendurehq--vendure)
-- **Topics:** [Ecommerce](../topics/ecommerce.md#repo-vendurehq--vendure) | [Payments](../topics/payments.md#repo-vendurehq--vendure) | [Open Source](../topics/open-source.md#repo-vendurehq--vendure) | [Backend Development](../topics/backend-development.md#repo-vendurehq--vendure) | [API Development](../topics/api-development.md#repo-vendurehq--vendure)
+- **Topics:** [Ecommerce](../topics/ecommerce.md#repo-vendurehq--vendure) | [MCP](../topics/mcp.md#repo-vendurehq--vendure) | [Payments](../topics/payments.md#repo-vendurehq--vendure) | [Open Source](../topics/open-source.md#repo-vendurehq--vendure) | [Backend Development](../topics/backend-development.md#repo-vendurehq--vendure) | [API Development](../topics/api-development.md#repo-vendurehq--vendure)
 - **Kind:** Service
-- **Interfaces:** CLI, Web, SDK, API
+- **Interfaces:** Agent integration, CLI, Web, SDK, API
 - **Ecosystems:** None established
 - **Best for:** Teams building configurable D2C, B2B, marketplace, or omnichannel commerce services.; Projects needing catalogs, orders, customers, promotions, tax, shipping, payments, and stock on one backend.
 - **Languages:** TypeScript
 - **License:** GPL-3.0-or-later
 - **Lifecycle:** Active
-- **GitHub stars:** 8,611
+- **GitHub stars:** 8,662
 
 **Key features**
 
+  - Includes an optional MCP plugin alongside the commerce APIs.
   - Serves commerce functionality through an extensible GraphQL API.
   - Provides stable plugin contracts, service overrides, and custom-entity extension points.
-  - Includes the @vendure/core framework, CLI, official plugins, admin dashboard, and e2e harness.
 
 <a id="repo-voidzero-dev--void"></a>
 
@@ -341,18 +364,18 @@ A plugin-first headless commerce platform for B2B and other storefronts, built a
 A Vite-based SDK and deployment toolkit for building full-stack applications on Cloudflare Workers with resource provisioning and rollback support.
 
 - **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-voidzero-dev--void)
-- **Topics:** [Deployment](../topics/deployment.md#repo-voidzero-dev--void) | [Cloud](../topics/cloud.md#repo-voidzero-dev--void) | [Backend Development](../topics/backend-development.md#repo-voidzero-dev--void) | [Frontend Development](../topics/frontend-development.md#repo-voidzero-dev--void) | [DevOps](../topics/devops.md#repo-voidzero-dev--void)
+- **Topics:** [Deployment](../topics/deployment.md#repo-voidzero-dev--void) | [Agent Skills](../topics/agent-skills.md#repo-voidzero-dev--void) | [Cloud](../topics/cloud.md#repo-voidzero-dev--void) | [Backend Development](../topics/backend-development.md#repo-voidzero-dev--void) | [Frontend Development](../topics/frontend-development.md#repo-voidzero-dev--void) | [DevOps](../topics/devops.md#repo-voidzero-dev--void)
 - **Kind:** Framework
-- **Interfaces:** CLI, SDK, Web
+- **Interfaces:** Agent integration, CLI, SDK, Web
 - **Ecosystems:** None established
 - **Best for:** Teams deploying typed web applications and managing shared Cloudflare environments
 - **Languages:** TypeScript
 - **License:** MIT
 - **Lifecycle:** Active
-- **GitHub stars:** 770
+- **GitHub stars:** 812
 
 **Key features**
 
+  - Links bundled skills for detected coding agents during project initialization.
   - Define file-based API routes
   - Provision resources and apply migrations
-  - Inspect logs and roll back deployments

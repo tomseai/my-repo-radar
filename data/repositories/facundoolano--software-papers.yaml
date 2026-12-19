@@ -35,23 +35,23 @@ import:
     default_branch: main
     description: 📚 A curated list of papers for Software Engineers
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 339
+    forks: 341
     homepage: ""
     latest_release: null
     license_spdx: MIT
     open_issues: 3
     primary_language: Python
-    pushed_at: 2026-10-04T16:06:13Z
-    stars: 6636
+    pushed_at: 2026-11-29T18:33:14Z
+    stars: 6642
     topics:
       - awesome-list
       - computer-science
       - papers
       - research
       - software-engineering
-    updated_at: 2026-11-21T12:57:34Z
+    updated_at: 2026-12-16T14:06:47Z
   sources:
     - observed_at: 2025-01-10T11:15:43Z
       relation: starred

@@ -10,6 +10,7 @@ classification:
   primary_category: "ai-assistants"
   topics:
     - chat-ui
+    - local-models
     - ai-agents
     - agent-skills
     - mcp
@@ -18,7 +19,8 @@ classification:
     - web-search
     - authentication
     - document-processing
-  ecosystems: []
+  ecosystems:
+    - ollama
 project:
   name: LibreChat
   kind: application
@@ -38,6 +40,7 @@ key_features:
   - Documents Docker Compose stacks and local or cloud deployment options
 usage:
   interfaces:
+    - api
     - web
   installation:
     - Docker Compose stack
@@ -71,7 +74,7 @@ caveats:
   - Running a shared deployment requires infrastructure configuration and credentials for selected AI, search, or authentication providers
   - Startup-loaded Agent Plugins and attached code workspaces are documented as experimental.
   - Several capabilities depend on external model, tool, search, or code-interpreter services and their separate terms or costs
-  - The release feed interleaves Helm-chart tags; v0.8.9 is the primary LibreChat application release, not chart-2.0.7
+  - The release shown is for the LibreChat application, not the independently versioned Helm chart
   - The root LICENSE is MIT while package.json declares ISC, so the retained bundle does not fully resolve licensing labels for every package
 sources:
   - https://raw.githubusercontent.com/LibreChat-AI/LibreChat/4700c44eb77c142b4f9f8b87476924f22890eb39/README.md

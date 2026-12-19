@@ -16,8 +16,19 @@ classification:
     - multi-agent
     - parallel-agents
     - worktrees
+    - remote-control
+    - pull-requests
     - git
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
+    - cursor
+    - opencode
+    - github-copilot
+    - gemini-cli
+    - cline
+    - pi
+    - hermes-agent
 project:
   name: Orchestrator.inc
   kind: application
@@ -27,6 +38,7 @@ project:
     - Teams that want project-level planning and worker-level implementation visibility
 key_features:
   - Gives each worker a task, agent, branch, worktree, terminal, and feedback loop
+  - Pairs with an iPhone or Android app for approvals, terminal access, worker creation, and pull request review
   - Adds a persistent project orchestrator for planning and delegating work
   - Displays worker, pull-request, CI, review, and merge status on a live Kanban
   - Supports structured chat, native agent TUIs, isolated browser previews, and many agent adapters
@@ -35,6 +47,7 @@ key_features:
 usage:
   interfaces:
     - desktop
+    - mobile
   installation:
     - official desktop download
     - Homebrew cask on macOS
@@ -56,14 +69,14 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.15.3
-  latest_release_at: 2026-11-16
+  latest_release: v0.16.1
+  latest_release_at: 2026-12-17
 strengths:
   - Keeps parallel agent work isolated while exposing live implementation and review context
   - Connects high-level project planning to independently inspectable workers
 caveats:
   - Users must install and authorize their chosen external coding-agent harnesses
-  - The release feed mixes stable and nightly tags; v0.15.3 is the newest stable release
+  - The release feed mixes stable and nightly tags; the listed release excludes nightlies
   - Agent autonomy still requires repository, credential, and execution permissions to be configured safely
   - Worker, chat, and reviewer capabilities vary by agent adapter
   - Optional hosted workspaces store the code and worktree in the cloud. Usage analytics have a documented opt-out
@@ -71,4 +84,4 @@ sources:
   - https://raw.githubusercontent.com/OrchestratorInc/agent-orchestrator/69f6f7054406b8c1308929ff6a631714c4f517bf/README.md
   - https://raw.githubusercontent.com/OrchestratorInc/agent-orchestrator/69f6f7054406b8c1308929ff6a631714c4f517bf/LICENSE
   - https://github.com/OrchestratorInc/agent-orchestrator/releases.atom
-  - https://github.com/OrchestratorInc/agent-orchestrator/releases/tag/v0.15.3
+  - https://github.com/OrchestratorInc/agent-orchestrator/releases/tag/v0.16.1

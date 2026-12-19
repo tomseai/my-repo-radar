@@ -17,17 +17,19 @@ classification:
   ecosystems:
     - codex
     - opencode
+    - gemini-cli
+    - claude-code
 project:
   name: skillgrade
   kind: application
   summary: >-
-    A test and evaluation runner for agent skills that checks whether different agents discover and use SKILL.md instructions with deterministic or model-based graders.
+    An evaluation runner for coding agents that grades tasks with scripts, model rubrics, or human reviewers, with optional tests for agent skills.
   best_for:
     - Skill authors validating behavior across several agent harnesses and models
     - Teams adding repeatable skill regression checks to continuous integration
 key_features:
-  - Runs skill scenarios against Gemini, Claude, Codex, ACP, OpenCode, or custom commands
-  - Supports deterministic checks and LLM rubric graders
+  - Runs tasks against Gemini CLI, Claude Code, Codex, ACP, OpenCode, or custom commands
+  - Supports deterministic checks, LLM rubrics, and human review
   - Repeats trials for smoke, reliability, and regression testing
   - Supports multi-turn scenarios, workspace fixtures, and dataset-driven batches
   - Runs in parallel and provides CLI output, browser previews, and CI thresholds
@@ -52,16 +54,17 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.2.2
-  latest_release_at: 2026-07-24
+  latest_release: v0.3.1
+  latest_release_at: 2026-10-05
 strengths:
   - Tests observable skill use rather than only validating file format
   - Supports both portable harness coverage and automated CI gates
 caveats:
   - Model-backed runs require provider credentials and can incur usage costs
-  - The newer v0.3.1 tag has no verified publication date. v0.2.2 is the previously verified published release.
+  - The selected version is verified on its individual GitHub release page.
   - Results can vary with model versions and rubric graders, so repeated trials remain important
 sources:
   - https://raw.githubusercontent.com/mgechev/skillgrade/ab2afd7c13e56c4bf9db173d68752a931cc8a400/README.md
   - https://raw.githubusercontent.com/mgechev/skillgrade/ab2afd7c13e56c4bf9db173d68752a931cc8a400/LICENSE
   - https://github.com/mgechev/skillgrade/releases.atom
+  - https://github.com/mgechev/skillgrade/releases/tag/v0.3.1

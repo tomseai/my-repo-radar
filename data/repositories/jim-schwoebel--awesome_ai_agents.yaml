@@ -40,19 +40,19 @@ import:
     default_branch: main
     description: 🤖 A comprehensive list of 1,500+ resources and tools related to AI agents.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 748
+    forks: 797
     homepage: https://agents.blog
     latest_release:
       tag: v0.01
       published_at: 2025-01-03T22:59:14Z
       url: https://github.com/jim-schwoebel/awesome_ai_agents/releases/tag/v0.01
     license_spdx: Apache-2.0
-    open_issues: 303
+    open_issues: 362
     primary_language: null
     pushed_at: 2026-03-28T08:28:51Z
-    stars: 2030
+    stars: 2036
     topics:
       - agent-based-modeling
       - agentic
@@ -74,7 +74,7 @@ import:
       - multi-agent
       - multi-agent-system
       - multi-agent-systems
-    updated_at: 2026-11-21T22:36:00Z
+    updated_at: 2026-12-19T02:09:30Z
   sources:
     - observed_at: 2026-04-03T15:54:45Z
       relation: starred

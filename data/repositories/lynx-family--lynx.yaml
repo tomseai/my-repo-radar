@@ -42,24 +42,24 @@ import:
     default_branch: develop
     description: Empower the Web community and invite more to build across platforms.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 570
+    forks: 579
     homepage: https://lynxjs.org
     latest_release:
-      tag: 4.2.0
-      published_at: 2026-10-27T15:44:59Z
-      url: https://github.com/lynx-family/lynx/releases/tag/4.2.0
+      tag: 4.3.0
+      url: https://github.com/lynx-family/lynx/releases/tag/4.3.0
+      published_at: 2026-12-14T09:11:21Z
     license_spdx: Apache-2.0
-    open_issues: 1391
+    open_issues: 1512
     primary_language: C++
-    pushed_at: 2026-11-21T15:58:09Z
-    stars: 15269
+    pushed_at: 2026-12-19T09:20:17Z
+    stars: 15328
     topics:
       - cross-platform
       - lynx
       - lynxjs
-    updated_at: 2026-11-22T10:40:17Z
+    updated_at: 2026-12-19T09:13:11Z
   sources:
     - observed_at: 2025-03-11T18:43:45Z
       relation: starred

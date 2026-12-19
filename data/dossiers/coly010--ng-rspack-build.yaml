@@ -63,6 +63,7 @@ strengths:
   - Documents both CSR and SSR Rsbuild setup
 
 caveats:
+  - The listed stable release predates the newer alpha tags, including v19.0.0-alpha.24, and individual package releases.
   - The README says the repository moved to NRWL/angular-rspack for further updates
   - Rspack support is described as a proof of concept, while Rsbuild support is more complete
 

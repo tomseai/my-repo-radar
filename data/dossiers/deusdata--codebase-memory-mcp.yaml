@@ -17,7 +17,15 @@ classification:
     - agent-memory
     - local-first
     - visualization
-  ecosystems: []
+  ecosystems:
+    - claude-code
+    - codex
+    - gemini-cli
+    - opencode
+    - cursor
+    - hermes-agent
+    - cline
+    - pi
 project:
   name: codebase-memory-mcp
   kind: mcp-server
@@ -59,13 +67,14 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.12.1
-  latest_release_at: 2026-10-16
+  latest_release: v0.13.0
+  latest_release_at: 2026-12-09
 strengths:
   - Keeps source analysis and SQLite indexes on the local machine
   - Combines MCP access with a CLI and an optional visual graph interface
   - Covers code search, call relationships, architecture, and change-impact workflows
 caveats:
+  - Client support varies. Cursor and Cline receive skills without automatic file hooks; Pi needs a separate extension for MCP.
   - The installer modifies detected agent or editor configuration files, so its scripts and planned configuration changes merit review before execution
   - Indexes and runtime configuration are stored locally and may require cache, memory, and worker-limit tuning for large repositories
   - CBM Lens is in open beta. Its optional browser AI downloads a model after opt-in and performs inference locally.
@@ -75,6 +84,6 @@ sources:
   - https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/1111d9a9e1380a0429ef2250f63223706af6289a/SECURITY.md
   - https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/1111d9a9e1380a0429ef2250f63223706af6289a/graph-ui/package.json
   - https://github.com/DeusData/codebase-memory-mcp/releases.atom
-  - https://github.com/DeusData/codebase-memory-mcp/releases/tag/v0.12.1
   - https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/1111d9a9e1380a0429ef2250f63223706af6289a/pkg/npm/package.json
   - https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/1111d9a9e1380a0429ef2250f63223706af6289a/pkg/pypi/pyproject.toml
+  - https://github.com/DeusData/codebase-memory-mcp/releases/tag/v0.13.0

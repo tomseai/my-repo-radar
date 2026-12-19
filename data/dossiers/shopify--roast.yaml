@@ -15,7 +15,9 @@ classification:
     - llms
     - multi-provider
     - automation
-  ecosystems: []
+  ecosystems:
+    - pi
+    - claude-code
 project:
   name: roast
   kind: framework

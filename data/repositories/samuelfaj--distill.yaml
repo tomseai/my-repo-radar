@@ -6,12 +6,19 @@ analysis:
     technologies:
       - rust
     topics:
+      - ai-agents
       - coding-agents
-      - agent-harnesses
       - llms
+      - developer-productivity
+      - agent-harnesses
     use_cases:
       - "improve-developer-workflow"
   evidence:
+    - claim: "Distill supports Grok, Claude and Codex subscriptions and a utility model for compression."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/samuelfaj/distill/4da0b4ed81d6db75327b1e005acaa4026a5c0f6b/README.md
+      checked_at: "2026-12-19"
+      confidence: high
     - { "claim": "Primary purpose for the coding-agents category: A terminal coding-agent harness that assigns planning, delegated coding work, and context compression to separately configurable language-model tiers.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/samuelfaj/distill/4da0b4ed81d6db75327b1e005acaa4026a5c0f6b/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: A Rust terminal coding-agent harness with configurable model tiers. It lets developers select models for different levels of work within a single terminal workflow.
       source_type: repository-file
@@ -39,19 +46,19 @@ import:
     default_branch: main
     description: Get FAR MORE done with FAR FEWER tokens 🔥
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 55
+    forks: 56
     homepage: https://www.samuelfaj.com/en/distill/
     latest_release:
-      tag: v2.0.83
-      published_at: 2026-11-20T20:19:22Z
-      url: https://github.com/samuelfaj/distill/releases/tag/v2.0.83
+      tag: v2.0.95
+      url: https://github.com/samuelfaj/distill/releases/tag/v2.0.95
+      published_at: 2026-12-14T05:02:26Z
     license_spdx: Apache-2.0
-    open_issues: 0
+    open_issues: 2
     primary_language: Rust
-    pushed_at: 2026-11-20T19:15:47Z
-    stars: 780
+    pushed_at: 2026-12-17T15:30:13Z
+    stars: 792
     topics:
       - claude-code
       - codex
@@ -59,7 +66,7 @@ import:
       - jev
       - llm
       - tokens
-    updated_at: 2026-11-21T18:20:15Z
+    updated_at: 2026-12-18T02:50:34Z
   sources:
     - observed_at: 2026-04-04T16:14:08Z
       relation: starred

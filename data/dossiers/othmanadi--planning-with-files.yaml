@@ -18,6 +18,13 @@ classification:
   ecosystems:
     - claude-code
     - pi
+    - codex
+    - opencode
+    - hermes-agent
+    - cursor
+    - github-copilot
+    - gemini-cli
+    - openclaw
 project:
   name: Planning with Files
   kind: skill-or-plugin
@@ -57,8 +64,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v3.29.0
-  latest_release_at: 2026-11-20
+  latest_release: v3.34.1
+  latest_release_at: 2026-12-19
 strengths:
   - Makes the active plan and execution record durable, visible artifacts instead of transcript-only state
   - Offers a standard skill path plus specific install guidance for richer Claude Code hook behavior
@@ -67,7 +74,7 @@ caveats:
   - Hook behavior depends on the host agent and install route; the documentation says project trust or skill-frontmatter hook registration can leave some installations hook-less
   - The plugin route supplies slash commands and reliable hook registration that npx skills and manual skill copies do not necessarily provide
   - Planning files are gitignored by default; archive and restore for completed named plans are opt-in
-  - Hook and recovery behavior varies across hosts; the included Pi package and the main release both report 3.29.0
+  - OpenCode and Hermes supply plugin commands; command names and recovery behavior vary by host
 sources:
   - https://raw.githubusercontent.com/OthmanAdi/planning-with-files/0d840dc9a48892a72d762a4295f7a59e56a112bd/README.md
   - https://raw.githubusercontent.com/OthmanAdi/planning-with-files/0d840dc9a48892a72d762a4295f7a59e56a112bd/docs/installation.md
@@ -75,5 +82,5 @@ sources:
   - https://raw.githubusercontent.com/OthmanAdi/planning-with-files/0d840dc9a48892a72d762a4295f7a59e56a112bd/LICENSE
   - https://raw.githubusercontent.com/OthmanAdi/planning-with-files/0d840dc9a48892a72d762a4295f7a59e56a112bd/.pi/skills/planning-with-files/package.json
   - https://github.com/OthmanAdi/planning-with-files/releases.atom
-  - https://github.com/OthmanAdi/planning-with-files/releases/tag/v3.29.0
   - https://raw.githubusercontent.com/OthmanAdi/planning-with-files/0d840dc9a48892a72d762a4295f7a59e56a112bd/CHANGELOG.md
+  - https://github.com/OthmanAdi/planning-with-files/releases/tag/v3.34.1

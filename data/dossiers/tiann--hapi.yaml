@@ -21,6 +21,8 @@ classification:
     - codex
     - opencode
     - cursor
+    - pi
+    - github-copilot
 project:
   name: HAPI
   kind: application
@@ -33,11 +35,12 @@ key_features:
   - Wraps Claude Code, Codex, Cursor Agent, Grok Build, OpenCode, and other supported agent sessions
   - Preserves a session while control switches between terminal and remote clients
   - Web PWA supports sessions, chat, permission decisions, file browsing, diffs, and remote spawning
-  - Hub stores session data in SQLite and coordinates CLI, REST, Socket.IO, and SSE communication
+  - Stores hub data in SQLite and exposes MCP tools for agents to discover and contact peer sessions
   - Optional runner can start sessions remotely on a connected machine
   - Relay mode uses WireGuard plus TLS for end-to-end encrypted remote access
 usage:
   interfaces:
+    - agent-integration
     - cli
     - web
     - mobile
@@ -65,8 +68,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.36.5
-  latest_release_at: 2026-11-18
+  latest_release: v0.37.3
+  latest_release_at: 2026-12-07
 
 strengths:
   - Keeps the supported agent running locally while making messages and permission decisions available remotely
@@ -83,6 +86,6 @@ sources:
   - https://raw.githubusercontent.com/tiann/hapi/201042a67a9086d75b2efd3bb9bcd6ee0758f633/LICENSE
   - https://raw.githubusercontent.com/tiann/hapi/201042a67a9086d75b2efd3bb9bcd6ee0758f633/cli/package.json
   - https://raw.githubusercontent.com/tiann/hapi/201042a67a9086d75b2efd3bb9bcd6ee0758f633/docs/guide/installation.md
-  - https://raw.githubusercontent.com/tiann/hapi/b74a11ecc39451b1ae92cbfc7fb98744227a204a/docs/guide/how-it-works.md
+  - https://raw.githubusercontent.com/tiann/hapi/201042a67a9086d75b2efd3bb9bcd6ee0758f633/docs/guide/configuration.md
   - https://github.com/tiann/hapi/releases.atom
-  - https://github.com/tiann/hapi/releases/tag/v0.36.5
+  - https://github.com/tiann/hapi/releases/tag/v0.37.3

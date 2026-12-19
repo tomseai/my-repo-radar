@@ -6,13 +6,18 @@ analysis:
     technologies:
       - "python"
     topics:
-      - ai-agents
-      - search
-      - automation
+      - coding-agents
+      - mcp
+      - local-models
+      - agent-skills
+      - codebase-indexing
+      - codebase-search
+      - visualization
+      - local-first
     use_cases:
       - "improve-developer-workflow"
   evidence:
-    - { "claim": "Primary purpose for the context-and-memory category: A Python CLI and coding-assistant skill that maps code and selected project materials into a traversable knowledge graph, then supports focused query, path, explanation, report, and visual-graph workflows over that output.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/Graphify-Labs/graphify/3671f31124fdb1de4ec4e485b1bcd7059726a5f3/README.md", "checked_at": "2026-11-28", "confidence": "high" }
+    - { "claim": "Primary purpose for the context-and-memory category: A Python CLI and coding-assistant skill that maps code and selected project materials into a traversable knowledge graph, then supports focused query, path, explanation, report, and visual-graph workflows over that output. Optional extras include an MCP server and local Ollama inference.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/Graphify-Labs/graphify/3671f31124fdb1de4ec4e485b1bcd7059726a5f3/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: "Graphify is an AI coding assistant skill and CLI that maps code and other project material into a queryable knowledge graph, with local tree-sitter parsing for code and integrations for multiple coding assistants."
       source_type: "repository-file"
       url: "https://github.com/Graphify-Labs/graphify/blob/v8/README.md"
@@ -39,19 +44,19 @@ import:
     default_branch: v8
     description: "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store."
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 14588
+    forks: 15716
     homepage: graphify.com
     latest_release:
-      tag: v0.9.115
-      published_at: 2026-11-21T21:27:32Z
-      url: https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.115
+      tag: v0.9.131
+      url: https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.131
+      published_at: 2026-12-18T09:30:58Z
     license_spdx: Apache-2.0
-    open_issues: 1694
+    open_issues: 2036
     primary_language: Python
-    pushed_at: 2026-11-21T21:27:31Z
-    stars: 151789
+    pushed_at: 2026-12-18T09:30:57Z
+    stars: 162574
     topics:
       - ai-agents
       - antigravity
@@ -73,7 +78,7 @@ import:
       - rag
       - skills
       - tree-sitter
-    updated_at: 2026-11-22T12:01:29Z
+    updated_at: 2026-12-19T10:03:13Z
   sources:
     - observed_at: 2026-07-04T18:24:44Z
       relation: starred

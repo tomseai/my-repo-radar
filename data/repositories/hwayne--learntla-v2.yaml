@@ -46,7 +46,7 @@ import:
     default_branch: master
     description: Learn TLA+ for free! No prior experience necessary!
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
     forks: 54
     homepage: https://www.learntla.com
@@ -55,7 +55,7 @@ import:
     open_issues: 33
     primary_language: TLA
     pushed_at: 2026-07-21T04:27:13Z
-    stars: 281
+    stars: 285
     topics:
       - book
       - formal-methods
@@ -63,7 +63,7 @@ import:
       - formal-verification
       - tla
       - tlaplus
-    updated_at: 2026-11-19T06:23:28Z
+    updated_at: 2026-12-18T02:19:48Z
   sources:
     - observed_at: 2026-09-25T13:40:22Z
       relation: starred

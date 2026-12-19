@@ -37,19 +37,19 @@ import:
     default_branch: main
     description: If you're new to DDD and not sure where to start, this process will guide you step-by-step
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 577
+    forks: 576
     homepage: ""
     latest_release: null
     license_spdx: CC-BY-SA-4.0
     open_issues: 13
     primary_language: null
     pushed_at: 2026-08-23T08:01:55Z
-    stars: 6098
+    stars: 6112
     topics:
       - domain-driven-design
-    updated_at: 2026-11-19T23:10:20Z
+    updated_at: 2026-12-18T12:21:07Z
   sources:
     - observed_at: 2024-12-31T21:41:46Z
       relation: starred

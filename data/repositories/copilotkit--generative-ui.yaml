@@ -8,13 +8,12 @@ analysis:
       - learning
       - ai-agents
       - web
-      - open-source
     use_cases:
       - "learn-and-reference"
       - "design-interfaces"
   evidence:
     - { "claim": "Primary purpose for the learning-and-reference category: A conceptual guide and set of examples that compares controlled, declarative, and open-ended generative UI patterns for agentic apps. The learning topic identifies its instructional, tutoring, or educational-reference purpose.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/CopilotKit/generative-ui/12aa81e3deeb9c6c15c7863b67a3f8f63144e383/README.md", "checked_at": "2026-11-28", "confidence": "medium" }
-    - claim: "Generative UI is an open-source resource repository that explains how AG-UI, A2UI, Open-JSON-UI, and MCP Apps enable controlled, declarative, and open-ended generative user-interface patterns in agentic applications."
+    - claim: "Generative UI is a resource repository that explains how AG-UI, A2UI, Open-JSON-UI, and MCP Apps enable controlled, declarative, and open-ended generative user-interface patterns in agentic applications."
       source_type: "repository-file"
       url: "https://github.com/CopilotKit/generative-ui/blob/main/README.md"
       checked_at: "2026-07-19"
@@ -40,7 +39,7 @@ import:
     default_branch: main
     description: "Generative UI examples for: AG-UI, A2UI/Open-JSON-UI, and MCP Apps."
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
     forks: 81
     homepage: ""
@@ -49,14 +48,14 @@ import:
     open_issues: 0
     primary_language: null
     pushed_at: 2026-03-20T19:55:36Z
-    stars: 900
+    stars: 923
     topics:
       - a2ui
       - ag-ui
       - agentic-ai
       - generative-ui
       - mcp-apps
-    updated_at: 2026-11-22T08:38:11Z
+    updated_at: 2026-12-15T20:16:57Z
   sources:
     - observed_at: 2026-01-29T15:07:04Z
       relation: starred

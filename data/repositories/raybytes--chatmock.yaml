@@ -7,12 +7,20 @@ analysis:
       - "python"
     topics:
       - llms
-      - chat-ui
-      - web
+      - tool-use
+      - web-search
+      - self-hosted
+      - local-first
+      - open-source
     use_cases:
       - "build-ai-products"
       - "build-backend-services"
   evidence:
+    - claim: "The local Codex compatibility server supports image input, tool calls and web search."
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/RayBytes/ChatMock/a26ef0a115db4d5822fbeab4fde36715b76bce41/README.md
+      checked_at: "2026-12-19"
+      confidence: high
     - { "claim": "Primary purpose for the model-access category: An MIT-licensed local compatibility server that signs in with a ChatGPT account and exposes supported Codex models through OpenAI-compatible responses and Ollama-compatible endpoints for other chat and coding tools.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/RayBytes/ChatMock/a26ef0a115db4d5822fbeab4fde36715b76bce41/README.md", "checked_at": "2026-11-28", "confidence": "high" }
     - claim: "ChatMock runs a local server that exposes Codex through OpenAI-compatible responses endpoints and Ollama-compatible endpoints, with tool calling, image input, and web-search support."
       source_type: "repository-file"
@@ -40,9 +48,9 @@ import:
     default_branch: main
     description: OpenAI & Ollama compatible API powered by Codex
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 213
+    forks: 212
     homepage: ""
     latest_release:
       tag: v1.35
@@ -52,7 +60,7 @@ import:
     open_issues: 12
     primary_language: Python
     pushed_at: 2026-11-03T20:48:40Z
-    stars: 1566
+    stars: 1565
     topics:
       - ai
       - chatgpt
@@ -62,7 +70,7 @@ import:
       - openai
       - openai-codex-cli
       - openai-codex-intergration
-    updated_at: 2026-11-19T13:47:00Z
+    updated_at: 2026-12-17T12:26:18Z
   sources:
     - observed_at: 2026-04-03T20:54:17Z
       relation: starred

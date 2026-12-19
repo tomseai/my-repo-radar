@@ -10,6 +10,7 @@ classification:
   primary_category: "developer-tooling"
   topics:
     - performance
+    - formal-verification
     - developer-productivity
   ecosystems: []
 project:
@@ -38,16 +39,17 @@ license:
 status:
   lifecycle: experimental
   archived: false
-  latest_release: v2.0.40
-  latest_release_at: 2026-11-06
+  latest_release: v2.0.41
+  latest_release_at: 2026-12-10
 strengths: [ Combines proof checking with parallel execution targets ]
 caveats:
   - Bend 2 is young and incompatible with Bend 1 programs.
   - The checker and backends have documented limitations; proofs do not eliminate all implementation risks.
-  - Native compilation and GPU execution require appropriate platform toolchains.
+  - Native binaries need clang 14 or later; GPU use requires additional toolchains. Windows users need WSL.
 sources:
   - https://raw.githubusercontent.com/bendlang/bend/0e2f38f759cc830849e489307f3d256a7d148288/README.md
   - https://raw.githubusercontent.com/bendlang/bend/0e2f38f759cc830849e489307f3d256a7d148288/LICENSE
   - https://raw.githubusercontent.com/bendlang/bend/0e2f38f759cc830849e489307f3d256a7d148288/bend2/pack/package.json
   - https://raw.githubusercontent.com/bendlang/bend/0e2f38f759cc830849e489307f3d256a7d148288/CHANGELOG.md
   - https://github.com/bendlang/bend/releases.atom
+  - https://github.com/bendlang/bend/releases/tag/v2.0.41

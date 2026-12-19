@@ -60,8 +60,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: 4.2.0
-  latest_release_at: 2026-10-27
+  latest_release: 4.3.0
+  latest_release_at: 2026-12-14
 
 strengths:
   - Targets native mobile and web interfaces from a shared codebase
@@ -72,11 +72,10 @@ caveats:
   - This repository provides the core engine, while other Lynx-family pieces live elsewhere
   - The maintained README recommends macOS for development
   - Windows and Linux development are not verified or guaranteed by the retained README
-  - The release feed also contains the 4.3.0-rc.1 preview
 
 sources:
   - https://raw.githubusercontent.com/lynx-family/lynx/5955097ebf225243cd8efbd8e5df7d11445bc4cd/README.md
   - https://raw.githubusercontent.com/lynx-family/lynx/5955097ebf225243cd8efbd8e5df7d11445bc4cd/LICENSE
   - https://raw.githubusercontent.com/lynx-family/lynx/5955097ebf225243cd8efbd8e5df7d11445bc4cd/package.json
   - https://github.com/lynx-family/lynx/releases.atom
-  - https://github.com/lynx-family/lynx/releases/tag/4.2.0
+  - https://github.com/lynx-family/lynx/releases/tag/4.3.0

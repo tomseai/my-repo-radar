@@ -38,16 +38,16 @@ import:
     default_branch: main
     description: Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 5403
+    forks: 5609
     homepage: https://awesome-copilot.github.com/
     latest_release: null
     license_spdx: MIT
-    open_issues: 99
+    open_issues: 125
     primary_language: JavaScript
-    pushed_at: 2026-11-20T03:13:57Z
-    stars: 41437
+    pushed_at: 2026-12-18T22:41:49Z
+    stars: 42264
     topics:
       - agent-skills
       - agents
@@ -57,7 +57,7 @@ import:
       - github-copilot
       - hacktoberfest
       - prompt-engineering
-    updated_at: 2026-11-22T10:51:35Z
+    updated_at: 2026-12-19T08:49:19Z
   sources:
     - observed_at: 2026-02-01T20:02:14Z
       relation: starred

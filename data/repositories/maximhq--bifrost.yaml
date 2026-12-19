@@ -47,19 +47,19 @@ import:
     default_branch: dev
     description: Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1647
+    forks: 1794
     homepage: https://www.getmaxim.ai/bifrost
     latest_release:
-      tag: helm-chart-v2.1.49
-      published_at: 2026-11-19T07:42:33Z
-      url: https://github.com/maximhq/bifrost/releases/tag/helm-chart-v2.1.49
+      tag: transports/v2.9.2
+      url: https://github.com/maximhq/bifrost/releases/tag/transports%2Fv2.9.2
+      published_at: 2026-12-18T14:34:56Z
     license_spdx: Apache-2.0
-    open_issues: 1676
+    open_issues: 1841
     primary_language: Go
-    pushed_at: 2026-11-22T11:51:39Z
-    stars: 9945
+    pushed_at: 2026-12-19T09:23:43Z
+    stars: 10544
     topics:
       - agent-gateway
       - ai-gateway
@@ -81,7 +81,7 @@ import:
       - model-router
       - openai-compatible
       - semantic-cache
-    updated_at: 2026-11-22T08:33:08Z
+    updated_at: 2026-12-19T08:13:20Z
   sources:
     - observed_at: 2026-07-18T10:34:09Z
       relation: starred

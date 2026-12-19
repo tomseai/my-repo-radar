@@ -1,5 +1,5 @@
 analysis:
-  analyzed_at: 2026-08-15T13:30:00.000Z
+  analyzed_at: 2026-12-19T10:19:00.232Z
   classification:
     primary_category: "agent-workspaces"
     state: confirmed
@@ -18,16 +18,15 @@ analysis:
       - build-ai-products
       - improve-developer-workflow
   evidence:
-    - { "claim": "Primary purpose for the agent-workspaces category: A local web interface for the pi coding agent that reuses pi sessions and configuration while adding project browsing, Git diffs, worktrees, and model setup.", "source_type": "repository-file", "url": "https://raw.githubusercontent.com/agegr/pi-web/432366bd510c72ce7b678a6cb1220f9cac1ed56c/README.md", "checked_at": "2026-11-28", "confidence": "high" }
-    - claim: A local browser workspace for pi sessions, files, diffs, worktrees, models, and skills.
+    - claim: Pi Web provides a local browser workspace for the pi coding agent, with desktop launchers for macOS and Windows. Users can resume existing pi sessions, review Git diffs and switch worktrees without leaving the browser.
       source_type: repository-file
-      url: https://raw.githubusercontent.com/agegr/pi-web/77e482ddf74b40b9b648e4591a67817c0fa704a1/README.md
-      checked_at: 2026-08-15
+      url: https://raw.githubusercontent.com/agegr/pi-web/db7106fb6966b18390debedbffb5ff57168ae2de/README.md
+      checked_at: 2026-12-19
       confidence: high
   state: complete
   summary:
-    one_line: A local browser workspace for pi sessions, files, diffs, worktrees, models, and skills.
-    why_useful: Pi users who prefer a browser workspace over a terminal-only interface
+    one_line: Pi Web provides a local browser workspace for the pi coding agent, with desktop launchers for macOS and Windows.
+    why_useful: Users can resume existing pi sessions, review Git diffs and switch worktrees without leaving the browser.
 curation:
   confidence: null
   evidence: []
@@ -45,21 +44,21 @@ import:
     default_branch: main
     description: Web UI for the pi coding agent
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1278
-    homepage: ""
+    forks: 1357
+    homepage: https://agegr.github.io/pi-web/
     latest_release:
-      tag: v0.18.0
-      published_at: 2026-11-20T11:44:27Z
-      url: https://github.com/agegr/pi-web/releases/tag/v0.18.0
+      tag: v0.23.0
+      url: https://github.com/agegr/pi-web/releases/tag/v0.23.0
+      published_at: 2026-12-18T12:04:40Z
     license_spdx: MIT
-    open_issues: 20
+    open_issues: 4
     primary_language: TypeScript
-    pushed_at: 2026-11-21T10:56:45Z
-    stars: 8361
+    pushed_at: 2026-12-19T06:28:58Z
+    stars: 8759
     topics: []
-    updated_at: 2026-11-22T11:36:05Z
+    updated_at: 2026-12-19T09:45:21Z
   sources:
     - observed_at: 2026-08-09T19:11:18Z
       relation: starred

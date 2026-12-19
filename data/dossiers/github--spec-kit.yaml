@@ -11,12 +11,14 @@ classification:
   primary_category: "agent-workflows"
   topics:
     - ai-agents
+    - agent-skills
     - coding-agents
     - spec-driven-development
     - task-planning
     - documentation
     - developer-productivity
   ecosystems:
+    - cline
     - claude-code
     - codex
     - github-copilot
@@ -65,8 +67,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.4.3
-  latest_release_at: 2026-11-19
+  latest_release: v1.5.1
+  latest_release_at: 2026-12-15
 
 strengths:
   - Makes requirements, planning, task breakdown, and implementation explicit stages for coding agents
@@ -83,9 +85,10 @@ sources:
   - https://raw.githubusercontent.com/github/spec-kit/a4d571229e164e440f8950cac034607bae7b7518/docs/integrations/codex.md
   - https://raw.githubusercontent.com/github/spec-kit/a4d571229e164e440f8950cac034607bae7b7518/docs/integrations/cursor-agent.md
   - https://raw.githubusercontent.com/github/spec-kit/a4d571229e164e440f8950cac034607bae7b7518/README.md
+  - https://raw.githubusercontent.com/github/spec-kit/a4d571229e164e440f8950cac034607bae7b7518/docs/integrations/cline.md
   - https://raw.githubusercontent.com/github/spec-kit/a4d571229e164e440f8950cac034607bae7b7518/docs/installation.md
   - https://raw.githubusercontent.com/github/spec-kit/a4d571229e164e440f8950cac034607bae7b7518/docs/integrations/cli.md
   - https://raw.githubusercontent.com/github/spec-kit/a4d571229e164e440f8950cac034607bae7b7518/pyproject.toml
   - https://raw.githubusercontent.com/github/spec-kit/a4d571229e164e440f8950cac034607bae7b7518/LICENSE
   - https://github.com/github/spec-kit/releases.atom
-  - https://github.com/github/spec-kit/releases/tag/v1.4.3
+  - https://github.com/github/spec-kit/releases/tag/v1.5.1

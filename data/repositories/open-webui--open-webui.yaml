@@ -45,19 +45,19 @@ import:
     default_branch: main
     description: User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 23108
+    forks: 23402
     homepage: https://openwebui.com
     latest_release:
-      tag: v0.13.4
-      published_at: 2026-11-17T14:46:26Z
-      url: https://github.com/open-webui/open-webui/releases/tag/v0.13.4
+      tag: v0.14.3
+      url: https://github.com/open-webui/open-webui/releases/tag/v0.14.3
+      published_at: 2026-12-18T17:17:32Z
     license_spdx: NOASSERTION
-    open_issues: 281
+    open_issues: 188
     primary_language: Svelte
-    pushed_at: 2026-11-22T11:56:34Z
-    stars: 159254
+    pushed_at: 2026-12-19T01:53:53Z
+    stars: 161475
     topics:
       - ai
       - llm
@@ -74,7 +74,7 @@ import:
       - self-hosted
       - ui
       - webui
-    updated_at: 2026-11-22T12:07:02Z
+    updated_at: 2026-12-19T10:00:02Z
   sources:
     - observed_at: 2025-04-08T10:54:09Z
       relation: starred

@@ -10,11 +10,15 @@ classification:
   primary_category: "llm-observability"
   topics:
     - ai-agents
+    - tracing
+    - mcp
     - llms
     - observability
     - evaluation
     - self-hosted
-  ecosystems: []
+  ecosystems:
+    - langchain
+    - vercel-ai-sdk
 project:
   name: Laminar
   kind: application
@@ -59,8 +63,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v0.3.4
-  latest_release_at: 2026-11-10
+  latest_release: v0.3.6
+  latest_release_at: 2026-12-13
 strengths:
   - Unifies tracing, evaluation, alerting, datasets, and debugging for agent operations
   - Offers direct TypeScript and Python instrumentation alongside browser-based investigation
@@ -75,4 +79,4 @@ sources:
   - https://raw.githubusercontent.com/lmnr-ai/lmnr/dc5f238c06f9f35caf07a2b4b17d5ce05fdef8bc/LICENSE.md
   - https://raw.githubusercontent.com/lmnr-ai/lmnr/dc5f238c06f9f35caf07a2b4b17d5ce05fdef8bc/docker-compose.yml
   - https://github.com/lmnr-ai/lmnr/releases.atom
-  - https://github.com/lmnr-ai/lmnr/releases/tag/v0.3.4
+  - https://github.com/lmnr-ai/lmnr/releases/tag/v0.3.6

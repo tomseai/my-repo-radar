@@ -10,8 +10,11 @@ classification:
   primary_category: "productivity-and-content"
   topics:
     - llms
+    - agent-skills
     - developer-productivity
   ecosystems:
+    - codex
+    - pi
     - claude-code
 project:
   name: humanizer
@@ -37,8 +40,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v4.0.0
-  latest_release_at: 2026-11-10
+  latest_release: v5.0.0
+  latest_release_at: 2026-12-13
 strengths: [ Supports voice samples and preserves non-prose file content ]
 caveats: [ Requires a compatible language-model agent, Does not aim to evade AI detectors and output may still be flagged ]
 sources:
@@ -47,3 +50,4 @@ sources:
   - https://raw.githubusercontent.com/blader/humanizer/a32f24407364c74c812b43c15926d638bee1e072/package.json
   - https://raw.githubusercontent.com/blader/humanizer/a32f24407364c74c812b43c15926d638bee1e072/CHANGELOG.md
   - https://github.com/blader/humanizer/releases.atom
+  - https://github.com/blader/humanizer/releases/tag/v5.0.0

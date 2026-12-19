@@ -41,19 +41,19 @@ import:
     default_branch: master
     description: One memory for every agent you'll ever use. Hippo writes what you teach a coding agent into a store in your repo, and your other agents read that same store.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 46
+    forks: 47
     homepage: https://hippo-memory.com
     latest_release:
-      tag: v3.14.0
-      published_at: 2026-11-22T03:42:47Z
-      url: https://github.com/kitfunso/hippo-memory/releases/tag/v3.14.0
+      tag: v3.25.1
+      url: https://github.com/kitfunso/hippo-memory/releases/tag/v3.25.1
+      published_at: 2026-12-15T00:02:48Z
     license_spdx: MIT
-    open_issues: 13
+    open_issues: 6
     primary_language: TypeScript
-    pushed_at: 2026-11-22T08:54:12Z
-    stars: 794
+    pushed_at: 2026-12-17T10:21:25Z
+    stars: 809
     topics:
       - agent-memory
       - ai-agents
@@ -75,7 +75,7 @@ import:
       - openclaw
       - opencode
       - persistent-memory
-    updated_at: 2026-11-20T22:30:09Z
+    updated_at: 2026-12-16T05:42:07Z
   sources:
     - observed_at: 2026-07-19T18:25:20Z
       relation: starred

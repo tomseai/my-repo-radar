@@ -50,16 +50,16 @@ import:
     default_branch: main
     description: The Open Standard for Generative UI
     disabled: false
-    fetched_at: 2026-12-12T09:05:32.297Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1772
+    forks: 1630
     homepage: https://www.openui.com
     latest_release: null
     license_spdx: MIT
-    open_issues: 248
+    open_issues: 293
     primary_language: TypeScript
-    pushed_at: 2026-12-11T11:42:51Z
-    stars: 22895
+    pushed_at: 2026-12-19T10:08:39Z
+    stars: 24496
     topics:
       - ag-ui
       - agent
@@ -71,13 +71,13 @@ import:
       - llm
       - mastra
       - react
-    updated_at: 2026-12-12T09:04:54Z
+    updated_at: 2026-12-19T09:52:23Z
   sources:
     - observed_at: 2026-12-02T23:04:37Z
       relation: starred
       source_id: github:user:tomseai:stars
       source_url: https://github.com/tomseai?tab=stars
-  state: imported
+  state: refreshed
 repository:
   aliases: []
   github_node_id: R_kgDONXs8_A

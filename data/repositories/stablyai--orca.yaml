@@ -47,20 +47,21 @@ import:
     default_branch: main
     description: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 8458
+    forks: 12651
     homepage: https://orca.dev
     latest_release:
-      tag: v1.4.269
-      published_at: 2026-11-21T17:57:28Z
-      url: https://github.com/stablyai/orca/releases/tag/v1.4.269
+      tag: v1.4.314
+      url: https://github.com/stablyai/orca/releases/tag/v1.4.314
+      published_at: 2026-12-18T14:55:40Z
     license_spdx: MIT
-    open_issues: 8954
+    open_issues: 14576
     primary_language: TypeScript
-    pushed_at: 2026-11-22T12:02:54Z
-    stars: 132463
+    pushed_at: 2026-12-19T10:09:22Z
+    stars: 195400
     topics:
+      - ade
       - agent-ide
       - ai-agents
       - automation
@@ -71,7 +72,6 @@ import:
       - grok-bot
       - hermes-agent
       - mobile-app
-      - muse
       - openclaw
       - opencode
       - orchestration
@@ -81,7 +81,7 @@ import:
       - terminal
       - worktrees
       - yc-backed
-    updated_at: 2026-11-22T12:04:35Z
+    updated_at: 2026-12-19T10:09:20Z
   sources:
     - observed_at: 2026-06-13T16:47:43Z
       relation: starred

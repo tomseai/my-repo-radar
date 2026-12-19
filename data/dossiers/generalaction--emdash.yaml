@@ -10,6 +10,9 @@ classification:
   primary_category: "agent-workspaces"
   topics:
     - ai-agents
+    - local-first
+    - code-review
+    - pull-requests
     - coding-agents
     - parallel-agents
     - agent-development-environments
@@ -43,7 +46,7 @@ usage:
   installation:
     - Homebrew cask
     - macOS disk image
-    - Windows installer or portable executable
+    - Windows installer
     - Linux AppImage, DEB, or RPM
   setup: moderate
 technology:
@@ -61,8 +64,8 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.2.13
-  latest_release_at: 2026-11-19
+  latest_release: v1.2.19
+  latest_release_at: 2026-12-10
 strengths:
   - Keeps concurrent agent work isolated with Git worktrees
   - Consolidates task intake, review, pull requests, and CI status in a desktop workflow
@@ -79,4 +82,4 @@ sources:
   - https://raw.githubusercontent.com/generalaction/emdash/ae7df31237e3d615a357469800ff6d158dfd11cd/CONTRIBUTING.md
   - https://raw.githubusercontent.com/generalaction/emdash/ae7df31237e3d615a357469800ff6d158dfd11cd/apps/emdash-desktop/package.json
   - https://github.com/generalaction/emdash/releases.atom
-  - https://github.com/generalaction/emdash/releases/tag/v1.2.13
+  - https://github.com/generalaction/emdash/releases/tag/v1.2.19

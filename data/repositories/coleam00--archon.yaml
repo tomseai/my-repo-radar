@@ -42,19 +42,19 @@ import:
     default_branch: dev
     description: The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 3542
+    forks: 3545
     homepage: https://archon.diy
     latest_release:
-      tag: v0.14.0
-      published_at: 2026-11-07T08:57:08Z
-      url: https://github.com/coleam00/Archon/releases/tag/v0.14.0
+      tag: v0.20.2
+      url: https://github.com/coleam00/Archon/releases/tag/v0.20.2
+      published_at: 2026-12-19T06:24:32Z
     license_spdx: MIT
-    open_issues: 215
+    open_issues: 290
     primary_language: TypeScript
-    pushed_at: 2026-11-22T11:54:54Z
-    stars: 23980
+    pushed_at: 2026-12-19T06:38:19Z
+    stars: 24155
     topics:
       - ai
       - automation
@@ -66,7 +66,7 @@ import:
       - typescript
       - workflow-engine
       - yaml
-    updated_at: 2026-11-22T08:46:08Z
+    updated_at: 2026-12-19T08:57:45Z
   sources:
     - observed_at: 2026-04-23T16:40:56Z
       relation: starred

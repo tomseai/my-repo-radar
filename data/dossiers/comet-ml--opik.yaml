@@ -13,11 +13,12 @@ classification:
     - llms
     - observability
     - tracing
+    - mcp
     - evaluation
     - token-usage
     - self-hosted
     - open-source
-  ecosystems: []
+  ecosystems: [claude-code, cursor, langchain, langgraph, ollama, vercel-ai-sdk]
 project:
   name: opik
   kind: application
@@ -39,6 +40,8 @@ usage:
     - web
     - sdk
     - api
+    - agent-integration
+    - cli
   installation:
     - Comet-hosted service
     - Docker Compose self-hosting
@@ -61,14 +64,14 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: 2.2.152
-  latest_release_at: 2026-11-20
+  latest_release: 2.5.7
+  latest_release_at: 2026-12-18
 strengths:
   - Combines tracing, evaluation, testing, and production monitoring in one platform
   - Supports self-hosting as well as a hosted service
   - Provides Python and TypeScript SDKs alongside the web interface and REST API
 caveats:
-  - The feed contains many build-suffixed versions; 2.2.152 is a separately verified stable project release
+  - The feed includes build-suffixed tags alongside stable releases. The selected version excludes those builds.
   - Self-hosted production deployments require Docker or Kubernetes infrastructure
   - LLM-as-a-judge evaluation and optimization can depend on the model providers selected by the user
 sources:
@@ -77,4 +80,4 @@ sources:
   - https://raw.githubusercontent.com/comet-ml/opik/02a29b86abd630e99edb248a2c2b39659170668e/CONTRIBUTING.md
   - https://raw.githubusercontent.com/comet-ml/opik/02a29b86abd630e99edb248a2c2b39659170668e/apps/opik-frontend/package.json
   - https://github.com/comet-ml/opik/releases.atom
-  - https://github.com/comet-ml/opik/releases/tag/2.2.152
+  - https://github.com/comet-ml/opik/releases/tag/2.5.7

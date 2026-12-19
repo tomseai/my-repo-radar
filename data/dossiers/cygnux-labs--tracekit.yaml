@@ -10,6 +10,7 @@ classification:
   primary_category: security-and-safety
   topics:
     - agent-governance
+    - mcp
     - policy-enforcement
     - tracing
     - security
@@ -17,6 +18,15 @@ classification:
   ecosystems:
     - claude-code
     - codex
+    - langchain
+    - langgraph
+    - cursor
+    - gemini-cli
+    - opencode
+    - cline
+    - github-copilot
+    - hermes-agent
+    - vercel-ai-sdk
 project:
   name: Tracekit
   kind: application
@@ -26,9 +36,10 @@ project:
 key_features:
   - Review coding-agent sessions
   - Request approval for flagged calls
-  - Verify signed records offline
+  - Verify signed records offline with the CLI or browser verifier
 usage:
   interfaces:
+    - web
     - cli
     - agent-integration
     - sdk
@@ -38,6 +49,7 @@ usage:
 technology:
   languages:
     - Python
+    - TypeScript
   notable_components:
     - Signed audit log
 license:
@@ -52,6 +64,7 @@ status:
 strengths:
   - Independent witnesses can cosign the append-only record.
 caveats:
+  - Claude Code, LangChain, LangGraph and MCP are stable integrations. Codex, Cursor, Gemini CLI, OpenCode, Cline, GitHub Copilot CLI, Hermes Agent, the Vercel AI SDK and the TypeScript SDK are experimental.
   - Reviewing historical sessions is distinct from enforcing policy on live calls. Witness-backed checks require a witness.
 sources:
   - https://raw.githubusercontent.com/Cygnux-Labs/Tracekit/6aee805b50ac01ecbfbf7ee959ad44cde5c55856/README.md

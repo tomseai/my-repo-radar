@@ -43,23 +43,23 @@ import:
     default_branch: main
     description: An AI-powered research assistant that performs iterative, deep research on any topic by combining search engines, web scraping, and large language models.  The goal of this repo is to provide the simplest implementation of a deep research agent - e.g. an agent that can refine its research direction overtime and deep dive into a topic.
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 2009
+    forks: 2011
     homepage: ""
     latest_release: null
     license_spdx: MIT
     open_issues: 93
     primary_language: TypeScript
     pushed_at: 2026-04-11T23:58:25Z
-    stars: 19912
+    stars: 19997
     topics:
       - agent
       - ai
       - gpt
       - o3-mini
       - research
-    updated_at: 2026-11-22T09:43:15Z
+    updated_at: 2026-12-19T05:26:47Z
   sources:
     - observed_at: 2025-02-26T12:32:02Z
       relation: starred

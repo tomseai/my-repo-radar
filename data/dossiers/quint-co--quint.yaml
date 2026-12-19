@@ -1,0 +1,64 @@
+schema_version: 3
+repository_id: github:quint-co/quint
+research:
+  state: complete
+  source_commit: 77d444b0a5f8a42079ada40359761dc81765d19f
+  bundle_collected_at: 2026-12-19T10:05:36.676Z
+  researched_at: 2026-12-19T10:07:12.820Z
+  confidence: high
+classification:
+  primary_category: developer-tooling
+  topics:
+    - formal-verification
+    - testing
+    - agent-skills
+    - debugging
+  ecosystems:
+    - claude-code
+project:
+  name: Quint
+  kind: language
+  summary: An executable specification language based on the Temporal Logic of Actions for modeling distributed systems and checking design properties before implementation.
+  best_for:
+    - Engineers exploring possible behaviors of distributed protocols and databases
+key_features:
+  - Type-check executable specifications
+  - Check system properties and test implementations against specifications
+  - Install skills for writing, modeling and verifying Quint specifications
+usage:
+  interfaces:
+    - cli
+    - ide
+    - agent-integration
+  installation:
+    - Install @informalsystems/quint through npm
+  setup: moderate
+technology:
+  languages:
+    - TypeScript
+    - Rust
+  notable_components:
+    - Temporal Logic of Actions
+    - Node.js
+    - VS Code
+license:
+  spdx: Apache-2.0
+  name: Apache License 2.0
+  notes: null
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v0.35.0
+  latest_release_at: 2026-11-27
+strengths:
+  - The language and editor tooling let developers investigate design assumptions before committing to an implementation.
+caveats:
+  - Model checking requires JDK 21 or newer. Checking the specification alone does not prove the implementation follows it.
+sources:
+  - https://raw.githubusercontent.com/quint-co/quint/77d444b0a5f8a42079ada40359761dc81765d19f/quint/README.md
+  - https://raw.githubusercontent.com/quint-co/quint/77d444b0a5f8a42079ada40359761dc81765d19f/docs/content/docs/getting-started.mdx
+  - https://raw.githubusercontent.com/quint-co/quint/77d444b0a5f8a42079ada40359761dc81765d19f/quint/package.json
+  - https://raw.githubusercontent.com/quint-co/quint/77d444b0a5f8a42079ada40359761dc81765d19f/evaluator/Cargo.toml
+  - https://raw.githubusercontent.com/quint-co/quint/77d444b0a5f8a42079ada40359761dc81765d19f/LICENSE
+  - https://github.com/quint-co/quint/releases.atom
+  - https://github.com/quint-co/quint/releases/tag/v0.35.0

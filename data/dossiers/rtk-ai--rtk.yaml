@@ -18,6 +18,14 @@ classification:
   ecosystems:
     - claude-code
     - codex
+    - github-copilot
+    - cursor
+    - gemini-cli
+    - opencode
+    - openclaw
+    - pi
+    - hermes-agent
+    - cline
 project:
   name: RTK
   kind: application
@@ -59,15 +67,15 @@ license:
 status:
   lifecycle: active
   archived: false
-  latest_release: v1.2.1
-  latest_release_at: 2026-11-19
+  latest_release: v1.4.0
+  latest_release_at: 2026-12-16
 strengths:
   - Reduces command-output noise at the command boundary while preserving an explicit path to full failure output
   - Covers a broad set of everyday development commands and several coding-assistant integration styles
   - Provides local tracking and configuration rather than requiring a hosted optimization service
 caveats:
-  - GitHub identifies v1.2.1 as the latest stable release. The retained feed also includes development prereleases and the default-branch manifest uses a separate version number.
-  - Automatic rewriting applies only to the integration tier supported by each agent; instruction-file integrations such as Codex depend on the model following the generated instructions
+  - The feed includes development prereleases and a moving latest tag alongside stable releases.
+  - Codex and Claude Code use hooks. Rules-file integrations such as Cline rely on the model following the generated instructions.
   - Hooks operate on shell commands, so built-in assistant tools such as Claude Code Read, Grep, and Glob bypass the automatic rewrite path
   - Another unrelated project uses the rtk crate name; the documentation recommends an explicit Git-based Cargo installation to avoid installing the wrong tool
   - Telemetry is disabled by default and requires opt-in, but users who enable it should review the documented aggregate usage fields and retention behavior
@@ -77,7 +85,7 @@ sources:
   - https://raw.githubusercontent.com/rtk-ai/rtk/b8cb15167268b7a27519b84f79e53c4cb742bafe/Cargo.toml
   - https://raw.githubusercontent.com/rtk-ai/rtk/b8cb15167268b7a27519b84f79e53c4cb742bafe/LICENSE
   - https://github.com/rtk-ai/rtk/releases.atom
-  - https://github.com/rtk-ai/rtk/releases/tag/v1.2.1
   - https://raw.githubusercontent.com/rtk-ai/rtk/b8cb15167268b7a27519b84f79e53c4cb742bafe/docs/guide/getting-started/configuration.md
   - https://raw.githubusercontent.com/rtk-ai/rtk/b8cb15167268b7a27519b84f79e53c4cb742bafe/docs/guide/proxy/configuration.md
   - https://raw.githubusercontent.com/rtk-ai/rtk/b8cb15167268b7a27519b84f79e53c4cb742bafe/CHANGELOG.md
+  - https://github.com/rtk-ai/rtk/releases/tag/v1.4.0

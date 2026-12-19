@@ -39,24 +39,24 @@ import:
     default_branch: main
     description: Beads - A memory upgrade for your coding agent
     disabled: false
-    fetched_at: 2026-11-22T12:07:00.148Z
+    fetched_at: 2026-12-19T10:09:28.681Z
     fork: false
-    forks: 1951
+    forks: 2001
     homepage: https://beads.gascity.com
     latest_release:
-      tag: v1.3.4
-      published_at: 2026-11-04T09:22:51Z
-      url: https://github.com/gastownhall/beads/releases/tag/v1.3.4
+      tag: v1.4.0
+      url: https://github.com/gastownhall/beads/releases/tag/v1.4.0
+      published_at: 2026-12-10T20:14:03Z
     license_spdx: MIT
-    open_issues: 1789
+    open_issues: 1903
     primary_language: Go
-    pushed_at: 2026-11-22T00:03:07Z
-    stars: 28915
+    pushed_at: 2026-12-19T01:37:20Z
+    stars: 29720
     topics:
       - agents
       - claude-code
       - coding
-    updated_at: 2026-11-22T11:27:26Z
+    updated_at: 2026-12-19T07:38:07Z
   sources:
     - observed_at: 2026-02-12T15:55:46Z
       relation: starred
