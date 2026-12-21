@@ -6609,14 +6609,14 @@
       "text": "headroomlabs-ai headroom headroom framework a local-first context-compression system for llm applications and coding agents, offering python and typescript libraries, a local proxy, agent wrappers, mcp tools, and reversible retrieval of compressed originals. coding-agent users who need to reduce tool-output and context size application teams that want compression without rewriting their llm integration context-and-memory ai-agents llms context-engineering token-usage agent-memory mcp local-first langchain langgraph claude-code codex opencode github-copilot cursor cline openclaw langchain langgraph claude code codex opencode github copilot cursor cline openclaw build-ai-products improve-developer-workflow python typescript routes json, code, prose, images, and other inputs to content-aware compressors exposes python and typescript library integration paths runs as a local openai-compatible proxy for no-code client changes wraps several coding-agent clis and configures a local mcp server stores originals for on-demand retrieval through reversible ccr compression provides shared cross-agent memory and a session-learning workflow cli agent-integration sdk api uv tool install headroom-ai[all] pip install headroom-ai[all] npm install headroom-ai python typescript rust model context protocol tree-sitter onnx runtime apache-2.0 apache license 2.0 multiple integration modes let an existing app or coding agent adopt compression incrementally local proxy and retrieval design keep compressed originals available on demand content-aware routing covers structured data, source code, and prose rather than applying one generic transform optional features have substantial dependency and platform considerations, including a rust build fallback and selected native assets the npm sdk sends messages to a separately installed python proxy; the headroom cli is supplied by the python package, which requires python 3.11 or later compress tool outputs, logs, files, and rag chunks before they reach the llm. 20% fewer tokens for coding agents, 60-95% fewer tokens for json, same answers. library, proxy, mcp server. agent ai anthropic claude-code compression context-engineering context-window cursor fastapi langchain llm mcp openai prompt-engineering proxy python rag token-optimization tokens typescript"
     },
     {
-      "id": "github:hegeldev/hegel-typescript",
-      "name": "Hegel for TypeScript",
+      "id": "github:hegeldev/hegel",
+      "name": "Hegel",
       "owner": "hegeldev",
-      "url": "https://github.com/hegeldev/hegel-typescript",
+      "url": "https://github.com/hegeldev/hegel",
       "category": "testing-and-quality",
       "topics": [
         "testing",
-        "reference"
+        "debugging"
       ],
       "ecosystems": [],
       "interfaces": [
@@ -6624,17 +6624,30 @@
       ],
       "kind": "library",
       "languages": [
-        "TypeScript"
+        "Rust",
+        "TypeScript",
+        "Python",
+        "Go",
+        "Java",
+        "C++",
+        "C#",
+        "F#",
+        "OCaml"
       ],
       "technologies": [
-        "typescript"
+        "rust",
+        "typescript",
+        "python",
+        "go",
+        "java",
+        "csharp"
       ],
       "license": "MIT",
-      "lifecycle": "deprecated",
+      "lifecycle": "active",
       "archived": false,
-      "confidence": "medium",
-      "stars": 83,
-      "text": "hegeldev hegel-typescript hegel for typescript library the former home of hegel for typescript, a property-based testing library now maintained in the hegel monorepo. finding the typescript library for testing properties with generated inputs testing-and-quality testing reference test-software typescript the library supplies composable generators for test inputs failing examples are shrunk and can be replayed stateful tests can exercise generated operation sequences the starred repository indexes the new source location and historical tags sdk npm development dependency typescript libhegel webassembly browser backend mit mit license the move preserves the npm package name and gives existing users a direct link to the active source counterexample shrinking and replay help reproduce failures active development and new package releases are in the destination monorepo the newest tag retained here is the historical v0.4.10 property-based testing for typescript, built on hypothesis"
+      "confidence": "high",
+      "stars": 172,
+      "text": "hegeldev hegel hegel library a family of property-based testing libraries that share a rust engine to generate inputs and shrink failing cases across multiple languages. developers checking invariants across inputs they would not normally write by hand teams adopting property-based tests in several language ecosystems testing-and-quality testing debugging test-software rust typescript python go java csharp composes generators, for example to test a sorting function on arrays of integers shrinks failing inputs to help isolate the cause of an assertion failure exposes the shared engine through a c abi and language-specific libraries runs typescript tests with native bindings on node, bun and deno or webassembly in browsers sdk npm install --save-dev @hegeldev/hegel for typescript install hegeltest from pypi for python or crates.io for rust rust typescript python go java c++ c# f# ocaml libhegel c abi webassembly mit mit license developers can start with a language package without building the engine from source the typescript library works inside existing test runners such as vitest hegel is in beta and may introduce breaking changes the release shown is for the shared engine. language packages have independent versions. browser tests and shrinking run on the main thread without persistent storage of examples"
     },
     {
       "id": "github:herdrdev/herdr",

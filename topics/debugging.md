@@ -2,7 +2,7 @@
 
 # Debugging
 
-[Back to the main catalog](../README.md) | **11 repositories**
+[Back to the main catalog](../README.md) | **12 repositories**
 
 ## Primary categories represented
 
@@ -11,7 +11,7 @@
 - [Coding Agents](../categories/coding-agents.md) (2)
 - [Developer Tooling](../categories/developer-tooling.md) (2)
 - [Learning and Reference](../categories/learning-and-reference.md) (1)
-- [Testing and Quality](../categories/testing-and-quality.md) (2)
+- [Testing and Quality](../categories/testing-and-quality.md) (3)
 
 <a id="repo-can1357--oh-my-pi"></a>
 
@@ -104,6 +104,29 @@ A hands-on beginner course for GitHub Copilot CLI that uses a Python book collec
   - Eight progressive chapters from installation through complete feature workflows
   - Runnable terminal examples and assignments in every chapter
   - A single Python book collection application used throughout the learning path
+
+<a id="repo-hegeldev--hegel"></a>
+
+## [Hegel](https://github.com/hegeldev/hegel)
+
+A family of property-based testing libraries that share a Rust engine to generate inputs and shrink failing cases across multiple languages.
+
+- **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-hegeldev--hegel)
+- **Topics:** [Testing](../topics/testing.md#repo-hegeldev--hegel) | [Debugging](../topics/debugging.md#repo-hegeldev--hegel)
+- **Kind:** Library
+- **Interfaces:** SDK
+- **Ecosystems:** None established
+- **Best for:** Developers checking invariants across inputs they would not normally write by hand; Teams adopting property-based tests in several language ecosystems
+- **Languages:** Rust, TypeScript, Python, Go, Java, C++, C#, F#, OCaml
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 172
+
+**Key features**
+
+  - Composes generators, for example to test a sorting function on arrays of integers
+  - Shrinks failing inputs to help isolate the cause of an assertion failure
+  - Exposes the shared engine through a C ABI and language-specific libraries
 
 <a id="repo-mattpocock--skills"></a>
 

@@ -1,0 +1,68 @@
+schema_version: 3
+repository_id: github:hegeldev/hegel
+research:
+  state: complete
+  source_commit: d3a78cb7d2339888c7e6e9fd1d6ce68dbf784ccf
+  bundle_collected_at: 2026-12-21T17:11:30.470Z
+  researched_at: 2026-12-21T17:12:28.528Z
+  confidence: high
+classification:
+  ecosystems: []
+  primary_category: testing-and-quality
+  topics:
+    - testing
+    - debugging
+project:
+  name: Hegel
+  kind: library
+  summary: A family of property-based testing libraries that share a Rust engine to generate inputs and shrink failing cases across multiple languages.
+  best_for:
+    - Developers checking invariants across inputs they would not normally write by hand
+    - Teams adopting property-based tests in several language ecosystems
+key_features:
+  - Composes generators, for example to test a sorting function on arrays of integers
+  - Shrinks failing inputs to help isolate the cause of an assertion failure
+  - Exposes the shared engine through a C ABI and language-specific libraries
+  - Runs TypeScript tests with native bindings on Node, Bun and Deno or WebAssembly in browsers
+usage:
+  interfaces: [sdk]
+  installation:
+    - npm install --save-dev @hegeldev/hegel for TypeScript
+    - Install hegeltest from PyPI for Python or crates.io for Rust
+  setup: low
+technology:
+  languages:
+    - Rust
+    - TypeScript
+    - Python
+    - Go
+    - Java
+    - C++
+    - C#
+    - F#
+    - OCaml
+  notable_components: [libhegel, C ABI, WebAssembly]
+license:
+  spdx: MIT
+  name: MIT License
+  notes: The repository and the hegeltest-c crate declare MIT licensing.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: libhegel/0.53.8
+  latest_release_at: 2026-12-19
+strengths:
+  - Developers can start with a language package without building the engine from source
+  - The TypeScript library works inside existing test runners such as Vitest
+caveats:
+  - Hegel is in beta and may introduce breaking changes
+  - The release shown is for the shared engine. Language packages have independent versions.
+  - Browser tests and shrinking run on the main thread without persistent storage of examples
+sources:
+  - https://raw.githubusercontent.com/hegeldev/hegel/d3a78cb7d2339888c7e6e9fd1d6ce68dbf784ccf/README.md
+  - https://raw.githubusercontent.com/hegeldev/hegel/d3a78cb7d2339888c7e6e9fd1d6ce68dbf784ccf/LICENSE
+  - https://raw.githubusercontent.com/hegeldev/hegel/d3a78cb7d2339888c7e6e9fd1d6ce68dbf784ccf/Cargo.toml
+  - https://raw.githubusercontent.com/hegeldev/hegel/d3a78cb7d2339888c7e6e9fd1d6ce68dbf784ccf/libhegel/Cargo.toml
+  - https://raw.githubusercontent.com/hegeldev/hegel/d3a78cb7d2339888c7e6e9fd1d6ce68dbf784ccf/frontends/typescript/README.md
+  - https://raw.githubusercontent.com/hegeldev/hegel/d3a78cb7d2339888c7e6e9fd1d6ce68dbf784ccf/frontends/go/go.mod
+  - https://github.com/hegeldev/hegel/releases/tag/libhegel/0.53.8

@@ -2,13 +2,12 @@
 
 # Reference
 
-[Back to the main catalog](../README.md) | **49 repositories**
+[Back to the main catalog](../README.md) | **48 repositories**
 
 ## Primary categories represented
 
 - [Agent Workflows](../categories/agent-workflows.md) (1)
 - [Learning and Reference](../categories/learning-and-reference.md) (47)
-- [Testing and Quality](../categories/testing-and-quality.md) (1)
 
 <a id="repo-ai-collection--ai-collection"></a>
 
@@ -515,29 +514,6 @@ A curated directory of research, code, tools, courses, data sources, and trading
   - Sections for AI agents, LLMs, papers, courses, books, and articles
   - Research and strategy listings for time series, portfolio management, high-frequency trading, and arbitrage
   - Links to traditional-market and cryptocurrency data sources
-
-<a id="repo-hegeldev--hegel-typescript"></a>
-
-## [Hegel for TypeScript](https://github.com/hegeldev/hegel-typescript)
-
-The former home of Hegel for TypeScript, a property-based testing library now maintained in the Hegel monorepo.
-
-- **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-hegeldev--hegel-typescript)
-- **Topics:** [Testing](../topics/testing.md#repo-hegeldev--hegel-typescript) | [Reference](../topics/reference.md#repo-hegeldev--hegel-typescript)
-- **Kind:** Library
-- **Interfaces:** SDK
-- **Ecosystems:** None established
-- **Best for:** Finding the TypeScript library for testing properties with generated inputs
-- **Languages:** TypeScript
-- **License:** MIT
-- **Lifecycle:** Deprecated
-- **GitHub stars:** 83
-
-**Key features**
-
-  - The library supplies composable generators for test inputs
-  - Failing examples are shrunk and can be replayed
-  - Stateful tests can exercise generated operation sequences
 
 <a id="repo-humanlayer--12-factor-agents"></a>
 

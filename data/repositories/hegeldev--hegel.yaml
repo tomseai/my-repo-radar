@@ -1,0 +1,66 @@
+analysis:
+  analyzed_at: 2026-12-21T17:12:28.528Z
+  classification:
+    primary_category: testing-and-quality
+    state: confirmed
+    technologies: [rust, typescript, python, go, java, csharp]
+    topics: [testing, debugging]
+    use_cases: [test-software]
+  evidence:
+    - claim: Hegel provides language-specific property testing libraries backed by the same libhegel engine.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/hegeldev/hegel/d3a78cb7d2339888c7e6e9fd1d6ce68dbf784ccf/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: The TypeScript package supports composed input generators and shrinking, using WebAssembly in browsers.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/hegeldev/hegel/d3a78cb7d2339888c7e6e9fd1d6ce68dbf784ccf/frontends/typescript/README.md
+      checked_at: 2026-12-21
+      confidence: high
+  state: complete
+  summary:
+    one_line: A family of property-based testing libraries that share a Rust engine to generate inputs and shrink failing cases across multiple languages.
+    why_useful: Small counterexamples help developers isolate the input that breaks an invariant.
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: "uncurated"
+  strengths: []
+  verdict: null
+id: "github:hegeldev/hegel"
+import:
+  github_snapshot:
+    archived: false
+    created_at: "2026-10-19T11:46:52Z"
+    default_branch: "main"
+    description: null
+    disabled: false
+    fetched_at: "2026-12-21T17:10:54.625Z"
+    fork: false
+    forks: 18
+    homepage: "https://hegel.dev/"
+    latest_release: null
+    license_spdx: "MIT"
+    open_issues: 38
+    primary_language: "Rust"
+    pushed_at: "2026-12-21T16:55:21Z"
+    stars: 172
+    topics: []
+    updated_at: "2026-12-21T17:10:16Z"
+  sources:
+    - observed_at: "2026-12-21T17:10:16Z"
+      relation: "starred"
+      source_id: "github:user:tomseai:stars"
+      source_url: "https://github.com/tomseai?tab=stars"
+  state: "imported"
+repository:
+  aliases: []
+  github_node_id: "R_kgDOVPfr_g"
+  host: "github.com"
+  name: "hegel"
+  owner: "hegeldev"
+  url: "https://github.com/hegeldev/hegel"
+version: 1

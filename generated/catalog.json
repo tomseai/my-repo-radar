@@ -12,8 +12,8 @@
       "needs-review": 3
     },
     "confidence": {
-      "high": 355,
-      "medium": 99
+      "high": 356,
+      "medium": 98
     }
   },
   "repositories": [
@@ -24741,114 +24741,129 @@
       ]
     },
     {
-      "id": "github:hegeldev/hegel-typescript",
+      "id": "github:hegeldev/hegel",
       "identity": {
         "aliases": [],
-        "name": "hegel-typescript",
+        "name": "hegel",
         "owner": "hegeldev",
-        "url": "https://github.com/hegeldev/hegel-typescript"
+        "url": "https://github.com/hegeldev/hegel"
       },
       "project": {
-        "name": "Hegel for TypeScript",
+        "name": "Hegel",
         "kind": "library",
-        "summary": "The former home of Hegel for TypeScript, a property-based testing library now maintained in the Hegel monorepo.",
+        "summary": "A family of property-based testing libraries that share a Rust engine to generate inputs and shrink failing cases across multiple languages.",
         "best_for": [
-          "Finding the TypeScript library for testing properties with generated inputs"
+          "Developers checking invariants across inputs they would not normally write by hand",
+          "Teams adopting property-based tests in several language ecosystems"
         ]
       },
       "classification": {
         "ecosystems": [],
         "primary_category": "testing-and-quality",
         "technologies": [
-          "typescript"
+          "rust",
+          "typescript",
+          "python",
+          "go",
+          "java",
+          "csharp"
         ],
         "topics": [
           "testing",
-          "reference"
+          "debugging"
         ],
         "use_cases": [
           "test-software"
         ]
       },
       "key_features": [
-        "The library supplies composable generators for test inputs",
-        "Failing examples are shrunk and can be replayed",
-        "Stateful tests can exercise generated operation sequences",
-        "The starred repository indexes the new source location and historical tags"
+        "Composes generators, for example to test a sorting function on arrays of integers",
+        "Shrinks failing inputs to help isolate the cause of an assertion failure",
+        "Exposes the shared engine through a C ABI and language-specific libraries",
+        "Runs TypeScript tests with native bindings on Node, Bun and Deno or WebAssembly in browsers"
       ],
       "usage": {
         "interfaces": [
           "sdk"
         ],
         "installation": [
-          "npm development dependency"
+          "npm install --save-dev @hegeldev/hegel for TypeScript",
+          "Install hegeltest from PyPI for Python or crates.io for Rust"
         ],
         "setup": "low"
       },
       "technology": {
         "languages": [
-          "TypeScript"
+          "Rust",
+          "TypeScript",
+          "Python",
+          "Go",
+          "Java",
+          "C++",
+          "C#",
+          "F#",
+          "OCaml"
         ],
         "notable_components": [
           "libhegel",
-          "WebAssembly browser backend"
+          "C ABI",
+          "WebAssembly"
         ]
       },
       "license": {
         "spdx": "MIT",
         "name": "MIT License",
-        "notes": "MIT applies to the reviewed starred repository."
+        "notes": "The repository and the hegeltest-c crate declare MIT licensing."
       },
       "status": {
-        "lifecycle": "deprecated",
+        "lifecycle": "active",
         "archived": false,
-        "latest_release": "v0.4.10",
-        "latest_release_at": "2026-10-14"
+        "latest_release": "libhegel/0.53.8",
+        "latest_release_at": "2026-12-19"
       },
       "github": {
         "archived": false,
-        "created_at": "2026-01-14T22:21:33Z",
+        "created_at": "2026-10-19T11:46:52Z",
         "default_branch": "main",
-        "description": "Property-based testing for TypeScript, built on Hypothesis",
+        "description": null,
         "disabled": false,
-        "fetched_at": "2026-12-19T10:09:28.681Z",
+        "fetched_at": "2026-12-21T17:10:54.625Z",
         "fork": false,
-        "forks": 4,
-        "homepage": "",
-        "latest_release": {
-          "tag": "v0.4.10",
-          "published_at": "2026-10-14T15:41:00Z",
-          "url": "https://github.com/hegeldev/hegel-typescript/releases/tag/v0.4.10"
-        },
+        "forks": 18,
+        "homepage": "https://hegel.dev/",
+        "latest_release": null,
         "license_spdx": "MIT",
-        "open_issues": 7,
-        "primary_language": null,
-        "pushed_at": "2026-10-22T11:10:06Z",
-        "stars": 83,
+        "open_issues": 38,
+        "primary_language": "Rust",
+        "pushed_at": "2026-12-21T16:55:21Z",
+        "stars": 172,
         "topics": [],
-        "updated_at": "2026-12-11T21:04:46Z"
+        "updated_at": "2026-12-21T17:10:16Z"
       },
       "research": {
         "state": "complete",
-        "source_commit": "a246ed19c7155944f0c2bd170c55ae368525250b",
-        "bundle_collected_at": "2026-11-22T11:27:13.874Z",
-        "researched_at": "2026-11-22T12:18:43.417Z",
-        "confidence": "medium"
+        "source_commit": "d3a78cb7d2339888c7e6e9fd1d6ce68dbf784ccf",
+        "bundle_collected_at": "2026-12-21T17:11:30.470Z",
+        "researched_at": "2026-12-21T17:12:28.528Z",
+        "confidence": "high"
       },
       "strengths": [
-        "The move preserves the npm package name and gives existing users a direct link to the active source",
-        "Counterexample shrinking and replay help reproduce failures"
+        "Developers can start with a language package without building the engine from source",
+        "The TypeScript library works inside existing test runners such as Vitest"
       ],
       "caveats": [
-        "Active development and new package releases are in the destination monorepo",
-        "The newest tag retained here is the historical v0.4.10"
+        "Hegel is in beta and may introduce breaking changes",
+        "The release shown is for the shared engine. Language packages have independent versions.",
+        "Browser tests and shrinking run on the main thread without persistent storage of examples"
       ],
       "sources": [
-        "https://raw.githubusercontent.com/hegeldev/hegel-typescript/a246ed19c7155944f0c2bd170c55ae368525250b/README.md",
-        "https://raw.githubusercontent.com/hegeldev/hegel-typescript/a246ed19c7155944f0c2bd170c55ae368525250b/LICENSE",
-        "https://hegel.dev/typescript",
-        "https://github.com/hegeldev/hegel-typescript/releases.atom",
-        "https://github.com/hegeldev/hegel-typescript/releases/tag/v0.4.10"
+        "https://raw.githubusercontent.com/hegeldev/hegel/d3a78cb7d2339888c7e6e9fd1d6ce68dbf784ccf/README.md",
+        "https://raw.githubusercontent.com/hegeldev/hegel/d3a78cb7d2339888c7e6e9fd1d6ce68dbf784ccf/LICENSE",
+        "https://raw.githubusercontent.com/hegeldev/hegel/d3a78cb7d2339888c7e6e9fd1d6ce68dbf784ccf/Cargo.toml",
+        "https://raw.githubusercontent.com/hegeldev/hegel/d3a78cb7d2339888c7e6e9fd1d6ce68dbf784ccf/libhegel/Cargo.toml",
+        "https://raw.githubusercontent.com/hegeldev/hegel/d3a78cb7d2339888c7e6e9fd1d6ce68dbf784ccf/frontends/typescript/README.md",
+        "https://raw.githubusercontent.com/hegeldev/hegel/d3a78cb7d2339888c7e6e9fd1d6ce68dbf784ccf/frontends/go/go.mod",
+        "https://github.com/hegeldev/hegel/releases/tag/libhegel/0.53.8"
       ]
     },
     {

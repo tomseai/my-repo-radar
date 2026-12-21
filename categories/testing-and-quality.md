@@ -16,7 +16,7 @@
 - [Code Review](../topics/code-review.md) (2)
 - [Coding Agents](../topics/coding-agents.md) (2)
 - [Computer Use](../topics/computer-use.md) (1)
-- [Debugging](../topics/debugging.md) (2)
+- [Debugging](../topics/debugging.md) (3)
 - [Desktop Development](../topics/desktop-development.md) (1)
 - [Developer Productivity](../topics/developer-productivity.md) (4)
 - [Documentation](../topics/documentation.md) (2)
@@ -30,7 +30,6 @@
 - [Open Source](../topics/open-source.md) (1)
 - [Performance](../topics/performance.md) (2)
 - [Policy Enforcement](../topics/policy-enforcement.md) (1)
-- [Reference](../topics/reference.md) (1)
 - [Sandboxing](../topics/sandboxing.md) (1)
 - [Security](../topics/security.md) (1)
 - [Testing](../topics/testing.md) (12)
@@ -152,28 +151,28 @@ An end-to-end testing framework for web and mobile apps combining natural-langua
   - Replays cached, verified agent actions without calling the model when the recording still matches the app
   - Browser testing across Chromium, Firefox and WebKit, plus mobile simulators and emulators
 
-<a id="repo-hegeldev--hegel-typescript"></a>
+<a id="repo-hegeldev--hegel"></a>
 
-## [Hegel for TypeScript](https://github.com/hegeldev/hegel-typescript)
+## [Hegel](https://github.com/hegeldev/hegel)
 
-The former home of Hegel for TypeScript, a property-based testing library now maintained in the Hegel monorepo.
+A family of property-based testing libraries that share a Rust engine to generate inputs and shrink failing cases across multiple languages.
 
-- **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-hegeldev--hegel-typescript)
-- **Topics:** [Testing](../topics/testing.md#repo-hegeldev--hegel-typescript) | [Reference](../topics/reference.md#repo-hegeldev--hegel-typescript)
+- **Category:** [Testing and Quality](../categories/testing-and-quality.md#repo-hegeldev--hegel)
+- **Topics:** [Testing](../topics/testing.md#repo-hegeldev--hegel) | [Debugging](../topics/debugging.md#repo-hegeldev--hegel)
 - **Kind:** Library
 - **Interfaces:** SDK
 - **Ecosystems:** None established
-- **Best for:** Finding the TypeScript library for testing properties with generated inputs
-- **Languages:** TypeScript
+- **Best for:** Developers checking invariants across inputs they would not normally write by hand; Teams adopting property-based tests in several language ecosystems
+- **Languages:** Rust, TypeScript, Python, Go, Java, C++, C#, F#, OCaml
 - **License:** MIT
-- **Lifecycle:** Deprecated
-- **GitHub stars:** 83
+- **Lifecycle:** Active
+- **GitHub stars:** 172
 
 **Key features**
 
-  - The library supplies composable generators for test inputs
-  - Failing examples are shrunk and can be replayed
-  - Stateful tests can exercise generated operation sequences
+  - Composes generators, for example to test a sorting function on arrays of integers
+  - Shrinks failing inputs to help isolate the cause of an assertion failure
+  - Exposes the shared engine through a C ABI and language-specific libraries
 
 <a id="repo-hyhmrright--brooks-lint"></a>
 
