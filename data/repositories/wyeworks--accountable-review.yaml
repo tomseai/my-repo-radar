@@ -1,0 +1,79 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-21T15:17:52.773Z
+  classification:
+    primary_category: developer-tooling
+    state: confirmed
+    topics:
+      - code-review
+      - pull-requests
+      - agent-skills
+      - git
+      - github
+      - developer-productivity
+    technologies: []
+    use_cases:
+      - improve-developer-workflow
+      - collaborate-on-work
+  summary:
+    one_line: A Claude Code and Codex plugin that turns a pull request into an HTML reading guide, grouping changes by behavior and tracing their effects into code outside the diff.
+    why_useful: Reviewers can check the reasoning against specific lines in unchanged files
+  evidence:
+    - claim: A Claude Code and Codex plugin that turns a pull request into an HTML reading guide, grouping changes by behavior and tracing their effects into code outside the diff.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/wyeworks/accountable-review/7659fa82fde59d3402d3c03a891bc1da9ad08fcb/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: Reviewers can check the reasoning against specific lines in unchanged files
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/wyeworks/accountable-review/7659fa82fde59d3402d3c03a891bc1da9ad08fcb/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: Accountable Review release accountable-review--v1.4.1 (2026-11-19).
+      source_type: release
+      url: https://github.com/wyeworks/accountable-review/releases/tag/accountable-review--v1.4.1
+      checked_at: 2026-12-21
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:wyeworks/accountable-review
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2026-08-26T13:15:09Z
+    default_branch: main
+    description: "A Claude Code plugin to deal with comprehension debt. Turns a pull request into a published HTML review map a reviewer can read before judging the change. "
+    disabled: false
+    fetched_at: 2026-12-21T15:14:26.253Z
+    fork: false
+    forks: 1
+    homepage: null
+    latest_release: null
+    license_spdx: MIT
+    open_issues: 10
+    primary_language: HTML
+    pushed_at: 2026-11-23T16:39:14Z
+    stars: 44
+    topics: []
+    updated_at: 2026-12-21T14:10:26Z
+  sources:
+    - observed_at: 2026-12-21T14:10:26Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: R_kgDOUE78ig
+  host: github.com
+  name: accountable-review
+  owner: wyeworks
+  url: https://github.com/wyeworks/accountable-review
+version: 1

@@ -1,0 +1,70 @@
+schema_version: 3
+repository_id: github:chekrizh/Interactive-Map-Builder
+research:
+  state: complete
+  source_commit: c8b35f7db68c10fb7355014cc628207ee4f65135
+  bundle_collected_at: 2026-12-21T15:15:12.210Z
+  researched_at: 2026-12-21T15:16:13.809Z
+  confidence: high
+classification:
+  primary_category: developer-tooling
+  topics:
+    - visualization
+    - agent-skills
+    - documentation
+    - developer-productivity
+  ecosystems:
+    - claude-code
+    - codex
+project:
+  name: Interactive Map Builder
+  kind: skill-or-plugin
+  summary: >-
+    Two agent skills turn repository evidence into an offline HTML map
+    that connects architectural diagrams and request paths to source lines.
+  best_for:
+    - Onboarding developers to an unfamiliar codebase
+    - Explaining how a request moves between services and components
+key_features:
+  - Group independently running parts and their components using C4 concepts.
+  - Animate a particular scenario with an explanation at each hop.
+  - Navigate from a component to its files, code walkthrough or database tables.
+  - Validate map JSON and optionally check paths against a local checkout.
+usage:
+  interfaces:
+    - agent-integration
+    - web
+  installation:
+    - Install the plugin through the Claude Code or Codex marketplace.
+    - Add both skills with the skills CLI or copy their folders manually.
+  setup: low
+technology:
+  languages:
+    - JavaScript
+    - Python
+  notable_components:
+    - Python 3 standard library renderer
+    - Vite
+    - Embedded HTML viewer
+license:
+  spdx: MIT
+  name: MIT License
+  notes: MIT covers the project code. Lucide icons use ISC, logo sets use CC0 and Manrope uses the SIL Open Font License. Trademark rights remain separate.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v0.7.9
+  latest_release_at: "2026-12-03"
+strengths:
+  - Readers need only a browser to explore the generated file offline.
+  - A reusable viewer lets the agent focus on the system description.
+caveats:
+  - Generation requires an agent and Python 3; the viewer alone cannot analyze repositories.
+  - The optional review adds time and may use the original agent when a separate reviewer is unavailable.
+  - The optional screenshot check needs Playwright and Chromium.
+sources:
+  - https://raw.githubusercontent.com/chekrizh/Interactive-Map-Builder/c8b35f7db68c10fb7355014cc628207ee4f65135/README.md
+  - https://raw.githubusercontent.com/chekrizh/Interactive-Map-Builder/c8b35f7db68c10fb7355014cc628207ee4f65135/LICENSE
+  - https://raw.githubusercontent.com/chekrizh/Interactive-Map-Builder/c8b35f7db68c10fb7355014cc628207ee4f65135/app/package.json
+  - https://github.com/chekrizh/Interactive-Map-Builder/releases.atom
+  - https://github.com/chekrizh/Interactive-Map-Builder/releases/tag/v0.7.9

@@ -1,0 +1,102 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-21T15:16:45.922Z
+  classification:
+    primary_category: context-and-memory
+    state: confirmed
+    topics:
+      - agent-memory
+      - agent-skills
+      - search
+      - local-first
+      - multi-agent
+      - mcp
+      - automation
+      - local-models
+    technologies:
+      - python
+    use_cases:
+      - improve-developer-workflow
+      - run-personal-or-team-tools
+  summary:
+    one_line: Agent skills and hooks turn conversations into linked Markdown notes in an Obsidian vault and retrieve relevant context for later sessions.
+    why_useful: Notes remain readable and editable independently of the agent that created them
+  evidence:
+    - claim: Agent skills and hooks turn conversations into linked Markdown notes in an Obsidian vault and retrieve relevant context for later sessions.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/eugeniughelbur/obsidian-second-brain/65e5233c8365802edc1b7ac8098093b2dfc4a2f5/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: Notes remain readable and editable independently of the agent that created them
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/eugeniughelbur/obsidian-second-brain/65e5233c8365802edc1b7ac8098093b2dfc4a2f5/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: obsidian-second-brain release v0.23.0 (2026-12-19).
+      source_type: release
+      url: https://github.com/eugeniughelbur/obsidian-second-brain/releases/tag/v0.23.0
+      checked_at: 2026-12-21
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:eugeniughelbur/obsidian-second-brain
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2026-03-24T11:58:12Z
+    default_branch: main
+    description: "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 48 commands: semantic search, self-rewriting notes, key-less research, scheduled agents."
+    disabled: false
+    fetched_at: 2026-12-21T15:14:26.253Z
+    fork: false
+    forks: 696
+    homepage: https://theaioperator.io
+    latest_release: null
+    license_spdx: MIT
+    open_issues: 4
+    primary_language: Python
+    pushed_at: 2026-12-20T01:02:00Z
+    stars: 5750
+    topics:
+      - agent-memory
+      - agent-skills
+      - ai-note-taking
+      - ai-second-brain
+      - claude
+      - claude-code
+      - claude-code-skill
+      - claude-memory
+      - claude-plugin
+      - claude-skill
+      - codex
+      - karpathy-llm-wiki
+      - knowledge-graph
+      - knowledge-management
+      - obsidian
+      - obsidian-md
+      - obsidian-second-brain
+      - personal-knowledge-management
+      - pkm
+      - second-brain
+    updated_at: 2026-12-21T13:43:07Z
+  sources:
+    - observed_at: 2026-12-21T13:43:06Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: R_kgDORvZ3aQ
+  host: github.com
+  name: obsidian-second-brain
+  owner: eugeniughelbur
+  url: https://github.com/eugeniughelbur/obsidian-second-brain
+version: 1

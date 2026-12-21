@@ -1,0 +1,75 @@
+schema_version: 3
+repository_id: github:The-Vibe-Company/quivr
+research:
+  state: complete
+  source_commit: f3db6062445656c6353f635a9c1cdcd620dc6693
+  bundle_collected_at: 2026-12-21T15:15:45.685Z
+  researched_at: 2026-12-21T15:17:40.810Z
+  confidence: high
+classification:
+  primary_category: data-and-processing
+  topics:
+    - search
+    - data-processing
+    - document-processing
+    - automation
+    - self-hosted
+  ecosystems: []
+project:
+  name: Quivr
+  kind: service
+  summary: >-
+    Quivr indexes incoming documents and images so applications can search existing content
+    and receive alerts when new material matches a rule.
+  best_for:
+    - Teams monitoring an evolving document collection for specific topics
+    - Developers adding hybrid search to an ingestion pipeline
+key_features:
+  - Accepts uploads over HTTP or collects content through source connectors
+  - Uses plugins to read file formats and prepare searchable representations
+  - Supports hybrid retrieval with Weaviate
+  - Checks alert rules as each new document becomes searchable
+  - Provides a web explorer with filters, a timeline and previews
+usage:
+  interfaces:
+    - api
+    - web
+  installation:
+    - Published container images
+    - Local source checkout with Make and Docker Compose
+  setup: high
+technology:
+  languages:
+    - Go
+    - TypeScript
+    - Python
+  notable_components:
+    - PostgreSQL
+    - Weaviate
+    - React
+    - Docker Compose
+license:
+  spdx: MIT
+  name: MIT License
+  notes: Copies or substantial portions must retain the copyright and permission notices.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v2.29.1
+  latest_release_at: "2026-12-10"
+strengths:
+  - Search and alerting use the same index, so a collection can serve both workflows.
+  - Plugins let operators adapt ingestion to new formats without replacing the search service.
+caveats:
+  - The documented development stack needs Go, Python 3.12 and Docker Compose v2.
+  - Local setup targets Linux x86-64 or Apple Silicon Macs with x86-64 emulation for the embedding container.
+sources:
+  - https://raw.githubusercontent.com/The-Vibe-Company/quivr/f3db6062445656c6353f635a9c1cdcd620dc6693/README.md
+  - https://raw.githubusercontent.com/The-Vibe-Company/quivr/f3db6062445656c6353f635a9c1cdcd620dc6693/LICENSE
+  - https://raw.githubusercontent.com/The-Vibe-Company/quivr/f3db6062445656c6353f635a9c1cdcd620dc6693/go.mod
+  - https://raw.githubusercontent.com/The-Vibe-Company/quivr/f3db6062445656c6353f635a9c1cdcd620dc6693/CHANGELOG.md
+  - https://raw.githubusercontent.com/The-Vibe-Company/quivr/f3db6062445656c6353f635a9c1cdcd620dc6693/quivr-search/package.json
+  - https://raw.githubusercontent.com/The-Vibe-Company/quivr/f3db6062445656c6353f635a9c1cdcd620dc6693/deploy/single-machine/compose.yaml
+  - https://raw.githubusercontent.com/The-Vibe-Company/quivr/f3db6062445656c6353f635a9c1cdcd620dc6693/plugins/alerts/pyproject.toml
+  - https://github.com/The-Vibe-Company/quivr/releases.atom
+  - https://github.com/The-Vibe-Company/quivr/releases/tag/v2.29.1

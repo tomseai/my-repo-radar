@@ -2,12 +2,12 @@
 
 # Mobile Development
 
-[Back to the main catalog](../README.md) | **4 repositories**
+[Back to the main catalog](../README.md) | **5 repositories**
 
 ## Primary categories represented
 
 - [Automation and Tools](../categories/automation-and-tools.md) (1)
-- [Frontend and UI](../categories/frontend-and-ui.md) (2)
+- [Frontend and UI](../categories/frontend-and-ui.md) (3)
 - [Testing and Quality](../categories/testing-and-quality.md) (1)
 
 <a id="repo-droidrun--mobilerun"></a>
@@ -78,6 +78,29 @@ The core engine of an open-source family for creating native mobile and web user
   - Native rendering for Android, iOS, and the web
   - Custom renderer for consistent mobile and desktop output
   - CSS- and React-oriented development model
+
+<a id="repo-nextlevelbuilder--ui-ux-pro-max-skill"></a>
+
+## [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+
+A coding assistant skill that searches a local design catalog and builds a design system from a product description, with implementation guidance for web and mobile frameworks.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-nextlevelbuilder--ui-ux-pro-max-skill)
+- **Topics:** [Design Systems](../topics/design-systems.md#repo-nextlevelbuilder--ui-ux-pro-max-skill) | [Agent Skills](../topics/agent-skills.md#repo-nextlevelbuilder--ui-ux-pro-max-skill) | [Frontend Development](../topics/frontend-development.md#repo-nextlevelbuilder--ui-ux-pro-max-skill) | [Mobile Development](../topics/mobile-development.md#repo-nextlevelbuilder--ui-ux-pro-max-skill) | [Accessibility](../topics/accessibility.md#repo-nextlevelbuilder--ui-ux-pro-max-skill) | [Search](../topics/search.md#repo-nextlevelbuilder--ui-ux-pro-max-skill)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI
+- **Ecosystems:** Claude Code, Cursor, GitHub Copilot, Codex, Gemini CLI, OpenCode, OpenClaw
+- **Best for:** Developers selecting colors, typography and layouts for a new interface; Teams applying a shared theme while allowing individual pages to differ
+- **Languages:** Python, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 166,360
+
+**Key features**
+
+  - Matches product types to styles, palettes and font combinations using BM25
+  - Provides guidance on accessible forms, text overflow and right-to-left layouts
+  - Saves shared design rules in Markdown alongside page-specific overrides
 
 <a id="repo-thesysdev--openui"></a>
 

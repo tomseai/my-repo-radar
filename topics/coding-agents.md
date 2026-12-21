@@ -2,16 +2,16 @@
 
 # Coding Agents
 
-[Back to the main catalog](../README.md) | **119 repositories**
+[Back to the main catalog](../README.md) | **121 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (3)
-- [Agent Workflows](../categories/agent-workflows.md) (27)
+- [Agent Workflows](../categories/agent-workflows.md) (28)
 - [Agent Workspaces](../categories/agent-workspaces.md) (28)
 - [Automation and Tools](../categories/automation-and-tools.md) (1)
 - [Coding Agents](../categories/coding-agents.md) (20)
-- [Context and Memory](../categories/context-and-memory.md) (10)
+- [Context and Memory](../categories/context-and-memory.md) (11)
 - [Frontend and UI](../categories/frontend-and-ui.md) (4)
 - [Learning and Reference](../categories/learning-and-reference.md) (11)
 - [LLM Observability](../categories/llm-observability.md) (8)
@@ -1307,6 +1307,29 @@ A maintained Markdown directory of Claude Code learning resources, extensions, a
   - Categorizes resources by workflow, including agent orchestration, testing, development lifecycle, configuration, design, and security
   - Includes dedicated sections for multi-agent orchestration, skills, memory and context persistence, observability, and linting
 
+<a id="repo-hindsightai--hindsight"></a>
+
+## [Hindsight](https://github.com/hindsightai/hindsight)
+
+A memory service that extracts facts from agent interactions, retrieves them across sessions and maintains evidence-linked observations for each memory bank.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-hindsightai--hindsight)
+- **Topics:** [Agent Memory](../topics/agent-memory.md#repo-hindsightai--hindsight) | [AI Agents](../topics/ai-agents.md#repo-hindsightai--hindsight) | [Context Engineering](../topics/context-engineering.md#repo-hindsightai--hindsight) | [Search](../topics/search.md#repo-hindsightai--hindsight) | [MCP](../topics/mcp.md#repo-hindsightai--hindsight) | [Coding Agents](../topics/coding-agents.md#repo-hindsightai--hindsight) | [Multi Provider](../topics/multi-provider.md#repo-hindsightai--hindsight) | [Local Models](../topics/local-models.md#repo-hindsightai--hindsight) | [Self Hosted](../topics/self-hosted.md#repo-hindsightai--hindsight)
+- **Kind:** Service
+- **Interfaces:** API, SDK, Agent integration, CLI, Web
+- **Ecosystems:** Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, Cline, Pi, LangChain, LangGraph, Vercel AI SDK, Ollama, OpenClaw, Hermes Agent
+- **Best for:** Developers personalizing a chatbot from a user's past interactions; Coding agents that need project history when starting a session
+- **Languages:** Python, TypeScript, Rust
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 75,602
+
+**Key features**
+
+  - Organizes facts and agent experiences into banks for users, agents or projects.
+  - Reranks results from keyword, vector, graph and time-based searches to fit a token budget.
+  - Updates observations as supporting evidence changes and keeps the source excerpts.
+
 <a id="repo-humanlayer--humanlayer"></a>
 
 ## [HumanLayer](https://github.com/humanlayer/humanlayer)
@@ -1582,6 +1605,29 @@ A collection of nine focused agent skills for planning and implementing changes,
   - Plans changes with an architecture decision record and a companion implementation plan
   - Reviews changes for defects and unnecessary complexity and maintains behavior-focused tests
   - Implements plans with independent review and can delegate work into an isolated Git worktree
+
+<a id="repo-michael-denyer--pstack-claude"></a>
+
+## [pstack](https://github.com/michael-denyer/pstack-claude)
+
+A port of the Cursor pstack skills that guides coding agents through planning, delegation, review and verification using tools specific to each host.
+
+- **Category:** [Agent Workflows](../categories/agent-workflows.md#repo-michael-denyer--pstack-claude)
+- **Topics:** [Agent Skills](../topics/agent-skills.md#repo-michael-denyer--pstack-claude) | [Coding Agents](../topics/coding-agents.md#repo-michael-denyer--pstack-claude) | [Task Planning](../topics/task-planning.md#repo-michael-denyer--pstack-claude) | [Multi Agent](../topics/multi-agent.md#repo-michael-denyer--pstack-claude) | [Code Review](../topics/code-review.md#repo-michael-denyer--pstack-claude) | [Debugging](../topics/debugging.md#repo-michael-denyer--pstack-claude) | [Formal Verification](../topics/formal-verification.md#repo-michael-denyer--pstack-claude)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI
+- **Ecosystems:** Claude Code, Codex, Pi, GitHub Copilot, OpenCode
+- **Best for:** Teams sharing development playbooks across different coding agents; Maintainers who want bug fixes accompanied by regression evidence
+- **Languages:** JavaScript, Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 5,771
+
+**Key features**
+
+  - Routes requests to task-specific playbooks through poteto-mode
+  - Guides delegates through reproducing a bug and checking the fix against the same case
+  - Creates reusable project skills for verifying selected invariants
 
 <a id="repo-microsoft--copilot-sdk"></a>
 

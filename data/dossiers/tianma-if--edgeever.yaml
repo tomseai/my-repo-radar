@@ -1,0 +1,92 @@
+schema_version: 3
+repository_id: github:tianma-if/edgeever
+research:
+  state: complete
+  source_commit: 10c02b2b2d2f9d5e173f980886906eb9cf9d41bc
+  bundle_collected_at: 2026-12-21T15:15:49.881Z
+  researched_at: 2026-12-21T15:18:19.547Z
+  confidence: high
+classification:
+  primary_category: productivity-and-content
+  topics:
+    - cross-device
+    - local-first
+    - self-hosted
+    - search
+    - visualization
+    - mcp
+    - agent-protocols
+    - speech-to-text
+    - multi-provider
+  ecosystems:
+    - codex
+    - claude-code
+    - opencode
+    - openclaw
+    - hermes-agent
+    - pi
+project:
+  name: EdgeEver
+  kind: application
+  summary: >-
+    EdgeEver is a self-hosted notebook that syncs written notes, tables and visual boards
+    across devices. Users can clip web content and grant agents access to selected notebooks.
+  best_for:
+    - People collecting research from websites and email alongside their own notes
+    - Teams sharing selected material from a privately hosted workspace
+key_features:
+  - Switches between rich text and Markdown editing
+  - Stores diagrams, whiteboards and mind maps alongside text notes
+  - Clips articles, selections and page regions through a browser extension
+  - Syncs offline desktop edits from a local SQLite database
+  - Offers per-notebook permissions for remote MCP access
+  - Connects desktop agents through ACP with model and reasoning controls in the sidebar
+  - Records audio and transcribes media on the web and desktop
+usage:
+  interfaces:
+    - web
+    - desktop
+    - mobile
+    - agent-integration
+    - api
+    - sdk
+  installation:
+    - Cloudflare Workers with D1
+    - Docker Compose on a server or NAS
+    - Desktop downloads and Android or iOS clients
+  setup: moderate
+technology:
+  languages:
+    - TypeScript
+    - Rust
+    - Swift
+  notable_components:
+    - React and React Native
+    - Electron
+    - SwiftUI
+    - SQLite
+    - Cloudflare Workers
+license:
+  spdx: AGPL-3.0
+  name: GNU Affero General Public License v3.0
+  notes: Modified network deployments must offer corresponding source to remote users. The license grants no trademark rights.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v2.69.0
+  latest_release_at: "2026-12-20"
+strengths:
+  - The same notebook can collect web excerpts, structured data and visual explanations.
+  - Scoped agent access lets users expose a subset of notebooks instead of the full workspace.
+caveats:
+  - Internal sharing between accounts is read-only.
+  - The Docker installer enables daily automatic updates by default.
+  - The iOS download requires an Apple ID registered outside mainland China.
+sources:
+  - https://raw.githubusercontent.com/tianma-if/edgeever/10c02b2b2d2f9d5e173f980886906eb9cf9d41bc/README.md
+  - https://raw.githubusercontent.com/tianma-if/edgeever/10c02b2b2d2f9d5e173f980886906eb9cf9d41bc/LICENSE
+  - https://raw.githubusercontent.com/tianma-if/edgeever/10c02b2b2d2f9d5e173f980886906eb9cf9d41bc/package.json
+  - https://raw.githubusercontent.com/tianma-if/edgeever/10c02b2b2d2f9d5e173f980886906eb9cf9d41bc/compose.yaml
+  - https://raw.githubusercontent.com/tianma-if/edgeever/10c02b2b2d2f9d5e173f980886906eb9cf9d41bc/packages/plugin-api/package.json
+  - https://github.com/tianma-if/edgeever/releases.atom
+  - https://github.com/tianma-if/edgeever/releases/tag/v2.69.0

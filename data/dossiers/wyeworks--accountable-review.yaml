@@ -1,0 +1,73 @@
+schema_version: 3
+repository_id: github:wyeworks/accountable-review
+research:
+  state: complete
+  source_commit: 7659fa82fde59d3402d3c03a891bc1da9ad08fcb
+  bundle_collected_at: 2026-12-21T15:15:52.448Z
+  researched_at: 2026-12-21T15:17:52.773Z
+  confidence: high
+classification:
+  primary_category: developer-tooling
+  topics:
+    - code-review
+    - pull-requests
+    - agent-skills
+    - git
+    - github
+    - developer-productivity
+  ecosystems:
+    - claude-code
+    - codex
+project:
+  name: Accountable Review
+  kind: skill-or-plugin
+  summary: >-
+    A Claude Code and Codex plugin that turns a pull request into an HTML
+    reading guide, grouping changes by behavior and tracing their effects
+    into code outside the diff.
+  best_for:
+    - Reviewers following a change across several files and unchanged callers
+    - Teams sharing a review agenda through GitHub Actions
+key_features:
+  - Rank decision points and link claims to source files and line numbers
+  - Distinguish direct diff evidence from inference and unchanged code
+  - Use independent read-only agents to challenge findings at high effort
+  - Save a local HTML page or publish a Claude Artifact from Claude Code
+usage:
+  interfaces:
+    - agent-integration
+  installation:
+    - Install through the Claude Code or Codex plugin marketplace
+    - Add the standalone review-map skill with the skills CLI
+  setup: low
+technology:
+  languages:
+    - HTML
+    - Shell
+  notable_components:
+    - Git
+    - Optional GitHub CLI for pull request metadata
+    - GitHub Actions
+license:
+  spdx: MIT
+  name: MIT License
+  notes: The repository license requires retaining the copyright and permission notices.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: accountable-review--v1.4.1
+  latest_release_at: "2026-11-19"
+strengths:
+  - Reviewers can check the reasoning against specific lines in unchanged files
+  - A local map can be read without an artifact hosting service
+caveats:
+  - The map guides a human review and does not approve the change
+  - Codex provides the map skill only; CI generation requires Claude Code and Anthropic credentials
+  - Independent checks consume extra tokens and require subagent support
+sources:
+  - https://raw.githubusercontent.com/wyeworks/accountable-review/7659fa82fde59d3402d3c03a891bc1da9ad08fcb/README.md
+  - https://raw.githubusercontent.com/wyeworks/accountable-review/7659fa82fde59d3402d3c03a891bc1da9ad08fcb/LICENSE
+  - https://raw.githubusercontent.com/wyeworks/accountable-review/7659fa82fde59d3402d3c03a891bc1da9ad08fcb/docs/codex.md
+  - https://raw.githubusercontent.com/wyeworks/accountable-review/7659fa82fde59d3402d3c03a891bc1da9ad08fcb/docs/ci.md
+  - https://github.com/wyeworks/accountable-review/releases.atom
+  - https://github.com/wyeworks/accountable-review/releases/tag/accountable-review--v1.4.1

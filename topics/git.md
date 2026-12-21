@@ -2,7 +2,7 @@
 
 # Git
 
-[Back to the main catalog](../README.md) | **31 repositories**
+[Back to the main catalog](../README.md) | **35 repositories**
 
 ## Primary categories represented
 
@@ -11,8 +11,9 @@
 - [Coding Agents](../categories/coding-agents.md) (2)
 - [Context and Memory](../categories/context-and-memory.md) (2)
 - [Data and Processing](../categories/data-and-processing.md) (1)
-- [Developer Tooling](../categories/developer-tooling.md) (4)
+- [Developer Tooling](../categories/developer-tooling.md) (7)
 - [Frontend and UI](../categories/frontend-and-ui.md) (1)
+- [Learning and Reference](../categories/learning-and-reference.md) (1)
 - [Security and Safety](../categories/security-and-safety.md) (2)
 - [Testing and Quality](../categories/testing-and-quality.md) (1)
 
@@ -384,6 +385,52 @@ A desktop Git client and CLI for stacked and parallel branches, direct commit ed
   - Visual commit editing, splitting, moving, squashing, and rewording
   - Operation history with undo and recovery
 
+<a id="repo-lhz56--bento"></a>
+
+## [Bento](https://github.com/lhz56/bento)
+
+A programming tutor that pairs runnable lessons with visual tours of repositories and prediction exercises based on real code changes.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-lhz56--bento)
+- **Topics:** [Learning](../topics/learning.md#repo-lhz56--bento) | [Tutorials](../topics/tutorials.md#repo-lhz56--bento) | [Visualization](../topics/visualization.md#repo-lhz56--bento) | [Code Review](../topics/code-review.md#repo-lhz56--bento) | [Git](../topics/git.md#repo-lhz56--bento) | [GitHub](../topics/github.md#repo-lhz56--bento) | [Pull Requests](../topics/pull-requests.md#repo-lhz56--bento) | [Multi Provider](../topics/multi-provider.md#repo-lhz56--bento) | [Local Models](../topics/local-models.md#repo-lhz56--bento) | [MCP](../topics/mcp.md#repo-lhz56--bento) | [Open Source](../topics/open-source.md#repo-lhz56--bento)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, Agent integration
+- **Ecosystems:** Claude Code, Codex, Gemini CLI, GitHub Copilot
+- **Best for:** Learners tracing a request through an unfamiliar codebase; Developers checking their understanding of agent-written edits
+- **Languages:** JavaScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 385
+
+**Key features**
+
+  - Map files and imports into application layers
+  - Compare both sides of a pull request and predict the effect of a change
+  - Match requests to lines in a local patch and revisit edits since a saved review
+
+<a id="repo-malav2110--explain-diff-html"></a>
+
+## [Explain Diff (HTML)](https://github.com/malav2110/explain-diff-html)
+
+A coding-agent skill that turns a Git change into an interactive HTML lesson. It follows execution across files so reviewers can trace the behavior behind a patch.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-malav2110--explain-diff-html)
+- **Topics:** [Code Review](../topics/code-review.md#repo-malav2110--explain-diff-html) | [Pull Requests](../topics/pull-requests.md#repo-malav2110--explain-diff-html) | [Git](../topics/git.md#repo-malav2110--explain-diff-html) | [Visualization](../topics/visualization.md#repo-malav2110--explain-diff-html) | [Learning](../topics/learning.md#repo-malav2110--explain-diff-html) | [Agent Skills](../topics/agent-skills.md#repo-malav2110--explain-diff-html)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Preparing to review a pull request that spans several layers; Teaching new contributors how an earlier fix addressed a reported failure
+- **Languages:** JavaScript, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 25
+
+**Key features**
+
+  - Accepts pull requests, branches and commit ranges
+  - Uses callers, commit messages and surrounding definitions to explain the diff
+  - Checks file and line references against the selected revision
+
 <a id="repo-mattpocock--sandcastle"></a>
 
 ## [Sandcastle](https://github.com/mattpocock/sandcastle)
@@ -429,6 +476,29 @@ Desktop orchestration for parallel Claude Code, OpenCode, and Codex coding sessi
   - Starts supported coding-agent sessions in a worktree and streams their responses and tool calls.
   - Creates, organizes, archives, and switches among isolated Git worktrees from the desktop UI.
   - Provides visual Git operations, inline diffs, file history, and a Monaco-based file explorer.
+
+<a id="repo-nebulatris--archproof"></a>
+
+## [Archproof](https://github.com/NebulaTris/archproof)
+
+A coding-agent skill that turns a repository into an interactive HTML architecture map and checks links between code components against a specific Git commit.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-nebulatris--archproof)
+- **Topics:** [Visualization](../topics/visualization.md#repo-nebulatris--archproof) | [Documentation](../topics/documentation.md#repo-nebulatris--archproof) | [Agent Skills](../topics/agent-skills.md#repo-nebulatris--archproof) | [Developer Productivity](../topics/developer-productivity.md#repo-nebulatris--archproof) | [Git](../topics/git.md#repo-nebulatris--archproof)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI, Web
+- **Ecosystems:** Claude Code, Codex, Pi, OpenCode, Hermes Agent
+- **Best for:** Developers tracing a feature across an unfamiliar codebase; Teams checking whether existing diagrams still match the implementation
+- **Languages:** Python, HTML, JavaScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 4
+
+**Key features**
+
+  - Links internal connections to source lines and reports unmapped files
+  - Plays annotated flows alongside synchronized sequence diagrams
+  - Compares imported Mermaid, PlantUML, draw.io and Excalidraw diagrams with the code map
 
 <a id="repo-nimbalyst--nimbalyst"></a>
 
@@ -728,3 +798,26 @@ A Node.js command-line tool that inserts or updates tables of contents in Markdo
   - Generates and updates marked table-of-contents sections in Markdown files
   - Recursively processes .md, .markdown, and .mdx files while ignoring .git and node_modules
   - Supports GitHub, GitLab, and Bitbucket-compatible anchor modes
+
+<a id="repo-wyeworks--accountable-review"></a>
+
+## [Accountable Review](https://github.com/wyeworks/accountable-review)
+
+A Claude Code and Codex plugin that turns a pull request into an HTML reading guide, grouping changes by behavior and tracing their effects into code outside the diff.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-wyeworks--accountable-review)
+- **Topics:** [Code Review](../topics/code-review.md#repo-wyeworks--accountable-review) | [Pull Requests](../topics/pull-requests.md#repo-wyeworks--accountable-review) | [Agent Skills](../topics/agent-skills.md#repo-wyeworks--accountable-review) | [Git](../topics/git.md#repo-wyeworks--accountable-review) | [GitHub](../topics/github.md#repo-wyeworks--accountable-review) | [Developer Productivity](../topics/developer-productivity.md#repo-wyeworks--accountable-review)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Reviewers following a change across several files and unchanged callers; Teams sharing a review agenda through GitHub Actions
+- **Languages:** HTML, Shell
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 44
+
+**Key features**
+
+  - Rank decision points and link claims to source files and line numbers
+  - Distinguish direct diff evidence from inference and unchanged code
+  - Use independent read-only agents to challenge findings at high effort

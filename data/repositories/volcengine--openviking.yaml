@@ -1,0 +1,97 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-21T15:17:39.858Z
+  classification:
+    primary_category: context-and-memory
+    state: confirmed
+    topics:
+      - agent-memory
+      - context-engineering
+      - agent-skills
+      - search
+      - databases
+      - mcp
+      - self-hosted
+      - local-models
+    technologies:
+      - python
+      - rust
+      - fastapi
+      - docker
+    use_cases:
+      - build-ai-products
+      - manage-data
+  summary:
+    one_line: A context database that gives agents a shared virtual filesystem for project resources, persistent memories and skills, with semantic search by directory.
+    why_useful: People can inspect and correct the same memory files agents retrieve
+  evidence:
+    - claim: A context database that gives agents a shared virtual filesystem for project resources, persistent memories and skills, with semantic search by directory.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/volcengine/OpenViking/41a2347c37e92e70fe246529804f9985a298ccb2/README.md
+      checked_at: 2026-12-21
+      confidence: medium
+    - claim: People can inspect and correct the same memory files agents retrieve
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/volcengine/OpenViking/41a2347c37e92e70fe246529804f9985a298ccb2/README.md
+      checked_at: 2026-12-21
+      confidence: medium
+    - claim: OpenViking release v0.5.10 (2026-12-21).
+      source_type: release
+      url: https://github.com/volcengine/OpenViking/releases/tag/v0.5.10
+      checked_at: 2026-12-21
+      confidence: medium
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:volcengine/OpenViking
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2026-01-05T07:11:17Z
+    default_branch: main
+    description: Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.
+    disabled: false
+    fetched_at: 2026-12-21T15:14:26.253Z
+    fork: false
+    forks: 3743
+    homepage: https://openviking.ai
+    latest_release: null
+    license_spdx: AGPL-3.0
+    open_issues: 1981
+    primary_language: Python
+    pushed_at: 2026-12-21T14:16:06Z
+    stars: 43931
+    topics:
+      - agent-context
+      - agent-memory
+      - agent-plugins
+      - agentic-rag
+      - context-database
+      - dsh-plugin
+      - knowledge-base
+      - magpie-plugin
+      - memory
+      - memory-management
+      - self-evolving
+      - vector-database
+    updated_at: 2026-12-21T14:42:39Z
+  sources:
+    - observed_at: 2026-12-21T12:06:59Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: R_kgDOQz3Myg
+  host: github.com
+  name: OpenViking
+  owner: volcengine
+  url: https://github.com/volcengine/OpenViking
+version: 1

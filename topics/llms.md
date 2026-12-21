@@ -2,7 +2,7 @@
 
 # LLMs
 
-[Back to the main catalog](../README.md) | **113 repositories**
+[Back to the main catalog](../README.md) | **115 repositories**
 
 ## Primary categories represented
 
@@ -17,10 +17,10 @@
 - [Document and Media](../categories/document-and-media.md) (4)
 - [Frontend and UI](../categories/frontend-and-ui.md) (4)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (2)
-- [Learning and Reference](../categories/learning-and-reference.md) (30)
+- [Learning and Reference](../categories/learning-and-reference.md) (31)
 - [LLM Observability](../categories/llm-observability.md) (9)
 - [Model Access](../categories/model-access.md) (10)
-- [Productivity and Content](../categories/productivity-and-content.md) (5)
+- [Productivity and Content](../categories/productivity-and-content.md) (6)
 - [Testing and Quality](../categories/testing-and-quality.md) (1)
 
 <a id="repo-adithya-s-k--gitvizz"></a>
@@ -528,6 +528,29 @@ An editor extension that turns selected workspace files into structured Markdown
   - Context selection for workspace files and selected web documents
   - Prompt types for file edits, questions, cursor completions, and relevant-file discovery
   - Browser extension that fills prompts into supported web-chat interfaces
+
+<a id="repo-codexu--note-gen"></a>
+
+## [NoteGen](https://github.com/codexu/note-gen)
+
+A local Markdown notebook that collects text, recordings, links and screenshots and can use AI to turn selected items into an editable draft.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-codexu--note-gen)
+- **Topics:** [Local First](../topics/local-first.md#repo-codexu--note-gen) | [Cross Device](../topics/cross-device.md#repo-codexu--note-gen) | [Search](../topics/search.md#repo-codexu--note-gen) | [Chat UI](../topics/chat-ui.md#repo-codexu--note-gen) | [LLMs](../topics/llms.md#repo-codexu--note-gen) | [Multi Provider](../topics/multi-provider.md#repo-codexu--note-gen) | [MCP](../topics/mcp.md#repo-codexu--note-gen) | [Agent Skills](../topics/agent-skills.md#repo-codexu--note-gen) | [Visualization](../topics/visualization.md#repo-codexu--note-gen)
+- **Kind:** Application
+- **Interfaces:** Desktop, Mobile
+- **Ecosystems:** None established
+- **Best for:** Turning meeting fragments into minutes or a week's reading into a report; Writers who want to keep their files usable in other Markdown editors
+- **Languages:** TypeScript, Rust
+- **License:** GPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 13,154
+
+**Key features**
+
+  - Filter captures by type, date or tag before drafting from a template
+  - Switch between visual and source editing and review file history
+  - Build topic pages with citations back to the original material using LLM Wiki
 
 <a id="repo-coleam00--local-ai-packaged"></a>
 
@@ -1103,6 +1126,29 @@ A practitioner-oriented Markdown collection of reusable generative-AI system pat
   - Organizes patterns for chunk storage, chunking, context, evaluation, extraction, orchestration, retrieval, and query optimization
   - Includes concrete patterns such as graph indexes, sliding windows, grounding, routing, reranking, and hybrid retrieval
   - Gives a problem-first usage workflow: choose a pattern, adapt it, and document successes and failures
+
+<a id="repo-janestreet--agent_skills"></a>
+
+## [Jane Street Agent Skills](https://github.com/janestreet/agent_skills)
+
+Jane Street's public skill collection currently offers a Socratic tutor that guides learners through a topic by asking questions and tracking which skills need further practice.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-janestreet--agent_skills)
+- **Topics:** [Learning](../topics/learning.md#repo-janestreet--agent_skills) | [Agent Skills](../topics/agent-skills.md#repo-janestreet--agent_skills) | [LLMs](../topics/llms.md#repo-janestreet--agent_skills)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration
+- **Ecosystems:** None established
+- **Best for:** Learners who prefer answering questions to reading a one-shot explanation; People adapting a general chatbot for structured practice on a chosen subject
+- **Languages:** Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 21,047
+
+**Key features**
+
+  - Begin with a diagnostic to establish the learner's starting point
+  - Map individual skills to proficiency levels from zero through five
+  - Ask a single question before moving on to the next
 
 <a id="repo-jim-schwoebel--awesome_ai_agents"></a>
 

@@ -1,0 +1,109 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-21T15:18:19.547Z
+  classification:
+    primary_category: productivity-and-content
+    state: confirmed
+    topics:
+      - cross-device
+      - local-first
+      - self-hosted
+      - search
+      - visualization
+      - mcp
+      - agent-protocols
+      - speech-to-text
+      - multi-provider
+    technologies:
+      - typescript
+      - react
+      - rust
+      - swift
+      - sqlite
+      - docker
+    use_cases:
+      - run-personal-or-team-tools
+      - manage-data
+      - collaborate-on-work
+  summary:
+    one_line: EdgeEver is a self-hosted notebook that syncs written notes, tables and visual boards across devices. Users can clip web content and grant agents access to selected notebooks.
+    why_useful: The same notebook can collect web excerpts, structured data and visual explanations.
+  evidence:
+    - claim: EdgeEver is a self-hosted notebook that syncs written notes, tables and visual boards across devices. Users can clip web content and grant agents access to selected notebooks.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/tianma-if/edgeever/10c02b2b2d2f9d5e173f980886906eb9cf9d41bc/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: The same notebook can collect web excerpts, structured data and visual explanations.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/tianma-if/edgeever/10c02b2b2d2f9d5e173f980886906eb9cf9d41bc/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: EdgeEver release v2.69.0 (2026-12-20).
+      source_type: release
+      url: https://github.com/tianma-if/edgeever/releases/tag/v2.69.0
+      checked_at: 2026-12-21
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:tianma-if/edgeever
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2026-06-26T06:59:58Z
+    default_branch: main
+    description: AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.
+    disabled: false
+    fetched_at: 2026-12-21T15:14:26.253Z
+    fork: false
+    forks: 2427
+    homepage: https://edgeever.org
+    latest_release: null
+    license_spdx: AGPL-3.0
+    open_issues: 147
+    primary_language: TypeScript
+    pushed_at: 2026-12-21T13:39:20Z
+    stars: 4564
+    topics:
+      - ai-agent
+      - cloudflare
+      - cloudflare-workers
+      - diagrams
+      - docker
+      - evernote
+      - evernote-alternative
+      - knowledge-base
+      - markdown
+      - mcp
+      - mindmap
+      - note-taking
+      - notion-alternative
+      - obsidian
+      - obsidian-alternative
+      - offline-first
+      - pkm
+      - second-brain
+      - self-hosted
+      - web-clipper
+    updated_at: 2026-12-21T14:24:41Z
+  sources:
+    - observed_at: 2026-12-21T13:48:08Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: R_kgDOTFsGIg
+  host: github.com
+  name: edgeever
+  owner: tianma-if
+  url: https://github.com/tianma-if/edgeever
+version: 1

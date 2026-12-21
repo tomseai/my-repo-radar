@@ -1,0 +1,68 @@
+schema_version: 3
+repository_id: github:typedb/typedb
+research:
+  state: complete
+  source_commit: 50123e719e5b749b8903c0ff0e2ffa0555ddb96a
+  bundle_collected_at: 2026-12-21T15:15:54.632Z
+  researched_at: 2026-12-21T15:18:31.446Z
+  confidence: high
+classification:
+  ecosystems: []
+  primary_category: data-and-processing
+  topics:
+    - databases
+    - self-hosted
+    - open-source
+project:
+  name: TypeDB Community Edition
+  kind: service
+  summary: >-
+    A database server that models entities, relations and attributes as
+    types and uses TypeQL to query data across type hierarchies.
+  best_for:
+    - Applications where relationships have distinct roles and properties
+    - Querying mixed populations of related subtypes
+key_features:
+  - Define inheritance, ownership and permitted roles in the schema
+  - Let relations participate in other relations
+  - Match instances across subtypes or bind the type itself to a query variable
+  - Encapsulate reusable subqueries in TypeQL functions
+usage:
+  interfaces:
+    - api
+    - cli
+  installation:
+    - Community Edition release download
+    - Bazel build of the server alone or bundled with TypeDB Console
+  setup: moderate
+technology:
+  languages:
+    - Rust
+    - TypeQL
+  notable_components:
+    - RocksDB
+    - gRPC
+    - Bazel
+license:
+  spdx: MPL-2.0
+  name: Mozilla Public License 2.0
+  notes: The repository covers Community Edition. Distribution of modified covered files carries source availability obligations.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: "3.15.0"
+  latest_release_at: "2026-11-16"
+strengths:
+  - A query over a parent type can include specialized records without listing each subtype
+  - Relationships can carry their own attributes and roles directly in the model
+caveats:
+  - Teams must learn TypeQL and its schema model to write queries.
+  - Upstream describes high availability for the separate Cloud and Enterprise offerings.
+  - The newer 3.16.0-rc1 entry is a release candidate.
+sources:
+  - https://raw.githubusercontent.com/typedb/typedb/50123e719e5b749b8903c0ff0e2ffa0555ddb96a/README.md
+  - https://raw.githubusercontent.com/typedb/typedb/50123e719e5b749b8903c0ff0e2ffa0555ddb96a/LICENSE
+  - https://raw.githubusercontent.com/typedb/typedb/50123e719e5b749b8903c0ff0e2ffa0555ddb96a/Cargo.toml
+  - https://raw.githubusercontent.com/typedb/typedb/50123e719e5b749b8903c0ff0e2ffa0555ddb96a/server/Cargo.toml
+  - https://github.com/typedb/typedb/releases.atom
+  - https://github.com/typedb/typedb/releases/tag/3.15.0

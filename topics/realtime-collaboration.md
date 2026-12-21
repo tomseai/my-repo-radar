@@ -2,7 +2,7 @@
 
 # Realtime Collaboration
 
-[Back to the main catalog](../README.md) | **10 repositories**
+[Back to the main catalog](../README.md) | **14 repositories**
 
 ## Primary categories represented
 
@@ -10,7 +10,30 @@
 - [Data and Processing](../categories/data-and-processing.md) (2)
 - [Developer Tooling](../categories/developer-tooling.md) (1)
 - [Frontend and UI](../categories/frontend-and-ui.md) (1)
-- [Productivity and Content](../categories/productivity-and-content.md) (3)
+- [Productivity and Content](../categories/productivity-and-content.md) (7)
+
+<a id="repo-docmost--docmost"></a>
+
+## [Docmost](https://github.com/docmost/docmost)
+
+A web wiki for teams to coedit documentation, organize pages into spaces, discuss revisions and share selected material publicly.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-docmost--docmost)
+- **Topics:** [Documentation](../topics/documentation.md#repo-docmost--docmost) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-docmost--docmost) | [Self Hosted](../topics/self-hosted.md#repo-docmost--docmost) | [Search](../topics/search.md#repo-docmost--docmost) | [Visualization](../topics/visualization.md#repo-docmost--docmost) | [MCP](../topics/mcp.md#repo-docmost--docmost)
+- **Kind:** Application
+- **Interfaces:** Web, API, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Teams maintaining shared handbooks or technical documentation; Groups migrating existing Notion or Markdown content into a self-hosted wiki
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 22,702
+
+**Key features**
+
+  - Coedit pages in real time and inspect page history
+  - Arrange nested pages by dragging them and assign labels for discovery
+  - Manage access through spaces and groups
 
 <a id="repo-ether--etherpad"></a>
 
@@ -58,6 +81,29 @@ An open-source, hand-drawn-style virtual whiteboard for diagrams and wireframes,
   - Image and shape-library support plus PNG, SVG, clipboard, and .excalidraw JSON export
   - Hosted editor features real-time collaboration and end-to-end encryption
 
+<a id="repo-lastknightcoder--tau"></a>
+
+## [Tau](https://github.com/LastKnightCoder/tau)
+
+A personal workspace that connects reading highlights, Markdown notes and tasks in a local library, with whiteboards and a graph for exploring relationships.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-lastknightcoder--tau)
+- **Topics:** [Local First](../topics/local-first.md#repo-lastknightcoder--tau) | [Visualization](../topics/visualization.md#repo-lastknightcoder--tau) | [Cross Device](../topics/cross-device.md#repo-lastknightcoder--tau) | [Task Planning](../topics/task-planning.md#repo-lastknightcoder--tau) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-lastknightcoder--tau) | [Learning](../topics/learning.md#repo-lastknightcoder--tau) | [MCP](../topics/mcp.md#repo-lastknightcoder--tau) | [Agent Skills](../topics/agent-skills.md#repo-lastknightcoder--tau)
+- **Kind:** Application
+- **Interfaces:** Desktop, Mobile, SDK, Agent integration
+- **Ecosystems:** Pi
+- **Best for:** Readers turning source material into articles and flashcards; People planning daily work alongside their notes
+- **Languages:** TypeScript
+- **License:** PolyForm-Noncommercial-1.0.0
+- **Lifecycle:** Active
+- **GitHub stars:** 251
+
+**Key features**
+
+  - Capture highlights with source references from web pages, PDFs and ebooks
+  - Edit Markdown in place and embed notes in whiteboard presentations
+  - Display the same records as a calendar, board, table or timeline
+
 <a id="repo-liveblocks--liveblocks"></a>
 
 ## [Liveblocks](https://github.com/liveblocks/liveblocks)
@@ -80,6 +126,29 @@ A collaboration SDK and hosted infrastructure for adding realtime synchronizatio
   - Provides Sync, Comments, and Notifications products for composing collaboration features
   - Supplies React, JavaScript, Node, REST, Python, and Yjs integrations, plus packages for React Flow, CodeMirror, and ProseMirror
   - Includes collaborative UI components and presence, storage, and room primitives
+
+<a id="repo-logseq--logseq"></a>
+
+## [Logseq](https://github.com/logseq/logseq)
+
+A graph-based workspace for organizing notes, annotating PDFs and managing tasks. Its database edition stores graphs locally and offers optional collaboration across devices.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-logseq--logseq)
+- **Topics:** [Local First](../topics/local-first.md#repo-logseq--logseq) | [Task Planning](../topics/task-planning.md#repo-logseq--logseq) | [Document Processing](../topics/document-processing.md#repo-logseq--logseq) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-logseq--logseq) | [Cross Device](../topics/cross-device.md#repo-logseq--logseq) | [MCP](../topics/mcp.md#repo-logseq--logseq) | [Search](../topics/search.md#repo-logseq--logseq) | [Open Source](../topics/open-source.md#repo-logseq--logseq)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, Mobile, CLI, SDK, API, Agent integration
+- **Ecosystems:** Codex
+- **Best for:** Researchers keeping reading notes and follow-up tasks together; Teams evaluating shared graphs on noncritical projects
+- **Languages:** Clojure, ClojureScript, OCaml
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 45,966
+
+**Key features**
+
+  - Organize and structure notes with support for Markdown and Org-mode in file workflows
+  - Annotate PDFs and track tasks alongside notes
+  - Query desktop graphs through the CLI using the same local database
 
 <a id="repo-mapletechlabs--hazel"></a>
 
@@ -195,6 +264,29 @@ A multi-model coding workspace with desktop and agent runtime companion reposito
   - Coordinates Claude, Codex, Grok, and additional models or harnesses through the desktop stack
   - Supports multiplayer sessions that participants can observe and steer together
   - Continues sessions on native iOS and Android apps with documented end-to-end encrypted sync
+
+<a id="repo-toeverything--affine"></a>
+
+## [AFFiNE](https://github.com/toeverything/AFFiNE)
+
+A local-first workspace where collaborators can combine written pages, database views and freeform whiteboards on the same canvas.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-toeverything--affine)
+- **Topics:** [Realtime Collaboration](../topics/realtime-collaboration.md#repo-toeverything--affine) | [Local First](../topics/local-first.md#repo-toeverything--affine) | [Cross Device](../topics/cross-device.md#repo-toeverything--affine) | [Self Hosted](../topics/self-hosted.md#repo-toeverything--affine) | [Visualization](../topics/visualization.md#repo-toeverything--affine) | [Multimodal](../topics/multimodal.md#repo-toeverything--affine)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop, Mobile
+- **Ecosystems:** None established
+- **Best for:** Teams developing workshop sketches into shared plans and reference pages
+- **Languages:** TypeScript, Rust
+- **License:** MIT and AFFiNE Enterprise Edition terms
+- **Lifecycle:** Active
+- **GitHub stars:** 83,162
+
+**Key features**
+
+  - Arrange linked pages, sticky notes, shapes and web embeds alongside text
+  - Display structured records in multiple views
+  - Synchronize edits across clients in real time
 
 <a id="repo-ueberdosis--tiptap"></a>
 

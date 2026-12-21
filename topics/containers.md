@@ -2,7 +2,7 @@
 
 # Containers
 
-[Back to the main catalog](../README.md) | **16 repositories**
+[Back to the main catalog](../README.md) | **17 repositories**
 
 ## Primary categories represented
 
@@ -10,7 +10,7 @@
 - [AI Assistants](../categories/ai-assistants.md) (1)
 - [Automation and Tools](../categories/automation-and-tools.md) (2)
 - [Coding Agents](../categories/coding-agents.md) (1)
-- [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (5)
+- [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (6)
 - [Learning and Reference](../categories/learning-and-reference.md) (1)
 - [LLM Observability](../categories/llm-observability.md) (1)
 - [Productivity and Content](../categories/productivity-and-content.md) (1)
@@ -268,6 +268,29 @@ Self-hosted, messaging-based AI assistant that routes each agent session through
   - Routes messages through a Node host, per-session SQLite inbound and outbound databases, and per-agent containers.
   - Supports skill-installed messaging channels, including Telegram, Discord, WhatsApp, Slack, Teams, and email.
   - Runs recurring scheduled tasks and can use script gates to avoid unnecessary agent wakeups.
+
+<a id="repo-netdata--netdata"></a>
+
+## [Netdata](https://github.com/netdata/netdata)
+
+A monitoring system that stores metrics and evaluates alerts on each host. Operators can investigate anomalies in local dashboards or stream metrics to parent nodes for a wider view.
+
+- **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-netdata--netdata)
+- **Topics:** [Observability](../topics/observability.md#repo-netdata--netdata) | [Realtime](../topics/realtime.md#repo-netdata--netdata) | [Visualization](../topics/visualization.md#repo-netdata--netdata) | [Tracing](../topics/tracing.md#repo-netdata--netdata) | [DevOps](../topics/devops.md#repo-netdata--netdata) | [Self Hosted](../topics/self-hosted.md#repo-netdata--netdata) | [Containers](../topics/containers.md#repo-netdata--netdata) | [Machine Learning](../topics/machine-learning.md#repo-netdata--netdata) | [MCP](../topics/mcp.md#repo-netdata--netdata)
+- **Kind:** Application
+- **Interfaces:** Web, API, CLI, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Operations teams investigating changes across hosts, containers and services; Monitoring sites where data needs to stay on local infrastructure
+- **Languages:** Go, C, Rust
+- **License:** GPL-3.0-or-later
+- **Lifecycle:** Active
+- **GitHub stars:** 81,975
+
+**Key features**
+
+  - Collects system metrics at one-second intervals and scores them for anomalies
+  - Accepts OpenTelemetry traces and monitors network devices over SNMP
+  - Builds dashboards from collected metrics and evaluates custom alert rules
 
 <a id="repo-nvidia--nemoclaw"></a>
 

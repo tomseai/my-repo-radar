@@ -2,14 +2,14 @@
 
 # Generative UI
 
-[Back to the main catalog](../README.md) | **10 repositories**
+[Back to the main catalog](../README.md) | **11 repositories**
 
 ## Primary categories represented
 
 - [Agent Workspaces](../categories/agent-workspaces.md) (1)
 - [Document and Media](../categories/document-and-media.md) (1)
 - [Frontend and UI](../categories/frontend-and-ui.md) (6)
-- [Learning and Reference](../categories/learning-and-reference.md) (2)
+- [Learning and Reference](../categories/learning-and-reference.md) (3)
 
 <a id="repo-ag-ui-protocol--ag-ui"></a>
 
@@ -240,3 +240,26 @@ A generative UI framework that streams model-produced component descriptions int
   - Define a component vocabulary
   - Parse OpenUI Lang incrementally
   - Render web, mobile or messaging interfaces
+
+<a id="repo-thu-maic--openmaic"></a>
+
+## [OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)
+
+OpenMAIC builds interactive lessons from a topic or document. Learners can discuss the material with simulated teachers and classmates, answer quizzes and work through projects.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-thu-maic--openmaic)
+- **Topics:** [Learning](../topics/learning.md#repo-thu-maic--openmaic) | [Multi Agent](../topics/multi-agent.md#repo-thu-maic--openmaic) | [Generative UI](../topics/generative-ui.md#repo-thu-maic--openmaic) | [Document Processing](../topics/document-processing.md#repo-thu-maic--openmaic) | [Speech to Text](../topics/speech-to-text.md#repo-thu-maic--openmaic) | [Multi Provider](../topics/multi-provider.md#repo-thu-maic--openmaic) | [Local Models](../topics/local-models.md#repo-thu-maic--openmaic) | [Self Hosted](../topics/self-hosted.md#repo-thu-maic--openmaic)
+- **Kind:** Application
+- **Interfaces:** Web, Agent integration, SDK, API
+- **Ecosystems:** Pi, OpenClaw, Ollama, Vercel AI SDK
+- **Best for:** Learners turning reading material into guided practice; Educators preparing interactive lessons and editable slide decks
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 48,415
+
+**Key features**
+
+  - Generates slides, quizzes and interactive simulations from source material
+  - Combines spoken explanations, whiteboard demonstrations and classroom discussion
+  - Provides guided project work with a tutor and explanation boards

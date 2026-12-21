@@ -1,0 +1,107 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-21T15:18:08.249Z
+  classification:
+    primary_category: context-and-memory
+    state: confirmed
+    topics:
+      - agent-memory
+      - search
+      - local-first
+      - mcp
+      - visualization
+      - self-hosted
+      - local-models
+      - cross-device
+    technologies:
+      - typescript
+      - nodejs
+      - react
+      - sqlite
+      - docker
+    use_cases:
+      - manage-data
+      - improve-developer-workflow
+      - run-personal-or-team-tools
+  summary:
+    one_line: A local-first knowledge base that imports coding agent conversations, extracts searchable notes and lets agents reuse past solutions through MCP.
+    why_useful: A single search can recover notes from different coding tools
+  evidence:
+    - claim: A local-first knowledge base that imports coding agent conversations, extracts searchable notes and lets agents reuse past solutions through MCP.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/ZengLiangYi/ChatCrystal/1e728ffed51fc4f555dc7136b38dd35114ab13bd/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: A single search can recover notes from different coding tools
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/ZengLiangYi/ChatCrystal/1e728ffed51fc4f555dc7136b38dd35114ab13bd/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: ChatCrystal release v0.7.1 (2026-11-11).
+      source_type: release
+      url: https://github.com/ZengLiangYi/ChatCrystal/releases/tag/v0.7.1
+      checked_at: 2026-12-21
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:ZengLiangYi/ChatCrystal
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2026-03-27T04:02:57Z
+    default_branch: main
+    description: "Local-first AI PKM for coding conversations: import Claude Code/Cursor/Codex, distill notes, semantic search, tag graph, MCP memory."
+    disabled: false
+    fetched_at: 2026-12-21T15:14:26.253Z
+    fork: false
+    forks: 5
+    homepage: https://zengliangyi.github.io/ChatCrystal/
+    latest_release: null
+    license_spdx: Apache-2.0
+    open_issues: 7
+    primary_language: TypeScript
+    pushed_at: 2026-12-21T01:28:02Z
+    stars: 67
+    topics:
+      - agent-skills
+      - ai-memory
+      - ai-tools
+      - claude-code
+      - codex
+      - cursor
+      - electron
+      - knowledge-base
+      - knowledge-graph
+      - knowledge-management
+      - llm
+      - local-first
+      - mcp
+      - mcp-server
+      - note-taking
+      - ollama
+      - personal-knowledge-base
+      - personal-knowledge-management
+      - pkm
+      - semantic-search
+    updated_at: 2026-12-21T13:26:21Z
+  sources:
+    - observed_at: 2026-12-21T13:26:20Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: R_kgDORyAUFg
+  host: github.com
+  name: ChatCrystal
+  owner: ZengLiangYi
+  url: https://github.com/ZengLiangYi/ChatCrystal
+version: 1

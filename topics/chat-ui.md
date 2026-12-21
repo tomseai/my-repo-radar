@@ -2,16 +2,18 @@
 
 # Chat UI
 
-[Back to the main catalog](../README.md) | **23 repositories**
+[Back to the main catalog](../README.md) | **28 repositories**
 
 ## Primary categories represented
 
 - [Agent Workspaces](../categories/agent-workspaces.md) (5)
-- [AI Assistants](../categories/ai-assistants.md) (9)
+- [AI Assistants](../categories/ai-assistants.md) (10)
+- [Context and Memory](../categories/context-and-memory.md) (1)
+- [Data and Processing](../categories/data-and-processing.md) (1)
 - [Developer Tooling](../categories/developer-tooling.md) (1)
 - [Frontend and UI](../categories/frontend-and-ui.md) (5)
-- [Learning and Reference](../categories/learning-and-reference.md) (2)
-- [Productivity and Content](../categories/productivity-and-content.md) (1)
+- [Learning and Reference](../categories/learning-and-reference.md) (3)
+- [Productivity and Content](../categories/productivity-and-content.md) (2)
 
 <a id="repo-assistant-ui--assistant-ui"></a>
 
@@ -35,6 +37,29 @@ A TypeScript and React library for composing production AI chat interfaces from 
   - Composable Thread, Message, Composer, ThreadList, and ActionBar primitives
   - Styled Base UI or Radix UI starter components installed by its CLI
   - Streaming chat UX with retries, attachments, markdown, code highlighting, voice dictation, and accessibility
+
+<a id="repo-caudal-labs--caudalflow"></a>
+
+## [CaudalFlow](https://github.com/caudal-labs/caudalflow)
+
+A browser workspace for exploring a question through several AI chats and asking a model to combine selected threads into a new answer.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-caudal-labs--caudalflow)
+- **Topics:** [Chat UI](../topics/chat-ui.md#repo-caudal-labs--caudalflow) | [Visualization](../topics/visualization.md#repo-caudal-labs--caudalflow) | [Context Engineering](../topics/context-engineering.md#repo-caudal-labs--caudalflow) | [Tool Use](../topics/tool-use.md#repo-caudal-labs--caudalflow) | [Multi Provider](../topics/multi-provider.md#repo-caudal-labs--caudalflow) | [Local Models](../topics/local-models.md#repo-caudal-labs--caudalflow) | [Self Hosted](../topics/self-hosted.md#repo-caudal-labs--caudalflow)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** Vercel AI SDK
+- **Best for:** Comparing competing explanations without losing the original discussion; Organizing follow-up questions across separate research projects
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 40
+
+**Key features**
+
+  - Start a branch from a passage or an entire reply with inherited context.
+  - Give a merge node a question to answer using several parent conversations.
+  - Ask the sidebar assistant to create, connect or revise nodes.
 
 <a id="repo-chatboxai--chatbox"></a>
 
@@ -81,6 +106,52 @@ An MIT-licensed AI chat application available as a deployable web/PWA client and
   - Supports OpenAI-compatible, Azure, Anthropic, Google, DeepSeek, and other configured model endpoints
   - Stores data locally in the browser and offers a responsive PWA with streaming responses
   - Provides prompt templates, conversation-history compression, Markdown, LaTeX, Mermaid, and code highlighting
+
+<a id="repo-chenxiachan--thoughtdag"></a>
+
+## [ThoughtDAG](https://github.com/chenxiachan/thoughtdag)
+
+A visual context editor for AI conversations and local agent sessions. Users connect earlier exchanges into a graph and inspect which material will reach the model before sending the next question.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-chenxiachan--thoughtdag)
+- **Topics:** [Context Engineering](../topics/context-engineering.md#repo-chenxiachan--thoughtdag) | [Agent Memory](../topics/agent-memory.md#repo-chenxiachan--thoughtdag) | [Visualization](../topics/visualization.md#repo-chenxiachan--thoughtdag) | [Chat UI](../topics/chat-ui.md#repo-chenxiachan--thoughtdag) | [MCP](../topics/mcp.md#repo-chenxiachan--thoughtdag) | [Local First](../topics/local-first.md#repo-chenxiachan--thoughtdag) | [Local Models](../topics/local-models.md#repo-chenxiachan--thoughtdag) | [Multi Provider](../topics/multi-provider.md#repo-chenxiachan--thoughtdag)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, CLI, Agent integration
+- **Ecosystems:** Claude Code, Codex, Pi, Ollama, Vercel AI SDK
+- **Best for:** Reusing selected parts of earlier agent sessions in new questions; Testing how different conversation histories affect a response
+- **Languages:** TypeScript, JavaScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 863
+
+**Key features**
+
+  - Exclude a branch from a request without deleting its nodes.
+  - Start a question from a passage in a PDF, web page or previous answer.
+  - Explore local Claude Code, Codex, Pi and DeepSeek Harness sessions as graphs.
+
+<a id="repo-codexu--note-gen"></a>
+
+## [NoteGen](https://github.com/codexu/note-gen)
+
+A local Markdown notebook that collects text, recordings, links and screenshots and can use AI to turn selected items into an editable draft.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-codexu--note-gen)
+- **Topics:** [Local First](../topics/local-first.md#repo-codexu--note-gen) | [Cross Device](../topics/cross-device.md#repo-codexu--note-gen) | [Search](../topics/search.md#repo-codexu--note-gen) | [Chat UI](../topics/chat-ui.md#repo-codexu--note-gen) | [LLMs](../topics/llms.md#repo-codexu--note-gen) | [Multi Provider](../topics/multi-provider.md#repo-codexu--note-gen) | [MCP](../topics/mcp.md#repo-codexu--note-gen) | [Agent Skills](../topics/agent-skills.md#repo-codexu--note-gen) | [Visualization](../topics/visualization.md#repo-codexu--note-gen)
+- **Kind:** Application
+- **Interfaces:** Desktop, Mobile
+- **Ecosystems:** None established
+- **Best for:** Turning meeting fragments into minutes or a week's reading into a report; Writers who want to keep their files usable in other Markdown editors
+- **Languages:** TypeScript, Rust
+- **License:** GPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 13,154
+
+**Key features**
+
+  - Filter captures by type, date or tag before drafting from a template
+  - Switch between visual and source editing and review file history
+  - Build topic pages with citations back to the original material using LLM Wiki
 
 <a id="repo-conwnet--github1s"></a>
 
@@ -173,6 +244,52 @@ An open-source CopilotKit and AG-UI chat application that can answer with text, 
   - Streams free-form HTML and SVG widgets into a sandboxed iframe
   - Registers agent-rendered React components, browser-side tools, tool renderers, and human-in-the-loop UI
   - Runs a Next.js frontend with a Python FastAPI/LangGraph agent service
+
+<a id="repo-deeplethe--utopia"></a>
+
+## [Utopia](https://github.com/deeplethe/utopia)
+
+A self-hosted knowledge graph application that extracts facts from records, tracks both when they applied and when they were learned, and lets teams investigate changes through a graph browser, chat or API.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-deeplethe--utopia)
+- **Topics:** [Data Processing](../topics/data-processing.md#repo-deeplethe--utopia) | [Databases](../topics/databases.md#repo-deeplethe--utopia) | [Document Processing](../topics/document-processing.md#repo-deeplethe--utopia) | [Search](../topics/search.md#repo-deeplethe--utopia) | [Self Hosted](../topics/self-hosted.md#repo-deeplethe--utopia) | [Local Models](../topics/local-models.md#repo-deeplethe--utopia) | [AI Agents](../topics/ai-agents.md#repo-deeplethe--utopia) | [MCP](../topics/mcp.md#repo-deeplethe--utopia) | [Chat UI](../topics/chat-ui.md#repo-deeplethe--utopia) | [Visualization](../topics/visualization.md#repo-deeplethe--utopia)
+- **Kind:** Application
+- **Interfaces:** Web, API, Agent integration, CLI
+- **Ecosystems:** None established
+- **Best for:** Reconstructing which contract terms applied before a later amendment; Reviewing disputed facts and entity matches across business records
+- **Languages:** Rust, TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 7,945
+
+**Key features**
+
+  - Import documents and spreadsheets or submit structured observations via API
+  - Define entity types and relationships in an ontology editor
+  - Link corrections to earlier versions while preserving source evidence
+
+<a id="repo-hhyqhh--inno-agent"></a>
+
+## [Inno Agent](https://github.com/hhyqhh/inno-agent)
+
+A personal tutor built on the Pi SDK that uses a learner profile, a study wiki and previous conversations to tailor explanations, exercises and review reminders.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-hhyqhh--inno-agent)
+- **Topics:** [Learning](../topics/learning.md#repo-hhyqhh--inno-agent) | [AI Agents](../topics/ai-agents.md#repo-hhyqhh--inno-agent) | [Agent Memory](../topics/agent-memory.md#repo-hhyqhh--inno-agent) | [Agent Skills](../topics/agent-skills.md#repo-hhyqhh--inno-agent) | [Chat UI](../topics/chat-ui.md#repo-hhyqhh--inno-agent) | [Document Processing](../topics/document-processing.md#repo-hhyqhh--inno-agent) | [Search](../topics/search.md#repo-hhyqhh--inno-agent) | [Multi Provider](../topics/multi-provider.md#repo-hhyqhh--inno-agent) | [Local Models](../topics/local-models.md#repo-hhyqhh--inno-agent) | [Computer Use](../topics/computer-use.md#repo-hhyqhh--inno-agent) | [Self Hosted](../topics/self-hosted.md#repo-hhyqhh--inno-agent)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, TUI, CLI, API
+- **Ecosystems:** Pi
+- **Best for:** Independent learners returning to a subject across multiple sessions; Practicing terminal exercises with feedback based on recorded runs
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 1,767
+
+**Key features**
+
+  - Learners can inspect and correct recorded goals and misconceptions.
+  - Wiki search combines keyword matches with links in a knowledge graph.
+  - A full-text index retrieves relevant passages from earlier conversations.
 
 <a id="repo-iofficeai--aionui"></a>
 

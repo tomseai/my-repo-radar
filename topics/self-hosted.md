@@ -2,24 +2,25 @@
 
 # Self Hosted
 
-[Back to the main catalog](../README.md) | **82 repositories**
+[Back to the main catalog](../README.md) | **99 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (1)
 - [Agent Workspaces](../categories/agent-workspaces.md) (18)
-- [AI Assistants](../categories/ai-assistants.md) (14)
+- [AI Assistants](../categories/ai-assistants.md) (15)
 - [Automation and Tools](../categories/automation-and-tools.md) (2)
 - [Backend and Services](../categories/backend-and-services.md) (2)
 - [Coding Agents](../categories/coding-agents.md) (1)
-- [Context and Memory](../categories/context-and-memory.md) (13)
-- [Data and Processing](../categories/data-and-processing.md) (2)
+- [Context and Memory](../categories/context-and-memory.md) (16)
+- [Data and Processing](../categories/data-and-processing.md) (7)
+- [Developer Tooling](../categories/developer-tooling.md) (1)
 - [Document and Media](../categories/document-and-media.md) (1)
-- [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (6)
-- [Learning and Reference](../categories/learning-and-reference.md) (1)
+- [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (7)
+- [Learning and Reference](../categories/learning-and-reference.md) (3)
 - [LLM Observability](../categories/llm-observability.md) (8)
 - [Model Access](../categories/model-access.md) (8)
-- [Productivity and Content](../categories/productivity-and-content.md) (3)
+- [Productivity and Content](../categories/productivity-and-content.md) (7)
 - [Security and Safety](../categories/security-and-safety.md) (2)
 
 <a id="repo-agenta-ai--agenta"></a>
@@ -206,6 +207,29 @@ A self-hostable super-agent harness and application for long-running work, combi
   - Provides persistent local memory, manual context compaction, and goal-based task continuation controls
   - Includes web search, web fetch, rendered capture, file operations, shell execution, custom Python tools, and MCP servers
 
+<a id="repo-caudal-labs--caudalflow"></a>
+
+## [CaudalFlow](https://github.com/caudal-labs/caudalflow)
+
+A browser workspace for exploring a question through several AI chats and asking a model to combine selected threads into a new answer.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-caudal-labs--caudalflow)
+- **Topics:** [Chat UI](../topics/chat-ui.md#repo-caudal-labs--caudalflow) | [Visualization](../topics/visualization.md#repo-caudal-labs--caudalflow) | [Context Engineering](../topics/context-engineering.md#repo-caudal-labs--caudalflow) | [Tool Use](../topics/tool-use.md#repo-caudal-labs--caudalflow) | [Multi Provider](../topics/multi-provider.md#repo-caudal-labs--caudalflow) | [Local Models](../topics/local-models.md#repo-caudal-labs--caudalflow) | [Self Hosted](../topics/self-hosted.md#repo-caudal-labs--caudalflow)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** Vercel AI SDK
+- **Best for:** Comparing competing explanations without losing the original discussion; Organizing follow-up questions across separate research projects
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 40
+
+**Key features**
+
+  - Start a branch from a passage or an entire reply with inherited context.
+  - Give a merge node a question to answer using several parent conversations.
+  - Ask the sidebar assistant to create, connect or revise nodes.
+
 <a id="repo-chatgptnextweb--nextchat"></a>
 
 ## [NextChat](https://github.com/ChatGPTNextWeb/NextChat)
@@ -390,6 +414,52 @@ A self-hosted AI gateway and dashboard that presents one OpenAI-compatible endpo
   - Configurable model combinations with account- and provider-level fallback
   - OAuth and API-key provider connections with token refresh and quota tracking
 
+<a id="repo-deeplethe--utopia"></a>
+
+## [Utopia](https://github.com/deeplethe/utopia)
+
+A self-hosted knowledge graph application that extracts facts from records, tracks both when they applied and when they were learned, and lets teams investigate changes through a graph browser, chat or API.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-deeplethe--utopia)
+- **Topics:** [Data Processing](../topics/data-processing.md#repo-deeplethe--utopia) | [Databases](../topics/databases.md#repo-deeplethe--utopia) | [Document Processing](../topics/document-processing.md#repo-deeplethe--utopia) | [Search](../topics/search.md#repo-deeplethe--utopia) | [Self Hosted](../topics/self-hosted.md#repo-deeplethe--utopia) | [Local Models](../topics/local-models.md#repo-deeplethe--utopia) | [AI Agents](../topics/ai-agents.md#repo-deeplethe--utopia) | [MCP](../topics/mcp.md#repo-deeplethe--utopia) | [Chat UI](../topics/chat-ui.md#repo-deeplethe--utopia) | [Visualization](../topics/visualization.md#repo-deeplethe--utopia)
+- **Kind:** Application
+- **Interfaces:** Web, API, Agent integration, CLI
+- **Ecosystems:** None established
+- **Best for:** Reconstructing which contract terms applied before a later amendment; Reviewing disputed facts and entity matches across business records
+- **Languages:** Rust, TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 7,945
+
+**Key features**
+
+  - Import documents and spreadsheets or submit structured observations via API
+  - Define entity types and relationships in an ontology editor
+  - Link corrections to earlier versions while preserving source evidence
+
+<a id="repo-docmost--docmost"></a>
+
+## [Docmost](https://github.com/docmost/docmost)
+
+A web wiki for teams to coedit documentation, organize pages into spaces, discuss revisions and share selected material publicly.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-docmost--docmost)
+- **Topics:** [Documentation](../topics/documentation.md#repo-docmost--docmost) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-docmost--docmost) | [Self Hosted](../topics/self-hosted.md#repo-docmost--docmost) | [Search](../topics/search.md#repo-docmost--docmost) | [Visualization](../topics/visualization.md#repo-docmost--docmost) | [MCP](../topics/mcp.md#repo-docmost--docmost)
+- **Kind:** Application
+- **Interfaces:** Web, API, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Teams maintaining shared handbooks or technical documentation; Groups migrating existing Notion or Markdown content into a self-hosted wiki
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 22,702
+
+**Key features**
+
+  - Coedit pages in real time and inspect page history
+  - Arrange nested pages by dragging them and assign labels for discovery
+  - Manage access through spaces and groups
+
 <a id="repo-dolthub--dolt"></a>
 
 ## [Dolt](https://github.com/dolthub/dolt)
@@ -412,6 +482,29 @@ A Go SQL database that versions tables and schema with Git-like cloning, branchi
   - Git-like clone, branch, merge, push, pull, commit, diff, and history operations for tables
   - MySQL-compatible server and client interfaces for SQL data and schema access
   - SQL system tables, functions, and stored procedures for version-control operations
+
+<a id="repo-drawdb-io--drawdb"></a>
+
+## [drawDB](https://github.com/drawdb-io/drawdb)
+
+A browser editor for modeling relational schemas as entity-relationship diagrams, importing existing structures and generating SQL and migrations.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-drawdb-io--drawdb)
+- **Topics:** [Databases](../topics/databases.md#repo-drawdb-io--drawdb) | [Visualization](../topics/visualization.md#repo-drawdb-io--drawdb) | [Code Generation](../topics/code-generation.md#repo-drawdb-io--drawdb) | [Backend Development](../topics/backend-development.md#repo-drawdb-io--drawdb) | [Self Hosted](../topics/self-hosted.md#repo-drawdb-io--drawdb)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** None established
+- **Best for:** Developers planning table relationships before writing SQL; Teams documenting an existing database without sharing its credentials
+- **Languages:** JavaScript
+- **License:** AGPL-3.0
+- **Lifecycle:** Active
+- **GitHub stars:** 40,523
+
+**Key features**
+
+  - Edit tables and relationships visually in a customizable workspace
+  - Import SQL scripts and export a diagram as SQL
+  - Generate migrations from schema changes
 
 <a id="repo-dzhng--deep-research"></a>
 
@@ -596,6 +689,52 @@ A self-hosted visual runtime for coordinating agents and deterministic business 
   - Compose agent and deterministic nodes, including Playwright browser automation and Codex or OpenCode Go steps
   - Expose workflows through REST, SSE streams, or MCP tools
   - Pause for approvals or retry steps
+
+<a id="repo-hhyqhh--inno-agent"></a>
+
+## [Inno Agent](https://github.com/hhyqhh/inno-agent)
+
+A personal tutor built on the Pi SDK that uses a learner profile, a study wiki and previous conversations to tailor explanations, exercises and review reminders.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-hhyqhh--inno-agent)
+- **Topics:** [Learning](../topics/learning.md#repo-hhyqhh--inno-agent) | [AI Agents](../topics/ai-agents.md#repo-hhyqhh--inno-agent) | [Agent Memory](../topics/agent-memory.md#repo-hhyqhh--inno-agent) | [Agent Skills](../topics/agent-skills.md#repo-hhyqhh--inno-agent) | [Chat UI](../topics/chat-ui.md#repo-hhyqhh--inno-agent) | [Document Processing](../topics/document-processing.md#repo-hhyqhh--inno-agent) | [Search](../topics/search.md#repo-hhyqhh--inno-agent) | [Multi Provider](../topics/multi-provider.md#repo-hhyqhh--inno-agent) | [Local Models](../topics/local-models.md#repo-hhyqhh--inno-agent) | [Computer Use](../topics/computer-use.md#repo-hhyqhh--inno-agent) | [Self Hosted](../topics/self-hosted.md#repo-hhyqhh--inno-agent)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, TUI, CLI, API
+- **Ecosystems:** Pi
+- **Best for:** Independent learners returning to a subject across multiple sessions; Practicing terminal exercises with feedback based on recorded runs
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 1,767
+
+**Key features**
+
+  - Learners can inspect and correct recorded goals and misconceptions.
+  - Wiki search combines keyword matches with links in a knowledge graph.
+  - A full-text index retrieves relevant passages from earlier conversations.
+
+<a id="repo-hindsightai--hindsight"></a>
+
+## [Hindsight](https://github.com/hindsightai/hindsight)
+
+A memory service that extracts facts from agent interactions, retrieves them across sessions and maintains evidence-linked observations for each memory bank.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-hindsightai--hindsight)
+- **Topics:** [Agent Memory](../topics/agent-memory.md#repo-hindsightai--hindsight) | [AI Agents](../topics/ai-agents.md#repo-hindsightai--hindsight) | [Context Engineering](../topics/context-engineering.md#repo-hindsightai--hindsight) | [Search](../topics/search.md#repo-hindsightai--hindsight) | [MCP](../topics/mcp.md#repo-hindsightai--hindsight) | [Coding Agents](../topics/coding-agents.md#repo-hindsightai--hindsight) | [Multi Provider](../topics/multi-provider.md#repo-hindsightai--hindsight) | [Local Models](../topics/local-models.md#repo-hindsightai--hindsight) | [Self Hosted](../topics/self-hosted.md#repo-hindsightai--hindsight)
+- **Kind:** Service
+- **Interfaces:** API, SDK, Agent integration, CLI, Web
+- **Ecosystems:** Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, Cline, Pi, LangChain, LangGraph, Vercel AI SDK, Ollama, OpenClaw, Hermes Agent
+- **Best for:** Developers personalizing a chatbot from a user's past interactions; Coding agents that need project history when starting a session
+- **Languages:** Python, TypeScript, Rust
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 75,602
+
+**Key features**
+
+  - Organizes facts and agent experiences into banks for users, agents or projects.
+  - Reranks results from keyword, vector, graph and time-based searches to fit a token budget.
+  - Updates observations as supporting evidence changes and keeps the source excerpts.
 
 <a id="repo-hkuds--deeptutor"></a>
 
@@ -965,6 +1104,29 @@ A self-hosted environment for running cloud coding agents and evaluating their w
   - Choose among model providers and agent implementations
   - Inspect changes and files while evaluating agent work
 
+<a id="repo-meilisearch--meilisearch"></a>
+
+## [Meilisearch](https://github.com/meilisearch/meilisearch)
+
+A Rust search service that indexes application documents and combines keyword and semantic matching through a REST API.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-meilisearch--meilisearch)
+- **Topics:** [Search](../topics/search.md#repo-meilisearch--meilisearch) | [Backend Development](../topics/backend-development.md#repo-meilisearch--meilisearch) | [Self Hosted](../topics/self-hosted.md#repo-meilisearch--meilisearch) | [Ecommerce](../topics/ecommerce.md#repo-meilisearch--meilisearch) | [Cloud](../topics/cloud.md#repo-meilisearch--meilisearch)
+- **Kind:** Service
+- **Interfaces:** API
+- **Ecosystems:** None established
+- **Best for:** Developers adding search suggestions and filters to a product catalog; Teams combining text relevance with location-based results
+- **Languages:** Rust
+- **License:** MIT AND OpenLDAP AND BUSL-1.1
+- **Lifecycle:** Active
+- **GitHub stars:** 60,277
+
+**Key features**
+
+  - Matches misspelled queries and supports configurable synonyms
+  - Combines full-text and vector retrieval in hybrid searches
+  - Filters by facets and sorts by document attributes or geographic location
+
 <a id="repo-mem0ai--mem0"></a>
 
 ## [Mem0](https://github.com/mem0ai/mem0)
@@ -1125,6 +1287,29 @@ A self-hosted browser interface for Hermes Agent that provides chat, session, wo
   - Browser chat with configured Hermes model providers and session management
   - Workspace browser, file preview, and transcript import or export
   - Agent profiles, persistent memory, skills, tasks, and scheduled-work controls
+
+<a id="repo-netdata--netdata"></a>
+
+## [Netdata](https://github.com/netdata/netdata)
+
+A monitoring system that stores metrics and evaluates alerts on each host. Operators can investigate anomalies in local dashboards or stream metrics to parent nodes for a wider view.
+
+- **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-netdata--netdata)
+- **Topics:** [Observability](../topics/observability.md#repo-netdata--netdata) | [Realtime](../topics/realtime.md#repo-netdata--netdata) | [Visualization](../topics/visualization.md#repo-netdata--netdata) | [Tracing](../topics/tracing.md#repo-netdata--netdata) | [DevOps](../topics/devops.md#repo-netdata--netdata) | [Self Hosted](../topics/self-hosted.md#repo-netdata--netdata) | [Containers](../topics/containers.md#repo-netdata--netdata) | [Machine Learning](../topics/machine-learning.md#repo-netdata--netdata) | [MCP](../topics/mcp.md#repo-netdata--netdata)
+- **Kind:** Application
+- **Interfaces:** Web, API, CLI, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Operations teams investigating changes across hosts, containers and services; Monitoring sites where data needs to stay on local infrastructure
+- **Languages:** Go, C, Rust
+- **License:** GPL-3.0-or-later
+- **Lifecycle:** Active
+- **GitHub stars:** 81,975
+
+**Key features**
+
+  - Collects system metrics at one-second intervals and scores them for anomalies
+  - Accepts OpenTelemetry traces and monitors network devices over SNMP
+  - Builds dashboards from collected metrics and evaluates custom alert rules
 
 <a id="repo-nomic-ai--gpt4all"></a>
 
@@ -1355,6 +1540,29 @@ A self-hosted Node.js server and React control plane for coordinating teams of A
   - Models companies, goals, projects, agents, roles, reporting lines, and task dependencies
   - Provides ticketed work with atomic checkout, session state, structured logs, activity, and audit trails
   - Schedules agent heartbeats and routines while enforcing scoped budget warnings and hard stops
+
+<a id="repo-pingcap--tidb"></a>
+
+## [TiDB](https://github.com/pingcap/tidb)
+
+TiDB is a distributed SQL database that serves transactions and analytical queries through a MySQL-compatible connection.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-pingcap--tidb)
+- **Topics:** [Databases](../topics/databases.md#repo-pingcap--tidb) | [Data Processing](../topics/data-processing.md#repo-pingcap--tidb) | [Self Hosted](../topics/self-hosted.md#repo-pingcap--tidb) | [Cloud](../topics/cloud.md#repo-pingcap--tidb) | [Search](../topics/search.md#repo-pingcap--tidb) | [Open Source](../topics/open-source.md#repo-pingcap--tidb)
+- **Kind:** Service
+- **Interfaces:** API
+- **Ecosystems:** None established
+- **Best for:** Applications that need transactions across multiple storage nodes; Teams running analytics on data that changes throughout the day
+- **Languages:** Go
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 40,848
+
+**Key features**
+
+  - Two-phase commit coordinates transactions across nodes.
+  - Raft replicates data and supports automatic failover.
+  - TiFlash takes columnar replicas of TiKV rows for analytical queries.
 
 <a id="repo-plastic-labs--honcho"></a>
 
@@ -1678,6 +1886,75 @@ An AI memory and context platform repository containing a hosted API, client int
   - Hybrid search combines document retrieval with stored memories
   - Processes text, files, images, videos, and code for searchable context
 
+<a id="repo-the-vibe-company--quivr"></a>
+
+## [Quivr](https://github.com/The-Vibe-Company/quivr)
+
+Quivr indexes incoming documents and images so applications can search existing content and receive alerts when new material matches a rule.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-the-vibe-company--quivr)
+- **Topics:** [Search](../topics/search.md#repo-the-vibe-company--quivr) | [Data Processing](../topics/data-processing.md#repo-the-vibe-company--quivr) | [Document Processing](../topics/document-processing.md#repo-the-vibe-company--quivr) | [Automation](../topics/automation.md#repo-the-vibe-company--quivr) | [Self Hosted](../topics/self-hosted.md#repo-the-vibe-company--quivr)
+- **Kind:** Service
+- **Interfaces:** API, Web
+- **Ecosystems:** None established
+- **Best for:** Teams monitoring an evolving document collection for specific topics; Developers adding hybrid search to an ingestion pipeline
+- **Languages:** Go, TypeScript, Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 39,713
+
+**Key features**
+
+  - Accepts uploads over HTTP or collects content through source connectors
+  - Uses plugins to read file formats and prepare searchable representations
+  - Supports hybrid retrieval with Weaviate
+
+<a id="repo-thu-maic--openmaic"></a>
+
+## [OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)
+
+OpenMAIC builds interactive lessons from a topic or document. Learners can discuss the material with simulated teachers and classmates, answer quizzes and work through projects.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-thu-maic--openmaic)
+- **Topics:** [Learning](../topics/learning.md#repo-thu-maic--openmaic) | [Multi Agent](../topics/multi-agent.md#repo-thu-maic--openmaic) | [Generative UI](../topics/generative-ui.md#repo-thu-maic--openmaic) | [Document Processing](../topics/document-processing.md#repo-thu-maic--openmaic) | [Speech to Text](../topics/speech-to-text.md#repo-thu-maic--openmaic) | [Multi Provider](../topics/multi-provider.md#repo-thu-maic--openmaic) | [Local Models](../topics/local-models.md#repo-thu-maic--openmaic) | [Self Hosted](../topics/self-hosted.md#repo-thu-maic--openmaic)
+- **Kind:** Application
+- **Interfaces:** Web, Agent integration, SDK, API
+- **Ecosystems:** Pi, OpenClaw, Ollama, Vercel AI SDK
+- **Best for:** Learners turning reading material into guided practice; Educators preparing interactive lessons and editable slide decks
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 48,415
+
+**Key features**
+
+  - Generates slides, quizzes and interactive simulations from source material
+  - Combines spoken explanations, whiteboard demonstrations and classroom discussion
+  - Provides guided project work with a tutor and explanation boards
+
+<a id="repo-tianma-if--edgeever"></a>
+
+## [EdgeEver](https://github.com/tianma-if/edgeever)
+
+EdgeEver is a self-hosted notebook that syncs written notes, tables and visual boards across devices. Users can clip web content and grant agents access to selected notebooks.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-tianma-if--edgeever)
+- **Topics:** [Cross Device](../topics/cross-device.md#repo-tianma-if--edgeever) | [Local First](../topics/local-first.md#repo-tianma-if--edgeever) | [Self Hosted](../topics/self-hosted.md#repo-tianma-if--edgeever) | [Search](../topics/search.md#repo-tianma-if--edgeever) | [Visualization](../topics/visualization.md#repo-tianma-if--edgeever) | [MCP](../topics/mcp.md#repo-tianma-if--edgeever) | [Agent Protocols](../topics/agent-protocols.md#repo-tianma-if--edgeever) | [Speech to Text](../topics/speech-to-text.md#repo-tianma-if--edgeever) | [Multi Provider](../topics/multi-provider.md#repo-tianma-if--edgeever)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop, Mobile, Agent integration, API, SDK
+- **Ecosystems:** Codex, Claude Code, OpenCode, OpenClaw, Hermes Agent, Pi
+- **Best for:** People collecting research from websites and email alongside their own notes; Teams sharing selected material from a privately hosted workspace
+- **Languages:** TypeScript, Rust, Swift
+- **License:** AGPL-3.0
+- **Lifecycle:** Active
+- **GitHub stars:** 4,564
+
+**Key features**
+
+  - Switches between rich text and Markdown editing
+  - Stores diagrams, whiteboards and mind maps alongside text notes
+  - Clips articles, selections and page regions through a browser extension
+
 <a id="repo-tiann--hapi"></a>
 
 ## [HAPI](https://github.com/tiann/hapi)
@@ -1724,6 +2001,29 @@ A local-first observability service for LLM agents that records their activity, 
   - Serves a dashboard with cost, latency, tool activity, replay, anomalies, and SQL access
   - Injects compact context through hooks and can block unresolved high-severity issues
 
+<a id="repo-toeverything--affine"></a>
+
+## [AFFiNE](https://github.com/toeverything/AFFiNE)
+
+A local-first workspace where collaborators can combine written pages, database views and freeform whiteboards on the same canvas.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-toeverything--affine)
+- **Topics:** [Realtime Collaboration](../topics/realtime-collaboration.md#repo-toeverything--affine) | [Local First](../topics/local-first.md#repo-toeverything--affine) | [Cross Device](../topics/cross-device.md#repo-toeverything--affine) | [Self Hosted](../topics/self-hosted.md#repo-toeverything--affine) | [Visualization](../topics/visualization.md#repo-toeverything--affine) | [Multimodal](../topics/multimodal.md#repo-toeverything--affine)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop, Mobile
+- **Ecosystems:** None established
+- **Best for:** Teams developing workshop sketches into shared plans and reference pages
+- **Languages:** TypeScript, Rust
+- **License:** MIT and AFFiNE Enterprise Edition terms
+- **Lifecycle:** Active
+- **GitHub stars:** 83,162
+
+**Key features**
+
+  - Arrange linked pages, sticky notes, shapes and web embeds alongside text
+  - Display structured records in multiple views
+  - Synchronize edits across clients in real time
+
 <a id="repo-topoteretes--cognee"></a>
 
 ## [Cognee](https://github.com/topoteretes/cognee)
@@ -1769,6 +2069,52 @@ An open-source durable execution platform for TypeScript AI agents and workflows
   - Runs long-lived tasks with durability, retries, queues, concurrency, and idempotency
   - Supports human-in-the-loop waits, schedules, realtime updates, and streaming
   - Provides logs, tracing, observability, environments, and deployment tooling
+
+<a id="repo-triliumnext--trilium"></a>
+
+## [Trilium Notes](https://github.com/TriliumNext/Trilium)
+
+A personal knowledge base that organizes notes in a tree while letting one note appear under multiple branches and in different collection views.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-triliumnext--trilium)
+- **Topics:** [Local First](../topics/local-first.md#repo-triliumnext--trilium) | [Search](../topics/search.md#repo-triliumnext--trilium) | [Cross Device](../topics/cross-device.md#repo-triliumnext--trilium) | [Visualization](../topics/visualization.md#repo-triliumnext--trilium) | [Self Hosted](../topics/self-hosted.md#repo-triliumnext--trilium) | [Automation](../topics/automation.md#repo-triliumnext--trilium) | [MCP](../topics/mcp.md#repo-triliumnext--trilium) | [Local Models](../topics/local-models.md#repo-triliumnext--trilium) | [Multi Provider](../topics/multi-provider.md#repo-triliumnext--trilium) | [Open Source](../topics/open-source.md#repo-triliumnext--trilium)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, Mobile, API, Agent integration
+- **Ecosystems:** Ollama, Claude Code, Codex, GitHub Copilot
+- **Best for:** Maintaining a research notebook with overlapping subjects and projects
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-or-later
+- **Lifecycle:** Active
+- **GitHub stars:** 39,583
+
+**Key features**
+
+  - Search full text and query notes by custom attributes
+  - Keep code, spreadsheets, diagrams and handwritten notes in the same tree
+  - View collections as calendars, Kanban boards, maps or presentations
+
+<a id="repo-typedb--typedb"></a>
+
+## [TypeDB Community Edition](https://github.com/typedb/typedb)
+
+A database server that models entities, relations and attributes as types and uses TypeQL to query data across type hierarchies.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-typedb--typedb)
+- **Topics:** [Databases](../topics/databases.md#repo-typedb--typedb) | [Self Hosted](../topics/self-hosted.md#repo-typedb--typedb) | [Open Source](../topics/open-source.md#repo-typedb--typedb)
+- **Kind:** Service
+- **Interfaces:** API, CLI
+- **Ecosystems:** None established
+- **Best for:** Applications where relationships have distinct roles and properties; Querying mixed populations of related subtypes
+- **Languages:** Rust, TypeQL
+- **License:** MPL-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 4,558
+
+**Key features**
+
+  - Define inheritance, ownership and permitted roles in the schema
+  - Let relations participate in other relations
+  - Match instances across subtypes or bind the type itself to a query variable
 
 <a id="repo-unclebob--swarm-forge"></a>
 
@@ -1839,6 +2185,29 @@ A local dashboard that reads supported AI-agent session logs to show token use, 
   - Waterfall traces for prompts, reasoning, tool calls, and responses
   - Per-project activity, heatmaps, agent leaderboards, and worktree rollups
 
+<a id="repo-volcengine--openviking"></a>
+
+## [OpenViking](https://github.com/volcengine/OpenViking)
+
+A context database that gives agents a shared virtual filesystem for project resources, persistent memories and skills, with semantic search by directory.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-volcengine--openviking)
+- **Topics:** [Agent Memory](../topics/agent-memory.md#repo-volcengine--openviking) | [Context Engineering](../topics/context-engineering.md#repo-volcengine--openviking) | [Agent Skills](../topics/agent-skills.md#repo-volcengine--openviking) | [Search](../topics/search.md#repo-volcengine--openviking) | [Databases](../topics/databases.md#repo-volcengine--openviking) | [MCP](../topics/mcp.md#repo-volcengine--openviking) | [Self Hosted](../topics/self-hosted.md#repo-volcengine--openviking) | [Local Models](../topics/local-models.md#repo-volcengine--openviking)
+- **Kind:** Service
+- **Interfaces:** API, SDK, CLI, Agent integration, Web, Desktop
+- **Ecosystems:** Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, Pi, OpenClaw, Hermes Agent, Ollama, LangChain, LangGraph
+- **Best for:** Teams sharing editable context across agents and sessions; Developers building retrieval into an agent through an SDK or HTTP
+- **Languages:** Python, Rust
+- **License:** AGPL-3.0
+- **Lifecycle:** Active
+- **GitHub stars:** 43,931
+
+**Key features**
+
+  - Browse resources by viking:// URI and read generated summaries before full documents
+  - Restrict direct or session-aware retrieval to a project subtree
+  - Archive sessions and extract memories into editable Markdown
+
 <a id="repo-waynesutton--opensync"></a>
 
 ## [opensync](https://github.com/waynesutton/opensync)
@@ -1861,6 +2230,29 @@ A hosted or self-hosted dashboard and API for collecting AI coding-session data 
   - Syncs sessions in real time through separate plugins for OpenCode, Claude Code, Codex CLI, Cursor, Pi, and Factory Droid
   - Provides full-text, semantic, and hybrid session search alongside an API for sessions, search, context, and export
   - Offers dashboard views for usage, sessions, evaluations, and analytics including model, project, and cost breakdowns
+
+<a id="repo-zengliangyi--chatcrystal"></a>
+
+## [ChatCrystal](https://github.com/ZengLiangYi/ChatCrystal)
+
+A local-first knowledge base that imports coding agent conversations, extracts searchable notes and lets agents reuse past solutions through MCP.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-zengliangyi--chatcrystal)
+- **Topics:** [Agent Memory](../topics/agent-memory.md#repo-zengliangyi--chatcrystal) | [Search](../topics/search.md#repo-zengliangyi--chatcrystal) | [Local First](../topics/local-first.md#repo-zengliangyi--chatcrystal) | [MCP](../topics/mcp.md#repo-zengliangyi--chatcrystal) | [Visualization](../topics/visualization.md#repo-zengliangyi--chatcrystal) | [Self Hosted](../topics/self-hosted.md#repo-zengliangyi--chatcrystal) | [Local Models](../topics/local-models.md#repo-zengliangyi--chatcrystal) | [Cross Device](../topics/cross-device.md#repo-zengliangyi--chatcrystal)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, CLI, Agent integration, API
+- **Ecosystems:** Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode, Cline, Pi, Hermes Agent, Ollama
+- **Best for:** Developers recovering decisions and snippets from several coding assistants; People who want to browse saved experience by topic or semantic similarity
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 67
+
+**Key features**
+
+  - Watch session files for changes and import supported WSL histories on Windows
+  - Extract summaries, conclusions, code snippets and tags from conversations
+  - Explore related notes through semantic search and a graph of co-occurring tags
 
 <a id="repo-zeroclaw-labs--zeroclaw"></a>
 

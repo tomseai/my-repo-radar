@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "catalog_schema_version": 2,
-  "count": 415,
+  "count": 454,
   "entries": [
     {
       "id": "github:0xtbug/zero-limit",
@@ -2335,6 +2335,43 @@
       "text": "carmahhawwari ui-design-brain ui design brain skill-or-plugin a cursor skill and markdown knowledge pack for ai-assisted ui development, supplying component-specific best practices, layout patterns, aliases, accessibility guidance, design directions, and anti-patterns for about 60 interface components. cursor users who want reusable ui design guidance applied while generating interfaces teams sharing component and layout conventions through a project-local cursor skill frontend-and-ui ai-agents agent-skills code-generation design-systems accessibility frontend-development cursor cursor design-interfaces improve-developer-workflow guidance for about 60 common interface components component best practices, common layouts, aliases, and anti-patterns accessibility guidance including focus, aria, and keyboard-navigation considerations five named design directions, from modern saas to data-dashboard styling personal and project-local installation paths for cursor skills agent-integration clone into a personal cursor skills directory clone into a project .cursor/skills directory copy skill.md and components.md manually cursor skills directory markdown knowledge base mit mit license provides concrete component-level guidance instead of only broad style prompts can be installed per user or committed with a project for shared conventions explicitly includes accessibility and anti-pattern guidance alongside visual direction it is tailored to cursor's skills mechanism rather than being a framework-agnostic ui runtime the retained release feed has no entries, so no project release can be established the retained bundle lists skill.md and components.md but does not include their contents for independent review generated output still depends on the coding agent and the application context supplied by the user a cursor skill that gives ai agents real ui component knowledge — best practices, layout patterns, and design-system conventions for 60+ interface components — so it generates production-grade ui instead of generic output."
     },
     {
+      "id": "github:caudal-labs/caudalflow",
+      "name": "CaudalFlow",
+      "owner": "caudal-labs",
+      "url": "https://github.com/caudal-labs/caudalflow",
+      "category": "ai-assistants",
+      "topics": [
+        "chat-ui",
+        "visualization",
+        "context-engineering",
+        "tool-use",
+        "multi-provider",
+        "local-models",
+        "self-hosted"
+      ],
+      "ecosystems": [
+        "vercel-ai-sdk"
+      ],
+      "interfaces": [
+        "web"
+      ],
+      "kind": "application",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "react",
+        "nodejs"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 40,
+      "text": "caudal-labs caudalflow caudalflow application a browser workspace for exploring a question through several ai chats and asking a model to combine selected threads into a new answer. comparing competing explanations without losing the original discussion organizing follow-up questions across separate research projects ai-assistants chat-ui visualization context-engineering tool-use multi-provider local-models self-hosted vercel-ai-sdk vercel ai sdk run-personal-or-team-tools typescript react nodejs start a branch from a passage or an entire reply with inherited context. give a merge node a question to answer using several parent conversations. ask the sidebar assistant to create, connect or revise nodes. search the canvas, bookmark passages and export workspaces as json or markdown. web install dependencies from source with npm and node.js 20.12 or later. deploy a repository fork to vercel. typescript react flow zustand hono vercel ai sdk node.js mit mit license mock replies let users try the canvas without provider credentials. chat and canvas tools share provider settings, including custom local endpoints. real model calls require the backend alongside the frontend. the sidebar sends a fresh canvas snapshot to the backend at each step. browser settings store keys in localstorage. public deployments with server keys need access controls to limit who can use them. a visual canvas for ai conversations. branch into sidequests, explore in parallel, and merge insights back together."
+    },
+    {
       "id": "github:ccusage/ccusage",
       "name": "ccusage",
       "owner": "ccusage",
@@ -2584,6 +2621,42 @@
       "text": "checkcheckzz system-design-interview system design interview curated-list a compact interview-preparation guide that combines a suggested design discussion approach with categorized links to system-design articles, real-system references, questions, books, and object-oriented-design material. preparing a structured response to a system-design interview question finding further reading and real-system references by topic learning-and-reference learning tutorials reference documentation learn-and-reference interview guidance for clarifying requirements, sketching high-level architecture, and detailing components curated introductory links on scalability, distributed-systems concepts, and system-design patterns company engineering-blog directory for researching prospective interviewers real-product and system references including distributed-storage, data-processing, and architecture material question-specific reference links for cdn, search, feeds, url shortening, caching, and other design prompts object-oriented-design interview tips and an additional design-pattern reference no installation; browse readme.md open the linked articles, papers, blogs, and books as needed markdown system-design interview checklist curated external reading index company engineering-blog directory no license file found in retained source bundle puts an actionable interview flow next to resources for deeper study covers both broad concepts and concrete product-design prompts can be used directly in a browser without a local toolchain it is primarily a link collection rather than a self-contained tutorial or implementation project many external references are older or independently maintained, so availability and currency need checking the retained source bundle contains no license file, leaving reuse rights unclear the cached releases feed has no entries, so no latest versioned release can be established system design interview for it companies design-systems interview interview-preparation interview-questions system system-design"
     },
     {
+      "id": "github:chekrizh/Interactive-Map-Builder",
+      "name": "Interactive Map Builder",
+      "owner": "chekrizh",
+      "url": "https://github.com/chekrizh/Interactive-Map-Builder",
+      "category": "developer-tooling",
+      "topics": [
+        "visualization",
+        "agent-skills",
+        "documentation",
+        "developer-productivity"
+      ],
+      "ecosystems": [
+        "claude-code",
+        "codex"
+      ],
+      "interfaces": [
+        "agent-integration",
+        "web"
+      ],
+      "kind": "skill-or-plugin",
+      "languages": [
+        "JavaScript",
+        "Python"
+      ],
+      "technologies": [
+        "javascript",
+        "python"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 13,
+      "text": "chekrizh interactive-map-builder interactive map builder skill-or-plugin two agent skills turn repository evidence into an offline html map that connects architectural diagrams and request paths to source lines. onboarding developers to an unfamiliar codebase explaining how a request moves between services and components developer-tooling visualization agent-skills documentation developer-productivity claude-code codex claude code codex improve-developer-workflow learn-and-reference javascript python group independently running parts and their components using c4 concepts. animate a particular scenario with an explanation at each hop. navigate from a component to its files, code walkthrough or database tables. validate map json and optionally check paths against a local checkout. agent-integration web install the plugin through the claude code or codex marketplace. add both skills with the skills cli or copy their folders manually. javascript python python 3 standard library renderer vite embedded html viewer mit mit license readers need only a browser to explore the generated file offline. a reusable viewer lets the agent focus on the system description. generation requires an agent and python 3; the viewer alone cannot analyze repositories. the optional review adds time and may use the original agent when a separate reviewer is unavailable. the optional screenshot check needs playwright and chromium. understand unfamiliar codebases. explore the architecture, follow execution flows, and drill down to the source - all in interactive map. agent-skills architecture-diagram c4-model claude-code claude-code-plugin claude-code-skill claude-skills code-visualization code-visualization-tool codebase-visualization developer-tools onboarding onboarding-tools repository-visualization software-architecture system-design"
+    },
+    {
       "id": "github:chenglou/pretext",
       "name": "Pretext",
       "owner": "chenglou",
@@ -2613,6 +2686,53 @@
       "confidence": "high",
       "stars": 51217,
       "text": "chenglou pretext pretext library a javascript and typescript library for measuring multiline text without dom reflow, using cached canvas measurements and unicode-aware line breaking for height prediction and custom rendering. predicting text heights for virtualized or dynamically sized web interfaces building custom multiline layouts or renderers that need line-level geometry frontend-and-ui frontend-development web performance build-web-applications design-interfaces typescript javascript dom-free paragraph height and line-count calculation through prepare and layout apis line-level ranges, statistics, and materialization for manual text rendering support for normal and pre-wrap whitespace, keep-all word breaking, and letter spacing rich-inline helper for mentions, chips, code spans, and boundary whitespace handling supports custom rendering in the dom, canvas, and svg published esm package with typescript declarations and a separate rich-inline export sdk npm package build from source with bun typescript javascript canvas 2d text measurement intl.segmenter esm package exports mit mit license avoids layout-triggering dom measurements on its primary height-calculation path supports both high-level height prediction and low-level line geometry for custom renderers documents limitations and compatibility details for multilingual and rich-inline text requires canvas 2d and unicode property escapes. text in certain scripts written without spaces, including thai and khmer, also requires intl.segmenter. it is not a full font-rendering or general css inline-formatting engine the readme identifies system-ui as unsafe for layout accuracy on macos and advises a named font consumers should review changelog entries when upgrading fast, accurate & comprehensive text measurement & layout canvas javascript line-breaking occlusion text-layout text-measurement typescript typography virtualization"
+    },
+    {
+      "id": "github:chenxiachan/thoughtdag",
+      "name": "ThoughtDAG",
+      "owner": "chenxiachan",
+      "url": "https://github.com/chenxiachan/thoughtdag",
+      "category": "context-and-memory",
+      "topics": [
+        "context-engineering",
+        "agent-memory",
+        "visualization",
+        "chat-ui",
+        "mcp",
+        "local-first",
+        "local-models",
+        "multi-provider"
+      ],
+      "ecosystems": [
+        "claude-code",
+        "codex",
+        "pi",
+        "ollama",
+        "vercel-ai-sdk"
+      ],
+      "interfaces": [
+        "desktop",
+        "web",
+        "cli",
+        "agent-integration"
+      ],
+      "kind": "application",
+      "languages": [
+        "TypeScript",
+        "JavaScript"
+      ],
+      "technologies": [
+        "typescript",
+        "javascript",
+        "react",
+        "nodejs"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 863,
+      "text": "chenxiachan thoughtdag thoughtdag application a visual context editor for ai conversations and local agent sessions. users connect earlier exchanges into a graph and inspect which material will reach the model before sending the next question. reusing selected parts of earlier agent sessions in new questions testing how different conversation histories affect a response context-and-memory context-engineering agent-memory visualization chat-ui mcp local-first local-models multi-provider claude-code codex pi ollama vercel-ai-sdk claude code codex pi ollama vercel ai sdk run-personal-or-team-tools improve-developer-workflow typescript javascript react nodejs exclude a branch from a request without deleting its nodes. start a question from a passage in a pdf, web page or previous answer. explore local claude code, codex, pi and deepseek harness sessions as graphs. retrieve excerpts from past discussions with optional relevance ranking. fetch the local ollama model catalog and choose models per node. desktop web cli agent-integration download the desktop app for macos, windows or linux. run the proxy and vite frontend from source with npm. use npx for the cli or install the deepseek harness plugin. typescript javascript react flow electron node.js vite vercel ai sdk mit mit license request previews expose the effect of edits before a model call. a read-only mcp interface gives agents access alongside the visual editor. the hosted demo lacks the local session and recall features. remote providers receive selected content, and external search tools can send queries even with local inference. the v0.5.30 tag matches the desktop package. the release feed reports an ongoing build and does not confirm binary availability. your thinking deserves a map: an infinite canvas where llm conversations grow into an editable thought graph. wires are the context. agentic-search ai-tools context-engineering cordis-plugin dag deepseek-harness-plugin dsh-plugin human-in-the-loop infinite-canvas knowledge-graph llm local-first mcp note-taking ollama pkm react-flow research-tool self-hosted"
     },
     {
       "id": "github:ChinaSiro/claude-code-sourcemap",
@@ -2999,6 +3119,47 @@
       "confidence": "medium",
       "stars": 1409,
       "text": "codewebchat cwc github:robertpiosik/codewebchat cwc skill-or-plugin an editor extension that turns selected workspace files into structured markdown prompts for browser chatbots, configured model apis, or agentic clis and helps apply the resulting edits. vs code users who want file-aware prompts for hosted chats or their own model apis developers who want to move selected code context between the editor and web chat tools context-and-memory code-generation context-engineering codebase-search llms developer-productivity multi-provider local-first codex claude-code opencode codex claude code opencode improve-developer-workflow typescript nodejs context selection for workspace files and selected web documents prompt types for file edits, questions, cursor completions, and relevant-file discovery browser extension that fills prompts into supported web-chat interfaces api tools for completions, context editing, intelligent updates, and commit messages saved workspaces, checkpoints, and configurable model-provider settings web ide build locally using the repository installation script build the editor extension from source with pnpm typescript visual studio code extension api react node.js webpack noassertion license terms not established in retained evidence keeps context selection and prompt construction inside the editor workflow supports both copy-and-paste web chats and direct configured-provider api calls documents local operation, direct provider requests, and no telemetry as project principles reuse rights are unknown because no license terms are retained with the research bundle selected file and web-document content is included in prompts sent to the chosen chatbot or provider applying generated changes can use model-assisted full-file rewrites after failed or partial edits the project supports building the extension locally from its public source. blazing fast ai coding"
+    },
+    {
+      "id": "github:codexu/note-gen",
+      "name": "NoteGen",
+      "owner": "codexu",
+      "url": "https://github.com/codexu/note-gen",
+      "category": "productivity-and-content",
+      "topics": [
+        "local-first",
+        "cross-device",
+        "search",
+        "chat-ui",
+        "llms",
+        "multi-provider",
+        "mcp",
+        "agent-skills",
+        "visualization"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "desktop",
+        "mobile"
+      ],
+      "kind": "application",
+      "languages": [
+        "TypeScript",
+        "Rust"
+      ],
+      "technologies": [
+        "typescript",
+        "rust",
+        "nextjs",
+        "react",
+        "sqlite"
+      ],
+      "license": "GPL-3.0-only",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 13154,
+      "text": "codexu note-gen notegen application a local markdown notebook that collects text, recordings, links and screenshots and can use ai to turn selected items into an editable draft. turning meeting fragments into minutes or a week's reading into a report writers who want to keep their files usable in other markdown editors productivity-and-content local-first cross-device search chat-ui llms multi-provider mcp agent-skills visualization run-personal-or-team-tools typescript rust nextjs react sqlite filter captures by type, date or tag before drafting from a template switch between visual and source editing and review file history build topic pages with citations back to the original material using llm wiki combine keyword and vector retrieval for questions about saved material edit diagrams and mind maps on a canvas connect mcp servers and install skills for agent workflows desktop mobile desktop downloads for windows, macos and linux android arm64 apk or ios testflight typescript rust tauri react next.js sqlite gpl-3.0-only gnu general public license v3.0 plain markdown files can move between editors without an export step local writing works before setting up ai or choosing a sync provider desktop builds are marked beta and mobile builds alpha; sync options vary by platform wiki generation needs a chat model and semantic retrieval needs a separate embedding configuration capture first. organize later. a local-first markdown app that turns scattered records into clear notes with ai. agent ai-notes knowledge-base knowledge-management llm local-first markdown markdown-editor mcp nextjs note-taking open-source personal-knowledge-management rag tauri webdav"
     },
     {
       "id": "github:coleam00/Archon",
@@ -3931,6 +4092,50 @@
       "text": "decolua 9router 9router service a self-hosted ai gateway and dashboard that presents one openai-compatible endpoint to coding tools while routing requests across configured model providers, accounts, and fallback combinations. running local or self-hosted model routing for compatible coding tools combining provider subscriptions, api keys, and fallback models behind one endpoint model-access llms llm-gateways model-routing multi-provider self-hosted token-usage claude-code codex github-copilot cursor openclaw claude code codex github copilot cursor openclaw improve-developer-workflow run-personal-or-team-tools javascript docker openai-compatible api plus translation among openai, claude, gemini, cursor, kiro, vertex, and other formats configurable model combinations with account- and provider-level fallback oauth and api-key provider connections with token refresh and quota tracking rtk compression for tool-result content before upstream format translation dashboard for provider configuration, request logs, usage analytics, and costs local sqlite-backed storage with docker and vps deployment guidance cli web api npm global package docker image build from source with node.js javascript next.js react sqlite server-sent events mit mit license adapts one compatible endpoint to several upstream provider formats includes both routing resilience and operational visibility in a local dashboard offers low-friction npm and docker starts alongside self-hosted deployment instructions connecting providers requires credentials, provider-specific quotas, and configuration choices tool-result compression and output-shaping features can change content sent to or returned from models the documented initial dashboard password and default secrets must be changed for real or internet-exposed deployments cloud sync is optional but introduces an external sync endpoint beyond a purely local installation the pinned cli manifest lists v0.5.119. repository tags and the release marked latest on github can differ. unlimited free ai coding. connect claude code, codex, cursor, cline, copilot, antigravity to free claude/gpt/gemini via 40+ providers. auto-fallback, rtk -40% tokens, never hit limits. ai-agents ai-gateway anthropic chatgpt claude claude-code cline codex copilot cursor deepseek free-ai gemini gemini-cli llm llm-gateway openai openai-proxy qwen token-saver"
     },
     {
+      "id": "github:deeplethe/utopia",
+      "name": "Utopia",
+      "owner": "deeplethe",
+      "url": "https://github.com/deeplethe/utopia",
+      "category": "data-and-processing",
+      "topics": [
+        "data-processing",
+        "databases",
+        "document-processing",
+        "search",
+        "self-hosted",
+        "local-models",
+        "ai-agents",
+        "mcp",
+        "chat-ui",
+        "visualization"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "web",
+        "api",
+        "agent-integration",
+        "cli"
+      ],
+      "kind": "application",
+      "languages": [
+        "Rust",
+        "TypeScript"
+      ],
+      "technologies": [
+        "rust",
+        "typescript",
+        "react",
+        "postgres",
+        "docker"
+      ],
+      "license": "Apache-2.0",
+      "lifecycle": "experimental",
+      "archived": false,
+      "confidence": "high",
+      "stars": 7945,
+      "text": "deeplethe utopia utopia application a self-hosted knowledge graph application that extracts facts from records, tracks both when they applied and when they were learned, and lets teams investigate changes through a graph browser, chat or api. reconstructing which contract terms applied before a later amendment reviewing disputed facts and entity matches across business records data-and-processing data-processing databases document-processing search self-hosted local-models ai-agents mcp chat-ui visualization manage-data run-personal-or-team-tools rust typescript react postgres docker import documents and spreadsheets or submit structured observations via api define entity types and relationships in an ontology editor link corrections to earlier versions while preserving source evidence review conflicts, reverse merges and inspect a log of decisions combine full-text and vector search with passage citations let agents query a specific knowledge base over mcp and propose additions for review web api agent-integration cli docker compose with the published application image and postgresql build from source with the compose build override rust typescript postgresql with pgvector tantivy axum react apache-2.0 apache license 2.0 separate timelines distinguish what happened from what was known at the time structured observations can enter the graph without model extraction the feed contains only release candidates, most recently v0.1.0-rc9 on 2026-10-11 document extraction requires configured chat and embedding endpoints database migrations are forward-only; upgrades require backups of both the database and data directory the first registered account becomes administrator and the initial knowledge base is public within the deployment world's first open-source enterprise world model. agent-memory bitemporal graphrag knowledge-base knowledge-graph llm ontology pgvector postgresql rag rust self-hosted semantic-search temporal-knowledge-graph world-model"
+    },
+    {
       "id": "github:deepseek-ai/deepseek-harness",
       "name": "DeepSeek Harness",
       "owner": "deepseek-ai",
@@ -4163,6 +4368,44 @@
       "text": "dmmulroy anti-slop anti-slop skill-or-plugin an opinionated, source-vendored oxlint plugin and agent skill that enforces evidence-preserving typescript and javascript patterns, with an optional effect-specific rule set. typescript and javascript teams that want strict, locally customizable lint policy coding-agent workflows that can install and maintain vendored oxlint rules testing-and-quality agent-skills policy-enforcement testing developer-productivity test-software improve-developer-workflow typescript javascript nodejs generic lint rules covering type evidence, runtime narrowing, dictionaries, mocks, assertions, performance, and spacing five opt-in effect rules for tagged values, matching, error handling, and service construction boundaries agent skill for initial installation and customization-preserving updates with provenance tracking manual source-vendoring workflow with exact oxlint and @oxlint/plugins version alignment same-file alias and lexical-scope analysis through oxlint estree apis agent-integration npx skills add dmmulroy/anti-slop --skill install-anti-slop manually vendor the src directory and register it in oxlint.config.ts typescript javascript oxlint @oxlint/plugins effect agent skills mit mit license provides broad, documented policy coverage for preserving type evidence and discouraging low-signal patterns vendoring makes the rules inspectable and adaptable to local standards the installation skill supports conservative updates that preserve customizations and record provenance dedicated rule tests and ci cover linting, tests, type checking, and skill-asset drift the rules intentionally reflect the maintainer's preferences rather than a universal coding standard there is no official npm package; adopters own the vendored copy and its maintenance analysis is syntactic and same-file scoped, without typescript type-checker or cross-file inference several rules omit autofixes because safe rewrites require semantic review the maintainer recommends cloudflare’s oxlint configuration for most adopters and reserves this project for rules or behavior unique to it opinionated oxlint rules for rejecting low-evidence typescript and javascript patterns agent-skills linting oxlint typescript"
     },
     {
+      "id": "github:docmost/docmost",
+      "name": "Docmost",
+      "owner": "docmost",
+      "url": "https://github.com/docmost/docmost",
+      "category": "productivity-and-content",
+      "topics": [
+        "documentation",
+        "realtime-collaboration",
+        "self-hosted",
+        "search",
+        "visualization",
+        "mcp"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "web",
+        "api",
+        "agent-integration"
+      ],
+      "kind": "application",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "react",
+        "nodejs",
+        "postgres",
+        "docker"
+      ],
+      "license": "AGPL-3.0-only",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 22702,
+      "text": "docmost docmost docmost application a web wiki for teams to coedit documentation, organize pages into spaces, discuss revisions and share selected material publicly. teams maintaining shared handbooks or technical documentation groups migrating existing notion or markdown content into a self-hosted wiki productivity-and-content documentation realtime-collaboration self-hosted search visualization mcp collaborate-on-work run-personal-or-team-tools typescript react nodejs postgres docker coedit pages in real time and inspect page history arrange nested pages by dragging them and assign labels for discovery manage access through spaces and groups resolve comment threads and mention teammates or related pages embed draw.io, excalidraw and mermaid diagrams alongside equations and tables import notion content and exchange pages in markdown or html web api agent-integration hosted docmost cloud self-host with docker compose typescript react tiptap nestjs on node.js postgresql redis agpl-3.0-only gnu affero general public license v3.0 for the core synced blocks let teams reuse content across pages diagrams, discussions and revision history stay alongside the documentation rest api access, ai and mcp, sso and page-level permissions require a paid edition full-text search inside pdf and docx attachments and confluence import also require payment the v0.98.2 release updates the docker image and dependencies; the pinned package manifest still reports 0.98.1 docmost is an open-source collaborative wiki and documentation software. it is an open-source alternative to confluence and notion. ai ai-agents collaborative confluence document documentation documents dot dots drawio knowledge-base mediawiki miro notion notion-alternative open-source opensource quip realtime-collaboration wiki"
+    },
+    {
       "id": "github:dolthub/dolt",
       "name": "Dolt",
       "owner": "dolthub",
@@ -4251,6 +4494,39 @@
       "confidence": "medium",
       "stars": 6341,
       "text": "dontriskit awesome-ai-system-prompts awesome-ai-system-prompts reference a markdown guide and repository collection that examines captured system prompts from ai products to identify patterns for agent roles, tools, planning, context, safety, and interaction style. studying patterns in public or captured ai-system prompts before designing an agent comparing prompt structure, tool instructions, and workflow conventions across products learning-and-reference learning ai-agents llms prompt-engineering documentation reference cline claude-code cline claude code build-ai-products learn-and-reference eight-principle guide covering role definition, structure, tool use, planning, context, constraints, safety, and tone case studies of v0, same.new, manus, chatgpt, and other ai systems repository-organized source materials for prompts, tools, and related instruction files examples of prompt schemas, tags, tool etiquette, and iterative agent loops synthesis of common practices and architectural differences among the captured systems no installation; browse or clone the repository markdown provider- and product-organized prompt files long-form prompt-pattern guide mit mit license pairs a structured explanatory guide with concrete examples from several products makes prompt-design concerns such as tool use, planning, and safety easy to compare useful as reference material without requiring a runtime or service installation captured prompts can be incomplete, version-specific, outdated, or inaccurately attributed the repository's mit license does not by itself establish reuse rights for third-party prompt content it contains the guide's interpretations and recommended practices should be independently evaluated for a target model and risk context the retained github releases feed has no entries, so no project release can be established 🧠 curated collection of system prompts for top ai tools. perfect for ai agent builders and prompt engineers. incuding: chatgpt, claude, perplexity, manus, claude-code, loveable, v0, grok, same new, windsurf, notion, and metaai."
+    },
+    {
+      "id": "github:drawdb-io/drawdb",
+      "name": "drawDB",
+      "owner": "drawdb-io",
+      "url": "https://github.com/drawdb-io/drawdb",
+      "category": "developer-tooling",
+      "topics": [
+        "databases",
+        "visualization",
+        "code-generation",
+        "backend-development",
+        "self-hosted"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "web"
+      ],
+      "kind": "application",
+      "languages": [
+        "JavaScript"
+      ],
+      "technologies": [
+        "javascript",
+        "react",
+        "docker"
+      ],
+      "license": "AGPL-3.0",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 40523,
+      "text": "drawdb-io drawdb drawdb application a browser editor for modeling relational schemas as entity-relationship diagrams, importing existing structures and generating sql and migrations. developers planning table relationships before writing sql teams documenting an existing database without sharing its credentials developer-tooling databases visualization code-generation backend-development self-hosted improve-developer-workflow build-backend-services javascript react docker edit tables and relationships visually in a customizable workspace import sql scripts and export a diagram as sql generate migrations from schema changes turn pasted metadata query results into an automatically arranged diagram import schemas from postgresql, mysql, mariadb, sql server, sqlite and oracle web open the hosted editor at drawdb.app install dependencies with npm and build the frontend from source run the published docker image or build it locally javascript react vite dexie dbml core drawdb sql parser agpl-3.0 gnu affero general public license v3 the hosted editor supports modeling without an account database import uses schema metadata without requiring row data or a connection string self-hosted file sharing needs the separate drawdb server and a configured backend url database import involves running a query in an external sql client and pasting its output free, simple, and intuitive online database diagram editor and sql generator. database database-design database-diagram database-schema dbml diagram-editor editor er-diagram erd erdiagram indexeddb mariadb mcp oracle-database oracle-db postgresql schema-design sql sql-server sqlite"
     },
     {
       "id": "github:DrCatHicks/informed-patient",
@@ -4672,6 +4948,51 @@
       "confidence": "high",
       "stars": 18671,
       "text": "ether etherpad etherpad application a self-hosted realtime collaborative text editor with authorship tracking, revision history, plugins, localization, and optional ai assistance. teams and communities that need a controllable collaborative document editor organizations that prefer self-hosting and no mandatory telemetry productivity-and-content realtime-collaboration realtime self-hosted document-processing open-source collaborate-on-work run-personal-or-team-tools typescript nodejs docker supports simultaneous editing with authorship colors and shared presence retains complete revision history with a visual timeslider extends through plugins and supports more than one hundred languages offers optional ai features while allowing users to choose the model web api node.js source installation docker compose typescript node.js docker database adapters apache-2.0 apache license 2.0 mature collaborative editing with self-hosting and extensive plugin support keeps full revision history and does not require telemetry the retained readme says the small volunteer team is looking for additional maintainers source installation requires node.js 24 or newer and a production database needs separate setup etherpad: a modern really-real-time collaborative document editor. collaboration collaborative collaborative-ai collaborative-editing collaborative-framework collaborative-research collaborative-writing document documents etherpad pdf-generation rich-text-editor video-conference video-conferencing web-editor"
+    },
+    {
+      "id": "github:eugeniughelbur/obsidian-second-brain",
+      "name": "obsidian-second-brain",
+      "owner": "eugeniughelbur",
+      "url": "https://github.com/eugeniughelbur/obsidian-second-brain",
+      "category": "context-and-memory",
+      "topics": [
+        "agent-memory",
+        "agent-skills",
+        "search",
+        "local-first",
+        "multi-agent",
+        "mcp",
+        "automation",
+        "local-models"
+      ],
+      "ecosystems": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini-cli",
+        "opencode",
+        "hermes-agent",
+        "pi",
+        "ollama"
+      ],
+      "interfaces": [
+        "agent-integration",
+        "cli"
+      ],
+      "kind": "skill-or-plugin",
+      "languages": [
+        "Python",
+        "Shell"
+      ],
+      "technologies": [
+        "python"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 5750,
+      "text": "eugeniughelbur obsidian-second-brain obsidian-second-brain skill-or-plugin agent skills and hooks turn conversations into linked markdown notes in an obsidian vault and retrieve relevant context for later sessions. keeping project decisions and tasks across coding sessions handing work between agents through a shared log context-and-memory agent-memory agent-skills search local-first multi-agent mcp automation local-models claude-code codex cursor gemini-cli opencode hermes-agent pi ollama claude code codex cursor gemini cli opencode hermes agent pi ollama improve-developer-workflow run-personal-or-team-tools python extract people, tasks and decisions from a chat into linked notes optionally insert a short selection of relevant notes into incoming prompts build a semantic search index using local ollama embeddings or a remote endpoint share crew job records through claude code, codex and cursor hooks access vault tools through the bundled mcp server agent-integration cli install the claude code marketplace plugin and set the vault path build skills for codex or opencode, or use dedicated gemini cli, hermes agent or pi builds use git and uv for setup and python helpers; only the classic script installer also needs jq python shell obsidian markdown vault agent skills ollama model context protocol mit mit license notes remain readable and editable independently of the agent that created them crew can share a plain folder even without obsidian the calendar command requires claude code and google calendar mcp the opt-in background agent can edit notes without individual approval the standalone codex and opencode builds are deprecated in favor of the shared agent skills build persistent memory for claude code, codex and 6 other ai agents, stored as plain markdown in your obsidian vault. new: crew, one shared logbook so claude code, codex, cursor and grok bot know what each other did. 48 commands: semantic search, self-rewriting notes, key-less research, scheduled agents. agent-memory agent-skills ai-note-taking ai-second-brain claude claude-code claude-code-skill claude-memory claude-plugin claude-skill codex karpathy-llm-wiki knowledge-graph knowledge-management obsidian obsidian-md obsidian-second-brain personal-knowledge-management pkm second-brain"
     },
     {
       "id": "github:EveryInc/compound-engineering-plugin",
@@ -5975,6 +6296,52 @@
       "text": "googlechrome modern-web-guidance modern web guidance skill-or-plugin a distribution of coding-agent skills and searchable guides for modern web apis, browser compatibility, and frontend practices. developers guiding coding agents toward modern web platform patterns frontend-and-ui frontend-development web accessibility performance agent-skills coding-agents claude-code codex github-copilot pi claude code codex github copilot pi build-web-applications improve-developer-workflow design-interfaces nodejs targeted guides on css, browser apis, accessibility, and performance cli search and guide retrieval legacy-pattern scanning for existing codebases agent skill and plugin installation options cli agent-integration npx interactive installer supported agent plugin marketplaces javascript node.js 22 or later apache license 2.0 and cc by 4.0 practical, focused web guidance is available directly in agent workflows search, retrieval, and legacy scanning support different stages of development node.js 22 or later is required for the cli installer. anonymous telemetry includes agent-generated cli search queries; disable_telemetry=1 opts out. this is the distribution repository; source development and issue reporting use modern-web-guidance-src. keep your coding agent up to date with the latest web best practices"
     },
     {
+      "id": "github:GoogleCloudPlatform/knowledge-compiler",
+      "name": "Knowledge Compiler",
+      "owner": "GoogleCloudPlatform",
+      "url": "https://github.com/GoogleCloudPlatform/knowledge-compiler",
+      "category": "context-and-memory",
+      "topics": [
+        "agent-memory",
+        "agent-skills",
+        "document-processing",
+        "local-first",
+        "search",
+        "visualization",
+        "mcp",
+        "context-engineering"
+      ],
+      "ecosystems": [
+        "gemini-cli",
+        "claude-code",
+        "cursor",
+        "github-copilot",
+        "codex",
+        "opencode",
+        "hermes-agent",
+        "openclaw"
+      ],
+      "interfaces": [
+        "agent-integration",
+        "cli",
+        "web",
+        "api"
+      ],
+      "kind": "skill-or-plugin",
+      "languages": [
+        "Python"
+      ],
+      "technologies": [
+        "python"
+      ],
+      "license": "Apache-2.0",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 424,
+      "text": "googlecloudplatform knowledge-compiler knowledge compiler skill-or-plugin a set of coding-agent skills and python tools that compile documents and conversations into a local markdown wiki for reuse across sessions. engineers carrying project knowledge between coding agents exploring links between notes and checking source references context-and-memory agent-memory agent-skills document-processing local-first search visualization mcp context-engineering gemini-cli claude-code cursor github-copilot codex opencode hermes-agent openclaw gemini cli claude code cursor github copilot codex opencode hermes agent openclaw improve-developer-workflow manage-data python extract source material from slide decks, spreadsheets, documents, pdfs and urls check open knowledge format v0.3 structure, links and footnotes rank matching notes with bm25 without maintaining a separate database explore the graph in a webgl viewer or export it as a standalone html file optionally expose vault queries over local stdio or cloud run mcp agent-integration cli web api install the antigravity plugin or gemini cli extension from github use the cross-agent installer to link skills into supported agent directories install the standalone command suite with pip and python 3.10 or later python open knowledge format v0.3 pyyaml webgl model context protocol apache-2.0 apache license 2.0 the same markdown files serve as agent context and a human-readable wiki local search and visualization work without deploying an mcp server offline pdf extraction from the cli needs pdftotext or the optional pypdf dependency the local mcp tools are read-only; optional remote writes require the cloud run deployment give ai coding agents persistent, local memory across sessions: compile decks, pdfs, docs, and chats into an okf v0.3 markdown wiki and 3d webgl graph. agent-memory agent-skills ai-agents antigravity gemini-cli knowledge-base knowledge-graph llm-wiki markdown obsidian okf open-knowledge-format python webgl wikiskill"
+    },
+    {
       "id": "github:grafana/docker-otel-lgtm",
       "name": "docker-otel-lgtm",
       "owner": "grafana",
@@ -6454,6 +6821,115 @@
       "text": "heymrun heym heym application a self-hosted visual runtime for coordinating agents and deterministic business workflows with approvals and retries. teams operating multi-step automations on their own infrastructure agent-workspaces agent-orchestration browser-automation automation self-hosted evaluation mcp cost-management codex opencode codex opencode run-personal-or-team-tools build-ai-products python postgres docker compose agent and deterministic nodes, including playwright browser automation and codex or opencode go steps expose workflows through rest, sse streams, or mcp tools pause for approvals or retry steps inspect run history and model costs web api agent-integration docker compose and python 3 python postgresql docker compose mit with commons clause operators can inspect saved state alongside live execution. deployment involves postgresql, backend and frontend services. build agentic systems. run them with confidence. orchestrate agents, automate business processes, inspect every execution, and keep humans in control. deploy heym on your own infrastructure(k8s - docker) a2a a2a-mcp a2a-server agentic-ai ai-agents ai-agents-framework ai-assistant automation coding-agent evals human-in-the-loop kubernetes mcp mcp-server mcp-servers mcp-tool no-code no-code-automation rag self-hosted"
     },
     {
+      "id": "github:hhyqhh/inno-agent",
+      "name": "Inno Agent",
+      "owner": "hhyqhh",
+      "url": "https://github.com/hhyqhh/inno-agent",
+      "category": "learning-and-reference",
+      "topics": [
+        "learning",
+        "ai-agents",
+        "agent-memory",
+        "agent-skills",
+        "chat-ui",
+        "document-processing",
+        "search",
+        "multi-provider",
+        "local-models",
+        "computer-use",
+        "self-hosted"
+      ],
+      "ecosystems": [
+        "pi"
+      ],
+      "interfaces": [
+        "desktop",
+        "web",
+        "tui",
+        "cli",
+        "api"
+      ],
+      "kind": "application",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "react",
+        "nodejs",
+        "sqlite",
+        "docker"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 1767,
+      "text": "hhyqhh inno-agent inno agent application a personal tutor built on the pi sdk that uses a learner profile, a study wiki and previous conversations to tailor explanations, exercises and review reminders. independent learners returning to a subject across multiple sessions practicing terminal exercises with feedback based on recorded runs learning-and-reference learning ai-agents agent-memory agent-skills chat-ui document-processing search multi-provider local-models computer-use self-hosted pi pi learn-and-reference run-personal-or-team-tools typescript react nodejs sqlite docker learners can inspect and correct recorded goals and misconceptions. wiki search combines keyword matches with links in a knowledge graph. a full-text index retrieves relevant passages from earlier conversations. practice lab records terminal runs in the current workspace for the tutor to review. scheduled reviews can reach learners through feishu or wechat. desktop web tui cli api desktop installers for windows and macos node.js source build with npm docker compose for the web application typescript pi coding-agent sdk node.js react electron sqlite fts5 mit mit license learners can revise their profile without rewriting the wiki or deleting session history. the terminal, browser and desktop interfaces share learning records. one process handles one active session and provides no tenant isolation. model access requires configuration; paper q&a also needs a remote embeddings endpoint. the desktop app enables computer control by default, while os sandboxing is optional. an open-source personal learning agent with three-layer memory (learner profile / wiki knowledge base / cross-conversation recall), a proactive scheduler, personal im channels, and a workspace-scoped practice lab — built on the pi sdk. cli electron learning-agent llm-agent memory personal-knowledge-management pi-sdk typescript"
+    },
+    {
+      "id": "github:hindsightai/hindsight",
+      "name": "Hindsight",
+      "owner": "hindsightai",
+      "url": "https://github.com/hindsightai/hindsight",
+      "category": "context-and-memory",
+      "topics": [
+        "agent-memory",
+        "ai-agents",
+        "context-engineering",
+        "search",
+        "mcp",
+        "coding-agents",
+        "multi-provider",
+        "local-models",
+        "self-hosted"
+      ],
+      "ecosystems": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "github-copilot",
+        "opencode",
+        "cline",
+        "pi",
+        "langchain",
+        "langgraph",
+        "vercel-ai-sdk",
+        "ollama",
+        "openclaw",
+        "hermes-agent"
+      ],
+      "interfaces": [
+        "api",
+        "sdk",
+        "agent-integration",
+        "cli",
+        "web"
+      ],
+      "kind": "service",
+      "languages": [
+        "Python",
+        "TypeScript",
+        "Rust"
+      ],
+      "technologies": [
+        "python",
+        "fastapi",
+        "postgres",
+        "typescript",
+        "nextjs",
+        "rust",
+        "docker",
+        "kubernetes"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 75602,
+      "text": "hindsightai hindsight hindsight service a memory service that extracts facts from agent interactions, retrieves them across sessions and maintains evidence-linked observations for each memory bank. developers personalizing a chatbot from a user's past interactions coding agents that need project history when starting a session context-and-memory agent-memory ai-agents context-engineering search mcp coding-agents multi-provider local-models self-hosted claude-code codex cursor github-copilot opencode cline pi langchain langgraph vercel-ai-sdk ollama openclaw hermes-agent claude code codex cursor github copilot opencode cline pi langchain langgraph vercel ai sdk ollama openclaw hermes agent build-ai-products improve-developer-workflow python fastapi postgres typescript nextjs rust docker kubernetes organizes facts and agent experiences into banks for users, agents or projects. reranks results from keyword, vector, graph and time-based searches to fit a token budget. updates observations as supporting evidence changes and keeps the source excerpts. refreshes answers to recurring questions in the background and exports pages as markdown. exposes storage, retrieval and synthesis tools through a separate mcp endpoint per bank. api sdk agent-integration cli web docker image or kubernetes helm chart python server package or embedded runtime managed hindsight cloud python typescript rust fastapi postgresql with pgvector next.js mit mit license applications can choose automatic memory capture through client wrappers or explicit api calls. reading a precomputed answer avoids a fresh model call at session startup. fact extraction uses an llm, so self-hosting also requires a local or hosted model provider. secret and personal data filtering is opt-in for each bank. newer hermes and coding-agent tags in the feed version integrations separately from the main service. hindsight: agent memory that learns agentic-ai agents ai-memory memory"
+    },
+    {
       "id": "github:HKUDS/DeepTutor",
       "name": "DeepTutor",
       "owner": "HKUDS",
@@ -6890,6 +7366,51 @@
       "text": "infisical agent-vault agent vault service a self-hostable http credential proxy and vault that lets ai agents call external apis through a mitm proxy, injecting stored credentials without exposing the real values to the agent process. operators giving coding or custom agents controlled access to authenticated apis remote or ephemeral agent environments that need brokered, scoped credentials security-and-safety ai-agents tool-use security secrets-management authentication self-hosted containers observability claude-code codex cursor hermes-agent openclaw claude code codex cursor hermes agent openclaw secure-software build-ai-products go typescript substitutes dummy or absent authentication values with stored credentials at the proxy boundary applies service and endpoint access rules, including an optional strict deny policy logs authenticated requests for agent monitoring and diagnosis supports named agents, vault roles, token rotation, and temporary vault-scoped sessions provides a cli, web management ui, http api, docker image, and typescript sdk uses sqlite by default and supports postgresql for shared multi-instance deployments cli web sdk api agent-integration install script for macos and linux docker image build from source go typescript sqlite postgresql docker react vite mit mit expat license avoids handing real api credentials directly to the agent runtime works transparently with agents and tools that honor proxy environment variables offers both quick local wrapping and token-based remote-agent deployment patterns the maintainers no longer recommend the standalone project for new setups; they direct users to agent vault in infisical its security model requires deployment on a separate host from agents and keeping the credential-injecting proxy private agent-specific setup can install skills or persist proxy settings. the run wrapper is not a sandbox and processes can bypass proxy settings mitm proxy operation requires managing the agent vault ca trust chain in agent environments enterprise code, if present under ee/, is not licensed under the repository's mit terms a http credential proxy and vault for ai agents like claude code, openclaw, hermes, custom agents + harnesses, and more. agents ai-agents secrets-management"
     },
     {
+      "id": "github:inkeep/openknowledge",
+      "name": "OpenKnowledge",
+      "owner": "inkeep",
+      "url": "https://github.com/inkeep/openknowledge",
+      "category": "productivity-and-content",
+      "topics": [
+        "documentation",
+        "local-first",
+        "search",
+        "visualization",
+        "agent-skills",
+        "mcp",
+        "ai-agents"
+      ],
+      "ecosystems": [
+        "claude-code",
+        "codex",
+        "opencode",
+        "pi"
+      ],
+      "interfaces": [
+        "desktop",
+        "web",
+        "cli",
+        "agent-integration",
+        "api"
+      ],
+      "kind": "application",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "react",
+        "nodejs",
+        "sqlite"
+      ],
+      "license": "GPL-3.0-or-later",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 5043,
+      "text": "inkeep openknowledge openknowledge application a visual markdown and mdx editor for local notes, wikis and specifications with a linked-page graph, side-by-side ai editing and optional cloud collaboration. writers maintaining a wiki in an existing folder of markdown files teams preparing specifications with embedded html and interactive agent assistance productivity-and-content documentation local-first search visualization agent-skills mcp ai-agents claude-code codex opencode pi claude code codex opencode pi collaborate-on-work run-personal-or-team-tools typescript react nodejs sqlite opens existing markdown folders, including obsidian vaults. combines visual editing with tabs, file navigation and search. maps wiki links between pages in a graph. supports editing alongside claude, codex, opencode or pi. offers a claude code plugin and exposes knowledge tools through mcp. desktop web cli agent-integration api desktop installers for macos, windows and linux local web editor through the cli with node.js 24.2 or newer hosted web application typescript react electron node.js sqlite gpl-3.0-or-later gnu general public license v3.0 or later users can start with an existing folder without moving their notes to the cloud. graph navigation and visual editing work together in both desktop and browser workflows. early 1.x versions can change cli flags, http responses, mcp schemas and configuration keys even on the stable channel. github designates v1.1.0 as the latest release. the retained feed shows only previews of v1.2.0, through v1.2.0-beta.13. beautiful, ai-native markdown ide and llm wiki 2nd-brain agent-skills claude codex company-brain docs knowledge- knowledge-base knowledge-management llm llm-wiki llm-wiki-karpathy markdown markdown-editor md mdx notes pkm second-brain skills"
+    },
+    {
       "id": "github:innowhyte/gen-ai-patterns",
       "name": "Gen-AI Patterns",
       "owner": "innowhyte",
@@ -7051,6 +7572,37 @@
       "text": "jackwener opencli opencli application a node.js cli that turns supported websites, logged-in chrome sessions, electron apps, and registered local binaries into deterministic commands, with browser-control primitives and skills for ai agents. developers and agents automating websites through an existing authenticated chrome profile authors building reusable site adapters or consolidating local tools behind one cli automation-and-tools ai-agents browser-automation computer-use tool-use web automation developer-productivity open-source build-ai-products improve-developer-workflow javascript nodejs provides built-in site adapters and defaults to structured json success and error responses drives logged-in chrome through a browser bridge extension and local daemon exposes browser navigation, interaction, extraction, network inspection, and screenshot commands supports direct chrome devtools protocol connections and electron app adapters loads built-in, local, plugin, and external-cli commands into a unified registry ships agent skills for browser use, usage, and adapter authoring and repair cli desktop web agent-integration opencliapp for macos or windows npm global package build from source chrome web store or manually loaded extension javascript typescript node.js chrome devtools protocol vitepress vitest apache-2.0 apache license 2.0 unifies browser, desktop, website-adapter, plugin, and local-cli workflows uses an existing browser login rather than asking agents to handle site credentials directly provides structured output and explicit adapter-development tools for repeatable automation standard browser mode uses chrome and the browser bridge; direct cdp is an alternative. authenticated actions need an active site login the readme specifies node.js 20.18.1 or later for npm use. the installation guide specifies node.js 21 or later or bun 1 or later. browser-backed adapters can break when target websites change their ui, apis, or authentication behavior remote cdp use requires exposing or tunneling a debugging endpoint and should be secured accordingly website actions run with the permissions of the connected browser profile version 2 changes command syntax and default output. existing scripts that parse output may need updates. make any website your cli & automate your logged-in chrome for ai agents (claude code, cursor, mcp). 170+ built-in site adapters + general browser primitives. agent-browser ai-agent ai-agents ai-tools automation browser-automation browser-use chrome-extension claude-code cli cursor developer-tools mcp opencli playwright web-automation"
     },
     {
+      "id": "github:jakubkrehel/skills",
+      "name": "Jakub Krehel's Interface Skills",
+      "owner": "jakubkrehel",
+      "url": "https://github.com/jakubkrehel/skills",
+      "category": "frontend-and-ui",
+      "topics": [
+        "frontend-development",
+        "agent-skills",
+        "accessibility",
+        "design-systems",
+        "code-review",
+        "pull-requests",
+        "testing"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "agent-integration"
+      ],
+      "kind": "skill-or-plugin",
+      "languages": [
+        "Markdown"
+      ],
+      "technologies": [],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 14364,
+      "text": "jakubkrehel skills jakub krehel's interface skills skill-or-plugin a set of agent skills for turning designs into working interfaces and reviewing screens or proposed changes for usability and visual consistency. frontend teams implementing mockups with existing design tokens reviewers looking for ui regressions introduced by a pull request frontend-and-ui frontend-development agent-skills accessibility design-systems code-review pull-requests testing design-interfaces build-web-applications test-software rank issues across a whole flow or limit the review to a branch or local diff check keyboard navigation, focus, form labels and announcements against wcag 2.2 generate color palettes and check contrast between semantic colors build component variants and preview states with mock data on temporary pages compare annotated screenshots across viewport widths before and after fixes agent-integration install the collection with npx skills add jakubkrehel/skills markdown skill.md instruction directories figma design input mit mit license a combined report helps prioritize fixes across disciplines before invoking a specialist skill temporary previews expose hard-to-reach component states without navigating the full application several workflows require explicit invocation, including viewport and change reviews the viewport audit can edit the application and save screenshots; it is not a read-only check the release feed contains no published versions a collection of agent skills that help you build great interfaces."
+    },
+    {
       "id": "github:jamesmurdza/awesome-ai-devtools",
       "name": "Awesome AI-Powered Developer Tools",
       "owner": "jamesmurdza",
@@ -7077,6 +7629,33 @@
       "confidence": "high",
       "stars": 4008,
       "text": "jamesmurdza awesome-ai-devtools awesome ai-powered developer tools curated-list a curated directory groups ai developer tools by environment and task, from editor extensions to automated code review. developers comparing ai-assisted development tools across several interface types researchers who need a broad starting index for developer-focused ai tools learning-and-reference coding-agents code-generation developer-productivity documentation reference improve-developer-workflow learn-and-reference separates ai-native ides and editor extensions from terminal agents and cli utilities groups browser-based tools into app builders, ui generators, coding agents, codebase intelligence, and database tools covers automated pull-request review, ci/cd, and testing tools alongside coding assistants includes agent-infrastructure sections for orchestration, sandboxing, context management, and usage analytics automatically closes pull requests missing the required description or checklist content browse the repository readme; the list itself has no installable package markdown yaml github actions pull-request template check cc0-1.0 creative commons cc0 1.0 universal presents a navigable cross-section of developer-facing ai tools rather than only coding agents uses fine-grained headings that make comparison by workflow or interface quicker groups agent cost tracking and isolation separately from the tools that generate code it is a directory of external tools, so individual capabilities, pricing, availability, and licenses require separate verification descriptions are editorial list entries and are not independent evaluations or compatibility guarantees curated list of ai-powered developer tools."
+    },
+    {
+      "id": "github:janestreet/agent_skills",
+      "name": "Jane Street Agent Skills",
+      "owner": "janestreet",
+      "url": "https://github.com/janestreet/agent_skills",
+      "category": "learning-and-reference",
+      "topics": [
+        "learning",
+        "agent-skills",
+        "llms"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "agent-integration"
+      ],
+      "kind": "skill-or-plugin",
+      "languages": [
+        "Markdown"
+      ],
+      "technologies": [],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 21047,
+      "text": "janestreet agent_skills jane street agent skills skill-or-plugin jane street's public skill collection currently offers a socratic tutor that guides learners through a topic by asking questions and tracking which skills need further practice. learners who prefer answering questions to reading a one-shot explanation people adapting a general chatbot for structured practice on a chosen subject learning-and-reference learning agent-skills llms learn-and-reference begin with a diagnostic to establish the learner's starting point map individual skills to proficiency levels from zero through five ask a single question before moving on to the next revisit earlier material at intervals and finish with an assessment agent-integration copy the socratic-tutor directory into a compatible agent's skills folder alternatively paste the instructions into a chat or custom prompt markdown skill.md instructions host language model mit mit license the same lesson structure works as a reusable agent skill or an ordinary chat prompt the proficiency map separates initial diagnosis from later assessment the repository supplies one instruction file for tutoring, not a standalone learning application jane street exports the skill from an internal repository and asks users to maintain adaptations separately the release feed contains no published versions agent skills"
     },
     {
       "id": "github:jely2002/youtube-dl-gui",
@@ -7434,6 +8013,57 @@
       "confidence": "high",
       "stars": 809,
       "text": "kitfunso hippo-memory hippo service a local-first, sqlite-backed memory system for ai agents that stores project and global memories, retrieves context through a cli, mcp, http, and integrations, and applies decay, retrieval strengthening, and sleep consolidation to its memory layers. teams or individuals wanting persistent context across cli agent tools and projects agent workflows that need inspectable local memory, recall, and session handoffs context-and-memory agent-memory ai-agents mcp local-first self-hosted multi-agent open-source codex openclaw claude-code cursor opencode pi github-copilot codex openclaw claude code cursor opencode pi github copilot build-ai-products improve-developer-workflow typescript nodejs sqlite buffer, episodic, and semantic memory layers with consolidation and decay cli commands for initialization, recall, capture, import, snapshots, and handoffs stdio mcp server plus http api and an openclaw plugin optional hybrid retrieval that combines bm25 with local or configured embeddings markdown mirrors alongside the sqlite store for inspection and git tracking cross-tool imports from chatgpt exports, claude files, cursor rules, markdown, and text cli web agent-integration api sdk npm global package python sdk source build typescript javascript python sqlite node.js model context protocol vitest mit mit license offers one local memory layer across several agent clients and projects makes recall explainable and persists both long-term and active-task context supports a no-embedding bm25 fallback while allowing optional hybrid retrieval requires node.js 22.5 or later for the primary npm package initialization can patch instructions, install hooks and schedule a daily job. wrapping the codex launcher for session capture requires a separate opt-in embedding-backed retrieval is optional; without its optional packages it falls back to bm25 the readme retracts an earlier result and reports mixed recall effects from sleep consolidation. the optional hosted jev reranker sends queries and candidate text to a third party the bundled python sdk is a separate alpha-classified package that wraps the http api one memory for every agent you'll ever use. hippo writes what you teach a coding agent into a store in your repo, and your other agents read that same store. agent-memory ai-agents ai-memory claude-code claude-code-plugin codex coding-agent cursor gemini-cli-extension llm llm-memory local-first long-term-memory mcp mcp-server memory model-context-protocol openclaw opencode persistent-memory"
+    },
+    {
+      "id": "github:KnowifyLab/Understand-Anything",
+      "name": "Understand Anything",
+      "owner": "KnowifyLab",
+      "url": "https://github.com/KnowifyLab/Understand-Anything",
+      "category": "developer-tooling",
+      "topics": [
+        "visualization",
+        "codebase-indexing",
+        "codebase-search",
+        "code-review",
+        "agent-skills",
+        "multi-agent",
+        "mcp",
+        "documentation",
+        "learning"
+      ],
+      "ecosystems": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "github-copilot",
+        "gemini-cli",
+        "opencode",
+        "pi",
+        "openclaw",
+        "hermes-agent",
+        "cline"
+      ],
+      "interfaces": [
+        "agent-integration",
+        "web",
+        "ide",
+        "cli"
+      ],
+      "kind": "skill-or-plugin",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "react",
+        "nodejs"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 97258,
+      "text": "knowifylab understand-anything understand anything skill-or-plugin a coding-agent plugin that combines source parsing with model-generated explanations to map a repository's structure and business flows in a searchable browser dashboard. developers tracing dependencies while joining a project teams sharing architecture walkthroughs and reviewing the impact of changes developer-tooling visualization codebase-indexing codebase-search code-review agent-skills multi-agent mcp documentation learning claude-code codex cursor github-copilot gemini-cli opencode pi openclaw hermes-agent cline claude code codex cursor github copilot gemini cli opencode pi openclaw hermes agent cline improve-developer-workflow learn-and-reference collaborate-on-work typescript react nodejs link files, functions and classes to their dependencies and architectural layers generate guided tours in dependency order and answer questions about the code overlay the impact of a diff and refresh changed files after commits map business processes separately from implementation structure expose an existing graph to agent tools through an optional mcp server agent-integration web ide cli install through the claude code marketplace or a supported editor's plugin system use the platform installer to link skills into the selected agent's directory launch the standalone viewer with npx on node.js 18 or later for existing graphs typescript tree-sitter react flow node.js mit mit license teammates can inspect a committed graph locally without model credentials incremental analysis avoids repeating a full scan for each change initial analysis of a large repository can consume substantial model tokens business flows and summaries are model interpretations, unlike parsed imports the viewer manifest lists 2.10.8, while the latest project release in the feed is v2.10.6 graphs that teach > graphs that impress. turn any code into an interactive knowledge graph you can explore, search, and ask questions about. works with claude code, codex, cursor, copilot, gemini cli, and more. antigravity-skills business-knowledge claude-code claude-skills codebase-analysis codex codex-skills developer-tools-ai-agent gemini-cli-skills karpathy-llm-wiki knowledge-base knowledge-graph memory opencode-skills pi-agent understandcode vibe-coding"
     },
     {
       "id": "github:kyrolabs/awesome-agents",
@@ -7794,6 +8424,47 @@
       "text": "langroid langroid langroid framework a python framework for building llm applications through first-class agents and tasks that exchange messages, delegate sub-tasks, use typed tools and vector stores, and support multi-agent workflows with local or remote language models. python developers who want explicit agent and task abstractions for collaborative llm workflows applications combining llms with typed tools, document retrieval, vector stores, or mcp servers agent-frameworks ai-agents llms agent-frameworks agent-orchestration multi-agent agent-memory tool-use mcp document-processing local-models ollama claude-code ollama claude code build-ai-products python agent and task abstractions that coordinate hierarchical, recursive sub-task delegation message-based multi-agent orchestration inspired by the actor model pydantic-based typed tools and function calling with validation feedback mcp tool adapter that exposes server tools as langroid toolmessage instances document-chat and table-chat agents with retrieval-augmented workflows support for local, remote, and openai-compatible llms plus multiple vector-store options agent-integration sdk python package via pip uv environment docker image python pydantic fastmcp qdrant lancedb chroma mit mit license agent and task are concrete, composable primitives for message-based multi-agent design typed tools, mcp adaptation, retrieval, and document workflows are integrated in the framework surface works with local and remote models instead of binding users to one model provider the core package has a broad dependency set, while document, database, and transformer features add further optional dependencies basic setup assumes a model provider credential; local-model and provider-specific configurations require additional setup hierarchical task delegation and tool-enabled multi-agent behavior still require application-specific prompts, termination conditions, and safeguards harness llms with multi-agent programming agents ai chatgpt function-calling gpt gpt-4 gpt4 information-retrieval language-model llama llm llm-agent llm-framework local-llm multi-agent-systems openai-api rag retrieval-augmented-generation"
     },
     {
+      "id": "github:LastKnightCoder/tau",
+      "name": "Tau",
+      "owner": "LastKnightCoder",
+      "url": "https://github.com/LastKnightCoder/tau",
+      "category": "productivity-and-content",
+      "topics": [
+        "local-first",
+        "visualization",
+        "cross-device",
+        "task-planning",
+        "realtime-collaboration",
+        "learning",
+        "mcp",
+        "agent-skills"
+      ],
+      "ecosystems": [
+        "pi"
+      ],
+      "interfaces": [
+        "desktop",
+        "mobile",
+        "sdk",
+        "agent-integration"
+      ],
+      "kind": "application",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "react",
+        "sqlite"
+      ],
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "medium",
+      "stars": 251,
+      "text": "lastknightcoder tau tau application a personal workspace that connects reading highlights, markdown notes and tasks in a local library, with whiteboards and a graph for exploring relationships. readers turning source material into articles and flashcards people planning daily work alongside their notes productivity-and-content local-first visualization cross-device task-planning realtime-collaboration learning mcp agent-skills pi pi run-personal-or-team-tools collaborate-on-work typescript react sqlite capture highlights with source references from web pages, pdfs and ebooks edit markdown in place and embed notes in whiteboard presentations display the same records as a calendar, board, table or timeline replay changes to the knowledge graph and schedule flashcard reviews connect external mcp tools to an assistant that can edit notes and plan tasks desktop mobile sdk agent-integration download the macos or windows installer or the android app build from source with node.js and pnpm typescript electron react sqlite tauri pi coding-agent sdk (desktop) polyform-noncommercial-1.0.0 polyform noncommercial license 1.0.0 writing and review work offline without registration existing markdown files open directly and notes can be exported as markdown ai features require a separately configured model service v0.20.0 is the latest main app release confirmed by the rest listing. atom shows v0.65.1, but the release lookup for that tag returned 404. github designates sdk-v0.66.0 as latest, but sdk and mobile tags are separate. the desktop package declares 0.78.0. 本地优先的个人知识工作台：所见即所得 markdown、白板、数据库、知识地图与 ai | local-first personal knowledge workspace with wysiwyg markdown, whiteboard, database, knowledge graph & ai ai cross-platform electron knowledge-base knowledge-graph local-first markdown markdown-editor mcp note-taking personal-knowledge-management pkm spaced-repetition tauri whiteboard wysiwyg"
+    },
+    {
       "id": "github:Leey21/awesome-ai-research-writing",
       "name": "Awesome AI Research Writing",
       "owner": "Leey21",
@@ -7962,6 +8633,51 @@
       "confidence": "high",
       "stars": 43004,
       "text": "lfnovo open-notebook open-notebook application a self-hosted research-notebook application for organizing multimodal sources, searching them, and using configurable ai models for source-grounded chat, notes, and podcast generation. individuals or teams that want a private research workspace they can host research workflows that combine documents, media, web sources, and ai chat ai-assistants llms local-models chat-ui search self-hosted document-processing multi-provider langchain langgraph ollama langchain langgraph ollama build-ai-products run-personal-or-team-tools python fastapi nextjs react docker multiple notebooks for separate research projects ingestion of pdfs, videos, audio, web pages, and office documents full-text and vector search across stored content context-aware chat with source citations and configurable context ai-assisted notes, content transformations, and multi-speaker podcasts support for hosted and local model providers, including ollama and lm studio web api docker compose build from source typescript python next.js fastapi surrealdb langgraph mit mit license combines source management, search, chat, notes, and audio generation in one self-hosted application supports a broad mix of local and hosted ai providers provides both an interactive ui and programmatic rest api docker is required for the documented quick-start deployment hosted-model features require configuring the relevant provider credentials advanced extraction engines are optional and can add first-start downloads or runtime requirements an open source implementation of notebook lm with more flexibility and features assistant learning note-taking notebook notes-app self-learning"
+    },
+    {
+      "id": "github:lhz56/bento",
+      "name": "Bento",
+      "owner": "lhz56",
+      "url": "https://github.com/lhz56/bento",
+      "category": "learning-and-reference",
+      "topics": [
+        "learning",
+        "tutorials",
+        "visualization",
+        "code-review",
+        "git",
+        "github",
+        "pull-requests",
+        "multi-provider",
+        "local-models",
+        "mcp",
+        "open-source"
+      ],
+      "ecosystems": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "github-copilot"
+      ],
+      "interfaces": [
+        "desktop",
+        "web",
+        "agent-integration"
+      ],
+      "kind": "application",
+      "languages": [
+        "JavaScript"
+      ],
+      "technologies": [
+        "javascript",
+        "react"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 385,
+      "text": "lhz56 bento bento application a programming tutor that pairs runnable lessons with visual tours of repositories and prediction exercises based on real code changes. learners tracing a request through an unfamiliar codebase developers checking their understanding of agent-written edits learning-and-reference learning tutorials visualization code-review git github pull-requests multi-provider local-models mcp open-source claude-code codex gemini-cli github-copilot claude code codex gemini cli github copilot learn-and-reference improve-developer-workflow javascript react map files and imports into application layers compare both sides of a pull request and predict the effect of a change match requests to lines in a local patch and revisit edits since a saved review generate lessons through dedicated claude code, codex, gemini cli and copilot cli adapters or a local model endpoint explore public repositories from an mcp client desktop web agent-integration open the browser edition for public walkthroughs download a mac app, windows installer or linux appimage javascript react electron vite mit mit license local git reviews work offline without a model questions link back to specific patch lines so learners can check the explanation simulations illustrate selected expressions without executing the project or its tests windows and linux downloads are unsigned early builds the hosted mcp service reads public repositories only mac builds and updates come from the separate bento-releases repository ask anything, get a lesson you can run. paste any github repo, get its blueprint. free mac app that uses the claude, chatgpt, gemini or copilot plan you already have. ai algorithms chatgpt claude code-visualization codebase-explorer codex computer-science education electron gemini github-copilot interview-prep learn-to-code learning macos open-source programming system-design"
     },
     {
       "id": "github:liaohch3/claude-tap",
@@ -8311,6 +9027,51 @@
       "text": "lobehub lobehub lobehub application a workspace for building, scheduling, and collaborating with ai agent teams, with shared projects, skills, editable memory, and self-hosting options. people coordinating recurring work across several ai agents teams that want a shared workspace for agent-assisted projects agent-workspaces ai-agents parallel-agents agent-orchestration multi-agent agent-memory agent-skills llms mcp automation self-hosted run-personal-or-team-tools collaborate-on-work build-ai-products typescript nextjs docker agent builder for creating and configuring agent teammates agent groups for parallel, task-oriented collaboration shared pages, projects, workspaces, and scheduled runs mcp-compatible plugins and a skills library structured, editable personal memory web, desktop, and command-line components mobile cli web desktop self-host with docker deploy with supported cloud platforms build from source typescript electron model context protocol pnpm workspace lobehub community license combines agent creation, scheduling, collaboration, and memory in one workspace supports shared team-oriented work as well as personal agent use offers self-hosting alongside web and desktop delivery the license is not a standard permissive open-source license for commercial derivatives model access, skills, and plugin choices can require separate providers or configuration 🤯 lobehub - super-agents on your team. add super-agents to the chats your team already uses.they take on work by themselves and get better every week. agent agent-collaboration agent-harness loop-engineering mcp personal-assistant proactive-agent skills super-agent task-management"
     },
     {
+      "id": "github:logseq/logseq",
+      "name": "Logseq",
+      "owner": "logseq",
+      "url": "https://github.com/logseq/logseq",
+      "category": "productivity-and-content",
+      "topics": [
+        "local-first",
+        "task-planning",
+        "document-processing",
+        "realtime-collaboration",
+        "cross-device",
+        "mcp",
+        "search",
+        "open-source"
+      ],
+      "ecosystems": [
+        "codex"
+      ],
+      "interfaces": [
+        "desktop",
+        "web",
+        "mobile",
+        "cli",
+        "sdk",
+        "api",
+        "agent-integration"
+      ],
+      "kind": "application",
+      "languages": [
+        "Clojure",
+        "ClojureScript",
+        "OCaml"
+      ],
+      "technologies": [
+        "sqlite",
+        "nodejs"
+      ],
+      "license": "AGPL-3.0-only",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 45966,
+      "text": "logseq logseq logseq application a graph-based workspace for organizing notes, annotating pdfs and managing tasks. its database edition stores graphs locally and offers optional collaboration across devices. researchers keeping reading notes and follow-up tasks together teams evaluating shared graphs on noncritical projects productivity-and-content local-first task-planning document-processing realtime-collaboration cross-device mcp search open-source codex codex run-personal-or-team-tools collaborate-on-work sqlite nodejs organize and structure notes with support for markdown and org-mode in file workflows annotate pdfs and track tasks alongside notes query desktop graphs through the cli using the same local database route assigned tasks and comments to a codex session through agentbridge search graphs and work with pages and tasks through the rest api or mcp extend the application with plugins and themes desktop web mobile cli sdk api agent-integration download a desktop build from github releases try the database edition in the browser request access to the ios database alpha clojure clojurescript ocaml electron sqlite node.js agpl-3.0-only gnu affero general public license v3.0 desktop and command-line workflows share graph storage and backups the browser version lets users try database graphs without installing a desktop build the server-side graph api cannot process end-to-end encrypted graphs. the database edition is in beta; its ios client and real-time collaboration are in alpha. the project warns of possible data loss and recommends backups. github marks 2.0.4 as latest, but its title identifies a beta. the newer 2026-12-19 build is a nightly, leaving no confirmed stable release in the feed. a privacy-first, open-source platform for knowledge management and collaboration. download link: http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/nx4mc_ggev clojure git graph knowledge-base knowledge-graph local-first markdown note-taking ocaml org-mode pkm"
+    },
+    {
       "id": "github:lucasmeijer/AgentsInTheCloud",
       "name": "AgentsInTheCloud",
       "owner": "lucasmeijer",
@@ -8434,6 +9195,44 @@
       "text": "mahseema awesome-ai-tools awesome ai tools curated-list a markdown directory of ai products and learning resources, grouped around text, code, image, video, audio, marketing, phone, and general-purpose tools. browsing categorized references to discover ai tools and models finding ai-focused developer and learning-resource lists learning-and-reference reference llms machine-learning code-generation learn-and-reference improve-developer-workflow editor's-choice links alongside a large categorized directory of ai products sections for language models and chatbots, code assistants, and image or video generation separate voice-cloning, music-generation, marketing, phone-agent, and learning-resource sections related-awesome-list links for ai models, coding tools, books, productivity, and workflow automation no installation; read readme.md in a browser or cloned checkout follow a listed tool's own installation or access instructions markdown categorized ai-tool directory learning-resource index mit mit license covers a broad range of ai tool categories from one lightweight index includes both product links and references for developers and learners requires no local toolchain to inspect or use as a discovery aid it is a directory of external links, not an implementation or independent evaluation of the listed tools listed services, availability, pricing, and terms can change outside this repository editor's-choice and affiliate-linked entries appear in the readme, so inclusion is not a neutral quality assessment the cached releases feed has no entries, so a latest versioned release cannot be established a curated list of artificial intelligence top tools ai ai-agent ai-agents ai-assistant ai-tools ai-tools-list ai-top-tools awesome awesome-ai awesome-ai-tools awesome-list bestofai futuretools machine-learning ml mlops theresanaiforthat top-ai-tools vibe-coding workflow"
     },
     {
+      "id": "github:malav2110/explain-diff-html",
+      "name": "Explain Diff (HTML)",
+      "owner": "malav2110",
+      "url": "https://github.com/malav2110/explain-diff-html",
+      "category": "developer-tooling",
+      "topics": [
+        "code-review",
+        "pull-requests",
+        "git",
+        "visualization",
+        "learning",
+        "agent-skills"
+      ],
+      "ecosystems": [
+        "claude-code",
+        "codex"
+      ],
+      "interfaces": [
+        "agent-integration"
+      ],
+      "kind": "skill-or-plugin",
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "technologies": [
+        "javascript",
+        "typescript",
+        "nodejs"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 25,
+      "text": "malav2110 explain-diff-html explain diff (html) skill-or-plugin a coding-agent skill that turns a git change into an interactive html lesson. it follows execution across files so reviewers can trace the behavior behind a patch. preparing to review a pull request that spans several layers teaching new contributors how an earlier fix addressed a reported failure developer-tooling code-review pull-requests git visualization learning agent-skills claude-code codex claude code codex improve-developer-workflow learn-and-reference javascript typescript nodejs accepts pull requests, branches and commit ranges uses callers, commit messages and surrounding definitions to explain the diff checks file and line references against the selected revision illustrates data flow with diagrams and ends with a five-question quiz agent-integration install through npx skills add at project or global scope copy the complete skill directory into claude code's skills folder javascript typescript node.js github cli mermaid mit mit license readers can open the exported lesson and take the quiz without installing the agent linking explanations to a specific revision helps readers check claims against code the lesson offers no correctness verdict and must be regenerated after new commits generation requires node.js 22.18 or newer and a posix shell; windows needs wsl or git bash pull request input requires authenticated github cli access mermaid diagrams depend on a cdn even though the rest of the page works offline turn pull requests and code diffs into interactive html walkthroughs that explain the logical flow of a change. ai claude-code claude-skills code-understanding developer-tools learning pull-requests"
+    },
+    {
       "id": "github:MapleTechLabs/hazel",
       "name": "Hazel Chat",
       "owner": "MapleTechLabs",
@@ -8467,6 +9266,50 @@
       "text": "mapletechlabs hazel github:hazelchat/hazel hazel chat application a team chat application with channels and direct messages, a web interface, and real-time synchronization from cloudflare durable objects into tanstack db. teams looking for an inspectable, real-time team chat application developers studying an effect and cloudflare durable objects application productivity-and-content chat-ui realtime-collaboration realtime build-web-applications collaborate-on-work run-personal-or-team-tools typescript sqlite docker real-time channels and direct messages with presence and typing indicators emoji reactions, pinned messages, file attachments, and notifications type-safe effect rpc for client-server communication websocket synchronization from an organization, channel, or user durable object into tanstack db bot gateway and background work for notifications, rss, webhooks, and thread naming cli web desktop source checkout with bun and docker interactive setup and local alchemy development stack typescript tauri effect cloudflare workers and durable objects tanstack db sqlite and d1 bun alchemy minio fsl-1.1-alv2 functional source license 1.1, alv2 future license uses a typed effect rpc boundary between the app and backend groups message, channel, and organization state into separate durable objects documents local development and an interactive setup workflow the recorded version tracks the desktop app; the web client and backend share the repository. local development uses bun, docker, minio, and the alchemy runtime. sign-in and integrations require the corresponding provider credentials when enabled. the functional source license restricts competing use for its initial period before conversion to apache-2.0."
     },
     {
+      "id": "github:Marker-Inc-Korea/AutoRAG",
+      "name": "AutoRAG",
+      "owner": "Marker-Inc-Korea",
+      "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+      "category": "context-and-memory",
+      "topics": [
+        "search",
+        "local-first",
+        "document-processing",
+        "multimodal",
+        "mcp",
+        "ai-agents",
+        "local-models",
+        "machine-learning"
+      ],
+      "ecosystems": [
+        "pi",
+        "hermes-agent",
+        "ollama",
+        "claude-code"
+      ],
+      "interfaces": [
+        "cli",
+        "tui",
+        "agent-integration",
+        "sdk",
+        "api"
+      ],
+      "kind": "application",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "nodejs"
+      ],
+      "license": "Apache-2.0",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 6420,
+      "text": "marker-inc-korea autorag autorag application a local retrieval tool that searches documents, recordings and communication archives. it can supply ranked passages to another agent or use its own model-backed librarian to assemble an answer with citations. tracing decisions across local project files, mail and team conversations giving an existing agent access to indexed material beyond a code repository context-and-memory search local-first document-processing multimodal mcp ai-agents local-models machine-learning pi hermes-agent ollama claude-code pi hermes agent ollama claude code manage-data build-ai-products run-personal-or-team-tools typescript nodejs combines sparse and vector retrieval with reranking and text search groups duplicate files and distinguishes revisions when selecting evidence locates passages by page and audio or video segments by timestamp searches previous claude code sessions alongside files and chat history offers a dedicated hermes plugin with a search pane cli tui agent-integration sdk api install @autorag/librarian globally with npm or bun configure the lite mcp server with the setup skill typescript node.js or bun pi coding agent minsync splade ollama apache-2.0 apache license 2.0 lite and the interactive librarian share an index, so switching workflows does not require separate retrieval pipelines local model support allows cited answers without a cloud model account the documented baseline is 8 gb of ram and either node.js 24+ or bun 1.2+ lite leaves answer generation to the calling agent; the full librarian needs a configured model the python pipeline optimizer lives under legacy/ and dazzi is a separate desktop product built on this engine local rag that overfits to your files, emails & chats via on-device small-model fine-tuning (ltr + query-lora). search pdfs, office/hwp, audio, slack, discord & coding sessions — no docker. agentic-rag ai-agents claude-code document-parser embeddings file-search finder-alternative fine-tuning knowledge-base learning-to-rank local-first local-first-ai local-rag lora macos mcp-server memory rag semantic-search windows"
+    },
+    {
       "id": "github:markmap/markmap",
       "name": "Markmap",
       "owner": "markmap",
@@ -8497,6 +9340,49 @@
       "confidence": "medium",
       "stars": 13388,
       "text": "markmap markmap markmap library a set of tools and libraries that turn markdown headings and lists into interactive mind maps for the web, applications, and command line. visualizing structured markdown notes and documents embedding interactive mind maps into web tools productivity-and-content visualization documentation improve-developer-workflow design-interfaces typescript nodejs fold, pan, and zoom branches with notes in popovers themes, layouts, rich markdown content, and document-level options svg and canvas renderers with svg and png export cli produces offline html or image output web component and modular parsing, rendering, and viewing packages cli web ide sdk browser editor npm packages vs code extension typescript node.js svg and canvas mit mit license markdown remains the source for portable interactive maps multiple embedding and export options suit both readers and developers cli package requires node.js 22 or newer github's latest-release api reports v1.1.0, while the retained atom feed and pinned package report v1.1.1; the v1.1.1 release api returned 404 the version 1 packages differ from the earlier 0.18 api and have a migration guide build mindmaps with plain text markmap mindmap"
+    },
+    {
+      "id": "github:massCodeIO/massCode",
+      "name": "massCode",
+      "owner": "massCodeIO",
+      "url": "https://github.com/massCodeIO/massCode",
+      "category": "developer-tooling",
+      "topics": [
+        "developer-productivity",
+        "api-development",
+        "testing",
+        "local-first",
+        "search",
+        "documentation",
+        "visualization",
+        "mcp",
+        "local-models",
+        "multi-provider"
+      ],
+      "ecosystems": [
+        "ollama"
+      ],
+      "interfaces": [
+        "desktop",
+        "cli",
+        "api",
+        "agent-integration"
+      ],
+      "kind": "application",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "vue",
+        "nodejs"
+      ],
+      "license": "AGPL-3.0-only",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 7136,
+      "text": "masscodeio masscode masscode application a desktop workspace for organizing code snippets, linked notes and api requests as local markdown files. developers can run request collections, sketch diagrams and share selected workflows with coding agents. keeping reusable code and runnable api examples beside project notes maintaining a developer reference vault that can be tracked in git developer-tooling developer-productivity api-development testing local-first search documentation visualization mcp local-models multi-provider ollama ollama improve-developer-workflow test-software run-personal-or-team-tools typescript vue nodejs organizes multi-part snippets with folders and tags and offers a system-wide picker links notes to snippets and requests and displays note relationships as a graph tests http and graphql responses with assertions and javascript checks embeds excalidraw sketches in notes and renders mermaid diagrams supports offline semantic search and an optional assistant backed by ollama or hosted models exposes vault search and request execution through a local mcp server desktop cli api agent-integration download the desktop application build from source using node.js and pnpm typescript electron vue excalidraw prettier agpl-3.0-only gnu affero general public license v3.0 external edits appear in the workspace, allowing the same files to be maintained with other tools the standalone cli can run vault http collections in ci syncing the vault does not transfer local http secrets or cookies hosted assistant providers receive task context; local processing requires a local model the mcp server listens on localhost and stdio clients need a separate bridge local-first markdown developer workspace: code snippets, linked notes, http/graphql/ws client, excalidraw drawings, math notebook, dev tools, byok/local ai, and a local mcp server for claude code & cursor. ai-assistant api-client bruno-alternative claude-code code-snippets cursor developer-tools developer-workspace excalidraw graphql http-client knowledge-base local-first markdown math-notebook mcp mcp-server notes open-source postman-alternative"
     },
     {
       "id": "github:mastra-ai/mastra",
@@ -8801,6 +9687,38 @@
       "text": "medusajs medusa medusa framework a modular commerce backend and framework for custom stores, marketplaces and order workflows with reusable cart and payment modules. teams assembling commerce services without writing cart and order logic from scratch backend-and-services ecommerce backend-development payments api-development build-backend-services build-web-applications typescript nodejs postgres manage products and carts expose store and admin apis extend commerce modules with workflows api web cli sdk create a project with create-medusa-app and postgresql typescript node.js postgresql mit core with enterprise edition exclusions a generated server and admin dashboard provide a starting point for custom storefronts. local scaffolding requires node.js 22.22.0 or later and postgresql. enterprise packages have separate terms. the world's most flexible commerce platform for agents and developers ai-coding ai-tools commerce e-commerce ecommerce framework javascript medusa nodejs react typescript"
     },
     {
+      "id": "github:meilisearch/meilisearch",
+      "name": "Meilisearch",
+      "owner": "meilisearch",
+      "url": "https://github.com/meilisearch/meilisearch",
+      "category": "data-and-processing",
+      "topics": [
+        "search",
+        "backend-development",
+        "self-hosted",
+        "ecommerce",
+        "cloud"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "api"
+      ],
+      "kind": "service",
+      "languages": [
+        "Rust"
+      ],
+      "technologies": [
+        "rust",
+        "docker"
+      ],
+      "license": "MIT AND OpenLDAP AND BUSL-1.1",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 60277,
+      "text": "meilisearch meilisearch meilisearch service a rust search service that indexes application documents and combines keyword and semantic matching through a rest api. developers adding search suggestions and filters to a product catalog teams combining text relevance with location-based results data-and-processing search backend-development self-hosted ecommerce cloud build-backend-services build-web-applications manage-data rust docker matches misspelled queries and supports configurable synonyms combines full-text and vector retrieval in hybrid searches filters by facets and sorts by document attributes or geographic location scopes access with api keys and tenant tokens api self-host the binary or docker image create a managed meilisearch cloud project rust actix web lmdb via heed mit and openldap and busl-1.1 mit, openldap and business source license 1.1 the same api works with self-hosted instances and the managed service. a single search endpoint can serve both typo-tolerant lookup and semantic discovery. indexing is asynchronous, so a successful submission may not be searchable immediately. self-hosted sharding requires enterprise edition and a commercial agreement for production. a lightning-fast search engine api bringing ai-powered hybrid search to your sites and applications. ai api app-search database enterprise-search faceting full-text-search fuzzy-search geosearch hybrid-search instantsearch search search-as-you-type search-engine semantic-search site-search typo-tolerance vector-database vector-search vectors"
+    },
+    {
       "id": "github:mem0ai/mem0",
       "name": "Mem0",
       "owner": "mem0ai",
@@ -8992,6 +9910,48 @@
       "confidence": "medium",
       "stars": 2335,
       "text": "mgechev skills-best-practices best practices for creating agent skills guide a concise guide to designing agent skills with discoverable metadata, progressive disclosure, deterministic helpers, and llm-assisted validation. authors creating or revising agent skills teams that want to reduce skill-context cost and prevent prompt-routing regressions learning-and-reference learning ai-agents agent-skills context-engineering prompt-engineering evaluation reference build-ai-products learn-and-reference defines a conventional skill layout around skill.md, scripts, references, and assets gives frontmatter naming and description guidance for reliable skill discovery recommends keeping skill.md under 500 lines and loading referenced material just in time advises deterministic small scripts for fragile or repetitive operations explains how to compose routing skills and use evaluations to catch regressions provides discovery, logic, edge-case, and architecture-refinement llm validation prompts read the repository guide adapt the included skill template in an agent-skills project python markdown agent skills skill.md format metadata validator listed in the source tree no repository license grant connects skill discoverability, context discipline, and evaluation in one short guide gives directly reusable validation prompts instead of only abstract advice separates agent-facing instructions from deterministic implementation details the retained release feed has no entries, so no authoritative project release is established the repository is guidance and a template, not a runtime or a complete skill-authoring framework reuse rights are unclear because the reviewed commit contains no license file write professional-grade skills for agents, validate them using llms, and maintain a lean context window."
+    },
+    {
+      "id": "github:michael-denyer/pstack-claude",
+      "name": "pstack",
+      "owner": "michael-denyer",
+      "url": "https://github.com/michael-denyer/pstack-claude",
+      "category": "agent-workflows",
+      "topics": [
+        "agent-skills",
+        "coding-agents",
+        "task-planning",
+        "multi-agent",
+        "code-review",
+        "debugging",
+        "formal-verification"
+      ],
+      "ecosystems": [
+        "claude-code",
+        "codex",
+        "pi",
+        "github-copilot",
+        "opencode"
+      ],
+      "interfaces": [
+        "agent-integration",
+        "cli"
+      ],
+      "kind": "skill-or-plugin",
+      "languages": [
+        "JavaScript",
+        "Markdown"
+      ],
+      "technologies": [
+        "javascript",
+        "nodejs"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 5771,
+      "text": "michael-denyer pstack-claude pstack skill-or-plugin a port of the cursor pstack skills that guides coding agents through planning, delegation, review and verification using tools specific to each host. teams sharing development playbooks across different coding agents maintainers who want bug fixes accompanied by regression evidence agent-workflows agent-skills coding-agents task-planning multi-agent code-review debugging formal-verification claude-code codex pi github-copilot opencode claude code codex pi github copilot opencode improve-developer-workflow test-software javascript nodejs routes requests to task-specific playbooks through poteto-mode guides delegates through reproducing a bug and checking the fix against the same case creates reusable project skills for verifying selected invariants adds subagent and question tools through a dedicated pi extension agent-integration cli use the open-pstack installer through npm or homebrew install the plugin directly through a supported host marketplace javascript markdown node.js 20 or later for open-pstack sessionstart hooks mit mit license the installer detects available hosts and can preview changes before installation. project playbooks let teams adapt the workflow to their own review practices. automatic routing depends on host support and requires hook approval in codex. installing both a native plugin and shared skills can load duplicates in codex and opencode. the opencode plugin requires version 2. antigravity, claude code, codex, copilot, deepseek harness, gemini, grok build, kimi code, minimax code, muse, omp, opencode, pi, prime agent, etc versions of poteto's pstack. rigorous agent workflows with cursor primitives translated for other harnesses. agent-plugin agent-skills agentic-ai anthropic antigravity-skills chatgpt claude claude-code claude-code-skills claude-plugin claude-skills code-review codex codex-cli codex-plugin codex-skills gemini-cli muse-plugin opencode pstack"
     },
     {
       "id": "github:microsoft/AI-For-Beginners",
@@ -9663,6 +10623,48 @@
       "text": "nearai ironclaw ironclaw application a rust-based personal ai-assistant runtime that offers command-line, web, and messaging-channel operation with configurable model providers. individuals who want to run a configurable, security-focused personal agent operators who need local or hosted agent services with persistent storage ai-assistants ai-agents agent-memory multi-provider mcp security sandboxing secrets-management build-ai-products run-personal-or-team-tools rust postgres supports a repl, http webhooks, a browser gateway, and wasm-based messaging channels configures built-in, openai-compatible, and local model-provider routes connects model context protocol servers and loadable wasm tools or channels provides persistent workspace memory, hybrid search, scheduled routines, and job coordination applies capability permissions, endpoint allowlists, secret injection, and resource limits to untrusted wasm tools cli tui web api windows installer or powershell installer release-specific shell installer on macos, linux, or windows with wsl cargo source build rust libsql-backed local persistence webassembly tool sandbox docker sandbox model context protocol mit or apache-2.0 dual mit or apache license 2.0 combines several interaction channels with configurable model-provider routing documents layered controls for sandboxed tools, credentials, and external content offers versioned binary installers, guided onboarding, and a source-build path the cached bundle lacks the actual license-mit and license-apache texts, so reuse terms require upstream verification the current source tree targets the newer ironclaw cli. the legacy v1 monolith has been removed. the cli cargo manifest reports 1.2.0. the retained release page identifies ironclaw-v1.4.1 as the newer stable product release. source builds require rust 1.96 or newer and node.js 22 or newer with corepack and pnpm ironclaw is an agent os focused on privacy, security and extensibility codeact openclaw rlm rust wasm"
     },
     {
+      "id": "github:NebulaTris/archproof",
+      "name": "Archproof",
+      "owner": "NebulaTris",
+      "url": "https://github.com/NebulaTris/archproof",
+      "category": "developer-tooling",
+      "topics": [
+        "visualization",
+        "documentation",
+        "agent-skills",
+        "developer-productivity",
+        "git"
+      ],
+      "ecosystems": [
+        "claude-code",
+        "codex",
+        "pi",
+        "opencode",
+        "hermes-agent"
+      ],
+      "interfaces": [
+        "agent-integration",
+        "cli",
+        "web"
+      ],
+      "kind": "skill-or-plugin",
+      "languages": [
+        "Python",
+        "HTML",
+        "JavaScript"
+      ],
+      "technologies": [
+        "python",
+        "javascript"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 4,
+      "text": "nebulatris archproof archproof skill-or-plugin a coding-agent skill that turns a repository into an interactive html architecture map and checks links between code components against a specific git commit. developers tracing a feature across an unfamiliar codebase teams checking whether existing diagrams still match the implementation developer-tooling visualization documentation agent-skills developer-productivity git claude-code codex pi opencode hermes-agent claude code codex pi opencode hermes agent improve-developer-workflow collaborate-on-work python javascript links internal connections to source lines and reports unmapped files plays annotated flows alongside synchronized sequence diagrams compares imported mermaid, plantuml, draw.io and excalidraw diagrams with the code map exports views as svg, mermaid or editable excalidraw files agent-integration cli web add the skill through a supported plugin marketplace or the skills cli install from a clone with the bundled shell script provide python 3 and git for the mapping scripts python html javascript git inline svg mit mit license readers can inspect source evidence and explore multiple views in one offline html file. diagram drift checks can return a failing exit code for ci. automatic mapping covers python, javascript, typescript and go. other languages require manual mapping by the agent. source-line checks do not establish that agent-written explanations are correct. automated layout checks require a chromium-based browser. the captured github release feed contained no entries. open-source agent skill: architecture diagrams that can't lie. maps any repo into one interactive, code-proven map with animated flows, 6 diagram types, design.md brands and figma/mermaid/excalidraw export. agent-skill agent-skills architecture-diagram claude-code codebase-visualization codex cursor developer-tools excalidraw figma github-copilot mermaid open-source skill"
+    },
+    {
       "id": "github:neondatabase/electric",
       "name": "Electric",
       "owner": "neondatabase",
@@ -9737,6 +10739,93 @@
       "confidence": "high",
       "stars": 19866,
       "text": "nesquena hermes-webui hermes webui application a self-hosted browser interface for hermes agent that provides chat, session, workspace, profile, task, memory, and settings workflows. operating an existing hermes agent installation from a browser accessing a persistent agent workspace from desktop or mobile devices agent-workspaces ai-agents chat-ui self-hosted local-first multi-provider hermes-agent hermes agent run-personal-or-team-tools python javascript docker browser chat with configured hermes model providers and session management workspace browser, file preview, and transcript import or export agent profiles, persistent memory, skills, tasks, and scheduled-work controls optional password, passkey, oidc, and reverse-proxy deployment configurations docker, nix, and bootstrap-based self-hosted installation paths web api python bootstrap script docker compose nix flake or nixos module python javascript hermes agent vanilla javascript frontend sqlite session bridge docker mit mit license extends a hermes installation without requiring a frontend build pipeline brings cli sessions and workspace files into a visual, mobile-responsive interface provides several documented self-hosting and authentication options it depends on a working hermes agent installation and its configured providers or models password authentication is disabled by default for localhost; network exposure requires suitable access controls the release feed mixes stable builds and experimental builds tagged exp-v; the listed release excludes experimental builds hermes webui: the best way to use hermes agent from the web or from your phone! agent ai-agents hermes hermes-agent nous-research"
+    },
+    {
+      "id": "github:netdata/netdata",
+      "name": "Netdata",
+      "owner": "netdata",
+      "url": "https://github.com/netdata/netdata",
+      "category": "infrastructure-and-ops",
+      "topics": [
+        "observability",
+        "realtime",
+        "visualization",
+        "tracing",
+        "devops",
+        "self-hosted",
+        "containers",
+        "machine-learning",
+        "mcp"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "web",
+        "api",
+        "cli",
+        "agent-integration"
+      ],
+      "kind": "application",
+      "languages": [
+        "Go",
+        "C",
+        "Rust"
+      ],
+      "technologies": [
+        "go",
+        "rust",
+        "docker",
+        "kubernetes"
+      ],
+      "license": "GPL-3.0-or-later",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 81975,
+      "text": "netdata netdata netdata application a monitoring system that stores metrics and evaluates alerts on each host. operators can investigate anomalies in local dashboards or stream metrics to parent nodes for a wider view. operations teams investigating changes across hosts, containers and services monitoring sites where data needs to stay on local infrastructure infrastructure-and-ops observability realtime visualization tracing devops self-hosted containers machine-learning mcp ship-and-operate-software go rust docker kubernetes collects system metrics at one-second intervals and scores them for anomalies accepts opentelemetry traces and monitors network devices over snmp builds dashboards from collected metrics and evaluates custom alert rules provides an api for metric queries and an mcp server for assistant access web api cli agent-integration linux installer or platform packages docker image kubernetes deployment go c rust opentelemetry netdata parents model context protocol gpl-3.0-or-later gnu general public license v3.0 or later hosts can detect anomalies and trigger alerts without a cloud connection parent nodes can aggregate metrics without a single central database automated ai investigations and the ai sre require netdata cloud multi-host streaming requires configuring parent nodes and their senders full-stack observability · metrics · logs · traces · flows · topology · infrastructure · apm · npm · dbm · rum · synthetics · cloud · ai sre · opentelemetry · snmp · netflow/ipfix/sflow · ipmi · redfish · 2000+ integrations ai anomaly-detection dashboard data-visualization database devops docker grafana kubernetes linux mcp monitoring mysql netdata observability opentelemetry postgresql prometheus self-hosted sysadmin"
+    },
+    {
+      "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "UI UX Pro Max",
+      "owner": "nextlevelbuilder",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "category": "frontend-and-ui",
+      "topics": [
+        "design-systems",
+        "agent-skills",
+        "frontend-development",
+        "mobile-development",
+        "accessibility",
+        "search"
+      ],
+      "ecosystems": [
+        "claude-code",
+        "cursor",
+        "github-copilot",
+        "codex",
+        "gemini-cli",
+        "opencode",
+        "openclaw"
+      ],
+      "interfaces": [
+        "agent-integration",
+        "cli"
+      ],
+      "kind": "skill-or-plugin",
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "technologies": [
+        "python",
+        "typescript",
+        "nodejs"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 166360,
+      "text": "nextlevelbuilder ui-ux-pro-max-skill ui ux pro max skill-or-plugin a coding assistant skill that searches a local design catalog and builds a design system from a product description, with implementation guidance for web and mobile frameworks. developers selecting colors, typography and layouts for a new interface teams applying a shared theme while allowing individual pages to differ frontend-and-ui design-systems agent-skills frontend-development mobile-development accessibility search claude-code cursor github-copilot codex gemini-cli opencode openclaw claude code cursor github copilot codex gemini cli opencode openclaw design-interfaces build-web-applications python typescript nodejs matches product types to styles, palettes and font combinations using bm25 provides guidance on accessible forms, text overflow and right-to-left layouts saves shared design rules in markdown alongside page-specific overrides exports css or dtcg tokens and can generate an html preview agent-integration cli claude code marketplace plugin github cli skill installation install ui-ux-pro-max-cli with npm and select a host with uipro init python typescript csv design catalogs bm25 search node.js mit mit license catalog searches run locally with the python standard library saved rules and token exports let developers reuse decisions across sessions the search script requires python 3 even when installation uses npm machine-readable token exports omit page-specific overrides the project release is distinct from the installer manifest version of 2.5.0 an ai skill that provides design intelligence for building professional ui/ux across multiple platforms. ai-skills antigravity claude claude-code codex command-line copilot cursor-ai html5 kiro landing-page mobile-ui qoder react tailwindcss trae ui-design uikit windsurf-ai"
     },
     {
       "id": "github:nexu-io/open-design",
@@ -9816,6 +10905,50 @@
       "confidence": "high",
       "stars": 5129,
       "text": "nibzard awesome-agentic-patterns awesome agentic patterns curated-list a curated, traceable catalogue of reusable patterns for designing and operating autonomous or semi-autonomous ai agents, paired with a searchable documentation website. developers selecting proven patterns for an agent system or workflow teams seeking references before designing agent memory, orchestration, evaluation, or safety controls learning-and-reference learning ai-agents agent-memory agent-orchestration multi-agent evaluation security tool-use reference learn-and-reference organizes referenced patterns across context and memory, feedback loops, learning, orchestration, reliability, security, tool use, and collaboration requires contributed patterns to be repeatable, agent-centric, and backed by a public reference provides website filtering and search by category, status, complexity, and other pattern attributes includes side-by-side pattern comparison, a decision explorer, and a graph of pattern relationships publishes pattern packs and developer guides alongside the catalogue web no installation required to browse the hosted catalogue clone the repository and use bun for local website development or builds typescript markdown astro d3 pagefind bun workspace scripts apache-2.0 apache license 2.0 treats patterns as referenced, reusable practices rather than product-specific promotional links covers the full agent-development lifecycle, from context management through operations and collaboration offers both a readable repository catalogue and discovery-oriented web tools it is a reference catalogue, not an agent framework or a ready-to-run implementation pattern maturity and suitability vary; readers need to inspect the linked public references and stated trade-offs the retained release feed contains only archive/pre-redesign-2026-03-11, not a conventional project release, so no latest project release is established local development uses the repository's bun-based scripts; the readme does not describe a packaged end-user installation a curated catalogue of awesome agentic ai patterns"
+    },
+    {
+      "id": "github:nicobailon/visual-explainer",
+      "name": "Visual Explainer",
+      "owner": "nicobailon",
+      "url": "https://github.com/nicobailon/visual-explainer",
+      "category": "productivity-and-content",
+      "topics": [
+        "visualization",
+        "agent-skills",
+        "code-review",
+        "task-planning",
+        "documentation",
+        "mcp"
+      ],
+      "ecosystems": [
+        "claude-code",
+        "pi",
+        "codex",
+        "opencode",
+        "cursor",
+        "openclaw",
+        "github-copilot"
+      ],
+      "interfaces": [
+        "agent-integration",
+        "cli"
+      ],
+      "kind": "skill-or-plugin",
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "technologies": [
+        "javascript",
+        "typescript",
+        "nodejs"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 11857,
+      "text": "nicobailon visual-explainer visual explainer skill-or-plugin an agent skill that turns technical explanations, code changes and project plans into interactive html pages or slide decks for review in a browser. developers walking teammates through an architecture change reviewers comparing implementation options and recording decisions productivity-and-content visualization agent-skills code-review task-planning documentation mcp claude-code pi codex opencode cursor openclaw github-copilot claude code pi codex opencode cursor openclaw github copilot improve-developer-workflow collaborate-on-work javascript typescript nodejs draws state transitions from code and highlights unreachable paths compares a proposed plan with the codebase and presents fixes for review presents diffs and project recaps as scrolling pages or slides exports html decks to powerpoint and supports narrated mp4 walkthroughs exposes preparation and rendering tools through pi and a local mcp server agent-integration cli claude code marketplace plugin or pi package copy the skill directory to a supported host install the npm package for the stdio mcp server and exporters javascript typescript node.js pptxgenjs pele model context protocol mit mit license a portable html file preserves interactive diagrams outside the agent session reviewers can return decisions to the agent from the generated page video export requires chrome, ffmpeg and playwright-core. without a speech api key, videos use captions instead of narration. static powerpoint exports lose interactivity and substitute placeholders for mermaid diagrams openclaw and github copilot use supplied instruction files rather than native plugins the mcp server renders supplied content and does not run a model itself agent skill that generates rich html pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps"
     },
     {
       "id": "github:nimbalyst/nimbalyst",
@@ -11285,6 +12418,39 @@
       "text": "pierrecomputer pierre pierre library a typescript monorepo for public packages that render code diffs and file trees, with react, server-rendered, worker, and web-component entry points. building polished code-review, change-inspection, or repository-navigation interfaces teams that need reusable diff and tree renderers rather than a complete git client frontend-and-ui web ui-components frontend-development code-review improve-developer-workflow typescript public @pierre/diffs package with default, react, ssr, and worker entry points public @pierre/trees package with react, ssr, and web-component entry points separate theming, theme, and path-store packages shared by the ui packages diff rendering package uses shiki and the diff library for highlighted code changes demo, documentation, and diffshub applications exercise the workspace packages sdk source checkout with pnpm public npm packages for the diffs and trees components typescript react preact shiki pnpm apache-2.0 apache license 2.0 offers focused, reusable primitives for two difficult developer-interface problems supports client, server-rendered, worker, and web-component integration patterns separates visual theming and path state from the main diff and tree components this is a component monorepo, not a complete code-review or repository-browser application diffs and trees have distinct public entry points and independent version numbers the recorded stable release applies to diffs. the cached trees package declares 1.0.0. pierre’s open source code diffs memescale trees"
     },
     {
+      "id": "github:pingcap/tidb",
+      "name": "TiDB",
+      "owner": "pingcap",
+      "url": "https://github.com/pingcap/tidb",
+      "category": "data-and-processing",
+      "topics": [
+        "databases",
+        "data-processing",
+        "self-hosted",
+        "cloud",
+        "search",
+        "open-source"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "api"
+      ],
+      "kind": "service",
+      "languages": [
+        "Go"
+      ],
+      "technologies": [
+        "go",
+        "kubernetes"
+      ],
+      "license": "Apache-2.0",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 40848,
+      "text": "pingcap tidb tidb service tidb is a distributed sql database that serves transactions and analytical queries through a mysql-compatible connection. applications that need transactions across multiple storage nodes teams running analytics on data that changes throughout the day data-and-processing databases data-processing self-hosted cloud search open-source manage-data build-backend-services go kubernetes two-phase commit coordinates transactions across nodes. raft replicates data and supports automatic failover. tiflash takes columnar replicas of tikv rows for analytical queries. operators can scale compute and storage separately. tidb cloud also offers vector search and changefeeds. api local playground cluster for testing self-managed kubernetes cluster with tidb operator managed cluster on tidb cloud go tikv tiflash raft mysql 8.0 protocol apache-2.0 apache license 2.0 applications can reuse mysql drivers and orm tooling. replication keeps analytical data current without a separate batch export. mysql compatibility may still require application changes during migration. the root dockerfile targets development, not production deployments. github designates v7.5.8 as latest. the feed also lists newer tags such as v26.3.30 and dated v8.5 builds, so check the intended release line before upgrading. tidb is built for agentic workloads that grow unpredictably, with acid guarantees and native support for transactions, analytics, and vector search. no data silos. no noisy neighbors. no infrastructure ceiling. agent agent-context agent-memory agentic ai cloud-native database distributed-database distributed-transactions go hacktoberfest htap memory mysql mysql-compatibility scale serverless sql tidb"
+    },
+    {
       "id": "github:pingdotgg/t3code",
       "name": "T3 Code",
       "owner": "pingdotgg",
@@ -12702,6 +13868,40 @@
       "text": "slopus happy happy engineering application a multi-model coding workspace with desktop and agent runtime companion repositories, native mobile session access, and a cli wrapper for existing claude code and codex users. developers who want to continue coding-agent sessions across desktop and mobile teams using the new desktop and harness stack to collaborate in shared sessions agent-workspaces coding-agents cross-device realtime-collaboration remote-control realtime security open-source opencode claude-code codex opencode claude code codex improve-developer-workflow typescript nodejs coordinates claude, codex, grok, and additional models or harnesses through the desktop stack supports multiplayer sessions that participants can observe and steer together continues sessions on native ios and android apps with documented end-to-end encrypted sync retains a cli path for existing claude code and codex sessions includes backend and push-service components for self-hosting and mobile notifications cli desktop mobile api official desktop installer ios and android app stores npm for the legacy cli self-hosted server deployment typescript rust swift kotlin swift and uikit kotlin and jetpack compose postgresql cloudflare workers mit mit license makes coding sessions accessible across desktop and mobile supports collaboration and multiple model runtimes through the desktop stack publishes native clients and self-hosting components the desktop app and their agent runtime are maintained in separate companion repositories the legacy cli wraps claude code or codex. multi-model and multiplayer workflows use the desktop and harness stack the documentation describes end-to-end encryption for session data the documented node backend uses postgres, redis, and s3-compatible storage. the rust backend has a different deployment profile the release feed mixes native app builds and cli releases. the selected version refers only to the legacy cli, not to the native apps orchestrate claude, codex and grok in one app. open-source (mit), reuses the subscriptions you already pay for. agent-orchestration ai-agents claude-code claude-desktop codex codex-cli coding-agents grok hacktoberfest"
     },
     {
+      "id": "github:smashburger-dev/socratic-workshop",
+      "name": "Socratic Workshop",
+      "owner": "smashburger-dev",
+      "url": "https://github.com/smashburger-dev/socratic-workshop",
+      "category": "learning-and-reference",
+      "topics": [
+        "learning",
+        "agent-skills",
+        "visualization"
+      ],
+      "ecosystems": [
+        "claude-code",
+        "codex"
+      ],
+      "interfaces": [
+        "agent-integration"
+      ],
+      "kind": "skill-or-plugin",
+      "languages": [
+        "Markdown",
+        "JavaScript",
+        "HTML"
+      ],
+      "technologies": [
+        "javascript"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 31,
+      "text": "smashburger-dev socratic-workshop socratic workshop skill-or-plugin a tutoring skill for claude code and codex that asks learners to explain a topic, revisits gaps in their reasoning and tests how they apply each idea. studying a book, paper or unfamiliar codebase through guided questions practicing predictions with interactive diagrams learning-and-reference learning agent-skills visualization claude-code codex claude code codex learn-and-reference javascript an initial diagnostic divides a topic into four to ten skills. a chat-based progress map tracks each skill on a scale from zero to five. follow-up questions revisit earlier material and challenge correct answers. interactive html figures let learners change inputs or inspect individual parts. a portable progress summary lets learners resume in another session. agent-integration install the skill for a project or user through the skills cli. invoke it with a slash command in claude code or the skill picker in codex. markdown javascript html skill.md tutoring instructions codex metadata in agents/openai.yaml standalone html templates and exploded-view kit mit mit license the tutor checks recall and transfer to new examples before awarding higher levels. learners can explore the bundled figures in a browser without a server or build step. tutoring requires a compatible agent; the standalone figures do not run the lesson. the skill does not generate automated tests for study files it creates in a codebase. the github release feed contained no entries at review time. ai tutor / learning skill for claude code & codex. learn any topic by explaining it: socratic hints, source-grounded study of books, papers and codebases, interactive html visuals. agent-skills ai-learning ai-tutor claude-code-skill claude-skills codex codex-skills education feynman-technique learn-by-explaining learning skill-md socratic-method socratic-tutor study tutor"
+    },
+    {
       "id": "github:SouthBridgeAI/offmute",
       "name": "offmute",
       "owner": "SouthBridgeAI",
@@ -12823,6 +14023,37 @@
       "confidence": "high",
       "stars": 3029,
       "text": "spartan-ng spartan spartan library an angular monorepo for accessible headless ui primitives, copy-paste shadcn-style components, workspace tooling, and an optional full-stack setup. angular teams building accessible, customizable component interfaces nx or angular workspaces that want generated spartan ui integration frontend-and-ui frontend-development ui-components design-systems accessibility mcp build-web-applications design-interfaces typescript angular more than 55 stable spartan/ui components headless, accessible behavior primitives in @spartan-ng/brain copy-paste helm styles that remain owned by the application nx plugin and angular schematics in @spartan-ng/cli mcp server that exposes spartan documentation and components to ai assistants cli agent-integration sdk @spartan-ng/brain npm package @spartan-ng/cli npm package generated copy-paste component styles typescript angular cdk nx tailwind css model context protocol mit mit license separates accessible component behavior from application-owned styling provides ui primitives, installation tooling, and documented angular workflows styled helm components are copied into the consuming project rather than published as an npm package the cached brain package declares angular 21 through 22 and tailwind css 4 peer-dependency ranges the optional spartan/stack has a broader full-stack setup than the ui-primitives use case cutting-edge tools powering angular full-stack development. accessibility analogjs angular trpc ui-components"
+    },
+    {
+      "id": "github:sqlitebrowser/sqlitebrowser",
+      "name": "DB Browser for SQLite",
+      "owner": "sqlitebrowser",
+      "url": "https://github.com/sqlitebrowser/sqlitebrowser",
+      "category": "data-and-processing",
+      "topics": [
+        "databases",
+        "data-processing",
+        "visualization",
+        "local-first",
+        "open-source"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "desktop"
+      ],
+      "kind": "application",
+      "languages": [
+        "C++"
+      ],
+      "technologies": [
+        "sqlite"
+      ],
+      "license": "MPL-2.0 OR GPL-3.0-or-later",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 24923,
+      "text": "sqlitebrowser sqlitebrowser db browser for sqlite application a desktop editor for sqlite files that combines a table grid, visual schema controls and a sql query window with result plots. inspecting and correcting records without writing sql moving data between sqlite files, csv tables and sql dumps data-and-processing databases data-processing visualization local-first open-source manage-data sqlite create database files, change table definitions and manage indexes. search the grid and add, edit or remove rows. import and export individual tables as csv or whole databases as sql dumps. run queries and inspect the sql that the application issues. plot values from a table or query result. desktop windows and macos downloads windows package managers or homebrew cask linux distribution packages, snap or freebsd packages build from source c++ qt sqlite sqlcipher in selected builds mpl-2.0 or gpl-3.0-or-later mozilla public license 2.0 or gnu general public license 3.0 or later users can compare a visual edit with its underlying sql in the command log. basic plots let users inspect query results without exporting them first. the grid focuses on database operations and does not replace a spreadsheet. sqlcipher support varies by build; check the package before opening encrypted files. newer continuous, nightly and v3.14.0 rc1 builds are separate from the stable release. official home of the db browser for sqlite (db4s) project. previously known as \"sqlite database browser\" and \"database browser for sqlite\". website at: c-plus-plus cross-platform database database-browser database-gui sqlite sqlitebrowser"
     },
     {
       "id": "github:stablyai/orca",
@@ -13465,6 +14696,45 @@
       "text": "tanstack redact redact library an alternative react runtime that keeps the component and hook model while using synchronous rendering. react developers evaluating client bundle and rendering trade-offs frontend-and-ui frontend-development web performance build-web-applications typescript react nextjs reuse existing component imports integrate with vite or tanstack start compare client rendering with native react in next.js examples sdk add @tanstack/redact and configure the framework integration typescript vite react mit mit license the runtime can be evaluated without adopting a new component syntax. api coverage does not guarantee identical react behavior, especially for concurrent rendering. benchmark gains depend on the workload. an alternative logical projection of react with 100% api compliancy but simpler implementation resulting in smaller bundle size and better performance."
     },
     {
+      "id": "github:The-Vibe-Company/quivr",
+      "name": "Quivr",
+      "owner": "The-Vibe-Company",
+      "url": "https://github.com/The-Vibe-Company/quivr",
+      "category": "data-and-processing",
+      "topics": [
+        "search",
+        "data-processing",
+        "document-processing",
+        "automation",
+        "self-hosted"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "api",
+        "web"
+      ],
+      "kind": "service",
+      "languages": [
+        "Go",
+        "TypeScript",
+        "Python"
+      ],
+      "technologies": [
+        "go",
+        "python",
+        "typescript",
+        "react",
+        "postgres",
+        "docker"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 39713,
+      "text": "the-vibe-company quivr quivr service quivr indexes incoming documents and images so applications can search existing content and receive alerts when new material matches a rule. teams monitoring an evolving document collection for specific topics developers adding hybrid search to an ingestion pipeline data-and-processing search data-processing document-processing automation self-hosted manage-data build-backend-services go python typescript react postgres docker accepts uploads over http or collects content through source connectors uses plugins to read file formats and prepare searchable representations supports hybrid retrieval with weaviate checks alert rules as each new document becomes searchable provides a web explorer with filters, a timeline and previews api web published container images local source checkout with make and docker compose go typescript python postgresql weaviate react docker compose mit mit license search and alerting use the same index, so a collection can serve both workflows. plugins let operators adapt ingestion to new formats without replacing the search service. the documented development stack needs go, python 3.12 and docker compose v2. local setup targets linux x86-64 or apple silicon macs with x86-64 emulation for the embedding container. an open-source engine that turns continuous content streams into search and monitoring. durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules. ai api chatbot chatgpt database docker framework frontend groq html javascript llm openai postgresql privacy rag react security typescript vector"
+    },
+    {
       "id": "github:theclaymethod/unslop",
       "name": "unslop",
       "owner": "theclaymethod",
@@ -13654,6 +14924,107 @@
       "text": "thlorenz doctoc doctoc application a node.js command-line tool that inserts or updates tables of contents in markdown files, recursively processes directories, and offers configurable anchors, heading ranges, layout, dry-run, and update-only behavior. maintaining generated navigation in markdown documentation repositories ci, pre-commit, or lint-staged workflows that should detect stale tables of contents developer-tooling documentation git automation developer-productivity improve-developer-workflow javascript nodejs generates and updates marked table-of-contents sections in markdown files recursively processes .md, .markdown, and .mdx files while ignoring .git and node_modules supports github, gitlab, and bitbucket-compatible anchor modes provides dry-run exit status checks for ci and update-only behavior for existing tocs configures heading depth, minimum document length, list style, titles, placement, and marker-comment style supports dedicated comments to skip files or exclude headings cli npm global package npm package in a repository workflow javascript node.js npm github actions mit mit license covers both one-file updates and repeatable repository-wide documentation maintenance includes safe dry-run and update-only modes for automation pipelines it edits markdown as a text processor, so formatting-sensitive documents may need a dry run and review anchor output depends on the selected hosting-site mode and its heading conventions the cached package version is a development placeholder; the release feed is the release source 📜 generates table of contents for markdown files inside local git repository. links are compatible with anchors generated by github or other sites."
     },
     {
+      "id": "github:THU-MAIC/OpenMAIC",
+      "name": "OpenMAIC",
+      "owner": "THU-MAIC",
+      "url": "https://github.com/THU-MAIC/OpenMAIC",
+      "category": "learning-and-reference",
+      "topics": [
+        "learning",
+        "multi-agent",
+        "generative-ui",
+        "document-processing",
+        "speech-to-text",
+        "multi-provider",
+        "local-models",
+        "self-hosted"
+      ],
+      "ecosystems": [
+        "pi",
+        "openclaw",
+        "ollama",
+        "vercel-ai-sdk"
+      ],
+      "interfaces": [
+        "web",
+        "agent-integration",
+        "sdk",
+        "api"
+      ],
+      "kind": "application",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "react",
+        "nextjs",
+        "nodejs",
+        "postgres",
+        "docker"
+      ],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 48415,
+      "text": "thu-maic openmaic openmaic application openmaic builds interactive lessons from a topic or document. learners can discuss the material with simulated teachers and classmates, answer quizzes and work through projects. learners turning reading material into guided practice educators preparing interactive lessons and editable slide decks learning-and-reference learning multi-agent generative-ui document-processing speech-to-text multi-provider local-models self-hosted pi openclaw ollama vercel-ai-sdk pi openclaw ollama vercel ai sdk learn-and-reference build-ai-products typescript react nextjs nodejs postgres docker generates slides, quizzes and interactive simulations from source material combines spoken explanations, whiteboard demonstrations and classroom discussion provides guided project work with a tutor and explanation boards supports hosted models and local inference through ollama connects openclaw chats to classroom generation through an installable skill exposes slide editing and rendering packages for custom applications web agent-integration sdk api docker compose with postgresql node.js and pnpm from source with postgresql 16 typescript next.js react pi classroom chat runtime vercel ai sdk postgresql mit mit license learners can move from a presentation to discussion and practice in the same classroom. authors can export lessons for offline playback or edit slides outside the classroom. classroom chat requires a model that supports tool calls, including when using local inference. the default compose deployment shares a single course library across visitors and binds to localhost. current versions require a persistent node.js process and postgresql; older vercel deployment instructions no longer apply. one-click mp4 export requires a separate rendering service. the release feed mixes classroom releases with independently versioned sdk packages; v1.7.0 refers to the application. open multi-agent interactive classroom — get an immersive, multi-agent learning experience in just one click"
+    },
+    {
+      "id": "github:tianma-if/edgeever",
+      "name": "EdgeEver",
+      "owner": "tianma-if",
+      "url": "https://github.com/tianma-if/edgeever",
+      "category": "productivity-and-content",
+      "topics": [
+        "cross-device",
+        "local-first",
+        "self-hosted",
+        "search",
+        "visualization",
+        "mcp",
+        "agent-protocols",
+        "speech-to-text",
+        "multi-provider"
+      ],
+      "ecosystems": [
+        "codex",
+        "claude-code",
+        "opencode",
+        "openclaw",
+        "hermes-agent",
+        "pi"
+      ],
+      "interfaces": [
+        "web",
+        "desktop",
+        "mobile",
+        "agent-integration",
+        "api",
+        "sdk"
+      ],
+      "kind": "application",
+      "languages": [
+        "TypeScript",
+        "Rust",
+        "Swift"
+      ],
+      "technologies": [
+        "typescript",
+        "react",
+        "rust",
+        "swift",
+        "sqlite",
+        "docker"
+      ],
+      "license": "AGPL-3.0",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 4564,
+      "text": "tianma-if edgeever edgeever application edgeever is a self-hosted notebook that syncs written notes, tables and visual boards across devices. users can clip web content and grant agents access to selected notebooks. people collecting research from websites and email alongside their own notes teams sharing selected material from a privately hosted workspace productivity-and-content cross-device local-first self-hosted search visualization mcp agent-protocols speech-to-text multi-provider codex claude-code opencode openclaw hermes-agent pi codex claude code opencode openclaw hermes agent pi run-personal-or-team-tools manage-data collaborate-on-work typescript react rust swift sqlite docker switches between rich text and markdown editing stores diagrams, whiteboards and mind maps alongside text notes clips articles, selections and page regions through a browser extension syncs offline desktop edits from a local sqlite database offers per-notebook permissions for remote mcp access connects desktop agents through acp with model and reasoning controls in the sidebar records audio and transcribes media on the web and desktop web desktop mobile agent-integration api sdk cloudflare workers with d1 docker compose on a server or nas desktop downloads and android or ios clients typescript rust swift react and react native electron swiftui sqlite cloudflare workers agpl-3.0 gnu affero general public license v3.0 the same notebook can collect web excerpts, structured data and visual explanations. scoped agent access lets users expose a subset of notebooks instead of the full workspace. internal sharing between accounts is read-only. the docker installer enables daily automatic updates by default. the ios download requires an apple id registered outside mainland china. ai-native note-taking app & notion/obsidian/evernote alternative. instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper & mcp. 100% free on cloudflare or docker. ai-agent cloudflare cloudflare-workers diagrams docker evernote evernote-alternative knowledge-base markdown mcp mindmap note-taking notion-alternative obsidian obsidian-alternative offline-first pkm second-brain self-hosted web-clipper"
+    },
+    {
       "id": "github:tiann/hapi",
       "name": "HAPI",
       "owner": "tiann",
@@ -13813,6 +15184,45 @@
       "text": "tmux tmux tmux application a terminal multiplexer that creates, accesses, and controls multiple terminals from one screen, while allowing a session to detach, continue in the background, and later be reattached. developers who need persistent, organized terminal sessions remote or local shell workflows that must survive disconnection developer-tooling developer-productivity open-source improve-developer-workflow creates and controls multiple terminals from a single screen detaches sessions so they continue running in the background before later reattachment provides a tmux.1 manual page, example configuration, wiki, faq, and shell completion reference supports verbose client and server logging for debugging runs on openbsd, freebsd, netbsd, linux, macos, and solaris cli tui configure, make, and install from a release tarball clone the repository, run autogen.sh, then configure, make, and install c libevent 2.x ncurses autoconf and automake for version-control builds isc isc license keeps shell work available across detach and reattach cycles instead of tying it to one terminal window documents source builds, platform support, debugging, and user-facing references in the pinned readme the cached readme documents source installation only, not platform package-manager commands building requires libevent, ncurses, a c compiler, make, pkg-config, and a yacc implementation version-control builds additionally require autoconf and automake license scope is file-specific outside the readme and changes files tmux source code"
     },
     {
+      "id": "github:toeverything/AFFiNE",
+      "name": "AFFiNE",
+      "owner": "toeverything",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "category": "productivity-and-content",
+      "topics": [
+        "realtime-collaboration",
+        "local-first",
+        "cross-device",
+        "self-hosted",
+        "visualization",
+        "multimodal"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "web",
+        "desktop",
+        "mobile"
+      ],
+      "kind": "application",
+      "languages": [
+        "TypeScript",
+        "Rust"
+      ],
+      "technologies": [
+        "typescript",
+        "rust",
+        "react",
+        "postgres",
+        "docker"
+      ],
+      "license": "MIT and AFFiNE Enterprise Edition terms",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "medium",
+      "stars": 83162,
+      "text": "toeverything affine affine application a local-first workspace where collaborators can combine written pages, database views and freeform whiteboards on the same canvas. teams developing workshop sketches into shared plans and reference pages productivity-and-content realtime-collaboration local-first cross-device self-hosted visualization multimodal collaborate-on-work run-personal-or-team-tools typescript rust react postgres docker arrange linked pages, sticky notes, shapes and web embeds alongside text display structured records in multiple views synchronize edits across clients in real time generate slides from outlines or mind maps from articles with affine ai web desktop mobile hosted web app desktop download docker compose for self-hosting typescript rust react electron blocksuite yjs postgresql redis mit and affine enterprise edition terms teams can keep source material next to diagrams and presentation slides local storage allows work independently of the hosted service the readme describes free mit self-hosting for community edition, but the source license excludes backend code from mit. self-hosting adds postgresql and redis to the deployment. github designates v0.27.4 as stable; newer feed entries are canary and beta builds. there can be more than notion and miro. affine(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. privacy first, open-source, customizable and ready to use. app crdt editor electron knowledge-base markdown miro notes notion notion-alternative rust rust-lang rust-language table tableview whiteboard wiki workspace"
+    },
+    {
       "id": "github:topoteretes/cognee",
       "name": "Cognee",
       "owner": "topoteretes",
@@ -13932,6 +15342,54 @@
       "text": "triggerdotdev trigger.dev trigger.dev service an open-source durable execution platform for typescript ai agents and workflows, available as a managed cloud service or a self-hosted deployment. teams building long-running typescript jobs, agents, and background workflows applications that need retries, queues, waits, streaming, schedules, and operational visibility infrastructure-and-ops ai-agents mcp automation deployment cloud self-hosted observability tracing realtime api-development vercel-ai-sdk vercel ai sdk build-ai-products ship-and-operate-software typescript nodejs docker kubernetes runs long-lived tasks with durability, retries, queues, concurrency, and idempotency supports human-in-the-loop waits, schedules, realtime updates, and streaming provides logs, tracing, observability, environments, and deployment tooling offers managed hosting plus docker and kubernetes self-hosting paths runs durable ai chat conversations, versions prompt templates, and traces vercel ai sdk model usage and costs cli web agent-integration sdk npm packages and project cli trigger.dev cloud docker or kubernetes self-hosting typescript react hooks docker kubernetes apache-2.0 apache license 2.0 packages durable execution and agent operations behind a typescript-native api supports both hosted convenience and self-managed infrastructure self-hosting introduces database, worker, scaling, and operational responsibilities the release feed mixes primary product releases with docker, helm, documentation and test tags hosted webhook routing is in public beta trigger.dev – build and deploy durable ai agents and workflows ai ai-agent-framework ai-agents automation background-jobs mcp mcp-server nextjs orchestration scheduler serverless workflow-automation workflows"
     },
     {
+      "id": "github:TriliumNext/Trilium",
+      "name": "Trilium Notes",
+      "owner": "TriliumNext",
+      "url": "https://github.com/TriliumNext/Trilium",
+      "category": "productivity-and-content",
+      "topics": [
+        "local-first",
+        "search",
+        "cross-device",
+        "visualization",
+        "self-hosted",
+        "automation",
+        "mcp",
+        "local-models",
+        "multi-provider",
+        "open-source"
+      ],
+      "ecosystems": [
+        "ollama",
+        "claude-code",
+        "codex",
+        "github-copilot"
+      ],
+      "interfaces": [
+        "desktop",
+        "web",
+        "mobile",
+        "api",
+        "agent-integration"
+      ],
+      "kind": "application",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "nodejs",
+        "sqlite",
+        "docker"
+      ],
+      "license": "AGPL-3.0-or-later",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 39583,
+      "text": "triliumnext trilium trilium notes application a personal knowledge base that organizes notes in a tree while letting one note appear under multiple branches and in different collection views. maintaining a research notebook with overlapping subjects and projects productivity-and-content local-first search cross-device visualization self-hosted automation mcp local-models multi-provider open-source ollama claude-code codex github-copilot ollama claude code codex github copilot run-personal-or-team-tools manage-data typescript nodejs sqlite docker search full text and query notes by custom attributes keep code, spreadsheets, diagrams and handwritten notes in the same tree view collections as calendars, kanban boards, maps or presentations automate note workflows with scripts and a rest api connect external ai tools to notes through the built-in mcp server use ollama models or dedicated claude code, codex and github copilot adapters in chat desktop web mobile api agent-integration windows, macos and linux desktop packages android app via google play or release apk self-hosted server via docker typescript electron node.js sqlite ckeditor 5 capacitor agpl-3.0-or-later gnu affero general public license v3.0 or later a single note can serve several projects without maintaining separate copies the android client keeps a complete offline copy of the notebook the official android client requires a matching server version for synchronization. browser access requires a server, and upstream tests only current chrome and firefox. build your personal knowledge base with trilium notes electron electron-app knowledge-base knowledge-graph knowledge-management knowledge-management-graph local-first note-managment note-taker note-taking notebook notes notes-app personal-knowledge-base personal-wiki scriptable self-hosted self-hosting wiki"
+    },
+    {
       "id": "github:trimstray/the-book-of-secret-knowledge",
       "name": "The Book of Secret Knowledge",
       "owner": "trimstray",
@@ -14030,6 +15488,37 @@
       "confidence": "high",
       "stars": 25617,
       "text": "tursodatabase turso turso database library an embedded rust sql database with a sqlite-compatible frontend and an experimental postgres frontend. application developers embedding a sql engine in their own process data-and-processing databases local-first search backend-development manage-data build-backend-services rust sqlite compile sql to virtual-machine bytecode work with sqlite files run exact vector searches through the engine sdk cli install the turso cli or use a language binding rust sqlite file format mit mit license bindings expose the embedded engine to several languages. postgres dialect and wire support are experimental. the 0.9 prereleases and go binding tags are not stable engine releases. a sql database in rust: sqlite-compatible, now also speaking postgres (experimental). the llvm of databases. database embedded-database sql sqlite3 webassembly"
+    },
+    {
+      "id": "github:typedb/typedb",
+      "name": "TypeDB Community Edition",
+      "owner": "typedb",
+      "url": "https://github.com/typedb/typedb",
+      "category": "data-and-processing",
+      "topics": [
+        "databases",
+        "self-hosted",
+        "open-source"
+      ],
+      "ecosystems": [],
+      "interfaces": [
+        "api",
+        "cli"
+      ],
+      "kind": "service",
+      "languages": [
+        "Rust",
+        "TypeQL"
+      ],
+      "technologies": [
+        "rust"
+      ],
+      "license": "MPL-2.0",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 4558,
+      "text": "typedb typedb typedb community edition service a database server that models entities, relations and attributes as types and uses typeql to query data across type hierarchies. applications where relationships have distinct roles and properties querying mixed populations of related subtypes data-and-processing databases self-hosted open-source manage-data build-backend-services rust define inheritance, ownership and permitted roles in the schema let relations participate in other relations match instances across subtypes or bind the type itself to a query variable encapsulate reusable subqueries in typeql functions api cli community edition release download bazel build of the server alone or bundled with typedb console rust typeql rocksdb grpc bazel mpl-2.0 mozilla public license 2.0 a query over a parent type can include specialized records without listing each subtype relationships can carry their own attributes and roles directly in the model teams must learn typeql and its schema model to write queries. upstream describes high availability for the separate cloud and enterprise offerings. the newer 3.16.0-rc1 entry is a release candidate. typedb: built for systems, not records database inference knowledge-base knowledge-representation logic polymorphic polymorphism reasoning strongly-typed type-system typedb typeql"
     },
     {
       "id": "github:typescript-cheatsheets/react",
@@ -14707,6 +16196,61 @@
       "text": "voidzero-dev void void framework a vite-based sdk and deployment toolkit for building full-stack applications on cloudflare workers with resource provisioning and rollback support. teams deploying typed web applications and managing shared cloudflare environments infrastructure-and-ops deployment agent-skills cloud backend-development frontend-development devops build-web-applications ship-and-operate-software typescript nodejs links bundled skills for detected coding agents during project initialization. define file-based api routes provision resources and apply migrations inspect logs and roll back deployments agent-integration cli sdk web install void as a development dependency and initialize the project typescript vite cloudflare workers mit mit license typed application apis and resource deployment share a toolchain. deployment targets cloudflare workers and requires access to the relevant account. the shared platform is a separate setup. build with vite. deploy with void."
     },
     {
+      "id": "github:volcengine/OpenViking",
+      "name": "OpenViking",
+      "owner": "volcengine",
+      "url": "https://github.com/volcengine/OpenViking",
+      "category": "context-and-memory",
+      "topics": [
+        "agent-memory",
+        "context-engineering",
+        "agent-skills",
+        "search",
+        "databases",
+        "mcp",
+        "self-hosted",
+        "local-models"
+      ],
+      "ecosystems": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "github-copilot",
+        "opencode",
+        "pi",
+        "openclaw",
+        "hermes-agent",
+        "ollama",
+        "langchain",
+        "langgraph"
+      ],
+      "interfaces": [
+        "api",
+        "sdk",
+        "cli",
+        "agent-integration",
+        "web",
+        "desktop"
+      ],
+      "kind": "service",
+      "languages": [
+        "Python",
+        "Rust"
+      ],
+      "technologies": [
+        "python",
+        "rust",
+        "fastapi",
+        "docker"
+      ],
+      "license": "AGPL-3.0",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "medium",
+      "stars": 43931,
+      "text": "volcengine openviking openviking service a context database that gives agents a shared virtual filesystem for project resources, persistent memories and skills, with semantic search by directory. teams sharing editable context across agents and sessions developers building retrieval into an agent through an sdk or http context-and-memory agent-memory context-engineering agent-skills search databases mcp self-hosted local-models claude-code codex cursor github-copilot opencode pi openclaw hermes-agent ollama langchain langgraph claude code codex cursor github copilot opencode pi openclaw hermes agent ollama langchain langgraph build-ai-products manage-data python rust fastapi docker browse resources by viking:// uri and read generated summaries before full documents restrict direct or session-aware retrieval to a project subtree archive sessions and extract memories into editable markdown sync local folders and trace memory recall from the desktop client api sdk cli agent-integration web desktop install the python server with uv and configure models through its wizard run the official docker image connect agent plugins to a managed instance python rust fastapi rust ov cli python, go and typescript sdks agpl-3.0 gnu affero general public license v3 people can inspect and correct the same memory files agents retrieve directory summaries let agents narrow a search before loading full sources self-hosting requires embedding and vision-language models the readme prohibits republishing wholesale rewrites as open source and requires written permission for substantial language ports; how this relates to agplv3 is unclear the release shown is for the main project; sdks, cli and desktop have separate versions self-evolving context database for ai agents. unify agent memory, knowledge rag and skills. agent-context agent-memory agent-plugins agentic-rag context-database dsh-plugin knowledge-base magpie-plugin memory memory-management self-evolving vector-database"
+    },
+    {
       "id": "github:VoltAgent/voltagent",
       "name": "voltagent",
       "owner": "VoltAgent",
@@ -14876,6 +16420,40 @@
       "confidence": "medium",
       "stars": 8745,
       "text": "withastro flue flue framework a typescript agent-harness framework for building agents with persistent sessions, typed tools, reusable skills, and local, virtual, or remote sandbox execution. typescript teams building model-driven agents that need controlled tools and execution environments deploying agents across node.js, serverless, ci, or hosted runtimes agent-frameworks ai-agents agent-frameworks agent-harnesses agent-orchestration multi-agent agent-skills llms sandboxing mcp observability build-ai-products nodejs postgres typescript agents that keep session context across conversations and events local, virtual, and remote container sandbox options typed tools, reusable skills, and mcp-server connectivity durable recovery for accepted agent work specialized subagents and event channels including slack, teams, discord, and github opentelemetry, braintrust, and sentry observability integrations cli sdk api @flue/cli package for local agent runs pnpm workspace for development from source typescript model context protocol opentelemetry postgresql persistence adapter apache-2.0 apache license 2.0 combines agent context, tools, skills, sandboxes, and durable execution in one typescript-oriented framework supports local development and several deployment targets without coupling the harness to one model provider provides built-in integrations for mcp, telemetry, and event-driven channels the monorepo publishes component versions. the listed release is the verified flue cli publication. the newer v2.3.1 repository tag has no github release. a production deployment still requires choosing and configuring a model provider, sandbox, persistence, and hosting environment the project accepts issues and feature discussions but generally does not accept external pull requests the sandbox agent framework."
+    },
+    {
+      "id": "github:wyeworks/accountable-review",
+      "name": "Accountable Review",
+      "owner": "wyeworks",
+      "url": "https://github.com/wyeworks/accountable-review",
+      "category": "developer-tooling",
+      "topics": [
+        "code-review",
+        "pull-requests",
+        "agent-skills",
+        "git",
+        "github",
+        "developer-productivity"
+      ],
+      "ecosystems": [
+        "claude-code",
+        "codex"
+      ],
+      "interfaces": [
+        "agent-integration"
+      ],
+      "kind": "skill-or-plugin",
+      "languages": [
+        "HTML",
+        "Shell"
+      ],
+      "technologies": [],
+      "license": "MIT",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 44,
+      "text": "wyeworks accountable-review accountable review skill-or-plugin a claude code and codex plugin that turns a pull request into an html reading guide, grouping changes by behavior and tracing their effects into code outside the diff. reviewers following a change across several files and unchanged callers teams sharing a review agenda through github actions developer-tooling code-review pull-requests agent-skills git github developer-productivity claude-code codex claude code codex improve-developer-workflow collaborate-on-work rank decision points and link claims to source files and line numbers distinguish direct diff evidence from inference and unchanged code use independent read-only agents to challenge findings at high effort save a local html page or publish a claude artifact from claude code agent-integration install through the claude code or codex plugin marketplace add the standalone review-map skill with the skills cli html shell git optional github cli for pull request metadata github actions mit mit license reviewers can check the reasoning against specific lines in unchanged files a local map can be read without an artifact hosting service the map guides a human review and does not approve the change codex provides the map skill only; ci generation requires claude code and anthropic credentials independent checks consume extra tokens and require subagent support a claude code plugin to deal with comprehension debt. turns a pull request into a published html review map a reviewer can read before judging the change."
     },
     {
       "id": "github:x1xhlol/system-prompts-and-models-of-ai-tools",
@@ -15080,6 +16658,59 @@
       "confidence": "high",
       "stars": 12574,
       "text": "zakirullin cognitive-load cognitive load is what matters guide a living software-design guide that argues for reducing extraneous cognitive load through concrete examples of code structure, abstraction, dependencies, services, and interfaces. developers and teams reviewing design choices for maintainability readers looking for practical examples of simpler, easier-to-change code learning-and-reference learning documentation reference developer-productivity improve-developer-workflow learn-and-reference distinguishes intrinsic task difficulty from reducible extraneous cognitive load uses examples of complex conditionals, nesting, and inheritance to discuss simpler control flow and composition explains deep versus shallow modules and the cost of excessive indirection examines microservices, framework coupling, layered architecture, and premature abstraction recommends self-describing interfaces and carefully scoped dependencies links to supporting reading and provides translated versions of the guide, including french read the repository readme clone repository cc-by-4.0 creative commons attribution 4.0 international focuses on a memorable decision criterion rather than a single prescribed architecture concrete code and system-design examples make the principles quick to apply in reviews covers both local code structure and broader service and dependency boundaries the guide is explicitly opinionated and should be balanced against a project's domain and operational constraints it is a reading resource, not a tool that measures or enforces cognitive load some examples and linked supporting material reflect the author's interpretation rather than a formal standard 🧠 cognitive load is what matters"
+    },
+    {
+      "id": "github:ZengLiangYi/ChatCrystal",
+      "name": "ChatCrystal",
+      "owner": "ZengLiangYi",
+      "url": "https://github.com/ZengLiangYi/ChatCrystal",
+      "category": "context-and-memory",
+      "topics": [
+        "agent-memory",
+        "search",
+        "local-first",
+        "mcp",
+        "visualization",
+        "self-hosted",
+        "local-models",
+        "cross-device"
+      ],
+      "ecosystems": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "github-copilot",
+        "gemini-cli",
+        "opencode",
+        "cline",
+        "pi",
+        "hermes-agent",
+        "ollama"
+      ],
+      "interfaces": [
+        "desktop",
+        "web",
+        "cli",
+        "agent-integration",
+        "api"
+      ],
+      "kind": "application",
+      "languages": [
+        "TypeScript"
+      ],
+      "technologies": [
+        "typescript",
+        "nodejs",
+        "react",
+        "sqlite",
+        "docker"
+      ],
+      "license": "Apache-2.0",
+      "lifecycle": "active",
+      "archived": false,
+      "confidence": "high",
+      "stars": 67,
+      "text": "zengliangyi chatcrystal chatcrystal application a local-first knowledge base that imports coding agent conversations, extracts searchable notes and lets agents reuse past solutions through mcp. developers recovering decisions and snippets from several coding assistants people who want to browse saved experience by topic or semantic similarity context-and-memory agent-memory search local-first mcp visualization self-hosted local-models cross-device claude-code codex cursor github-copilot gemini-cli opencode cline pi hermes-agent ollama claude code codex cursor github copilot gemini cli opencode cline pi hermes agent ollama manage-data improve-developer-workflow run-personal-or-team-tools typescript nodejs react sqlite docker watch session files for changes and import supported wsl histories on windows extract summaries, conclusions, code snippets and tags from conversations explore related notes through semantic search and a graph of co-occurring tags export markdown or let agents retrieve and save experience through mcp desktop web cli agent-integration api windows desktop installer global npm package for the cli and web server docker compose for a shared instance typescript electron react node.js and fastify sqlite apache-2.0 apache license 2.0 a single search can recover notes from different coding tools ollama can provide both local generation and embeddings summarization and semantic search need separate model settings the npm route requires node.js 24 or newer cloud imports upload parsed conversations from the device to the configured server local-first ai pkm for coding conversations: import claude code/cursor/codex, distill notes, semantic search, tag graph, mcp memory. agent-skills ai-memory ai-tools claude-code codex cursor electron knowledge-base knowledge-graph knowledge-management llm local-first mcp mcp-server note-taking ollama personal-knowledge-base personal-knowledge-management pkm semantic-search"
     },
     {
       "id": "github:zeroclaw-labs/zeroclaw",

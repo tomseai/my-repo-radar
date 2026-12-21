@@ -2,7 +2,7 @@
 
 # Agent Protocols
 
-[Back to the main catalog](../README.md) | **17 repositories**
+[Back to the main catalog](../README.md) | **18 repositories**
 
 ## Primary categories represented
 
@@ -12,6 +12,7 @@
 - [Coding Agents](../categories/coding-agents.md) (3)
 - [Frontend and UI](../categories/frontend-and-ui.md) (2)
 - [Learning and Reference](../categories/learning-and-reference.md) (3)
+- [Productivity and Content](../categories/productivity-and-content.md) (1)
 - [Testing and Quality](../categories/testing-and-quality.md) (2)
 
 <a id="repo-addyosmani--agent-engineer"></a>
@@ -335,6 +336,29 @@ A local-first multi-agent coding workspace that aggregates sessions from many co
   - Imports existing agent sessions and supports multiple built-in agents plus Agent Client Protocol integrations
   - Multi-agent delegation through the bundled codeg-mcp companion
   - Parallel development with built-in Git worktree flows
+
+<a id="repo-tianma-if--edgeever"></a>
+
+## [EdgeEver](https://github.com/tianma-if/edgeever)
+
+EdgeEver is a self-hosted notebook that syncs written notes, tables and visual boards across devices. Users can clip web content and grant agents access to selected notebooks.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-tianma-if--edgeever)
+- **Topics:** [Cross Device](../topics/cross-device.md#repo-tianma-if--edgeever) | [Local First](../topics/local-first.md#repo-tianma-if--edgeever) | [Self Hosted](../topics/self-hosted.md#repo-tianma-if--edgeever) | [Search](../topics/search.md#repo-tianma-if--edgeever) | [Visualization](../topics/visualization.md#repo-tianma-if--edgeever) | [MCP](../topics/mcp.md#repo-tianma-if--edgeever) | [Agent Protocols](../topics/agent-protocols.md#repo-tianma-if--edgeever) | [Speech to Text](../topics/speech-to-text.md#repo-tianma-if--edgeever) | [Multi Provider](../topics/multi-provider.md#repo-tianma-if--edgeever)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop, Mobile, Agent integration, API, SDK
+- **Ecosystems:** Codex, Claude Code, OpenCode, OpenClaw, Hermes Agent, Pi
+- **Best for:** People collecting research from websites and email alongside their own notes; Teams sharing selected material from a privately hosted workspace
+- **Languages:** TypeScript, Rust, Swift
+- **License:** AGPL-3.0
+- **Lifecycle:** Active
+- **GitHub stars:** 4,564
+
+**Key features**
+
+  - Switches between rich text and Markdown editing
+  - Stores diagrams, whiteboards and mind maps alongside text notes
+  - Clips articles, selections and page regions through a browser extension
 
 <a id="repo-vercel-labs--fx"></a>
 

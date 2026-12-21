@@ -2,11 +2,12 @@
 
 # Ecommerce
 
-[Back to the main catalog](../README.md) | **2 repositories**
+[Back to the main catalog](../README.md) | **3 repositories**
 
 ## Primary categories represented
 
 - [Backend and Services](../categories/backend-and-services.md) (2)
+- [Data and Processing](../categories/data-and-processing.md) (1)
 
 <a id="repo-medusajs--medusa"></a>
 
@@ -30,6 +31,29 @@ A modular commerce backend and framework for custom stores, marketplaces and ord
   - Manage products and carts
   - Expose store and admin APIs
   - Extend commerce modules with workflows
+
+<a id="repo-meilisearch--meilisearch"></a>
+
+## [Meilisearch](https://github.com/meilisearch/meilisearch)
+
+A Rust search service that indexes application documents and combines keyword and semantic matching through a REST API.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-meilisearch--meilisearch)
+- **Topics:** [Search](../topics/search.md#repo-meilisearch--meilisearch) | [Backend Development](../topics/backend-development.md#repo-meilisearch--meilisearch) | [Self Hosted](../topics/self-hosted.md#repo-meilisearch--meilisearch) | [Ecommerce](../topics/ecommerce.md#repo-meilisearch--meilisearch) | [Cloud](../topics/cloud.md#repo-meilisearch--meilisearch)
+- **Kind:** Service
+- **Interfaces:** API
+- **Ecosystems:** None established
+- **Best for:** Developers adding search suggestions and filters to a product catalog; Teams combining text relevance with location-based results
+- **Languages:** Rust
+- **License:** MIT AND OpenLDAP AND BUSL-1.1
+- **Lifecycle:** Active
+- **GitHub stars:** 60,277
+
+**Key features**
+
+  - Matches misspelled queries and supports configurable synonyms
+  - Combines full-text and vector retrieval in hybrid searches
+  - Filters by facets and sorts by document attributes or geographic location
 
 <a id="repo-vendurehq--vendure"></a>
 

@@ -1,0 +1,79 @@
+schema_version: 3
+repository_id: github:docmost/docmost
+research:
+  state: complete
+  source_commit: 3c0d06700548e945ab8a017c22f975c0518c4d6c
+  bundle_collected_at: 2026-12-21T15:15:12.180Z
+  researched_at: 2026-12-21T15:17:14.027Z
+  confidence: high
+classification:
+  primary_category: productivity-and-content
+  topics:
+    - documentation
+    - realtime-collaboration
+    - self-hosted
+    - search
+    - visualization
+    - mcp
+  ecosystems: []
+project:
+  name: Docmost
+  kind: application
+  summary: >-
+    A web wiki for teams to coedit documentation, organize pages into spaces,
+    discuss revisions and share selected material publicly.
+  best_for:
+    - Teams maintaining shared handbooks or technical documentation
+    - Groups migrating existing Notion or Markdown content into a self-hosted wiki
+key_features:
+  - Coedit pages in real time and inspect page history
+  - Arrange nested pages by dragging them and assign labels for discovery
+  - Manage access through spaces and groups
+  - Resolve comment threads and mention teammates or related pages
+  - Embed Draw.io, Excalidraw and Mermaid diagrams alongside equations and tables
+  - Import Notion content and exchange pages in Markdown or HTML
+usage:
+  interfaces:
+    - web
+    - api
+    - agent-integration
+  installation:
+    - Hosted Docmost Cloud
+    - Self-host with Docker Compose
+  setup: moderate
+technology:
+  languages:
+    - TypeScript
+  notable_components:
+    - React
+    - Tiptap
+    - NestJS on Node.js
+    - PostgreSQL
+    - Redis
+license:
+  spdx: AGPL-3.0-only
+  name: GNU Affero General Public License v3.0 for the core
+  notes: >-
+    The Docmost Enterprise license applies separately to apps/server/src/ee,
+    apps/client/src/ee and packages/ee.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v0.98.2
+  latest_release_at: "2026-12-19"
+strengths:
+  - Synced blocks let teams reuse content across pages
+  - Diagrams, discussions and revision history stay alongside the documentation
+caveats:
+  - REST API access, AI and MCP, SSO and page-level permissions require a paid edition
+  - Full-text search inside PDF and DOCX attachments and Confluence import also require payment
+  - The v0.98.2 release updates the Docker image and dependencies; the pinned package manifest still reports 0.98.1
+sources:
+  - https://raw.githubusercontent.com/docmost/docmost/3c0d06700548e945ab8a017c22f975c0518c4d6c/README.md
+  - https://raw.githubusercontent.com/docmost/docmost/3c0d06700548e945ab8a017c22f975c0518c4d6c/LICENSE
+  - https://raw.githubusercontent.com/docmost/docmost/3c0d06700548e945ab8a017c22f975c0518c4d6c/package.json
+  - https://raw.githubusercontent.com/docmost/docmost/3c0d06700548e945ab8a017c22f975c0518c4d6c/docker-compose.yml
+  - https://raw.githubusercontent.com/docmost/docmost/3c0d06700548e945ab8a017c22f975c0518c4d6c/apps/client/package.json
+  - https://raw.githubusercontent.com/docmost/docmost/3c0d06700548e945ab8a017c22f975c0518c4d6c/apps/server/package.json
+  - https://github.com/docmost/docmost/releases.atom
+  - https://github.com/docmost/docmost/releases/tag/v0.98.2

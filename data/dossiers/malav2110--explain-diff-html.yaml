@@ -1,0 +1,72 @@
+schema_version: 3
+repository_id: github:malav2110/explain-diff-html
+research:
+  state: complete
+  source_commit: 015805fa7e2eee1e3bb161f3616469d7d02a1d06
+  bundle_collected_at: 2026-12-21T15:15:28.969Z
+  researched_at: 2026-12-21T15:17:21.007Z
+  confidence: high
+classification:
+  primary_category: developer-tooling
+  topics:
+    - code-review
+    - pull-requests
+    - git
+    - visualization
+    - learning
+    - agent-skills
+  ecosystems:
+    - claude-code
+    - codex
+project:
+  name: Explain Diff (HTML)
+  kind: skill-or-plugin
+  summary: >-
+    A coding-agent skill that turns a Git change into an interactive HTML lesson.
+    It follows execution across files so reviewers can trace the behavior behind a patch.
+  best_for:
+    - Preparing to review a pull request that spans several layers
+    - Teaching new contributors how an earlier fix addressed a reported failure
+key_features:
+  - Accepts pull requests, branches and commit ranges
+  - Uses callers, commit messages and surrounding definitions to explain the diff
+  - Checks file and line references against the selected revision
+  - Illustrates data flow with diagrams and ends with a five-question quiz
+usage:
+  interfaces:
+    - agent-integration
+  installation:
+    - Install through npx skills add at project or global scope
+    - Copy the complete skill directory into Claude Code's skills folder
+  setup: moderate
+technology:
+  languages:
+    - JavaScript
+    - TypeScript
+  notable_components:
+    - Node.js
+    - GitHub CLI
+    - Mermaid
+license:
+  spdx: MIT
+  name: MIT License
+  notes: The project uses MIT; retain attribution for quiz formats adapted from the CC-BY-4.0 learning-opportunities skill.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v2.1.0
+  latest_release_at: "2026-11-25"
+strengths:
+  - Readers can open the exported lesson and take the quiz without installing the agent
+  - Linking explanations to a specific revision helps readers check claims against code
+caveats:
+  - The lesson offers no correctness verdict and must be regenerated after new commits
+  - Generation requires Node.js 22.18 or newer and a POSIX shell; Windows needs WSL or Git Bash
+  - Pull request input requires authenticated GitHub CLI access
+  - Mermaid diagrams depend on a CDN even though the rest of the page works offline
+sources:
+  - https://raw.githubusercontent.com/malav2110/explain-diff-html/015805fa7e2eee1e3bb161f3616469d7d02a1d06/README.md
+  - https://raw.githubusercontent.com/malav2110/explain-diff-html/015805fa7e2eee1e3bb161f3616469d7d02a1d06/LICENSE
+  - https://raw.githubusercontent.com/malav2110/explain-diff-html/015805fa7e2eee1e3bb161f3616469d7d02a1d06/package.json
+  - https://github.com/malav2110/explain-diff-html/releases.atom
+  - https://github.com/malav2110/explain-diff-html/releases/tag/v2.1.0

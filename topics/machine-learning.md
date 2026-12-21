@@ -2,14 +2,16 @@
 
 # Machine Learning
 
-[Back to the main catalog](../README.md) | **17 repositories**
+[Back to the main catalog](../README.md) | **19 repositories**
 
 ## Primary categories represented
 
 - [Automation and Tools](../categories/automation-and-tools.md) (1)
+- [Context and Memory](../categories/context-and-memory.md) (1)
 - [Data and Processing](../categories/data-and-processing.md) (1)
 - [Developer Tooling](../categories/developer-tooling.md) (1)
 - [Document and Media](../categories/document-and-media.md) (5)
+- [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (1)
 - [Learning and Reference](../categories/learning-and-reference.md) (9)
 
 <a id="repo-babycommando--entity-db"></a>
@@ -242,6 +244,29 @@ A Markdown directory of AI products and learning resources, grouped around text,
   - Sections for language models and chatbots, code assistants, and image or video generation
   - Separate voice-cloning, music-generation, marketing, phone-agent, and learning-resource sections
 
+<a id="repo-marker-inc-korea--autorag"></a>
+
+## [AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)
+
+A local retrieval tool that searches documents, recordings and communication archives. It can supply ranked passages to another agent or use its own model-backed librarian to assemble an answer with citations.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-marker-inc-korea--autorag)
+- **Topics:** [Search](../topics/search.md#repo-marker-inc-korea--autorag) | [Local First](../topics/local-first.md#repo-marker-inc-korea--autorag) | [Document Processing](../topics/document-processing.md#repo-marker-inc-korea--autorag) | [Multimodal](../topics/multimodal.md#repo-marker-inc-korea--autorag) | [MCP](../topics/mcp.md#repo-marker-inc-korea--autorag) | [AI Agents](../topics/ai-agents.md#repo-marker-inc-korea--autorag) | [Local Models](../topics/local-models.md#repo-marker-inc-korea--autorag) | [Machine Learning](../topics/machine-learning.md#repo-marker-inc-korea--autorag)
+- **Kind:** Application
+- **Interfaces:** CLI, TUI, Agent integration, SDK, API
+- **Ecosystems:** Pi, Hermes Agent, Ollama, Claude Code
+- **Best for:** Tracing decisions across local project files, mail and team conversations; Giving an existing agent access to indexed material beyond a code repository
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 6,420
+
+**Key features**
+
+  - Combines sparse and vector retrieval with reranking and text search
+  - Groups duplicate files and distinguishes revisions when selecting evidence
+  - Locates passages by page and audio or video segments by timestamp
+
 <a id="repo-microsoft--ai-for-beginners"></a>
 
 ## [Artificial Intelligence for Beginners](https://github.com/microsoft/AI-For-Beginners)
@@ -287,6 +312,29 @@ A Python-based screen-parsing project that turns UI screenshots into structured,
   - Detects and describes screen elements to make GUI screenshots easier for vision models to ground
   - Provides version 2 model checkpoint instructions and a Gradio demonstration
   - Includes notebooks with simple examples
+
+<a id="repo-netdata--netdata"></a>
+
+## [Netdata](https://github.com/netdata/netdata)
+
+A monitoring system that stores metrics and evaluates alerts on each host. Operators can investigate anomalies in local dashboards or stream metrics to parent nodes for a wider view.
+
+- **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-netdata--netdata)
+- **Topics:** [Observability](../topics/observability.md#repo-netdata--netdata) | [Realtime](../topics/realtime.md#repo-netdata--netdata) | [Visualization](../topics/visualization.md#repo-netdata--netdata) | [Tracing](../topics/tracing.md#repo-netdata--netdata) | [DevOps](../topics/devops.md#repo-netdata--netdata) | [Self Hosted](../topics/self-hosted.md#repo-netdata--netdata) | [Containers](../topics/containers.md#repo-netdata--netdata) | [Machine Learning](../topics/machine-learning.md#repo-netdata--netdata) | [MCP](../topics/mcp.md#repo-netdata--netdata)
+- **Kind:** Application
+- **Interfaces:** Web, API, CLI, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Operations teams investigating changes across hosts, containers and services; Monitoring sites where data needs to stay on local infrastructure
+- **Languages:** Go, C, Rust
+- **License:** GPL-3.0-or-later
+- **Lifecycle:** Active
+- **GitHub stars:** 81,975
+
+**Key features**
+
+  - Collects system metrics at one-second intervals and scores them for anomalies
+  - Accepts OpenTelemetry traces and monitors network devices over SNMP
+  - Builds dashboards from collected metrics and evaluates custom alert rules
 
 <a id="repo-openai--whisper"></a>
 

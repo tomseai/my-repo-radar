@@ -2,13 +2,13 @@
 
 # Backend Development
 
-[Back to the main catalog](../README.md) | **16 repositories**
+[Back to the main catalog](../README.md) | **18 repositories**
 
 ## Primary categories represented
 
 - [Backend and Services](../categories/backend-and-services.md) (8)
-- [Data and Processing](../categories/data-and-processing.md) (3)
-- [Developer Tooling](../categories/developer-tooling.md) (1)
+- [Data and Processing](../categories/data-and-processing.md) (4)
+- [Developer Tooling](../categories/developer-tooling.md) (2)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (2)
 - [Learning and Reference](../categories/learning-and-reference.md) (2)
 
@@ -103,6 +103,29 @@ A Go SQL database that versions tables and schema with Git-like cloning, branchi
   - Git-like clone, branch, merge, push, pull, commit, diff, and history operations for tables
   - MySQL-compatible server and client interfaces for SQL data and schema access
   - SQL system tables, functions, and stored procedures for version-control operations
+
+<a id="repo-drawdb-io--drawdb"></a>
+
+## [drawDB](https://github.com/drawdb-io/drawdb)
+
+A browser editor for modeling relational schemas as entity-relationship diagrams, importing existing structures and generating SQL and migrations.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-drawdb-io--drawdb)
+- **Topics:** [Databases](../topics/databases.md#repo-drawdb-io--drawdb) | [Visualization](../topics/visualization.md#repo-drawdb-io--drawdb) | [Code Generation](../topics/code-generation.md#repo-drawdb-io--drawdb) | [Backend Development](../topics/backend-development.md#repo-drawdb-io--drawdb) | [Self Hosted](../topics/self-hosted.md#repo-drawdb-io--drawdb)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** None established
+- **Best for:** Developers planning table relationships before writing SQL; Teams documenting an existing database without sharing its credentials
+- **Languages:** JavaScript
+- **License:** AGPL-3.0
+- **Lifecycle:** Active
+- **GitHub stars:** 40,523
+
+**Key features**
+
+  - Edit tables and relationships visually in a customizable workspace
+  - Import SQL scripts and export a diagram as SQL
+  - Generate migrations from schema changes
 
 <a id="repo-effect-ts--effect"></a>
 
@@ -264,6 +287,29 @@ A modular commerce backend and framework for custom stores, marketplaces and ord
   - Manage products and carts
   - Expose store and admin APIs
   - Extend commerce modules with workflows
+
+<a id="repo-meilisearch--meilisearch"></a>
+
+## [Meilisearch](https://github.com/meilisearch/meilisearch)
+
+A Rust search service that indexes application documents and combines keyword and semantic matching through a REST API.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-meilisearch--meilisearch)
+- **Topics:** [Search](../topics/search.md#repo-meilisearch--meilisearch) | [Backend Development](../topics/backend-development.md#repo-meilisearch--meilisearch) | [Self Hosted](../topics/self-hosted.md#repo-meilisearch--meilisearch) | [Ecommerce](../topics/ecommerce.md#repo-meilisearch--meilisearch) | [Cloud](../topics/cloud.md#repo-meilisearch--meilisearch)
+- **Kind:** Service
+- **Interfaces:** API
+- **Ecosystems:** None established
+- **Best for:** Developers adding search suggestions and filters to a product catalog; Teams combining text relevance with location-based results
+- **Languages:** Rust
+- **License:** MIT AND OpenLDAP AND BUSL-1.1
+- **Lifecycle:** Active
+- **GitHub stars:** 60,277
+
+**Key features**
+
+  - Matches misspelled queries and supports configurable synonyms
+  - Combines full-text and vector retrieval in hybrid searches
+  - Filters by facets and sorts by document attributes or geographic location
 
 <a id="repo-t3-oss--create-t3-app"></a>
 

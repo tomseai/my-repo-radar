@@ -2,7 +2,7 @@
 
 # Open Source
 
-[Back to the main catalog](../README.md) | **50 repositories**
+[Back to the main catalog](../README.md) | **56 repositories**
 
 ## Primary categories represented
 
@@ -13,13 +13,14 @@
 - [Backend and Services](../categories/backend-and-services.md) (3)
 - [Coding Agents](../categories/coding-agents.md) (1)
 - [Context and Memory](../categories/context-and-memory.md) (4)
+- [Data and Processing](../categories/data-and-processing.md) (3)
 - [Developer Tooling](../categories/developer-tooling.md) (5)
 - [Document and Media](../categories/document-and-media.md) (6)
 - [Frontend and UI](../categories/frontend-and-ui.md) (3)
-- [Learning and Reference](../categories/learning-and-reference.md) (6)
+- [Learning and Reference](../categories/learning-and-reference.md) (7)
 - [LLM Observability](../categories/llm-observability.md) (1)
 - [Model Access](../categories/model-access.md) (2)
-- [Productivity and Content](../categories/productivity-and-content.md) (7)
+- [Productivity and Content](../categories/productivity-and-content.md) (9)
 - [Security and Safety](../categories/security-and-safety.md) (1)
 - [Testing and Quality](../categories/testing-and-quality.md) (1)
 
@@ -391,6 +392,52 @@ A Python framework for building agents and LLM-powered applications with composa
   - Chat-model initialization through provider-qualified model identifiers
   - Optional integration packages for model providers and community components
 
+<a id="repo-lhz56--bento"></a>
+
+## [Bento](https://github.com/lhz56/bento)
+
+A programming tutor that pairs runnable lessons with visual tours of repositories and prediction exercises based on real code changes.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-lhz56--bento)
+- **Topics:** [Learning](../topics/learning.md#repo-lhz56--bento) | [Tutorials](../topics/tutorials.md#repo-lhz56--bento) | [Visualization](../topics/visualization.md#repo-lhz56--bento) | [Code Review](../topics/code-review.md#repo-lhz56--bento) | [Git](../topics/git.md#repo-lhz56--bento) | [GitHub](../topics/github.md#repo-lhz56--bento) | [Pull Requests](../topics/pull-requests.md#repo-lhz56--bento) | [Multi Provider](../topics/multi-provider.md#repo-lhz56--bento) | [Local Models](../topics/local-models.md#repo-lhz56--bento) | [MCP](../topics/mcp.md#repo-lhz56--bento) | [Open Source](../topics/open-source.md#repo-lhz56--bento)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, Agent integration
+- **Ecosystems:** Claude Code, Codex, Gemini CLI, GitHub Copilot
+- **Best for:** Learners tracing a request through an unfamiliar codebase; Developers checking their understanding of agent-written edits
+- **Languages:** JavaScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 385
+
+**Key features**
+
+  - Map files and imports into application layers
+  - Compare both sides of a pull request and predict the effect of a change
+  - Match requests to lines in a local patch and revisit edits since a saved review
+
+<a id="repo-logseq--logseq"></a>
+
+## [Logseq](https://github.com/logseq/logseq)
+
+A graph-based workspace for organizing notes, annotating PDFs and managing tasks. Its database edition stores graphs locally and offers optional collaboration across devices.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-logseq--logseq)
+- **Topics:** [Local First](../topics/local-first.md#repo-logseq--logseq) | [Task Planning](../topics/task-planning.md#repo-logseq--logseq) | [Document Processing](../topics/document-processing.md#repo-logseq--logseq) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-logseq--logseq) | [Cross Device](../topics/cross-device.md#repo-logseq--logseq) | [MCP](../topics/mcp.md#repo-logseq--logseq) | [Search](../topics/search.md#repo-logseq--logseq) | [Open Source](../topics/open-source.md#repo-logseq--logseq)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, Mobile, CLI, SDK, API, Agent integration
+- **Ecosystems:** Codex
+- **Best for:** Researchers keeping reading notes and follow-up tasks together; Teams evaluating shared graphs on noncritical projects
+- **Languages:** Clojure, ClojureScript, OCaml
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 45,966
+
+**Key features**
+
+  - Organize and structure notes with support for Markdown and Org-mode in file workflows
+  - Annotate PDFs and track tasks alongside notes
+  - Query desktop graphs through the CLI using the same local database
+
 <a id="repo-lynx-family--lynx"></a>
 
 ## [Lynx](https://github.com/lynx-family/lynx)
@@ -713,6 +760,29 @@ A Python-centered OCR and document-understanding toolkit that converts images an
   - Produces structured document outputs including Markdown, JSON, and coordinate-rich results
   - Includes PaddleOCR-VL document vision-language models for tables, formulas, charts, and text
 
+<a id="repo-pingcap--tidb"></a>
+
+## [TiDB](https://github.com/pingcap/tidb)
+
+TiDB is a distributed SQL database that serves transactions and analytical queries through a MySQL-compatible connection.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-pingcap--tidb)
+- **Topics:** [Databases](../topics/databases.md#repo-pingcap--tidb) | [Data Processing](../topics/data-processing.md#repo-pingcap--tidb) | [Self Hosted](../topics/self-hosted.md#repo-pingcap--tidb) | [Cloud](../topics/cloud.md#repo-pingcap--tidb) | [Search](../topics/search.md#repo-pingcap--tidb) | [Open Source](../topics/open-source.md#repo-pingcap--tidb)
+- **Kind:** Service
+- **Interfaces:** API
+- **Ecosystems:** None established
+- **Best for:** Applications that need transactions across multiple storage nodes; Teams running analytics on data that changes throughout the day
+- **Languages:** Go
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 40,848
+
+**Key features**
+
+  - Two-phase commit coordinates transactions across nodes.
+  - Raft replicates data and supports automatic failover.
+  - TiFlash takes columnar replicas of TiKV rows for analytical queries.
+
 <a id="repo-raybytes--chatmock"></a>
 
 ## [ChatMock](https://github.com/RayBytes/ChatMock)
@@ -874,6 +944,29 @@ A TypeScript CLI and package that uses Google Gemini models to analyze meeting a
   - Extracts video screenshots for visual meeting analysis
   - Generates Markdown transcripts and optional structured meeting reports
 
+<a id="repo-sqlitebrowser--sqlitebrowser"></a>
+
+## [DB Browser for SQLite](https://github.com/sqlitebrowser/sqlitebrowser)
+
+A desktop editor for SQLite files that combines a table grid, visual schema controls and a SQL query window with result plots.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-sqlitebrowser--sqlitebrowser)
+- **Topics:** [Databases](../topics/databases.md#repo-sqlitebrowser--sqlitebrowser) | [Data Processing](../topics/data-processing.md#repo-sqlitebrowser--sqlitebrowser) | [Visualization](../topics/visualization.md#repo-sqlitebrowser--sqlitebrowser) | [Local First](../topics/local-first.md#repo-sqlitebrowser--sqlitebrowser) | [Open Source](../topics/open-source.md#repo-sqlitebrowser--sqlitebrowser)
+- **Kind:** Application
+- **Interfaces:** Desktop
+- **Ecosystems:** None established
+- **Best for:** Inspecting and correcting records without writing SQL; Moving data between SQLite files, CSV tables and SQL dumps
+- **Languages:** C++
+- **License:** MPL-2.0 OR GPL-3.0-or-later
+- **Lifecycle:** Active
+- **GitHub stars:** 24,923
+
+**Key features**
+
+  - Create database files, change table definitions and manage indexes.
+  - Search the grid and add, edit or remove rows.
+  - Import and export individual tables as CSV or whole databases as SQL dumps.
+
 <a id="repo-supermemoryai--supermemory"></a>
 
 ## [Supermemory](https://github.com/supermemoryai/supermemory)
@@ -942,6 +1035,52 @@ An open-source AI-memory platform that ingests data into a self-hosted knowledge
   - Ingests data and builds an evolving knowledge graph with vector embeddings
   - Provides remember, recall, forget, and improve operations for persistent and session memory
   - Routes retrieval across graph, vector, and session-memory search strategies
+
+<a id="repo-triliumnext--trilium"></a>
+
+## [Trilium Notes](https://github.com/TriliumNext/Trilium)
+
+A personal knowledge base that organizes notes in a tree while letting one note appear under multiple branches and in different collection views.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-triliumnext--trilium)
+- **Topics:** [Local First](../topics/local-first.md#repo-triliumnext--trilium) | [Search](../topics/search.md#repo-triliumnext--trilium) | [Cross Device](../topics/cross-device.md#repo-triliumnext--trilium) | [Visualization](../topics/visualization.md#repo-triliumnext--trilium) | [Self Hosted](../topics/self-hosted.md#repo-triliumnext--trilium) | [Automation](../topics/automation.md#repo-triliumnext--trilium) | [MCP](../topics/mcp.md#repo-triliumnext--trilium) | [Local Models](../topics/local-models.md#repo-triliumnext--trilium) | [Multi Provider](../topics/multi-provider.md#repo-triliumnext--trilium) | [Open Source](../topics/open-source.md#repo-triliumnext--trilium)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, Mobile, API, Agent integration
+- **Ecosystems:** Ollama, Claude Code, Codex, GitHub Copilot
+- **Best for:** Maintaining a research notebook with overlapping subjects and projects
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-or-later
+- **Lifecycle:** Active
+- **GitHub stars:** 39,583
+
+**Key features**
+
+  - Search full text and query notes by custom attributes
+  - Keep code, spreadsheets, diagrams and handwritten notes in the same tree
+  - View collections as calendars, Kanban boards, maps or presentations
+
+<a id="repo-typedb--typedb"></a>
+
+## [TypeDB Community Edition](https://github.com/typedb/typedb)
+
+A database server that models entities, relations and attributes as types and uses TypeQL to query data across type hierarchies.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-typedb--typedb)
+- **Topics:** [Databases](../topics/databases.md#repo-typedb--typedb) | [Self Hosted](../topics/self-hosted.md#repo-typedb--typedb) | [Open Source](../topics/open-source.md#repo-typedb--typedb)
+- **Kind:** Service
+- **Interfaces:** API, CLI
+- **Ecosystems:** None established
+- **Best for:** Applications where relationships have distinct roles and properties; Querying mixed populations of related subtypes
+- **Languages:** Rust, TypeQL
+- **License:** MPL-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 4,558
+
+**Key features**
+
+  - Define inheritance, ownership and permitted roles in the schema
+  - Let relations participate in other relations
+  - Match instances across subtypes or bind the type itself to a query variable
 
 <a id="repo-typescript-cheatsheets--react"></a>
 

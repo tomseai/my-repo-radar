@@ -2,13 +2,15 @@
 
 # Pull Requests
 
-[Back to the main catalog](../README.md) | **12 repositories**
+[Back to the main catalog](../README.md) | **16 repositories**
 
 ## Primary categories represented
 
 - [Agent Workflows](../categories/agent-workflows.md) (4)
 - [Agent Workspaces](../categories/agent-workspaces.md) (7)
-- [Developer Tooling](../categories/developer-tooling.md) (1)
+- [Developer Tooling](../categories/developer-tooling.md) (3)
+- [Frontend and UI](../categories/frontend-and-ui.md) (1)
+- [Learning and Reference](../categories/learning-and-reference.md) (1)
 
 <a id="repo-bloopai--vibe-kanban"></a>
 
@@ -125,6 +127,29 @@ A desktop Git client and CLI for stacked and parallel branches, direct commit ed
   - Visual commit editing, splitting, moving, squashing, and rewording
   - Operation history with undo and recovery
 
+<a id="repo-jakubkrehel--skills"></a>
+
+## [Jakub Krehel's Interface Skills](https://github.com/jakubkrehel/skills)
+
+A set of agent skills for turning designs into working interfaces and reviewing screens or proposed changes for usability and visual consistency.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-jakubkrehel--skills)
+- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-jakubkrehel--skills) | [Agent Skills](../topics/agent-skills.md#repo-jakubkrehel--skills) | [Accessibility](../topics/accessibility.md#repo-jakubkrehel--skills) | [Design Systems](../topics/design-systems.md#repo-jakubkrehel--skills) | [Code Review](../topics/code-review.md#repo-jakubkrehel--skills) | [Pull Requests](../topics/pull-requests.md#repo-jakubkrehel--skills) | [Testing](../topics/testing.md#repo-jakubkrehel--skills)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration
+- **Ecosystems:** None established
+- **Best for:** Frontend teams implementing mockups with existing design tokens; Reviewers looking for UI regressions introduced by a pull request
+- **Languages:** Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 14,364
+
+**Key features**
+
+  - Rank issues across a whole flow or limit the review to a branch or local diff
+  - Check keyboard navigation, focus, form labels and announcements against WCAG 2.2
+  - Generate color palettes and check contrast between semantic colors
+
 <a id="repo-johnpapa--ai-ready"></a>
 
 ## [AI Ready](https://github.com/johnpapa/ai-ready)
@@ -147,6 +172,52 @@ An Agent Skill that inspects a repository's code, workflows, documentation, and 
   - Analyzes repository structure, manifests, tests, documentation, and existing AI configuration
   - Mines recent pull-request review comments for repeated team conventions
   - Generates or audits AGENTS.md and GitHub Copilot instructions without overwriting files
+
+<a id="repo-lhz56--bento"></a>
+
+## [Bento](https://github.com/lhz56/bento)
+
+A programming tutor that pairs runnable lessons with visual tours of repositories and prediction exercises based on real code changes.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-lhz56--bento)
+- **Topics:** [Learning](../topics/learning.md#repo-lhz56--bento) | [Tutorials](../topics/tutorials.md#repo-lhz56--bento) | [Visualization](../topics/visualization.md#repo-lhz56--bento) | [Code Review](../topics/code-review.md#repo-lhz56--bento) | [Git](../topics/git.md#repo-lhz56--bento) | [GitHub](../topics/github.md#repo-lhz56--bento) | [Pull Requests](../topics/pull-requests.md#repo-lhz56--bento) | [Multi Provider](../topics/multi-provider.md#repo-lhz56--bento) | [Local Models](../topics/local-models.md#repo-lhz56--bento) | [MCP](../topics/mcp.md#repo-lhz56--bento) | [Open Source](../topics/open-source.md#repo-lhz56--bento)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, Agent integration
+- **Ecosystems:** Claude Code, Codex, Gemini CLI, GitHub Copilot
+- **Best for:** Learners tracing a request through an unfamiliar codebase; Developers checking their understanding of agent-written edits
+- **Languages:** JavaScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 385
+
+**Key features**
+
+  - Map files and imports into application layers
+  - Compare both sides of a pull request and predict the effect of a change
+  - Match requests to lines in a local patch and revisit edits since a saved review
+
+<a id="repo-malav2110--explain-diff-html"></a>
+
+## [Explain Diff (HTML)](https://github.com/malav2110/explain-diff-html)
+
+A coding-agent skill that turns a Git change into an interactive HTML lesson. It follows execution across files so reviewers can trace the behavior behind a patch.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-malav2110--explain-diff-html)
+- **Topics:** [Code Review](../topics/code-review.md#repo-malav2110--explain-diff-html) | [Pull Requests](../topics/pull-requests.md#repo-malav2110--explain-diff-html) | [Git](../topics/git.md#repo-malav2110--explain-diff-html) | [Visualization](../topics/visualization.md#repo-malav2110--explain-diff-html) | [Learning](../topics/learning.md#repo-malav2110--explain-diff-html) | [Agent Skills](../topics/agent-skills.md#repo-malav2110--explain-diff-html)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Preparing to review a pull request that spans several layers; Teaching new contributors how an earlier fix addressed a reported failure
+- **Languages:** JavaScript, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 25
+
+**Key features**
+
+  - Accepts pull requests, branches and commit ranges
+  - Uses callers, commit messages and surrounding definitions to explain the diff
+  - Checks file and line references against the selected revision
 
 <a id="repo-open-gsd--gsd-core"></a>
 
@@ -285,3 +356,26 @@ A collection of reusable coding-agent skills for reviewing changes and managing 
   - Skills for filing and monitoring pull requests and addressing review findings
   - Full-send and full-stop workflows for completing changes with different merge boundaries
   - Multi-model review loops and a three-model council
+
+<a id="repo-wyeworks--accountable-review"></a>
+
+## [Accountable Review](https://github.com/wyeworks/accountable-review)
+
+A Claude Code and Codex plugin that turns a pull request into an HTML reading guide, grouping changes by behavior and tracing their effects into code outside the diff.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-wyeworks--accountable-review)
+- **Topics:** [Code Review](../topics/code-review.md#repo-wyeworks--accountable-review) | [Pull Requests](../topics/pull-requests.md#repo-wyeworks--accountable-review) | [Agent Skills](../topics/agent-skills.md#repo-wyeworks--accountable-review) | [Git](../topics/git.md#repo-wyeworks--accountable-review) | [GitHub](../topics/github.md#repo-wyeworks--accountable-review) | [Developer Productivity](../topics/developer-productivity.md#repo-wyeworks--accountable-review)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Reviewers following a change across several files and unchanged callers; Teams sharing a review agenda through GitHub Actions
+- **Languages:** HTML, Shell
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 44
+
+**Key features**
+
+  - Rank decision points and link claims to source files and line numbers
+  - Distinguish direct diff evidence from inference and unchanged code
+  - Use independent read-only agents to challenge findings at high effort

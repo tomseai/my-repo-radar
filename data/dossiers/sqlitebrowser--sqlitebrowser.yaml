@@ -1,0 +1,70 @@
+schema_version: 3
+repository_id: github:sqlitebrowser/sqlitebrowser
+research:
+  state: complete
+  source_commit: fabe566421f46e9f1923d03436b0482a5f08c138
+  bundle_collected_at: 2026-12-21T15:15:43.360Z
+  researched_at: 2026-12-21T15:18:07.164Z
+  confidence: high
+classification:
+  primary_category: data-and-processing
+  topics:
+    - databases
+    - data-processing
+    - visualization
+    - local-first
+    - open-source
+  ecosystems: []
+project:
+  name: DB Browser for SQLite
+  kind: application
+  summary: >-
+    A desktop editor for SQLite files that combines a table grid, visual
+    schema controls and a SQL query window with result plots.
+  best_for:
+    - Inspecting and correcting records without writing SQL
+    - Moving data between SQLite files, CSV tables and SQL dumps
+key_features:
+  - Create database files, change table definitions and manage indexes.
+  - Search the grid and add, edit or remove rows.
+  - Import and export individual tables as CSV or whole databases as SQL dumps.
+  - Run queries and inspect the SQL that the application issues.
+  - Plot values from a table or query result.
+usage:
+  interfaces:
+    - desktop
+  installation:
+    - Windows and macOS downloads
+    - Windows package managers or Homebrew Cask
+    - Linux distribution packages, Snap or FreeBSD packages
+    - Build from source
+  setup: low
+technology:
+  languages:
+    - C++
+  notable_components:
+    - Qt
+    - SQLite
+    - SQLCipher in selected builds
+license:
+  spdx: MPL-2.0 OR GPL-3.0-or-later
+  name: Mozilla Public License 2.0 or GNU General Public License 3.0 or later
+  notes: The application is dual-licensed. Bundled sqlean uses MIT, and other third-party terms appear in LICENSE-PLUGINS.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v3.13.1
+  latest_release_at: "2024-10-16"
+strengths:
+  - Users can compare a visual edit with its underlying SQL in the command log.
+  - Basic plots let users inspect query results without exporting them first.
+caveats:
+  - The grid focuses on database operations and does not replace a spreadsheet.
+  - SQLCipher support varies by build; check the package before opening encrypted files.
+  - Newer continuous, nightly and v3.14.0 RC1 builds are separate from the stable release.
+sources:
+  - https://raw.githubusercontent.com/sqlitebrowser/sqlitebrowser/fabe566421f46e9f1923d03436b0482a5f08c138/README.md
+  - https://raw.githubusercontent.com/sqlitebrowser/sqlitebrowser/fabe566421f46e9f1923d03436b0482a5f08c138/LICENSE
+  - https://raw.githubusercontent.com/sqlitebrowser/sqlitebrowser/fabe566421f46e9f1923d03436b0482a5f08c138/.github/workflows/cppcmake-ubuntu.yml
+  - https://github.com/sqlitebrowser/sqlitebrowser/releases.atom
+  - https://github.com/sqlitebrowser/sqlitebrowser/releases/tag/v3.13.1

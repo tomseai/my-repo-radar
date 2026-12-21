@@ -2,7 +2,7 @@
 
 # AI Assistants
 
-[Back to the main catalog](../README.md) | **18 repositories**
+[Back to the main catalog](../README.md) | **19 repositories**
 
 ## Topics in this category
 
@@ -14,19 +14,20 @@
 - [AI Agents](../topics/ai-agents.md) (13)
 - [Authentication](../topics/authentication.md) (1)
 - [Automation](../topics/automation.md) (8)
-- [Chat UI](../topics/chat-ui.md) (9)
+- [Chat UI](../topics/chat-ui.md) (10)
 - [Containers](../topics/containers.md) (1)
+- [Context Engineering](../topics/context-engineering.md) (1)
 - [Cross Device](../topics/cross-device.md) (1)
 - [Document Processing](../topics/document-processing.md) (4)
 - [Documentation](../topics/documentation.md) (1)
 - [Evaluation](../topics/evaluation.md) (1)
 - [LLMs](../topics/llms.md) (8)
 - [Local First](../topics/local-first.md) (6)
-- [Local Models](../topics/local-models.md) (11)
+- [Local Models](../topics/local-models.md) (12)
 - [MCP](../topics/mcp.md) (11)
 - [Model Routing](../topics/model-routing.md) (2)
 - [Multi Agent](../topics/multi-agent.md) (2)
-- [Multi Provider](../topics/multi-provider.md) (10)
+- [Multi Provider](../topics/multi-provider.md) (11)
 - [Multimodal](../topics/multimodal.md) (1)
 - [Open Source](../topics/open-source.md) (1)
 - [Parallel Agents](../topics/parallel-agents.md) (1)
@@ -34,8 +35,9 @@
 - [Search](../topics/search.md) (2)
 - [Secrets Management](../topics/secrets-management.md) (1)
 - [Security](../topics/security.md) (2)
-- [Self Hosted](../topics/self-hosted.md) (14)
-- [Tool Use](../topics/tool-use.md) (1)
+- [Self Hosted](../topics/self-hosted.md) (15)
+- [Tool Use](../topics/tool-use.md) (2)
+- [Visualization](../topics/visualization.md) (1)
 - [Web Scraping](../topics/web-scraping.md) (1)
 - [Web Search](../topics/web-search.md) (5)
 
@@ -61,6 +63,29 @@ A self-hostable super-agent harness and application for long-running work, combi
   - Orchestrates sub-agents with isolated contexts, scoped tools, termination conditions, and structured results
   - Provides persistent local memory, manual context compaction, and goal-based task continuation controls
   - Includes web search, web fetch, rendered capture, file operations, shell execution, custom Python tools, and MCP servers
+
+<a id="repo-caudal-labs--caudalflow"></a>
+
+## [CaudalFlow](https://github.com/caudal-labs/caudalflow)
+
+A browser workspace for exploring a question through several AI chats and asking a model to combine selected threads into a new answer.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-caudal-labs--caudalflow)
+- **Topics:** [Chat UI](../topics/chat-ui.md#repo-caudal-labs--caudalflow) | [Visualization](../topics/visualization.md#repo-caudal-labs--caudalflow) | [Context Engineering](../topics/context-engineering.md#repo-caudal-labs--caudalflow) | [Tool Use](../topics/tool-use.md#repo-caudal-labs--caudalflow) | [Multi Provider](../topics/multi-provider.md#repo-caudal-labs--caudalflow) | [Local Models](../topics/local-models.md#repo-caudal-labs--caudalflow) | [Self Hosted](../topics/self-hosted.md#repo-caudal-labs--caudalflow)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** Vercel AI SDK
+- **Best for:** Comparing competing explanations without losing the original discussion; Organizing follow-up questions across separate research projects
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 40
+
+**Key features**
+
+  - Start a branch from a passage or an entire reply with inherited context.
+  - Give a merge node a question to answer using several parent conversations.
+  - Ask the sidebar assistant to create, connect or revise nodes.
 
 <a id="repo-chatboxai--chatbox"></a>
 

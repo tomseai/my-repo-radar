@@ -1,0 +1,75 @@
+schema_version: 3
+repository_id: github:pingcap/tidb
+research:
+  state: complete
+  source_commit: 2135ef001d66c253014c6593e531a7a80983c484
+  bundle_collected_at: 2026-12-21T15:15:45.891Z
+  researched_at: 2026-12-21T15:17:33.509Z
+  confidence: high
+classification:
+  primary_category: data-and-processing
+  topics:
+    - databases
+    - data-processing
+    - self-hosted
+    - cloud
+    - search
+    - open-source
+  ecosystems: []
+project:
+  name: TiDB
+  kind: service
+  summary: >-
+    TiDB is a distributed SQL database that serves transactions and analytical
+    queries through a MySQL-compatible connection.
+  best_for:
+    - Applications that need transactions across multiple storage nodes
+    - Teams running analytics on data that changes throughout the day
+key_features:
+  - Two-phase commit coordinates transactions across nodes.
+  - Raft replicates data and supports automatic failover.
+  - TiFlash takes columnar replicas of TiKV rows for analytical queries.
+  - Operators can scale compute and storage separately.
+  - TiDB Cloud also offers vector search and changefeeds.
+usage:
+  interfaces:
+    - api
+  installation:
+    - Local playground cluster for testing
+    - Self-managed Kubernetes cluster with TiDB Operator
+    - Managed cluster on TiDB Cloud
+  setup: moderate
+technology:
+  languages:
+    - Go
+  notable_components:
+    - TiKV
+    - TiFlash
+    - Raft
+    - MySQL 8.0 protocol
+license:
+  spdx: Apache-2.0
+  name: Apache License 2.0
+  notes: The project applies this license to the database source, including enterprise features.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v7.5.8
+  latest_release_at: "2026-09-17"
+strengths:
+  - Applications can reuse MySQL drivers and ORM tooling.
+  - Replication keeps analytical data current without a separate batch export.
+caveats:
+  - MySQL compatibility may still require application changes during migration.
+  - The root Dockerfile targets development, not production deployments.
+  - >-
+    GitHub designates v7.5.8 as latest. The feed also lists newer tags such as
+    v26.3.30 and dated v8.5 builds, so check the intended release line before upgrading.
+sources:
+  - https://raw.githubusercontent.com/pingcap/tidb/2135ef001d66c253014c6593e531a7a80983c484/README.md
+  - https://raw.githubusercontent.com/pingcap/tidb/2135ef001d66c253014c6593e531a7a80983c484/LICENSE
+  - https://raw.githubusercontent.com/pingcap/tidb/2135ef001d66c253014c6593e531a7a80983c484/go.mod
+  - https://raw.githubusercontent.com/pingcap/tidb/2135ef001d66c253014c6593e531a7a80983c484/Dockerfile
+  - https://github.com/pingcap/tidb/releases.atom
+  - https://api.github.com/repos/pingcap/tidb/releases/latest
+  - https://github.com/pingcap/tidb/releases/tag/v7.5.8

@@ -2,7 +2,7 @@
 
 # Infrastructure and Ops
 
-[Back to the main catalog](../README.md) | **12 repositories**
+[Back to the main catalog](../README.md) | **13 repositories**
 
 ## Topics in this category
 
@@ -12,25 +12,26 @@
 - [Automation](../topics/automation.md) (6)
 - [Backend Development](../topics/backend-development.md) (2)
 - [Cloud](../topics/cloud.md) (7)
-- [Containers](../topics/containers.md) (5)
+- [Containers](../topics/containers.md) (6)
 - [Databases](../topics/databases.md) (1)
 - [Deployment](../topics/deployment.md) (6)
 - [Developer Productivity](../topics/developer-productivity.md) (3)
-- [DevOps](../topics/devops.md) (5)
+- [DevOps](../topics/devops.md) (6)
 - [Formal Verification](../topics/formal-verification.md) (1)
 - [Frontend Development](../topics/frontend-development.md) (1)
 - [LLMs](../topics/llms.md) (2)
 - [Local First](../topics/local-first.md) (1)
 - [Local Models](../topics/local-models.md) (2)
-- [MCP](../topics/mcp.md) (4)
-- [Observability](../topics/observability.md) (8)
+- [Machine Learning](../topics/machine-learning.md) (1)
+- [MCP](../topics/mcp.md) (5)
+- [Observability](../topics/observability.md) (9)
 - [Performance](../topics/performance.md) (1)
-- [Realtime](../topics/realtime.md) (1)
+- [Realtime](../topics/realtime.md) (2)
 - [Security](../topics/security.md) (1)
-- [Self Hosted](../topics/self-hosted.md) (6)
+- [Self Hosted](../topics/self-hosted.md) (7)
 - [Testing](../topics/testing.md) (2)
-- [Tracing](../topics/tracing.md) (2)
-- [Visualization](../topics/visualization.md) (1)
+- [Tracing](../topics/tracing.md) (3)
+- [Visualization](../topics/visualization.md) (2)
 
 <a id="repo-alchemy-run--alchemy"></a>
 
@@ -215,6 +216,29 @@ Docker Compose template for a self-hosted n8n environment with Ollama, Qdrant, a
   - Runs n8n with PostgreSQL-backed persistence and an imported example workflow.
   - Includes Ollama and an initialization service that pulls the Llama 3.2 model.
   - Includes Qdrant as a persistent vector store exposed on its API port.
+
+<a id="repo-netdata--netdata"></a>
+
+## [Netdata](https://github.com/netdata/netdata)
+
+A monitoring system that stores metrics and evaluates alerts on each host. Operators can investigate anomalies in local dashboards or stream metrics to parent nodes for a wider view.
+
+- **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-netdata--netdata)
+- **Topics:** [Observability](../topics/observability.md#repo-netdata--netdata) | [Realtime](../topics/realtime.md#repo-netdata--netdata) | [Visualization](../topics/visualization.md#repo-netdata--netdata) | [Tracing](../topics/tracing.md#repo-netdata--netdata) | [DevOps](../topics/devops.md#repo-netdata--netdata) | [Self Hosted](../topics/self-hosted.md#repo-netdata--netdata) | [Containers](../topics/containers.md#repo-netdata--netdata) | [Machine Learning](../topics/machine-learning.md#repo-netdata--netdata) | [MCP](../topics/mcp.md#repo-netdata--netdata)
+- **Kind:** Application
+- **Interfaces:** Web, API, CLI, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Operations teams investigating changes across hosts, containers and services; Monitoring sites where data needs to stay on local infrastructure
+- **Languages:** Go, C, Rust
+- **License:** GPL-3.0-or-later
+- **Lifecycle:** Active
+- **GitHub stars:** 81,975
+
+**Key features**
+
+  - Collects system metrics at one-second intervals and scores them for anomalies
+  - Accepts OpenTelemetry traces and monitors network devices over SNMP
+  - Builds dashboards from collected metrics and evaluates custom alert rules
 
 <a id="repo-pipedreamhq--pipedream"></a>
 

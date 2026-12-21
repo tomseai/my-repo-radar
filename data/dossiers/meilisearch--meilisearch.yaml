@@ -1,0 +1,67 @@
+schema_version: 3
+repository_id: github:meilisearch/meilisearch
+research:
+  state: complete
+  source_commit: 0c7f8f472f1ab978256a83c4825899bd53cba075
+  bundle_collected_at: 2026-12-21T15:15:36.913Z
+  researched_at: 2026-12-21T15:17:21.233Z
+  confidence: high
+classification:
+  primary_category: data-and-processing
+  topics:
+    - search
+    - backend-development
+    - self-hosted
+    - ecommerce
+    - cloud
+  ecosystems: []
+project:
+  name: Meilisearch
+  kind: service
+  summary: >-
+    A Rust search service that indexes application documents and combines keyword
+    and semantic matching through a REST API.
+  best_for:
+    - Developers adding search suggestions and filters to a product catalog
+    - Teams combining text relevance with location-based results
+key_features:
+  - Matches misspelled queries and supports configurable synonyms
+  - Combines full-text and vector retrieval in hybrid searches
+  - Filters by facets and sorts by document attributes or geographic location
+  - Scopes access with API keys and tenant tokens
+usage:
+  interfaces:
+    - api
+  installation:
+    - Self-host the binary or Docker image
+    - Create a managed Meilisearch Cloud project
+  setup: moderate
+technology:
+  languages:
+    - Rust
+  notable_components:
+    - Actix Web
+    - LMDB via heed
+license:
+  spdx: MIT AND OpenLDAP AND BUSL-1.1
+  name: MIT, OpenLDAP and Business Source License 1.1
+  notes: >-
+    Community code uses MIT terms. The default LMDB linkage adds OpenLDAP
+    obligations. Enterprise code is under BUSL-1.1 or a commercial agreement.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v1.60.2
+  latest_release_at: "2026-12-17"
+strengths:
+  - The same API works with self-hosted instances and the managed service.
+  - A single search endpoint can serve both typo-tolerant lookup and semantic discovery.
+caveats:
+  - Indexing is asynchronous, so a successful submission may not be searchable immediately.
+  - Self-hosted sharding requires Enterprise Edition and a commercial agreement for production.
+sources:
+  - https://raw.githubusercontent.com/meilisearch/meilisearch/0c7f8f472f1ab978256a83c4825899bd53cba075/README.md
+  - https://raw.githubusercontent.com/meilisearch/meilisearch/0c7f8f472f1ab978256a83c4825899bd53cba075/LICENSE
+  - https://raw.githubusercontent.com/meilisearch/meilisearch/0c7f8f472f1ab978256a83c4825899bd53cba075/crates/meilisearch/Cargo.toml
+  - https://github.com/meilisearch/meilisearch/releases.atom
+  - https://github.com/meilisearch/meilisearch/releases/tag/v1.60.2

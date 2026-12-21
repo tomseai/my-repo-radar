@@ -2,18 +2,18 @@
 
 # Document Processing
 
-[Back to the main catalog](../README.md) | **21 repositories**
+[Back to the main catalog](../README.md) | **28 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (2)
 - [AI Assistants](../categories/ai-assistants.md) (4)
 - [Automation and Tools](../categories/automation-and-tools.md) (2)
-- [Context and Memory](../categories/context-and-memory.md) (2)
-- [Data and Processing](../categories/data-and-processing.md) (1)
+- [Context and Memory](../categories/context-and-memory.md) (4)
+- [Data and Processing](../categories/data-and-processing.md) (3)
 - [Document and Media](../categories/document-and-media.md) (6)
-- [Learning and Reference](../categories/learning-and-reference.md) (2)
-- [Productivity and Content](../categories/productivity-and-content.md) (2)
+- [Learning and Reference](../categories/learning-and-reference.md) (4)
+- [Productivity and Content](../categories/productivity-and-content.md) (3)
 
 <a id="repo-bragai--brag-langchain"></a>
 
@@ -130,6 +130,29 @@ A multilingual vision-language model with a Python client for OCR, layout analys
   - Returns recognized text as HTML with block labels and positions, including merged cells in tables
   - Accepts images, PDFs, and directories through task-specific CLI commands and writes structured JSON
 
+<a id="repo-deeplethe--utopia"></a>
+
+## [Utopia](https://github.com/deeplethe/utopia)
+
+A self-hosted knowledge graph application that extracts facts from records, tracks both when they applied and when they were learned, and lets teams investigate changes through a graph browser, chat or API.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-deeplethe--utopia)
+- **Topics:** [Data Processing](../topics/data-processing.md#repo-deeplethe--utopia) | [Databases](../topics/databases.md#repo-deeplethe--utopia) | [Document Processing](../topics/document-processing.md#repo-deeplethe--utopia) | [Search](../topics/search.md#repo-deeplethe--utopia) | [Self Hosted](../topics/self-hosted.md#repo-deeplethe--utopia) | [Local Models](../topics/local-models.md#repo-deeplethe--utopia) | [AI Agents](../topics/ai-agents.md#repo-deeplethe--utopia) | [MCP](../topics/mcp.md#repo-deeplethe--utopia) | [Chat UI](../topics/chat-ui.md#repo-deeplethe--utopia) | [Visualization](../topics/visualization.md#repo-deeplethe--utopia)
+- **Kind:** Application
+- **Interfaces:** Web, API, Agent integration, CLI
+- **Ecosystems:** None established
+- **Best for:** Reconstructing which contract terms applied before a later amendment; Reviewing disputed facts and entity matches across business records
+- **Languages:** Rust, TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 7,945
+
+**Key features**
+
+  - Import documents and spreadsheets or submit structured observations via API
+  - Define entity types and relationships in an ontology editor
+  - Link corrections to earlier versions while preserving source evidence
+
 <a id="repo-drcathicks--informed-patient"></a>
 
 ## [Informed Patient](https://github.com/DrCatHicks/informed-patient)
@@ -198,6 +221,52 @@ A web-content toolkit with a local CLI and MCP server, a hosted API, and a separ
   - Scrape, crawl, map, and batch-scrape websites locally or through hosted APIs
   - Convert pages to Markdown or structured data and handle JavaScript rendering for supported pages
   - Expose the local tools through an MCP server and a localhost API
+
+<a id="repo-googlecloudplatform--knowledge-compiler"></a>
+
+## [Knowledge Compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler)
+
+A set of coding-agent skills and Python tools that compile documents and conversations into a local Markdown wiki for reuse across sessions.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-googlecloudplatform--knowledge-compiler)
+- **Topics:** [Agent Memory](../topics/agent-memory.md#repo-googlecloudplatform--knowledge-compiler) | [Agent Skills](../topics/agent-skills.md#repo-googlecloudplatform--knowledge-compiler) | [Document Processing](../topics/document-processing.md#repo-googlecloudplatform--knowledge-compiler) | [Local First](../topics/local-first.md#repo-googlecloudplatform--knowledge-compiler) | [Search](../topics/search.md#repo-googlecloudplatform--knowledge-compiler) | [Visualization](../topics/visualization.md#repo-googlecloudplatform--knowledge-compiler) | [MCP](../topics/mcp.md#repo-googlecloudplatform--knowledge-compiler) | [Context Engineering](../topics/context-engineering.md#repo-googlecloudplatform--knowledge-compiler)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI, Web, API
+- **Ecosystems:** Gemini CLI, Claude Code, Cursor, GitHub Copilot, Codex, OpenCode, Hermes Agent, OpenClaw
+- **Best for:** Engineers carrying project knowledge between coding agents; Exploring links between notes and checking source references
+- **Languages:** Python
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 424
+
+**Key features**
+
+  - Extract source material from slide decks, spreadsheets, documents, PDFs and URLs
+  - Check Open Knowledge Format v0.3 structure, links and footnotes
+  - Rank matching notes with BM25 without maintaining a separate database
+
+<a id="repo-hhyqhh--inno-agent"></a>
+
+## [Inno Agent](https://github.com/hhyqhh/inno-agent)
+
+A personal tutor built on the Pi SDK that uses a learner profile, a study wiki and previous conversations to tailor explanations, exercises and review reminders.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-hhyqhh--inno-agent)
+- **Topics:** [Learning](../topics/learning.md#repo-hhyqhh--inno-agent) | [AI Agents](../topics/ai-agents.md#repo-hhyqhh--inno-agent) | [Agent Memory](../topics/agent-memory.md#repo-hhyqhh--inno-agent) | [Agent Skills](../topics/agent-skills.md#repo-hhyqhh--inno-agent) | [Chat UI](../topics/chat-ui.md#repo-hhyqhh--inno-agent) | [Document Processing](../topics/document-processing.md#repo-hhyqhh--inno-agent) | [Search](../topics/search.md#repo-hhyqhh--inno-agent) | [Multi Provider](../topics/multi-provider.md#repo-hhyqhh--inno-agent) | [Local Models](../topics/local-models.md#repo-hhyqhh--inno-agent) | [Computer Use](../topics/computer-use.md#repo-hhyqhh--inno-agent) | [Self Hosted](../topics/self-hosted.md#repo-hhyqhh--inno-agent)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, TUI, CLI, API
+- **Ecosystems:** Pi
+- **Best for:** Independent learners returning to a subject across multiple sessions; Practicing terminal exercises with feedback based on recorded runs
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 1,767
+
+**Key features**
+
+  - Learners can inspect and correct recorded goals and misconceptions.
+  - Wiki search combines keyword matches with links in a knowledge graph.
+  - A full-text index retrieves relevant passages from earlier conversations.
 
 <a id="repo-hkuds--deeptutor"></a>
 
@@ -337,6 +406,52 @@ A self-hosted, multi-user AI chat platform that unifies hosted, custom, and loca
   - Supports custom agents with skills, subagents, MCP servers, tools, file search, and code execution
   - Exposes an Agent Management API for deployment-bound OIDC clients
 
+<a id="repo-logseq--logseq"></a>
+
+## [Logseq](https://github.com/logseq/logseq)
+
+A graph-based workspace for organizing notes, annotating PDFs and managing tasks. Its database edition stores graphs locally and offers optional collaboration across devices.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-logseq--logseq)
+- **Topics:** [Local First](../topics/local-first.md#repo-logseq--logseq) | [Task Planning](../topics/task-planning.md#repo-logseq--logseq) | [Document Processing](../topics/document-processing.md#repo-logseq--logseq) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-logseq--logseq) | [Cross Device](../topics/cross-device.md#repo-logseq--logseq) | [MCP](../topics/mcp.md#repo-logseq--logseq) | [Search](../topics/search.md#repo-logseq--logseq) | [Open Source](../topics/open-source.md#repo-logseq--logseq)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, Mobile, CLI, SDK, API, Agent integration
+- **Ecosystems:** Codex
+- **Best for:** Researchers keeping reading notes and follow-up tasks together; Teams evaluating shared graphs on noncritical projects
+- **Languages:** Clojure, ClojureScript, OCaml
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 45,966
+
+**Key features**
+
+  - Organize and structure notes with support for Markdown and Org-mode in file workflows
+  - Annotate PDFs and track tasks alongside notes
+  - Query desktop graphs through the CLI using the same local database
+
+<a id="repo-marker-inc-korea--autorag"></a>
+
+## [AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)
+
+A local retrieval tool that searches documents, recordings and communication archives. It can supply ranked passages to another agent or use its own model-backed librarian to assemble an answer with citations.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-marker-inc-korea--autorag)
+- **Topics:** [Search](../topics/search.md#repo-marker-inc-korea--autorag) | [Local First](../topics/local-first.md#repo-marker-inc-korea--autorag) | [Document Processing](../topics/document-processing.md#repo-marker-inc-korea--autorag) | [Multimodal](../topics/multimodal.md#repo-marker-inc-korea--autorag) | [MCP](../topics/mcp.md#repo-marker-inc-korea--autorag) | [AI Agents](../topics/ai-agents.md#repo-marker-inc-korea--autorag) | [Local Models](../topics/local-models.md#repo-marker-inc-korea--autorag) | [Machine Learning](../topics/machine-learning.md#repo-marker-inc-korea--autorag)
+- **Kind:** Application
+- **Interfaces:** CLI, TUI, Agent integration, SDK, API
+- **Ecosystems:** Pi, Hermes Agent, Ollama, Claude Code
+- **Best for:** Tracing decisions across local project files, mail and team conversations; Giving an existing agent access to indexed material beyond a code repository
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 6,420
+
+**Key features**
+
+  - Combines sparse and vector retrieval with reranking and text search
+  - Groups duplicate files and distinguishes revisions when selecting evidence
+  - Locates passages by page and audio or video segments by timestamp
+
 <a id="repo-microsoft--markitdown"></a>
 
 ## [MarkItDown](https://github.com/microsoft/markitdown)
@@ -428,6 +543,52 @@ A local PDF and document parsing library and CLI that performs spatial text extr
   - Spatial text extraction with bounding boxes through PDFium
   - Built-in Tesseract OCR plus a documented HTTP OCR-server interface
   - Markdown, JSON, text, and page-screenshot outputs
+
+<a id="repo-the-vibe-company--quivr"></a>
+
+## [Quivr](https://github.com/The-Vibe-Company/quivr)
+
+Quivr indexes incoming documents and images so applications can search existing content and receive alerts when new material matches a rule.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-the-vibe-company--quivr)
+- **Topics:** [Search](../topics/search.md#repo-the-vibe-company--quivr) | [Data Processing](../topics/data-processing.md#repo-the-vibe-company--quivr) | [Document Processing](../topics/document-processing.md#repo-the-vibe-company--quivr) | [Automation](../topics/automation.md#repo-the-vibe-company--quivr) | [Self Hosted](../topics/self-hosted.md#repo-the-vibe-company--quivr)
+- **Kind:** Service
+- **Interfaces:** API, Web
+- **Ecosystems:** None established
+- **Best for:** Teams monitoring an evolving document collection for specific topics; Developers adding hybrid search to an ingestion pipeline
+- **Languages:** Go, TypeScript, Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 39,713
+
+**Key features**
+
+  - Accepts uploads over HTTP or collects content through source connectors
+  - Uses plugins to read file formats and prepare searchable representations
+  - Supports hybrid retrieval with Weaviate
+
+<a id="repo-thu-maic--openmaic"></a>
+
+## [OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)
+
+OpenMAIC builds interactive lessons from a topic or document. Learners can discuss the material with simulated teachers and classmates, answer quizzes and work through projects.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-thu-maic--openmaic)
+- **Topics:** [Learning](../topics/learning.md#repo-thu-maic--openmaic) | [Multi Agent](../topics/multi-agent.md#repo-thu-maic--openmaic) | [Generative UI](../topics/generative-ui.md#repo-thu-maic--openmaic) | [Document Processing](../topics/document-processing.md#repo-thu-maic--openmaic) | [Speech to Text](../topics/speech-to-text.md#repo-thu-maic--openmaic) | [Multi Provider](../topics/multi-provider.md#repo-thu-maic--openmaic) | [Local Models](../topics/local-models.md#repo-thu-maic--openmaic) | [Self Hosted](../topics/self-hosted.md#repo-thu-maic--openmaic)
+- **Kind:** Application
+- **Interfaces:** Web, Agent integration, SDK, API
+- **Ecosystems:** Pi, OpenClaw, Ollama, Vercel AI SDK
+- **Best for:** Learners turning reading material into guided practice; Educators preparing interactive lessons and editable slide decks
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 48,415
+
+**Key features**
+
+  - Generates slides, quizzes and interactive simulations from source material
+  - Combines spoken explanations, whiteboard demonstrations and classroom discussion
+  - Provides guided project work with a tutor and explanation boards
 
 <a id="repo-ucbepic--docetl"></a>
 

@@ -2,7 +2,7 @@
 
 # Developer Productivity
 
-[Back to the main catalog](../README.md) | **89 repositories**
+[Back to the main catalog](../README.md) | **93 repositories**
 
 ## Primary categories represented
 
@@ -12,7 +12,7 @@
 - [Backend and Services](../categories/backend-and-services.md) (1)
 - [Coding Agents](../categories/coding-agents.md) (8)
 - [Context and Memory](../categories/context-and-memory.md) (7)
-- [Developer Tooling](../categories/developer-tooling.md) (20)
+- [Developer Tooling](../categories/developer-tooling.md) (24)
 - [Frontend and UI](../categories/frontend-and-ui.md) (2)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (3)
 - [Learning and Reference](../categories/learning-and-reference.md) (11)
@@ -388,6 +388,29 @@ An opinionated collection of books, articles, talks, and practical references fo
   - Topic-organized links spanning technical and professional engineering skills
   - Highlighted books and articles provide starting points
   - Covers code review, testing, debugging, architecture, and team communication
+
+<a id="repo-chekrizh--interactive-map-builder"></a>
+
+## [Interactive Map Builder](https://github.com/chekrizh/Interactive-Map-Builder)
+
+Two agent skills turn repository evidence into an offline HTML map that connects architectural diagrams and request paths to source lines.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-chekrizh--interactive-map-builder)
+- **Topics:** [Visualization](../topics/visualization.md#repo-chekrizh--interactive-map-builder) | [Agent Skills](../topics/agent-skills.md#repo-chekrizh--interactive-map-builder) | [Documentation](../topics/documentation.md#repo-chekrizh--interactive-map-builder) | [Developer Productivity](../topics/developer-productivity.md#repo-chekrizh--interactive-map-builder)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, Web
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Onboarding developers to an unfamiliar codebase; Explaining how a request moves between services and components
+- **Languages:** JavaScript, Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 13
+
+**Key features**
+
+  - Group independently running parts and their components using C4 concepts.
+  - Animate a particular scenario with an explanation at each hop.
+  - Navigate from a component to its files, code walkthrough or database tables.
 
 <a id="repo-codeboarding--codeboarding"></a>
 
@@ -1171,6 +1194,29 @@ A modeling language and toolchain for generating software architecture diagrams 
   - Custom element types and notation
   - Arbitrary nesting levels in architecture models
 
+<a id="repo-masscodeio--masscode"></a>
+
+## [massCode](https://github.com/massCodeIO/massCode)
+
+A desktop workspace for organizing code snippets, linked notes and API requests as local Markdown files. Developers can run request collections, sketch diagrams and share selected workflows with coding agents.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-masscodeio--masscode)
+- **Topics:** [Developer Productivity](../topics/developer-productivity.md#repo-masscodeio--masscode) | [API Development](../topics/api-development.md#repo-masscodeio--masscode) | [Testing](../topics/testing.md#repo-masscodeio--masscode) | [Local First](../topics/local-first.md#repo-masscodeio--masscode) | [Search](../topics/search.md#repo-masscodeio--masscode) | [Documentation](../topics/documentation.md#repo-masscodeio--masscode) | [Visualization](../topics/visualization.md#repo-masscodeio--masscode) | [MCP](../topics/mcp.md#repo-masscodeio--masscode) | [Local Models](../topics/local-models.md#repo-masscodeio--masscode) | [Multi Provider](../topics/multi-provider.md#repo-masscodeio--masscode)
+- **Kind:** Application
+- **Interfaces:** Desktop, CLI, API, Agent integration
+- **Ecosystems:** Ollama
+- **Best for:** Keeping reusable code and runnable API examples beside project notes; Maintaining a developer reference vault that can be tracked in Git
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 7,136
+
+**Key features**
+
+  - Organizes multi-part snippets with folders and tags and offers a system-wide picker
+  - Links notes to snippets and requests and displays note relationships as a graph
+  - Tests HTTP and GraphQL responses with assertions and JavaScript checks
+
 <a id="repo-mattzcarey--everystate"></a>
 
 ## [everystate](https://github.com/mattzcarey/everystate)
@@ -1308,6 +1354,29 @@ An agent skill and plugin for producing recent, cited research briefs by searchi
   - Searches supported sources in parallel and ranks results by engagement, relevance, and freshness
   - Resolves relevant handles, repositories, subreddits, and other source-specific terms before retrieval
   - Merges cross-source stories and synthesizes a source-cited research brief
+
+<a id="repo-nebulatris--archproof"></a>
+
+## [Archproof](https://github.com/NebulaTris/archproof)
+
+A coding-agent skill that turns a repository into an interactive HTML architecture map and checks links between code components against a specific Git commit.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-nebulatris--archproof)
+- **Topics:** [Visualization](../topics/visualization.md#repo-nebulatris--archproof) | [Documentation](../topics/documentation.md#repo-nebulatris--archproof) | [Agent Skills](../topics/agent-skills.md#repo-nebulatris--archproof) | [Developer Productivity](../topics/developer-productivity.md#repo-nebulatris--archproof) | [Git](../topics/git.md#repo-nebulatris--archproof)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI, Web
+- **Ecosystems:** Claude Code, Codex, Pi, OpenCode, Hermes Agent
+- **Best for:** Developers tracing a feature across an unfamiliar codebase; Teams checking whether existing diagrams still match the implementation
+- **Languages:** Python, HTML, JavaScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 4
+
+**Key features**
+
+  - Links internal connections to source lines and reports unmapped files
+  - Plays annotated flows alongside synchronized sequence diagrams
+  - Compares imported Mermaid, PlantUML, draw.io and Excalidraw diagrams with the code map
 
 <a id="repo-obra--superpowers"></a>
 
@@ -2021,6 +2090,29 @@ A frontend development server and production build tool that provides fast itera
   - Provides a development server that enhances native ES modules.
   - Supports fast Hot Module Replacement during development.
   - Builds optimized static production assets with Rolldown.
+
+<a id="repo-wyeworks--accountable-review"></a>
+
+## [Accountable Review](https://github.com/wyeworks/accountable-review)
+
+A Claude Code and Codex plugin that turns a pull request into an HTML reading guide, grouping changes by behavior and tracing their effects into code outside the diff.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-wyeworks--accountable-review)
+- **Topics:** [Code Review](../topics/code-review.md#repo-wyeworks--accountable-review) | [Pull Requests](../topics/pull-requests.md#repo-wyeworks--accountable-review) | [Agent Skills](../topics/agent-skills.md#repo-wyeworks--accountable-review) | [Git](../topics/git.md#repo-wyeworks--accountable-review) | [GitHub](../topics/github.md#repo-wyeworks--accountable-review) | [Developer Productivity](../topics/developer-productivity.md#repo-wyeworks--accountable-review)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Reviewers following a change across several files and unchanged callers; Teams sharing a review agenda through GitHub Actions
+- **Languages:** HTML, Shell
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 44
+
+**Key features**
+
+  - Rank decision points and link claims to source files and line numbers
+  - Distinguish direct diff evidence from inference and unchanged code
+  - Use independent read-only agents to challenge findings at high effort
 
 <a id="repo-yamadashy--repomix"></a>
 

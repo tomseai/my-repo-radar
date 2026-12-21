@@ -1,0 +1,85 @@
+schema_version: 3
+repository_id: github:Marker-Inc-Korea/AutoRAG
+research:
+  state: complete
+  source_commit: b3c5c3c6d2b4f0261d765342a7587cc0f296b848
+  bundle_collected_at: 2026-12-21T15:15:33.532Z
+  researched_at: 2026-12-21T15:17:36.773Z
+  confidence: high
+classification:
+  primary_category: context-and-memory
+  topics:
+    - search
+    - local-first
+    - document-processing
+    - multimodal
+    - mcp
+    - ai-agents
+    - local-models
+    - machine-learning
+  ecosystems:
+    - pi
+    - hermes-agent
+    - ollama
+    - claude-code
+project:
+  name: AutoRAG
+  kind: application
+  summary: >-
+    A local retrieval tool that searches documents, recordings and communication
+    archives. It can supply ranked passages to another agent or use its own
+    model-backed librarian to assemble an answer with citations.
+  best_for:
+    - Tracing decisions across local project files, mail and team conversations
+    - Giving an existing agent access to indexed material beyond a code repository
+key_features:
+  - Combines sparse and vector retrieval with reranking and text search
+  - Groups duplicate files and distinguishes revisions when selecting evidence
+  - Locates passages by page and audio or video segments by timestamp
+  - Searches previous Claude Code sessions alongside files and chat history
+  - Offers a dedicated Hermes plugin with a search pane
+usage:
+  interfaces:
+    - cli
+    - tui
+    - agent-integration
+    - sdk
+    - api
+  installation:
+    - Install @autorag/librarian globally with npm or Bun
+    - Configure the Lite MCP server with the setup skill
+  setup: moderate
+technology:
+  languages:
+    - TypeScript
+  notable_components:
+    - Node.js or Bun
+    - Pi coding agent
+    - MinSync
+    - SPLADE
+    - Ollama
+license:
+  spdx: Apache-2.0
+  name: Apache License 2.0
+  notes: The agent and legacy Python project use Apache-2.0; the repository lists third-party notices separately.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v2.18.1
+  latest_release_at: "2026-12-20"
+strengths:
+  - Lite and the interactive librarian share an index, so switching workflows does not require separate retrieval pipelines
+  - Local model support allows cited answers without a cloud model account
+caveats:
+  - The documented baseline is 8 GB of RAM and either Node.js 24+ or Bun 1.2+
+  - Lite leaves answer generation to the calling agent; the full librarian needs a configured model
+  - The Python pipeline optimizer lives under legacy/ and Dazzi is a separate desktop product built on this engine
+sources:
+  - https://raw.githubusercontent.com/Marker-Inc-Korea/AutoRAG/b3c5c3c6d2b4f0261d765342a7587cc0f296b848/README.md
+  - https://raw.githubusercontent.com/Marker-Inc-Korea/AutoRAG/b3c5c3c6d2b4f0261d765342a7587cc0f296b848/LICENSE
+  - https://raw.githubusercontent.com/Marker-Inc-Korea/AutoRAG/b3c5c3c6d2b4f0261d765342a7587cc0f296b848/package.json
+  - https://raw.githubusercontent.com/Marker-Inc-Korea/AutoRAG/b3c5c3c6d2b4f0261d765342a7587cc0f296b848/docs/agents/overview.md
+  - https://raw.githubusercontent.com/Marker-Inc-Korea/AutoRAG/b3c5c3c6d2b4f0261d765342a7587cc0f296b848/docs/agents/hermes-plugin.md
+  - https://raw.githubusercontent.com/Marker-Inc-Korea/AutoRAG/b3c5c3c6d2b4f0261d765342a7587cc0f296b848/docs/contributing/architecture.md
+  - https://github.com/Marker-Inc-Korea/AutoRAG/releases.atom
+  - https://github.com/Marker-Inc-Korea/AutoRAG/releases/tag/v2.18.1

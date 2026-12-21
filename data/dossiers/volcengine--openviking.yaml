@@ -1,0 +1,84 @@
+schema_version: 3
+repository_id: github:volcengine/OpenViking
+research:
+  state: complete
+  source_commit: 41a2347c37e92e70fe246529804f9985a298ccb2
+  bundle_collected_at: 2026-12-21T15:15:54.378Z
+  researched_at: 2026-12-21T15:17:39.858Z
+  confidence: medium
+classification:
+  primary_category: context-and-memory
+  topics:
+    - agent-memory
+    - context-engineering
+    - agent-skills
+    - search
+    - databases
+    - mcp
+    - self-hosted
+    - local-models
+  ecosystems:
+    - claude-code
+    - codex
+    - cursor
+    - github-copilot
+    - opencode
+    - pi
+    - openclaw
+    - hermes-agent
+    - ollama
+    - langchain
+    - langgraph
+project:
+  name: OpenViking
+  kind: service
+  summary: >-
+    A context database that gives agents a shared virtual filesystem for project
+    resources, persistent memories and skills, with semantic search by directory.
+  best_for:
+    - Teams sharing editable context across agents and sessions
+    - Developers building retrieval into an agent through an SDK or HTTP
+key_features:
+  - Browse resources by viking:// URI and read generated summaries before full documents
+  - Restrict direct or session-aware retrieval to a project subtree
+  - Archive sessions and extract memories into editable Markdown
+  - Sync local folders and trace memory recall from the desktop client
+usage:
+  interfaces: [api, sdk, cli, agent-integration, web, desktop]
+  installation:
+    - Install the Python server with uv and configure models through its wizard
+    - Run the official Docker image
+    - Connect agent plugins to a managed instance
+  setup: moderate
+technology:
+  languages: [Python, Rust]
+  notable_components:
+    - FastAPI
+    - Rust ov CLI
+    - Python, Go and TypeScript SDKs
+license:
+  spdx: AGPL-3.0
+  name: GNU Affero General Public License v3
+  notes: >-
+    AGPLv3 covers the server, frontend and VikingBot. SDKs, CLI, RAGFS and most
+    plugins use Apache-2.0. The Hermes plugin and Microsoft Agent Framework
+    adapter use MIT. The README adds a separate restriction on rewrites.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v0.5.10
+  latest_release_at: "2026-12-21"
+strengths:
+  - People can inspect and correct the same memory files agents retrieve
+  - Directory summaries let agents narrow a search before loading full sources
+caveats:
+  - Self-hosting requires embedding and vision-language models
+  - The README prohibits republishing wholesale rewrites as open source and requires written permission for substantial language ports; how this relates to AGPLv3 is unclear
+  - The release shown is for the main project; SDKs, CLI and desktop have separate versions
+sources:
+  - https://raw.githubusercontent.com/volcengine/OpenViking/41a2347c37e92e70fe246529804f9985a298ccb2/README.md
+  - https://raw.githubusercontent.com/volcengine/OpenViking/41a2347c37e92e70fe246529804f9985a298ccb2/LICENSE
+  - https://raw.githubusercontent.com/volcengine/OpenViking/41a2347c37e92e70fe246529804f9985a298ccb2/pyproject.toml
+  - https://raw.githubusercontent.com/volcengine/OpenViking/41a2347c37e92e70fe246529804f9985a298ccb2/crates/ov_cli/Cargo.toml
+  - https://github.com/volcengine/OpenViking/releases.atom
+  - https://github.com/volcengine/OpenViking/releases/tag/v0.5.10

@@ -2,13 +2,13 @@
 
 # Codebase Indexing
 
-[Back to the main catalog](../README.md) | **6 repositories**
+[Back to the main catalog](../README.md) | **7 repositories**
 
 ## Primary categories represented
 
 - [Coding Agents](../categories/coding-agents.md) (2)
 - [Context and Memory](../categories/context-and-memory.md) (3)
-- [Developer Tooling](../categories/developer-tooling.md) (1)
+- [Developer Tooling](../categories/developer-tooling.md) (2)
 
 <a id="repo-adithya-s-k--gitvizz"></a>
 
@@ -101,6 +101,29 @@ A Python CLI and coding-assistant skill that maps code and selected project mate
   - Parses code structure and cross-file relationships locally with tree-sitter
   - Produces graph.json, GRAPH_REPORT.md, and an interactive graph.html view
   - Queries, explains, and traces shortest paths between graph concepts
+
+<a id="repo-knowifylab--understand-anything"></a>
+
+## [Understand Anything](https://github.com/KnowifyLab/Understand-Anything)
+
+A coding-agent plugin that combines source parsing with model-generated explanations to map a repository's structure and business flows in a searchable browser dashboard.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-knowifylab--understand-anything)
+- **Topics:** [Visualization](../topics/visualization.md#repo-knowifylab--understand-anything) | [Codebase Indexing](../topics/codebase-indexing.md#repo-knowifylab--understand-anything) | [Codebase Search](../topics/codebase-search.md#repo-knowifylab--understand-anything) | [Code Review](../topics/code-review.md#repo-knowifylab--understand-anything) | [Agent Skills](../topics/agent-skills.md#repo-knowifylab--understand-anything) | [Multi Agent](../topics/multi-agent.md#repo-knowifylab--understand-anything) | [MCP](../topics/mcp.md#repo-knowifylab--understand-anything) | [Documentation](../topics/documentation.md#repo-knowifylab--understand-anything) | [Learning](../topics/learning.md#repo-knowifylab--understand-anything)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, Web, IDE, CLI
+- **Ecosystems:** Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode, Pi, OpenClaw, Hermes Agent, Cline
+- **Best for:** Developers tracing dependencies while joining a project; Teams sharing architecture walkthroughs and reviewing the impact of changes
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 97,258
+
+**Key features**
+
+  - Link files, functions and classes to their dependencies and architectural layers
+  - Generate guided tours in dependency order and answer questions about the code
+  - Overlay the impact of a diff and refresh changed files after commits
 
 <a id="repo-tailcallhq--forgecode"></a>
 

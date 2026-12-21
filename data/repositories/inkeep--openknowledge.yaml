@@ -1,0 +1,104 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-21T15:18:51.459Z
+  classification:
+    primary_category: productivity-and-content
+    state: confirmed
+    topics:
+      - documentation
+      - local-first
+      - search
+      - visualization
+      - agent-skills
+      - mcp
+      - ai-agents
+    technologies:
+      - typescript
+      - react
+      - nodejs
+      - sqlite
+    use_cases:
+      - collaborate-on-work
+      - run-personal-or-team-tools
+  summary:
+    one_line: A visual Markdown and MDX editor for local notes, wikis and specifications with a linked-page graph, side-by-side AI editing and optional cloud collaboration.
+    why_useful: Users can start with an existing folder without moving their notes to the cloud.
+  evidence:
+    - claim: A visual Markdown and MDX editor for local notes, wikis and specifications with a linked-page graph, side-by-side AI editing and optional cloud collaboration.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/inkeep/openknowledge/c7339bcd51f1bfc01ab2c3c6b6cd75dcac81358c/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: Users can start with an existing folder without moving their notes to the cloud.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/inkeep/openknowledge/c7339bcd51f1bfc01ab2c3c6b6cd75dcac81358c/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: OpenKnowledge release v1.1.0 (2026-12-19).
+      source_type: release
+      url: https://github.com/inkeep/openknowledge/releases/tag/v1.1.0
+      checked_at: 2026-12-21
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:inkeep/openknowledge
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2026-06-03T11:12:40Z
+    default_branch: main
+    description: Beautiful, AI-native markdown IDE and LLM wiki
+    disabled: false
+    fetched_at: 2026-12-21T15:14:26.253Z
+    fork: false
+    forks: 346
+    homepage: https://openknowledge.com
+    latest_release: null
+    license_spdx: GPL-3.0
+    open_issues: 54
+    primary_language: TypeScript
+    pushed_at: 2026-12-21T14:57:20Z
+    stars: 5043
+    topics:
+      - 2nd-brain
+      - agent-skills
+      - claude
+      - codex
+      - company-brain
+      - docs
+      - knowledge-
+      - knowledge-base
+      - knowledge-management
+      - llm
+      - llm-wiki
+      - llm-wiki-karpathy
+      - markdown
+      - markdown-editor
+      - md
+      - mdx
+      - notes
+      - pkm
+      - second-brain
+      - skills
+    updated_at: 2026-12-21T13:47:14Z
+  sources:
+    - observed_at: 2026-12-21T13:47:13Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: R_kgDOSv6ojg
+  host: github.com
+  name: openknowledge
+  owner: inkeep
+  url: https://github.com/inkeep/openknowledge
+version: 1

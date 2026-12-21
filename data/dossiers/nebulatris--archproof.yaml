@@ -1,0 +1,76 @@
+schema_version: 3
+repository_id: github:NebulaTris/archproof
+research:
+  state: complete
+  source_commit: 4d83713fea121f08c090a3da450a111a3e262ec6
+  bundle_collected_at: 2026-12-21T15:15:33.002Z
+  researched_at: 2026-12-21T15:17:49.879Z
+  confidence: high
+classification:
+  primary_category: developer-tooling
+  topics:
+    - visualization
+    - documentation
+    - agent-skills
+    - developer-productivity
+    - git
+  ecosystems:
+    - claude-code
+    - codex
+    - pi
+    - opencode
+    - hermes-agent
+project:
+  name: Archproof
+  kind: skill-or-plugin
+  summary: >-
+    A coding-agent skill that turns a repository into an interactive HTML architecture
+    map and checks links between code components against a specific Git commit.
+  best_for:
+    - Developers tracing a feature across an unfamiliar codebase
+    - Teams checking whether existing diagrams still match the implementation
+key_features:
+  - Links internal connections to source lines and reports unmapped files
+  - Plays annotated flows alongside synchronized sequence diagrams
+  - Compares imported Mermaid, PlantUML, draw.io and Excalidraw diagrams with the code map
+  - Exports views as SVG, Mermaid or editable Excalidraw files
+usage:
+  interfaces:
+    - agent-integration
+    - cli
+    - web
+  installation:
+    - Add the skill through a supported plugin marketplace or the skills CLI
+    - Install from a clone with the bundled shell script
+    - Provide Python 3 and Git for the mapping scripts
+  setup: moderate
+technology:
+  languages:
+    - Python
+    - HTML
+    - JavaScript
+  notable_components:
+    - Git
+    - Inline SVG
+license:
+  spdx: MIT
+  name: MIT License
+  notes: The root license requires retaining the copyright and permission notices in substantial copies.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: null
+  latest_release_at: null
+strengths:
+  - Readers can inspect source evidence and explore multiple views in one offline HTML file.
+  - Diagram drift checks can return a failing exit code for CI.
+caveats:
+  - Automatic mapping covers Python, JavaScript, TypeScript and Go. Other languages require manual mapping by the agent.
+  - Source-line checks do not establish that agent-written explanations are correct.
+  - Automated layout checks require a Chromium-based browser.
+  - The captured GitHub release feed contained no entries.
+sources:
+  - https://raw.githubusercontent.com/NebulaTris/archproof/4d83713fea121f08c090a3da450a111a3e262ec6/README.md
+  - https://raw.githubusercontent.com/NebulaTris/archproof/4d83713fea121f08c090a3da450a111a3e262ec6/LICENSE
+  - https://raw.githubusercontent.com/NebulaTris/archproof/4d83713fea121f08c090a3da450a111a3e262ec6/docs/verification.md
+  - https://github.com/NebulaTris/archproof/releases.atom

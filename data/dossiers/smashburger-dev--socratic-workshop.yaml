@@ -1,0 +1,70 @@
+schema_version: 3
+repository_id: github:smashburger-dev/socratic-workshop
+research:
+  state: complete
+  source_commit: b24a5cbb8e4543cddd52a40161c8b4cf09e7626e
+  bundle_collected_at: 2026-12-21T15:15:38.754Z
+  researched_at: 2026-12-21T15:17:48.768Z
+  confidence: high
+classification:
+  primary_category: learning-and-reference
+  topics:
+    - learning
+    - agent-skills
+    - visualization
+  ecosystems:
+    - claude-code
+    - codex
+project:
+  name: Socratic Workshop
+  kind: skill-or-plugin
+  summary: >-
+    A tutoring skill for Claude Code and Codex that asks learners to explain
+    a topic, revisits gaps in their reasoning and tests how they apply each idea.
+  best_for:
+    - Studying a book, paper or unfamiliar codebase through guided questions
+    - Practicing predictions with interactive diagrams
+key_features:
+  - An initial diagnostic divides a topic into four to ten skills.
+  - A chat-based progress map tracks each skill on a scale from zero to five.
+  - Follow-up questions revisit earlier material and challenge correct answers.
+  - Interactive HTML figures let learners change inputs or inspect individual parts.
+  - A portable progress summary lets learners resume in another session.
+usage:
+  interfaces:
+    - agent-integration
+  installation:
+    - Install the skill for a project or user through the skills CLI.
+    - Invoke it with a slash command in Claude Code or the skill picker in Codex.
+  setup: low
+technology:
+  languages:
+    - Markdown
+    - JavaScript
+    - HTML
+  notable_components:
+    - SKILL.md tutoring instructions
+    - Codex metadata in agents/openai.yaml
+    - Standalone HTML templates and exploded-view kit
+license:
+  spdx: MIT
+  name: MIT License
+  notes: Copies or substantial portions must retain the copyright and permission notices.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: null
+  latest_release_at: null
+strengths:
+  - The tutor checks recall and transfer to new examples before awarding higher levels.
+  - Learners can explore the bundled figures in a browser without a server or build step.
+caveats:
+  - Tutoring requires a compatible agent; the standalone figures do not run the lesson.
+  - The skill does not generate automated tests for study files it creates in a codebase.
+  - The GitHub release feed contained no entries at review time.
+sources:
+  - https://raw.githubusercontent.com/smashburger-dev/socratic-workshop/b24a5cbb8e4543cddd52a40161c8b4cf09e7626e/README.md
+  - https://raw.githubusercontent.com/smashburger-dev/socratic-workshop/b24a5cbb8e4543cddd52a40161c8b4cf09e7626e/LICENSE
+  - https://raw.githubusercontent.com/smashburger-dev/socratic-workshop/b24a5cbb8e4543cddd52a40161c8b4cf09e7626e/CONTRIBUTING.md
+  - https://raw.githubusercontent.com/smashburger-dev/socratic-workshop/b24a5cbb8e4543cddd52a40161c8b4cf09e7626e/examples/README.md
+  - https://github.com/smashburger-dev/socratic-workshop/releases.atom

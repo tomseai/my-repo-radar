@@ -2,13 +2,13 @@
 
 # Data Processing
 
-[Back to the main catalog](../README.md) | **8 repositories**
+[Back to the main catalog](../README.md) | **12 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (1)
 - [Context and Memory](../categories/context-and-memory.md) (2)
-- [Data and Processing](../categories/data-and-processing.md) (1)
+- [Data and Processing](../categories/data-and-processing.md) (5)
 - [Developer Tooling](../categories/developer-tooling.md) (1)
 - [Document and Media](../categories/document-and-media.md) (3)
 
@@ -34,6 +34,29 @@ A Python document-intelligence library and command-line converter that turns PDF
   - Converts PDF, image, PPTX, DOCX, XLSX, HTML, and EPUB inputs across languages
   - Preserves or formats tables, forms, equations, math, links, references, code blocks, and extracted images
   - Includes single-file and batch CLI commands, an interactive browser viewer, a legacy Streamlit option and a small API server
+
+<a id="repo-deeplethe--utopia"></a>
+
+## [Utopia](https://github.com/deeplethe/utopia)
+
+A self-hosted knowledge graph application that extracts facts from records, tracks both when they applied and when they were learned, and lets teams investigate changes through a graph browser, chat or API.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-deeplethe--utopia)
+- **Topics:** [Data Processing](../topics/data-processing.md#repo-deeplethe--utopia) | [Databases](../topics/databases.md#repo-deeplethe--utopia) | [Document Processing](../topics/document-processing.md#repo-deeplethe--utopia) | [Search](../topics/search.md#repo-deeplethe--utopia) | [Self Hosted](../topics/self-hosted.md#repo-deeplethe--utopia) | [Local Models](../topics/local-models.md#repo-deeplethe--utopia) | [AI Agents](../topics/ai-agents.md#repo-deeplethe--utopia) | [MCP](../topics/mcp.md#repo-deeplethe--utopia) | [Chat UI](../topics/chat-ui.md#repo-deeplethe--utopia) | [Visualization](../topics/visualization.md#repo-deeplethe--utopia)
+- **Kind:** Application
+- **Interfaces:** Web, API, Agent integration, CLI
+- **Ecosystems:** None established
+- **Best for:** Reconstructing which contract terms applied before a later amendment; Reviewing disputed facts and entity matches across business records
+- **Languages:** Rust, TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 7,945
+
+**Key features**
+
+  - Import documents and spreadsheets or submit structured observations via API
+  - Define entity types and relationships in an ontology editor
+  - Link corrections to earlier versions while preserving source evidence
 
 <a id="repo-foundationagents--openmanus"></a>
 
@@ -149,6 +172,75 @@ A Python-centered OCR and document-understanding toolkit that converts images an
   - Provides PP-OCR scene text recognition and PP-StructureV3 document parsing pipelines
   - Produces structured document outputs including Markdown, JSON, and coordinate-rich results
   - Includes PaddleOCR-VL document vision-language models for tables, formulas, charts, and text
+
+<a id="repo-pingcap--tidb"></a>
+
+## [TiDB](https://github.com/pingcap/tidb)
+
+TiDB is a distributed SQL database that serves transactions and analytical queries through a MySQL-compatible connection.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-pingcap--tidb)
+- **Topics:** [Databases](../topics/databases.md#repo-pingcap--tidb) | [Data Processing](../topics/data-processing.md#repo-pingcap--tidb) | [Self Hosted](../topics/self-hosted.md#repo-pingcap--tidb) | [Cloud](../topics/cloud.md#repo-pingcap--tidb) | [Search](../topics/search.md#repo-pingcap--tidb) | [Open Source](../topics/open-source.md#repo-pingcap--tidb)
+- **Kind:** Service
+- **Interfaces:** API
+- **Ecosystems:** None established
+- **Best for:** Applications that need transactions across multiple storage nodes; Teams running analytics on data that changes throughout the day
+- **Languages:** Go
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 40,848
+
+**Key features**
+
+  - Two-phase commit coordinates transactions across nodes.
+  - Raft replicates data and supports automatic failover.
+  - TiFlash takes columnar replicas of TiKV rows for analytical queries.
+
+<a id="repo-sqlitebrowser--sqlitebrowser"></a>
+
+## [DB Browser for SQLite](https://github.com/sqlitebrowser/sqlitebrowser)
+
+A desktop editor for SQLite files that combines a table grid, visual schema controls and a SQL query window with result plots.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-sqlitebrowser--sqlitebrowser)
+- **Topics:** [Databases](../topics/databases.md#repo-sqlitebrowser--sqlitebrowser) | [Data Processing](../topics/data-processing.md#repo-sqlitebrowser--sqlitebrowser) | [Visualization](../topics/visualization.md#repo-sqlitebrowser--sqlitebrowser) | [Local First](../topics/local-first.md#repo-sqlitebrowser--sqlitebrowser) | [Open Source](../topics/open-source.md#repo-sqlitebrowser--sqlitebrowser)
+- **Kind:** Application
+- **Interfaces:** Desktop
+- **Ecosystems:** None established
+- **Best for:** Inspecting and correcting records without writing SQL; Moving data between SQLite files, CSV tables and SQL dumps
+- **Languages:** C++
+- **License:** MPL-2.0 OR GPL-3.0-or-later
+- **Lifecycle:** Active
+- **GitHub stars:** 24,923
+
+**Key features**
+
+  - Create database files, change table definitions and manage indexes.
+  - Search the grid and add, edit or remove rows.
+  - Import and export individual tables as CSV or whole databases as SQL dumps.
+
+<a id="repo-the-vibe-company--quivr"></a>
+
+## [Quivr](https://github.com/The-Vibe-Company/quivr)
+
+Quivr indexes incoming documents and images so applications can search existing content and receive alerts when new material matches a rule.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-the-vibe-company--quivr)
+- **Topics:** [Search](../topics/search.md#repo-the-vibe-company--quivr) | [Data Processing](../topics/data-processing.md#repo-the-vibe-company--quivr) | [Document Processing](../topics/document-processing.md#repo-the-vibe-company--quivr) | [Automation](../topics/automation.md#repo-the-vibe-company--quivr) | [Self Hosted](../topics/self-hosted.md#repo-the-vibe-company--quivr)
+- **Kind:** Service
+- **Interfaces:** API, Web
+- **Ecosystems:** None established
+- **Best for:** Teams monitoring an evolving document collection for specific topics; Developers adding hybrid search to an ingestion pipeline
+- **Languages:** Go, TypeScript, Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 39,713
+
+**Key features**
+
+  - Accepts uploads over HTTP or collects content through source connectors
+  - Uses plugins to read file formats and prepare searchable representations
+  - Supports hybrid retrieval with Weaviate
 
 <a id="repo-ucbepic--docetl"></a>
 

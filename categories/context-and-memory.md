@@ -2,43 +2,47 @@
 
 # Context and Memory
 
-[Back to the main catalog](../README.md) | **25 repositories**
+[Back to the main catalog](../README.md) | **32 repositories**
 
 ## Topics in this category
 
-- [Agent Memory](../topics/agent-memory.md) (13)
-- [Agent Skills](../topics/agent-skills.md) (9)
-- [AI Agents](../topics/ai-agents.md) (14)
+- [Agent Memory](../topics/agent-memory.md) (19)
+- [Agent Skills](../topics/agent-skills.md) (12)
+- [AI Agents](../topics/ai-agents.md) (16)
 - [API Development](../topics/api-development.md) (1)
 - [Authentication](../topics/authentication.md) (1)
+- [Automation](../topics/automation.md) (1)
 - [Browser Automation](../topics/browser-automation.md) (1)
+- [Chat UI](../topics/chat-ui.md) (1)
 - [Code Generation](../topics/code-generation.md) (2)
 - [Code Review](../topics/code-review.md) (1)
 - [Codebase Indexing](../topics/codebase-indexing.md) (3)
 - [Codebase Search](../topics/codebase-search.md) (6)
-- [Coding Agents](../topics/coding-agents.md) (10)
-- [Context Engineering](../topics/context-engineering.md) (9)
+- [Coding Agents](../topics/coding-agents.md) (11)
+- [Context Engineering](../topics/context-engineering.md) (13)
+- [Cross Device](../topics/cross-device.md) (1)
 - [Data Processing](../topics/data-processing.md) (2)
-- [Databases](../topics/databases.md) (2)
+- [Databases](../topics/databases.md) (3)
 - [Developer Productivity](../topics/developer-productivity.md) (7)
-- [Document Processing](../topics/document-processing.md) (2)
+- [Document Processing](../topics/document-processing.md) (4)
 - [Frontend Development](../topics/frontend-development.md) (1)
 - [Git](../topics/git.md) (2)
 - [LLMs](../topics/llms.md) (13)
-- [Local First](../topics/local-first.md) (9)
-- [Local Models](../topics/local-models.md) (4)
-- [MCP](../topics/mcp.md) (18)
-- [Multi Agent](../topics/multi-agent.md) (3)
-- [Multi Provider](../topics/multi-provider.md) (4)
-- [Multimodal](../topics/multimodal.md) (1)
+- [Local First](../topics/local-first.md) (14)
+- [Local Models](../topics/local-models.md) (10)
+- [Machine Learning](../topics/machine-learning.md) (1)
+- [MCP](../topics/mcp.md) (25)
+- [Multi Agent](../topics/multi-agent.md) (4)
+- [Multi Provider](../topics/multi-provider.md) (6)
+- [Multimodal](../topics/multimodal.md) (2)
 - [Open Source](../topics/open-source.md) (4)
 - [Prompt Engineering](../topics/prompt-engineering.md) (1)
-- [Search](../topics/search.md) (8)
-- [Self Hosted](../topics/self-hosted.md) (13)
+- [Search](../topics/search.md) (14)
+- [Self Hosted](../topics/self-hosted.md) (16)
 - [Testing](../topics/testing.md) (1)
 - [Token Usage](../topics/token-usage.md) (4)
 - [Tool Use](../topics/tool-use.md) (1)
-- [Visualization](../topics/visualization.md) (2)
+- [Visualization](../topics/visualization.md) (5)
 
 <a id="repo-alexgreensh--token-optimizer"></a>
 
@@ -85,6 +89,29 @@ A React visual-feedback library that lets users annotate page elements and copy 
   - Click-to-annotate elements with automatic selector identification
   - Text, multi-element, and area annotations, including open shadow roots and same-origin iframes
   - Pauses supported CSS animations, Web Animations, and videos to capture interface states
+
+<a id="repo-chenxiachan--thoughtdag"></a>
+
+## [ThoughtDAG](https://github.com/chenxiachan/thoughtdag)
+
+A visual context editor for AI conversations and local agent sessions. Users connect earlier exchanges into a graph and inspect which material will reach the model before sending the next question.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-chenxiachan--thoughtdag)
+- **Topics:** [Context Engineering](../topics/context-engineering.md#repo-chenxiachan--thoughtdag) | [Agent Memory](../topics/agent-memory.md#repo-chenxiachan--thoughtdag) | [Visualization](../topics/visualization.md#repo-chenxiachan--thoughtdag) | [Chat UI](../topics/chat-ui.md#repo-chenxiachan--thoughtdag) | [MCP](../topics/mcp.md#repo-chenxiachan--thoughtdag) | [Local First](../topics/local-first.md#repo-chenxiachan--thoughtdag) | [Local Models](../topics/local-models.md#repo-chenxiachan--thoughtdag) | [Multi Provider](../topics/multi-provider.md#repo-chenxiachan--thoughtdag)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, CLI, Agent integration
+- **Ecosystems:** Claude Code, Codex, Pi, Ollama, Vercel AI SDK
+- **Best for:** Reusing selected parts of earlier agent sessions in new questions; Testing how different conversation histories affect a response
+- **Languages:** TypeScript, JavaScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 863
+
+**Key features**
+
+  - Exclude a branch from a request without deleting its nodes.
+  - Start a question from a passage in a PDF, web page or previous answer.
+  - Explore local Claude Code, Codex, Pi and DeepSeek Harness sessions as graphs.
 
 <a id="repo-coderamp-labs--gitingest"></a>
 
@@ -178,6 +205,29 @@ A local MCP code-intelligence server and CLI that indexes repositories into pers
   - Exposes MCP tools for architecture, graph search, call paths, impact, and dead-code queries
   - Provides full-text, structural, semantic, and code-search capabilities
 
+<a id="repo-eugeniughelbur--obsidian-second-brain"></a>
+
+## [obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain)
+
+Agent skills and hooks turn conversations into linked Markdown notes in an Obsidian vault and retrieve relevant context for later sessions.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-eugeniughelbur--obsidian-second-brain)
+- **Topics:** [Agent Memory](../topics/agent-memory.md#repo-eugeniughelbur--obsidian-second-brain) | [Agent Skills](../topics/agent-skills.md#repo-eugeniughelbur--obsidian-second-brain) | [Search](../topics/search.md#repo-eugeniughelbur--obsidian-second-brain) | [Local First](../topics/local-first.md#repo-eugeniughelbur--obsidian-second-brain) | [Multi Agent](../topics/multi-agent.md#repo-eugeniughelbur--obsidian-second-brain) | [MCP](../topics/mcp.md#repo-eugeniughelbur--obsidian-second-brain) | [Automation](../topics/automation.md#repo-eugeniughelbur--obsidian-second-brain) | [Local Models](../topics/local-models.md#repo-eugeniughelbur--obsidian-second-brain)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI
+- **Ecosystems:** Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Hermes Agent, Pi, Ollama
+- **Best for:** Keeping project decisions and tasks across coding sessions; Handing work between agents through a shared log
+- **Languages:** Python, Shell
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 5,750
+
+**Key features**
+
+  - Extract people, tasks and decisions from a chat into linked notes
+  - Optionally insert a short selection of relevant notes into incoming prompts
+  - Build a semantic search index using local Ollama embeddings or a remote endpoint
+
 <a id="repo-garrytan--gbrain"></a>
 
 ## [GBrain](https://github.com/garrytan/gbrain)
@@ -200,6 +250,29 @@ A self-hostable knowledge layer for agents that syncs Markdown brain repositorie
   - Hybrid vector, keyword, reciprocal-rank, reranker, and graph-aware search
   - Cited answer synthesis with explicit knowledge-gap analysis
   - Markdown brain repository as the system of record with database synchronization
+
+<a id="repo-googlecloudplatform--knowledge-compiler"></a>
+
+## [Knowledge Compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler)
+
+A set of coding-agent skills and Python tools that compile documents and conversations into a local Markdown wiki for reuse across sessions.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-googlecloudplatform--knowledge-compiler)
+- **Topics:** [Agent Memory](../topics/agent-memory.md#repo-googlecloudplatform--knowledge-compiler) | [Agent Skills](../topics/agent-skills.md#repo-googlecloudplatform--knowledge-compiler) | [Document Processing](../topics/document-processing.md#repo-googlecloudplatform--knowledge-compiler) | [Local First](../topics/local-first.md#repo-googlecloudplatform--knowledge-compiler) | [Search](../topics/search.md#repo-googlecloudplatform--knowledge-compiler) | [Visualization](../topics/visualization.md#repo-googlecloudplatform--knowledge-compiler) | [MCP](../topics/mcp.md#repo-googlecloudplatform--knowledge-compiler) | [Context Engineering](../topics/context-engineering.md#repo-googlecloudplatform--knowledge-compiler)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI, Web, API
+- **Ecosystems:** Gemini CLI, Claude Code, Cursor, GitHub Copilot, Codex, OpenCode, Hermes Agent, OpenClaw
+- **Best for:** Engineers carrying project knowledge between coding agents; Exploring links between notes and checking source references
+- **Languages:** Python
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 424
+
+**Key features**
+
+  - Extract source material from slide decks, spreadsheets, documents, PDFs and URLs
+  - Check Open Knowledge Format v0.3 structure, links and footnotes
+  - Rank matching notes with BM25 without maintaining a separate database
 
 <a id="repo-graphify-labs--graphify"></a>
 
@@ -246,6 +319,29 @@ A local-first context-compression system for LLM applications and coding agents,
   - Routes JSON, code, prose, images, and other inputs to content-aware compressors
   - Exposes Python and TypeScript library integration paths
   - Runs as a local OpenAI-compatible proxy for no-code client changes
+
+<a id="repo-hindsightai--hindsight"></a>
+
+## [Hindsight](https://github.com/hindsightai/hindsight)
+
+A memory service that extracts facts from agent interactions, retrieves them across sessions and maintains evidence-linked observations for each memory bank.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-hindsightai--hindsight)
+- **Topics:** [Agent Memory](../topics/agent-memory.md#repo-hindsightai--hindsight) | [AI Agents](../topics/ai-agents.md#repo-hindsightai--hindsight) | [Context Engineering](../topics/context-engineering.md#repo-hindsightai--hindsight) | [Search](../topics/search.md#repo-hindsightai--hindsight) | [MCP](../topics/mcp.md#repo-hindsightai--hindsight) | [Coding Agents](../topics/coding-agents.md#repo-hindsightai--hindsight) | [Multi Provider](../topics/multi-provider.md#repo-hindsightai--hindsight) | [Local Models](../topics/local-models.md#repo-hindsightai--hindsight) | [Self Hosted](../topics/self-hosted.md#repo-hindsightai--hindsight)
+- **Kind:** Service
+- **Interfaces:** API, SDK, Agent integration, CLI, Web
+- **Ecosystems:** Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, Cline, Pi, LangChain, LangGraph, Vercel AI SDK, Ollama, OpenClaw, Hermes Agent
+- **Best for:** Developers personalizing a chatbot from a user's past interactions; Coding agents that need project history when starting a session
+- **Languages:** Python, TypeScript, Rust
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 75,602
+
+**Key features**
+
+  - Organizes facts and agent experiences into banks for users, agents or projects.
+  - Reranks results from keyword, vector, graph and time-based searches to fit a token budget.
+  - Updates observations as supporting evidence changes and keeps the source excerpts.
 
 <a id="repo-hkuds--lightrag"></a>
 
@@ -315,6 +411,29 @@ A local-first, SQLite-backed memory system for AI agents that stores project and
   - Buffer, episodic, and semantic memory layers with consolidation and decay
   - CLI commands for initialization, recall, capture, import, snapshots, and handoffs
   - Stdio MCP server plus HTTP API and an OpenClaw plugin
+
+<a id="repo-marker-inc-korea--autorag"></a>
+
+## [AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)
+
+A local retrieval tool that searches documents, recordings and communication archives. It can supply ranked passages to another agent or use its own model-backed librarian to assemble an answer with citations.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-marker-inc-korea--autorag)
+- **Topics:** [Search](../topics/search.md#repo-marker-inc-korea--autorag) | [Local First](../topics/local-first.md#repo-marker-inc-korea--autorag) | [Document Processing](../topics/document-processing.md#repo-marker-inc-korea--autorag) | [Multimodal](../topics/multimodal.md#repo-marker-inc-korea--autorag) | [MCP](../topics/mcp.md#repo-marker-inc-korea--autorag) | [AI Agents](../topics/ai-agents.md#repo-marker-inc-korea--autorag) | [Local Models](../topics/local-models.md#repo-marker-inc-korea--autorag) | [Machine Learning](../topics/machine-learning.md#repo-marker-inc-korea--autorag)
+- **Kind:** Application
+- **Interfaces:** CLI, TUI, Agent integration, SDK, API
+- **Ecosystems:** Pi, Hermes Agent, Ollama, Claude Code
+- **Best for:** Tracing decisions across local project files, mail and team conversations; Giving an existing agent access to indexed material beyond a code repository
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 6,420
+
+**Key features**
+
+  - Combines sparse and vector retrieval with reranking and text search
+  - Groups duplicate files and distinguishes revisions when selecting evidence
+  - Locates passages by page and audio or video segments by timestamp
 
 <a id="repo-mem0ai--mem0"></a>
 
@@ -592,6 +711,29 @@ An open-source AI-memory platform that ingests data into a self-hosted knowledge
   - Provides remember, recall, forget, and improve operations for persistent and session memory
   - Routes retrieval across graph, vector, and session-memory search strategies
 
+<a id="repo-volcengine--openviking"></a>
+
+## [OpenViking](https://github.com/volcengine/OpenViking)
+
+A context database that gives agents a shared virtual filesystem for project resources, persistent memories and skills, with semantic search by directory.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-volcengine--openviking)
+- **Topics:** [Agent Memory](../topics/agent-memory.md#repo-volcengine--openviking) | [Context Engineering](../topics/context-engineering.md#repo-volcengine--openviking) | [Agent Skills](../topics/agent-skills.md#repo-volcengine--openviking) | [Search](../topics/search.md#repo-volcengine--openviking) | [Databases](../topics/databases.md#repo-volcengine--openviking) | [MCP](../topics/mcp.md#repo-volcengine--openviking) | [Self Hosted](../topics/self-hosted.md#repo-volcengine--openviking) | [Local Models](../topics/local-models.md#repo-volcengine--openviking)
+- **Kind:** Service
+- **Interfaces:** API, SDK, CLI, Agent integration, Web, Desktop
+- **Ecosystems:** Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, Pi, OpenClaw, Hermes Agent, Ollama, LangChain, LangGraph
+- **Best for:** Teams sharing editable context across agents and sessions; Developers building retrieval into an agent through an SDK or HTTP
+- **Languages:** Python, Rust
+- **License:** AGPL-3.0
+- **Lifecycle:** Active
+- **GitHub stars:** 43,931
+
+**Key features**
+
+  - Browse resources by viking:// URI and read generated summaries before full documents
+  - Restrict direct or session-aware retrieval to a project subtree
+  - Archive sessions and extract memories into editable Markdown
+
 <a id="repo-yamadashy--repomix"></a>
 
 ## [Repomix](https://github.com/yamadashy/repomix)
@@ -614,3 +756,26 @@ A command-line tool that packages a local or remote repository into a single AI-
   - Provides Claude Code plugins and can generate reusable agent skills from repository contents.
   - Packages local directories or remote repositories into XML, Markdown, JSON, or plain-text output
   - Counts tokens per file and across the repository, with token budgets and a token-count tree
+
+<a id="repo-zengliangyi--chatcrystal"></a>
+
+## [ChatCrystal](https://github.com/ZengLiangYi/ChatCrystal)
+
+A local-first knowledge base that imports coding agent conversations, extracts searchable notes and lets agents reuse past solutions through MCP.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-zengliangyi--chatcrystal)
+- **Topics:** [Agent Memory](../topics/agent-memory.md#repo-zengliangyi--chatcrystal) | [Search](../topics/search.md#repo-zengliangyi--chatcrystal) | [Local First](../topics/local-first.md#repo-zengliangyi--chatcrystal) | [MCP](../topics/mcp.md#repo-zengliangyi--chatcrystal) | [Visualization](../topics/visualization.md#repo-zengliangyi--chatcrystal) | [Self Hosted](../topics/self-hosted.md#repo-zengliangyi--chatcrystal) | [Local Models](../topics/local-models.md#repo-zengliangyi--chatcrystal) | [Cross Device](../topics/cross-device.md#repo-zengliangyi--chatcrystal)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, CLI, Agent integration, API
+- **Ecosystems:** Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode, Cline, Pi, Hermes Agent, Ollama
+- **Best for:** Developers recovering decisions and snippets from several coding assistants; People who want to browse saved experience by topic or semantic similarity
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 67
+
+**Key features**
+
+  - Watch session files for changes and import supported WSL histories on Windows
+  - Extract summaries, conclusions, code snippets and tags from conversations
+  - Explore related notes through semantic search and a graph of co-occurring tags

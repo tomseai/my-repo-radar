@@ -2,18 +2,19 @@
 
 # Multimodal
 
-[Back to the main catalog](../README.md) | **14 repositories**
+[Back to the main catalog](../README.md) | **16 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (2)
 - [AI Assistants](../categories/ai-assistants.md) (1)
 - [Automation and Tools](../categories/automation-and-tools.md) (2)
-- [Context and Memory](../categories/context-and-memory.md) (1)
+- [Context and Memory](../categories/context-and-memory.md) (2)
 - [Document and Media](../categories/document-and-media.md) (4)
 - [Frontend and UI](../categories/frontend-and-ui.md) (1)
 - [Learning and Reference](../categories/learning-and-reference.md) (2)
 - [Model Access](../categories/model-access.md) (1)
+- [Productivity and Content](../categories/productivity-and-content.md) (1)
 
 <a id="repo-ag-ui-protocol--ag-ui"></a>
 
@@ -176,6 +177,29 @@ A retrieval-augmented generation framework combining knowledge graphs and vector
   - Incremental document ingestion and selective deletion with graph updates
   - Supports multiple parsers and chunking strategies for text and multimodal documents
 
+<a id="repo-marker-inc-korea--autorag"></a>
+
+## [AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)
+
+A local retrieval tool that searches documents, recordings and communication archives. It can supply ranked passages to another agent or use its own model-backed librarian to assemble an answer with citations.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-marker-inc-korea--autorag)
+- **Topics:** [Search](../topics/search.md#repo-marker-inc-korea--autorag) | [Local First](../topics/local-first.md#repo-marker-inc-korea--autorag) | [Document Processing](../topics/document-processing.md#repo-marker-inc-korea--autorag) | [Multimodal](../topics/multimodal.md#repo-marker-inc-korea--autorag) | [MCP](../topics/mcp.md#repo-marker-inc-korea--autorag) | [AI Agents](../topics/ai-agents.md#repo-marker-inc-korea--autorag) | [Local Models](../topics/local-models.md#repo-marker-inc-korea--autorag) | [Machine Learning](../topics/machine-learning.md#repo-marker-inc-korea--autorag)
+- **Kind:** Application
+- **Interfaces:** CLI, TUI, Agent integration, SDK, API
+- **Ecosystems:** Pi, Hermes Agent, Ollama, Claude Code
+- **Best for:** Tracing decisions across local project files, mail and team conversations; Giving an existing agent access to indexed material beyond a code repository
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 6,420
+
+**Key features**
+
+  - Combines sparse and vector retrieval with reranking and text search
+  - Groups duplicate files and distinguishes revisions when selecting evidence
+  - Locates passages by page and audio or video segments by timestamp
+
 <a id="repo-microsoft--omniparser"></a>
 
 ## [OmniParser](https://github.com/microsoft/OmniParser)
@@ -313,6 +337,29 @@ A TypeScript CLI and package that uses Google Gemini models to analyze meeting a
   - Transcribes audio or video while attempting speaker diarization
   - Extracts video screenshots for visual meeting analysis
   - Generates Markdown transcripts and optional structured meeting reports
+
+<a id="repo-toeverything--affine"></a>
+
+## [AFFiNE](https://github.com/toeverything/AFFiNE)
+
+A local-first workspace where collaborators can combine written pages, database views and freeform whiteboards on the same canvas.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-toeverything--affine)
+- **Topics:** [Realtime Collaboration](../topics/realtime-collaboration.md#repo-toeverything--affine) | [Local First](../topics/local-first.md#repo-toeverything--affine) | [Cross Device](../topics/cross-device.md#repo-toeverything--affine) | [Self Hosted](../topics/self-hosted.md#repo-toeverything--affine) | [Visualization](../topics/visualization.md#repo-toeverything--affine) | [Multimodal](../topics/multimodal.md#repo-toeverything--affine)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop, Mobile
+- **Ecosystems:** None established
+- **Best for:** Teams developing workshop sketches into shared plans and reference pages
+- **Languages:** TypeScript, Rust
+- **License:** MIT and AFFiNE Enterprise Edition terms
+- **Lifecycle:** Active
+- **GitHub stars:** 83,162
+
+**Key features**
+
+  - Arrange linked pages, sticky notes, shapes and web embeds alongside text
+  - Display structured records in multiple views
+  - Synchronize edits across clients in real time
 
 <a id="repo-walidboulanouar--freefall"></a>
 

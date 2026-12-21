@@ -2,7 +2,7 @@
 
 # Frontend Development
 
-[Back to the main catalog](../README.md) | **43 repositories**
+[Back to the main catalog](../README.md) | **45 repositories**
 
 ## Primary categories represented
 
@@ -11,7 +11,7 @@
 - [Context and Memory](../categories/context-and-memory.md) (1)
 - [Data and Processing](../categories/data-and-processing.md) (2)
 - [Developer Tooling](../categories/developer-tooling.md) (5)
-- [Frontend and UI](../categories/frontend-and-ui.md) (27)
+- [Frontend and UI](../categories/frontend-and-ui.md) (29)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (1)
 - [Learning and Reference](../categories/learning-and-reference.md) (2)
 - [LLM Observability](../categories/llm-observability.md) (1)
@@ -363,6 +363,29 @@ A zero-configuration Node.js CLI that turns a folder of Markdown or MDX files in
   - Provides CLI commands for project initialization, development, builds, previews, checks, validation, diagnostics, content sync, and component installation
   - Produces static HTML and a local search index, with support for self-hosted search and optional external search providers
 
+<a id="repo-jakubkrehel--skills"></a>
+
+## [Jakub Krehel's Interface Skills](https://github.com/jakubkrehel/skills)
+
+A set of agent skills for turning designs into working interfaces and reviewing screens or proposed changes for usability and visual consistency.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-jakubkrehel--skills)
+- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-jakubkrehel--skills) | [Agent Skills](../topics/agent-skills.md#repo-jakubkrehel--skills) | [Accessibility](../topics/accessibility.md#repo-jakubkrehel--skills) | [Design Systems](../topics/design-systems.md#repo-jakubkrehel--skills) | [Code Review](../topics/code-review.md#repo-jakubkrehel--skills) | [Pull Requests](../topics/pull-requests.md#repo-jakubkrehel--skills) | [Testing](../topics/testing.md#repo-jakubkrehel--skills)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration
+- **Ecosystems:** None established
+- **Best for:** Frontend teams implementing mockups with existing design tokens; Reviewers looking for UI regressions introduced by a pull request
+- **Languages:** Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 14,364
+
+**Key features**
+
+  - Rank issues across a whole flow or limit the review to a branch or local diff
+  - Check keyboard navigation, focus, form labels and announcements against WCAG 2.2
+  - Generate color palettes and check contrast between semantic colors
+
 <a id="repo-juliangarnier--anime"></a>
 
 ## [Anime.js](https://github.com/juliangarnier/anime)
@@ -477,6 +500,29 @@ The core engine of an open-source family for creating native mobile and web user
   - Native rendering for Android, iOS, and the web
   - Custom renderer for consistent mobile and desktop output
   - CSS- and React-oriented development model
+
+<a id="repo-nextlevelbuilder--ui-ux-pro-max-skill"></a>
+
+## [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+
+A coding assistant skill that searches a local design catalog and builds a design system from a product description, with implementation guidance for web and mobile frameworks.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-nextlevelbuilder--ui-ux-pro-max-skill)
+- **Topics:** [Design Systems](../topics/design-systems.md#repo-nextlevelbuilder--ui-ux-pro-max-skill) | [Agent Skills](../topics/agent-skills.md#repo-nextlevelbuilder--ui-ux-pro-max-skill) | [Frontend Development](../topics/frontend-development.md#repo-nextlevelbuilder--ui-ux-pro-max-skill) | [Mobile Development](../topics/mobile-development.md#repo-nextlevelbuilder--ui-ux-pro-max-skill) | [Accessibility](../topics/accessibility.md#repo-nextlevelbuilder--ui-ux-pro-max-skill) | [Search](../topics/search.md#repo-nextlevelbuilder--ui-ux-pro-max-skill)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI
+- **Ecosystems:** Claude Code, Cursor, GitHub Copilot, Codex, Gemini CLI, OpenCode, OpenClaw
+- **Best for:** Developers selecting colors, typography and layouts for a new interface; Teams applying a shared theme while allowing individual pages to differ
+- **Languages:** Python, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 166,360
+
+**Key features**
+
+  - Matches product types to styles, palettes and font combinations using BM25
+  - Provides guidance on accessible forms, text overflow and right-to-left layouts
+  - Saves shared design rules in Markdown alongside page-specific overrides
 
 <a id="repo-obsidianmd--pele"></a>
 

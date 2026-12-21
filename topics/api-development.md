@@ -2,14 +2,14 @@
 
 # API Development
 
-[Back to the main catalog](../README.md) | **18 repositories**
+[Back to the main catalog](../README.md) | **19 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (1)
 - [Backend and Services](../categories/backend-and-services.md) (8)
 - [Context and Memory](../categories/context-and-memory.md) (1)
-- [Developer Tooling](../categories/developer-tooling.md) (1)
+- [Developer Tooling](../categories/developer-tooling.md) (2)
 - [Document and Media](../categories/document-and-media.md) (2)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (2)
 - [Learning and Reference](../categories/learning-and-reference.md) (1)
@@ -198,6 +198,29 @@ A small TypeScript web framework built on Web Standards for defining HTTP applic
   - Route definitions and HTTP response helpers through a compact TypeScript API
   - Built-in, custom, and third-party middleware support
   - Runtime adapters for edge platforms, serverless functions, and Node.js
+
+<a id="repo-masscodeio--masscode"></a>
+
+## [massCode](https://github.com/massCodeIO/massCode)
+
+A desktop workspace for organizing code snippets, linked notes and API requests as local Markdown files. Developers can run request collections, sketch diagrams and share selected workflows with coding agents.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-masscodeio--masscode)
+- **Topics:** [Developer Productivity](../topics/developer-productivity.md#repo-masscodeio--masscode) | [API Development](../topics/api-development.md#repo-masscodeio--masscode) | [Testing](../topics/testing.md#repo-masscodeio--masscode) | [Local First](../topics/local-first.md#repo-masscodeio--masscode) | [Search](../topics/search.md#repo-masscodeio--masscode) | [Documentation](../topics/documentation.md#repo-masscodeio--masscode) | [Visualization](../topics/visualization.md#repo-masscodeio--masscode) | [MCP](../topics/mcp.md#repo-masscodeio--masscode) | [Local Models](../topics/local-models.md#repo-masscodeio--masscode) | [Multi Provider](../topics/multi-provider.md#repo-masscodeio--masscode)
+- **Kind:** Application
+- **Interfaces:** Desktop, CLI, API, Agent integration
+- **Ecosystems:** Ollama
+- **Best for:** Keeping reusable code and runnable API examples beside project notes; Maintaining a developer reference vault that can be tracked in Git
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 7,136
+
+**Key features**
+
+  - Organizes multi-part snippets with folders and tags and offers a system-wide picker
+  - Links notes to snippets and requests and displays note relationships as a graph
+  - Tests HTTP and GraphQL responses with assertions and JavaScript checks
 
 <a id="repo-medusajs--medusa"></a>
 

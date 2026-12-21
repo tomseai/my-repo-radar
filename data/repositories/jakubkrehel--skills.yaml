@@ -1,0 +1,76 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-21T15:16:48.556Z
+  classification:
+    primary_category: frontend-and-ui
+    state: confirmed
+    topics:
+      - frontend-development
+      - agent-skills
+      - accessibility
+      - design-systems
+      - code-review
+      - pull-requests
+      - testing
+    technologies: []
+    use_cases:
+      - design-interfaces
+      - build-web-applications
+      - test-software
+  summary:
+    one_line: A set of agent skills for turning designs into working interfaces and reviewing screens or proposed changes for usability and visual consistency.
+    why_useful: A combined report helps prioritize fixes across disciplines before invoking a specialist skill
+  evidence:
+    - claim: A set of agent skills for turning designs into working interfaces and reviewing screens or proposed changes for usability and visual consistency.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/jakubkrehel/skills/2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: A combined report helps prioritize fixes across disciplines before invoking a specialist skill
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/jakubkrehel/skills/2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a/README.md
+      checked_at: 2026-12-21
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:jakubkrehel/skills
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2026-07-10T08:58:36Z
+    default_branch: main
+    description: A collection of agent skills that help you build great interfaces.
+    disabled: false
+    fetched_at: 2026-12-21T15:14:26.253Z
+    fork: false
+    forks: 576
+    homepage: https://interfaces.dev/magazine/skills
+    latest_release: null
+    license_spdx: MIT
+    open_issues: 6
+    primary_language: Markdown
+    pushed_at: 2026-12-19T15:30:32Z
+    stars: 14364
+    topics: []
+    updated_at: 2026-12-21T15:06:45Z
+  sources:
+    - observed_at: 2026-12-21T13:24:01Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: R_kgDOTUP6_w
+  host: github.com
+  name: skills
+  owner: jakubkrehel
+  url: https://github.com/jakubkrehel/skills
+version: 1

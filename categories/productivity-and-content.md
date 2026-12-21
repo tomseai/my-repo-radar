@@ -2,34 +2,40 @@
 
 # Productivity and Content
 
-[Back to the main catalog](../README.md) | **18 repositories**
+[Back to the main catalog](../README.md) | **27 repositories**
 
 ## Topics in this category
 
 - [Accessibility](../topics/accessibility.md) (1)
-- [Agent Skills](../topics/agent-skills.md) (6)
-- [AI Agents](../topics/ai-agents.md) (1)
-- [Automation](../topics/automation.md) (2)
-- [Chat UI](../topics/chat-ui.md) (1)
+- [Agent Protocols](../topics/agent-protocols.md) (1)
+- [Agent Skills](../topics/agent-skills.md) (10)
+- [AI Agents](../topics/ai-agents.md) (2)
+- [Automation](../topics/automation.md) (3)
+- [Chat UI](../topics/chat-ui.md) (2)
+- [Code Review](../topics/code-review.md) (1)
 - [Coding Agents](../topics/coding-agents.md) (1)
 - [Containers](../topics/containers.md) (1)
+- [Cross Device](../topics/cross-device.md) (6)
 - [Developer Productivity](../topics/developer-productivity.md) (4)
-- [Document Processing](../topics/document-processing.md) (2)
-- [Documentation](../topics/documentation.md) (3)
+- [Document Processing](../topics/document-processing.md) (3)
+- [Documentation](../topics/documentation.md) (6)
 - [Frontend Development](../topics/frontend-development.md) (1)
-- [LLMs](../topics/llms.md) (5)
-- [Local First](../topics/local-first.md) (3)
-- [Local Models](../topics/local-models.md) (1)
-- [MCP](../topics/mcp.md) (2)
-- [Multi Provider](../topics/multi-provider.md) (1)
-- [Open Source](../topics/open-source.md) (7)
+- [Learning](../topics/learning.md) (1)
+- [LLMs](../topics/llms.md) (6)
+- [Local First](../topics/local-first.md) (10)
+- [Local Models](../topics/local-models.md) (2)
+- [MCP](../topics/mcp.md) (10)
+- [Multi Provider](../topics/multi-provider.md) (4)
+- [Multimodal](../topics/multimodal.md) (1)
+- [Open Source](../topics/open-source.md) (9)
 - [Prompt Engineering](../topics/prompt-engineering.md) (1)
 - [Realtime](../topics/realtime.md) (2)
-- [Realtime Collaboration](../topics/realtime-collaboration.md) (3)
-- [Search](../topics/search.md) (1)
-- [Self Hosted](../topics/self-hosted.md) (3)
-- [Speech to Text](../topics/speech-to-text.md) (1)
-- [Visualization](../topics/visualization.md) (3)
+- [Realtime Collaboration](../topics/realtime-collaboration.md) (7)
+- [Search](../topics/search.md) (7)
+- [Self Hosted](../topics/self-hosted.md) (7)
+- [Speech to Text](../topics/speech-to-text.md) (2)
+- [Task Planning](../topics/task-planning.md) (3)
+- [Visualization](../topics/visualization.md) (11)
 - [Web](../topics/web.md) (3)
 - [Web Scraping](../topics/web-scraping.md) (1)
 - [Web Search](../topics/web-search.md) (2)
@@ -103,6 +109,29 @@ An agent skill for revising formulaic AI-written prose while preserving its clai
   - Rewrites pasted text or edits prose in files
   - Matches voice from a supplied writing sample
 
+<a id="repo-codexu--note-gen"></a>
+
+## [NoteGen](https://github.com/codexu/note-gen)
+
+A local Markdown notebook that collects text, recordings, links and screenshots and can use AI to turn selected items into an editable draft.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-codexu--note-gen)
+- **Topics:** [Local First](../topics/local-first.md#repo-codexu--note-gen) | [Cross Device](../topics/cross-device.md#repo-codexu--note-gen) | [Search](../topics/search.md#repo-codexu--note-gen) | [Chat UI](../topics/chat-ui.md#repo-codexu--note-gen) | [LLMs](../topics/llms.md#repo-codexu--note-gen) | [Multi Provider](../topics/multi-provider.md#repo-codexu--note-gen) | [MCP](../topics/mcp.md#repo-codexu--note-gen) | [Agent Skills](../topics/agent-skills.md#repo-codexu--note-gen) | [Visualization](../topics/visualization.md#repo-codexu--note-gen)
+- **Kind:** Application
+- **Interfaces:** Desktop, Mobile
+- **Ecosystems:** None established
+- **Best for:** Turning meeting fragments into minutes or a week's reading into a report; Writers who want to keep their files usable in other Markdown editors
+- **Languages:** TypeScript, Rust
+- **License:** GPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 13,154
+
+**Key features**
+
+  - Filter captures by type, date or tag before drafting from a template
+  - Switch between visual and source editing and review file history
+  - Build topic pages with citations back to the original material using LLM Wiki
+
 <a id="repo-coleam00--excalidraw-diagram-skill"></a>
 
 ## [Excalidraw Diagram Skill](https://github.com/coleam00/excalidraw-diagram-skill)
@@ -125,6 +154,29 @@ A coding-agent skill for generating editable Excalidraw diagrams from natural-la
   - Concept-driven diagram layouts and Excalidraw JSON templates
   - Playwright rendering for visual inspection and correction
   - Customizable color palette
+
+<a id="repo-docmost--docmost"></a>
+
+## [Docmost](https://github.com/docmost/docmost)
+
+A web wiki for teams to coedit documentation, organize pages into spaces, discuss revisions and share selected material publicly.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-docmost--docmost)
+- **Topics:** [Documentation](../topics/documentation.md#repo-docmost--docmost) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-docmost--docmost) | [Self Hosted](../topics/self-hosted.md#repo-docmost--docmost) | [Search](../topics/search.md#repo-docmost--docmost) | [Visualization](../topics/visualization.md#repo-docmost--docmost) | [MCP](../topics/mcp.md#repo-docmost--docmost)
+- **Kind:** Application
+- **Interfaces:** Web, API, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Teams maintaining shared handbooks or technical documentation; Groups migrating existing Notion or Markdown content into a self-hosted wiki
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 22,702
+
+**Key features**
+
+  - Coedit pages in real time and inspect page history
+  - Arrange nested pages by dragging them and assign labels for discovery
+  - Manage access through spaces and groups
 
 <a id="repo-drcathicks--informed-patient"></a>
 
@@ -264,6 +316,29 @@ An HTML presentation framework for authoring and presenting browser-based slide 
   - Plugins for Markdown, syntax highlighting, math, speaker notes, search, and zoom
   - PDF export, speaker view, Auto-Animate, and a documented JavaScript API
 
+<a id="repo-inkeep--openknowledge"></a>
+
+## [OpenKnowledge](https://github.com/inkeep/openknowledge)
+
+A visual Markdown and MDX editor for local notes, wikis and specifications with a linked-page graph, side-by-side AI editing and optional cloud collaboration.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-inkeep--openknowledge)
+- **Topics:** [Documentation](../topics/documentation.md#repo-inkeep--openknowledge) | [Local First](../topics/local-first.md#repo-inkeep--openknowledge) | [Search](../topics/search.md#repo-inkeep--openknowledge) | [Visualization](../topics/visualization.md#repo-inkeep--openknowledge) | [Agent Skills](../topics/agent-skills.md#repo-inkeep--openknowledge) | [MCP](../topics/mcp.md#repo-inkeep--openknowledge) | [AI Agents](../topics/ai-agents.md#repo-inkeep--openknowledge)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, CLI, Agent integration, API
+- **Ecosystems:** Claude Code, Codex, OpenCode, Pi
+- **Best for:** Writers maintaining a wiki in an existing folder of Markdown files; Teams preparing specifications with embedded HTML and interactive agent assistance
+- **Languages:** TypeScript
+- **License:** GPL-3.0-or-later
+- **Lifecycle:** Active
+- **GitHub stars:** 5,043
+
+**Key features**
+
+  - Opens existing Markdown folders, including Obsidian vaults.
+  - Combines visual editing with tabs, file navigation and search.
+  - Maps wiki links between pages in a graph.
+
 <a id="repo-jely2002--youtube-dl-gui"></a>
 
 ## [Open Video Downloader](https://github.com/jely2002/youtube-dl-gui)
@@ -287,6 +362,29 @@ A cross-platform desktop GUI, also known as youtube-dl-gui, that uses yt-dlp to 
   - Captions and metadata download when available from the selected source
   - Resolution, frame-rate, and MP4 or MKV output controls
 
+<a id="repo-lastknightcoder--tau"></a>
+
+## [Tau](https://github.com/LastKnightCoder/tau)
+
+A personal workspace that connects reading highlights, Markdown notes and tasks in a local library, with whiteboards and a graph for exploring relationships.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-lastknightcoder--tau)
+- **Topics:** [Local First](../topics/local-first.md#repo-lastknightcoder--tau) | [Visualization](../topics/visualization.md#repo-lastknightcoder--tau) | [Cross Device](../topics/cross-device.md#repo-lastknightcoder--tau) | [Task Planning](../topics/task-planning.md#repo-lastknightcoder--tau) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-lastknightcoder--tau) | [Learning](../topics/learning.md#repo-lastknightcoder--tau) | [MCP](../topics/mcp.md#repo-lastknightcoder--tau) | [Agent Skills](../topics/agent-skills.md#repo-lastknightcoder--tau)
+- **Kind:** Application
+- **Interfaces:** Desktop, Mobile, SDK, Agent integration
+- **Ecosystems:** Pi
+- **Best for:** Readers turning source material into articles and flashcards; People planning daily work alongside their notes
+- **Languages:** TypeScript
+- **License:** PolyForm-Noncommercial-1.0.0
+- **Lifecycle:** Active
+- **GitHub stars:** 251
+
+**Key features**
+
+  - Capture highlights with source references from web pages, PDFs and ebooks
+  - Edit Markdown in place and embed notes in whiteboard presentations
+  - Display the same records as a calendar, board, table or timeline
+
 <a id="repo-leey21--awesome-ai-research-writing"></a>
 
 ## [Awesome AI Research Writing](https://github.com/Leey21/awesome-ai-research-writing)
@@ -309,6 +407,29 @@ A Chinese-language collection of copy-ready prompts and linked agent-skill workf
   - Provides Chinese-to-English and English-to-Chinese academic-paper prompts for both LaTeX and Word workflows
   - Includes prompts for polishing, logical checks, shortening or expanding text, experiment analysis, and reviewer-style paper review
   - Covers paper-figure, table-title, and figure-caption preparation alongside writing prompts
+
+<a id="repo-logseq--logseq"></a>
+
+## [Logseq](https://github.com/logseq/logseq)
+
+A graph-based workspace for organizing notes, annotating PDFs and managing tasks. Its database edition stores graphs locally and offers optional collaboration across devices.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-logseq--logseq)
+- **Topics:** [Local First](../topics/local-first.md#repo-logseq--logseq) | [Task Planning](../topics/task-planning.md#repo-logseq--logseq) | [Document Processing](../topics/document-processing.md#repo-logseq--logseq) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-logseq--logseq) | [Cross Device](../topics/cross-device.md#repo-logseq--logseq) | [MCP](../topics/mcp.md#repo-logseq--logseq) | [Search](../topics/search.md#repo-logseq--logseq) | [Open Source](../topics/open-source.md#repo-logseq--logseq)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, Mobile, CLI, SDK, API, Agent integration
+- **Ecosystems:** Codex
+- **Best for:** Researchers keeping reading notes and follow-up tasks together; Teams evaluating shared graphs on noncritical projects
+- **Languages:** Clojure, ClojureScript, OCaml
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 45,966
+
+**Key features**
+
+  - Organize and structure notes with support for Markdown and Org-mode in file workflows
+  - Annotate PDFs and track tasks alongside notes
+  - Query desktop graphs through the CLI using the same local database
 
 <a id="repo-mapletechlabs--hazel"></a>
 
@@ -379,6 +500,29 @@ An agent skill and plugin for producing recent, cited research briefs by searchi
   - Resolves relevant handles, repositories, subreddits, and other source-specific terms before retrieval
   - Merges cross-source stories and synthesizes a source-cited research brief
 
+<a id="repo-nicobailon--visual-explainer"></a>
+
+## [Visual Explainer](https://github.com/nicobailon/visual-explainer)
+
+An agent skill that turns technical explanations, code changes and project plans into interactive HTML pages or slide decks for review in a browser.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-nicobailon--visual-explainer)
+- **Topics:** [Visualization](../topics/visualization.md#repo-nicobailon--visual-explainer) | [Agent Skills](../topics/agent-skills.md#repo-nicobailon--visual-explainer) | [Code Review](../topics/code-review.md#repo-nicobailon--visual-explainer) | [Task Planning](../topics/task-planning.md#repo-nicobailon--visual-explainer) | [Documentation](../topics/documentation.md#repo-nicobailon--visual-explainer) | [MCP](../topics/mcp.md#repo-nicobailon--visual-explainer)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI
+- **Ecosystems:** Claude Code, Pi, Codex, OpenCode, Cursor, OpenClaw, GitHub Copilot
+- **Best for:** Developers walking teammates through an architecture change; Reviewers comparing implementation options and recording decisions
+- **Languages:** JavaScript, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 11,857
+
+**Key features**
+
+  - Draws state transitions from code and highlights unreachable paths
+  - Compares a proposed plan with the codebase and presents fixes for review
+  - Presents diffs and project recaps as scrolling pages or slides
+
 <a id="repo-siyuan-note--siyuan"></a>
 
 ## [SiYuan](https://github.com/siyuan-note/siyuan)
@@ -424,6 +568,75 @@ An agent writing skill and standalone scanners for identifying formulaic prose, 
   - Phrase, structure, and document-shape scanners
   - Reviewable cleanup suggestions and rewrite preservation checks
   - Voice profiles learned from approved writing samples
+
+<a id="repo-tianma-if--edgeever"></a>
+
+## [EdgeEver](https://github.com/tianma-if/edgeever)
+
+EdgeEver is a self-hosted notebook that syncs written notes, tables and visual boards across devices. Users can clip web content and grant agents access to selected notebooks.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-tianma-if--edgeever)
+- **Topics:** [Cross Device](../topics/cross-device.md#repo-tianma-if--edgeever) | [Local First](../topics/local-first.md#repo-tianma-if--edgeever) | [Self Hosted](../topics/self-hosted.md#repo-tianma-if--edgeever) | [Search](../topics/search.md#repo-tianma-if--edgeever) | [Visualization](../topics/visualization.md#repo-tianma-if--edgeever) | [MCP](../topics/mcp.md#repo-tianma-if--edgeever) | [Agent Protocols](../topics/agent-protocols.md#repo-tianma-if--edgeever) | [Speech to Text](../topics/speech-to-text.md#repo-tianma-if--edgeever) | [Multi Provider](../topics/multi-provider.md#repo-tianma-if--edgeever)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop, Mobile, Agent integration, API, SDK
+- **Ecosystems:** Codex, Claude Code, OpenCode, OpenClaw, Hermes Agent, Pi
+- **Best for:** People collecting research from websites and email alongside their own notes; Teams sharing selected material from a privately hosted workspace
+- **Languages:** TypeScript, Rust, Swift
+- **License:** AGPL-3.0
+- **Lifecycle:** Active
+- **GitHub stars:** 4,564
+
+**Key features**
+
+  - Switches between rich text and Markdown editing
+  - Stores diagrams, whiteboards and mind maps alongside text notes
+  - Clips articles, selections and page regions through a browser extension
+
+<a id="repo-toeverything--affine"></a>
+
+## [AFFiNE](https://github.com/toeverything/AFFiNE)
+
+A local-first workspace where collaborators can combine written pages, database views and freeform whiteboards on the same canvas.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-toeverything--affine)
+- **Topics:** [Realtime Collaboration](../topics/realtime-collaboration.md#repo-toeverything--affine) | [Local First](../topics/local-first.md#repo-toeverything--affine) | [Cross Device](../topics/cross-device.md#repo-toeverything--affine) | [Self Hosted](../topics/self-hosted.md#repo-toeverything--affine) | [Visualization](../topics/visualization.md#repo-toeverything--affine) | [Multimodal](../topics/multimodal.md#repo-toeverything--affine)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop, Mobile
+- **Ecosystems:** None established
+- **Best for:** Teams developing workshop sketches into shared plans and reference pages
+- **Languages:** TypeScript, Rust
+- **License:** MIT and AFFiNE Enterprise Edition terms
+- **Lifecycle:** Active
+- **GitHub stars:** 83,162
+
+**Key features**
+
+  - Arrange linked pages, sticky notes, shapes and web embeds alongside text
+  - Display structured records in multiple views
+  - Synchronize edits across clients in real time
+
+<a id="repo-triliumnext--trilium"></a>
+
+## [Trilium Notes](https://github.com/TriliumNext/Trilium)
+
+A personal knowledge base that organizes notes in a tree while letting one note appear under multiple branches and in different collection views.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-triliumnext--trilium)
+- **Topics:** [Local First](../topics/local-first.md#repo-triliumnext--trilium) | [Search](../topics/search.md#repo-triliumnext--trilium) | [Cross Device](../topics/cross-device.md#repo-triliumnext--trilium) | [Visualization](../topics/visualization.md#repo-triliumnext--trilium) | [Self Hosted](../topics/self-hosted.md#repo-triliumnext--trilium) | [Automation](../topics/automation.md#repo-triliumnext--trilium) | [MCP](../topics/mcp.md#repo-triliumnext--trilium) | [Local Models](../topics/local-models.md#repo-triliumnext--trilium) | [Multi Provider](../topics/multi-provider.md#repo-triliumnext--trilium) | [Open Source](../topics/open-source.md#repo-triliumnext--trilium)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, Mobile, API, Agent integration
+- **Ecosystems:** Ollama, Claude Code, Codex, GitHub Copilot
+- **Best for:** Maintaining a research notebook with overlapping subjects and projects
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-or-later
+- **Lifecycle:** Active
+- **GitHub stars:** 39,583
+
+**Key features**
+
+  - Search full text and query notes by custom attributes
+  - Keep code, spreadsheets, diagrams and handwritten notes in the same tree
+  - View collections as calendars, Kanban boards, maps or presentations
 
 <a id="repo-tyrrrz--youtubedownloader"></a>
 

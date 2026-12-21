@@ -2,7 +2,7 @@
 
 # AI Agents
 
-[Back to the main catalog](../README.md) | **172 repositories**
+[Back to the main catalog](../README.md) | **177 repositories**
 
 ## Primary categories represented
 
@@ -12,15 +12,15 @@
 - [AI Assistants](../categories/ai-assistants.md) (13)
 - [Automation and Tools](../categories/automation-and-tools.md) (11)
 - [Coding Agents](../categories/coding-agents.md) (11)
-- [Context and Memory](../categories/context-and-memory.md) (14)
-- [Data and Processing](../categories/data-and-processing.md) (2)
+- [Context and Memory](../categories/context-and-memory.md) (16)
+- [Data and Processing](../categories/data-and-processing.md) (3)
 - [Developer Tooling](../categories/developer-tooling.md) (2)
 - [Frontend and UI](../categories/frontend-and-ui.md) (6)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (3)
-- [Learning and Reference](../categories/learning-and-reference.md) (33)
+- [Learning and Reference](../categories/learning-and-reference.md) (34)
 - [LLM Observability](../categories/llm-observability.md) (10)
 - [Model Access](../categories/model-access.md) (1)
-- [Productivity and Content](../categories/productivity-and-content.md) (1)
+- [Productivity and Content](../categories/productivity-and-content.md) (2)
 - [Security and Safety](../categories/security-and-safety.md) (5)
 - [Testing and Quality](../categories/testing-and-quality.md) (4)
 
@@ -1013,6 +1013,29 @@ A web-first guide and resource collection for learning prompt engineering with l
   - Technique index covering zero- and few-shot prompting, chain of thought, retrieval, and tool use
   - Application and prompt-hub sections spanning coding, evaluation, extraction, reasoning, and other tasks
 
+<a id="repo-deeplethe--utopia"></a>
+
+## [Utopia](https://github.com/deeplethe/utopia)
+
+A self-hosted knowledge graph application that extracts facts from records, tracks both when they applied and when they were learned, and lets teams investigate changes through a graph browser, chat or API.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-deeplethe--utopia)
+- **Topics:** [Data Processing](../topics/data-processing.md#repo-deeplethe--utopia) | [Databases](../topics/databases.md#repo-deeplethe--utopia) | [Document Processing](../topics/document-processing.md#repo-deeplethe--utopia) | [Search](../topics/search.md#repo-deeplethe--utopia) | [Self Hosted](../topics/self-hosted.md#repo-deeplethe--utopia) | [Local Models](../topics/local-models.md#repo-deeplethe--utopia) | [AI Agents](../topics/ai-agents.md#repo-deeplethe--utopia) | [MCP](../topics/mcp.md#repo-deeplethe--utopia) | [Chat UI](../topics/chat-ui.md#repo-deeplethe--utopia) | [Visualization](../topics/visualization.md#repo-deeplethe--utopia)
+- **Kind:** Application
+- **Interfaces:** Web, API, Agent integration, CLI
+- **Ecosystems:** None established
+- **Best for:** Reconstructing which contract terms applied before a later amendment; Reviewing disputed facts and entity matches across business records
+- **Languages:** Rust, TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 7,945
+
+**Key features**
+
+  - Import documents and spreadsheets or submit structured observations via API
+  - Define entity types and relationships in an ontology editor
+  - Link corrections to earlier versions while preserving source evidence
+
 <a id="repo-deepseek-ai--deepseek-harness"></a>
 
 ## [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)
@@ -1611,6 +1634,52 @@ A maintained Markdown directory of Claude Code learning resources, extensions, a
   - Categorizes resources by workflow, including agent orchestration, testing, development lifecycle, configuration, design, and security
   - Includes dedicated sections for multi-agent orchestration, skills, memory and context persistence, observability, and linting
 
+<a id="repo-hhyqhh--inno-agent"></a>
+
+## [Inno Agent](https://github.com/hhyqhh/inno-agent)
+
+A personal tutor built on the Pi SDK that uses a learner profile, a study wiki and previous conversations to tailor explanations, exercises and review reminders.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-hhyqhh--inno-agent)
+- **Topics:** [Learning](../topics/learning.md#repo-hhyqhh--inno-agent) | [AI Agents](../topics/ai-agents.md#repo-hhyqhh--inno-agent) | [Agent Memory](../topics/agent-memory.md#repo-hhyqhh--inno-agent) | [Agent Skills](../topics/agent-skills.md#repo-hhyqhh--inno-agent) | [Chat UI](../topics/chat-ui.md#repo-hhyqhh--inno-agent) | [Document Processing](../topics/document-processing.md#repo-hhyqhh--inno-agent) | [Search](../topics/search.md#repo-hhyqhh--inno-agent) | [Multi Provider](../topics/multi-provider.md#repo-hhyqhh--inno-agent) | [Local Models](../topics/local-models.md#repo-hhyqhh--inno-agent) | [Computer Use](../topics/computer-use.md#repo-hhyqhh--inno-agent) | [Self Hosted](../topics/self-hosted.md#repo-hhyqhh--inno-agent)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, TUI, CLI, API
+- **Ecosystems:** Pi
+- **Best for:** Independent learners returning to a subject across multiple sessions; Practicing terminal exercises with feedback based on recorded runs
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 1,767
+
+**Key features**
+
+  - Learners can inspect and correct recorded goals and misconceptions.
+  - Wiki search combines keyword matches with links in a knowledge graph.
+  - A full-text index retrieves relevant passages from earlier conversations.
+
+<a id="repo-hindsightai--hindsight"></a>
+
+## [Hindsight](https://github.com/hindsightai/hindsight)
+
+A memory service that extracts facts from agent interactions, retrieves them across sessions and maintains evidence-linked observations for each memory bank.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-hindsightai--hindsight)
+- **Topics:** [Agent Memory](../topics/agent-memory.md#repo-hindsightai--hindsight) | [AI Agents](../topics/ai-agents.md#repo-hindsightai--hindsight) | [Context Engineering](../topics/context-engineering.md#repo-hindsightai--hindsight) | [Search](../topics/search.md#repo-hindsightai--hindsight) | [MCP](../topics/mcp.md#repo-hindsightai--hindsight) | [Coding Agents](../topics/coding-agents.md#repo-hindsightai--hindsight) | [Multi Provider](../topics/multi-provider.md#repo-hindsightai--hindsight) | [Local Models](../topics/local-models.md#repo-hindsightai--hindsight) | [Self Hosted](../topics/self-hosted.md#repo-hindsightai--hindsight)
+- **Kind:** Service
+- **Interfaces:** API, SDK, Agent integration, CLI, Web
+- **Ecosystems:** Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, Cline, Pi, LangChain, LangGraph, Vercel AI SDK, Ollama, OpenClaw, Hermes Agent
+- **Best for:** Developers personalizing a chatbot from a user's past interactions; Coding agents that need project history when starting a session
+- **Languages:** Python, TypeScript, Rust
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 75,602
+
+**Key features**
+
+  - Organizes facts and agent experiences into banks for users, agents or projects.
+  - Reranks results from keyword, vector, graph and time-based searches to fit a token budget.
+  - Updates observations as supporting evidence changes and keeps the source excerpts.
+
 <a id="repo-hkuds--deeptutor"></a>
 
 ## [DeepTutor](https://github.com/HKUDS/DeepTutor)
@@ -1748,6 +1817,29 @@ A self-hostable HTTP credential proxy and vault that lets AI agents call externa
   - Substitutes dummy or absent authentication values with stored credentials at the proxy boundary
   - Applies service and endpoint access rules, including an optional strict deny policy
   - Logs authenticated requests for agent monitoring and diagnosis
+
+<a id="repo-inkeep--openknowledge"></a>
+
+## [OpenKnowledge](https://github.com/inkeep/openknowledge)
+
+A visual Markdown and MDX editor for local notes, wikis and specifications with a linked-page graph, side-by-side AI editing and optional cloud collaboration.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-inkeep--openknowledge)
+- **Topics:** [Documentation](../topics/documentation.md#repo-inkeep--openknowledge) | [Local First](../topics/local-first.md#repo-inkeep--openknowledge) | [Search](../topics/search.md#repo-inkeep--openknowledge) | [Visualization](../topics/visualization.md#repo-inkeep--openknowledge) | [Agent Skills](../topics/agent-skills.md#repo-inkeep--openknowledge) | [MCP](../topics/mcp.md#repo-inkeep--openknowledge) | [AI Agents](../topics/ai-agents.md#repo-inkeep--openknowledge)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, CLI, Agent integration, API
+- **Ecosystems:** Claude Code, Codex, OpenCode, Pi
+- **Best for:** Writers maintaining a wiki in an existing folder of Markdown files; Teams preparing specifications with embedded HTML and interactive agent assistance
+- **Languages:** TypeScript
+- **License:** GPL-3.0-or-later
+- **Lifecycle:** Active
+- **GitHub stars:** 5,043
+
+**Key features**
+
+  - Opens existing Markdown folders, including Obsidian vaults.
+  - Combines visual editing with tabs, file navigation and search.
+  - Maps wiki links between pages in a graph.
 
 <a id="repo-iofficeai--aionui"></a>
 
@@ -2254,6 +2346,29 @@ A workspace for building, scheduling, and collaborating with AI agent teams, wit
   - Agent Builder for creating and configuring agent teammates
   - Agent Groups for parallel, task-oriented collaboration
   - Shared pages, projects, workspaces, and scheduled runs
+
+<a id="repo-marker-inc-korea--autorag"></a>
+
+## [AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)
+
+A local retrieval tool that searches documents, recordings and communication archives. It can supply ranked passages to another agent or use its own model-backed librarian to assemble an answer with citations.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-marker-inc-korea--autorag)
+- **Topics:** [Search](../topics/search.md#repo-marker-inc-korea--autorag) | [Local First](../topics/local-first.md#repo-marker-inc-korea--autorag) | [Document Processing](../topics/document-processing.md#repo-marker-inc-korea--autorag) | [Multimodal](../topics/multimodal.md#repo-marker-inc-korea--autorag) | [MCP](../topics/mcp.md#repo-marker-inc-korea--autorag) | [AI Agents](../topics/ai-agents.md#repo-marker-inc-korea--autorag) | [Local Models](../topics/local-models.md#repo-marker-inc-korea--autorag) | [Machine Learning](../topics/machine-learning.md#repo-marker-inc-korea--autorag)
+- **Kind:** Application
+- **Interfaces:** CLI, TUI, Agent integration, SDK, API
+- **Ecosystems:** Pi, Hermes Agent, Ollama, Claude Code
+- **Best for:** Tracing decisions across local project files, mail and team conversations; Giving an existing agent access to indexed material beyond a code repository
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 6,420
+
+**Key features**
+
+  - Combines sparse and vector retrieval with reranking and text search
+  - Groups duplicate files and distinguishes revisions when selecting evidence
+  - Locates passages by page and audio or video segments by timestamp
 
 <a id="repo-mastra-ai--mastra"></a>
 

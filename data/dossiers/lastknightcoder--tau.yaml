@@ -1,0 +1,79 @@
+schema_version: 3
+repository_id: github:LastKnightCoder/tau
+research:
+  state: complete
+  source_commit: eba1d159edd45497cbeec387aba4cdbffcf5531f
+  bundle_collected_at: 2026-12-21T15:15:28.186Z
+  researched_at: 2026-12-21T15:19:46.363Z
+  confidence: medium
+classification:
+  primary_category: productivity-and-content
+  topics:
+    - local-first
+    - visualization
+    - cross-device
+    - task-planning
+    - realtime-collaboration
+    - learning
+    - mcp
+    - agent-skills
+  ecosystems: [pi]
+project:
+  name: Tau
+  kind: application
+  summary: >-
+    A personal workspace that connects reading highlights, Markdown notes and tasks in a local library, with whiteboards and a graph for exploring relationships.
+  best_for:
+    - Readers turning source material into articles and flashcards
+    - People planning daily work alongside their notes
+key_features:
+  - Capture highlights with source references from web pages, PDFs and ebooks
+  - Edit Markdown in place and embed notes in whiteboard presentations
+  - Display the same records as a calendar, board, table or timeline
+  - Replay changes to the knowledge graph and schedule flashcard reviews
+  - Connect external MCP tools to an assistant that can edit notes and plan tasks
+usage:
+  interfaces:
+    - desktop
+    - mobile
+    - sdk
+    - agent-integration
+  installation:
+    - Download the macOS or Windows installer or the Android app
+    - Build from source with Node.js and pnpm
+  setup: low
+technology:
+  languages:
+    - TypeScript
+  notable_components:
+    - Electron
+    - React
+    - SQLite
+    - Tauri
+    - Pi coding-agent SDK (desktop)
+license:
+  spdx: PolyForm-Noncommercial-1.0.0
+  name: PolyForm Noncommercial License 1.0.0
+  notes: The core requires separate permission for commercial use. The plugin and UI SDK packages use MIT; individual plugins have their own terms.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v0.20.0
+  latest_release_at: "2025-12-03"
+strengths:
+  - Writing and review work offline without registration
+  - Existing Markdown files open directly and notes can be exported as Markdown
+caveats:
+  - AI features require a separately configured model service
+  - v0.20.0 is the latest main app release confirmed by the REST listing. Atom shows v0.65.1, but the release lookup for that tag returned 404.
+  - GitHub designates sdk-v0.66.0 as latest, but SDK and mobile tags are separate. The desktop package declares 0.78.0.
+sources:
+  - https://raw.githubusercontent.com/LastKnightCoder/tau/eba1d159edd45497cbeec387aba4cdbffcf5531f/README.md
+  - https://raw.githubusercontent.com/LastKnightCoder/tau/eba1d159edd45497cbeec387aba4cdbffcf5531f/LICENSE
+  - https://raw.githubusercontent.com/LastKnightCoder/tau/eba1d159edd45497cbeec387aba4cdbffcf5531f/package.json
+  - https://raw.githubusercontent.com/LastKnightCoder/tau/eba1d159edd45497cbeec387aba4cdbffcf5531f/apps/desktop/package.json
+  - https://github.com/LastKnightCoder/tau/releases.atom
+  - https://api.github.com/repos/LastKnightCoder/tau/releases/tags/v0.65.1
+  - https://api.github.com/repos/LastKnightCoder/tau/releases/latest
+  - https://api.github.com/repos/LastKnightCoder/tau/releases?per_page=6
+  - https://github.com/LastKnightCoder/tau/releases/tag/v0.20.0

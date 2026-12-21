@@ -2,22 +2,23 @@
 
 # Multi Provider
 
-[Back to the main catalog](../README.md) | **64 repositories**
+[Back to the main catalog](../README.md) | **74 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (7)
 - [Agent Workspaces](../categories/agent-workspaces.md) (12)
-- [AI Assistants](../categories/ai-assistants.md) (10)
+- [AI Assistants](../categories/ai-assistants.md) (11)
 - [Automation and Tools](../categories/automation-and-tools.md) (3)
 - [Coding Agents](../categories/coding-agents.md) (11)
-- [Context and Memory](../categories/context-and-memory.md) (4)
-- [Developer Tooling](../categories/developer-tooling.md) (1)
+- [Context and Memory](../categories/context-and-memory.md) (6)
+- [Developer Tooling](../categories/developer-tooling.md) (2)
 - [Document and Media](../categories/document-and-media.md) (1)
 - [Frontend and UI](../categories/frontend-and-ui.md) (1)
+- [Learning and Reference](../categories/learning-and-reference.md) (3)
 - [LLM Observability](../categories/llm-observability.md) (2)
 - [Model Access](../categories/model-access.md) (9)
-- [Productivity and Content](../categories/productivity-and-content.md) (1)
+- [Productivity and Content](../categories/productivity-and-content.md) (4)
 - [Security and Safety](../categories/security-and-safety.md) (2)
 
 <a id="repo-0xtbug--zero-limit"></a>
@@ -227,6 +228,29 @@ A cross-platform terminal coding agent that combines model-provider access, code
   - Exposes LSP diagnostics, navigation, rename, code actions, and raw requests to the agent
   - Drives Debug Adapter Protocol sessions for breakpoints, stepping, stacks, variables, and evaluation
 
+<a id="repo-caudal-labs--caudalflow"></a>
+
+## [CaudalFlow](https://github.com/caudal-labs/caudalflow)
+
+A browser workspace for exploring a question through several AI chats and asking a model to combine selected threads into a new answer.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-caudal-labs--caudalflow)
+- **Topics:** [Chat UI](../topics/chat-ui.md#repo-caudal-labs--caudalflow) | [Visualization](../topics/visualization.md#repo-caudal-labs--caudalflow) | [Context Engineering](../topics/context-engineering.md#repo-caudal-labs--caudalflow) | [Tool Use](../topics/tool-use.md#repo-caudal-labs--caudalflow) | [Multi Provider](../topics/multi-provider.md#repo-caudal-labs--caudalflow) | [Local Models](../topics/local-models.md#repo-caudal-labs--caudalflow) | [Self Hosted](../topics/self-hosted.md#repo-caudal-labs--caudalflow)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** Vercel AI SDK
+- **Best for:** Comparing competing explanations without losing the original discussion; Organizing follow-up questions across separate research projects
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 40
+
+**Key features**
+
+  - Start a branch from a passage or an entire reply with inherited context.
+  - Give a merge node a question to answer using several parent conversations.
+  - Ask the sidebar assistant to create, connect or revise nodes.
+
 <a id="repo-chatboxai--chatbox"></a>
 
 ## [Chatbox Community Edition](https://github.com/chatboxai/chatbox)
@@ -295,6 +319,29 @@ A self-hosted AI gateway, dashboard, and command-line tool that routes compatibl
   - OpenAI-compatible APIs with provider-format translation and streaming support
   - Automatic and user-defined model combos with multiple routing and fallback strategies
   - Provider, account, quota, health, and cost management from a dashboard and CLI
+
+<a id="repo-chenxiachan--thoughtdag"></a>
+
+## [ThoughtDAG](https://github.com/chenxiachan/thoughtdag)
+
+A visual context editor for AI conversations and local agent sessions. Users connect earlier exchanges into a graph and inspect which material will reach the model before sending the next question.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-chenxiachan--thoughtdag)
+- **Topics:** [Context Engineering](../topics/context-engineering.md#repo-chenxiachan--thoughtdag) | [Agent Memory](../topics/agent-memory.md#repo-chenxiachan--thoughtdag) | [Visualization](../topics/visualization.md#repo-chenxiachan--thoughtdag) | [Chat UI](../topics/chat-ui.md#repo-chenxiachan--thoughtdag) | [MCP](../topics/mcp.md#repo-chenxiachan--thoughtdag) | [Local First](../topics/local-first.md#repo-chenxiachan--thoughtdag) | [Local Models](../topics/local-models.md#repo-chenxiachan--thoughtdag) | [Multi Provider](../topics/multi-provider.md#repo-chenxiachan--thoughtdag)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, CLI, Agent integration
+- **Ecosystems:** Claude Code, Codex, Pi, Ollama, Vercel AI SDK
+- **Best for:** Reusing selected parts of earlier agent sessions in new questions; Testing how different conversation histories affect a response
+- **Languages:** TypeScript, JavaScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 863
+
+**Key features**
+
+  - Exclude a branch from a request without deleting its nodes.
+  - Start a question from a passage in a PDF, web page or previous answer.
+  - Explore local Claude Code, Codex, Pi and DeepSeek Harness sessions as graphs.
 
 <a id="repo-cline--cline"></a>
 
@@ -387,6 +434,29 @@ An editor extension that turns selected workspace files into structured Markdown
   - Context selection for workspace files and selected web documents
   - Prompt types for file edits, questions, cursor completions, and relevant-file discovery
   - Browser extension that fills prompts into supported web-chat interfaces
+
+<a id="repo-codexu--note-gen"></a>
+
+## [NoteGen](https://github.com/codexu/note-gen)
+
+A local Markdown notebook that collects text, recordings, links and screenshots and can use AI to turn selected items into an editable draft.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-codexu--note-gen)
+- **Topics:** [Local First](../topics/local-first.md#repo-codexu--note-gen) | [Cross Device](../topics/cross-device.md#repo-codexu--note-gen) | [Search](../topics/search.md#repo-codexu--note-gen) | [Chat UI](../topics/chat-ui.md#repo-codexu--note-gen) | [LLMs](../topics/llms.md#repo-codexu--note-gen) | [Multi Provider](../topics/multi-provider.md#repo-codexu--note-gen) | [MCP](../topics/mcp.md#repo-codexu--note-gen) | [Agent Skills](../topics/agent-skills.md#repo-codexu--note-gen) | [Visualization](../topics/visualization.md#repo-codexu--note-gen)
+- **Kind:** Application
+- **Interfaces:** Desktop, Mobile
+- **Ecosystems:** None established
+- **Best for:** Turning meeting fragments into minutes or a week's reading into a report; Writers who want to keep their files usable in other Markdown editors
+- **Languages:** TypeScript, Rust
+- **License:** GPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 13,154
+
+**Key features**
+
+  - Filter captures by type, date or tag before drafting from a template
+  - Switch between visual and source editing and review file history
+  - Build topic pages with citations back to the original material using LLM Wiki
 
 <a id="repo-composiohq--composio"></a>
 
@@ -526,6 +596,52 @@ A self-hosted, cross-device control surface for running, monitoring, and coordin
   - Parallel agent execution with live terminal attachment and follow-up prompts
   - Desktop, mobile, web, and CLI clients connected to a local daemon
 
+<a id="repo-hhyqhh--inno-agent"></a>
+
+## [Inno Agent](https://github.com/hhyqhh/inno-agent)
+
+A personal tutor built on the Pi SDK that uses a learner profile, a study wiki and previous conversations to tailor explanations, exercises and review reminders.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-hhyqhh--inno-agent)
+- **Topics:** [Learning](../topics/learning.md#repo-hhyqhh--inno-agent) | [AI Agents](../topics/ai-agents.md#repo-hhyqhh--inno-agent) | [Agent Memory](../topics/agent-memory.md#repo-hhyqhh--inno-agent) | [Agent Skills](../topics/agent-skills.md#repo-hhyqhh--inno-agent) | [Chat UI](../topics/chat-ui.md#repo-hhyqhh--inno-agent) | [Document Processing](../topics/document-processing.md#repo-hhyqhh--inno-agent) | [Search](../topics/search.md#repo-hhyqhh--inno-agent) | [Multi Provider](../topics/multi-provider.md#repo-hhyqhh--inno-agent) | [Local Models](../topics/local-models.md#repo-hhyqhh--inno-agent) | [Computer Use](../topics/computer-use.md#repo-hhyqhh--inno-agent) | [Self Hosted](../topics/self-hosted.md#repo-hhyqhh--inno-agent)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, TUI, CLI, API
+- **Ecosystems:** Pi
+- **Best for:** Independent learners returning to a subject across multiple sessions; Practicing terminal exercises with feedback based on recorded runs
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 1,767
+
+**Key features**
+
+  - Learners can inspect and correct recorded goals and misconceptions.
+  - Wiki search combines keyword matches with links in a knowledge graph.
+  - A full-text index retrieves relevant passages from earlier conversations.
+
+<a id="repo-hindsightai--hindsight"></a>
+
+## [Hindsight](https://github.com/hindsightai/hindsight)
+
+A memory service that extracts facts from agent interactions, retrieves them across sessions and maintains evidence-linked observations for each memory bank.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-hindsightai--hindsight)
+- **Topics:** [Agent Memory](../topics/agent-memory.md#repo-hindsightai--hindsight) | [AI Agents](../topics/ai-agents.md#repo-hindsightai--hindsight) | [Context Engineering](../topics/context-engineering.md#repo-hindsightai--hindsight) | [Search](../topics/search.md#repo-hindsightai--hindsight) | [MCP](../topics/mcp.md#repo-hindsightai--hindsight) | [Coding Agents](../topics/coding-agents.md#repo-hindsightai--hindsight) | [Multi Provider](../topics/multi-provider.md#repo-hindsightai--hindsight) | [Local Models](../topics/local-models.md#repo-hindsightai--hindsight) | [Self Hosted](../topics/self-hosted.md#repo-hindsightai--hindsight)
+- **Kind:** Service
+- **Interfaces:** API, SDK, Agent integration, CLI, Web
+- **Ecosystems:** Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, Cline, Pi, LangChain, LangGraph, Vercel AI SDK, Ollama, OpenClaw, Hermes Agent
+- **Best for:** Developers personalizing a chatbot from a user's past interactions; Coding agents that need project history when starting a session
+- **Languages:** Python, TypeScript, Rust
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 75,602
+
+**Key features**
+
+  - Organizes facts and agent experiences into banks for users, agents or projects.
+  - Reranks results from keyword, vector, graph and time-based searches to fit a token budget.
+  - Updates observations as supporting evidence changes and keeps the source excerpts.
+
 <a id="repo-hkuds--nanobot"></a>
 
 ## [nanobot](https://github.com/HKUDS/nanobot)
@@ -641,6 +757,29 @@ A self-hosted research-notebook application for organizing multimodal sources, s
   - Ingestion of PDFs, videos, audio, web pages, and office documents
   - Full-text and vector search across stored content
 
+<a id="repo-lhz56--bento"></a>
+
+## [Bento](https://github.com/lhz56/bento)
+
+A programming tutor that pairs runnable lessons with visual tours of repositories and prediction exercises based on real code changes.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-lhz56--bento)
+- **Topics:** [Learning](../topics/learning.md#repo-lhz56--bento) | [Tutorials](../topics/tutorials.md#repo-lhz56--bento) | [Visualization](../topics/visualization.md#repo-lhz56--bento) | [Code Review](../topics/code-review.md#repo-lhz56--bento) | [Git](../topics/git.md#repo-lhz56--bento) | [GitHub](../topics/github.md#repo-lhz56--bento) | [Pull Requests](../topics/pull-requests.md#repo-lhz56--bento) | [Multi Provider](../topics/multi-provider.md#repo-lhz56--bento) | [Local Models](../topics/local-models.md#repo-lhz56--bento) | [MCP](../topics/mcp.md#repo-lhz56--bento) | [Open Source](../topics/open-source.md#repo-lhz56--bento)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, Agent integration
+- **Ecosystems:** Claude Code, Codex, Gemini CLI, GitHub Copilot
+- **Best for:** Learners tracing a request through an unfamiliar codebase; Developers checking their understanding of agent-written edits
+- **Languages:** JavaScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 385
+
+**Key features**
+
+  - Map files and imports into application layers
+  - Compare both sides of a pull request and predict the effect of a change
+  - Match requests to lines in a local patch and revisit edits since a saved review
+
 <a id="repo-librechat-ai--librechat"></a>
 
 ## [LibreChat](https://github.com/LibreChat-AI/LibreChat)
@@ -732,6 +871,29 @@ A self-hosted environment for running cloud coding agents and evaluating their w
   - Run coding agents on a self-managed server
   - Choose among model providers and agent implementations
   - Inspect changes and files while evaluating agent work
+
+<a id="repo-masscodeio--masscode"></a>
+
+## [massCode](https://github.com/massCodeIO/massCode)
+
+A desktop workspace for organizing code snippets, linked notes and API requests as local Markdown files. Developers can run request collections, sketch diagrams and share selected workflows with coding agents.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-masscodeio--masscode)
+- **Topics:** [Developer Productivity](../topics/developer-productivity.md#repo-masscodeio--masscode) | [API Development](../topics/api-development.md#repo-masscodeio--masscode) | [Testing](../topics/testing.md#repo-masscodeio--masscode) | [Local First](../topics/local-first.md#repo-masscodeio--masscode) | [Search](../topics/search.md#repo-masscodeio--masscode) | [Documentation](../topics/documentation.md#repo-masscodeio--masscode) | [Visualization](../topics/visualization.md#repo-masscodeio--masscode) | [MCP](../topics/mcp.md#repo-masscodeio--masscode) | [Local Models](../topics/local-models.md#repo-masscodeio--masscode) | [Multi Provider](../topics/multi-provider.md#repo-masscodeio--masscode)
+- **Kind:** Application
+- **Interfaces:** Desktop, CLI, API, Agent integration
+- **Ecosystems:** Ollama
+- **Best for:** Keeping reusable code and runnable API examples beside project notes; Maintaining a developer reference vault that can be tracked in Git
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 7,136
+
+**Key features**
+
+  - Organizes multi-part snippets with folders and tags and offers a system-wide picker
+  - Links notes to snippets and requests and displays note relationships as a graph
+  - Tests HTTP and GraphQL responses with assertions and JavaScript checks
 
 <a id="repo-mastra-ai--mastra"></a>
 
@@ -1354,6 +1516,52 @@ A Rust terminal coding agent that combines an interactive TUI, one-shot commands
   - One-shot prompts for scripts, piped input, commit messages, and command suggestions
   - Zsh plugin with colon-prefixed agent, conversation, commit, and suggestion commands
 
+<a id="repo-thu-maic--openmaic"></a>
+
+## [OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)
+
+OpenMAIC builds interactive lessons from a topic or document. Learners can discuss the material with simulated teachers and classmates, answer quizzes and work through projects.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-thu-maic--openmaic)
+- **Topics:** [Learning](../topics/learning.md#repo-thu-maic--openmaic) | [Multi Agent](../topics/multi-agent.md#repo-thu-maic--openmaic) | [Generative UI](../topics/generative-ui.md#repo-thu-maic--openmaic) | [Document Processing](../topics/document-processing.md#repo-thu-maic--openmaic) | [Speech to Text](../topics/speech-to-text.md#repo-thu-maic--openmaic) | [Multi Provider](../topics/multi-provider.md#repo-thu-maic--openmaic) | [Local Models](../topics/local-models.md#repo-thu-maic--openmaic) | [Self Hosted](../topics/self-hosted.md#repo-thu-maic--openmaic)
+- **Kind:** Application
+- **Interfaces:** Web, Agent integration, SDK, API
+- **Ecosystems:** Pi, OpenClaw, Ollama, Vercel AI SDK
+- **Best for:** Learners turning reading material into guided practice; Educators preparing interactive lessons and editable slide decks
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 48,415
+
+**Key features**
+
+  - Generates slides, quizzes and interactive simulations from source material
+  - Combines spoken explanations, whiteboard demonstrations and classroom discussion
+  - Provides guided project work with a tutor and explanation boards
+
+<a id="repo-tianma-if--edgeever"></a>
+
+## [EdgeEver](https://github.com/tianma-if/edgeever)
+
+EdgeEver is a self-hosted notebook that syncs written notes, tables and visual boards across devices. Users can clip web content and grant agents access to selected notebooks.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-tianma-if--edgeever)
+- **Topics:** [Cross Device](../topics/cross-device.md#repo-tianma-if--edgeever) | [Local First](../topics/local-first.md#repo-tianma-if--edgeever) | [Self Hosted](../topics/self-hosted.md#repo-tianma-if--edgeever) | [Search](../topics/search.md#repo-tianma-if--edgeever) | [Visualization](../topics/visualization.md#repo-tianma-if--edgeever) | [MCP](../topics/mcp.md#repo-tianma-if--edgeever) | [Agent Protocols](../topics/agent-protocols.md#repo-tianma-if--edgeever) | [Speech to Text](../topics/speech-to-text.md#repo-tianma-if--edgeever) | [Multi Provider](../topics/multi-provider.md#repo-tianma-if--edgeever)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop, Mobile, Agent integration, API, SDK
+- **Ecosystems:** Codex, Claude Code, OpenCode, OpenClaw, Hermes Agent, Pi
+- **Best for:** People collecting research from websites and email alongside their own notes; Teams sharing selected material from a privately hosted workspace
+- **Languages:** TypeScript, Rust, Swift
+- **License:** AGPL-3.0
+- **Lifecycle:** Active
+- **GitHub stars:** 4,564
+
+**Key features**
+
+  - Switches between rich text and Markdown editing
+  - Stores diagrams, whiteboards and mind maps alongside text notes
+  - Clips articles, selections and page regions through a browser extension
+
 <a id="repo-tinyhumansai--openhuman"></a>
 
 ## [OpenHuman](https://github.com/tinyhumansai/openhuman)
@@ -1376,6 +1584,29 @@ An early-beta agent harness for desktop, terminal, headless, and embedded Rust u
   - Recalls relevant context from files, repositories, feeds, and apps through a configurable memory engine
   - Embeds a Rust agent runtime directly in an application without a separate daemon
   - Runs durable workflow graphs with cron, event, or manual triggers and approval steps
+
+<a id="repo-triliumnext--trilium"></a>
+
+## [Trilium Notes](https://github.com/TriliumNext/Trilium)
+
+A personal knowledge base that organizes notes in a tree while letting one note appear under multiple branches and in different collection views.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-triliumnext--trilium)
+- **Topics:** [Local First](../topics/local-first.md#repo-triliumnext--trilium) | [Search](../topics/search.md#repo-triliumnext--trilium) | [Cross Device](../topics/cross-device.md#repo-triliumnext--trilium) | [Visualization](../topics/visualization.md#repo-triliumnext--trilium) | [Self Hosted](../topics/self-hosted.md#repo-triliumnext--trilium) | [Automation](../topics/automation.md#repo-triliumnext--trilium) | [MCP](../topics/mcp.md#repo-triliumnext--trilium) | [Local Models](../topics/local-models.md#repo-triliumnext--trilium) | [Multi Provider](../topics/multi-provider.md#repo-triliumnext--trilium) | [Open Source](../topics/open-source.md#repo-triliumnext--trilium)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, Mobile, API, Agent integration
+- **Ecosystems:** Ollama, Claude Code, Codex, GitHub Copilot
+- **Best for:** Maintaining a research notebook with overlapping subjects and projects
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-or-later
+- **Lifecycle:** Active
+- **GitHub stars:** 39,583
+
+**Key features**
+
+  - Search full text and query notes by custom attributes
+  - Keep code, spreadsheets, diagrams and handwritten notes in the same tree
+  - View collections as calendars, Kanban boards, maps or presentations
 
 <a id="repo-ultraworkers--claw-code"></a>
 

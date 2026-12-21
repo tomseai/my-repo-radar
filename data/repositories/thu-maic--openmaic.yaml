@@ -1,0 +1,87 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-21T15:18:02.532Z
+  classification:
+    primary_category: learning-and-reference
+    state: confirmed
+    topics:
+      - learning
+      - multi-agent
+      - generative-ui
+      - document-processing
+      - speech-to-text
+      - multi-provider
+      - local-models
+      - self-hosted
+    technologies:
+      - typescript
+      - react
+      - nextjs
+      - nodejs
+      - postgres
+      - docker
+    use_cases:
+      - learn-and-reference
+      - build-ai-products
+  summary:
+    one_line: OpenMAIC builds interactive lessons from a topic or document. Learners can discuss the material with simulated teachers and classmates, answer quizzes and work through projects.
+    why_useful: Learners can move from a presentation to discussion and practice in the same classroom.
+  evidence:
+    - claim: OpenMAIC builds interactive lessons from a topic or document. Learners can discuss the material with simulated teachers and classmates, answer quizzes and work through projects.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/THU-MAIC/OpenMAIC/825823c1036d6f7eb5b2570167ff605021d48c68/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: Learners can move from a presentation to discussion and practice in the same classroom.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/THU-MAIC/OpenMAIC/825823c1036d6f7eb5b2570167ff605021d48c68/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: OpenMAIC release v1.7.0 (2026-12-18).
+      source_type: release
+      url: https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.7.0
+      checked_at: 2026-12-21
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:THU-MAIC/OpenMAIC
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2026-03-11T10:13:16Z
+    default_branch: main
+    description: Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click
+    disabled: false
+    fetched_at: 2026-12-21T15:14:26.253Z
+    fork: false
+    forks: 7418
+    homepage: null
+    latest_release: null
+    license_spdx: MIT
+    open_issues: 65
+    primary_language: TypeScript
+    pushed_at: 2026-12-21T15:08:41Z
+    stars: 48415
+    topics: []
+    updated_at: 2026-12-21T15:09:35Z
+  sources:
+    - observed_at: 2026-12-21T13:18:23Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: R_kgDORkIb9w
+  host: github.com
+  name: OpenMAIC
+  owner: THU-MAIC
+  url: https://github.com/THU-MAIC/OpenMAIC
+version: 1

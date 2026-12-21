@@ -1,0 +1,90 @@
+schema_version: 3
+repository_id: github:hindsightai/hindsight
+research:
+  state: complete
+  source_commit: 58bdaee9d5329fae485a8af288f841d41f5d7146
+  bundle_collected_at: 2026-12-21T15:15:24.240Z
+  researched_at: 2026-12-21T15:16:53.676Z
+  confidence: high
+classification:
+  primary_category: context-and-memory
+  topics:
+    - agent-memory
+    - ai-agents
+    - context-engineering
+    - search
+    - mcp
+    - coding-agents
+    - multi-provider
+    - local-models
+    - self-hosted
+  ecosystems:
+    - claude-code
+    - codex
+    - cursor
+    - github-copilot
+    - opencode
+    - cline
+    - pi
+    - langchain
+    - langgraph
+    - vercel-ai-sdk
+    - ollama
+    - openclaw
+    - hermes-agent
+project:
+  name: Hindsight
+  kind: service
+  summary: >-
+    A memory service that extracts facts from agent interactions, retrieves them
+    across sessions and maintains evidence-linked observations for each memory bank.
+  best_for:
+    - Developers personalizing a chatbot from a user's past interactions
+    - Coding agents that need project history when starting a session
+key_features:
+  - Organizes facts and agent experiences into banks for users, agents or projects.
+  - Reranks results from keyword, vector, graph and time-based searches to fit a token budget.
+  - Updates observations as supporting evidence changes and keeps the source excerpts.
+  - Refreshes answers to recurring questions in the background and exports pages as Markdown.
+  - Exposes storage, retrieval and synthesis tools through a separate MCP endpoint per bank.
+usage:
+  interfaces: [api, sdk, agent-integration, cli, web]
+  installation:
+    - Docker image or Kubernetes Helm chart
+    - Python server package or embedded runtime
+    - Managed Hindsight Cloud
+  setup: moderate
+technology:
+  languages: [Python, TypeScript, Rust]
+  notable_components:
+    - FastAPI
+    - PostgreSQL with pgvector
+    - Next.js
+license:
+  spdx: MIT
+  name: MIT License
+  notes: >-
+    The repository and API use MIT. The control plane package declares ISC,
+    and the optional hs-decide-1-flash model uses Apache-2.0.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v1.3.3
+  latest_release_at: "2026-12-18"
+strengths:
+  - Applications can choose automatic memory capture through client wrappers or explicit API calls.
+  - Reading a precomputed answer avoids a fresh model call at session startup.
+caveats:
+  - Fact extraction uses an LLM, so self-hosting also requires a local or hosted model provider.
+  - Secret and personal data filtering is opt-in for each bank.
+  - Newer Hermes and coding-agent tags in the feed version integrations separately from the main service.
+sources:
+  - https://raw.githubusercontent.com/hindsightai/hindsight/58bdaee9d5329fae485a8af288f841d41f5d7146/README.md
+  - https://raw.githubusercontent.com/hindsightai/hindsight/58bdaee9d5329fae485a8af288f841d41f5d7146/LICENSE
+  - https://raw.githubusercontent.com/hindsightai/hindsight/58bdaee9d5329fae485a8af288f841d41f5d7146/hindsight-api-slim/pyproject.toml
+  - https://raw.githubusercontent.com/hindsightai/hindsight/58bdaee9d5329fae485a8af288f841d41f5d7146/hindsight-control-plane/package.json
+  - https://raw.githubusercontent.com/hindsightai/hindsight/58bdaee9d5329fae485a8af288f841d41f5d7146/hindsight-cli/Cargo.toml
+  - https://github.com/hindsightai/hindsight/releases.atom
+  - https://github.com/hindsightai/hindsight/tree/58bdaee9d5329fae485a8af288f841d41f5d7146/hindsight-integrations/hermes
+  - https://github.com/hindsightai/hindsight/tree/58bdaee9d5329fae485a8af288f841d41f5d7146/hindsight-integrations/openclaw
+  - https://github.com/hindsightai/hindsight/releases/tag/v1.3.3

@@ -1,0 +1,101 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-21T15:17:19.442Z
+  classification:
+    primary_category: developer-tooling
+    state: confirmed
+    topics:
+      - databases
+      - visualization
+      - code-generation
+      - backend-development
+      - self-hosted
+    technologies:
+      - javascript
+      - react
+      - docker
+    use_cases:
+      - improve-developer-workflow
+      - build-backend-services
+  summary:
+    one_line: A browser editor for modeling relational schemas as entity-relationship diagrams, importing existing structures and generating SQL and migrations.
+    why_useful: The hosted editor supports modeling without an account
+  evidence:
+    - claim: A browser editor for modeling relational schemas as entity-relationship diagrams, importing existing structures and generating SQL and migrations.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/drawdb-io/drawdb/a72a92dfa6bf6d0a732d05a3d70eeb83fb19b7ef/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: The hosted editor supports modeling without an account
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/drawdb-io/drawdb/a72a92dfa6bf6d0a732d05a3d70eeb83fb19b7ef/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: drawDB release v1.9.0 (2026-11-01).
+      source_type: release
+      url: https://github.com/drawdb-io/drawdb/releases/tag/v1.9.0
+      checked_at: 2026-12-21
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:drawdb-io/drawdb
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2023-07-16T17:09:20Z
+    default_branch: main
+    description: Free, simple, and intuitive online database diagram editor and SQL generator.
+    disabled: false
+    fetched_at: 2026-12-21T15:14:26.253Z
+    fork: false
+    forks: 3403
+    homepage: https://drawdb.app
+    latest_release: null
+    license_spdx: AGPL-3.0
+    open_issues: 286
+    primary_language: JavaScript
+    pushed_at: 2026-12-19T21:08:22Z
+    stars: 40523
+    topics:
+      - database
+      - database-design
+      - database-diagram
+      - database-schema
+      - dbml
+      - diagram-editor
+      - editor
+      - er-diagram
+      - erd
+      - erdiagram
+      - indexeddb
+      - mariadb
+      - mcp
+      - oracle-database
+      - oracle-db
+      - postgresql
+      - schema-design
+      - sql
+      - sql-server
+      - sqlite
+    updated_at: 2026-12-21T14:18:04Z
+  sources:
+    - observed_at: 2026-12-21T14:18:03Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: R_kgDOJ8NLww
+  host: github.com
+  name: drawdb
+  owner: drawdb-io
+  url: https://github.com/drawdb-io/drawdb
+version: 1

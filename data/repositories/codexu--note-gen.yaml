@@ -1,0 +1,102 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-21T15:16:39.761Z
+  classification:
+    primary_category: productivity-and-content
+    state: confirmed
+    topics:
+      - local-first
+      - cross-device
+      - search
+      - chat-ui
+      - llms
+      - multi-provider
+      - mcp
+      - agent-skills
+      - visualization
+    technologies:
+      - typescript
+      - rust
+      - nextjs
+      - react
+      - sqlite
+    use_cases:
+      - run-personal-or-team-tools
+  summary:
+    one_line: A local Markdown notebook that collects text, recordings, links and screenshots and can use AI to turn selected items into an editable draft.
+    why_useful: Plain Markdown files can move between editors without an export step
+  evidence:
+    - claim: A local Markdown notebook that collects text, recordings, links and screenshots and can use AI to turn selected items into an editable draft.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/codexu/note-gen/225cd0bd3cdf9d09721c1fbdf43de5a0b5a9af2a/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: Plain Markdown files can move between editors without an export step
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/codexu/note-gen/225cd0bd3cdf9d09721c1fbdf43de5a0b5a9af2a/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: NoteGen release note-gen-v0.41.0 (2026-12-14).
+      source_type: release
+      url: https://github.com/codexu/note-gen/releases/tag/note-gen-v0.41.0
+      checked_at: 2026-12-21
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:codexu/note-gen
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2024-08-06T05:20:16Z
+    default_branch: dev
+    description: Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI.
+    disabled: false
+    fetched_at: 2026-12-21T15:14:26.253Z
+    fork: false
+    forks: 1003
+    homepage: https://notegen.top
+    latest_release: null
+    license_spdx: GPL-3.0
+    open_issues: 90
+    primary_language: TypeScript
+    pushed_at: 2026-12-21T07:48:28Z
+    stars: 13154
+    topics:
+      - agent
+      - ai-notes
+      - knowledge-base
+      - knowledge-management
+      - llm
+      - local-first
+      - markdown
+      - markdown-editor
+      - mcp
+      - nextjs
+      - note-taking
+      - open-source
+      - personal-knowledge-management
+      - rag
+      - tauri
+      - webdav
+    updated_at: 2026-12-21T13:44:39Z
+  sources:
+    - observed_at: 2026-12-21T13:44:39Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: R_kgDOMfzuXw
+  host: github.com
+  name: note-gen
+  owner: codexu
+  url: https://github.com/codexu/note-gen
+version: 1

@@ -2,14 +2,14 @@
 
 # GitHub
 
-[Back to the main catalog](../README.md) | **10 repositories**
+[Back to the main catalog](../README.md) | **12 repositories**
 
 ## Primary categories represented
 
 - [Agent Workflows](../categories/agent-workflows.md) (4)
 - [Coding Agents](../categories/coding-agents.md) (2)
-- [Developer Tooling](../categories/developer-tooling.md) (2)
-- [Learning and Reference](../categories/learning-and-reference.md) (1)
+- [Developer Tooling](../categories/developer-tooling.md) (3)
+- [Learning and Reference](../categories/learning-and-reference.md) (2)
 - [Security and Safety](../categories/security-and-safety.md) (1)
 
 <a id="repo-addyosmani--factory"></a>
@@ -173,6 +173,29 @@ An Agent Skill that inspects a repository's code, workflows, documentation, and 
   - Mines recent pull-request review comments for repeated team conventions
   - Generates or audits AGENTS.md and GitHub Copilot instructions without overwriting files
 
+<a id="repo-lhz56--bento"></a>
+
+## [Bento](https://github.com/lhz56/bento)
+
+A programming tutor that pairs runnable lessons with visual tours of repositories and prediction exercises based on real code changes.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-lhz56--bento)
+- **Topics:** [Learning](../topics/learning.md#repo-lhz56--bento) | [Tutorials](../topics/tutorials.md#repo-lhz56--bento) | [Visualization](../topics/visualization.md#repo-lhz56--bento) | [Code Review](../topics/code-review.md#repo-lhz56--bento) | [Git](../topics/git.md#repo-lhz56--bento) | [GitHub](../topics/github.md#repo-lhz56--bento) | [Pull Requests](../topics/pull-requests.md#repo-lhz56--bento) | [Multi Provider](../topics/multi-provider.md#repo-lhz56--bento) | [Local Models](../topics/local-models.md#repo-lhz56--bento) | [MCP](../topics/mcp.md#repo-lhz56--bento) | [Open Source](../topics/open-source.md#repo-lhz56--bento)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, Agent integration
+- **Ecosystems:** Claude Code, Codex, Gemini CLI, GitHub Copilot
+- **Best for:** Learners tracing a request through an unfamiliar codebase; Developers checking their understanding of agent-written edits
+- **Languages:** JavaScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 385
+
+**Key features**
+
+  - Map files and imports into application layers
+  - Compare both sides of a pull request and predict the effect of a change
+  - Match requests to lines in a local patch and revisit edits since a saved review
+
 <a id="repo-openai--codex-security"></a>
 
 ## [Codex Security](https://github.com/openai/codex-security)
@@ -241,3 +264,26 @@ A collection of reusable coding-agent skills for reviewing changes and managing 
   - Skills for filing and monitoring pull requests and addressing review findings
   - Full-send and full-stop workflows for completing changes with different merge boundaries
   - Multi-model review loops and a three-model council
+
+<a id="repo-wyeworks--accountable-review"></a>
+
+## [Accountable Review](https://github.com/wyeworks/accountable-review)
+
+A Claude Code and Codex plugin that turns a pull request into an HTML reading guide, grouping changes by behavior and tracing their effects into code outside the diff.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-wyeworks--accountable-review)
+- **Topics:** [Code Review](../topics/code-review.md#repo-wyeworks--accountable-review) | [Pull Requests](../topics/pull-requests.md#repo-wyeworks--accountable-review) | [Agent Skills](../topics/agent-skills.md#repo-wyeworks--accountable-review) | [Git](../topics/git.md#repo-wyeworks--accountable-review) | [GitHub](../topics/github.md#repo-wyeworks--accountable-review) | [Developer Productivity](../topics/developer-productivity.md#repo-wyeworks--accountable-review)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Reviewers following a change across several files and unchanged callers; Teams sharing a review agenda through GitHub Actions
+- **Languages:** HTML, Shell
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 44
+
+**Key features**
+
+  - Rank decision points and link claims to source files and line numbers
+  - Distinguish direct diff evidence from inference and unchanged code
+  - Use independent read-only agents to challenge findings at high effort

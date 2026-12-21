@@ -1,0 +1,78 @@
+schema_version: 3
+repository_id: github:netdata/netdata
+research:
+  state: complete
+  source_commit: 9e380907ba6ee898c99f101837ba11a6a02c650d
+  bundle_collected_at: 2026-12-21T15:15:39.435Z
+  researched_at: 2026-12-21T15:17:05.620Z
+  confidence: high
+classification:
+  primary_category: infrastructure-and-ops
+  topics:
+    - observability
+    - realtime
+    - visualization
+    - tracing
+    - devops
+    - self-hosted
+    - containers
+    - machine-learning
+    - mcp
+  ecosystems: []
+project:
+  name: Netdata
+  kind: application
+  summary: >-
+    A monitoring system that stores metrics and evaluates alerts on each host.
+    Operators can investigate anomalies in local dashboards or stream metrics
+    to parent nodes for a wider view.
+  best_for:
+    - Operations teams investigating changes across hosts, containers and services
+    - Monitoring sites where data needs to stay on local infrastructure
+key_features:
+  - Collects system metrics at one-second intervals and scores them for anomalies
+  - Accepts OpenTelemetry traces and monitors network devices over SNMP
+  - Builds dashboards from collected metrics and evaluates custom alert rules
+  - Provides an API for metric queries and an MCP server for assistant access
+usage:
+  interfaces:
+    - web
+    - api
+    - cli
+    - agent-integration
+  installation:
+    - Linux installer or platform packages
+    - Docker image
+    - Kubernetes deployment
+  setup: moderate
+technology:
+  languages: [Go, C, Rust]
+  notable_components:
+    - OpenTelemetry
+    - Netdata Parents
+    - Model Context Protocol
+license:
+  spdx: GPL-3.0-or-later
+  name: GNU General Public License v3.0 or later
+  notes: >-
+    Covers the Agent core. The bundled UI is proprietary under NCUL1 and
+    free to use with Netdata. Netdata Cloud is a separate proprietary offering.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v2.13.1
+  latest_release_at: "2026-12-17"
+strengths:
+  - Hosts can detect anomalies and trigger alerts without a cloud connection
+  - Parent nodes can aggregate metrics without a single central database
+caveats:
+  - Automated AI investigations and the AI SRE require Netdata Cloud
+  - Multi-host streaming requires configuring parent nodes and their senders
+sources:
+  - https://raw.githubusercontent.com/netdata/netdata/9e380907ba6ee898c99f101837ba11a6a02c650d/README.md
+  - https://raw.githubusercontent.com/netdata/netdata/9e380907ba6ee898c99f101837ba11a6a02c650d/LICENSE
+  - https://raw.githubusercontent.com/netdata/netdata/9e380907ba6ee898c99f101837ba11a6a02c650d/src/go/go.mod
+  - https://raw.githubusercontent.com/netdata/netdata/9e380907ba6ee898c99f101837ba11a6a02c650d/src/crates/Cargo.toml
+  - https://raw.githubusercontent.com/netdata/netdata/9e380907ba6ee898c99f101837ba11a6a02c650d/packaging/docker/Dockerfile
+  - https://github.com/netdata/netdata/releases.atom
+  - https://github.com/netdata/netdata/releases/tag/v2.13.1

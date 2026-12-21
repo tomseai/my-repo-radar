@@ -2,15 +2,16 @@
 
 # Task Planning
 
-[Back to the main catalog](../README.md) | **26 repositories**
+[Back to the main catalog](../README.md) | **30 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (1)
-- [Agent Workflows](../categories/agent-workflows.md) (16)
+- [Agent Workflows](../categories/agent-workflows.md) (17)
 - [Agent Workspaces](../categories/agent-workspaces.md) (6)
 - [Coding Agents](../categories/coding-agents.md) (1)
 - [Learning and Reference](../categories/learning-and-reference.md) (2)
+- [Productivity and Content](../categories/productivity-and-content.md) (3)
 
 <a id="repo-addyosmani--agent-engineer"></a>
 
@@ -426,6 +427,29 @@ An opinionated, extensible Python agent harness built on LangGraph that bundles 
   - Provides pluggable filesystem, shell, sandbox, and remote execution backends
   - Summarizes long conversations and offloads large tool results to files
 
+<a id="repo-lastknightcoder--tau"></a>
+
+## [Tau](https://github.com/LastKnightCoder/tau)
+
+A personal workspace that connects reading highlights, Markdown notes and tasks in a local library, with whiteboards and a graph for exploring relationships.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-lastknightcoder--tau)
+- **Topics:** [Local First](../topics/local-first.md#repo-lastknightcoder--tau) | [Visualization](../topics/visualization.md#repo-lastknightcoder--tau) | [Cross Device](../topics/cross-device.md#repo-lastknightcoder--tau) | [Task Planning](../topics/task-planning.md#repo-lastknightcoder--tau) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-lastknightcoder--tau) | [Learning](../topics/learning.md#repo-lastknightcoder--tau) | [MCP](../topics/mcp.md#repo-lastknightcoder--tau) | [Agent Skills](../topics/agent-skills.md#repo-lastknightcoder--tau)
+- **Kind:** Application
+- **Interfaces:** Desktop, Mobile, SDK, Agent integration
+- **Ecosystems:** Pi
+- **Best for:** Readers turning source material into articles and flashcards; People planning daily work alongside their notes
+- **Languages:** TypeScript
+- **License:** PolyForm-Noncommercial-1.0.0
+- **Lifecycle:** Active
+- **GitHub stars:** 251
+
+**Key features**
+
+  - Capture highlights with source references from web pages, PDFs and ebooks
+  - Edit Markdown in place and embed notes in whiteboard presentations
+  - Display the same records as a calendar, board, table or timeline
+
 <a id="repo-levi-qiao--longgraph-skill"></a>
 
 ## [longgraph](https://github.com/levi-qiao/longgraph-skill)
@@ -448,6 +472,29 @@ A portable Markdown skill and prompt library that compiles durable executor-supe
   - Stores the task queue and progress in a single-writer ledger outside chat history
   - Separates execution from clean-context supervision through a one-way directive edge
   - Compiles focused delivery, convergence, research, or custom graph runs
+
+<a id="repo-logseq--logseq"></a>
+
+## [Logseq](https://github.com/logseq/logseq)
+
+A graph-based workspace for organizing notes, annotating PDFs and managing tasks. Its database edition stores graphs locally and offers optional collaboration across devices.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-logseq--logseq)
+- **Topics:** [Local First](../topics/local-first.md#repo-logseq--logseq) | [Task Planning](../topics/task-planning.md#repo-logseq--logseq) | [Document Processing](../topics/document-processing.md#repo-logseq--logseq) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-logseq--logseq) | [Cross Device](../topics/cross-device.md#repo-logseq--logseq) | [MCP](../topics/mcp.md#repo-logseq--logseq) | [Search](../topics/search.md#repo-logseq--logseq) | [Open Source](../topics/open-source.md#repo-logseq--logseq)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, Mobile, CLI, SDK, API, Agent integration
+- **Ecosystems:** Codex
+- **Best for:** Researchers keeping reading notes and follow-up tasks together; Teams evaluating shared graphs on noncritical projects
+- **Languages:** Clojure, ClojureScript, OCaml
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 45,966
+
+**Key features**
+
+  - Organize and structure notes with support for Markdown and Org-mode in file workflows
+  - Annotate PDFs and track tasks alongside notes
+  - Query desktop graphs through the CLI using the same local database
 
 <a id="repo-mattpocock--skills"></a>
 
@@ -494,6 +541,52 @@ A collection of nine focused agent skills for planning and implementing changes,
   - Plans changes with an architecture decision record and a companion implementation plan
   - Reviews changes for defects and unnecessary complexity and maintains behavior-focused tests
   - Implements plans with independent review and can delegate work into an isolated Git worktree
+
+<a id="repo-michael-denyer--pstack-claude"></a>
+
+## [pstack](https://github.com/michael-denyer/pstack-claude)
+
+A port of the Cursor pstack skills that guides coding agents through planning, delegation, review and verification using tools specific to each host.
+
+- **Category:** [Agent Workflows](../categories/agent-workflows.md#repo-michael-denyer--pstack-claude)
+- **Topics:** [Agent Skills](../topics/agent-skills.md#repo-michael-denyer--pstack-claude) | [Coding Agents](../topics/coding-agents.md#repo-michael-denyer--pstack-claude) | [Task Planning](../topics/task-planning.md#repo-michael-denyer--pstack-claude) | [Multi Agent](../topics/multi-agent.md#repo-michael-denyer--pstack-claude) | [Code Review](../topics/code-review.md#repo-michael-denyer--pstack-claude) | [Debugging](../topics/debugging.md#repo-michael-denyer--pstack-claude) | [Formal Verification](../topics/formal-verification.md#repo-michael-denyer--pstack-claude)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI
+- **Ecosystems:** Claude Code, Codex, Pi, GitHub Copilot, OpenCode
+- **Best for:** Teams sharing development playbooks across different coding agents; Maintainers who want bug fixes accompanied by regression evidence
+- **Languages:** JavaScript, Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 5,771
+
+**Key features**
+
+  - Routes requests to task-specific playbooks through poteto-mode
+  - Guides delegates through reproducing a bug and checking the fix against the same case
+  - Creates reusable project skills for verifying selected invariants
+
+<a id="repo-nicobailon--visual-explainer"></a>
+
+## [Visual Explainer](https://github.com/nicobailon/visual-explainer)
+
+An agent skill that turns technical explanations, code changes and project plans into interactive HTML pages or slide decks for review in a browser.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-nicobailon--visual-explainer)
+- **Topics:** [Visualization](../topics/visualization.md#repo-nicobailon--visual-explainer) | [Agent Skills](../topics/agent-skills.md#repo-nicobailon--visual-explainer) | [Code Review](../topics/code-review.md#repo-nicobailon--visual-explainer) | [Task Planning](../topics/task-planning.md#repo-nicobailon--visual-explainer) | [Documentation](../topics/documentation.md#repo-nicobailon--visual-explainer) | [MCP](../topics/mcp.md#repo-nicobailon--visual-explainer)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI
+- **Ecosystems:** Claude Code, Pi, Codex, OpenCode, Cursor, OpenClaw, GitHub Copilot
+- **Best for:** Developers walking teammates through an architecture change; Reviewers comparing implementation options and recording decisions
+- **Languages:** JavaScript, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 11,857
+
+**Key features**
+
+  - Draws state transitions from code and highlights unreachable paths
+  - Compares a proposed plan with the codebase and presents fixes for review
+  - Presents diffs and project recaps as scrolling pages or slides
 
 <a id="repo-obra--superpowers"></a>
 

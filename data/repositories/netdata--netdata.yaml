@@ -1,0 +1,105 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-21T15:17:05.620Z
+  classification:
+    primary_category: infrastructure-and-ops
+    state: confirmed
+    topics:
+      - observability
+      - realtime
+      - visualization
+      - tracing
+      - devops
+      - self-hosted
+      - containers
+      - machine-learning
+      - mcp
+    technologies:
+      - go
+      - rust
+      - docker
+      - kubernetes
+    use_cases:
+      - ship-and-operate-software
+  summary:
+    one_line: A monitoring system that stores metrics and evaluates alerts on each host. Operators can investigate anomalies in local dashboards or stream metrics to parent nodes for a wider view.
+    why_useful: Hosts can detect anomalies and trigger alerts without a cloud connection
+  evidence:
+    - claim: A monitoring system that stores metrics and evaluates alerts on each host. Operators can investigate anomalies in local dashboards or stream metrics to parent nodes for a wider view.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/netdata/netdata/9e380907ba6ee898c99f101837ba11a6a02c650d/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: Hosts can detect anomalies and trigger alerts without a cloud connection
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/netdata/netdata/9e380907ba6ee898c99f101837ba11a6a02c650d/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: Netdata release v2.13.1 (2026-12-17).
+      source_type: release
+      url: https://github.com/netdata/netdata/releases/tag/v2.13.1
+      checked_at: 2026-12-21
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:netdata/netdata
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2013-06-17T18:39:10Z
+    default_branch: master
+    description: Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations
+    disabled: false
+    fetched_at: 2026-12-21T15:14:26.253Z
+    fork: false
+    forks: 6774
+    homepage: https://www.netdata.cloud
+    latest_release: null
+    license_spdx: GPL-3.0
+    open_issues: 488
+    primary_language: Go
+    pushed_at: 2026-12-21T13:51:43Z
+    stars: 81975
+    topics:
+      - ai
+      - anomaly-detection
+      - dashboard
+      - data-visualization
+      - database
+      - devops
+      - docker
+      - grafana
+      - kubernetes
+      - linux
+      - mcp
+      - monitoring
+      - mysql
+      - netdata
+      - observability
+      - opentelemetry
+      - postgresql
+      - prometheus
+      - self-hosted
+      - sysadmin
+    updated_at: 2026-12-21T14:15:05Z
+  sources:
+    - observed_at: 2026-12-21T14:15:04Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: MDEwOlJlcG9zaXRvcnkxMDc0NDE4Mw==
+  host: github.com
+  name: netdata
+  owner: netdata
+  url: https://github.com/netdata/netdata
+version: 1

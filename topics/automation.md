@@ -2,7 +2,7 @@
 
 # Automation
 
-[Back to the main catalog](../README.md) | **69 repositories**
+[Back to the main catalog](../README.md) | **72 repositories**
 
 ## Primary categories represented
 
@@ -12,14 +12,15 @@
 - [AI Assistants](../categories/ai-assistants.md) (8)
 - [Automation and Tools](../categories/automation-and-tools.md) (5)
 - [Coding Agents](../categories/coding-agents.md) (4)
-- [Data and Processing](../categories/data-and-processing.md) (1)
+- [Context and Memory](../categories/context-and-memory.md) (1)
+- [Data and Processing](../categories/data-and-processing.md) (2)
 - [Developer Tooling](../categories/developer-tooling.md) (3)
 - [Document and Media](../categories/document-and-media.md) (4)
 - [Frontend and UI](../categories/frontend-and-ui.md) (1)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (6)
 - [Learning and Reference](../categories/learning-and-reference.md) (4)
 - [LLM Observability](../categories/llm-observability.md) (1)
-- [Productivity and Content](../categories/productivity-and-content.md) (2)
+- [Productivity and Content](../categories/productivity-and-content.md) (3)
 - [Security and Safety](../categories/security-and-safety.md) (1)
 - [Testing and Quality](../categories/testing-and-quality.md) (7)
 
@@ -459,6 +460,29 @@ A scheduled TypeScript application that collects selected X posts and web pages,
   - Scheduled collection of selected X posts through the X API
   - Website release and news extraction through Firecrawl
   - Trend and sentiment analysis with Together AI; configuration also lists DeepSeek and OpenAI keys
+
+<a id="repo-eugeniughelbur--obsidian-second-brain"></a>
+
+## [obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain)
+
+Agent skills and hooks turn conversations into linked Markdown notes in an Obsidian vault and retrieve relevant context for later sessions.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-eugeniughelbur--obsidian-second-brain)
+- **Topics:** [Agent Memory](../topics/agent-memory.md#repo-eugeniughelbur--obsidian-second-brain) | [Agent Skills](../topics/agent-skills.md#repo-eugeniughelbur--obsidian-second-brain) | [Search](../topics/search.md#repo-eugeniughelbur--obsidian-second-brain) | [Local First](../topics/local-first.md#repo-eugeniughelbur--obsidian-second-brain) | [Multi Agent](../topics/multi-agent.md#repo-eugeniughelbur--obsidian-second-brain) | [MCP](../topics/mcp.md#repo-eugeniughelbur--obsidian-second-brain) | [Automation](../topics/automation.md#repo-eugeniughelbur--obsidian-second-brain) | [Local Models](../topics/local-models.md#repo-eugeniughelbur--obsidian-second-brain)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI
+- **Ecosystems:** Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Hermes Agent, Pi, Ollama
+- **Best for:** Keeping project decisions and tasks across coding sessions; Handing work between agents through a shared log
+- **Languages:** Python, Shell
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 5,750
+
+**Key features**
+
+  - Extract people, tasks and decisions from a chat into linked notes
+  - Optionally insert a short selection of relevant notes into incoming prompts
+  - Build a semantic search index using local Ollama embeddings or a remote endpoint
 
 <a id="repo-generalaction--emdash"></a>
 
@@ -1380,6 +1404,29 @@ A software factory framework for versioning and deploying reusable coding-agent 
   - Plan and apply factory configurations to supported agent runtimes
   - Serves current blueprint instructions over MCP
 
+<a id="repo-the-vibe-company--quivr"></a>
+
+## [Quivr](https://github.com/The-Vibe-Company/quivr)
+
+Quivr indexes incoming documents and images so applications can search existing content and receive alerts when new material matches a rule.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-the-vibe-company--quivr)
+- **Topics:** [Search](../topics/search.md#repo-the-vibe-company--quivr) | [Data Processing](../topics/data-processing.md#repo-the-vibe-company--quivr) | [Document Processing](../topics/document-processing.md#repo-the-vibe-company--quivr) | [Automation](../topics/automation.md#repo-the-vibe-company--quivr) | [Self Hosted](../topics/self-hosted.md#repo-the-vibe-company--quivr)
+- **Kind:** Service
+- **Interfaces:** API, Web
+- **Ecosystems:** None established
+- **Best for:** Teams monitoring an evolving document collection for specific topics; Developers adding hybrid search to an ingestion pipeline
+- **Languages:** Go, TypeScript, Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 39,713
+
+**Key features**
+
+  - Accepts uploads over HTTP or collects content through source connectors
+  - Uses plugins to read file formats and prepare searchable representations
+  - Supports hybrid retrieval with Weaviate
+
 <a id="repo-thlorenz--doctoc"></a>
 
 ## [DocToc](https://github.com/thlorenz/doctoc)
@@ -1448,6 +1495,29 @@ An open-source durable execution platform for TypeScript AI agents and workflows
   - Runs long-lived tasks with durability, retries, queues, concurrency, and idempotency
   - Supports human-in-the-loop waits, schedules, realtime updates, and streaming
   - Provides logs, tracing, observability, environments, and deployment tooling
+
+<a id="repo-triliumnext--trilium"></a>
+
+## [Trilium Notes](https://github.com/TriliumNext/Trilium)
+
+A personal knowledge base that organizes notes in a tree while letting one note appear under multiple branches and in different collection views.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-triliumnext--trilium)
+- **Topics:** [Local First](../topics/local-first.md#repo-triliumnext--trilium) | [Search](../topics/search.md#repo-triliumnext--trilium) | [Cross Device](../topics/cross-device.md#repo-triliumnext--trilium) | [Visualization](../topics/visualization.md#repo-triliumnext--trilium) | [Self Hosted](../topics/self-hosted.md#repo-triliumnext--trilium) | [Automation](../topics/automation.md#repo-triliumnext--trilium) | [MCP](../topics/mcp.md#repo-triliumnext--trilium) | [Local Models](../topics/local-models.md#repo-triliumnext--trilium) | [Multi Provider](../topics/multi-provider.md#repo-triliumnext--trilium) | [Open Source](../topics/open-source.md#repo-triliumnext--trilium)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, Mobile, API, Agent integration
+- **Ecosystems:** Ollama, Claude Code, Codex, GitHub Copilot
+- **Best for:** Maintaining a research notebook with overlapping subjects and projects
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-or-later
+- **Lifecycle:** Active
+- **GitHub stars:** 39,583
+
+**Key features**
+
+  - Search full text and query notes by custom attributes
+  - Keep code, spreadsheets, diagrams and handwritten notes in the same tree
+  - View collections as calendars, Kanban boards, maps or presentations
 
 <a id="repo-trycua--cua"></a>
 

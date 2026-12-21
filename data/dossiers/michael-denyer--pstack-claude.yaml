@@ -1,0 +1,75 @@
+schema_version: 3
+repository_id: github:michael-denyer/pstack-claude
+research:
+  state: complete
+  source_commit: ef14a979d2c0769e98d11ec2d45ac0a41ceaea6c
+  bundle_collected_at: 2026-12-21T15:15:35.321Z
+  researched_at: 2026-12-21T15:17:35.364Z
+  confidence: high
+classification:
+  primary_category: agent-workflows
+  topics:
+    - agent-skills
+    - coding-agents
+    - task-planning
+    - multi-agent
+    - code-review
+    - debugging
+    - formal-verification
+  ecosystems:
+    - claude-code
+    - codex
+    - pi
+    - github-copilot
+    - opencode
+project:
+  name: pstack
+  kind: skill-or-plugin
+  summary: >-
+    A port of the Cursor pstack skills that guides coding agents through planning,
+    delegation, review and verification using tools specific to each host.
+  best_for:
+    - Teams sharing development playbooks across different coding agents
+    - Maintainers who want bug fixes accompanied by regression evidence
+key_features:
+  - Routes requests to task-specific playbooks through poteto-mode
+  - Guides delegates through reproducing a bug and checking the fix against the same case
+  - Creates reusable project skills for verifying selected invariants
+  - Adds subagent and question tools through a dedicated Pi extension
+usage:
+  interfaces:
+    - agent-integration
+    - cli
+  installation:
+    - Use the open-pstack installer through npm or Homebrew
+    - Install the plugin directly through a supported host marketplace
+  setup: moderate
+technology:
+  languages:
+    - JavaScript
+    - Markdown
+  notable_components:
+    - Node.js 20 or later for open-pstack
+    - SessionStart hooks
+license:
+  spdx: MIT
+  name: MIT License
+  notes: The port credits Lauren Tan and Michael Denyer. Imported cursor-team-kit and thermos skills have separate license notices.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v1.0.0
+  latest_release_at: "2026-12-17"
+strengths:
+  - The installer detects available hosts and can preview changes before installation.
+  - Project playbooks let teams adapt the workflow to their own review practices.
+caveats:
+  - Automatic routing depends on host support and requires hook approval in Codex.
+  - Installing both a native plugin and shared skills can load duplicates in Codex and OpenCode.
+  - The OpenCode plugin requires version 2.
+sources:
+  - https://raw.githubusercontent.com/michael-denyer/pstack-claude/ef14a979d2c0769e98d11ec2d45ac0a41ceaea6c/README.md
+  - https://raw.githubusercontent.com/michael-denyer/pstack-claude/ef14a979d2c0769e98d11ec2d45ac0a41ceaea6c/LICENSE
+  - https://raw.githubusercontent.com/michael-denyer/pstack-claude/ef14a979d2c0769e98d11ec2d45ac0a41ceaea6c/installer/package.json
+  - https://github.com/michael-denyer/pstack-claude/releases.atom
+  - https://github.com/michael-denyer/pstack-claude/releases/tag/v1.0.0

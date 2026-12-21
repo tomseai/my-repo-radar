@@ -2,7 +2,7 @@
 
 # Realtime
 
-[Back to the main catalog](../README.md) | **10 repositories**
+[Back to the main catalog](../README.md) | **11 repositories**
 
 ## Primary categories represented
 
@@ -10,7 +10,7 @@
 - [Agent Workspaces](../categories/agent-workspaces.md) (1)
 - [Data and Processing](../categories/data-and-processing.md) (4)
 - [Frontend and UI](../categories/frontend-and-ui.md) (1)
-- [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (1)
+- [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (2)
 - [Productivity and Content](../categories/productivity-and-content.md) (2)
 
 <a id="repo-ag-ui-protocol--ag-ui"></a>
@@ -150,6 +150,29 @@ A monorepo for an agent platform built on Electric's Postgres read-path sync eng
   - Agent runtime, server, desktop, mobile, and MCP-oriented packages in the commit-pinned monorepo
   - Read-path synchronization from Postgres with partial replication through Shapes
   - Low-level HTTP API designed to work with CDNs for scalable data delivery
+
+<a id="repo-netdata--netdata"></a>
+
+## [Netdata](https://github.com/netdata/netdata)
+
+A monitoring system that stores metrics and evaluates alerts on each host. Operators can investigate anomalies in local dashboards or stream metrics to parent nodes for a wider view.
+
+- **Category:** [Infrastructure and Ops](../categories/infrastructure-and-ops.md#repo-netdata--netdata)
+- **Topics:** [Observability](../topics/observability.md#repo-netdata--netdata) | [Realtime](../topics/realtime.md#repo-netdata--netdata) | [Visualization](../topics/visualization.md#repo-netdata--netdata) | [Tracing](../topics/tracing.md#repo-netdata--netdata) | [DevOps](../topics/devops.md#repo-netdata--netdata) | [Self Hosted](../topics/self-hosted.md#repo-netdata--netdata) | [Containers](../topics/containers.md#repo-netdata--netdata) | [Machine Learning](../topics/machine-learning.md#repo-netdata--netdata) | [MCP](../topics/mcp.md#repo-netdata--netdata)
+- **Kind:** Application
+- **Interfaces:** Web, API, CLI, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Operations teams investigating changes across hosts, containers and services; Monitoring sites where data needs to stay on local infrastructure
+- **Languages:** Go, C, Rust
+- **License:** GPL-3.0-or-later
+- **Lifecycle:** Active
+- **GitHub stars:** 81,975
+
+**Key features**
+
+  - Collects system metrics at one-second intervals and scores them for anomalies
+  - Accepts OpenTelemetry traces and monitors network devices over SNMP
+  - Builds dashboards from collected metrics and evaluates custom alert rules
 
 <a id="repo-pipecat-ai--pipecat"></a>
 

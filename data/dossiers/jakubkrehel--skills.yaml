@@ -1,0 +1,66 @@
+schema_version: 3
+repository_id: github:jakubkrehel/skills
+research:
+  state: complete
+  source_commit: 2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a
+  bundle_collected_at: 2026-12-21T15:15:19.246Z
+  researched_at: 2026-12-21T15:16:48.556Z
+  confidence: high
+classification:
+  primary_category: frontend-and-ui
+  topics:
+    - frontend-development
+    - agent-skills
+    - accessibility
+    - design-systems
+    - code-review
+    - pull-requests
+    - testing
+  ecosystems: []
+project:
+  name: Jakub Krehel's Interface Skills
+  kind: skill-or-plugin
+  summary: >-
+    A set of agent skills for turning designs into working interfaces and
+    reviewing screens or proposed changes for usability and visual consistency.
+  best_for:
+    - Frontend teams implementing mockups with existing design tokens
+    - Reviewers looking for UI regressions introduced by a pull request
+key_features:
+  - Rank issues across a whole flow or limit the review to a branch or local diff
+  - Check keyboard navigation, focus, form labels and announcements against WCAG 2.2
+  - Generate color palettes and check contrast between semantic colors
+  - Build component variants and preview states with mock data on temporary pages
+  - Compare annotated screenshots across viewport widths before and after fixes
+usage:
+  interfaces:
+    - agent-integration
+  installation:
+    - Install the collection with npx skills add jakubkrehel/skills
+  setup: low
+technology:
+  languages:
+    - Markdown
+  notable_components:
+    - SKILL.md instruction directories
+    - Figma design input
+license:
+  spdx: MIT
+  name: MIT License
+  notes: Copies and substantial excerpts must retain the copyright and permission notices.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: null
+  latest_release_at: null
+strengths:
+  - A combined report helps prioritize fixes across disciplines before invoking a specialist skill
+  - Temporary previews expose hard-to-reach component states without navigating the full application
+caveats:
+  - Several workflows require explicit invocation, including viewport and change reviews
+  - The viewport audit can edit the application and save screenshots; it is not a read-only check
+  - The release feed contains no published versions
+sources:
+  - https://raw.githubusercontent.com/jakubkrehel/skills/2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a/README.md
+  - https://raw.githubusercontent.com/jakubkrehel/skills/2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a/LICENSE
+  - https://github.com/jakubkrehel/skills/releases.atom

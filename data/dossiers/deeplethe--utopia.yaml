@@ -1,0 +1,86 @@
+schema_version: 3
+repository_id: github:deeplethe/utopia
+research:
+  state: complete
+  source_commit: 1f0de34c249f7897cde465592f6953335eda556c
+  bundle_collected_at: 2026-12-21T15:15:15.197Z
+  researched_at: 2026-12-21T15:16:53.865Z
+  confidence: high
+classification:
+  primary_category: data-and-processing
+  topics:
+    - data-processing
+    - databases
+    - document-processing
+    - search
+    - self-hosted
+    - local-models
+    - ai-agents
+    - mcp
+    - chat-ui
+    - visualization
+  ecosystems: []
+project:
+  name: Utopia
+  kind: application
+  summary: >-
+    A self-hosted knowledge graph application that extracts facts from records,
+    tracks both when they applied and when they were learned, and lets teams
+    investigate changes through a graph browser, chat or API.
+  best_for:
+    - Reconstructing which contract terms applied before a later amendment
+    - Reviewing disputed facts and entity matches across business records
+key_features:
+  - Import documents and spreadsheets or submit structured observations via API
+  - Define entity types and relationships in an ontology editor
+  - Link corrections to earlier versions while preserving source evidence
+  - Review conflicts, reverse merges and inspect a log of decisions
+  - Combine full-text and vector search with passage citations
+  - Let agents query a specific knowledge base over MCP and propose additions for review
+usage:
+  interfaces:
+    - web
+    - api
+    - agent-integration
+    - cli
+  installation:
+    - Docker Compose with the published application image and PostgreSQL
+    - Build from source with the Compose build override
+  setup: moderate
+technology:
+  languages:
+    - Rust
+    - TypeScript
+  notable_components:
+    - PostgreSQL with pgvector
+    - Tantivy
+    - Axum
+    - React
+license:
+  spdx: Apache-2.0
+  name: Apache License 2.0
+  notes: The repository license and Rust workspace both specify Apache 2.0.
+status:
+  lifecycle: experimental
+  archived: false
+  latest_release: null
+  latest_release_at: null
+strengths:
+  - Separate timelines distinguish what happened from what was known at the time
+  - Structured observations can enter the graph without model extraction
+caveats:
+  - The feed contains only release candidates, most recently v0.1.0-rc9 on 2026-10-11
+  - Document extraction requires configured chat and embedding endpoints
+  - Database migrations are forward-only; upgrades require backups of both the database and data directory
+  - The first registered account becomes administrator and the initial knowledge base is public within the deployment
+sources:
+  - https://raw.githubusercontent.com/deeplethe/utopia/1f0de34c249f7897cde465592f6953335eda556c/README.md
+  - https://raw.githubusercontent.com/deeplethe/utopia/1f0de34c249f7897cde465592f6953335eda556c/LICENSE
+  - https://raw.githubusercontent.com/deeplethe/utopia/1f0de34c249f7897cde465592f6953335eda556c/SECURITY.md
+  - https://raw.githubusercontent.com/deeplethe/utopia/1f0de34c249f7897cde465592f6953335eda556c/Cargo.toml
+  - https://raw.githubusercontent.com/deeplethe/utopia/1f0de34c249f7897cde465592f6953335eda556c/docker-compose.yml
+  - https://raw.githubusercontent.com/deeplethe/utopia/1f0de34c249f7897cde465592f6953335eda556c/web/package.json
+  - https://raw.githubusercontent.com/deeplethe/utopia/1f0de34c249f7897cde465592f6953335eda556c/docs/design/chat-and-mcp.md
+  - https://raw.githubusercontent.com/deeplethe/utopia/1f0de34c249f7897cde465592f6953335eda556c/crates/utopia-cli/Cargo.toml
+  - https://github.com/deeplethe/utopia/releases.atom
+  - https://github.com/deeplethe/utopia/releases/tag/v0.1.0-rc9

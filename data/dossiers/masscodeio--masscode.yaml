@@ -1,0 +1,82 @@
+schema_version: 3
+repository_id: github:massCodeIO/massCode
+research:
+  state: complete
+  source_commit: 6e1f11c23a41373c89f0c9a431bc922122ed966e
+  bundle_collected_at: 2026-12-21T15:15:35.142Z
+  researched_at: 2026-12-21T15:17:54.160Z
+  confidence: high
+classification:
+  primary_category: developer-tooling
+  topics:
+    - developer-productivity
+    - api-development
+    - testing
+    - local-first
+    - search
+    - documentation
+    - visualization
+    - mcp
+    - local-models
+    - multi-provider
+  ecosystems:
+    - ollama
+project:
+  name: massCode
+  kind: application
+  summary: >-
+    A desktop workspace for organizing code snippets, linked notes and API
+    requests as local Markdown files. Developers can run request collections,
+    sketch diagrams and share selected workflows with coding agents.
+  best_for:
+    - Keeping reusable code and runnable API examples beside project notes
+    - Maintaining a developer reference vault that can be tracked in Git
+key_features:
+  - Organizes multi-part snippets with folders and tags and offers a system-wide picker
+  - Links notes to snippets and requests and displays note relationships as a graph
+  - Tests HTTP and GraphQL responses with assertions and JavaScript checks
+  - Embeds Excalidraw sketches in notes and renders Mermaid diagrams
+  - Supports offline semantic search and an optional assistant backed by Ollama or hosted models
+  - Exposes vault search and request execution through a local MCP server
+usage:
+  interfaces:
+    - desktop
+    - cli
+    - api
+    - agent-integration
+  installation:
+    - Download the desktop application
+    - Build from source using Node.js and pnpm
+  setup: low
+technology:
+  languages:
+    - TypeScript
+  notable_components:
+    - Electron
+    - Vue
+    - Excalidraw
+    - Prettier
+license:
+  spdx: AGPL-3.0-only
+  name: GNU Affero General Public License v3.0
+  notes: The app declares AGPL-3.0; the HTTP runner and MCP bridge explicitly specify AGPL-3.0-only.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v6.5.0
+  latest_release_at: "2026-12-17"
+strengths:
+  - External edits appear in the workspace, allowing the same files to be maintained with other tools
+  - The standalone CLI can run vault HTTP collections in CI
+caveats:
+  - Syncing the vault does not transfer local HTTP secrets or cookies
+  - Hosted assistant providers receive task context; local processing requires a local model
+  - The MCP server listens on localhost and stdio clients need a separate bridge
+sources:
+  - https://raw.githubusercontent.com/massCodeIO/massCode/6e1f11c23a41373c89f0c9a431bc922122ed966e/README.md
+  - https://raw.githubusercontent.com/massCodeIO/massCode/6e1f11c23a41373c89f0c9a431bc922122ed966e/LICENSE
+  - https://raw.githubusercontent.com/massCodeIO/massCode/6e1f11c23a41373c89f0c9a431bc922122ed966e/package.json
+  - https://raw.githubusercontent.com/massCodeIO/massCode/6e1f11c23a41373c89f0c9a431bc922122ed966e/integrations/cli/package.json
+  - https://raw.githubusercontent.com/massCodeIO/massCode/6e1f11c23a41373c89f0c9a431bc922122ed966e/integrations/mcp-bridge/package.json
+  - https://github.com/massCodeIO/massCode/releases.atom
+  - https://github.com/massCodeIO/massCode/releases/tag/v6.5.0

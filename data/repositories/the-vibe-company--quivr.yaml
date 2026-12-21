@@ -1,0 +1,104 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-21T15:17:40.810Z
+  classification:
+    primary_category: data-and-processing
+    state: confirmed
+    topics:
+      - search
+      - data-processing
+      - document-processing
+      - automation
+      - self-hosted
+    technologies:
+      - go
+      - python
+      - typescript
+      - react
+      - postgres
+      - docker
+    use_cases:
+      - manage-data
+      - build-backend-services
+  summary:
+    one_line: Quivr indexes incoming documents and images so applications can search existing content and receive alerts when new material matches a rule.
+    why_useful: Search and alerting use the same index, so a collection can serve both workflows.
+  evidence:
+    - claim: Quivr indexes incoming documents and images so applications can search existing content and receive alerts when new material matches a rule.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/The-Vibe-Company/quivr/f3db6062445656c6353f635a9c1cdcd620dc6693/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: Search and alerting use the same index, so a collection can serve both workflows.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/The-Vibe-Company/quivr/f3db6062445656c6353f635a9c1cdcd620dc6693/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: Quivr release v2.29.1 (2026-12-10).
+      source_type: release
+      url: https://github.com/The-Vibe-Company/quivr/releases/tag/v2.29.1
+      checked_at: 2026-12-21
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:The-Vibe-Company/quivr
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2023-05-12T23:53:30Z
+    default_branch: main
+    description: An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules.
+    disabled: false
+    fetched_at: 2026-12-21T15:14:26.253Z
+    fork: false
+    forks: 3723
+    homepage: https://www.thevibecompany.co/en/portfolio/quivr
+    latest_release: null
+    license_spdx: MIT
+    open_issues: 27
+    primary_language: Go
+    pushed_at: 2026-12-21T08:17:45Z
+    stars: 39713
+    topics:
+      - ai
+      - api
+      - chatbot
+      - chatgpt
+      - database
+      - docker
+      - framework
+      - frontend
+      - groq
+      - html
+      - javascript
+      - llm
+      - openai
+      - postgresql
+      - privacy
+      - rag
+      - react
+      - security
+      - typescript
+      - vector
+    updated_at: 2026-12-21T14:18:22Z
+  sources:
+    - observed_at: 2026-12-21T14:18:22Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: R_kgDOJibVLQ
+  host: github.com
+  name: quivr
+  owner: The-Vibe-Company
+  url: https://github.com/The-Vibe-Company/quivr
+version: 1

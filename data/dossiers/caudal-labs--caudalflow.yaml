@@ -1,0 +1,72 @@
+schema_version: 3
+repository_id: github:caudal-labs/caudalflow
+research:
+  state: complete
+  source_commit: aceea357be98c5fb37f49ab147e578bd9af03430
+  bundle_collected_at: 2026-12-21T15:15:11.181Z
+  researched_at: 2026-12-21T15:16:13.809Z
+  confidence: high
+classification:
+  primary_category: ai-assistants
+  topics:
+    - chat-ui
+    - visualization
+    - context-engineering
+    - tool-use
+    - multi-provider
+    - local-models
+    - self-hosted
+  ecosystems:
+    - vercel-ai-sdk
+project:
+  name: CaudalFlow
+  kind: application
+  summary: >-
+    A browser workspace for exploring a question through several AI chats
+    and asking a model to combine selected threads into a new answer.
+  best_for:
+    - Comparing competing explanations without losing the original discussion
+    - Organizing follow-up questions across separate research projects
+key_features:
+  - Start a branch from a passage or an entire reply with inherited context.
+  - Give a merge node a question to answer using several parent conversations.
+  - Ask the sidebar assistant to create, connect or revise nodes.
+  - Search the canvas, bookmark passages and export workspaces as JSON or Markdown.
+usage:
+  interfaces:
+    - web
+  installation:
+    - Install dependencies from source with npm and Node.js 20.12 or later.
+    - Deploy a repository fork to Vercel.
+  setup: moderate
+technology:
+  languages:
+    - TypeScript
+  notable_components:
+    - React Flow
+    - Zustand
+    - Hono
+    - Vercel AI SDK
+    - Node.js
+license:
+  spdx: MIT
+  name: MIT License
+  notes: Retain the copyright and permission notices when redistributing substantial portions.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v2.1.0
+  latest_release_at: "2026-12-03"
+strengths:
+  - Mock replies let users try the canvas without provider credentials.
+  - Chat and canvas tools share provider settings, including custom local endpoints.
+caveats:
+  - Real model calls require the backend alongside the frontend.
+  - The sidebar sends a fresh canvas snapshot to the backend at each step.
+  - Browser settings store keys in localStorage. Public deployments with server keys need access controls to limit who can use them.
+sources:
+  - https://raw.githubusercontent.com/caudal-labs/caudalflow/aceea357be98c5fb37f49ab147e578bd9af03430/README.md
+  - https://raw.githubusercontent.com/caudal-labs/caudalflow/aceea357be98c5fb37f49ab147e578bd9af03430/LICENSE
+  - https://raw.githubusercontent.com/caudal-labs/caudalflow/aceea357be98c5fb37f49ab147e578bd9af03430/package.json
+  - https://github.com/caudal-labs/caudalflow/releases.atom
+  - https://github.com/caudal-labs/caudalflow/releases/tag/v2.1.0

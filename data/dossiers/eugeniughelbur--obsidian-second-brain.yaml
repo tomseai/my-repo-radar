@@ -1,0 +1,83 @@
+schema_version: 3
+repository_id: github:eugeniughelbur/obsidian-second-brain
+research:
+  state: complete
+  source_commit: 65e5233c8365802edc1b7ac8098093b2dfc4a2f5
+  bundle_collected_at: 2026-12-21T15:15:17.424Z
+  researched_at: 2026-12-21T15:16:45.922Z
+  confidence: high
+classification:
+  primary_category: context-and-memory
+  topics:
+    - agent-memory
+    - agent-skills
+    - search
+    - local-first
+    - multi-agent
+    - mcp
+    - automation
+    - local-models
+  ecosystems:
+    - claude-code
+    - codex
+    - cursor
+    - gemini-cli
+    - opencode
+    - hermes-agent
+    - pi
+    - ollama
+project:
+  name: obsidian-second-brain
+  kind: skill-or-plugin
+  summary: >-
+    Agent skills and hooks turn conversations into linked Markdown notes in an
+    Obsidian vault and retrieve relevant context for later sessions.
+  best_for:
+    - Keeping project decisions and tasks across coding sessions
+    - Handing work between agents through a shared log
+key_features:
+  - Extract people, tasks and decisions from a chat into linked notes
+  - Optionally insert a short selection of relevant notes into incoming prompts
+  - Build a semantic search index using local Ollama embeddings or a remote endpoint
+  - Share Crew job records through Claude Code, Codex and Cursor hooks
+  - Access vault tools through the bundled MCP server
+usage:
+  interfaces:
+    - agent-integration
+    - cli
+  installation:
+    - Install the Claude Code marketplace plugin and set the vault path
+    - Build skills for Codex or OpenCode, or use dedicated Gemini CLI, Hermes Agent or Pi builds
+    - Use Git and uv for setup and Python helpers; only the classic script installer also needs jq
+  setup: moderate
+technology:
+  languages:
+    - Python
+    - Shell
+  notable_components:
+    - Obsidian Markdown vault
+    - Agent Skills
+    - Ollama
+    - Model Context Protocol
+license:
+  spdx: MIT
+  name: MIT License
+  notes: Copies and substantial portions must retain the copyright and permission notices.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v0.23.0
+  latest_release_at: "2026-12-19"
+strengths:
+  - Notes remain readable and editable independently of the agent that created them
+  - Crew can share a plain folder even without Obsidian
+caveats:
+  - The calendar command requires Claude Code and Google Calendar MCP
+  - The opt-in background agent can edit notes without individual approval
+  - The standalone Codex and OpenCode builds are deprecated in favor of the shared Agent Skills build
+sources:
+  - https://raw.githubusercontent.com/eugeniughelbur/obsidian-second-brain/65e5233c8365802edc1b7ac8098093b2dfc4a2f5/README.md
+  - https://raw.githubusercontent.com/eugeniughelbur/obsidian-second-brain/65e5233c8365802edc1b7ac8098093b2dfc4a2f5/LICENSE
+  - https://raw.githubusercontent.com/eugeniughelbur/obsidian-second-brain/65e5233c8365802edc1b7ac8098093b2dfc4a2f5/pyproject.toml
+  - https://github.com/eugeniughelbur/obsidian-second-brain/releases.atom
+  - https://github.com/eugeniughelbur/obsidian-second-brain/releases/tag/v0.23.0

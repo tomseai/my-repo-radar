@@ -1,0 +1,80 @@
+schema_version: 3
+repository_id: github:toeverything/AFFiNE
+research:
+  state: complete
+  source_commit: 168c75c38729bb73abfbfbdeee5a1148ff34b978
+  bundle_collected_at: 2026-12-21T15:15:48.834Z
+  researched_at: 2026-12-21T15:20:05.144Z
+  confidence: medium
+classification:
+  ecosystems: []
+  primary_category: productivity-and-content
+  topics:
+    - realtime-collaboration
+    - local-first
+    - cross-device
+    - self-hosted
+    - visualization
+    - multimodal
+project:
+  name: AFFiNE
+  kind: application
+  summary: >-
+    A local-first workspace where collaborators can combine written pages,
+    database views and freeform whiteboards on the same canvas.
+  best_for:
+    - Teams developing workshop sketches into shared plans and reference pages
+key_features:
+  - Arrange linked pages, sticky notes, shapes and web embeds alongside text
+  - Display structured records in multiple views
+  - Synchronize edits across clients in real time
+  - Generate slides from outlines or mind maps from articles with AFFiNE AI
+usage:
+  interfaces:
+    - web
+    - desktop
+    - mobile
+  installation:
+    - Hosted web app
+    - Desktop download
+    - Docker Compose for self-hosting
+  setup: low
+technology:
+  languages:
+    - TypeScript
+    - Rust
+  notable_components:
+    - React
+    - Electron
+    - BlockSuite
+    - Yjs
+    - PostgreSQL
+    - Redis
+license:
+  spdx: null
+  name: MIT and AFFiNE Enterprise Edition terms
+  notes: >-
+    The root license assigns packages/backend and packages/common/native to
+    the EE license, which requires a valid subscription for production use.
+    Third-party terms remain separate; MIT covers the remaining code.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v0.27.4
+  latest_release_at: "2026-08-18"
+strengths:
+  - Teams can keep source material next to diagrams and presentation slides
+  - Local storage allows work independently of the hosted service
+caveats:
+  - The README describes free MIT self-hosting for Community Edition, but the source license excludes backend code from MIT.
+  - Self-hosting adds PostgreSQL and Redis to the deployment.
+  - GitHub designates v0.27.4 as stable; newer feed entries are canary and beta builds.
+sources:
+  - https://raw.githubusercontent.com/toeverything/AFFiNE/168c75c38729bb73abfbfbdeee5a1148ff34b978/README.md
+  - https://raw.githubusercontent.com/toeverything/AFFiNE/168c75c38729bb73abfbfbdeee5a1148ff34b978/LICENSE
+  - https://raw.githubusercontent.com/toeverything/AFFiNE/168c75c38729bb73abfbfbdeee5a1148ff34b978/packages/backend/server/LICENSE
+  - https://raw.githubusercontent.com/toeverything/AFFiNE/168c75c38729bb73abfbfbdeee5a1148ff34b978/Cargo.toml
+  - https://raw.githubusercontent.com/toeverything/AFFiNE/168c75c38729bb73abfbfbdeee5a1148ff34b978/.docker/selfhost/compose.yml
+  - https://raw.githubusercontent.com/toeverything/AFFiNE/168c75c38729bb73abfbfbdeee5a1148ff34b978/packages/frontend/apps/android/App/app/src/main/AndroidManifest.xml
+  - https://github.com/toeverything/AFFiNE/releases.atom
+  - https://github.com/toeverything/AFFiNE/releases/tag/v0.27.4

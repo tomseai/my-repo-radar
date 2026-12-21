@@ -1,0 +1,78 @@
+schema_version: 3
+repository_id: github:inkeep/openknowledge
+research:
+  state: complete
+  source_commit: c7339bcd51f1bfc01ab2c3c6b6cd75dcac81358c
+  bundle_collected_at: 2026-12-21T15:15:23.555Z
+  researched_at: 2026-12-21T15:18:51.459Z
+  confidence: high
+classification:
+  primary_category: productivity-and-content
+  topics:
+    - documentation
+    - local-first
+    - search
+    - visualization
+    - agent-skills
+    - mcp
+    - ai-agents
+  ecosystems:
+    - claude-code
+    - codex
+    - opencode
+    - pi
+project:
+  name: OpenKnowledge
+  kind: application
+  summary: >-
+    A visual Markdown and MDX editor for local notes, wikis and specifications
+    with a linked-page graph, side-by-side AI editing and optional cloud collaboration.
+  best_for:
+    - Writers maintaining a wiki in an existing folder of Markdown files
+    - Teams preparing specifications with embedded HTML and interactive agent assistance
+key_features:
+  - Opens existing Markdown folders, including Obsidian vaults.
+  - Combines visual editing with tabs, file navigation and search.
+  - Maps wiki links between pages in a graph.
+  - Supports editing alongside Claude, Codex, OpenCode or Pi.
+  - Offers a Claude Code plugin and exposes knowledge tools through MCP.
+usage:
+  interfaces: [desktop, web, cli, agent-integration, api]
+  installation:
+    - Desktop installers for macOS, Windows and Linux
+    - Local web editor through the CLI with Node.js 24.2 or newer
+    - Hosted web application
+  setup: low
+technology:
+  languages: [TypeScript]
+  notable_components:
+    - React
+    - Electron
+    - Node.js
+    - SQLite
+license:
+  spdx: GPL-3.0-or-later
+  name: GNU General Public License v3.0 or later
+  notes: The README and root package both specify the option to use later GPL versions.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v1.1.0
+  latest_release_at: "2026-12-19"
+strengths:
+  - Users can start with an existing folder without moving their notes to the cloud.
+  - Graph navigation and visual editing work together in both desktop and browser workflows.
+caveats:
+  - Early 1.x versions can change CLI flags, HTTP responses, MCP schemas and configuration keys even on the stable channel.
+  - GitHub designates v1.1.0 as the latest release. The retained feed shows only previews of v1.2.0, through v1.2.0-beta.13.
+sources:
+  - https://raw.githubusercontent.com/inkeep/openknowledge/c7339bcd51f1bfc01ab2c3c6b6cd75dcac81358c/README.md
+  - https://raw.githubusercontent.com/inkeep/openknowledge/c7339bcd51f1bfc01ab2c3c6b6cd75dcac81358c/LICENSE
+  - https://raw.githubusercontent.com/inkeep/openknowledge/c7339bcd51f1bfc01ab2c3c6b6cd75dcac81358c/package.json
+  - https://raw.githubusercontent.com/inkeep/openknowledge/c7339bcd51f1bfc01ab2c3c6b6cd75dcac81358c/packages/app/package.json
+  - https://raw.githubusercontent.com/inkeep/openknowledge/c7339bcd51f1bfc01ab2c3c6b6cd75dcac81358c/packages/desktop/package.json
+  - https://raw.githubusercontent.com/inkeep/openknowledge/c7339bcd51f1bfc01ab2c3c6b6cd75dcac81358c/packages/sqlite-storage/package.json
+  - https://raw.githubusercontent.com/inkeep/openknowledge/c7339bcd51f1bfc01ab2c3c6b6cd75dcac81358c/docs/content/integrations/claude-code.mdx
+  - https://github.com/inkeep/openknowledge/releases.atom
+  - https://github.com/inkeep/openknowledge/releases/tag/v1.1.0
+  - https://api.github.com/repos/inkeep/openknowledge/releases/latest

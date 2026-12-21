@@ -1,0 +1,85 @@
+schema_version: 3
+repository_id: github:THU-MAIC/OpenMAIC
+research:
+  state: complete
+  source_commit: 825823c1036d6f7eb5b2570167ff605021d48c68
+  bundle_collected_at: 2026-12-21T15:15:46.583Z
+  researched_at: 2026-12-21T15:18:02.532Z
+  confidence: high
+classification:
+  primary_category: learning-and-reference
+  topics:
+    - learning
+    - multi-agent
+    - generative-ui
+    - document-processing
+    - speech-to-text
+    - multi-provider
+    - local-models
+    - self-hosted
+  ecosystems:
+    - pi
+    - openclaw
+    - ollama
+    - vercel-ai-sdk
+project:
+  name: OpenMAIC
+  kind: application
+  summary: >-
+    OpenMAIC builds interactive lessons from a topic or document. Learners can discuss
+    the material with simulated teachers and classmates, answer quizzes and work through projects.
+  best_for:
+    - Learners turning reading material into guided practice
+    - Educators preparing interactive lessons and editable slide decks
+key_features:
+  - Generates slides, quizzes and interactive simulations from source material
+  - Combines spoken explanations, whiteboard demonstrations and classroom discussion
+  - Provides guided project work with a tutor and explanation boards
+  - Supports hosted models and local inference through Ollama
+  - Connects OpenClaw chats to classroom generation through an installable skill
+  - Exposes slide editing and rendering packages for custom applications
+usage:
+  interfaces:
+    - web
+    - agent-integration
+    - sdk
+    - api
+  installation:
+    - Docker Compose with PostgreSQL
+    - Node.js and pnpm from source with PostgreSQL 16
+  setup: moderate
+technology:
+  languages:
+    - TypeScript
+  notable_components:
+    - Next.js
+    - React
+    - Pi classroom chat runtime
+    - Vercel AI SDK
+    - PostgreSQL
+license:
+  spdx: MIT
+  name: MIT License
+  notes: The root license excludes bundled mathml2omml (LGPL-3.0-or-later) and pptxgenjs (separate MIT license).
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v1.7.0
+  latest_release_at: "2026-12-18"
+strengths:
+  - Learners can move from a presentation to discussion and practice in the same classroom.
+  - Authors can export lessons for offline playback or edit slides outside the classroom.
+caveats:
+  - Classroom chat requires a model that supports tool calls, including when using local inference.
+  - The default Compose deployment shares a single course library across visitors and binds to localhost.
+  - Current versions require a persistent Node.js process and PostgreSQL; older Vercel deployment instructions no longer apply.
+  - One-click MP4 export requires a separate rendering service.
+  - The release feed mixes classroom releases with independently versioned SDK packages; v1.7.0 refers to the application.
+sources:
+  - https://raw.githubusercontent.com/THU-MAIC/OpenMAIC/825823c1036d6f7eb5b2570167ff605021d48c68/README.md
+  - https://raw.githubusercontent.com/THU-MAIC/OpenMAIC/825823c1036d6f7eb5b2570167ff605021d48c68/LICENSE
+  - https://raw.githubusercontent.com/THU-MAIC/OpenMAIC/825823c1036d6f7eb5b2570167ff605021d48c68/package.json
+  - https://raw.githubusercontent.com/THU-MAIC/OpenMAIC/825823c1036d6f7eb5b2570167ff605021d48c68/docker-compose.yml
+  - https://raw.githubusercontent.com/THU-MAIC/OpenMAIC/825823c1036d6f7eb5b2570167ff605021d48c68/CHANGELOG.md
+  - https://github.com/THU-MAIC/OpenMAIC/releases.atom
+  - https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.7.0

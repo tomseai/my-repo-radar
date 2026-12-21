@@ -2,21 +2,21 @@
 
 # Local First
 
-[Back to the main catalog](../README.md) | **40 repositories**
+[Back to the main catalog](../README.md) | **54 repositories**
 
 ## Primary categories represented
 
 - [Agent Workspaces](../categories/agent-workspaces.md) (7)
 - [AI Assistants](../categories/ai-assistants.md) (6)
-- [Context and Memory](../categories/context-and-memory.md) (9)
-- [Data and Processing](../categories/data-and-processing.md) (3)
-- [Developer Tooling](../categories/developer-tooling.md) (1)
+- [Context and Memory](../categories/context-and-memory.md) (14)
+- [Data and Processing](../categories/data-and-processing.md) (4)
+- [Developer Tooling](../categories/developer-tooling.md) (2)
 - [Document and Media](../categories/document-and-media.md) (2)
 - [Frontend and UI](../categories/frontend-and-ui.md) (1)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (1)
 - [LLM Observability](../categories/llm-observability.md) (5)
 - [Model Access](../categories/model-access.md) (2)
-- [Productivity and Content](../categories/productivity-and-content.md) (3)
+- [Productivity and Content](../categories/productivity-and-content.md) (10)
 
 <a id="repo-addyosmani--recorder"></a>
 
@@ -179,6 +179,29 @@ An MIT-licensed AI chat application available as a deployable web/PWA client and
   - Stores data locally in the browser and offers a responsive PWA with streaming responses
   - Provides prompt templates, conversation-history compression, Markdown, LaTeX, Mermaid, and code highlighting
 
+<a id="repo-chenxiachan--thoughtdag"></a>
+
+## [ThoughtDAG](https://github.com/chenxiachan/thoughtdag)
+
+A visual context editor for AI conversations and local agent sessions. Users connect earlier exchanges into a graph and inspect which material will reach the model before sending the next question.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-chenxiachan--thoughtdag)
+- **Topics:** [Context Engineering](../topics/context-engineering.md#repo-chenxiachan--thoughtdag) | [Agent Memory](../topics/agent-memory.md#repo-chenxiachan--thoughtdag) | [Visualization](../topics/visualization.md#repo-chenxiachan--thoughtdag) | [Chat UI](../topics/chat-ui.md#repo-chenxiachan--thoughtdag) | [MCP](../topics/mcp.md#repo-chenxiachan--thoughtdag) | [Local First](../topics/local-first.md#repo-chenxiachan--thoughtdag) | [Local Models](../topics/local-models.md#repo-chenxiachan--thoughtdag) | [Multi Provider](../topics/multi-provider.md#repo-chenxiachan--thoughtdag)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, CLI, Agent integration
+- **Ecosystems:** Claude Code, Codex, Pi, Ollama, Vercel AI SDK
+- **Best for:** Reusing selected parts of earlier agent sessions in new questions; Testing how different conversation histories affect a response
+- **Languages:** TypeScript, JavaScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 863
+
+**Key features**
+
+  - Exclude a branch from a request without deleting its nodes.
+  - Start a question from a passage in a PDF, web page or previous answer.
+  - Explore local Claude Code, Codex, Pi and DeepSeek Harness sessions as graphs.
+
 <a id="repo-codewebchat--cwc"></a>
 
 ## [CWC](https://github.com/CodeWebChat/CWC)
@@ -202,6 +225,29 @@ An editor extension that turns selected workspace files into structured Markdown
   - Prompt types for file edits, questions, cursor completions, and relevant-file discovery
   - Browser extension that fills prompts into supported web-chat interfaces
 
+<a id="repo-codexu--note-gen"></a>
+
+## [NoteGen](https://github.com/codexu/note-gen)
+
+A local Markdown notebook that collects text, recordings, links and screenshots and can use AI to turn selected items into an editable draft.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-codexu--note-gen)
+- **Topics:** [Local First](../topics/local-first.md#repo-codexu--note-gen) | [Cross Device](../topics/cross-device.md#repo-codexu--note-gen) | [Search](../topics/search.md#repo-codexu--note-gen) | [Chat UI](../topics/chat-ui.md#repo-codexu--note-gen) | [LLMs](../topics/llms.md#repo-codexu--note-gen) | [Multi Provider](../topics/multi-provider.md#repo-codexu--note-gen) | [MCP](../topics/mcp.md#repo-codexu--note-gen) | [Agent Skills](../topics/agent-skills.md#repo-codexu--note-gen) | [Visualization](../topics/visualization.md#repo-codexu--note-gen)
+- **Kind:** Application
+- **Interfaces:** Desktop, Mobile
+- **Ecosystems:** None established
+- **Best for:** Turning meeting fragments into minutes or a week's reading into a report; Writers who want to keep their files usable in other Markdown editors
+- **Languages:** TypeScript, Rust
+- **License:** GPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 13,154
+
+**Key features**
+
+  - Filter captures by type, date or tag before drafting from a template
+  - Switch between visual and source editing and review file history
+  - Build topic pages with citations back to the original material using LLM Wiki
+
 <a id="repo-deusdata--codebase-memory-mcp"></a>
 
 ## [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)
@@ -224,6 +270,29 @@ A local MCP code-intelligence server and CLI that indexes repositories into pers
   - Builds a persistent SQLite graph from tree-sitter-based source analysis
   - Exposes MCP tools for architecture, graph search, call paths, impact, and dead-code queries
   - Provides full-text, structural, semantic, and code-search capabilities
+
+<a id="repo-eugeniughelbur--obsidian-second-brain"></a>
+
+## [obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain)
+
+Agent skills and hooks turn conversations into linked Markdown notes in an Obsidian vault and retrieve relevant context for later sessions.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-eugeniughelbur--obsidian-second-brain)
+- **Topics:** [Agent Memory](../topics/agent-memory.md#repo-eugeniughelbur--obsidian-second-brain) | [Agent Skills](../topics/agent-skills.md#repo-eugeniughelbur--obsidian-second-brain) | [Search](../topics/search.md#repo-eugeniughelbur--obsidian-second-brain) | [Local First](../topics/local-first.md#repo-eugeniughelbur--obsidian-second-brain) | [Multi Agent](../topics/multi-agent.md#repo-eugeniughelbur--obsidian-second-brain) | [MCP](../topics/mcp.md#repo-eugeniughelbur--obsidian-second-brain) | [Automation](../topics/automation.md#repo-eugeniughelbur--obsidian-second-brain) | [Local Models](../topics/local-models.md#repo-eugeniughelbur--obsidian-second-brain)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI
+- **Ecosystems:** Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Hermes Agent, Pi, Ollama
+- **Best for:** Keeping project decisions and tasks across coding sessions; Handing work between agents through a shared log
+- **Languages:** Python, Shell
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 5,750
+
+**Key features**
+
+  - Extract people, tasks and decisions from a chat into linked notes
+  - Optionally insert a short selection of relevant notes into incoming prompts
+  - Build a semantic search index using local Ollama embeddings or a remote endpoint
 
 <a id="repo-excalidraw--excalidraw"></a>
 
@@ -317,6 +386,29 @@ A local-first CLI and set of dashboards that reads AI coding-tool session data f
   - Provides an interactive terminal dashboard, reports, JSON output, and a localhost web dashboard
   - Breaks down usage by task, model, tool, project, date range, and token category
 
+<a id="repo-googlecloudplatform--knowledge-compiler"></a>
+
+## [Knowledge Compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler)
+
+A set of coding-agent skills and Python tools that compile documents and conversations into a local Markdown wiki for reuse across sessions.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-googlecloudplatform--knowledge-compiler)
+- **Topics:** [Agent Memory](../topics/agent-memory.md#repo-googlecloudplatform--knowledge-compiler) | [Agent Skills](../topics/agent-skills.md#repo-googlecloudplatform--knowledge-compiler) | [Document Processing](../topics/document-processing.md#repo-googlecloudplatform--knowledge-compiler) | [Local First](../topics/local-first.md#repo-googlecloudplatform--knowledge-compiler) | [Search](../topics/search.md#repo-googlecloudplatform--knowledge-compiler) | [Visualization](../topics/visualization.md#repo-googlecloudplatform--knowledge-compiler) | [MCP](../topics/mcp.md#repo-googlecloudplatform--knowledge-compiler) | [Context Engineering](../topics/context-engineering.md#repo-googlecloudplatform--knowledge-compiler)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI, Web, API
+- **Ecosystems:** Gemini CLI, Claude Code, Cursor, GitHub Copilot, Codex, OpenCode, Hermes Agent, OpenClaw
+- **Best for:** Engineers carrying project knowledge between coding agents; Exploring links between notes and checking source references
+- **Languages:** Python
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 424
+
+**Key features**
+
+  - Extract source material from slide decks, spreadsheets, documents, PDFs and URLs
+  - Check Open Knowledge Format v0.3 structure, links and footnotes
+  - Rank matching notes with BM25 without maintaining a separate database
+
 <a id="repo-graphify-labs--graphify"></a>
 
 ## [graphify](https://github.com/Graphify-Labs/graphify)
@@ -363,6 +455,29 @@ A local-first context-compression system for LLM applications and coding agents,
   - Exposes Python and TypeScript library integration paths
   - Runs as a local OpenAI-compatible proxy for no-code client changes
 
+<a id="repo-inkeep--openknowledge"></a>
+
+## [OpenKnowledge](https://github.com/inkeep/openknowledge)
+
+A visual Markdown and MDX editor for local notes, wikis and specifications with a linked-page graph, side-by-side AI editing and optional cloud collaboration.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-inkeep--openknowledge)
+- **Topics:** [Documentation](../topics/documentation.md#repo-inkeep--openknowledge) | [Local First](../topics/local-first.md#repo-inkeep--openknowledge) | [Search](../topics/search.md#repo-inkeep--openknowledge) | [Visualization](../topics/visualization.md#repo-inkeep--openknowledge) | [Agent Skills](../topics/agent-skills.md#repo-inkeep--openknowledge) | [MCP](../topics/mcp.md#repo-inkeep--openknowledge) | [AI Agents](../topics/ai-agents.md#repo-inkeep--openknowledge)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, CLI, Agent integration, API
+- **Ecosystems:** Claude Code, Codex, OpenCode, Pi
+- **Best for:** Writers maintaining a wiki in an existing folder of Markdown files; Teams preparing specifications with embedded HTML and interactive agent assistance
+- **Languages:** TypeScript
+- **License:** GPL-3.0-or-later
+- **Lifecycle:** Active
+- **GitHub stars:** 5,043
+
+**Key features**
+
+  - Opens existing Markdown folders, including Obsidian vaults.
+  - Combines visual editing with tabs, file navigation and search.
+  - Maps wiki links between pages in a graph.
+
 <a id="repo-intent-hq--intent"></a>
 
 ## [Intent](https://github.com/intent-hq/intent)
@@ -408,6 +523,98 @@ A local-first, SQLite-backed memory system for AI agents that stores project and
   - Buffer, episodic, and semantic memory layers with consolidation and decay
   - CLI commands for initialization, recall, capture, import, snapshots, and handoffs
   - Stdio MCP server plus HTTP API and an OpenClaw plugin
+
+<a id="repo-lastknightcoder--tau"></a>
+
+## [Tau](https://github.com/LastKnightCoder/tau)
+
+A personal workspace that connects reading highlights, Markdown notes and tasks in a local library, with whiteboards and a graph for exploring relationships.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-lastknightcoder--tau)
+- **Topics:** [Local First](../topics/local-first.md#repo-lastknightcoder--tau) | [Visualization](../topics/visualization.md#repo-lastknightcoder--tau) | [Cross Device](../topics/cross-device.md#repo-lastknightcoder--tau) | [Task Planning](../topics/task-planning.md#repo-lastknightcoder--tau) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-lastknightcoder--tau) | [Learning](../topics/learning.md#repo-lastknightcoder--tau) | [MCP](../topics/mcp.md#repo-lastknightcoder--tau) | [Agent Skills](../topics/agent-skills.md#repo-lastknightcoder--tau)
+- **Kind:** Application
+- **Interfaces:** Desktop, Mobile, SDK, Agent integration
+- **Ecosystems:** Pi
+- **Best for:** Readers turning source material into articles and flashcards; People planning daily work alongside their notes
+- **Languages:** TypeScript
+- **License:** PolyForm-Noncommercial-1.0.0
+- **Lifecycle:** Active
+- **GitHub stars:** 251
+
+**Key features**
+
+  - Capture highlights with source references from web pages, PDFs and ebooks
+  - Edit Markdown in place and embed notes in whiteboard presentations
+  - Display the same records as a calendar, board, table or timeline
+
+<a id="repo-logseq--logseq"></a>
+
+## [Logseq](https://github.com/logseq/logseq)
+
+A graph-based workspace for organizing notes, annotating PDFs and managing tasks. Its database edition stores graphs locally and offers optional collaboration across devices.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-logseq--logseq)
+- **Topics:** [Local First](../topics/local-first.md#repo-logseq--logseq) | [Task Planning](../topics/task-planning.md#repo-logseq--logseq) | [Document Processing](../topics/document-processing.md#repo-logseq--logseq) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-logseq--logseq) | [Cross Device](../topics/cross-device.md#repo-logseq--logseq) | [MCP](../topics/mcp.md#repo-logseq--logseq) | [Search](../topics/search.md#repo-logseq--logseq) | [Open Source](../topics/open-source.md#repo-logseq--logseq)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, Mobile, CLI, SDK, API, Agent integration
+- **Ecosystems:** Codex
+- **Best for:** Researchers keeping reading notes and follow-up tasks together; Teams evaluating shared graphs on noncritical projects
+- **Languages:** Clojure, ClojureScript, OCaml
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 45,966
+
+**Key features**
+
+  - Organize and structure notes with support for Markdown and Org-mode in file workflows
+  - Annotate PDFs and track tasks alongside notes
+  - Query desktop graphs through the CLI using the same local database
+
+<a id="repo-marker-inc-korea--autorag"></a>
+
+## [AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)
+
+A local retrieval tool that searches documents, recordings and communication archives. It can supply ranked passages to another agent or use its own model-backed librarian to assemble an answer with citations.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-marker-inc-korea--autorag)
+- **Topics:** [Search](../topics/search.md#repo-marker-inc-korea--autorag) | [Local First](../topics/local-first.md#repo-marker-inc-korea--autorag) | [Document Processing](../topics/document-processing.md#repo-marker-inc-korea--autorag) | [Multimodal](../topics/multimodal.md#repo-marker-inc-korea--autorag) | [MCP](../topics/mcp.md#repo-marker-inc-korea--autorag) | [AI Agents](../topics/ai-agents.md#repo-marker-inc-korea--autorag) | [Local Models](../topics/local-models.md#repo-marker-inc-korea--autorag) | [Machine Learning](../topics/machine-learning.md#repo-marker-inc-korea--autorag)
+- **Kind:** Application
+- **Interfaces:** CLI, TUI, Agent integration, SDK, API
+- **Ecosystems:** Pi, Hermes Agent, Ollama, Claude Code
+- **Best for:** Tracing decisions across local project files, mail and team conversations; Giving an existing agent access to indexed material beyond a code repository
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 6,420
+
+**Key features**
+
+  - Combines sparse and vector retrieval with reranking and text search
+  - Groups duplicate files and distinguishes revisions when selecting evidence
+  - Locates passages by page and audio or video segments by timestamp
+
+<a id="repo-masscodeio--masscode"></a>
+
+## [massCode](https://github.com/massCodeIO/massCode)
+
+A desktop workspace for organizing code snippets, linked notes and API requests as local Markdown files. Developers can run request collections, sketch diagrams and share selected workflows with coding agents.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-masscodeio--masscode)
+- **Topics:** [Developer Productivity](../topics/developer-productivity.md#repo-masscodeio--masscode) | [API Development](../topics/api-development.md#repo-masscodeio--masscode) | [Testing](../topics/testing.md#repo-masscodeio--masscode) | [Local First](../topics/local-first.md#repo-masscodeio--masscode) | [Search](../topics/search.md#repo-masscodeio--masscode) | [Documentation](../topics/documentation.md#repo-masscodeio--masscode) | [Visualization](../topics/visualization.md#repo-masscodeio--masscode) | [MCP](../topics/mcp.md#repo-masscodeio--masscode) | [Local Models](../topics/local-models.md#repo-masscodeio--masscode) | [Multi Provider](../topics/multi-provider.md#repo-masscodeio--masscode)
+- **Kind:** Application
+- **Interfaces:** Desktop, CLI, API, Agent integration
+- **Ecosystems:** Ollama
+- **Best for:** Keeping reusable code and runnable API examples beside project notes; Maintaining a developer reference vault that can be tracked in Git
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 7,136
+
+**Key features**
+
+  - Organizes multi-part snippets with folders and tags and offers a system-wide picker
+  - Links notes to snippets and requests and displays note relationships as a graph
+  - Tests HTTP and GraphQL responses with assertions and JavaScript checks
 
 <a id="repo-mempalace--mempalace"></a>
 
@@ -754,6 +961,29 @@ A local-first multi-agent coding workspace that aggregates sessions from many co
   - Multi-agent delegation through the bundled codeg-mcp companion
   - Parallel development with built-in Git worktree flows
 
+<a id="repo-sqlitebrowser--sqlitebrowser"></a>
+
+## [DB Browser for SQLite](https://github.com/sqlitebrowser/sqlitebrowser)
+
+A desktop editor for SQLite files that combines a table grid, visual schema controls and a SQL query window with result plots.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-sqlitebrowser--sqlitebrowser)
+- **Topics:** [Databases](../topics/databases.md#repo-sqlitebrowser--sqlitebrowser) | [Data Processing](../topics/data-processing.md#repo-sqlitebrowser--sqlitebrowser) | [Visualization](../topics/visualization.md#repo-sqlitebrowser--sqlitebrowser) | [Local First](../topics/local-first.md#repo-sqlitebrowser--sqlitebrowser) | [Open Source](../topics/open-source.md#repo-sqlitebrowser--sqlitebrowser)
+- **Kind:** Application
+- **Interfaces:** Desktop
+- **Ecosystems:** None established
+- **Best for:** Inspecting and correcting records without writing SQL; Moving data between SQLite files, CSV tables and SQL dumps
+- **Languages:** C++
+- **License:** MPL-2.0 OR GPL-3.0-or-later
+- **Lifecycle:** Active
+- **GitHub stars:** 24,923
+
+**Key features**
+
+  - Create database files, change table definitions and manage indexes.
+  - Search the grid and add, edit or remove rows.
+  - Import and export individual tables as CSV or whole databases as SQL dumps.
+
 <a id="repo-superbasedapp--observer"></a>
 
 ## [SuperBased Observer](https://github.com/superbasedapp/observer)
@@ -799,6 +1029,29 @@ A persistent-memory plugin for coding agents that captures session activity, cre
   - Captures lifecycle-hook observations and session summaries
   - Stores sessions, observations, and summaries in a local SQLite database
   - Provides progressive-disclosure memory search through MCP tools and a skill
+
+<a id="repo-tianma-if--edgeever"></a>
+
+## [EdgeEver](https://github.com/tianma-if/edgeever)
+
+EdgeEver is a self-hosted notebook that syncs written notes, tables and visual boards across devices. Users can clip web content and grant agents access to selected notebooks.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-tianma-if--edgeever)
+- **Topics:** [Cross Device](../topics/cross-device.md#repo-tianma-if--edgeever) | [Local First](../topics/local-first.md#repo-tianma-if--edgeever) | [Self Hosted](../topics/self-hosted.md#repo-tianma-if--edgeever) | [Search](../topics/search.md#repo-tianma-if--edgeever) | [Visualization](../topics/visualization.md#repo-tianma-if--edgeever) | [MCP](../topics/mcp.md#repo-tianma-if--edgeever) | [Agent Protocols](../topics/agent-protocols.md#repo-tianma-if--edgeever) | [Speech to Text](../topics/speech-to-text.md#repo-tianma-if--edgeever) | [Multi Provider](../topics/multi-provider.md#repo-tianma-if--edgeever)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop, Mobile, Agent integration, API, SDK
+- **Ecosystems:** Codex, Claude Code, OpenCode, OpenClaw, Hermes Agent, Pi
+- **Best for:** People collecting research from websites and email alongside their own notes; Teams sharing selected material from a privately hosted workspace
+- **Languages:** TypeScript, Rust, Swift
+- **License:** AGPL-3.0
+- **Lifecycle:** Active
+- **GitHub stars:** 4,564
+
+**Key features**
+
+  - Switches between rich text and Markdown editing
+  - Stores diagrams, whiteboards and mind maps alongside text notes
+  - Clips articles, selections and page regions through a browser extension
 
 <a id="repo-tiann--hapi"></a>
 
@@ -869,6 +1122,52 @@ A local-first observability service for LLM agents that records their activity, 
   - Serves a dashboard with cost, latency, tool activity, replay, anomalies, and SQL access
   - Injects compact context through hooks and can block unresolved high-severity issues
 
+<a id="repo-toeverything--affine"></a>
+
+## [AFFiNE](https://github.com/toeverything/AFFiNE)
+
+A local-first workspace where collaborators can combine written pages, database views and freeform whiteboards on the same canvas.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-toeverything--affine)
+- **Topics:** [Realtime Collaboration](../topics/realtime-collaboration.md#repo-toeverything--affine) | [Local First](../topics/local-first.md#repo-toeverything--affine) | [Cross Device](../topics/cross-device.md#repo-toeverything--affine) | [Self Hosted](../topics/self-hosted.md#repo-toeverything--affine) | [Visualization](../topics/visualization.md#repo-toeverything--affine) | [Multimodal](../topics/multimodal.md#repo-toeverything--affine)
+- **Kind:** Application
+- **Interfaces:** Web, Desktop, Mobile
+- **Ecosystems:** None established
+- **Best for:** Teams developing workshop sketches into shared plans and reference pages
+- **Languages:** TypeScript, Rust
+- **License:** MIT and AFFiNE Enterprise Edition terms
+- **Lifecycle:** Active
+- **GitHub stars:** 83,162
+
+**Key features**
+
+  - Arrange linked pages, sticky notes, shapes and web embeds alongside text
+  - Display structured records in multiple views
+  - Synchronize edits across clients in real time
+
+<a id="repo-triliumnext--trilium"></a>
+
+## [Trilium Notes](https://github.com/TriliumNext/Trilium)
+
+A personal knowledge base that organizes notes in a tree while letting one note appear under multiple branches and in different collection views.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-triliumnext--trilium)
+- **Topics:** [Local First](../topics/local-first.md#repo-triliumnext--trilium) | [Search](../topics/search.md#repo-triliumnext--trilium) | [Cross Device](../topics/cross-device.md#repo-triliumnext--trilium) | [Visualization](../topics/visualization.md#repo-triliumnext--trilium) | [Self Hosted](../topics/self-hosted.md#repo-triliumnext--trilium) | [Automation](../topics/automation.md#repo-triliumnext--trilium) | [MCP](../topics/mcp.md#repo-triliumnext--trilium) | [Local Models](../topics/local-models.md#repo-triliumnext--trilium) | [Multi Provider](../topics/multi-provider.md#repo-triliumnext--trilium) | [Open Source](../topics/open-source.md#repo-triliumnext--trilium)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, Mobile, API, Agent integration
+- **Ecosystems:** Ollama, Claude Code, Codex, GitHub Copilot
+- **Best for:** Maintaining a research notebook with overlapping subjects and projects
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-or-later
+- **Lifecycle:** Active
+- **GitHub stars:** 39,583
+
+**Key features**
+
+  - Search full text and query notes by custom attributes
+  - Keep code, spreadsheets, diagrams and handwritten notes in the same tree
+  - View collections as calendars, Kanban boards, maps or presentations
+
 <a id="repo-tursodatabase--turso"></a>
 
 ## [Turso Database](https://github.com/tursodatabase/turso)
@@ -937,3 +1236,26 @@ A high-performance CRDT framework with shared data types for building collaborat
   - Provides shared Map, Array, Text, and XML-like data types with automatic merging
   - Works independently of the network transport and supports peer-to-peer designs
   - Supports offline editing, snapshots, undo and redo, and shared cursors
+
+<a id="repo-zengliangyi--chatcrystal"></a>
+
+## [ChatCrystal](https://github.com/ZengLiangYi/ChatCrystal)
+
+A local-first knowledge base that imports coding agent conversations, extracts searchable notes and lets agents reuse past solutions through MCP.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-zengliangyi--chatcrystal)
+- **Topics:** [Agent Memory](../topics/agent-memory.md#repo-zengliangyi--chatcrystal) | [Search](../topics/search.md#repo-zengliangyi--chatcrystal) | [Local First](../topics/local-first.md#repo-zengliangyi--chatcrystal) | [MCP](../topics/mcp.md#repo-zengliangyi--chatcrystal) | [Visualization](../topics/visualization.md#repo-zengliangyi--chatcrystal) | [Self Hosted](../topics/self-hosted.md#repo-zengliangyi--chatcrystal) | [Local Models](../topics/local-models.md#repo-zengliangyi--chatcrystal) | [Cross Device](../topics/cross-device.md#repo-zengliangyi--chatcrystal)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, CLI, Agent integration, API
+- **Ecosystems:** Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode, Cline, Pi, Hermes Agent, Ollama
+- **Best for:** Developers recovering decisions and snippets from several coding assistants; People who want to browse saved experience by topic or semantic similarity
+- **Languages:** TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 67
+
+**Key features**
+
+  - Watch session files for changes and import supported WSL histories on Windows
+  - Extract summaries, conclusions, code snippets and tags from conversations
+  - Explore related notes through semantic search and a graph of co-occurring tags

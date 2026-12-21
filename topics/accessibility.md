@@ -2,12 +2,12 @@
 
 # Accessibility
 
-[Back to the main catalog](../README.md) | **9 repositories**
+[Back to the main catalog](../README.md) | **11 repositories**
 
 ## Primary categories represented
 
 - [Automation and Tools](../categories/automation-and-tools.md) (1)
-- [Frontend and UI](../categories/frontend-and-ui.md) (4)
+- [Frontend and UI](../categories/frontend-and-ui.md) (6)
 - [Learning and Reference](../categories/learning-and-reference.md) (1)
 - [Productivity and Content](../categories/productivity-and-content.md) (1)
 - [Testing and Quality](../categories/testing-and-quality.md) (2)
@@ -126,6 +126,52 @@ An HTML presentation framework for authoring and presenting browser-based slide 
   - Horizontal and nested vertical slides with configurable themes and transitions
   - Plugins for Markdown, syntax highlighting, math, speaker notes, search, and zoom
   - PDF export, speaker view, Auto-Animate, and a documented JavaScript API
+
+<a id="repo-jakubkrehel--skills"></a>
+
+## [Jakub Krehel's Interface Skills](https://github.com/jakubkrehel/skills)
+
+A set of agent skills for turning designs into working interfaces and reviewing screens or proposed changes for usability and visual consistency.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-jakubkrehel--skills)
+- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-jakubkrehel--skills) | [Agent Skills](../topics/agent-skills.md#repo-jakubkrehel--skills) | [Accessibility](../topics/accessibility.md#repo-jakubkrehel--skills) | [Design Systems](../topics/design-systems.md#repo-jakubkrehel--skills) | [Code Review](../topics/code-review.md#repo-jakubkrehel--skills) | [Pull Requests](../topics/pull-requests.md#repo-jakubkrehel--skills) | [Testing](../topics/testing.md#repo-jakubkrehel--skills)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration
+- **Ecosystems:** None established
+- **Best for:** Frontend teams implementing mockups with existing design tokens; Reviewers looking for UI regressions introduced by a pull request
+- **Languages:** Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 14,364
+
+**Key features**
+
+  - Rank issues across a whole flow or limit the review to a branch or local diff
+  - Check keyboard navigation, focus, form labels and announcements against WCAG 2.2
+  - Generate color palettes and check contrast between semantic colors
+
+<a id="repo-nextlevelbuilder--ui-ux-pro-max-skill"></a>
+
+## [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+
+A coding assistant skill that searches a local design catalog and builds a design system from a product description, with implementation guidance for web and mobile frameworks.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-nextlevelbuilder--ui-ux-pro-max-skill)
+- **Topics:** [Design Systems](../topics/design-systems.md#repo-nextlevelbuilder--ui-ux-pro-max-skill) | [Agent Skills](../topics/agent-skills.md#repo-nextlevelbuilder--ui-ux-pro-max-skill) | [Frontend Development](../topics/frontend-development.md#repo-nextlevelbuilder--ui-ux-pro-max-skill) | [Mobile Development](../topics/mobile-development.md#repo-nextlevelbuilder--ui-ux-pro-max-skill) | [Accessibility](../topics/accessibility.md#repo-nextlevelbuilder--ui-ux-pro-max-skill) | [Search](../topics/search.md#repo-nextlevelbuilder--ui-ux-pro-max-skill)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI
+- **Ecosystems:** Claude Code, Cursor, GitHub Copilot, Codex, Gemini CLI, OpenCode, OpenClaw
+- **Best for:** Developers selecting colors, typography and layouts for a new interface; Teams applying a shared theme while allowing individual pages to differ
+- **Languages:** Python, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 166,360
+
+**Key features**
+
+  - Matches product types to styles, palettes and font combinations using BM25
+  - Provides guidance on accessible forms, text overflow and right-to-left layouts
+  - Saves shared design rules in Markdown alongside page-specific overrides
 
 <a id="repo-pbakaus--impeccable"></a>
 

@@ -2,14 +2,14 @@
 
 # Code Generation
 
-[Back to the main catalog](../README.md) | **26 repositories**
+[Back to the main catalog](../README.md) | **27 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (1)
 - [Coding Agents](../categories/coding-agents.md) (10)
 - [Context and Memory](../categories/context-and-memory.md) (2)
-- [Developer Tooling](../categories/developer-tooling.md) (1)
+- [Developer Tooling](../categories/developer-tooling.md) (2)
 - [Frontend and UI](../categories/frontend-and-ui.md) (4)
 - [Learning and Reference](../categories/learning-and-reference.md) (7)
 - [LLM Observability](../categories/llm-observability.md) (1)
@@ -197,6 +197,29 @@ An editor extension that turns selected workspace files into structured Markdown
   - Context selection for workspace files and selected web documents
   - Prompt types for file edits, questions, cursor completions, and relevant-file discovery
   - Browser extension that fills prompts into supported web-chat interfaces
+
+<a id="repo-drawdb-io--drawdb"></a>
+
+## [drawDB](https://github.com/drawdb-io/drawdb)
+
+A browser editor for modeling relational schemas as entity-relationship diagrams, importing existing structures and generating SQL and migrations.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-drawdb-io--drawdb)
+- **Topics:** [Databases](../topics/databases.md#repo-drawdb-io--drawdb) | [Visualization](../topics/visualization.md#repo-drawdb-io--drawdb) | [Code Generation](../topics/code-generation.md#repo-drawdb-io--drawdb) | [Backend Development](../topics/backend-development.md#repo-drawdb-io--drawdb) | [Self Hosted](../topics/self-hosted.md#repo-drawdb-io--drawdb)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** None established
+- **Best for:** Developers planning table relationships before writing SQL; Teams documenting an existing database without sharing its credentials
+- **Languages:** JavaScript
+- **License:** AGPL-3.0
+- **Lifecycle:** Active
+- **GitHub stars:** 40,523
+
+**Key features**
+
+  - Edit tables and relationships visually in a customizable workspace
+  - Import SQL scripts and export a diagram as SQL
+  - Generate migrations from schema changes
 
 <a id="repo-garciaalan186--squeaky-clean"></a>
 

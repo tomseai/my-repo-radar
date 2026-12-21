@@ -1,0 +1,87 @@
+schema_version: 3
+repository_id: github:chenxiachan/thoughtdag
+research:
+  state: complete
+  source_commit: a3e1801b50d0d780a051b666c8c10584bfcc5f48
+  bundle_collected_at: 2026-12-21T15:15:15.167Z
+  researched_at: 2026-12-21T15:16:13.809Z
+  confidence: high
+classification:
+  primary_category: context-and-memory
+  topics:
+    - context-engineering
+    - agent-memory
+    - visualization
+    - chat-ui
+    - mcp
+    - local-first
+    - local-models
+    - multi-provider
+  ecosystems:
+    - claude-code
+    - codex
+    - pi
+    - ollama
+    - vercel-ai-sdk
+project:
+  name: ThoughtDAG
+  kind: application
+  summary: >-
+    A visual context editor for AI conversations and local agent sessions.
+    Users connect earlier exchanges into a graph and inspect which material
+    will reach the model before sending the next question.
+  best_for:
+    - Reusing selected parts of earlier agent sessions in new questions
+    - Testing how different conversation histories affect a response
+key_features:
+  - Exclude a branch from a request without deleting its nodes.
+  - Start a question from a passage in a PDF, web page or previous answer.
+  - Explore local Claude Code, Codex, Pi and DeepSeek Harness sessions as graphs.
+  - Retrieve excerpts from past discussions with optional relevance ranking.
+  - Fetch the local Ollama model catalog and choose models per node.
+usage:
+  interfaces:
+    - desktop
+    - web
+    - cli
+    - agent-integration
+  installation:
+    - Download the desktop app for macOS, Windows or Linux.
+    - Run the proxy and Vite frontend from source with npm.
+    - Use npx for the CLI or install the DeepSeek Harness plugin.
+  setup: moderate
+technology:
+  languages:
+    - TypeScript
+    - JavaScript
+  notable_components:
+    - React Flow
+    - Electron
+    - Node.js
+    - Vite
+    - Vercel AI SDK
+license:
+  spdx: MIT
+  name: MIT License
+  notes: The repository license requires preserving copyright and permission notices in copies or substantial portions.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v0.5.30
+  latest_release_at: "2026-12-03"
+strengths:
+  - Request previews expose the effect of edits before a model call.
+  - A read-only MCP interface gives agents access alongside the visual editor.
+caveats:
+  - The hosted demo lacks the local session and recall features.
+  - Remote providers receive selected content, and external search tools can send queries even with local inference.
+  - The v0.5.30 tag matches the desktop package. The release feed reports an ongoing build and does not confirm binary availability.
+sources:
+  - https://raw.githubusercontent.com/chenxiachan/thoughtdag/a3e1801b50d0d780a051b666c8c10584bfcc5f48/README.md
+  - https://raw.githubusercontent.com/chenxiachan/thoughtdag/a3e1801b50d0d780a051b666c8c10584bfcc5f48/LICENSE
+  - https://raw.githubusercontent.com/chenxiachan/thoughtdag/a3e1801b50d0d780a051b666c8c10584bfcc5f48/package.json
+  - https://raw.githubusercontent.com/chenxiachan/thoughtdag/a3e1801b50d0d780a051b666c8c10584bfcc5f48/desktop/package.json
+  - https://raw.githubusercontent.com/chenxiachan/thoughtdag/a3e1801b50d0d780a051b666c8c10584bfcc5f48/docs/setup.md
+  - https://raw.githubusercontent.com/chenxiachan/thoughtdag/a3e1801b50d0d780a051b666c8c10584bfcc5f48/docs/features.md
+  - https://github.com/chenxiachan/thoughtdag/releases.atom
+  - https://github.com/chenxiachan/thoughtdag/releases/tag/v0.5.30

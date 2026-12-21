@@ -1,0 +1,95 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-21T15:16:13.809Z
+  classification:
+    primary_category: developer-tooling
+    state: confirmed
+    topics:
+      - visualization
+      - agent-skills
+      - documentation
+      - developer-productivity
+    technologies:
+      - javascript
+      - python
+    use_cases:
+      - improve-developer-workflow
+      - learn-and-reference
+  summary:
+    one_line: Two agent skills turn repository evidence into an offline HTML map that connects architectural diagrams and request paths to source lines.
+    why_useful: Readers need only a browser to explore the generated file offline.
+  evidence:
+    - claim: Two agent skills turn repository evidence into an offline HTML map that connects architectural diagrams and request paths to source lines.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/chekrizh/Interactive-Map-Builder/c8b35f7db68c10fb7355014cc628207ee4f65135/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: Readers need only a browser to explore the generated file offline.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/chekrizh/Interactive-Map-Builder/c8b35f7db68c10fb7355014cc628207ee4f65135/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: Interactive Map Builder release v0.7.9 (2026-12-03).
+      source_type: release
+      url: https://github.com/chekrizh/Interactive-Map-Builder/releases/tag/v0.7.9
+      checked_at: 2026-12-21
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:chekrizh/Interactive-Map-Builder
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2026-11-09T17:59:35Z
+    default_branch: main
+    description: Understand unfamiliar codebases. Explore the architecture, follow execution flows, and drill down to the source - all in interactive map.
+    disabled: false
+    fetched_at: 2026-12-21T15:14:26.253Z
+    fork: false
+    forks: 0
+    homepage: https://chekrizh.github.io/Interactive-Map-Builder/
+    latest_release: null
+    license_spdx: MIT
+    open_issues: 0
+    primary_language: JavaScript
+    pushed_at: 2026-12-03T23:11:21Z
+    stars: 13
+    topics:
+      - agent-skills
+      - architecture-diagram
+      - c4-model
+      - claude-code
+      - claude-code-plugin
+      - claude-code-skill
+      - claude-skills
+      - code-visualization
+      - code-visualization-tool
+      - codebase-visualization
+      - developer-tools
+      - onboarding
+      - onboarding-tools
+      - repository-visualization
+      - software-architecture
+      - system-design
+    updated_at: 2026-12-21T13:56:25Z
+  sources:
+    - observed_at: 2026-12-21T13:56:24Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: R_kgDOVoc9hg
+  host: github.com
+  name: Interactive-Map-Builder
+  owner: chekrizh
+  url: https://github.com/chekrizh/Interactive-Map-Builder
+version: 1

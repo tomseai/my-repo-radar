@@ -1,0 +1,76 @@
+schema_version: 3
+repository_id: github:codexu/note-gen
+research:
+  state: complete
+  source_commit: 225cd0bd3cdf9d09721c1fbdf43de5a0b5a9af2a
+  bundle_collected_at: 2026-12-21T15:15:11.417Z
+  researched_at: 2026-12-21T15:16:39.761Z
+  confidence: high
+classification:
+  primary_category: productivity-and-content
+  topics:
+    - local-first
+    - cross-device
+    - search
+    - chat-ui
+    - llms
+    - multi-provider
+    - mcp
+    - agent-skills
+    - visualization
+  ecosystems: []
+project:
+  name: NoteGen
+  kind: application
+  summary: >-
+    A local Markdown notebook that collects text, recordings, links and screenshots
+    and can use AI to turn selected items into an editable draft.
+  best_for:
+    - Turning meeting fragments into minutes or a week's reading into a report
+    - Writers who want to keep their files usable in other Markdown editors
+key_features:
+  - Filter captures by type, date or tag before drafting from a template
+  - Switch between visual and source editing and review file history
+  - Build topic pages with citations back to the original material using LLM Wiki
+  - Combine keyword and vector retrieval for questions about saved material
+  - Edit diagrams and mind maps on a canvas
+  - Connect MCP servers and install skills for agent workflows
+usage:
+  interfaces:
+    - desktop
+    - mobile
+  installation:
+    - Desktop downloads for Windows, macOS and Linux
+    - Android ARM64 APK or iOS TestFlight
+  setup: low
+technology:
+  languages:
+    - TypeScript
+    - Rust
+  notable_components:
+    - Tauri
+    - React
+    - Next.js
+    - SQLite
+license:
+  spdx: GPL-3.0-only
+  name: GNU General Public License v3.0
+  notes: The license covers the client; the sync server is a separate repository.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: note-gen-v0.41.0
+  latest_release_at: "2026-12-14"
+strengths:
+  - Plain Markdown files can move between editors without an export step
+  - Local writing works before setting up AI or choosing a sync provider
+caveats:
+  - Desktop builds are marked beta and mobile builds alpha; sync options vary by platform
+  - Wiki generation needs a chat model and semantic retrieval needs a separate embedding configuration
+sources:
+  - https://raw.githubusercontent.com/codexu/note-gen/225cd0bd3cdf9d09721c1fbdf43de5a0b5a9af2a/README.md
+  - https://raw.githubusercontent.com/codexu/note-gen/225cd0bd3cdf9d09721c1fbdf43de5a0b5a9af2a/LICENSE
+  - https://raw.githubusercontent.com/codexu/note-gen/225cd0bd3cdf9d09721c1fbdf43de5a0b5a9af2a/package.json
+  - https://raw.githubusercontent.com/codexu/note-gen/225cd0bd3cdf9d09721c1fbdf43de5a0b5a9af2a/src-tauri/Cargo.toml
+  - https://github.com/codexu/note-gen/releases.atom
+  - https://github.com/codexu/note-gen/releases/tag/note-gen-v0.41.0

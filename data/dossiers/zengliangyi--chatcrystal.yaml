@@ -1,0 +1,82 @@
+schema_version: 3
+repository_id: github:ZengLiangYi/ChatCrystal
+research:
+  state: complete
+  source_commit: 1e728ffed51fc4f555dc7136b38dd35114ab13bd
+  bundle_collected_at: 2026-12-21T15:15:57.850Z
+  researched_at: 2026-12-21T15:18:08.249Z
+  confidence: high
+classification:
+  primary_category: context-and-memory
+  topics:
+    - agent-memory
+    - search
+    - local-first
+    - mcp
+    - visualization
+    - self-hosted
+    - local-models
+    - cross-device
+  ecosystems:
+    - claude-code
+    - codex
+    - cursor
+    - github-copilot
+    - gemini-cli
+    - opencode
+    - cline
+    - pi
+    - hermes-agent
+    - ollama
+project:
+  name: ChatCrystal
+  kind: application
+  summary: >-
+    A local-first knowledge base that imports coding agent conversations,
+    extracts searchable notes and lets agents reuse past solutions through MCP.
+  best_for:
+    - Developers recovering decisions and snippets from several coding assistants
+    - People who want to browse saved experience by topic or semantic similarity
+key_features:
+  - Watch session files for changes and import supported WSL histories on Windows
+  - Extract summaries, conclusions, code snippets and tags from conversations
+  - Explore related notes through semantic search and a graph of co-occurring tags
+  - Export Markdown or let agents retrieve and save experience through MCP
+usage:
+  interfaces: [desktop, web, cli, agent-integration, api]
+  installation:
+    - Windows desktop installer
+    - Global npm package for the CLI and web server
+    - Docker Compose for a shared instance
+  setup: moderate
+technology:
+  languages: [TypeScript]
+  notable_components:
+    - Electron
+    - React
+    - Node.js and Fastify
+    - SQLite
+license:
+  spdx: Apache-2.0
+  name: Apache License 2.0
+  notes: The repository uses Apache-2.0, including its redistribution notice requirements.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v0.7.1
+  latest_release_at: "2026-11-11"
+strengths:
+  - A single search can recover notes from different coding tools
+  - Ollama can provide both local generation and embeddings
+caveats:
+  - Summarization and semantic search need separate model settings
+  - The npm route requires Node.js 24 or newer
+  - Cloud imports upload parsed conversations from the device to the configured server
+sources:
+  - https://raw.githubusercontent.com/ZengLiangYi/ChatCrystal/1e728ffed51fc4f555dc7136b38dd35114ab13bd/README.md
+  - https://raw.githubusercontent.com/ZengLiangYi/ChatCrystal/1e728ffed51fc4f555dc7136b38dd35114ab13bd/LICENSE
+  - https://raw.githubusercontent.com/ZengLiangYi/ChatCrystal/1e728ffed51fc4f555dc7136b38dd35114ab13bd/docs/DEVELOPMENT.md
+  - https://raw.githubusercontent.com/ZengLiangYi/ChatCrystal/1e728ffed51fc4f555dc7136b38dd35114ab13bd/docs/USER_GUIDE.md
+  - https://raw.githubusercontent.com/ZengLiangYi/ChatCrystal/1e728ffed51fc4f555dc7136b38dd35114ab13bd/package.json
+  - https://github.com/ZengLiangYi/ChatCrystal/releases.atom
+  - https://github.com/ZengLiangYi/ChatCrystal/releases/tag/v0.7.1

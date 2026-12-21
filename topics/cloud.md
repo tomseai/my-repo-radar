@@ -2,10 +2,11 @@
 
 # Cloud
 
-[Back to the main catalog](../README.md) | **7 repositories**
+[Back to the main catalog](../README.md) | **9 repositories**
 
 ## Primary categories represented
 
+- [Data and Processing](../categories/data-and-processing.md) (2)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (7)
 
 <a id="repo-alchemy-run--alchemy"></a>
@@ -77,6 +78,29 @@ An open-source, event-driven orchestration platform for declarative YAML workflo
   - Offers AI agents, RAG workflows, and a built-in MCP server
   - Supports scheduled and event-driven execution, including message-bus and cloud triggers
 
+<a id="repo-meilisearch--meilisearch"></a>
+
+## [Meilisearch](https://github.com/meilisearch/meilisearch)
+
+A Rust search service that indexes application documents and combines keyword and semantic matching through a REST API.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-meilisearch--meilisearch)
+- **Topics:** [Search](../topics/search.md#repo-meilisearch--meilisearch) | [Backend Development](../topics/backend-development.md#repo-meilisearch--meilisearch) | [Self Hosted](../topics/self-hosted.md#repo-meilisearch--meilisearch) | [Ecommerce](../topics/ecommerce.md#repo-meilisearch--meilisearch) | [Cloud](../topics/cloud.md#repo-meilisearch--meilisearch)
+- **Kind:** Service
+- **Interfaces:** API
+- **Ecosystems:** None established
+- **Best for:** Developers adding search suggestions and filters to a product catalog; Teams combining text relevance with location-based results
+- **Languages:** Rust
+- **License:** MIT AND OpenLDAP AND BUSL-1.1
+- **Lifecycle:** Active
+- **GitHub stars:** 60,277
+
+**Key features**
+
+  - Matches misspelled queries and supports configurable synonyms
+  - Combines full-text and vector retrieval in hybrid searches
+  - Filters by facets and sorts by document attributes or geographic location
+
 <a id="repo-microsoft--aspire"></a>
 
 ## [aspire](https://github.com/microsoft/aspire)
@@ -99,6 +123,29 @@ A multi-language, code-first toolchain for defining, running, observing, and dep
   - Code-defined services, frontends, containers, databases, caches, and connections
   - CLI that runs the defined application locally
   - OpenTelemetry-based observability
+
+<a id="repo-pingcap--tidb"></a>
+
+## [TiDB](https://github.com/pingcap/tidb)
+
+TiDB is a distributed SQL database that serves transactions and analytical queries through a MySQL-compatible connection.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-pingcap--tidb)
+- **Topics:** [Databases](../topics/databases.md#repo-pingcap--tidb) | [Data Processing](../topics/data-processing.md#repo-pingcap--tidb) | [Self Hosted](../topics/self-hosted.md#repo-pingcap--tidb) | [Cloud](../topics/cloud.md#repo-pingcap--tidb) | [Search](../topics/search.md#repo-pingcap--tidb) | [Open Source](../topics/open-source.md#repo-pingcap--tidb)
+- **Kind:** Service
+- **Interfaces:** API
+- **Ecosystems:** None established
+- **Best for:** Applications that need transactions across multiple storage nodes; Teams running analytics on data that changes throughout the day
+- **Languages:** Go
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 40,848
+
+**Key features**
+
+  - Two-phase commit coordinates transactions across nodes.
+  - Raft replicates data and supports automatic failover.
+  - TiFlash takes columnar replicas of TiKV rows for analytical queries.
 
 <a id="repo-pipedreamhq--pipedream"></a>
 

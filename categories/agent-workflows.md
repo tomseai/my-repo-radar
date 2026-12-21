@@ -2,7 +2,7 @@
 
 # Agent Workflows
 
-[Back to the main catalog](../README.md) | **29 repositories**
+[Back to the main catalog](../README.md) | **30 repositories**
 
 ## Topics in this category
 
@@ -11,21 +11,22 @@
 - [Agent Harnesses](../topics/agent-harnesses.md) (2)
 - [Agent Memory](../topics/agent-memory.md) (1)
 - [Agent Orchestration](../topics/agent-orchestration.md) (4)
-- [Agent Skills](../topics/agent-skills.md) (27)
+- [Agent Skills](../topics/agent-skills.md) (28)
 - [AI Agents](../topics/ai-agents.md) (9)
 - [Automation](../topics/automation.md) (8)
 - [Browser Automation](../topics/browser-automation.md) (2)
-- [Code Review](../topics/code-review.md) (12)
-- [Coding Agents](../topics/coding-agents.md) (27)
+- [Code Review](../topics/code-review.md) (13)
+- [Coding Agents](../topics/coding-agents.md) (28)
 - [Computer Use](../topics/computer-use.md) (1)
 - [Context Engineering](../topics/context-engineering.md) (8)
-- [Debugging](../topics/debugging.md) (2)
+- [Debugging](../topics/debugging.md) (3)
 - [Developer Productivity](../topics/developer-productivity.md) (19)
 - [Documentation](../topics/documentation.md) (5)
+- [Formal Verification](../topics/formal-verification.md) (1)
 - [Git](../topics/git.md) (3)
 - [GitHub](../topics/github.md) (4)
 - [MCP](../topics/mcp.md) (7)
-- [Multi Agent](../topics/multi-agent.md) (7)
+- [Multi Agent](../topics/multi-agent.md) (8)
 - [Observability](../topics/observability.md) (1)
 - [Parallel Agents](../topics/parallel-agents.md) (3)
 - [Prompt Engineering](../topics/prompt-engineering.md) (5)
@@ -33,7 +34,7 @@
 - [Reference](../topics/reference.md) (1)
 - [Security](../topics/security.md) (2)
 - [Spec Driven Development](../topics/spec-driven-development.md) (9)
-- [Task Planning](../topics/task-planning.md) (16)
+- [Task Planning](../topics/task-planning.md) (17)
 - [Testing](../topics/testing.md) (12)
 - [Tutorials](../topics/tutorials.md) (1)
 - [Visualization](../topics/visualization.md) (1)
@@ -500,6 +501,29 @@ A collection of nine focused agent skills for planning and implementing changes,
   - Plans changes with an architecture decision record and a companion implementation plan
   - Reviews changes for defects and unnecessary complexity and maintains behavior-focused tests
   - Implements plans with independent review and can delegate work into an isolated Git worktree
+
+<a id="repo-michael-denyer--pstack-claude"></a>
+
+## [pstack](https://github.com/michael-denyer/pstack-claude)
+
+A port of the Cursor pstack skills that guides coding agents through planning, delegation, review and verification using tools specific to each host.
+
+- **Category:** [Agent Workflows](../categories/agent-workflows.md#repo-michael-denyer--pstack-claude)
+- **Topics:** [Agent Skills](../topics/agent-skills.md#repo-michael-denyer--pstack-claude) | [Coding Agents](../topics/coding-agents.md#repo-michael-denyer--pstack-claude) | [Task Planning](../topics/task-planning.md#repo-michael-denyer--pstack-claude) | [Multi Agent](../topics/multi-agent.md#repo-michael-denyer--pstack-claude) | [Code Review](../topics/code-review.md#repo-michael-denyer--pstack-claude) | [Debugging](../topics/debugging.md#repo-michael-denyer--pstack-claude) | [Formal Verification](../topics/formal-verification.md#repo-michael-denyer--pstack-claude)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI
+- **Ecosystems:** Claude Code, Codex, Pi, GitHub Copilot, OpenCode
+- **Best for:** Teams sharing development playbooks across different coding agents; Maintainers who want bug fixes accompanied by regression evidence
+- **Languages:** JavaScript, Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 5,771
+
+**Key features**
+
+  - Routes requests to task-specific playbooks through poteto-mode
+  - Guides delegates through reproducing a bug and checking the fix against the same case
+  - Creates reusable project skills for verifying selected invariants
 
 <a id="repo-obra--superpowers"></a>
 

@@ -1,0 +1,89 @@
+schema_version: 3
+repository_id: github:KnowifyLab/Understand-Anything
+research:
+  state: complete
+  source_commit: 3fcd42f741650d8851f74d4b83cf9962a8d50e67
+  bundle_collected_at: 2026-12-21T15:15:26.092Z
+  researched_at: 2026-12-21T15:17:15.440Z
+  confidence: high
+classification:
+  primary_category: developer-tooling
+  topics:
+    - visualization
+    - codebase-indexing
+    - codebase-search
+    - code-review
+    - agent-skills
+    - multi-agent
+    - mcp
+    - documentation
+    - learning
+  ecosystems:
+    - claude-code
+    - codex
+    - cursor
+    - github-copilot
+    - gemini-cli
+    - opencode
+    - pi
+    - openclaw
+    - hermes-agent
+    - cline
+project:
+  name: Understand Anything
+  kind: skill-or-plugin
+  summary: >-
+    A coding-agent plugin that combines source parsing with model-generated
+    explanations to map a repository's structure and business flows in a
+    searchable browser dashboard.
+  best_for:
+    - Developers tracing dependencies while joining a project
+    - Teams sharing architecture walkthroughs and reviewing the impact of changes
+key_features:
+  - Link files, functions and classes to their dependencies and architectural layers
+  - Generate guided tours in dependency order and answer questions about the code
+  - Overlay the impact of a diff and refresh changed files after commits
+  - Map business processes separately from implementation structure
+  - Expose an existing graph to agent tools through an optional MCP server
+usage:
+  interfaces:
+    - agent-integration
+    - web
+    - ide
+    - cli
+  installation:
+    - Install through the Claude Code marketplace or a supported editor's plugin system
+    - Use the platform installer to link skills into the selected agent's directory
+    - Launch the standalone viewer with npx on Node.js 18 or later for existing graphs
+  setup: moderate
+technology:
+  languages:
+    - TypeScript
+  notable_components:
+    - Tree-sitter
+    - React Flow
+    - Node.js
+license:
+  spdx: MIT
+  name: MIT License
+  notes: The repository uses MIT terms. Hosted publishing is a separate paid offering.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v2.10.6
+  latest_release_at: "2026-12-17"
+strengths:
+  - Teammates can inspect a committed graph locally without model credentials
+  - Incremental analysis avoids repeating a full scan for each change
+caveats:
+  - Initial analysis of a large repository can consume substantial model tokens
+  - Business flows and summaries are model interpretations, unlike parsed imports
+  - The viewer manifest lists 2.10.8, while the latest project release in the feed is v2.10.6
+sources:
+  - https://raw.githubusercontent.com/KnowifyLab/Understand-Anything/3fcd42f741650d8851f74d4b83cf9962a8d50e67/README.md
+  - https://raw.githubusercontent.com/KnowifyLab/Understand-Anything/3fcd42f741650d8851f74d4b83cf9962a8d50e67/LICENSE
+  - https://raw.githubusercontent.com/KnowifyLab/Understand-Anything/3fcd42f741650d8851f74d4b83cf9962a8d50e67/install.sh
+  - https://raw.githubusercontent.com/KnowifyLab/Understand-Anything/3fcd42f741650d8851f74d4b83cf9962a8d50e67/understand-anything-plugin/packages/dashboard/package.json
+  - https://raw.githubusercontent.com/KnowifyLab/Understand-Anything/3fcd42f741650d8851f74d4b83cf9962a8d50e67/understand-anything-plugin/packages/viewer/package.json
+  - https://github.com/KnowifyLab/Understand-Anything/releases.atom
+  - https://github.com/KnowifyLab/Understand-Anything/releases/tag/v2.10.6

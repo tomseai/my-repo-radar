@@ -2,16 +2,16 @@
 
 # Documentation
 
-[Back to the main catalog](../README.md) | **50 repositories**
+[Back to the main catalog](../README.md) | **57 repositories**
 
 ## Primary categories represented
 
 - [Agent Workflows](../categories/agent-workflows.md) (5)
 - [AI Assistants](../categories/ai-assistants.md) (1)
-- [Developer Tooling](../categories/developer-tooling.md) (4)
+- [Developer Tooling](../categories/developer-tooling.md) (8)
 - [Frontend and UI](../categories/frontend-and-ui.md) (2)
 - [Learning and Reference](../categories/learning-and-reference.md) (32)
-- [Productivity and Content](../categories/productivity-and-content.md) (3)
+- [Productivity and Content](../categories/productivity-and-content.md) (6)
 - [Security and Safety](../categories/security-and-safety.md) (1)
 - [Testing and Quality](../categories/testing-and-quality.md) (2)
 
@@ -176,6 +176,29 @@ A compact interview-preparation guide that combines a suggested design discussio
   - Curated introductory links on scalability, distributed-systems concepts, and system-design patterns
   - Company engineering-blog directory for researching prospective interviewers
 
+<a id="repo-chekrizh--interactive-map-builder"></a>
+
+## [Interactive Map Builder](https://github.com/chekrizh/Interactive-Map-Builder)
+
+Two agent skills turn repository evidence into an offline HTML map that connects architectural diagrams and request paths to source lines.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-chekrizh--interactive-map-builder)
+- **Topics:** [Visualization](../topics/visualization.md#repo-chekrizh--interactive-map-builder) | [Agent Skills](../topics/agent-skills.md#repo-chekrizh--interactive-map-builder) | [Documentation](../topics/documentation.md#repo-chekrizh--interactive-map-builder) | [Developer Productivity](../topics/developer-productivity.md#repo-chekrizh--interactive-map-builder)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, Web
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Onboarding developers to an unfamiliar codebase; Explaining how a request moves between services and components
+- **Languages:** JavaScript, Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 13
+
+**Key features**
+
+  - Group independently running parts and their components using C4 concepts.
+  - Animate a particular scenario with an explanation at each hop.
+  - Navigate from a component to its files, code walkthrough or database tables.
+
 <a id="repo-code-hike--codehike"></a>
 
 ## [Code Hike](https://github.com/code-hike/codehike)
@@ -313,6 +336,29 @@ A beginner-oriented, iterative guide to applying domain-driven design from under
   - Eight stages: understand, discover, decompose, strategize, connect, organise, define, and code
   - Suggested collaborative modelling tools and the people to involve at each stage
   - Adaptation guidance for greenfield work, migrations, team changes, and learning
+
+<a id="repo-docmost--docmost"></a>
+
+## [Docmost](https://github.com/docmost/docmost)
+
+A web wiki for teams to coedit documentation, organize pages into spaces, discuss revisions and share selected material publicly.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-docmost--docmost)
+- **Topics:** [Documentation](../topics/documentation.md#repo-docmost--docmost) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-docmost--docmost) | [Self Hosted](../topics/self-hosted.md#repo-docmost--docmost) | [Search](../topics/search.md#repo-docmost--docmost) | [Visualization](../topics/visualization.md#repo-docmost--docmost) | [MCP](../topics/mcp.md#repo-docmost--docmost)
+- **Kind:** Application
+- **Interfaces:** Web, API, Agent integration
+- **Ecosystems:** None established
+- **Best for:** Teams maintaining shared handbooks or technical documentation; Groups migrating existing Notion or Markdown content into a self-hosted wiki
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 22,702
+
+**Key features**
+
+  - Coedit pages in real time and inspect page history
+  - Arrange nested pages by dragging them and assign labels for discovery
+  - Manage access through spaces and groups
 
 <a id="repo-donnemartin--system-design-primer"></a>
 
@@ -590,6 +636,29 @@ A portable agent-skill and Claude Code plugin for reviewing production code, arc
   - Covers production-code decay, test-suite decay, architecture, debt, health, and sweep modes
   - Produces a health dashboard and offers a separate GitHub Action for diff-only reviews
 
+<a id="repo-inkeep--openknowledge"></a>
+
+## [OpenKnowledge](https://github.com/inkeep/openknowledge)
+
+A visual Markdown and MDX editor for local notes, wikis and specifications with a linked-page graph, side-by-side AI editing and optional cloud collaboration.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-inkeep--openknowledge)
+- **Topics:** [Documentation](../topics/documentation.md#repo-inkeep--openknowledge) | [Local First](../topics/local-first.md#repo-inkeep--openknowledge) | [Search](../topics/search.md#repo-inkeep--openknowledge) | [Visualization](../topics/visualization.md#repo-inkeep--openknowledge) | [Agent Skills](../topics/agent-skills.md#repo-inkeep--openknowledge) | [MCP](../topics/mcp.md#repo-inkeep--openknowledge) | [AI Agents](../topics/ai-agents.md#repo-inkeep--openknowledge)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, CLI, Agent integration, API
+- **Ecosystems:** Claude Code, Codex, OpenCode, Pi
+- **Best for:** Writers maintaining a wiki in an existing folder of Markdown files; Teams preparing specifications with embedded HTML and interactive agent assistance
+- **Languages:** TypeScript
+- **License:** GPL-3.0-or-later
+- **Lifecycle:** Active
+- **GitHub stars:** 5,043
+
+**Key features**
+
+  - Opens existing Markdown folders, including Obsidian vaults.
+  - Combines visual editing with tabs, file navigation and search.
+  - Maps wiki links between pages in a graph.
+
 <a id="repo-innowhyte--gen-ai-patterns"></a>
 
 ## [Gen-AI Patterns](https://github.com/innowhyte/gen-ai-patterns)
@@ -658,6 +727,29 @@ A Markdown record of discussions between John Ousterhout and Robert C. Martin, h
   - Presents each participant's arguments in a direct, attributed dialogue format
   - Includes dedicated discussions and summaries for method length, comments, and test-driven development
   - Compares two rewrites of the PrimeGenerator example as concrete design material
+
+<a id="repo-knowifylab--understand-anything"></a>
+
+## [Understand Anything](https://github.com/KnowifyLab/Understand-Anything)
+
+A coding-agent plugin that combines source parsing with model-generated explanations to map a repository's structure and business flows in a searchable browser dashboard.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-knowifylab--understand-anything)
+- **Topics:** [Visualization](../topics/visualization.md#repo-knowifylab--understand-anything) | [Codebase Indexing](../topics/codebase-indexing.md#repo-knowifylab--understand-anything) | [Codebase Search](../topics/codebase-search.md#repo-knowifylab--understand-anything) | [Code Review](../topics/code-review.md#repo-knowifylab--understand-anything) | [Agent Skills](../topics/agent-skills.md#repo-knowifylab--understand-anything) | [Multi Agent](../topics/multi-agent.md#repo-knowifylab--understand-anything) | [MCP](../topics/mcp.md#repo-knowifylab--understand-anything) | [Documentation](../topics/documentation.md#repo-knowifylab--understand-anything) | [Learning](../topics/learning.md#repo-knowifylab--understand-anything)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, Web, IDE, CLI
+- **Ecosystems:** Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode, Pi, OpenClaw, Hermes Agent, Cline
+- **Best for:** Developers tracing dependencies while joining a project; Teams sharing architecture walkthroughs and reviewing the impact of changes
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 97,258
+
+**Key features**
+
+  - Link files, functions and classes to their dependencies and architectural layers
+  - Generate guided tours in dependency order and answer questions about the code
+  - Overlay the impact of a diff and refresh changed files after commits
 
 <a id="repo-langchain-ai--chat-langchain"></a>
 
@@ -797,6 +889,29 @@ A set of tools and libraries that turn Markdown headings and lists into interact
   - Themes, layouts, rich Markdown content, and document-level options
   - SVG and canvas renderers with SVG and PNG export
 
+<a id="repo-masscodeio--masscode"></a>
+
+## [massCode](https://github.com/massCodeIO/massCode)
+
+A desktop workspace for organizing code snippets, linked notes and API requests as local Markdown files. Developers can run request collections, sketch diagrams and share selected workflows with coding agents.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-masscodeio--masscode)
+- **Topics:** [Developer Productivity](../topics/developer-productivity.md#repo-masscodeio--masscode) | [API Development](../topics/api-development.md#repo-masscodeio--masscode) | [Testing](../topics/testing.md#repo-masscodeio--masscode) | [Local First](../topics/local-first.md#repo-masscodeio--masscode) | [Search](../topics/search.md#repo-masscodeio--masscode) | [Documentation](../topics/documentation.md#repo-masscodeio--masscode) | [Visualization](../topics/visualization.md#repo-masscodeio--masscode) | [MCP](../topics/mcp.md#repo-masscodeio--masscode) | [Local Models](../topics/local-models.md#repo-masscodeio--masscode) | [Multi Provider](../topics/multi-provider.md#repo-masscodeio--masscode)
+- **Kind:** Application
+- **Interfaces:** Desktop, CLI, API, Agent integration
+- **Ecosystems:** Ollama
+- **Best for:** Keeping reusable code and runnable API examples beside project notes; Maintaining a developer reference vault that can be tracked in Git
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 7,136
+
+**Key features**
+
+  - Organizes multi-part snippets with folders and tags and offers a system-wide picker
+  - Links notes to snippets and requests and displays note relationships as a graph
+  - Tests HTTP and GraphQL responses with assertions and JavaScript checks
+
 <a id="repo-microsoft--ai-for-beginners"></a>
 
 ## [Artificial Intelligence for Beginners](https://github.com/microsoft/AI-For-Beginners)
@@ -888,6 +1003,52 @@ An agent skill and plugin for producing recent, cited research briefs by searchi
   - Searches supported sources in parallel and ranks results by engagement, relevance, and freshness
   - Resolves relevant handles, repositories, subreddits, and other source-specific terms before retrieval
   - Merges cross-source stories and synthesizes a source-cited research brief
+
+<a id="repo-nebulatris--archproof"></a>
+
+## [Archproof](https://github.com/NebulaTris/archproof)
+
+A coding-agent skill that turns a repository into an interactive HTML architecture map and checks links between code components against a specific Git commit.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-nebulatris--archproof)
+- **Topics:** [Visualization](../topics/visualization.md#repo-nebulatris--archproof) | [Documentation](../topics/documentation.md#repo-nebulatris--archproof) | [Agent Skills](../topics/agent-skills.md#repo-nebulatris--archproof) | [Developer Productivity](../topics/developer-productivity.md#repo-nebulatris--archproof) | [Git](../topics/git.md#repo-nebulatris--archproof)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI, Web
+- **Ecosystems:** Claude Code, Codex, Pi, OpenCode, Hermes Agent
+- **Best for:** Developers tracing a feature across an unfamiliar codebase; Teams checking whether existing diagrams still match the implementation
+- **Languages:** Python, HTML, JavaScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 4
+
+**Key features**
+
+  - Links internal connections to source lines and reports unmapped files
+  - Plays annotated flows alongside synchronized sequence diagrams
+  - Compares imported Mermaid, PlantUML, draw.io and Excalidraw diagrams with the code map
+
+<a id="repo-nicobailon--visual-explainer"></a>
+
+## [Visual Explainer](https://github.com/nicobailon/visual-explainer)
+
+An agent skill that turns technical explanations, code changes and project plans into interactive HTML pages or slide decks for review in a browser.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-nicobailon--visual-explainer)
+- **Topics:** [Visualization](../topics/visualization.md#repo-nicobailon--visual-explainer) | [Agent Skills](../topics/agent-skills.md#repo-nicobailon--visual-explainer) | [Code Review](../topics/code-review.md#repo-nicobailon--visual-explainer) | [Task Planning](../topics/task-planning.md#repo-nicobailon--visual-explainer) | [Documentation](../topics/documentation.md#repo-nicobailon--visual-explainer) | [MCP](../topics/mcp.md#repo-nicobailon--visual-explainer)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI
+- **Ecosystems:** Claude Code, Pi, Codex, OpenCode, Cursor, OpenClaw, GitHub Copilot
+- **Best for:** Developers walking teammates through an architecture change; Reviewers comparing implementation options and recording decisions
+- **Languages:** JavaScript, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 11,857
+
+**Key features**
+
+  - Draws state transitions from code and highlights unreachable paths
+  - Compares a proposed plan with the codebase and presents fixes for review
+  - Presents diffs and project recaps as scrolling pages or slides
 
 <a id="repo-openai--openai-cookbook"></a>
 

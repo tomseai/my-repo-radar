@@ -1,0 +1,79 @@
+schema_version: 3
+repository_id: github:hhyqhh/inno-agent
+research:
+  state: complete
+  source_commit: 582b07cebf2615d6aca6a6ef27d34ee226bb1f49
+  bundle_collected_at: 2026-12-21T15:15:20.334Z
+  researched_at: 2026-12-21T15:16:38.468Z
+  confidence: high
+classification:
+  primary_category: learning-and-reference
+  topics:
+    - learning
+    - ai-agents
+    - agent-memory
+    - agent-skills
+    - chat-ui
+    - document-processing
+    - search
+    - multi-provider
+    - local-models
+    - computer-use
+    - self-hosted
+  ecosystems:
+    - pi
+project:
+  name: Inno Agent
+  kind: application
+  summary: >-
+    A personal tutor built on the Pi SDK that uses a learner profile, a study wiki
+    and previous conversations to tailor explanations, exercises and review reminders.
+  best_for:
+    - Independent learners returning to a subject across multiple sessions
+    - Practicing terminal exercises with feedback based on recorded runs
+key_features:
+  - Learners can inspect and correct recorded goals and misconceptions.
+  - Wiki search combines keyword matches with links in a knowledge graph.
+  - A full-text index retrieves relevant passages from earlier conversations.
+  - Practice Lab records terminal runs in the current workspace for the tutor to review.
+  - Scheduled reviews can reach learners through Feishu or WeChat.
+usage:
+  interfaces: [desktop, web, tui, cli, api]
+  installation:
+    - Desktop installers for Windows and macOS
+    - Node.js source build with npm
+    - Docker Compose for the web application
+  setup: moderate
+technology:
+  languages: [TypeScript]
+  notable_components:
+    - Pi coding-agent SDK
+    - Node.js
+    - React
+    - Electron
+    - SQLite FTS5
+license:
+  spdx: MIT
+  name: MIT License
+  notes: >-
+    Inno Agent uses MIT. The web build includes the AGPL-3.0 PPTist slide editor;
+    the README flags separate distribution obligations for that component.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v0.9.0
+  latest_release_at: "2026-12-11"
+strengths:
+  - Learners can revise their profile without rewriting the wiki or deleting session history.
+  - The terminal, browser and desktop interfaces share learning records.
+caveats:
+  - One process handles one active session and provides no tenant isolation.
+  - Model access requires configuration; paper Q&A also needs a remote embeddings endpoint.
+  - The desktop app enables computer control by default, while OS sandboxing is optional.
+sources:
+  - https://raw.githubusercontent.com/hhyqhh/inno-agent/582b07cebf2615d6aca6a6ef27d34ee226bb1f49/README.md
+  - https://raw.githubusercontent.com/hhyqhh/inno-agent/582b07cebf2615d6aca6a6ef27d34ee226bb1f49/LICENSE
+  - https://raw.githubusercontent.com/hhyqhh/inno-agent/582b07cebf2615d6aca6a6ef27d34ee226bb1f49/apps/inno-agent/package.json
+  - https://raw.githubusercontent.com/hhyqhh/inno-agent/582b07cebf2615d6aca6a6ef27d34ee226bb1f49/docker-compose.yml
+  - https://github.com/hhyqhh/inno-agent/releases.atom
+  - https://github.com/hhyqhh/inno-agent/releases/tag/v0.9.0

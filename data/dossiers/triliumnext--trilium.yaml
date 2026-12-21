@@ -1,0 +1,89 @@
+schema_version: 3
+repository_id: github:TriliumNext/Trilium
+research:
+  state: complete
+  source_commit: 918815e981da2083e1decf047477dc3e12d10bac
+  bundle_collected_at: 2026-12-21T15:15:51.992Z
+  researched_at: 2026-12-21T15:20:05.144Z
+  confidence: high
+classification:
+  ecosystems:
+    - ollama
+    - claude-code
+    - codex
+    - github-copilot
+  primary_category: productivity-and-content
+  topics:
+    - local-first
+    - search
+    - cross-device
+    - visualization
+    - self-hosted
+    - automation
+    - mcp
+    - local-models
+    - multi-provider
+    - open-source
+project:
+  name: Trilium Notes
+  kind: application
+  summary: >-
+    A personal knowledge base that organizes notes in a tree while letting
+    one note appear under multiple branches and in different collection views.
+  best_for:
+    - Maintaining a research notebook with overlapping subjects and projects
+key_features:
+  - Search full text and query notes by custom attributes
+  - Keep code, spreadsheets, diagrams and handwritten notes in the same tree
+  - View collections as calendars, Kanban boards, maps or presentations
+  - Automate note workflows with scripts and a REST API
+  - Connect external AI tools to notes through the built-in MCP server
+  - Use Ollama models or dedicated Claude Code, Codex and GitHub Copilot adapters in chat
+usage:
+  interfaces:
+    - desktop
+    - web
+    - mobile
+    - api
+    - agent-integration
+  installation:
+    - Windows, macOS and Linux desktop packages
+    - Android app via Google Play or release APK
+    - Self-hosted server via Docker
+  setup: low
+technology:
+  languages:
+    - TypeScript
+  notable_components:
+    - Electron
+    - Node.js
+    - SQLite
+    - CKEditor 5
+    - Capacitor
+license:
+  spdx: AGPL-3.0-or-later
+  name: GNU Affero General Public License v3.0 or later
+  notes: Modified versions must offer corresponding source to users interacting with them over a network.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v0.108.1
+  latest_release_at: "2026-12-11"
+strengths:
+  - A single note can serve several projects without maintaining separate copies
+  - The Android client keeps a complete offline copy of the notebook
+caveats:
+  - The official Android client requires a matching server version for synchronization.
+  - Browser access requires a server, and upstream tests only current Chrome and Firefox.
+sources:
+  - https://raw.githubusercontent.com/TriliumNext/Trilium/918815e981da2083e1decf047477dc3e12d10bac/README.md
+  - https://raw.githubusercontent.com/TriliumNext/Trilium/918815e981da2083e1decf047477dc3e12d10bac/LICENSE
+  - https://raw.githubusercontent.com/TriliumNext/Trilium/918815e981da2083e1decf047477dc3e12d10bac/package.json
+  - https://raw.githubusercontent.com/TriliumNext/Trilium/918815e981da2083e1decf047477dc3e12d10bac/apps/server/package.json
+  - https://raw.githubusercontent.com/TriliumNext/Trilium/918815e981da2083e1decf047477dc3e12d10bac/apps/mobile/package.json
+  - https://raw.githubusercontent.com/TriliumNext/Trilium/918815e981da2083e1decf047477dc3e12d10bac/apps/server/src/services/llm/providers/claude_agent.ts
+  - https://raw.githubusercontent.com/TriliumNext/Trilium/918815e981da2083e1decf047477dc3e12d10bac/apps/server/src/services/llm/providers/codex_agent.ts
+  - https://raw.githubusercontent.com/TriliumNext/Trilium/918815e981da2083e1decf047477dc3e12d10bac/apps/server/src/services/llm/providers/copilot_agent.ts
+  - https://raw.githubusercontent.com/TriliumNext/Trilium/918815e981da2083e1decf047477dc3e12d10bac/packages/trilium-core/src/services/llm/providers/local.ts
+  - https://github.com/TriliumNext/Trilium/releases.atom
+  - https://github.com/TriliumNext/Trilium/releases/tag/v0.108.1

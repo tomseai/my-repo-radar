@@ -2,17 +2,18 @@
 
 # Multi Agent
 
-[Back to the main catalog](../README.md) | **46 repositories**
+[Back to the main catalog](../README.md) | **50 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (10)
-- [Agent Workflows](../categories/agent-workflows.md) (7)
+- [Agent Workflows](../categories/agent-workflows.md) (8)
 - [Agent Workspaces](../categories/agent-workspaces.md) (14)
 - [AI Assistants](../categories/ai-assistants.md) (2)
 - [Coding Agents](../categories/coding-agents.md) (3)
-- [Context and Memory](../categories/context-and-memory.md) (3)
-- [Learning and Reference](../categories/learning-and-reference.md) (6)
+- [Context and Memory](../categories/context-and-memory.md) (4)
+- [Developer Tooling](../categories/developer-tooling.md) (1)
+- [Learning and Reference](../categories/learning-and-reference.md) (7)
 - [Security and Safety](../categories/security-and-safety.md) (1)
 
 <a id="repo-777genius--agent-teams-ai"></a>
@@ -360,6 +361,29 @@ An opinionated TypeScript configuration and extension collection for the Pi codi
   - Background terminals with a user interface for managing them
   - Subagents and workflows for Pi
 
+<a id="repo-eugeniughelbur--obsidian-second-brain"></a>
+
+## [obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain)
+
+Agent skills and hooks turn conversations into linked Markdown notes in an Obsidian vault and retrieve relevant context for later sessions.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-eugeniughelbur--obsidian-second-brain)
+- **Topics:** [Agent Memory](../topics/agent-memory.md#repo-eugeniughelbur--obsidian-second-brain) | [Agent Skills](../topics/agent-skills.md#repo-eugeniughelbur--obsidian-second-brain) | [Search](../topics/search.md#repo-eugeniughelbur--obsidian-second-brain) | [Local First](../topics/local-first.md#repo-eugeniughelbur--obsidian-second-brain) | [Multi Agent](../topics/multi-agent.md#repo-eugeniughelbur--obsidian-second-brain) | [MCP](../topics/mcp.md#repo-eugeniughelbur--obsidian-second-brain) | [Automation](../topics/automation.md#repo-eugeniughelbur--obsidian-second-brain) | [Local Models](../topics/local-models.md#repo-eugeniughelbur--obsidian-second-brain)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI
+- **Ecosystems:** Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Hermes Agent, Pi, Ollama
+- **Best for:** Keeping project decisions and tasks across coding sessions; Handing work between agents through a shared log
+- **Languages:** Python, Shell
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 5,750
+
+**Key features**
+
+  - Extract people, tasks and decisions from a chat into linked notes
+  - Optionally insert a short selection of relevant notes into incoming prompts
+  - Build a semantic search index using local Ollama embeddings or a remote endpoint
+
 <a id="repo-foundationagents--openmanus"></a>
 
 ## [OpenManus](https://github.com/FoundationAgents/OpenManus)
@@ -474,6 +498,29 @@ A local-first, SQLite-backed memory system for AI agents that stores project and
   - Buffer, episodic, and semantic memory layers with consolidation and decay
   - CLI commands for initialization, recall, capture, import, snapshots, and handoffs
   - Stdio MCP server plus HTTP API and an OpenClaw plugin
+
+<a id="repo-knowifylab--understand-anything"></a>
+
+## [Understand Anything](https://github.com/KnowifyLab/Understand-Anything)
+
+A coding-agent plugin that combines source parsing with model-generated explanations to map a repository's structure and business flows in a searchable browser dashboard.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-knowifylab--understand-anything)
+- **Topics:** [Visualization](../topics/visualization.md#repo-knowifylab--understand-anything) | [Codebase Indexing](../topics/codebase-indexing.md#repo-knowifylab--understand-anything) | [Codebase Search](../topics/codebase-search.md#repo-knowifylab--understand-anything) | [Code Review](../topics/code-review.md#repo-knowifylab--understand-anything) | [Agent Skills](../topics/agent-skills.md#repo-knowifylab--understand-anything) | [Multi Agent](../topics/multi-agent.md#repo-knowifylab--understand-anything) | [MCP](../topics/mcp.md#repo-knowifylab--understand-anything) | [Documentation](../topics/documentation.md#repo-knowifylab--understand-anything) | [Learning](../topics/learning.md#repo-knowifylab--understand-anything)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, Web, IDE, CLI
+- **Ecosystems:** Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode, Pi, OpenClaw, Hermes Agent, Cline
+- **Best for:** Developers tracing dependencies while joining a project; Teams sharing architecture walkthroughs and reviewing the impact of changes
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 97,258
+
+**Key features**
+
+  - Link files, functions and classes to their dependencies and architectural layers
+  - Generate guided tours in dependency order and answer questions about the code
+  - Overlay the impact of a diff and refresh changed files after commits
 
 <a id="repo-langchain-ai--deepagents"></a>
 
@@ -658,6 +705,29 @@ A Python memory framework and service for LLM applications and agents that provi
   - Unified API to add, retrieve, edit, delete, transfer, and roll back memories
   - MemCube containers for isolating and composing user, agent, project, or session memory
   - Plaintext vector and graph-oriented memory types alongside modular connectors and parsers
+
+<a id="repo-michael-denyer--pstack-claude"></a>
+
+## [pstack](https://github.com/michael-denyer/pstack-claude)
+
+A port of the Cursor pstack skills that guides coding agents through planning, delegation, review and verification using tools specific to each host.
+
+- **Category:** [Agent Workflows](../categories/agent-workflows.md#repo-michael-denyer--pstack-claude)
+- **Topics:** [Agent Skills](../topics/agent-skills.md#repo-michael-denyer--pstack-claude) | [Coding Agents](../topics/coding-agents.md#repo-michael-denyer--pstack-claude) | [Task Planning](../topics/task-planning.md#repo-michael-denyer--pstack-claude) | [Multi Agent](../topics/multi-agent.md#repo-michael-denyer--pstack-claude) | [Code Review](../topics/code-review.md#repo-michael-denyer--pstack-claude) | [Debugging](../topics/debugging.md#repo-michael-denyer--pstack-claude) | [Formal Verification](../topics/formal-verification.md#repo-michael-denyer--pstack-claude)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI
+- **Ecosystems:** Claude Code, Codex, Pi, GitHub Copilot, OpenCode
+- **Best for:** Teams sharing development playbooks across different coding agents; Maintainers who want bug fixes accompanied by regression evidence
+- **Languages:** JavaScript, Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 5,771
+
+**Key features**
+
+  - Routes requests to task-specific playbooks through poteto-mode
+  - Guides delegates through reproducing a bug and checking the fix against the same case
+  - Creates reusable project skills for verifying selected invariants
 
 <a id="repo-nibzard--awesome-agentic-patterns"></a>
 
@@ -957,6 +1027,29 @@ A local-first multi-agent coding workspace that aggregates sessions from many co
   - Imports existing agent sessions and supports multiple built-in agents plus Agent Client Protocol integrations
   - Multi-agent delegation through the bundled codeg-mcp companion
   - Parallel development with built-in Git worktree flows
+
+<a id="repo-thu-maic--openmaic"></a>
+
+## [OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)
+
+OpenMAIC builds interactive lessons from a topic or document. Learners can discuss the material with simulated teachers and classmates, answer quizzes and work through projects.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-thu-maic--openmaic)
+- **Topics:** [Learning](../topics/learning.md#repo-thu-maic--openmaic) | [Multi Agent](../topics/multi-agent.md#repo-thu-maic--openmaic) | [Generative UI](../topics/generative-ui.md#repo-thu-maic--openmaic) | [Document Processing](../topics/document-processing.md#repo-thu-maic--openmaic) | [Speech to Text](../topics/speech-to-text.md#repo-thu-maic--openmaic) | [Multi Provider](../topics/multi-provider.md#repo-thu-maic--openmaic) | [Local Models](../topics/local-models.md#repo-thu-maic--openmaic) | [Self Hosted](../topics/self-hosted.md#repo-thu-maic--openmaic)
+- **Kind:** Application
+- **Interfaces:** Web, Agent integration, SDK, API
+- **Ecosystems:** Pi, OpenClaw, Ollama, Vercel AI SDK
+- **Best for:** Learners turning reading material into guided practice; Educators preparing interactive lessons and editable slide decks
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 48,415
+
+**Key features**
+
+  - Generates slides, quizzes and interactive simulations from source material
+  - Combines spoken explanations, whiteboard demonstrations and classroom discussion
+  - Provides guided project work with a tutor and explanation boards
 
 <a id="repo-tinyhumansai--openhuman"></a>
 

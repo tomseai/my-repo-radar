@@ -1,0 +1,78 @@
+schema_version: 3
+repository_id: github:nextlevelbuilder/ui-ux-pro-max-skill
+research:
+  state: complete
+  source_commit: 52f80ca2a9afda6bd8496ef2dfc51185c6f89034
+  bundle_collected_at: 2026-12-21T15:15:40.796Z
+  researched_at: 2026-12-21T15:17:05.620Z
+  confidence: high
+classification:
+  primary_category: frontend-and-ui
+  topics:
+    - design-systems
+    - agent-skills
+    - frontend-development
+    - mobile-development
+    - accessibility
+    - search
+  ecosystems:
+    - claude-code
+    - cursor
+    - github-copilot
+    - codex
+    - gemini-cli
+    - opencode
+    - openclaw
+project:
+  name: UI UX Pro Max
+  kind: skill-or-plugin
+  summary: >-
+    A coding assistant skill that searches a local design catalog and builds
+    a design system from a product description, with implementation guidance
+    for web and mobile frameworks.
+  best_for:
+    - Developers selecting colors, typography and layouts for a new interface
+    - Teams applying a shared theme while allowing individual pages to differ
+key_features:
+  - Matches product types to styles, palettes and font combinations using BM25
+  - Provides guidance on accessible forms, text overflow and right-to-left layouts
+  - Saves shared design rules in Markdown alongside page-specific overrides
+  - Exports CSS or DTCG tokens and can generate an HTML preview
+usage:
+  interfaces:
+    - agent-integration
+    - cli
+  installation:
+    - Claude Code marketplace plugin
+    - GitHub CLI skill installation
+    - Install ui-ux-pro-max-cli with npm and select a host with uipro init
+  setup: low
+technology:
+  languages: [Python, TypeScript]
+  notable_components:
+    - CSV design catalogs
+    - BM25 search
+    - Node.js
+license:
+  spdx: MIT
+  name: MIT License
+  notes: Retain the copyright and permission notices when distributing substantial copies.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v2.15.0
+  latest_release_at: "2026-08-13"
+strengths:
+  - Catalog searches run locally with the Python standard library
+  - Saved rules and token exports let developers reuse decisions across sessions
+caveats:
+  - The search script requires Python 3 even when installation uses npm
+  - Machine-readable token exports omit page-specific overrides
+  - The project release is distinct from the installer manifest version of 2.5.0
+sources:
+  - https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/52f80ca2a9afda6bd8496ef2dfc51185c6f89034/README.md
+  - https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/52f80ca2a9afda6bd8496ef2dfc51185c6f89034/LICENSE
+  - https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/52f80ca2a9afda6bd8496ef2dfc51185c6f89034/cli/package.json
+  - https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/52f80ca2a9afda6bd8496ef2dfc51185c6f89034/docs/INSTALL.md
+  - https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases.atom
+  - https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0

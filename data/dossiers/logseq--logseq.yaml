@@ -1,0 +1,85 @@
+schema_version: 3
+repository_id: github:logseq/logseq
+research:
+  state: complete
+  source_commit: 329f10fc323f12e0688a662c25fc8c2dc23127f3
+  bundle_collected_at: 2026-12-21T15:15:29.776Z
+  researched_at: 2026-12-21T15:19:22.055Z
+  confidence: high
+classification:
+  primary_category: productivity-and-content
+  topics:
+    - local-first
+    - task-planning
+    - document-processing
+    - realtime-collaboration
+    - cross-device
+    - mcp
+    - search
+    - open-source
+  ecosystems:
+    - codex
+project:
+  name: Logseq
+  kind: application
+  summary: >-
+    A graph-based workspace for organizing notes, annotating PDFs and managing tasks. Its database edition stores graphs locally and offers optional collaboration across devices.
+  best_for:
+    - Researchers keeping reading notes and follow-up tasks together
+    - Teams evaluating shared graphs on noncritical projects
+key_features:
+  - Organize and structure notes with support for Markdown and Org-mode in file workflows
+  - Annotate PDFs and track tasks alongside notes
+  - Query desktop graphs through the CLI using the same local database
+  - Route assigned tasks and comments to a Codex session through AgentBridge
+  - Search graphs and work with pages and tasks through the REST API or MCP
+  - Extend the application with plugins and themes
+usage:
+  interfaces:
+    - desktop
+    - web
+    - mobile
+    - cli
+    - sdk
+    - api
+    - agent-integration
+  installation:
+    - Download a desktop build from GitHub Releases
+    - Try the database edition in the browser
+    - Request access to the iOS database alpha
+  setup: low
+technology:
+  languages:
+    - Clojure
+    - ClojureScript
+    - OCaml
+  notable_components:
+    - Electron
+    - SQLite
+    - Node.js
+license:
+  spdx: AGPL-3.0-only
+  name: GNU Affero General Public License v3.0
+  notes: The root license covers the application. The ClojureScript plugin API wrapper declares MIT separately.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: null
+  latest_release_at: null
+strengths:
+  - Desktop and command-line workflows share graph storage and backups
+  - The browser version lets users try database graphs without installing a desktop build
+caveats:
+  - The server-side graph API cannot process end-to-end encrypted graphs.
+  - The database edition is in beta; its iOS client and real-time collaboration are in alpha. The project warns of possible data loss and recommends backups.
+  - GitHub marks 2.0.4 as latest, but its title identifies a beta. The newer 2026-12-19 build is a nightly, leaving no confirmed stable release in the feed.
+sources:
+  - https://raw.githubusercontent.com/logseq/logseq/329f10fc323f12e0688a662c25fc8c2dc23127f3/README.md
+  - https://raw.githubusercontent.com/logseq/logseq/329f10fc323f12e0688a662c25fc8c2dc23127f3/LICENSE.md
+  - https://raw.githubusercontent.com/logseq/logseq/329f10fc323f12e0688a662c25fc8c2dc23127f3/package.json
+  - https://raw.githubusercontent.com/logseq/logseq/329f10fc323f12e0688a662c25fc8c2dc23127f3/resources/package.json
+  - https://raw.githubusercontent.com/logseq/logseq/329f10fc323f12e0688a662c25fc8c2dc23127f3/libs/cljs-sdk/package.json
+  - https://raw.githubusercontent.com/logseq/logseq/329f10fc323f12e0688a662c25fc8c2dc23127f3/docs/agent-guide/implemented/architecture/2026-08-24-logseq-runtime-and-engineering-guide.md
+  - https://github.com/logseq/logseq/releases.atom
+  - https://github.com/logseq/logseq/releases/tag/2.0.4
+  - https://api.github.com/repos/logseq/logseq/releases/latest

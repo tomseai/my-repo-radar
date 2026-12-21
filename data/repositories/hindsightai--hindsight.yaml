@@ -1,0 +1,94 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-21T15:16:53.676Z
+  classification:
+    primary_category: context-and-memory
+    state: confirmed
+    topics:
+      - agent-memory
+      - ai-agents
+      - context-engineering
+      - search
+      - mcp
+      - coding-agents
+      - multi-provider
+      - local-models
+      - self-hosted
+    technologies:
+      - python
+      - fastapi
+      - postgres
+      - typescript
+      - nextjs
+      - rust
+      - docker
+      - kubernetes
+    use_cases:
+      - build-ai-products
+      - improve-developer-workflow
+  summary:
+    one_line: A memory service that extracts facts from agent interactions, retrieves them across sessions and maintains evidence-linked observations for each memory bank.
+    why_useful: Applications can choose automatic memory capture through client wrappers or explicit API calls.
+  evidence:
+    - claim: A memory service that extracts facts from agent interactions, retrieves them across sessions and maintains evidence-linked observations for each memory bank.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/hindsightai/hindsight/58bdaee9d5329fae485a8af288f841d41f5d7146/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: Applications can choose automatic memory capture through client wrappers or explicit API calls.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/hindsightai/hindsight/58bdaee9d5329fae485a8af288f841d41f5d7146/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: Hindsight release v1.3.3 (2026-12-18).
+      source_type: release
+      url: https://github.com/hindsightai/hindsight/releases/tag/v1.3.3
+      checked_at: 2026-12-21
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:hindsightai/hindsight
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2025-10-30T11:49:48Z
+    default_branch: main
+    description: "Hindsight: Agent Memory That Learns"
+    disabled: false
+    fetched_at: 2026-12-21T15:14:26.253Z
+    fork: false
+    forks: 9280
+    homepage: https://hindsight.ai/oss
+    latest_release: null
+    license_spdx: MIT
+    open_issues: 193
+    primary_language: Python
+    pushed_at: 2026-12-21T15:11:01Z
+    stars: 75602
+    topics:
+      - agentic-ai
+      - agents
+      - ai-memory
+      - memory
+    updated_at: 2026-12-21T15:12:45Z
+  sources:
+    - observed_at: 2026-12-21T12:09:36Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: R_kgDOQMFwdQ
+  host: github.com
+  name: hindsight
+  owner: hindsightai
+  url: https://github.com/hindsightai/hindsight
+version: 1

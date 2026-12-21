@@ -1,0 +1,63 @@
+schema_version: 3
+repository_id: github:janestreet/agent_skills
+research:
+  state: complete
+  source_commit: 45a7e47ad18b692e0df94df5619bc38b482f3d51
+  bundle_collected_at: 2026-12-21T15:15:20.372Z
+  researched_at: 2026-12-21T15:17:01.035Z
+  confidence: high
+classification:
+  primary_category: learning-and-reference
+  topics:
+    - learning
+    - agent-skills
+    - llms
+  ecosystems: []
+project:
+  name: Jane Street Agent Skills
+  kind: skill-or-plugin
+  summary: >-
+    Jane Street's public skill collection currently offers a Socratic tutor
+    that guides learners through a topic by asking questions and tracking
+    which skills need further practice.
+  best_for:
+    - Learners who prefer answering questions to reading a one-shot explanation
+    - People adapting a general chatbot for structured practice on a chosen subject
+key_features:
+  - Begin with a diagnostic to establish the learner's starting point
+  - Map individual skills to proficiency levels from zero through five
+  - Ask a single question before moving on to the next
+  - Revisit earlier material at intervals and finish with an assessment
+usage:
+  interfaces:
+    - agent-integration
+  installation:
+    - Copy the socratic-tutor directory into a compatible agent's skills folder
+    - Alternatively paste the instructions into a chat or custom prompt
+  setup: low
+technology:
+  languages:
+    - Markdown
+  notable_components:
+    - SKILL.md instructions
+    - Host language model
+license:
+  spdx: MIT
+  name: MIT License
+  notes: Retain the copyright and permission notices when redistributing the skill or substantial portions.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: null
+  latest_release_at: null
+strengths:
+  - The same lesson structure works as a reusable agent skill or an ordinary chat prompt
+  - The proficiency map separates initial diagnosis from later assessment
+caveats:
+  - The repository supplies one instruction file for tutoring, not a standalone learning application
+  - Jane Street exports the skill from an internal repository and asks users to maintain adaptations separately
+  - The release feed contains no published versions
+sources:
+  - https://raw.githubusercontent.com/janestreet/agent_skills/45a7e47ad18b692e0df94df5619bc38b482f3d51/README.md
+  - https://raw.githubusercontent.com/janestreet/agent_skills/45a7e47ad18b692e0df94df5619bc38b482f3d51/LICENSE.md
+  - https://github.com/janestreet/agent_skills/releases.atom

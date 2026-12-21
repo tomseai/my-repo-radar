@@ -2,11 +2,13 @@
 
 # Learning
 
-[Back to the main catalog](../README.md) | **43 repositories**
+[Back to the main catalog](../README.md) | **51 repositories**
 
 ## Primary categories represented
 
-- [Learning and Reference](../categories/learning-and-reference.md) (43)
+- [Developer Tooling](../categories/developer-tooling.md) (2)
+- [Learning and Reference](../categories/learning-and-reference.md) (48)
+- [Productivity and Content](../categories/productivity-and-content.md) (1)
 
 <a id="repo-addyosmani--agent-engineer"></a>
 
@@ -514,6 +516,29 @@ A hands-on beginner course for GitHub Copilot CLI that uses a Python book collec
   - Runnable terminal examples and assignments in every chapter
   - A single Python book collection application used throughout the learning path
 
+<a id="repo-hhyqhh--inno-agent"></a>
+
+## [Inno Agent](https://github.com/hhyqhh/inno-agent)
+
+A personal tutor built on the Pi SDK that uses a learner profile, a study wiki and previous conversations to tailor explanations, exercises and review reminders.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-hhyqhh--inno-agent)
+- **Topics:** [Learning](../topics/learning.md#repo-hhyqhh--inno-agent) | [AI Agents](../topics/ai-agents.md#repo-hhyqhh--inno-agent) | [Agent Memory](../topics/agent-memory.md#repo-hhyqhh--inno-agent) | [Agent Skills](../topics/agent-skills.md#repo-hhyqhh--inno-agent) | [Chat UI](../topics/chat-ui.md#repo-hhyqhh--inno-agent) | [Document Processing](../topics/document-processing.md#repo-hhyqhh--inno-agent) | [Search](../topics/search.md#repo-hhyqhh--inno-agent) | [Multi Provider](../topics/multi-provider.md#repo-hhyqhh--inno-agent) | [Local Models](../topics/local-models.md#repo-hhyqhh--inno-agent) | [Computer Use](../topics/computer-use.md#repo-hhyqhh--inno-agent) | [Self Hosted](../topics/self-hosted.md#repo-hhyqhh--inno-agent)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, TUI, CLI, API
+- **Ecosystems:** Pi
+- **Best for:** Independent learners returning to a subject across multiple sessions; Practicing terminal exercises with feedback based on recorded runs
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 1,767
+
+**Key features**
+
+  - Learners can inspect and correct recorded goals and misconceptions.
+  - Wiki search combines keyword matches with links in a knowledge graph.
+  - A full-text index retrieves relevant passages from earlier conversations.
+
 <a id="repo-hkuds--deeptutor"></a>
 
 ## [DeepTutor](https://github.com/HKUDS/DeepTutor)
@@ -629,6 +654,29 @@ A practitioner-oriented Markdown collection of reusable generative-AI system pat
   - Includes concrete patterns such as graph indexes, sliding windows, grounding, routing, reranking, and hybrid retrieval
   - Gives a problem-first usage workflow: choose a pattern, adapt it, and document successes and failures
 
+<a id="repo-janestreet--agent_skills"></a>
+
+## [Jane Street Agent Skills](https://github.com/janestreet/agent_skills)
+
+Jane Street's public skill collection currently offers a Socratic tutor that guides learners through a topic by asking questions and tracking which skills need further practice.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-janestreet--agent_skills)
+- **Topics:** [Learning](../topics/learning.md#repo-janestreet--agent_skills) | [Agent Skills](../topics/agent-skills.md#repo-janestreet--agent_skills) | [LLMs](../topics/llms.md#repo-janestreet--agent_skills)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration
+- **Ecosystems:** None established
+- **Best for:** Learners who prefer answering questions to reading a one-shot explanation; People adapting a general chatbot for structured practice on a chosen subject
+- **Languages:** Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 21,047
+
+**Key features**
+
+  - Begin with a diagnostic to establish the learner's starting point
+  - Map individual skills to proficiency levels from zero through five
+  - Ask a single question before moving on to the next
+
 <a id="repo-johnousterhout--aposd-vs-clean-code"></a>
 
 ## [A Philosophy of Software Design vs Clean Code](https://github.com/johnousterhout/aposd-vs-clean-code)
@@ -652,6 +700,75 @@ A Markdown record of discussions between John Ousterhout and Robert C. Martin, h
   - Includes dedicated discussions and summaries for method length, comments, and test-driven development
   - Compares two rewrites of the PrimeGenerator example as concrete design material
 
+<a id="repo-knowifylab--understand-anything"></a>
+
+## [Understand Anything](https://github.com/KnowifyLab/Understand-Anything)
+
+A coding-agent plugin that combines source parsing with model-generated explanations to map a repository's structure and business flows in a searchable browser dashboard.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-knowifylab--understand-anything)
+- **Topics:** [Visualization](../topics/visualization.md#repo-knowifylab--understand-anything) | [Codebase Indexing](../topics/codebase-indexing.md#repo-knowifylab--understand-anything) | [Codebase Search](../topics/codebase-search.md#repo-knowifylab--understand-anything) | [Code Review](../topics/code-review.md#repo-knowifylab--understand-anything) | [Agent Skills](../topics/agent-skills.md#repo-knowifylab--understand-anything) | [Multi Agent](../topics/multi-agent.md#repo-knowifylab--understand-anything) | [MCP](../topics/mcp.md#repo-knowifylab--understand-anything) | [Documentation](../topics/documentation.md#repo-knowifylab--understand-anything) | [Learning](../topics/learning.md#repo-knowifylab--understand-anything)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, Web, IDE, CLI
+- **Ecosystems:** Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode, Pi, OpenClaw, Hermes Agent, Cline
+- **Best for:** Developers tracing dependencies while joining a project; Teams sharing architecture walkthroughs and reviewing the impact of changes
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 97,258
+
+**Key features**
+
+  - Link files, functions and classes to their dependencies and architectural layers
+  - Generate guided tours in dependency order and answer questions about the code
+  - Overlay the impact of a diff and refresh changed files after commits
+
+<a id="repo-lastknightcoder--tau"></a>
+
+## [Tau](https://github.com/LastKnightCoder/tau)
+
+A personal workspace that connects reading highlights, Markdown notes and tasks in a local library, with whiteboards and a graph for exploring relationships.
+
+- **Category:** [Productivity and Content](../categories/productivity-and-content.md#repo-lastknightcoder--tau)
+- **Topics:** [Local First](../topics/local-first.md#repo-lastknightcoder--tau) | [Visualization](../topics/visualization.md#repo-lastknightcoder--tau) | [Cross Device](../topics/cross-device.md#repo-lastknightcoder--tau) | [Task Planning](../topics/task-planning.md#repo-lastknightcoder--tau) | [Realtime Collaboration](../topics/realtime-collaboration.md#repo-lastknightcoder--tau) | [Learning](../topics/learning.md#repo-lastknightcoder--tau) | [MCP](../topics/mcp.md#repo-lastknightcoder--tau) | [Agent Skills](../topics/agent-skills.md#repo-lastknightcoder--tau)
+- **Kind:** Application
+- **Interfaces:** Desktop, Mobile, SDK, Agent integration
+- **Ecosystems:** Pi
+- **Best for:** Readers turning source material into articles and flashcards; People planning daily work alongside their notes
+- **Languages:** TypeScript
+- **License:** PolyForm-Noncommercial-1.0.0
+- **Lifecycle:** Active
+- **GitHub stars:** 251
+
+**Key features**
+
+  - Capture highlights with source references from web pages, PDFs and ebooks
+  - Edit Markdown in place and embed notes in whiteboard presentations
+  - Display the same records as a calendar, board, table or timeline
+
+<a id="repo-lhz56--bento"></a>
+
+## [Bento](https://github.com/lhz56/bento)
+
+A programming tutor that pairs runnable lessons with visual tours of repositories and prediction exercises based on real code changes.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-lhz56--bento)
+- **Topics:** [Learning](../topics/learning.md#repo-lhz56--bento) | [Tutorials](../topics/tutorials.md#repo-lhz56--bento) | [Visualization](../topics/visualization.md#repo-lhz56--bento) | [Code Review](../topics/code-review.md#repo-lhz56--bento) | [Git](../topics/git.md#repo-lhz56--bento) | [GitHub](../topics/github.md#repo-lhz56--bento) | [Pull Requests](../topics/pull-requests.md#repo-lhz56--bento) | [Multi Provider](../topics/multi-provider.md#repo-lhz56--bento) | [Local Models](../topics/local-models.md#repo-lhz56--bento) | [MCP](../topics/mcp.md#repo-lhz56--bento) | [Open Source](../topics/open-source.md#repo-lhz56--bento)
+- **Kind:** Application
+- **Interfaces:** Desktop, Web, Agent integration
+- **Ecosystems:** Claude Code, Codex, Gemini CLI, GitHub Copilot
+- **Best for:** Learners tracing a request through an unfamiliar codebase; Developers checking their understanding of agent-written edits
+- **Languages:** JavaScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 385
+
+**Key features**
+
+  - Map files and imports into application layers
+  - Compare both sides of a pull request and predict the effect of a change
+  - Match requests to lines in a local patch and revisit edits since a saved review
+
 <a id="repo-liquidslr--system-design-notes"></a>
 
 ## [System Design Interview Notes](https://github.com/liquidslr/system-design-notes)
@@ -674,6 +791,29 @@ Work-in-progress chapter notes and architecture diagrams based on both volumes o
   - Twenty-eight chapters covering scaling, estimation, an interview framework, and system-design case studies
   - Foundational material on load balancing, caching, replication, message queues, consistent hashing, and distributed data
   - Case studies for chat, search autocomplete, video, file sync, maps, email, object storage, payments, wallets, and exchanges
+
+<a id="repo-malav2110--explain-diff-html"></a>
+
+## [Explain Diff (HTML)](https://github.com/malav2110/explain-diff-html)
+
+A coding-agent skill that turns a Git change into an interactive HTML lesson. It follows execution across files so reviewers can trace the behavior behind a patch.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-malav2110--explain-diff-html)
+- **Topics:** [Code Review](../topics/code-review.md#repo-malav2110--explain-diff-html) | [Pull Requests](../topics/pull-requests.md#repo-malav2110--explain-diff-html) | [Git](../topics/git.md#repo-malav2110--explain-diff-html) | [Visualization](../topics/visualization.md#repo-malav2110--explain-diff-html) | [Learning](../topics/learning.md#repo-malav2110--explain-diff-html) | [Agent Skills](../topics/agent-skills.md#repo-malav2110--explain-diff-html)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Preparing to review a pull request that spans several layers; Teaching new contributors how an earlier fix addressed a reported failure
+- **Languages:** JavaScript, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 25
+
+**Key features**
+
+  - Accepts pull requests, branches and commit ranges
+  - Uses callers, commit messages and surrounding definitions to explain the diff
+  - Checks file and line references against the selected revision
 
 <a id="repo-mgechev--skills-best-practices"></a>
 
@@ -904,6 +1044,52 @@ An Apache-2.0 collection of 100-plus runnable AI-agent, agent-skill, RAG, genera
   - Agent skills installable through skills.sh and intended for Claude Code, Codex, Cursor, and compatible agents
   - Starter agents designed as small API-key-driven examples alongside more advanced tool- and memory-oriented agents
   - Multi-agent, voice, always-on, autonomous-game, and standalone tool categories
+
+<a id="repo-smashburger-dev--socratic-workshop"></a>
+
+## [Socratic Workshop](https://github.com/smashburger-dev/socratic-workshop)
+
+A tutoring skill for Claude Code and Codex that asks learners to explain a topic, revisits gaps in their reasoning and tests how they apply each idea.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-smashburger-dev--socratic-workshop)
+- **Topics:** [Learning](../topics/learning.md#repo-smashburger-dev--socratic-workshop) | [Agent Skills](../topics/agent-skills.md#repo-smashburger-dev--socratic-workshop) | [Visualization](../topics/visualization.md#repo-smashburger-dev--socratic-workshop)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Studying a book, paper or unfamiliar codebase through guided questions; Practicing predictions with interactive diagrams
+- **Languages:** Markdown, JavaScript, HTML
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 31
+
+**Key features**
+
+  - An initial diagnostic divides a topic into four to ten skills.
+  - A chat-based progress map tracks each skill on a scale from zero to five.
+  - Follow-up questions revisit earlier material and challenge correct answers.
+
+<a id="repo-thu-maic--openmaic"></a>
+
+## [OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)
+
+OpenMAIC builds interactive lessons from a topic or document. Learners can discuss the material with simulated teachers and classmates, answer quizzes and work through projects.
+
+- **Category:** [Learning and Reference](../categories/learning-and-reference.md#repo-thu-maic--openmaic)
+- **Topics:** [Learning](../topics/learning.md#repo-thu-maic--openmaic) | [Multi Agent](../topics/multi-agent.md#repo-thu-maic--openmaic) | [Generative UI](../topics/generative-ui.md#repo-thu-maic--openmaic) | [Document Processing](../topics/document-processing.md#repo-thu-maic--openmaic) | [Speech to Text](../topics/speech-to-text.md#repo-thu-maic--openmaic) | [Multi Provider](../topics/multi-provider.md#repo-thu-maic--openmaic) | [Local Models](../topics/local-models.md#repo-thu-maic--openmaic) | [Self Hosted](../topics/self-hosted.md#repo-thu-maic--openmaic)
+- **Kind:** Application
+- **Interfaces:** Web, Agent integration, SDK, API
+- **Ecosystems:** Pi, OpenClaw, Ollama, Vercel AI SDK
+- **Best for:** Learners turning reading material into guided practice; Educators preparing interactive lessons and editable slide decks
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 48,415
+
+**Key features**
+
+  - Generates slides, quizzes and interactive simulations from source material
+  - Combines spoken explanations, whiteboard demonstrations and classroom discussion
+  - Provides guided project work with a tutor and explanation boards
 
 <a id="repo-travisvn--awesome-claude-skills"></a>
 

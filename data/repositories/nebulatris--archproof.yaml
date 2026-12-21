@@ -1,0 +1,89 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-21T15:17:49.879Z
+  classification:
+    primary_category: developer-tooling
+    state: confirmed
+    topics:
+      - visualization
+      - documentation
+      - agent-skills
+      - developer-productivity
+      - git
+    technologies:
+      - python
+      - javascript
+    use_cases:
+      - improve-developer-workflow
+      - collaborate-on-work
+  summary:
+    one_line: A coding-agent skill that turns a repository into an interactive HTML architecture map and checks links between code components against a specific Git commit.
+    why_useful: Readers can inspect source evidence and explore multiple views in one offline HTML file.
+  evidence:
+    - claim: A coding-agent skill that turns a repository into an interactive HTML architecture map and checks links between code components against a specific Git commit.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/NebulaTris/archproof/4d83713fea121f08c090a3da450a111a3e262ec6/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: Readers can inspect source evidence and explore multiple views in one offline HTML file.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/NebulaTris/archproof/4d83713fea121f08c090a3da450a111a3e262ec6/README.md
+      checked_at: 2026-12-21
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:NebulaTris/archproof
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2026-12-06T11:41:53Z
+    default_branch: main
+    description: "Open-source agent skill: architecture diagrams that can't lie. Maps any repo into one interactive, code-proven map with animated flows, 6 diagram types, DESIGN.md brands and Figma/Mermaid/Excalidraw export."
+    disabled: false
+    fetched_at: 2026-12-21T15:14:26.253Z
+    fork: false
+    forks: 2
+    homepage: https://nebulatris.co/projects/archproof
+    latest_release: null
+    license_spdx: MIT
+    open_issues: 1
+    primary_language: HTML
+    pushed_at: 2026-12-08T04:39:33Z
+    stars: 4
+    topics:
+      - agent-skill
+      - agent-skills
+      - architecture-diagram
+      - claude-code
+      - codebase-visualization
+      - codex
+      - cursor
+      - developer-tools
+      - excalidraw
+      - figma
+      - github-copilot
+      - mermaid
+      - open-source
+      - skill
+    updated_at: 2026-12-21T13:50:02Z
+  sources:
+    - observed_at: 2026-12-21T13:50:01Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: R_kgDOWI4Lng
+  host: github.com
+  name: archproof
+  owner: NebulaTris
+  url: https://github.com/NebulaTris/archproof
+version: 1

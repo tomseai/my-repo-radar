@@ -1,0 +1,101 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-21T15:17:05.620Z
+  classification:
+    primary_category: frontend-and-ui
+    state: confirmed
+    topics:
+      - design-systems
+      - agent-skills
+      - frontend-development
+      - mobile-development
+      - accessibility
+      - search
+    technologies:
+      - python
+      - typescript
+      - nodejs
+    use_cases:
+      - design-interfaces
+      - build-web-applications
+  summary:
+    one_line: A coding assistant skill that searches a local design catalog and builds a design system from a product description, with implementation guidance for web and mobile frameworks.
+    why_useful: Catalog searches run locally with the Python standard library
+  evidence:
+    - claim: A coding assistant skill that searches a local design catalog and builds a design system from a product description, with implementation guidance for web and mobile frameworks.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/52f80ca2a9afda6bd8496ef2dfc51185c6f89034/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: Catalog searches run locally with the Python standard library
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/52f80ca2a9afda6bd8496ef2dfc51185c6f89034/README.md
+      checked_at: 2026-12-21
+      confidence: high
+    - claim: UI UX Pro Max release v2.15.0 (2026-08-13).
+      source_type: release
+      url: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0
+      checked_at: 2026-12-21
+      confidence: high
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:nextlevelbuilder/ui-ux-pro-max-skill
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2025-11-30T11:36:31Z
+    default_branch: main
+    description: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+    disabled: false
+    fetched_at: 2026-12-21T15:14:26.253Z
+    fork: false
+    forks: 17431
+    homepage: https://www.uupm.cc/
+    latest_release: null
+    license_spdx: MIT
+    open_issues: 100
+    primary_language: Python
+    pushed_at: 2026-12-21T13:05:35Z
+    stars: 166360
+    topics:
+      - ai-skills
+      - antigravity
+      - claude
+      - claude-code
+      - codex
+      - command-line
+      - copilot
+      - cursor-ai
+      - html5
+      - kiro
+      - landing-page
+      - mobile-ui
+      - qoder
+      - react
+      - tailwindcss
+      - trae
+      - ui-design
+      - uikit
+      - windsurf-ai
+    updated_at: 2026-12-21T15:13:42Z
+  sources:
+    - observed_at: 2026-12-21T10:42:38Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: R_kgDOQfttOw
+  host: github.com
+  name: ui-ux-pro-max-skill
+  owner: nextlevelbuilder
+  url: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+version: 1

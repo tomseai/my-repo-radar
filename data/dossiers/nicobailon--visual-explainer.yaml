@@ -1,0 +1,79 @@
+schema_version: 3
+repository_id: github:nicobailon/visual-explainer
+research:
+  state: complete
+  source_commit: 916b21212eac7ed002d00ef5dd12695099775521
+  bundle_collected_at: 2026-12-21T15:15:36.901Z
+  researched_at: 2026-12-21T15:17:05.620Z
+  confidence: high
+classification:
+  primary_category: productivity-and-content
+  topics:
+    - visualization
+    - agent-skills
+    - code-review
+    - task-planning
+    - documentation
+    - mcp
+  ecosystems:
+    - claude-code
+    - pi
+    - codex
+    - opencode
+    - cursor
+    - openclaw
+    - github-copilot
+project:
+  name: Visual Explainer
+  kind: skill-or-plugin
+  summary: >-
+    An agent skill that turns technical explanations, code changes and project
+    plans into interactive HTML pages or slide decks for review in a browser.
+  best_for:
+    - Developers walking teammates through an architecture change
+    - Reviewers comparing implementation options and recording decisions
+key_features:
+  - Draws state transitions from code and highlights unreachable paths
+  - Compares a proposed plan with the codebase and presents fixes for review
+  - Presents diffs and project recaps as scrolling pages or slides
+  - Exports HTML decks to PowerPoint and supports narrated MP4 walkthroughs
+  - Exposes preparation and rendering tools through Pi and a local MCP server
+usage:
+  interfaces:
+    - agent-integration
+    - cli
+  installation:
+    - Claude Code marketplace plugin or Pi package
+    - Copy the skill directory to a supported host
+    - Install the npm package for the stdio MCP server and exporters
+  setup: low
+technology:
+  languages: [JavaScript, TypeScript]
+  notable_components:
+    - Node.js
+    - PptxGenJS
+    - Pele
+    - Model Context Protocol
+license:
+  spdx: MIT
+  name: MIT License
+  notes: The skill uses MIT terms and bundles the MIT-licensed Pele renderer.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v0.16.0
+  latest_release_at: "2026-11-25"
+strengths:
+  - A portable HTML file preserves interactive diagrams outside the agent session
+  - Reviewers can return decisions to the agent from the generated page
+caveats:
+  - Video export requires Chrome, ffmpeg and playwright-core. Without a speech API key, videos use captions instead of narration.
+  - Static PowerPoint exports lose interactivity and substitute placeholders for Mermaid diagrams
+  - OpenClaw and GitHub Copilot use supplied instruction files rather than native plugins
+  - The MCP server renders supplied content and does not run a model itself
+sources:
+  - https://raw.githubusercontent.com/nicobailon/visual-explainer/916b21212eac7ed002d00ef5dd12695099775521/README.md
+  - https://raw.githubusercontent.com/nicobailon/visual-explainer/916b21212eac7ed002d00ef5dd12695099775521/LICENSE
+  - https://raw.githubusercontent.com/nicobailon/visual-explainer/916b21212eac7ed002d00ef5dd12695099775521/package.json
+  - https://github.com/nicobailon/visual-explainer/releases.atom
+  - https://github.com/nicobailon/visual-explainer/releases/tag/v0.16.0

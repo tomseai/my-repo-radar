@@ -2,11 +2,11 @@
 
 # Debugging
 
-[Back to the main catalog](../README.md) | **10 repositories**
+[Back to the main catalog](../README.md) | **11 repositories**
 
 ## Primary categories represented
 
-- [Agent Workflows](../categories/agent-workflows.md) (2)
+- [Agent Workflows](../categories/agent-workflows.md) (3)
 - [Automation and Tools](../categories/automation-and-tools.md) (1)
 - [Coding Agents](../categories/coding-agents.md) (2)
 - [Developer Tooling](../categories/developer-tooling.md) (2)
@@ -173,6 +173,29 @@ An interactive inspector and regression testing toolkit for MCP servers and appl
   - Exercise tools and resources
   - Debug OAuth flows
   - Run repeatable evaluations in CI
+
+<a id="repo-michael-denyer--pstack-claude"></a>
+
+## [pstack](https://github.com/michael-denyer/pstack-claude)
+
+A port of the Cursor pstack skills that guides coding agents through planning, delegation, review and verification using tools specific to each host.
+
+- **Category:** [Agent Workflows](../categories/agent-workflows.md#repo-michael-denyer--pstack-claude)
+- **Topics:** [Agent Skills](../topics/agent-skills.md#repo-michael-denyer--pstack-claude) | [Coding Agents](../topics/coding-agents.md#repo-michael-denyer--pstack-claude) | [Task Planning](../topics/task-planning.md#repo-michael-denyer--pstack-claude) | [Multi Agent](../topics/multi-agent.md#repo-michael-denyer--pstack-claude) | [Code Review](../topics/code-review.md#repo-michael-denyer--pstack-claude) | [Debugging](../topics/debugging.md#repo-michael-denyer--pstack-claude) | [Formal Verification](../topics/formal-verification.md#repo-michael-denyer--pstack-claude)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI
+- **Ecosystems:** Claude Code, Codex, Pi, GitHub Copilot, OpenCode
+- **Best for:** Teams sharing development playbooks across different coding agents; Maintainers who want bug fixes accompanied by regression evidence
+- **Languages:** JavaScript, Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 5,771
+
+**Key features**
+
+  - Routes requests to task-specific playbooks through poteto-mode
+  - Guides delegates through reproducing a bug and checking the fix against the same case
+  - Creates reusable project skills for verifying selected invariants
 
 <a id="repo-microsoft--vscode"></a>
 

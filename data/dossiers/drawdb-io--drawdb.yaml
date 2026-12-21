@@ -1,0 +1,70 @@
+schema_version: 3
+repository_id: github:drawdb-io/drawdb
+research:
+  state: complete
+  source_commit: a72a92dfa6bf6d0a732d05a3d70eeb83fb19b7ef
+  bundle_collected_at: 2026-12-21T15:15:16.118Z
+  researched_at: 2026-12-21T15:17:19.442Z
+  confidence: high
+classification:
+  primary_category: developer-tooling
+  topics:
+    - databases
+    - visualization
+    - code-generation
+    - backend-development
+    - self-hosted
+  ecosystems: []
+project:
+  name: drawDB
+  kind: application
+  summary: >-
+    A browser editor for modeling relational schemas as entity-relationship
+    diagrams, importing existing structures and generating SQL and migrations.
+  best_for:
+    - Developers planning table relationships before writing SQL
+    - Teams documenting an existing database without sharing its credentials
+key_features:
+  - Edit tables and relationships visually in a customizable workspace
+  - Import SQL scripts and export a diagram as SQL
+  - Generate migrations from schema changes
+  - Turn pasted metadata query results into an automatically arranged diagram
+  - Import schemas from PostgreSQL, MySQL, MariaDB, SQL Server, SQLite and Oracle
+usage:
+  interfaces:
+    - web
+  installation:
+    - Open the hosted editor at drawdb.app
+    - Install dependencies with npm and build the frontend from source
+    - Run the published Docker image or build it locally
+  setup: low
+technology:
+  languages:
+    - JavaScript
+  notable_components:
+    - React
+    - Vite
+    - Dexie
+    - DBML Core
+    - drawDB SQL parser
+license:
+  spdx: AGPL-3.0
+  name: GNU Affero General Public License v3
+  notes: Modified network deployments must offer interacting users the corresponding source.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v1.9.0
+  latest_release_at: "2026-11-01"
+strengths:
+  - The hosted editor supports modeling without an account
+  - Database import uses schema metadata without requiring row data or a connection string
+caveats:
+  - Self-hosted file sharing needs the separate drawDB server and a configured backend URL
+  - Database import involves running a query in an external SQL client and pasting its output
+sources:
+  - https://raw.githubusercontent.com/drawdb-io/drawdb/a72a92dfa6bf6d0a732d05a3d70eeb83fb19b7ef/README.md
+  - https://raw.githubusercontent.com/drawdb-io/drawdb/a72a92dfa6bf6d0a732d05a3d70eeb83fb19b7ef/LICENSE
+  - https://raw.githubusercontent.com/drawdb-io/drawdb/a72a92dfa6bf6d0a732d05a3d70eeb83fb19b7ef/package.json
+  - https://github.com/drawdb-io/drawdb/releases.atom
+  - https://github.com/drawdb-io/drawdb/releases/tag/v1.9.0

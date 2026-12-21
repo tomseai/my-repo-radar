@@ -2,14 +2,14 @@
 
 # Databases
 
-[Back to the main catalog](../README.md) | **12 repositories**
+[Back to the main catalog](../README.md) | **18 repositories**
 
 ## Primary categories represented
 
 - [Backend and Services](../categories/backend-and-services.md) (1)
-- [Context and Memory](../categories/context-and-memory.md) (2)
-- [Data and Processing](../categories/data-and-processing.md) (5)
-- [Developer Tooling](../categories/developer-tooling.md) (1)
+- [Context and Memory](../categories/context-and-memory.md) (3)
+- [Data and Processing](../categories/data-and-processing.md) (9)
+- [Developer Tooling](../categories/developer-tooling.md) (2)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (1)
 - [Learning and Reference](../categories/learning-and-reference.md) (2)
 
@@ -82,6 +82,29 @@ A reactive database and application backend that combines strongly consistent Ty
   - Client libraries for dynamic live-updating applications
   - Self-hosted dashboard and CLI alongside the backend
 
+<a id="repo-deeplethe--utopia"></a>
+
+## [Utopia](https://github.com/deeplethe/utopia)
+
+A self-hosted knowledge graph application that extracts facts from records, tracks both when they applied and when they were learned, and lets teams investigate changes through a graph browser, chat or API.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-deeplethe--utopia)
+- **Topics:** [Data Processing](../topics/data-processing.md#repo-deeplethe--utopia) | [Databases](../topics/databases.md#repo-deeplethe--utopia) | [Document Processing](../topics/document-processing.md#repo-deeplethe--utopia) | [Search](../topics/search.md#repo-deeplethe--utopia) | [Self Hosted](../topics/self-hosted.md#repo-deeplethe--utopia) | [Local Models](../topics/local-models.md#repo-deeplethe--utopia) | [AI Agents](../topics/ai-agents.md#repo-deeplethe--utopia) | [MCP](../topics/mcp.md#repo-deeplethe--utopia) | [Chat UI](../topics/chat-ui.md#repo-deeplethe--utopia) | [Visualization](../topics/visualization.md#repo-deeplethe--utopia)
+- **Kind:** Application
+- **Interfaces:** Web, API, Agent integration, CLI
+- **Ecosystems:** None established
+- **Best for:** Reconstructing which contract terms applied before a later amendment; Reviewing disputed facts and entity matches across business records
+- **Languages:** Rust, TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 7,945
+
+**Key features**
+
+  - Import documents and spreadsheets or submit structured observations via API
+  - Define entity types and relationships in an ontology editor
+  - Link corrections to earlier versions while preserving source evidence
+
 <a id="repo-dolthub--dolt"></a>
 
 ## [Dolt](https://github.com/dolthub/dolt)
@@ -104,6 +127,29 @@ A Go SQL database that versions tables and schema with Git-like cloning, branchi
   - Git-like clone, branch, merge, push, pull, commit, diff, and history operations for tables
   - MySQL-compatible server and client interfaces for SQL data and schema access
   - SQL system tables, functions, and stored procedures for version-control operations
+
+<a id="repo-drawdb-io--drawdb"></a>
+
+## [drawDB](https://github.com/drawdb-io/drawdb)
+
+A browser editor for modeling relational schemas as entity-relationship diagrams, importing existing structures and generating SQL and migrations.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-drawdb-io--drawdb)
+- **Topics:** [Databases](../topics/databases.md#repo-drawdb-io--drawdb) | [Visualization](../topics/visualization.md#repo-drawdb-io--drawdb) | [Code Generation](../topics/code-generation.md#repo-drawdb-io--drawdb) | [Backend Development](../topics/backend-development.md#repo-drawdb-io--drawdb) | [Self Hosted](../topics/self-hosted.md#repo-drawdb-io--drawdb)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** None established
+- **Best for:** Developers planning table relationships before writing SQL; Teams documenting an existing database without sharing its credentials
+- **Languages:** JavaScript
+- **License:** AGPL-3.0
+- **Lifecycle:** Active
+- **GitHub stars:** 40,523
+
+**Key features**
+
+  - Edit tables and relationships visually in a customizable workspace
+  - Import SQL scripts and export a diagram as SQL
+  - Generate migrations from schema changes
 
 <a id="repo-effect-ts--effect"></a>
 
@@ -243,6 +289,52 @@ A semantic ontology system that builds and serves governed business context from
   - Certify definitions and exchange models as Apache Ossie YAML
   - Retrieve relevant context and validate generated SQL against the catalog
 
+<a id="repo-pingcap--tidb"></a>
+
+## [TiDB](https://github.com/pingcap/tidb)
+
+TiDB is a distributed SQL database that serves transactions and analytical queries through a MySQL-compatible connection.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-pingcap--tidb)
+- **Topics:** [Databases](../topics/databases.md#repo-pingcap--tidb) | [Data Processing](../topics/data-processing.md#repo-pingcap--tidb) | [Self Hosted](../topics/self-hosted.md#repo-pingcap--tidb) | [Cloud](../topics/cloud.md#repo-pingcap--tidb) | [Search](../topics/search.md#repo-pingcap--tidb) | [Open Source](../topics/open-source.md#repo-pingcap--tidb)
+- **Kind:** Service
+- **Interfaces:** API
+- **Ecosystems:** None established
+- **Best for:** Applications that need transactions across multiple storage nodes; Teams running analytics on data that changes throughout the day
+- **Languages:** Go
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 40,848
+
+**Key features**
+
+  - Two-phase commit coordinates transactions across nodes.
+  - Raft replicates data and supports automatic failover.
+  - TiFlash takes columnar replicas of TiKV rows for analytical queries.
+
+<a id="repo-sqlitebrowser--sqlitebrowser"></a>
+
+## [DB Browser for SQLite](https://github.com/sqlitebrowser/sqlitebrowser)
+
+A desktop editor for SQLite files that combines a table grid, visual schema controls and a SQL query window with result plots.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-sqlitebrowser--sqlitebrowser)
+- **Topics:** [Databases](../topics/databases.md#repo-sqlitebrowser--sqlitebrowser) | [Data Processing](../topics/data-processing.md#repo-sqlitebrowser--sqlitebrowser) | [Visualization](../topics/visualization.md#repo-sqlitebrowser--sqlitebrowser) | [Local First](../topics/local-first.md#repo-sqlitebrowser--sqlitebrowser) | [Open Source](../topics/open-source.md#repo-sqlitebrowser--sqlitebrowser)
+- **Kind:** Application
+- **Interfaces:** Desktop
+- **Ecosystems:** None established
+- **Best for:** Inspecting and correcting records without writing SQL; Moving data between SQLite files, CSV tables and SQL dumps
+- **Languages:** C++
+- **License:** MPL-2.0 OR GPL-3.0-or-later
+- **Lifecycle:** Active
+- **GitHub stars:** 24,923
+
+**Key features**
+
+  - Create database files, change table definitions and manage indexes.
+  - Search the grid and add, edit or remove rows.
+  - Import and export individual tables as CSV or whole databases as SQL dumps.
+
 <a id="repo-t3-oss--create-t3-app"></a>
 
 ## [create-t3-app](https://github.com/t3-oss/create-t3-app)
@@ -288,3 +380,49 @@ An embedded Rust SQL database with a SQLite-compatible frontend and an experimen
   - Compile SQL to virtual-machine bytecode
   - Work with SQLite files
   - Run exact vector searches through the engine
+
+<a id="repo-typedb--typedb"></a>
+
+## [TypeDB Community Edition](https://github.com/typedb/typedb)
+
+A database server that models entities, relations and attributes as types and uses TypeQL to query data across type hierarchies.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-typedb--typedb)
+- **Topics:** [Databases](../topics/databases.md#repo-typedb--typedb) | [Self Hosted](../topics/self-hosted.md#repo-typedb--typedb) | [Open Source](../topics/open-source.md#repo-typedb--typedb)
+- **Kind:** Service
+- **Interfaces:** API, CLI
+- **Ecosystems:** None established
+- **Best for:** Applications where relationships have distinct roles and properties; Querying mixed populations of related subtypes
+- **Languages:** Rust, TypeQL
+- **License:** MPL-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 4,558
+
+**Key features**
+
+  - Define inheritance, ownership and permitted roles in the schema
+  - Let relations participate in other relations
+  - Match instances across subtypes or bind the type itself to a query variable
+
+<a id="repo-volcengine--openviking"></a>
+
+## [OpenViking](https://github.com/volcengine/OpenViking)
+
+A context database that gives agents a shared virtual filesystem for project resources, persistent memories and skills, with semantic search by directory.
+
+- **Category:** [Context and Memory](../categories/context-and-memory.md#repo-volcengine--openviking)
+- **Topics:** [Agent Memory](../topics/agent-memory.md#repo-volcengine--openviking) | [Context Engineering](../topics/context-engineering.md#repo-volcengine--openviking) | [Agent Skills](../topics/agent-skills.md#repo-volcengine--openviking) | [Search](../topics/search.md#repo-volcengine--openviking) | [Databases](../topics/databases.md#repo-volcengine--openviking) | [MCP](../topics/mcp.md#repo-volcengine--openviking) | [Self Hosted](../topics/self-hosted.md#repo-volcengine--openviking) | [Local Models](../topics/local-models.md#repo-volcengine--openviking)
+- **Kind:** Service
+- **Interfaces:** API, SDK, CLI, Agent integration, Web, Desktop
+- **Ecosystems:** Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, Pi, OpenClaw, Hermes Agent, Ollama, LangChain, LangGraph
+- **Best for:** Teams sharing editable context across agents and sessions; Developers building retrieval into an agent through an SDK or HTTP
+- **Languages:** Python, Rust
+- **License:** AGPL-3.0
+- **Lifecycle:** Active
+- **GitHub stars:** 43,931
+
+**Key features**
+
+  - Browse resources by viking:// URI and read generated summaries before full documents
+  - Restrict direct or session-aware retrieval to a project subtree
+  - Archive sessions and extract memories into editable Markdown

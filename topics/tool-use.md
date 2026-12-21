@@ -2,13 +2,13 @@
 
 # Tool Use
 
-[Back to the main catalog](../README.md) | **32 repositories**
+[Back to the main catalog](../README.md) | **33 repositories**
 
 ## Primary categories represented
 
 - [Agent Frameworks](../categories/agent-frameworks.md) (9)
 - [Agent Workspaces](../categories/agent-workspaces.md) (1)
-- [AI Assistants](../categories/ai-assistants.md) (1)
+- [AI Assistants](../categories/ai-assistants.md) (2)
 - [Automation and Tools](../categories/automation-and-tools.md) (5)
 - [Coding Agents](../categories/coding-agents.md) (4)
 - [Context and Memory](../categories/context-and-memory.md) (1)
@@ -246,6 +246,29 @@ A cross-platform terminal coding agent that combines model-provider access, code
   - Provides read, write, search, hash-anchored edit, structural-edit, and shell tools
   - Exposes LSP diagnostics, navigation, rename, code actions, and raw requests to the agent
   - Drives Debug Adapter Protocol sessions for breakpoints, stepping, stacks, variables, and evaluation
+
+<a id="repo-caudal-labs--caudalflow"></a>
+
+## [CaudalFlow](https://github.com/caudal-labs/caudalflow)
+
+A browser workspace for exploring a question through several AI chats and asking a model to combine selected threads into a new answer.
+
+- **Category:** [AI Assistants](../categories/ai-assistants.md#repo-caudal-labs--caudalflow)
+- **Topics:** [Chat UI](../topics/chat-ui.md#repo-caudal-labs--caudalflow) | [Visualization](../topics/visualization.md#repo-caudal-labs--caudalflow) | [Context Engineering](../topics/context-engineering.md#repo-caudal-labs--caudalflow) | [Tool Use](../topics/tool-use.md#repo-caudal-labs--caudalflow) | [Multi Provider](../topics/multi-provider.md#repo-caudal-labs--caudalflow) | [Local Models](../topics/local-models.md#repo-caudal-labs--caudalflow) | [Self Hosted](../topics/self-hosted.md#repo-caudal-labs--caudalflow)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** Vercel AI SDK
+- **Best for:** Comparing competing explanations without losing the original discussion; Organizing follow-up questions across separate research projects
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 40
+
+**Key features**
+
+  - Start a branch from a passage or an entire reply with inherited context.
+  - Give a merge node a question to answer using several parent conversations.
+  - Ask the sidebar assistant to create, connect or revise nodes.
 
 <a id="repo-composiohq--composio"></a>
 

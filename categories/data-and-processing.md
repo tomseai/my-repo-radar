@@ -2,34 +2,40 @@
 
 # Data and Processing
 
-[Back to the main catalog](../README.md) | **8 repositories**
+[Back to the main catalog](../README.md) | **14 repositories**
 
 ## Topics in this category
 
 - [Agent Frameworks](../topics/agent-frameworks.md) (1)
 - [Agent Skills](../topics/agent-skills.md) (1)
-- [AI Agents](../topics/ai-agents.md) (2)
-- [Automation](../topics/automation.md) (1)
-- [Backend Development](../topics/backend-development.md) (3)
+- [AI Agents](../topics/ai-agents.md) (3)
+- [Automation](../topics/automation.md) (2)
+- [Backend Development](../topics/backend-development.md) (4)
+- [Chat UI](../topics/chat-ui.md) (1)
+- [Cloud](../topics/cloud.md) (2)
 - [Cost Management](../topics/cost-management.md) (1)
-- [Data Processing](../topics/data-processing.md) (1)
-- [Databases](../topics/databases.md) (5)
+- [Data Processing](../topics/data-processing.md) (5)
+- [Databases](../topics/databases.md) (9)
 - [Deployment](../topics/deployment.md) (1)
-- [Document Processing](../topics/document-processing.md) (1)
+- [Document Processing](../topics/document-processing.md) (3)
+- [Ecommerce](../topics/ecommerce.md) (1)
 - [Evaluation](../topics/evaluation.md) (1)
 - [Frontend Development](../topics/frontend-development.md) (2)
 - [Git](../topics/git.md) (1)
 - [LLMs](../topics/llms.md) (1)
-- [Local First](../topics/local-first.md) (3)
+- [Local First](../topics/local-first.md) (4)
+- [Local Models](../topics/local-models.md) (1)
 - [Machine Learning](../topics/machine-learning.md) (1)
-- [MCP](../topics/mcp.md) (1)
+- [MCP](../topics/mcp.md) (2)
+- [Open Source](../topics/open-source.md) (3)
 - [Performance](../topics/performance.md) (1)
 - [Realtime](../topics/realtime.md) (4)
 - [Realtime Collaboration](../topics/realtime-collaboration.md) (2)
 - [Sandboxing](../topics/sandboxing.md) (1)
-- [Search](../topics/search.md) (1)
-- [Self Hosted](../topics/self-hosted.md) (2)
+- [Search](../topics/search.md) (5)
+- [Self Hosted](../topics/self-hosted.md) (7)
 - [UI Components](../topics/ui-components.md) (1)
+- [Visualization](../topics/visualization.md) (2)
 - [Web](../topics/web.md) (1)
 
 <a id="repo-babycommando--entity-db"></a>
@@ -78,6 +84,29 @@ A reactive database and application backend that combines strongly consistent Ty
   - Client libraries for dynamic live-updating applications
   - Self-hosted dashboard and CLI alongside the backend
 
+<a id="repo-deeplethe--utopia"></a>
+
+## [Utopia](https://github.com/deeplethe/utopia)
+
+A self-hosted knowledge graph application that extracts facts from records, tracks both when they applied and when they were learned, and lets teams investigate changes through a graph browser, chat or API.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-deeplethe--utopia)
+- **Topics:** [Data Processing](../topics/data-processing.md#repo-deeplethe--utopia) | [Databases](../topics/databases.md#repo-deeplethe--utopia) | [Document Processing](../topics/document-processing.md#repo-deeplethe--utopia) | [Search](../topics/search.md#repo-deeplethe--utopia) | [Self Hosted](../topics/self-hosted.md#repo-deeplethe--utopia) | [Local Models](../topics/local-models.md#repo-deeplethe--utopia) | [AI Agents](../topics/ai-agents.md#repo-deeplethe--utopia) | [MCP](../topics/mcp.md#repo-deeplethe--utopia) | [Chat UI](../topics/chat-ui.md#repo-deeplethe--utopia) | [Visualization](../topics/visualization.md#repo-deeplethe--utopia)
+- **Kind:** Application
+- **Interfaces:** Web, API, Agent integration, CLI
+- **Ecosystems:** None established
+- **Best for:** Reconstructing which contract terms applied before a later amendment; Reviewing disputed facts and entity matches across business records
+- **Languages:** Rust, TypeScript
+- **License:** Apache-2.0
+- **Lifecycle:** Experimental
+- **GitHub stars:** 7,945
+
+**Key features**
+
+  - Import documents and spreadsheets or submit structured observations via API
+  - Define entity types and relationships in an ontology editor
+  - Link corrections to earlier versions while preserving source evidence
+
 <a id="repo-dolthub--dolt"></a>
 
 ## [Dolt](https://github.com/dolthub/dolt)
@@ -124,6 +153,29 @@ A collaboration SDK and hosted infrastructure for adding realtime synchronizatio
   - Supplies React, JavaScript, Node, REST, Python, and Yjs integrations, plus packages for React Flow, CodeMirror, and ProseMirror
   - Includes collaborative UI components and presence, storage, and room primitives
 
+<a id="repo-meilisearch--meilisearch"></a>
+
+## [Meilisearch](https://github.com/meilisearch/meilisearch)
+
+A Rust search service that indexes application documents and combines keyword and semantic matching through a REST API.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-meilisearch--meilisearch)
+- **Topics:** [Search](../topics/search.md#repo-meilisearch--meilisearch) | [Backend Development](../topics/backend-development.md#repo-meilisearch--meilisearch) | [Self Hosted](../topics/self-hosted.md#repo-meilisearch--meilisearch) | [Ecommerce](../topics/ecommerce.md#repo-meilisearch--meilisearch) | [Cloud](../topics/cloud.md#repo-meilisearch--meilisearch)
+- **Kind:** Service
+- **Interfaces:** API
+- **Ecosystems:** None established
+- **Best for:** Developers adding search suggestions and filters to a product catalog; Teams combining text relevance with location-based results
+- **Languages:** Rust
+- **License:** MIT AND OpenLDAP AND BUSL-1.1
+- **Lifecycle:** Active
+- **GitHub stars:** 60,277
+
+**Key features**
+
+  - Matches misspelled queries and supports configurable synonyms
+  - Combines full-text and vector retrieval in hybrid searches
+  - Filters by facets and sorts by document attributes or geographic location
+
 <a id="repo-neondatabase--electric"></a>
 
 ## [Electric](https://github.com/neondatabase/electric)
@@ -147,6 +199,75 @@ A monorepo for an agent platform built on Electric's Postgres read-path sync eng
   - Read-path synchronization from Postgres with partial replication through Shapes
   - Low-level HTTP API designed to work with CDNs for scalable data delivery
 
+<a id="repo-pingcap--tidb"></a>
+
+## [TiDB](https://github.com/pingcap/tidb)
+
+TiDB is a distributed SQL database that serves transactions and analytical queries through a MySQL-compatible connection.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-pingcap--tidb)
+- **Topics:** [Databases](../topics/databases.md#repo-pingcap--tidb) | [Data Processing](../topics/data-processing.md#repo-pingcap--tidb) | [Self Hosted](../topics/self-hosted.md#repo-pingcap--tidb) | [Cloud](../topics/cloud.md#repo-pingcap--tidb) | [Search](../topics/search.md#repo-pingcap--tidb) | [Open Source](../topics/open-source.md#repo-pingcap--tidb)
+- **Kind:** Service
+- **Interfaces:** API
+- **Ecosystems:** None established
+- **Best for:** Applications that need transactions across multiple storage nodes; Teams running analytics on data that changes throughout the day
+- **Languages:** Go
+- **License:** Apache-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 40,848
+
+**Key features**
+
+  - Two-phase commit coordinates transactions across nodes.
+  - Raft replicates data and supports automatic failover.
+  - TiFlash takes columnar replicas of TiKV rows for analytical queries.
+
+<a id="repo-sqlitebrowser--sqlitebrowser"></a>
+
+## [DB Browser for SQLite](https://github.com/sqlitebrowser/sqlitebrowser)
+
+A desktop editor for SQLite files that combines a table grid, visual schema controls and a SQL query window with result plots.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-sqlitebrowser--sqlitebrowser)
+- **Topics:** [Databases](../topics/databases.md#repo-sqlitebrowser--sqlitebrowser) | [Data Processing](../topics/data-processing.md#repo-sqlitebrowser--sqlitebrowser) | [Visualization](../topics/visualization.md#repo-sqlitebrowser--sqlitebrowser) | [Local First](../topics/local-first.md#repo-sqlitebrowser--sqlitebrowser) | [Open Source](../topics/open-source.md#repo-sqlitebrowser--sqlitebrowser)
+- **Kind:** Application
+- **Interfaces:** Desktop
+- **Ecosystems:** None established
+- **Best for:** Inspecting and correcting records without writing SQL; Moving data between SQLite files, CSV tables and SQL dumps
+- **Languages:** C++
+- **License:** MPL-2.0 OR GPL-3.0-or-later
+- **Lifecycle:** Active
+- **GitHub stars:** 24,923
+
+**Key features**
+
+  - Create database files, change table definitions and manage indexes.
+  - Search the grid and add, edit or remove rows.
+  - Import and export individual tables as CSV or whole databases as SQL dumps.
+
+<a id="repo-the-vibe-company--quivr"></a>
+
+## [Quivr](https://github.com/The-Vibe-Company/quivr)
+
+Quivr indexes incoming documents and images so applications can search existing content and receive alerts when new material matches a rule.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-the-vibe-company--quivr)
+- **Topics:** [Search](../topics/search.md#repo-the-vibe-company--quivr) | [Data Processing](../topics/data-processing.md#repo-the-vibe-company--quivr) | [Document Processing](../topics/document-processing.md#repo-the-vibe-company--quivr) | [Automation](../topics/automation.md#repo-the-vibe-company--quivr) | [Self Hosted](../topics/self-hosted.md#repo-the-vibe-company--quivr)
+- **Kind:** Service
+- **Interfaces:** API, Web
+- **Ecosystems:** None established
+- **Best for:** Teams monitoring an evolving document collection for specific topics; Developers adding hybrid search to an ingestion pipeline
+- **Languages:** Go, TypeScript, Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 39,713
+
+**Key features**
+
+  - Accepts uploads over HTTP or collects content through source connectors
+  - Uses plugins to read file formats and prepare searchable representations
+  - Supports hybrid retrieval with Weaviate
+
 <a id="repo-tursodatabase--turso"></a>
 
 ## [Turso Database](https://github.com/tursodatabase/turso)
@@ -169,6 +290,29 @@ An embedded Rust SQL database with a SQLite-compatible frontend and an experimen
   - Compile SQL to virtual-machine bytecode
   - Work with SQLite files
   - Run exact vector searches through the engine
+
+<a id="repo-typedb--typedb"></a>
+
+## [TypeDB Community Edition](https://github.com/typedb/typedb)
+
+A database server that models entities, relations and attributes as types and uses TypeQL to query data across type hierarchies.
+
+- **Category:** [Data and Processing](../categories/data-and-processing.md#repo-typedb--typedb)
+- **Topics:** [Databases](../topics/databases.md#repo-typedb--typedb) | [Self Hosted](../topics/self-hosted.md#repo-typedb--typedb) | [Open Source](../topics/open-source.md#repo-typedb--typedb)
+- **Kind:** Service
+- **Interfaces:** API, CLI
+- **Ecosystems:** None established
+- **Best for:** Applications where relationships have distinct roles and properties; Querying mixed populations of related subtypes
+- **Languages:** Rust, TypeQL
+- **License:** MPL-2.0
+- **Lifecycle:** Active
+- **GitHub stars:** 4,558
+
+**Key features**
+
+  - Define inheritance, ownership and permitted roles in the schema
+  - Let relations participate in other relations
+  - Match instances across subtypes or bind the type itself to a query variable
 
 <a id="repo-ucbepic--docetl"></a>
 

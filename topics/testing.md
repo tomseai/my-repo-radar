@@ -2,7 +2,7 @@
 
 # Testing
 
-[Back to the main catalog](../README.md) | **47 repositories**
+[Back to the main catalog](../README.md) | **49 repositories**
 
 ## Primary categories represented
 
@@ -13,8 +13,8 @@
 - [Backend and Services](../categories/backend-and-services.md) (3)
 - [Coding Agents](../categories/coding-agents.md) (1)
 - [Context and Memory](../categories/context-and-memory.md) (1)
-- [Developer Tooling](../categories/developer-tooling.md) (2)
-- [Frontend and UI](../categories/frontend-and-ui.md) (2)
+- [Developer Tooling](../categories/developer-tooling.md) (3)
+- [Frontend and UI](../categories/frontend-and-ui.md) (3)
 - [Infrastructure and Ops](../categories/infrastructure-and-ops.md) (2)
 - [Learning and Reference](../categories/learning-and-reference.md) (4)
 - [LLM Observability](../categories/llm-observability.md) (3)
@@ -709,6 +709,52 @@ A portable agent-skill and Claude Code plugin for reviewing production code, arc
   - Produces symptom, source, consequence, and remedy chains with book citations and severity
   - Covers production-code decay, test-suite decay, architecture, debt, health, and sweep modes
   - Produces a health dashboard and offers a separate GitHub Action for diff-only reviews
+
+<a id="repo-jakubkrehel--skills"></a>
+
+## [Jakub Krehel's Interface Skills](https://github.com/jakubkrehel/skills)
+
+A set of agent skills for turning designs into working interfaces and reviewing screens or proposed changes for usability and visual consistency.
+
+- **Category:** [Frontend and UI](../categories/frontend-and-ui.md#repo-jakubkrehel--skills)
+- **Topics:** [Frontend Development](../topics/frontend-development.md#repo-jakubkrehel--skills) | [Agent Skills](../topics/agent-skills.md#repo-jakubkrehel--skills) | [Accessibility](../topics/accessibility.md#repo-jakubkrehel--skills) | [Design Systems](../topics/design-systems.md#repo-jakubkrehel--skills) | [Code Review](../topics/code-review.md#repo-jakubkrehel--skills) | [Pull Requests](../topics/pull-requests.md#repo-jakubkrehel--skills) | [Testing](../topics/testing.md#repo-jakubkrehel--skills)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration
+- **Ecosystems:** None established
+- **Best for:** Frontend teams implementing mockups with existing design tokens; Reviewers looking for UI regressions introduced by a pull request
+- **Languages:** Markdown
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 14,364
+
+**Key features**
+
+  - Rank issues across a whole flow or limit the review to a branch or local diff
+  - Check keyboard navigation, focus, form labels and announcements against WCAG 2.2
+  - Generate color palettes and check contrast between semantic colors
+
+<a id="repo-masscodeio--masscode"></a>
+
+## [massCode](https://github.com/massCodeIO/massCode)
+
+A desktop workspace for organizing code snippets, linked notes and API requests as local Markdown files. Developers can run request collections, sketch diagrams and share selected workflows with coding agents.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-masscodeio--masscode)
+- **Topics:** [Developer Productivity](../topics/developer-productivity.md#repo-masscodeio--masscode) | [API Development](../topics/api-development.md#repo-masscodeio--masscode) | [Testing](../topics/testing.md#repo-masscodeio--masscode) | [Local First](../topics/local-first.md#repo-masscodeio--masscode) | [Search](../topics/search.md#repo-masscodeio--masscode) | [Documentation](../topics/documentation.md#repo-masscodeio--masscode) | [Visualization](../topics/visualization.md#repo-masscodeio--masscode) | [MCP](../topics/mcp.md#repo-masscodeio--masscode) | [Local Models](../topics/local-models.md#repo-masscodeio--masscode) | [Multi Provider](../topics/multi-provider.md#repo-masscodeio--masscode)
+- **Kind:** Application
+- **Interfaces:** Desktop, CLI, API, Agent integration
+- **Ecosystems:** Ollama
+- **Best for:** Keeping reusable code and runnable API examples beside project notes; Maintaining a developer reference vault that can be tracked in Git
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 7,136
+
+**Key features**
+
+  - Organizes multi-part snippets with folders and tags and offers a system-wide picker
+  - Links notes to snippets and requests and displays note relationships as a graph
+  - Tests HTTP and GraphQL responses with assertions and JavaScript checks
 
 <a id="repo-mattpocock--skills"></a>
 

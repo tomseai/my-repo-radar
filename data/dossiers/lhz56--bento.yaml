@@ -1,0 +1,83 @@
+schema_version: 3
+repository_id: github:lhz56/bento
+research:
+  state: complete
+  source_commit: b390b30ddcfde3e12801bba1f77e8875ef20659d
+  bundle_collected_at: 2026-12-21T15:15:28.097Z
+  researched_at: 2026-12-21T15:16:48.927Z
+  confidence: high
+classification:
+  primary_category: learning-and-reference
+  topics:
+    - learning
+    - tutorials
+    - visualization
+    - code-review
+    - git
+    - github
+    - pull-requests
+    - multi-provider
+    - local-models
+    - mcp
+    - open-source
+  ecosystems:
+    - claude-code
+    - codex
+    - gemini-cli
+    - github-copilot
+project:
+  name: Bento
+  kind: application
+  summary: >-
+    A programming tutor that pairs runnable lessons with visual tours of repositories and prediction exercises based on real code changes.
+  best_for:
+    - Learners tracing a request through an unfamiliar codebase
+    - Developers checking their understanding of agent-written edits
+key_features:
+  - Map files and imports into application layers
+  - Compare both sides of a pull request and predict the effect of a change
+  - Match requests to lines in a local patch and revisit edits since a saved review
+  - Generate lessons through dedicated Claude Code, Codex, Gemini CLI and Copilot CLI adapters or a local model endpoint
+  - Explore public repositories from an MCP client
+usage:
+  interfaces:
+    - desktop
+    - web
+    - agent-integration
+  installation:
+    - Open the browser edition for public walkthroughs
+    - Download a Mac app, Windows installer or Linux AppImage
+  setup: low
+technology:
+  languages:
+    - JavaScript
+  notable_components:
+    - React
+    - Electron
+    - Vite
+license:
+  spdx: MIT
+  name: MIT License
+  notes: Copies or substantial portions must retain the copyright and permission notices.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v0.3.18
+  latest_release_at: "2026-12-20"
+strengths:
+  - Local Git reviews work offline without a model
+  - Questions link back to specific patch lines so learners can check the explanation
+caveats:
+  - Simulations illustrate selected expressions without executing the project or its tests
+  - Windows and Linux downloads are unsigned early builds
+  - The hosted MCP service reads public repositories only
+  - Mac builds and updates come from the separate bento-releases repository
+sources:
+  - https://raw.githubusercontent.com/lhz56/bento/b390b30ddcfde3e12801bba1f77e8875ef20659d/README.md
+  - https://raw.githubusercontent.com/lhz56/bento/b390b30ddcfde3e12801bba1f77e8875ef20659d/LICENSE
+  - https://raw.githubusercontent.com/lhz56/bento/b390b30ddcfde3e12801bba1f77e8875ef20659d/package.json
+  - https://raw.githubusercontent.com/lhz56/bento/b390b30ddcfde3e12801bba1f77e8875ef20659d/docs/ARCHITECTURE.md
+  - https://raw.githubusercontent.com/lhz56/bento/b390b30ddcfde3e12801bba1f77e8875ef20659d/docs/FEATURES.md
+  - https://github.com/lhz56/bento/releases.atom
+  - https://raw.githubusercontent.com/lhz56/bento/b390b30ddcfde3e12801bba1f77e8875ef20659d/docs/RELEASING.md
+  - https://github.com/lhz56/bento-releases/releases/tag/v0.3.18

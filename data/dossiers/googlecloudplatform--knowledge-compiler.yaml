@@ -1,0 +1,83 @@
+schema_version: 3
+repository_id: github:GoogleCloudPlatform/knowledge-compiler
+research:
+  state: complete
+  source_commit: cb72983154da8b30d48ac5d1334ed0bf5e594151
+  bundle_collected_at: 2026-12-21T15:15:17.313Z
+  researched_at: 2026-12-21T15:16:59.581Z
+  confidence: high
+classification:
+  primary_category: context-and-memory
+  topics:
+    - agent-memory
+    - agent-skills
+    - document-processing
+    - local-first
+    - search
+    - visualization
+    - mcp
+    - context-engineering
+  ecosystems:
+    - gemini-cli
+    - claude-code
+    - cursor
+    - github-copilot
+    - codex
+    - opencode
+    - hermes-agent
+    - openclaw
+project:
+  name: Knowledge Compiler
+  kind: skill-or-plugin
+  summary: >-
+    A set of coding-agent skills and Python tools that compile documents and
+    conversations into a local Markdown wiki for reuse across sessions.
+  best_for:
+    - Engineers carrying project knowledge between coding agents
+    - Exploring links between notes and checking source references
+key_features:
+  - Extract source material from slide decks, spreadsheets, documents, PDFs and URLs
+  - Check Open Knowledge Format v0.3 structure, links and footnotes
+  - Rank matching notes with BM25 without maintaining a separate database
+  - Explore the graph in a WebGL viewer or export it as a standalone HTML file
+  - Optionally expose vault queries over local stdio or Cloud Run MCP
+usage:
+  interfaces:
+    - agent-integration
+    - cli
+    - web
+    - api
+  installation:
+    - Install the Antigravity plugin or Gemini CLI extension from GitHub
+    - Use the cross-agent installer to link skills into supported agent directories
+    - Install the standalone command suite with pip and Python 3.10 or later
+  setup: moderate
+technology:
+  languages:
+    - Python
+  notable_components:
+    - Open Knowledge Format v0.3
+    - PyYAML
+    - WebGL
+    - Model Context Protocol
+license:
+  spdx: Apache-2.0
+  name: Apache License 2.0
+  notes: Redistribution requires a license copy and notices identifying modified files.
+status:
+  lifecycle: active
+  archived: false
+  latest_release: v1.4.5
+  latest_release_at: "2026-12-18"
+strengths:
+  - The same Markdown files serve as agent context and a human-readable wiki
+  - Local search and visualization work without deploying an MCP server
+caveats:
+  - Offline PDF extraction from the CLI needs pdftotext or the optional pypdf dependency
+  - The local MCP tools are read-only; optional remote writes require the Cloud Run deployment
+sources:
+  - https://raw.githubusercontent.com/GoogleCloudPlatform/knowledge-compiler/cb72983154da8b30d48ac5d1334ed0bf5e594151/README.md
+  - https://raw.githubusercontent.com/GoogleCloudPlatform/knowledge-compiler/cb72983154da8b30d48ac5d1334ed0bf5e594151/LICENSE
+  - https://raw.githubusercontent.com/GoogleCloudPlatform/knowledge-compiler/cb72983154da8b30d48ac5d1334ed0bf5e594151/pyproject.toml
+  - https://github.com/GoogleCloudPlatform/knowledge-compiler/releases.atom
+  - https://github.com/GoogleCloudPlatform/knowledge-compiler/releases/tag/v1.4.5

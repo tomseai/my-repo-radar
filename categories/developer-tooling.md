@@ -2,45 +2,49 @@
 
 # Developer Tooling
 
-[Back to the main catalog](../README.md) | **26 repositories**
+[Back to the main catalog](../README.md) | **33 repositories**
 
 ## Topics in this category
 
-- [Agent Skills](../topics/agent-skills.md) (5)
+- [Agent Skills](../topics/agent-skills.md) (10)
 - [AI Agents](../topics/ai-agents.md) (2)
-- [API Development](../topics/api-development.md) (1)
+- [API Development](../topics/api-development.md) (2)
 - [Authentication](../topics/authentication.md) (1)
 - [Automation](../topics/automation.md) (3)
-- [Backend Development](../topics/backend-development.md) (1)
+- [Backend Development](../topics/backend-development.md) (2)
 - [Chat UI](../topics/chat-ui.md) (1)
-- [Code Generation](../topics/code-generation.md) (1)
-- [Code Review](../topics/code-review.md) (1)
-- [Codebase Indexing](../topics/codebase-indexing.md) (1)
-- [Codebase Search](../topics/codebase-search.md) (2)
+- [Code Generation](../topics/code-generation.md) (2)
+- [Code Review](../topics/code-review.md) (4)
+- [Codebase Indexing](../topics/codebase-indexing.md) (2)
+- [Codebase Search](../topics/codebase-search.md) (3)
 - [Data Processing](../topics/data-processing.md) (1)
-- [Databases](../topics/databases.md) (1)
+- [Databases](../topics/databases.md) (2)
 - [Debugging](../topics/debugging.md) (2)
-- [Developer Productivity](../topics/developer-productivity.md) (20)
-- [Documentation](../topics/documentation.md) (4)
+- [Developer Productivity](../topics/developer-productivity.md) (24)
+- [Documentation](../topics/documentation.md) (8)
 - [Formal Verification](../topics/formal-verification.md) (3)
 - [Frontend Development](../topics/frontend-development.md) (5)
-- [Git](../topics/git.md) (4)
-- [GitHub](../topics/github.md) (2)
+- [Git](../topics/git.md) (7)
+- [GitHub](../topics/github.md) (3)
+- [Learning](../topics/learning.md) (2)
 - [LLMs](../topics/llms.md) (4)
-- [Local First](../topics/local-first.md) (1)
+- [Local First](../topics/local-first.md) (2)
+- [Local Models](../topics/local-models.md) (1)
 - [Machine Learning](../topics/machine-learning.md) (1)
-- [MCP](../topics/mcp.md) (5)
-- [Multi Provider](../topics/multi-provider.md) (1)
+- [MCP](../topics/mcp.md) (7)
+- [Multi Agent](../topics/multi-agent.md) (1)
+- [Multi Provider](../topics/multi-provider.md) (2)
 - [Observability](../topics/observability.md) (1)
 - [Open Source](../topics/open-source.md) (5)
 - [Parallel Agents](../topics/parallel-agents.md) (1)
 - [Performance](../topics/performance.md) (4)
-- [Pull Requests](../topics/pull-requests.md) (1)
+- [Pull Requests](../topics/pull-requests.md) (3)
 - [Realtime Collaboration](../topics/realtime-collaboration.md) (1)
-- [Search](../topics/search.md) (1)
+- [Search](../topics/search.md) (2)
 - [Security](../topics/security.md) (2)
-- [Testing](../topics/testing.md) (2)
-- [Visualization](../topics/visualization.md) (5)
+- [Self Hosted](../topics/self-hosted.md) (1)
+- [Testing](../topics/testing.md) (3)
+- [Visualization](../topics/visualization.md) (11)
 - [Web](../topics/web.md) (4)
 - [Worktrees](../topics/worktrees.md) (1)
 
@@ -182,6 +186,29 @@ A Rust command-line search tool that recursively searches files with regular exp
   - File-type filters and user-defined file-type rules
   - Unicode-aware search, match context, multiple patterns, and colorized output
 
+<a id="repo-chekrizh--interactive-map-builder"></a>
+
+## [Interactive Map Builder](https://github.com/chekrizh/Interactive-Map-Builder)
+
+Two agent skills turn repository evidence into an offline HTML map that connects architectural diagrams and request paths to source lines.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-chekrizh--interactive-map-builder)
+- **Topics:** [Visualization](../topics/visualization.md#repo-chekrizh--interactive-map-builder) | [Agent Skills](../topics/agent-skills.md#repo-chekrizh--interactive-map-builder) | [Documentation](../topics/documentation.md#repo-chekrizh--interactive-map-builder) | [Developer Productivity](../topics/developer-productivity.md#repo-chekrizh--interactive-map-builder)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, Web
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Onboarding developers to an unfamiliar codebase; Explaining how a request moves between services and components
+- **Languages:** JavaScript, Python
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 13
+
+**Key features**
+
+  - Group independently running parts and their components using C4 concepts.
+  - Animate a particular scenario with an explanation at each hop.
+  - Navigate from a component to its files, code walkthrough or database tables.
+
 <a id="repo-codeboarding--codeboarding"></a>
 
 ## [CodeBoarding](https://github.com/CodeBoarding/CodeBoarding)
@@ -273,6 +300,29 @@ A desktop interface for finding, installing and updating software across multipl
   - Search and manage packages in a bundled terminal UI without opening the desktop window
   - Manage Claude Code and Codex plugins and local Cursor imports through the optional Agent Skills extension
   - Search for packages across managers
+
+<a id="repo-drawdb-io--drawdb"></a>
+
+## [drawDB](https://github.com/drawdb-io/drawdb)
+
+A browser editor for modeling relational schemas as entity-relationship diagrams, importing existing structures and generating SQL and migrations.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-drawdb-io--drawdb)
+- **Topics:** [Databases](../topics/databases.md#repo-drawdb-io--drawdb) | [Visualization](../topics/visualization.md#repo-drawdb-io--drawdb) | [Code Generation](../topics/code-generation.md#repo-drawdb-io--drawdb) | [Backend Development](../topics/backend-development.md#repo-drawdb-io--drawdb) | [Self Hosted](../topics/self-hosted.md#repo-drawdb-io--drawdb)
+- **Kind:** Application
+- **Interfaces:** Web
+- **Ecosystems:** None established
+- **Best for:** Developers planning table relationships before writing SQL; Teams documenting an existing database without sharing its credentials
+- **Languages:** JavaScript
+- **License:** AGPL-3.0
+- **Lifecycle:** Active
+- **GitHub stars:** 40,523
+
+**Key features**
+
+  - Edit tables and relationships visually in a customizable workspace
+  - Import SQL scripts and export a diagram as SQL
+  - Generate migrations from schema changes
 
 <a id="repo-feenkcom--gtoolkit"></a>
 
@@ -366,6 +416,29 @@ A deep-learning file-content detector available as a Rust command-line tool and 
   - Scans individual files, standard input, batches, or directories recursively
   - Emits human-readable, MIME-type, label, JSON, JSONL, score, or custom output
 
+<a id="repo-knowifylab--understand-anything"></a>
+
+## [Understand Anything](https://github.com/KnowifyLab/Understand-Anything)
+
+A coding-agent plugin that combines source parsing with model-generated explanations to map a repository's structure and business flows in a searchable browser dashboard.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-knowifylab--understand-anything)
+- **Topics:** [Visualization](../topics/visualization.md#repo-knowifylab--understand-anything) | [Codebase Indexing](../topics/codebase-indexing.md#repo-knowifylab--understand-anything) | [Codebase Search](../topics/codebase-search.md#repo-knowifylab--understand-anything) | [Code Review](../topics/code-review.md#repo-knowifylab--understand-anything) | [Agent Skills](../topics/agent-skills.md#repo-knowifylab--understand-anything) | [Multi Agent](../topics/multi-agent.md#repo-knowifylab--understand-anything) | [MCP](../topics/mcp.md#repo-knowifylab--understand-anything) | [Documentation](../topics/documentation.md#repo-knowifylab--understand-anything) | [Learning](../topics/learning.md#repo-knowifylab--understand-anything)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, Web, IDE, CLI
+- **Ecosystems:** Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode, Pi, OpenClaw, Hermes Agent, Cline
+- **Best for:** Developers tracing dependencies while joining a project; Teams sharing architecture walkthroughs and reviewing the impact of changes
+- **Languages:** TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 97,258
+
+**Key features**
+
+  - Link files, functions and classes to their dependencies and architectural layers
+  - Generate guided tours in dependency order and answer questions about the code
+  - Overlay the impact of a diff and refresh changed files after commits
+
 <a id="repo-likec4--likec4"></a>
 
 ## [LikeC4](https://github.com/likec4/likec4)
@@ -388,6 +461,52 @@ A modeling language and toolchain for generating software architecture diagrams 
   - Architecture modeling inspired by C4 and Structurizr DSL
   - Custom element types and notation
   - Arbitrary nesting levels in architecture models
+
+<a id="repo-malav2110--explain-diff-html"></a>
+
+## [Explain Diff (HTML)](https://github.com/malav2110/explain-diff-html)
+
+A coding-agent skill that turns a Git change into an interactive HTML lesson. It follows execution across files so reviewers can trace the behavior behind a patch.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-malav2110--explain-diff-html)
+- **Topics:** [Code Review](../topics/code-review.md#repo-malav2110--explain-diff-html) | [Pull Requests](../topics/pull-requests.md#repo-malav2110--explain-diff-html) | [Git](../topics/git.md#repo-malav2110--explain-diff-html) | [Visualization](../topics/visualization.md#repo-malav2110--explain-diff-html) | [Learning](../topics/learning.md#repo-malav2110--explain-diff-html) | [Agent Skills](../topics/agent-skills.md#repo-malav2110--explain-diff-html)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Preparing to review a pull request that spans several layers; Teaching new contributors how an earlier fix addressed a reported failure
+- **Languages:** JavaScript, TypeScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 25
+
+**Key features**
+
+  - Accepts pull requests, branches and commit ranges
+  - Uses callers, commit messages and surrounding definitions to explain the diff
+  - Checks file and line references against the selected revision
+
+<a id="repo-masscodeio--masscode"></a>
+
+## [massCode](https://github.com/massCodeIO/massCode)
+
+A desktop workspace for organizing code snippets, linked notes and API requests as local Markdown files. Developers can run request collections, sketch diagrams and share selected workflows with coding agents.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-masscodeio--masscode)
+- **Topics:** [Developer Productivity](../topics/developer-productivity.md#repo-masscodeio--masscode) | [API Development](../topics/api-development.md#repo-masscodeio--masscode) | [Testing](../topics/testing.md#repo-masscodeio--masscode) | [Local First](../topics/local-first.md#repo-masscodeio--masscode) | [Search](../topics/search.md#repo-masscodeio--masscode) | [Documentation](../topics/documentation.md#repo-masscodeio--masscode) | [Visualization](../topics/visualization.md#repo-masscodeio--masscode) | [MCP](../topics/mcp.md#repo-masscodeio--masscode) | [Local Models](../topics/local-models.md#repo-masscodeio--masscode) | [Multi Provider](../topics/multi-provider.md#repo-masscodeio--masscode)
+- **Kind:** Application
+- **Interfaces:** Desktop, CLI, API, Agent integration
+- **Ecosystems:** Ollama
+- **Best for:** Keeping reusable code and runnable API examples beside project notes; Maintaining a developer reference vault that can be tracked in Git
+- **Languages:** TypeScript
+- **License:** AGPL-3.0-only
+- **Lifecycle:** Active
+- **GitHub stars:** 7,136
+
+**Key features**
+
+  - Organizes multi-part snippets with folders and tags and offers a system-wide picker
+  - Links notes to snippets and requests and displays note relationships as a graph
+  - Tests HTTP and GraphQL responses with assertions and JavaScript checks
 
 <a id="repo-microsoft--vscode"></a>
 
@@ -434,6 +553,29 @@ A local software analysis toolkit exposing application and binary analysis to AI
   - Agent access through MCP and a matching investigation skill
   - Analysis of several application and binary formats
   - Evidence and limitations accompany analysis results
+
+<a id="repo-nebulatris--archproof"></a>
+
+## [Archproof](https://github.com/NebulaTris/archproof)
+
+A coding-agent skill that turns a repository into an interactive HTML architecture map and checks links between code components against a specific Git commit.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-nebulatris--archproof)
+- **Topics:** [Visualization](../topics/visualization.md#repo-nebulatris--archproof) | [Documentation](../topics/documentation.md#repo-nebulatris--archproof) | [Agent Skills](../topics/agent-skills.md#repo-nebulatris--archproof) | [Developer Productivity](../topics/developer-productivity.md#repo-nebulatris--archproof) | [Git](../topics/git.md#repo-nebulatris--archproof)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration, CLI, Web
+- **Ecosystems:** Claude Code, Codex, Pi, OpenCode, Hermes Agent
+- **Best for:** Developers tracing a feature across an unfamiliar codebase; Teams checking whether existing diagrams still match the implementation
+- **Languages:** Python, HTML, JavaScript
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 4
+
+**Key features**
+
+  - Links internal connections to source lines and reports unmapped files
+  - Plays annotated flows alongside synchronized sequence diagrams
+  - Compares imported Mermaid, PlantUML, draw.io and Excalidraw diagrams with the code map
 
 <a id="repo-oxc-project--oxc"></a>
 
@@ -641,3 +783,26 @@ A frontend development server and production build tool that provides fast itera
   - Provides a development server that enhances native ES modules.
   - Supports fast Hot Module Replacement during development.
   - Builds optimized static production assets with Rolldown.
+
+<a id="repo-wyeworks--accountable-review"></a>
+
+## [Accountable Review](https://github.com/wyeworks/accountable-review)
+
+A Claude Code and Codex plugin that turns a pull request into an HTML reading guide, grouping changes by behavior and tracing their effects into code outside the diff.
+
+- **Category:** [Developer Tooling](../categories/developer-tooling.md#repo-wyeworks--accountable-review)
+- **Topics:** [Code Review](../topics/code-review.md#repo-wyeworks--accountable-review) | [Pull Requests](../topics/pull-requests.md#repo-wyeworks--accountable-review) | [Agent Skills](../topics/agent-skills.md#repo-wyeworks--accountable-review) | [Git](../topics/git.md#repo-wyeworks--accountable-review) | [GitHub](../topics/github.md#repo-wyeworks--accountable-review) | [Developer Productivity](../topics/developer-productivity.md#repo-wyeworks--accountable-review)
+- **Kind:** Skill Or Plugin
+- **Interfaces:** Agent integration
+- **Ecosystems:** Claude Code, Codex
+- **Best for:** Reviewers following a change across several files and unchanged callers; Teams sharing a review agenda through GitHub Actions
+- **Languages:** HTML, Shell
+- **License:** MIT
+- **Lifecycle:** Active
+- **GitHub stars:** 44
+
+**Key features**
+
+  - Rank decision points and link claims to source files and line numbers
+  - Distinguish direct diff evidence from inference and unchanged code
+  - Use independent read-only agents to challenge findings at high effort

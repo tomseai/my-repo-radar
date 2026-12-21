@@ -1,0 +1,102 @@
+analysis:
+  state: complete
+  analyzed_at: 2026-12-21T15:20:05.144Z
+  classification:
+    primary_category: productivity-and-content
+    state: confirmed
+    topics:
+      - realtime-collaboration
+      - local-first
+      - cross-device
+      - self-hosted
+      - visualization
+      - multimodal
+    technologies:
+      - typescript
+      - rust
+      - react
+      - postgres
+      - docker
+    use_cases:
+      - collaborate-on-work
+      - run-personal-or-team-tools
+  summary:
+    one_line: A local-first workspace where collaborators can combine written pages, database views and freeform whiteboards on the same canvas.
+    why_useful: Teams can keep source material next to diagrams and presentation slides
+  evidence:
+    - claim: A local-first workspace where collaborators can combine written pages, database views and freeform whiteboards on the same canvas.
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/toeverything/AFFiNE/168c75c38729bb73abfbfbdeee5a1148ff34b978/README.md
+      checked_at: 2026-12-21
+      confidence: medium
+    - claim: Teams can keep source material next to diagrams and presentation slides
+      source_type: repository-file
+      url: https://raw.githubusercontent.com/toeverything/AFFiNE/168c75c38729bb73abfbfbdeee5a1148ff34b978/README.md
+      checked_at: 2026-12-21
+      confidence: medium
+    - claim: AFFiNE release v0.27.4 (2026-08-18).
+      source_type: release
+      url: https://github.com/toeverything/AFFiNE/releases/tag/v0.27.4
+      checked_at: 2026-12-21
+      confidence: medium
+curation:
+  confidence: null
+  evidence: []
+  limitations: []
+  recommendation: null
+  reviewed_at: null
+  state: uncurated
+  strengths: []
+  verdict: null
+id: github:toeverything/AFFiNE
+import:
+  github_snapshot:
+    archived: false
+    created_at: 2022-07-31T18:45:21Z
+    default_branch: canary
+    description: "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. "
+    disabled: false
+    fetched_at: 2026-12-21T15:14:26.253Z
+    fork: false
+    forks: 6127
+    homepage: https://affine.pro
+    latest_release: null
+    license_spdx: NOASSERTION
+    open_issues: 675
+    primary_language: TypeScript
+    pushed_at: 2026-12-21T15:11:10Z
+    stars: 83162
+    topics:
+      - app
+      - crdt
+      - editor
+      - electron
+      - knowledge-base
+      - markdown
+      - miro
+      - notes
+      - notion
+      - notion-alternative
+      - rust
+      - rust-lang
+      - rust-language
+      - table
+      - tableview
+      - whiteboard
+      - wiki
+      - workspace
+    updated_at: 2026-12-21T15:02:14Z
+  sources:
+    - observed_at: 2026-12-21T11:32:15Z
+      relation: starred
+      source_id: github:user:tomseai:stars
+      source_url: https://github.com/tomseai?tab=stars
+  state: imported
+repository:
+  aliases: []
+  github_node_id: R_kgDOHvxvHg
+  host: github.com
+  name: AFFiNE
+  owner: toeverything
+  url: https://github.com/toeverything/AFFiNE
+version: 1
